@@ -125,6 +125,21 @@ const categories = [
         title: "PER ou assurance-vie : le choix selon l'âge et la TMI",
         text: "Âge, tranche marginale, horizon : l'économie d'impôt du PER comparée à la fiscalité de l'assurance-vie, chiffres à l'appui.",
       },
+      {
+        to: "/guide/rachat-de-trimestres-ou-per-que-choisir",
+        title: "Rachat de trimestres ou PER : que choisir ?",
+        text: "Pension viagère ou capital ? Les critères pour arbitrer entre rachat de trimestres et PER, chiffres à l'appui.",
+      },
+      {
+        to: "/guide/investir-50000-euros-pour-la-retraite",
+        title: "Investir 50 000 € pour la retraite",
+        text: "Réserve, plafond PER, PEA, assurance-vie ou SCPI : la démarche pour 50 000 €, avec trois profils chiffrés.",
+      },
+      {
+        to: "/guide/investir-200000-euros-pour-la-retraite",
+        title: "Investir 200 000 € pour la retraite",
+        text: "Garanties, ordre de remplissage des enveloppes, immobilier ou financier, sortie et transmission pour 200 000 €.",
+      },
     ],
   },
   {
@@ -190,6 +205,11 @@ const categories = [
         to: "/guide/liquider-son-per-a-la-retraite-demarche",
         title: "Liquider son PER à la retraite : démarche",
         text: "Sortir de son PER à la retraite : demande, options de sortie et impôt selon l'origine des versements.",
+      },
+      {
+        to: "/guide/debloquer-pee-perco-depart-retraite",
+        title: "Débloquer son PEE et son PERCO à la retraite",
+        text: "PEE, PERCO, PER collectif : ce qui se débloque, la fiscalité, la démarche et le transfert vers un PER.",
       },
     ],
   },
@@ -267,6 +287,16 @@ const categories = [
         title: "Déclarer un rachat d'assurance-vie ou une sortie de PER",
         text: "IFU, acompte, option barème, cases de report : la marche à suivre pour déclarer un rachat d'assurance-vie ou un PER.",
       },
+      {
+        to: "/guide/ouvrir-assurance-vie-luxembourgeoise-etapes",
+        title: "Ouvrir une assurance-vie luxembourgeoise",
+        text: "Intermédiaire, dossier, déclaration 3916-bis, frais et fiscalité : la démarche d'ouverture pas à pas.",
+      },
+      {
+        to: "/guide/modifier-clause-beneficiaire-assurance-vie-demarche",
+        title: "Modifier la clause bénéficiaire d'une assurance-vie",
+        text: "Courrier, avenant ou en ligne, bénéficiaire acceptant, divorce ou naissance : la démarche pour modifier sa clause.",
+      },
     ],
   },
   {
@@ -297,6 +327,11 @@ const categories = [
         to: "/guide/sortir-du-pea-a-la-retraite-retrait-rente",
         title: "Sortir du PEA à la retraite : retraits, rente et fiscalité",
         text: "Retirer du PEA ou le convertir en rente : procédure, fiscalité et cas chiffrés.",
+      },
+      {
+        to: "/guide/ouvrir-un-pea-a-60-ans-ou-plus",
+        title: "Ouvrir un PEA à 60 ans ou plus",
+        text: "Pas d'âge limite, mais un horizon de 5 ans : quand ouvrir un PEA passé 60 ans, avec un exemple chiffré.",
       },
     ],
   },
@@ -384,6 +419,16 @@ const categories = [
         title: "Revenus locatifs et retraite : cumul, impôts, cotisations",
         text: "Loyers et pension : aucun plafond de cumul, mais impôts et prélèvements sociaux. Cas chiffré.",
       },
+      {
+        to: "/guide/pret-viager-hypothecaire-ou-viager-retraite",
+        title: "Prêt viager hypothécaire ou viager : que choisir ?",
+        text: "Conditions, intérêts capitalisés, remboursement au décès et comparaison avec la vente en viager, chiffrée.",
+      },
+      {
+        to: "/guide/scpi-demembrement-temporaire-retraite",
+        title: "SCPI en démembrement temporaire avant la retraite",
+        text: "Décote, pas de revenus pendant la durée, reconstitution de la pleine propriété, risques : exemple chiffré neutre.",
+      },
     ],
   },
   {
@@ -439,6 +484,11 @@ const categories = [
         to: "/guide/a-quel-age-recuperer-son-capital-retraite",
         title: "À quel âge peut-on récupérer son capital retraite ?",
         text: "Calendrier par enveloppe (PER, assurance-vie, PEA) et démarches : quand et comment sortir son capital.",
+      },
+      {
+        to: "/guide/vendre-sa-residence-principale-completer-retraite",
+        title: "Vendre sa résidence principale pour compléter sa retraite",
+        text: "Plus-value exonérée, vendre et louer ou racheter plus petit, frais, emploi du capital : deux scénarios chiffrés.",
       },
     ],
   },
@@ -496,6 +546,36 @@ const categories = [
         title: "Pension de réversion : conditions, plafond et démarche",
         text: "Pension de réversion : qui y a droit, taux, plafond de ressources, démarche et exemple chiffré.",
       },
+      {
+        to: "/guide/csg-retraite-taux-selon-revenu-fiscal",
+        title: "CSG sur la retraite : quel taux selon le revenu fiscal ?",
+        text: "Taux zéro, 3,8 %, 6,6 % ou 8,3 % : les seuils, la lecture de l'avis d'imposition et l'effet d'un changement de taux.",
+      },
+      {
+        to: "/guide/retraite-progressive-demarche-delais-employeur",
+        title: "Retraite progressive : la démarche et les délais",
+        text: "Lettre à l'employeur, demande en ligne, délais et fraction de pension : la marche à suivre pour passer à temps partiel.",
+      },
+      {
+        to: "/guide/racheter-des-trimestres-demarche-option-deduction",
+        title: "Racheter des trimestres : la démarche",
+        text: "Simulation, option 1 ou 2, étalement du paiement et déduction fiscale : la procédure de rachat pas à pas.",
+      },
+      {
+        to: "/guide/reconstitution-de-carriere-demande-justificatifs",
+        title: "Reconstitution de carrière : comment la demander",
+        text: "Période manquante sur le relevé ? La démarche, les justificatifs à fournir et les interlocuteurs selon le régime.",
+      },
+      {
+        to: "/guide/majoration-pension-enfants-trimestres-maternite",
+        title: "Majoration de pension pour enfants et trimestres maternité",
+        text: "Trimestres maternité, congé parental, majoration de 10 % à 3 enfants : droits, pièces à fournir et exemple chiffré.",
+      },
+      {
+        to: "/guide/cumul-emploi-retraite-demarches-declarations",
+        title: "Cumul emploi-retraite : démarches et déclarations",
+        text: "Déclarer sa reprise d'activité en retraite : conditions, délai de 6 mois, plafond, droits nouveaux, avec exemples chiffrés.",
+      },
     ],
   },
   {
@@ -516,6 +596,26 @@ const categories = [
         to: "/guide/retraite-fonctionnaires-completer",
         title: "Retraite des fonctionnaires : comment la compléter ?",
         text: "Calcul sur les 6 derniers mois, RAFP : ce qui distingue la fonction publique du régime général.",
+      },
+      {
+        to: "/guide/declarer-pension-de-retraite-impots-abattement",
+        title: "Déclarer sa pension de retraite aux impôts",
+        text: "Pensions pré-remplies, abattement de 10 %, cases 1AS/1BS et prélèvement à la source : que vérifier et comment.",
+      },
+      {
+        to: "/guide/indemnite-depart-retraite-impot-que-faire",
+        title: "Indemnité de départ à la retraite : impôt et usages",
+        text: "Départ volontaire ou mise à la retraite : impôt, déclaration, versement sur PER et usages de l'indemnité.",
+      },
+      {
+        to: "/guide/retraite-a-l-etranger-pension-impot-demarches",
+        title: "Retraite à l'étranger : pension, impôts, démarches",
+        text: "Pension versée à l'étranger : démarches, certificat d'existence, CSG, santé et résidence fiscale, sans promesse chiffrée.",
+      },
+      {
+        to: "/guide/retraite-frontalier-demande-pensions-plusieurs-pays",
+        title: "Retraite de frontalier : pensions de plusieurs pays",
+        text: "Carrière dans plusieurs pays : où déposer la demande, totalisation, prorata et vérifications, avec exemple chiffré.",
       },
     ],
   },

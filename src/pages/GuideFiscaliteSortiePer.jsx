@@ -69,6 +69,18 @@ export default function GuideFiscaliteSortiePer() {
             </a>
             .
           </p>
+          <p>
+            Les règles de sortie du PER (capital, rente, déblocages) sont décrites dans la fiche
+            officielle{" "}
+            <a
+              href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34982"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              « Plan d'épargne retraite (PER) » de service-public.gouv.fr
+            </a>
+            , à consulter avant toute décision.
+          </p>
 
           <h2>La sortie en capital, poste par poste</h2>
           <p>Un retrait en capital se décompose en deux parts, taxées différemment :</p>

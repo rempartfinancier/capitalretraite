@@ -76,6 +76,26 @@ import GuideRevenusLocatifsRetraite from "./pages/GuideRevenusLocatifsRetraite.j
 import GuideDemandeRetraiteDemarches from "./pages/GuideDemandeRetraiteDemarches.jsx";
 import GuideRetraiteAnticipeeCarriereLongue from "./pages/GuideRetraiteAnticipeeCarriereLongue.jsx";
 import GuidePensionReversion from "./pages/GuidePensionReversion.jsx";
+import GuideDeclarerPensionRetraite from "./pages/GuideDeclarerPensionRetraite.jsx";
+import GuideCsgRetraite from "./pages/GuideCsgRetraite.jsx";
+import GuideIndemniteDepartRetraite from "./pages/GuideIndemniteDepartRetraite.jsx";
+import GuideDebloquerPeePerco from "./pages/GuideDebloquerPeePerco.jsx";
+import GuideRetraiteProgressiveDemarche from "./pages/GuideRetraiteProgressiveDemarche.jsx";
+import GuideRacheterTrimestresDemarche from "./pages/GuideRacheterTrimestresDemarche.jsx";
+import GuideRachatTrimestresOuPer from "./pages/GuideRachatTrimestresOuPer.jsx";
+import GuideReconstitutionCarriere from "./pages/GuideReconstitutionCarriere.jsx";
+import GuideMajorationEnfants from "./pages/GuideMajorationEnfants.jsx";
+import GuideCumulEmploiRetraiteDemarches from "./pages/GuideCumulEmploiRetraiteDemarches.jsx";
+import GuideRetraiteEtranger from "./pages/GuideRetraiteEtranger.jsx";
+import GuideRetraiteFrontalier from "./pages/GuideRetraiteFrontalier.jsx";
+import GuideInvestir50000Retraite from "./pages/GuideInvestir50000Retraite.jsx";
+import GuideInvestir200000Retraite from "./pages/GuideInvestir200000Retraite.jsx";
+import GuideOuvrirPea60Ans from "./pages/GuideOuvrirPea60Ans.jsx";
+import GuideOuvrirAssuranceVieLuxembourgeoise from "./pages/GuideOuvrirAssuranceVieLuxembourgeoise.jsx";
+import GuideModifierClauseBeneficiaire from "./pages/GuideModifierClauseBeneficiaire.jsx";
+import GuidePretViagerHypothecaire from "./pages/GuidePretViagerHypothecaire.jsx";
+import GuideVendreResidencePrincipale from "./pages/GuideVendreResidencePrincipale.jsx";
+import GuideScpiDemembrementTemporaire from "./pages/GuideScpiDemembrementTemporaire.jsx";
 import GuideRetraiteProgressiveOuCumul from "./pages/GuideRetraiteProgressiveOuCumul.jsx";
 import GuideCombienRetirerCapital from "./pages/GuideCombienRetirerCapital.jsx";
 import GuideCapitalCompleterPension from "./pages/GuideCapitalCompleterPension.jsx";
@@ -248,6 +268,26 @@ export default function App() {
           <Route path="/guide/demande-de-retraite-demarches-calendrier" element={<GuideDemandeRetraiteDemarches />} />
           <Route path="/guide/retraite-anticipee-carriere-longue-conditions" element={<GuideRetraiteAnticipeeCarriereLongue />} />
           <Route path="/guide/pension-de-reversion-conditions-demarche" element={<GuidePensionReversion />} />
+          <Route path="/guide/declarer-pension-de-retraite-impots-abattement" element={<GuideDeclarerPensionRetraite />} />
+          <Route path="/guide/csg-retraite-taux-selon-revenu-fiscal" element={<GuideCsgRetraite />} />
+          <Route path="/guide/indemnite-depart-retraite-impot-que-faire" element={<GuideIndemniteDepartRetraite />} />
+          <Route path="/guide/debloquer-pee-perco-depart-retraite" element={<GuideDebloquerPeePerco />} />
+          <Route path="/guide/retraite-progressive-demarche-delais-employeur" element={<GuideRetraiteProgressiveDemarche />} />
+          <Route path="/guide/racheter-des-trimestres-demarche-option-deduction" element={<GuideRacheterTrimestresDemarche />} />
+          <Route path="/guide/rachat-de-trimestres-ou-per-que-choisir" element={<GuideRachatTrimestresOuPer />} />
+          <Route path="/guide/reconstitution-de-carriere-demande-justificatifs" element={<GuideReconstitutionCarriere />} />
+          <Route path="/guide/majoration-pension-enfants-trimestres-maternite" element={<GuideMajorationEnfants />} />
+          <Route path="/guide/cumul-emploi-retraite-demarches-declarations" element={<GuideCumulEmploiRetraiteDemarches />} />
+          <Route path="/guide/retraite-a-l-etranger-pension-impot-demarches" element={<GuideRetraiteEtranger />} />
+          <Route path="/guide/retraite-frontalier-demande-pensions-plusieurs-pays" element={<GuideRetraiteFrontalier />} />
+          <Route path="/guide/investir-50000-euros-pour-la-retraite" element={<GuideInvestir50000Retraite />} />
+          <Route path="/guide/investir-200000-euros-pour-la-retraite" element={<GuideInvestir200000Retraite />} />
+          <Route path="/guide/ouvrir-un-pea-a-60-ans-ou-plus" element={<GuideOuvrirPea60Ans />} />
+          <Route path="/guide/ouvrir-assurance-vie-luxembourgeoise-etapes" element={<GuideOuvrirAssuranceVieLuxembourgeoise />} />
+          <Route path="/guide/modifier-clause-beneficiaire-assurance-vie-demarche" element={<GuideModifierClauseBeneficiaire />} />
+          <Route path="/guide/pret-viager-hypothecaire-ou-viager-retraite" element={<GuidePretViagerHypothecaire />} />
+          <Route path="/guide/vendre-sa-residence-principale-completer-retraite" element={<GuideVendreResidencePrincipale />} />
+          <Route path="/guide/scpi-demembrement-temporaire-retraite" element={<GuideScpiDemembrementTemporaire />} />
           <Route path="*" element={<Home />} />
         </Routes>
       </Layout>

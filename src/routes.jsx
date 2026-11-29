@@ -1110,6 +1110,226 @@ export const routesMeta = [
     ],
   },
   {
+    path: "/guide/declarer-pension-de-retraite-impots-abattement",
+    title: "Déclarer sa pension de retraite aux impôts : guide pas à pas",
+    description:
+      "Pensions pré-remplies, abattement de 10 % avec plancher et plafond, cases 1AS/1BS, prélèvement à la source : la démarche et les pièges, avec exemples chiffrés.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Déclarer sa pension de retraite aux impôts", "/guide/declarer-pension-de-retraite-impots-abattement"],
+    ],
+  },
+  {
+    path: "/guide/csg-retraite-taux-selon-revenu-fiscal",
+    title: "CSG retraite : quel taux selon votre revenu fiscal ?",
+    description:
+      "Taux zéro, 3,8 %, 6,6 % ou 8,3 % : seuils de revenu fiscal de référence, lecture de l'avis d'imposition, franchissement de seuil et exemple chiffré.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["CSG sur la retraite : quel taux selon le revenu fiscal ?", "/guide/csg-retraite-taux-selon-revenu-fiscal"],
+    ],
+  },
+  {
+    path: "/guide/indemnite-depart-retraite-impot-que-faire",
+    title: "Indemnité de départ à la retraite : impôt et que faire",
+    description:
+      "Départ volontaire ou mise à la retraite : fiscalité de l'indemnité, déclaration, quotient, versement sur PER et usages possibles, avec exemples chiffrés.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Indemnité de départ à la retraite : impôt et usages", "/guide/indemnite-depart-retraite-impot-que-faire"],
+    ],
+  },
+  {
+    path: "/guide/debloquer-pee-perco-depart-retraite",
+    title: "Débloquer son PEE et son PERCO au départ en retraite",
+    description:
+      "PEE, PERCO, PER collectif à la retraite : ce qui est disponible, fiscalité de la sortie, démarche auprès du teneur de compte, délais et transfert vers un PER.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Débloquer son PEE et son PERCO à la retraite", "/guide/debloquer-pee-perco-depart-retraite"],
+    ],
+  },
+  {
+    path: "/guide/retraite-progressive-demarche-delais-employeur",
+    title: "Retraite progressive : démarche, employeur et délais",
+    description:
+      "Retraite progressive : conditions, lettre à l'employeur, demande à la caisse, délais et calcul de la fraction de pension, avec un calendrier daté.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Retraite progressive : la démarche et les délais", "/guide/retraite-progressive-demarche-delais-employeur"],
+    ],
+  },
+  {
+    path: "/guide/racheter-des-trimestres-demarche-option-deduction",
+    title: "Racheter des trimestres : démarche, option et déduction",
+    description:
+      "Racheter des trimestres de retraite : étapes de la demande, choix de l'option, étalement du paiement et déduction fiscale, avec un exemple chiffré.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Racheter des trimestres : la démarche", "/guide/racheter-des-trimestres-demarche-option-deduction"],
+    ],
+  },
+  {
+    path: "/guide/rachat-de-trimestres-ou-per-que-choisir",
+    title: "Rachat de trimestres ou PER : que choisir ?",
+    description:
+      "Rachat de trimestres ou PER : comparaison de la déduction, de la liquidité, de la transmission et du gain en euros, sur un exemple fictif chiffré.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Rachat de trimestres ou PER : que choisir ?", "/guide/rachat-de-trimestres-ou-per-que-choisir"],
+    ],
+  },
+  {
+    path: "/guide/reconstitution-de-carriere-demande-justificatifs",
+    title: "Reconstitution de carrière : demande et justificatifs",
+    description:
+      "Reconstituer sa carrière retraite : démarche en ligne, justificatifs période par période, bulletins introuvables, interlocuteurs et délais.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Reconstitution de carrière : comment la demander", "/guide/reconstitution-de-carriere-demande-justificatifs"],
+    ],
+  },
+  {
+    path: "/guide/majoration-pension-enfants-trimestres-maternite",
+    title: "Majoration de pension pour enfants : trimestres et démarches",
+    description:
+      "Trimestres maternité et éducation, congé parental, majoration de 10 % dès 3 enfants : ce qui est automatique, les pièces à fournir et un exemple chiffré.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Majoration de pension pour enfants et trimestres maternité", "/guide/majoration-pension-enfants-trimestres-maternite"],
+    ],
+  },
+  {
+    path: "/guide/cumul-emploi-retraite-demarches-declarations",
+    title: "Cumul emploi-retraite : démarches et déclarations pas à pas",
+    description:
+      "Conditions, déclaration à la Carsat dans le mois, délai de 6 mois chez le dernier employeur, plafond et droits nouveaux : la marche à suivre chiffrée.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Cumul emploi-retraite : démarches et déclarations", "/guide/cumul-emploi-retraite-demarches-declarations"],
+    ],
+  },
+  {
+    path: "/guide/retraite-a-l-etranger-pension-impot-demarches",
+    title: "Retraite à l'étranger : pension, impôts et démarches",
+    description:
+      "Faire verser sa pension française à l'étranger : certificat d'existence, résidence fiscale, CSG, assurance maladie, épargne. Les vérifications avant de partir.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Retraite à l'étranger : pension, impôts, démarches", "/guide/retraite-a-l-etranger-pension-impot-demarches"],
+    ],
+  },
+  {
+    path: "/guide/retraite-frontalier-demande-pensions-plusieurs-pays",
+    title: "Retraite de frontalier : demander ses pensions en plusieurs pays",
+    description:
+      "Carrière en France, Suisse, Luxembourg ou Belgique : où déposer la demande, totalisation des périodes, calcul au prorata, impôts, limites. Exemple chiffré.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Retraite de frontalier : pensions de plusieurs pays", "/guide/retraite-frontalier-demande-pensions-plusieurs-pays"],
+    ],
+  },
+  {
+    path: "/guide/investir-50000-euros-pour-la-retraite",
+    title: "Investir 50 000 € pour la retraite : par où commencer ?",
+    description:
+      "50 000 € à placer pour la retraite : réserve, plafond PER, PEA, assurance-vie ou SCPI selon l'âge et la TMI. Trois profils composites chiffrés.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Investir 50 000 € pour la retraite", "/guide/investir-50000-euros-pour-la-retraite"],
+    ],
+  },
+  {
+    path: "/guide/investir-200000-euros-pour-la-retraite",
+    title: "Investir 200 000 € pour la retraite : diversifier",
+    description:
+      "200 000 € à placer pour la retraite : garanties par établissement, enveloppes, ordre de remplissage, immobilier ou financier, fiscalité et transmission.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Investir 200 000 € pour la retraite", "/guide/investir-200000-euros-pour-la-retraite"],
+    ],
+  },
+  {
+    path: "/guide/ouvrir-un-pea-a-60-ans-ou-plus",
+    title: "Ouvrir un PEA à 60 ans ou plus : est-ce utile ?",
+    description:
+      "Ouvrir un PEA à 60 ans ou plus : pas d'âge limite, horizon de 5 ans, plafonds, PEA-PME, étapes d'ouverture et exemple chiffré avec frais.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Ouvrir un PEA à 60 ans ou plus", "/guide/ouvrir-un-pea-a-60-ans-ou-plus"],
+    ],
+  },
+  {
+    path: "/guide/ouvrir-assurance-vie-luxembourgeoise-etapes",
+    title: "Ouvrir une assurance-vie luxembourgeoise : étapes",
+    description:
+      "Ouvrir une assurance-vie luxembourgeoise : intermédiaire, dossier, déclaration 3916-bis, triangle de sécurité, frais et fiscalité française identique.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Ouvrir une assurance-vie luxembourgeoise", "/guide/ouvrir-assurance-vie-luxembourgeoise-etapes"],
+    ],
+  },
+  {
+    path: "/guide/modifier-clause-beneficiaire-assurance-vie-demarche",
+    title: "Modifier la clause bénéficiaire d'une assurance-vie : démarche",
+    description:
+      "Modifier sa clause bénéficiaire d'assurance-vie : courrier, avenant ou espace en ligne, bénéficiaire acceptant, pièces, délais et pièges à éviter.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Modifier la clause bénéficiaire d'une assurance-vie", "/guide/modifier-clause-beneficiaire-assurance-vie-demarche"],
+    ],
+  },
+  {
+    path: "/guide/pret-viager-hypothecaire-ou-viager-retraite",
+    title: "Prêt viager hypothécaire ou viager : que choisir ?",
+    description:
+      "Prêt viager hypothécaire : conditions, montant avancé, intérêts capitalisés, remboursement au décès, frais, et comparaison avec le viager occupé ou libre.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Prêt viager hypothécaire ou viager : que choisir ?", "/guide/pret-viager-hypothecaire-ou-viager-retraite"],
+    ],
+  },
+  {
+    path: "/guide/vendre-sa-residence-principale-completer-retraite",
+    title: "Vendre sa résidence principale pour sa retraite : le guide",
+    description:
+      "Vendre sa résidence principale pour compléter sa retraite : plus-value exonérée, vendre et louer ou racheter plus petit, frais, capital et succession.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Vendre sa résidence principale pour compléter sa retraite", "/guide/vendre-sa-residence-principale-completer-retraite"],
+    ],
+  },
+  {
+    path: "/guide/scpi-demembrement-temporaire-retraite",
+    title: "SCPI en démembrement temporaire : nue-propriété et retraite",
+    description:
+      "SCPI en nue-propriété sur 5 à 15 ans : décote, pas de revenus pendant la durée, IFI, reconstitution de la pleine propriété, risques et profils concernés.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["SCPI en démembrement temporaire avant la retraite", "/guide/scpi-demembrement-temporaire-retraite"],
+    ],
+  },
+  {
     path: "/contact",
     title: "Contact — Parlons de votre retraite | Capital Retraite",
     description:
