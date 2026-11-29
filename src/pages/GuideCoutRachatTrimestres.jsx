@@ -151,13 +151,13 @@ export default function GuideCoutRachatTrimestres() {
                 <tr>
                   <td><strong>Taux seul</strong></td>
                   <td>Le taux de liquidation de la pension (le pourcentage appliqué à votre salaire annuel moyen)</td>
-                  <td>Réduit ou supprime la décote, mais ne change rien au nombre de trimestres retenu pour le calcul de la durée de cotisation dans les autres régimes (complémentaires notamment)</td>
+                  <td>Réduit ou supprime la décote, mais n'augmente pas la durée d'assurance retenue pour proratiser la pension de base</td>
                   <td>Moins coûteuse</td>
                 </tr>
                 <tr>
                   <td><strong>Taux et durée d'assurance</strong></td>
                   <td>Le taux de liquidation <em>et</em> le nombre de trimestres comptés dans la durée d'assurance totale</td>
-                  <td>Améliore aussi le calcul de la retraite complémentaire (Agirc-Arrco) et peut rapprocher d'un départ anticipé pour carrière longue</td>
+                  <td>Augmente aussi la pension de base par la durée d'assurance (proratisation) ; ne permet pas, en revanche, d'ouvrir une retraite anticipée pour carrière longue</td>
                   <td>Plus coûteuse</td>
                 </tr>
               </tbody>
@@ -166,10 +166,11 @@ export default function GuideCoutRachatTrimestres() {
           <p>
             Concrètement : si votre seul objectif est d'éviter une décote au régime général sans
             chercher à jouer sur la durée d'assurance globale, l'option « taux seul » suffit et
-            coûte moins cher. Si vous visez aussi une amélioration de votre retraite
-            complémentaire, ou un départ avant l'âge légal au titre d'une carrière longue,
-            l'option « taux et durée d'assurance » est nécessaire — mais elle a un prix plus
-            élevé, car elle achète davantage de droits. Le simulateur officiel demande de préciser
+            coûte moins cher. Si vous visez aussi une pension de base plus élevée grâce à une
+            durée d'assurance plus longue, l'option « taux et durée d'assurance » est nécessaire —
+            mais elle a un prix plus élevé, car elle achète davantage de droits. Aucune des deux
+            n'ajoute de points Agirc-Arrco, et les trimestres rachetés ne sont pas pris en compte
+            pour ouvrir le droit à une retraite anticipée (service-public.gouv.fr, F32743). Le simulateur officiel demande de préciser
             l'option choisie avant de calculer un montant : c'est la première décision à
             trancher, avant même de simuler quoi que ce soit.
           </p>
@@ -380,8 +381,7 @@ export default function GuideCoutRachatTrimestres() {
           <p>
             Notre analyse : les deux ne sont pas substituables, ils répondent à des besoins
             différents. Le rachat de trimestres a du sens quand l'objectif est précis et daté —
-            atteindre le taux plein à un âge donné, éviter une décote identifiée, se rapprocher
-            d'un départ en carrière longue — et que le calcul de seuil de rentabilité, une fois le
+            atteindre le taux plein à un âge donné, éviter une décote identifiée — et que le calcul de seuil de rentabilité, une fois le
             devis officiel obtenu, se révèle favorable compte tenu de votre situation personnelle
             et familiale. Le PER a davantage vocation à constituer un complément de revenu
             disponible et piloté, avec plus de souplesse mais sans la garantie viagère d'une
@@ -422,10 +422,12 @@ export default function GuideCoutRachatTrimestres() {
           </p>
           <h3>Le rachat de trimestres améliore-t-il aussi ma retraite complémentaire Agirc-Arrco ?</h3>
           <p>
-            Seule l'option « taux et durée d'assurance » a un effet sur le calcul de la retraite
-            complémentaire, en augmentant le nombre de trimestres retenus dans la durée
-            d'assurance totale. L'option « taux seul » agit uniquement sur le taux de liquidation
-            du régime général et n'améliore pas la complémentaire.
+            Le rachat au régime général n'ajoute aucun point Agirc-Arrco, quelle que soit l'option.
+            Il agit indirectement : si les trimestres rachetés vous permettent d'atteindre le taux
+            plein au régime de base, la minoration de la complémentaire liée aux trimestres
+            manquants ne s'applique plus. Pour des points supplémentaires, un rachat de points
+            distinct, réservé aux périodes déjà rachetées au régime général, se demande à
+            l'Agirc-Arrco (service-public.gouv.fr, F32743).
           </p>
           <h3>À quel âge faut-il envisager un rachat de trimestres ?</h3>
           <p>
@@ -500,6 +502,12 @@ export default function GuideCoutRachatTrimestres() {
               susceptibles d'évoluer.
             </p>
           </div>
+          <h2 id="lire-aussi">Pour aller plus loin</h2>
+          <ul>
+            <li><a href="/guide/age-de-depart-retraite-trimestres-duree-assurance">Âge de départ, trimestres et durée d'assurance</a></li>
+            <li><a href="/guide/estimer-sa-pension-retraite-taux-de-remplacement">Estimer sa pension de retraite et son taux de remplacement</a></li>
+          </ul>
+
           <AuthorBox />
           <RiskNotice />
         </div>

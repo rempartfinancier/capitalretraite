@@ -53,7 +53,7 @@ export default function GuideFiscaliteSortiePer() {
             publié chaque année par l'administration fiscale — vous pouvez consulter les tranches
             en vigueur sur{" "}
             <a
-              href="https://www.impots.gouv.fr/particulier/questions/comment-sont-determinees-mes-tranches-dimposition"
+              href="https://www.impots.gouv.fr/particulier"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -68,6 +68,18 @@ export default function GuideFiscaliteSortiePer() {
               service-public.fr
             </a>
             .
+          </p>
+          <p>
+            Les règles de sortie du PER (capital, rente, déblocages) sont décrites dans la fiche
+            officielle{" "}
+            <a
+              href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34982"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              « Plan d'épargne retraite (PER) » de service-public.gouv.fr
+            </a>
+            , à consulter avant toute décision.
           </p>
 
           <h2>La sortie en capital, poste par poste</h2>
@@ -102,11 +114,11 @@ export default function GuideFiscaliteSortiePer() {
             progressivité de l'impôt sur le revenu. Les tranches utilisées sont celles du barème IR
             en vigueur (source : {" "}
             <a
-              href="https://www.impots.gouv.fr/particulier/questions/comment-sont-determinees-mes-tranches-dimposition"
+              href="https://www.service-public.gouv.fr/particuliers/vosdroits/F1419"
               target="_blank"
               rel="noopener noreferrer"
             >
-              impots.gouv.fr
+              service-public.gouv.fr
             </a>
             ), barème en vigueur en {HYPOTHESES_MAJ}, sans préjuger de votre tranche marginale
             réelle, qui dépend de l'ensemble de vos revenus et de votre foyer fiscal.
