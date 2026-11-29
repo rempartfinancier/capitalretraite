@@ -290,7 +290,7 @@ const categories = [
       {
         to: "/guide/ouvrir-assurance-vie-luxembourgeoise-etapes",
         title: "Ouvrir une assurance-vie luxembourgeoise",
-        text: "Intermédiaire, dossier, déclaration 3916-bis, frais et fiscalité : la démarche d'ouverture pas à pas.",
+        text: "Intermédiaire, dossier, déclaration du contrat à l'étranger, frais et fiscalité : la démarche d'ouverture pas à pas.",
       },
       {
         to: "/guide/modifier-clause-beneficiaire-assurance-vie-demarche",

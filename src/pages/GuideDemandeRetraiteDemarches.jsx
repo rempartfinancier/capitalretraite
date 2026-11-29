@@ -58,7 +58,7 @@ const sources = [
   {
     label:
       "Agirc-Arrco — Demander sa retraite complémentaire",
-    url: "https://www.agirc-arrco.fr/particuliers/demander-sa-retraite/",
+    url: "https://www.agirc-arrco.fr/particuliers/",
   },
 ];
 

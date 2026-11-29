@@ -123,8 +123,10 @@ export default function GuideModifierClauseBeneficiaire() {
           <ul>
             <li>
               <strong>Un divorce ou une séparation.</strong> Selon le libellé (« mon conjoint » ou
-              un nom précis), le sort de la clause après un divorce n'est pas le même. Ne laissez
-              pas la question à interpréter : à vérifier avec l'assureur ou un notaire.
+              un nom précis), le sort de la clause après un divorce n'est pas le même : un
+              bénéficiaire non nommé est identifié au jour du décès (Code des assurances,
+              art. L132-8), alors qu'un ex-époux désigné par son nom reste bénéficiaire tant que la
+              clause n'est pas modifiée. Ne laissez pas la question à interpréter.
             </li>
             <li><strong>Un mariage, un Pacs ou une recomposition familiale.</strong></li>
             <li><strong>Une naissance</strong> (enfant, petit-enfant) ou une adoption.</li>
@@ -364,7 +366,7 @@ export default function GuideModifierClauseBeneficiaire() {
             </li>
             <li>
               <strong>Signer un avenant d'acceptation sans y penser.</strong> Il rend la clause
-              irrévocable sans l'accord du bénéficiaire.
+              impossible à modifier sans l'accord du bénéficiaire.
             </li>
             <li>
               <strong>Passer par un testament sans prévenir l'assureur.</strong> Si l'assureur verse
@@ -450,10 +452,11 @@ export default function GuideModifierClauseBeneficiaire() {
           </p>
           <h3>Que se passe-t-il pour la clause après un divorce ?</h3>
           <p>
-            Cela dépend de la rédaction et de la situation ; une clause visant « mon conjoint » et
-            une clause citant le nom de l'ex-époux ne se lisent pas de la même façon. Ne comptez
-            pas sur l'interprétation : modifiez la clause et faites-vous confirmer le point par
-            l'assureur ou un notaire.
+            Cela dépend de la rédaction. « Mon conjoint » vise la personne mariée avec vous au jour
+            du décès (art. L132-8 du Code des assurances) : une fois le divorce prononcé, l'ex-époux
+            n'est plus visé, mais il l'est encore pendant la procédure. Une clause qui cite l'ex-époux
+            par son nom continue, elle, de s'appliquer tant qu'elle n'est pas modifiée. Dans les deux
+            cas, relisez et modifiez la clause sans attendre.
           </p>
           <h3>Peut-on modifier la clause bénéficiaire par testament ?</h3>
           <p>
@@ -463,8 +466,9 @@ export default function GuideModifierClauseBeneficiaire() {
           </p>
           <h3>Comment faire si le bénéficiaire a accepté ?</h3>
           <p>
-            La désignation devient irrévocable sans son accord, et les rachats ou avances aussi.
-            Il faut son accord écrit, notifié à l'assureur ; à défaut, la clause ne change pas.
+            La désignation ne peut plus être modifiée sans son accord, et les rachats ou avances
+            le requièrent aussi. Il faut son accord écrit, notifié à l'assureur ; à défaut, la
+            clause ne change pas.
           </p>
           <h3>Combien de temps faut-il pour que la modification soit prise en compte ?</h3>
           <p>

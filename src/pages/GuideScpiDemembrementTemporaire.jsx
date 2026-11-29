@@ -96,9 +96,9 @@ export default function GuideScpiDemembrementTemporaire() {
           </div>
 
           <p>
-            Prenons Sylvie, 54 ans, cadre, imposée à une tranche marginale élevée, qui a besoin
-            de ses revenus actuels et souhaite se constituer un capital immobilier à partir de
-            62 ans, sans augmenter son imposition d'ici là. Ce profil composite, sans lien avec un cas réel,
+            Prenons Sylvie, {N.ageExemple} ans, cadre, imposée à une tranche marginale élevée, qui a besoin
+            de ses revenus actuels et souhaite se constituer un capital immobilier à partir de{" "}
+            {N.ageExemple + N.dureeAnnees} ans, sans augmenter son imposition d'ici là. Ce profil composite, sans lien avec un cas réel,
             est celui à qui l'on présente le plus souvent le démembrement temporaire. Ce guide décrit ce
             qu'il apporte, ce qu'il coûte et ce qu'il laisse comme risques.
           </p>
@@ -167,19 +167,21 @@ export default function GuideScpiDemembrementTemporaire() {
           <h2 id="fiscalite">Quelle fiscalité pendant et après ?</h2>
           <ul>
             <li>
+              {/* À VÉRIFIER : déductibilité des intérêts d'un crédit finançant la nue-propriété sur d'autres revenus fonciers */}
               <strong>Pendant le démembrement</strong> : le nu-propriétaire ne perçoit aucun revenu
               et n'a donc rien à déclarer à ce titre ; il n'y a pas non plus d'augmentation de son
-              revenu fiscal de référence due aux parts. En contrepartie, il n'a aucun revenu à
-              réduire par des charges (par exemple les intérêts d'un éventuel crédit) : à vérifier au cas par cas.
+              revenu fiscal de référence due aux parts. En contrepartie, les parts ne produisent aucun
+              revenu sur lequel imputer des charges, comme les intérêts d'un éventuel crédit : leur
+              traitement fiscal se fait confirmer avant d'emprunter.
             </li>
             <li>
               <strong>IFI (impôt sur la fortune immobilière)</strong> : il ne concerne que les
               patrimoines immobiliers nets supérieurs à {euros(IMMO.scpiFiscalite.ifiSeuilAssujettissement)} au
               1<sup>er</sup> janvier. Pour un démembrement, la règle générale taxe l'usufruitier sur
-              la valeur en pleine propriété (art. 968 du CGI, BOFiP BOI-PAT-IFI-20-20-30-10), ce qui,
-              dans la présentation courante de ces offres, laisse le nu-propriétaire hors IFI
-              pendant la durée. Ce point est à vérifier dans la documentation de
-              l'offre et avec un notaire, car il dépend des conditions du démembrement.
+              la valeur en pleine propriété (art. 968 du CGI, BOFiP BOI-PAT-IFI-20-20-30-10) ; les
+              exceptions prévues par cet article (usufruit légal du conjoint, vente avec réserve
+              d'usufruit, etc.) ne visent pas l'achat d'une nue-propriété de SCPI. Le nu-propriétaire
+              n'a donc pas, en principe, à déclarer ces parts à l'IFI pendant la durée du démembrement.
             </li>
             <li>
               <strong>À l'échéance</strong> : la pleine propriété est reconstituée sans droits
@@ -188,10 +190,12 @@ export default function GuideScpiDemembrementTemporaire() {
               <a href="/guide/scpi-fiscalite-revenus-plus-values">fiscalité des SCPI</a>).
             </li>
             <li>
-              <strong>À la revente</strong> : la plus-value est calculée à partir du prix payé pour
-              la nue-propriété ; la décote peut donc réapparaître dans la plus-value imposable
-              (régime de la plus-value immobilière des particuliers, fiche F10864). À vérifier avec
-              le notaire ou la société de gestion.
+              {/* À VÉRIFIER : prix d'acquisition retenu après extinction de l'usufruit (doctrine BOFiP RFPI non lue intégralement) */}
+              <strong>À la revente</strong> : l'usufruit éteint étant réputé acquis pour un prix nul,
+              la plus-value se calcule en principe à partir du prix payé pour la nue-propriété ; la
+              décote réapparaît donc dans la plus-value imposable (régime de la plus-value
+              immobilière des particuliers, fiche F10864). Faites confirmer le calcul par la
+              société de gestion.
             </li>
             <li>
               <strong>Aucune déduction du revenu global</strong> : contrairement à un PER, le
@@ -381,7 +385,7 @@ export default function GuideScpiDemembrementTemporaire() {
             {N.dureeMaxAnnees} ans avant d'avoir besoin de revenus, une épargne de précaution déjà
             constituée et une part de patrimoine qu'il peut bloquer. À l'inverse, il ne convient pas
             à qui a besoin d'un complément de revenu immédiat, d'un capital disponible, ou
-            d'une imposition modérée (la tranche de 11 % réduit l'avantage dans l'exemple).
+            d'une imposition modérée (la tranche de {N.tmiComparees[0]} % réduit l'avantage dans l'exemple).
           </p>
           <p>
             Pour comparer avec d'autres supports (assurance-vie, PER), voir{" "}
@@ -469,7 +473,7 @@ export default function GuideScpiDemembrementTemporaire() {
           <h3>Quels sont les avantages du démembrement de SCPI ?</h3>
           <p>
             Un prix d'achat décoté, aucun revenu imposable pendant la durée pour le nu-propriétaire et,
-            selon la documentation de l'offre, pas d'IFI sur ces parts pendant cette période. En
+            en principe, pas d'IFI sur ces parts pendant cette période (c'est l'usufruitier qui les déclare). En
             contrepartie, des parts bloquées et un risque de perte en capital.
           </p>
           <h3>Quels sont les inconvénients du démembrement de SCPI ?</h3>
@@ -497,9 +501,8 @@ export default function GuideScpiDemembrementTemporaire() {
           </p>
           <h3>Un démembrement temporaire de SCPI est-il imposé à l'IFI ?</h3>
           <p>
-            En général, c'est l'usufruitier qui déclare la valeur en pleine propriété ; le
-            nu-propriétaire n'est donc en principe pas concerné pendant la durée. À confirmer avec la
-            documentation de l'offre et un notaire. Et l'IFI ne vise que les patrimoines immobiliers
+            En principe non pour le nu-propriétaire : l'article 968 du CGI fait déclarer la valeur en
+            pleine propriété par l'usufruitier, et ses exceptions ne visent pas ce type d'achat. Et l'IFI ne vise que les patrimoines immobiliers
             nets au-delà de {euros(IMMO.scpiFiscalite.ifiSeuilAssujettissement)}.
           </p>
           <h3>Peut-on revendre sa nue-propriété de SCPI avant l'échéance ?</h3>

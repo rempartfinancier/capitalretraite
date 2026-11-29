@@ -111,6 +111,14 @@ const sources = [
     url: "https://www.impots.gouv.fr/particulier/les-revenus-mobiliers",
   },
   {
+    label: "FGAP (Fonds de garantie des assurances de personnes), questions fréquentes : plafond d'indemnisation par assuré",
+    url: "https://www.fgap.fr/?page_id=69",
+  },
+  {
+    label: "FGDR (Fonds de garantie des dépôts et de résolution) : garantie des dépôts bancaires",
+    url: "https://www.garantiedesdepots.fr",
+  },
+  {
     label: "AMF, espace épargnants : risques, frais et documents d'information des placements",
     url: "https://www.amf-france.org/fr/espace-epargnants",
   },
@@ -171,7 +179,8 @@ export default function GuideInvestir200000Retraite() {
 
           <p>
             Prenons un cas composite, sans lien avec une personne réelle : un couple de{" "}
-            {H.age} ans, deux enfants, vend un bien locatif et dispose de {euros(capital)} sur un
+            {H.age} ans, deux enfants, dont les revenus cumulés placent le foyer dans la tranche
+            de {pct(H.tmi)} (hypothèse), vend un bien locatif et dispose de {euros(capital)} sur un
             compte courant. La banque propose un contrat d'assurance-vie maison pour la totalité,
             un ami évoque la SCPI, un article vante le PER. Aucune de ces propositions ne
             regarde l'ensemble : plafonds de garantie, calendrier fiscal, sortie, transmission.
@@ -190,9 +199,8 @@ export default function GuideInvestir200000Retraite() {
             comptes et livrets dans la limite de {euros(fgdr)} par déposant et par établissement.
             Le fonds de garantie des assurances de personnes protège les contrats d'assurance-vie
             dans la limite de {euros(fgap)} par assuré et par assureur, tous contrats confondus
-            chez cet assureur. Ces plafonds sont à confirmer sur les sites des fonds de garantie ;
-            ils ne couvrent pas la baisse des marchés, seulement la défaillance de
-            l'établissement.
+            chez cet assureur (plafonds publiés par les deux fonds, cités en sources). Ils ne
+            couvrent pas la baisse des marchés, seulement la défaillance de l'établissement.
           </p>
           <div className="table-scroll">
             <table>
@@ -281,9 +289,9 @@ export default function GuideInvestir200000Retraite() {
             </li>
             <li>
               <strong>Le PER, si la TMI est élevée et le plafond disponible</strong> : le plafond
-              est annuel, donc le temps joue. Avec {euros(H.revenuNetImposable)} de salaire net
-              imposable, le plafond du foyer composite est de {euros(plafondPer)}
-              (minimum {euros(plancherPer)}) : {euros(rep.per)} se déduisent sur {anneesPer} ans.
+              est annuel et propre à chaque conjoint, donc le temps joue. Pour le conjoint qui verse,
+              avec {euros(H.revenuNetImposable)} de salaire net imposable, le plafond est de{" "}
+              {euros(plafondPer)} (minimum {euros(plancherPer)}) : {euros(rep.per)} se déduisent sur {anneesPer} ans.
             </li>
             <li>
               <strong>Le PEA</strong>, qui a un plafond de versements de {euros(plafondPea)} et
@@ -444,6 +452,7 @@ export default function GuideInvestir200000Retraite() {
                   <td>prélèvements sociaux : {euros(gains)} × {pct(FISCALITE.prelevementsSociaux.pea)}</td>
                   <td>{euros(totPea)}</td>
                 </tr>
+                {/* À VÉRIFIER : PS de 18,6 % sur les gains d'un PER assurantiel — position DGFiP rapportée par la presse (13/01/2026), sans instruction BOFiP publiée */}
                 <tr>
                   <td>PER, sortie en capital</td>
                   <td>

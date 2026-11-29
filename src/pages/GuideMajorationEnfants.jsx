@@ -64,7 +64,7 @@ const sources = [
   {
     label:
       "Agirc-Arrco — retraite complémentaire des salariés du privé, demande de retraite",
-    url: "https://www.agirc-arrco.fr/particuliers/demander-sa-retraite/",
+    url: "https://www.agirc-arrco.fr/particuliers/",
   },
 ];
 
@@ -247,9 +247,12 @@ export default function GuideMajorationEnfants() {
             <li>
               <strong>La majoration pour {enfantsMin} enfants ou plus</strong> : accordée si vous avez
               eu ou élevé au moins {enfantsMin} enfants, elle est définitive. Son taux est de {tauxMajCompl} %
-              (selon les paramètres de la caisse), avec un plafond annuel revalorisé chaque
+              sur les points acquis depuis {M.anneeTauxUniqueComplementaire} ; pour les points
+              antérieurs, il varie selon les anciennes caisses et les périodes (certaines caisses
+              Arrco n'en accordaient pas). Un plafond annuel s'applique, revalorisé chaque
               novembre ({euros(AGIRC_ARRCO.plafondMajorationTroisEnfantsNov2025)} au 1er novembre
               2025, à vérifier pour l'année en cours).
+              {/* À VÉRIFIER : plafond au 1er novembre 2026 non trouvé en source officielle (circulaire Agirc-Arrco inaccessible) ; ≈ 2 400 € si indexé sur la valeur de service du point (+1,4 %). */}
             </li>
             <li>
               <strong>La majoration pour enfant à charge</strong> : elle concerne les retraités qui
@@ -321,6 +324,8 @@ export default function GuideMajorationEnfants() {
             <strong>Majoration de pension pour {M.nbEnfantsExemple} enfants.</strong> Camille touche
             une pension de base de {euros(M.pensionBaseMensuelleExemple)} par mois, soit{" "}
             {euros(baseAnnuelle)} par an, et une retraite complémentaire de {euros(compl)} par an.
+            Pour simplifier, on suppose que tous ses points Agirc-Arrco ont été acquis depuis{" "}
+            {M.anneeTauxUniqueComplementaire}.
           </p>
           <div className="table-scroll">
             <table>

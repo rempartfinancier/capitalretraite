@@ -1164,15 +1164,15 @@ export const V3_AVA_GARANTIE_DEPOTS = {
 // Guide « déclarer sa pension de retraite aux impôts »
 export const V4_PENSION_DECLARATION = {
   abattementTauxPct: 10, // abattement de 10 % sur les pensions et retraites (%)
-  abattementMin: 454, // minimum, par pensionné (€) — service-public F415, vérifiée le 15 avril 2026
-  abattementMax: 4439, // maximum, par foyer fiscal (€) — idem
+  abattementMin: 454, // minimum, par pensionné (€), revenus 2025 déclarés en 2026 — service-public F415, vérifiée le 15 avril 2026 (relu le 29 novembre 2026)
+  abattementMax: 4439, // maximum, par foyer fiscal (€), revenus 2025 — idem
   seulPensionBase: 14400, // exemple 1 : pension de base annuelle (€) — illustratif
   seulPensionComplementaire: 7800, // exemple 1 : retraite complémentaire annuelle (€) — illustratif
   petitePension: 3000, // exemple « plancher » : pension annuelle faible (€) — illustratif
   couplePensionA: 31000, // exemple 2 : pensions annuelles du premier conjoint (€) — illustratif
   couplePensionB: 27000, // exemple 2 : pensions annuelles du second conjoint (€) — illustratif
   maj: "novembre 2026",
-  source: "service-public.gouv.fr, fiche F415 (vérifiée le 15 avril 2026) ; notice de la déclaration de revenus sur impots.gouv.fr — numérotation des cases (1AS, 1BS) et montants min/max révisés chaque année, À VÉRIFIER",
+  source: "service-public.gouv.fr, fiche F415 (vérifiée le 15 avril 2026 : 454 € / 4 439 € pour les revenus 2025) ; notice de la déclaration n° 2042 sur impots.gouv.fr (cases 1AS, 1BS, 1CS, 1DS) — montants min/max révisés chaque année : à relire à chaque campagne",
 };
 
 // Guide « CSG sur les pensions de retraite : taux selon le revenu fiscal de référence »
@@ -1185,7 +1185,7 @@ export const V4_CSG_RETRAITE = {
   rfrAuDessusExemple: 27000, // RFR de l'exemple après franchissement du seuil médian (€) — illustratif
   anneesConsecutivesFranchissement: 2, // le passage du taux réduit au taux médian/normal exige 2 années consécutives au-dessus du plafond du taux réduit — F2971
   maj: "novembre 2026",
-  source: "service-public.gouv.fr, fiche F2971 (vérifiée le 1er décembre 2026 : seuils sur RFR 2024, avis d'imposition 2025) ; seuils 1 part lus dans IMMO.demembrement.csgPensionSeuilsRfr2026 — À VÉRIFIER chaque année",
+  source: "service-public.gouv.fr, fiche F2971 (vérifiée le 1er décembre 2026 : seuils sur RFR 2024, avis d'imposition 2025 ; relue le 29 novembre 2026 : 1 part 13 048 / 17 057 / 26 472 €, identiques à IMMO.demembrement.csgPensionSeuilsRfr2026, où les seuils 1 part sont lus) — seuils révisés chaque année",
 };
 
 // Guide « indemnité de départ à la retraite : impôt et que faire de la somme »
@@ -1194,33 +1194,33 @@ export const V4_INDEMNITE_DEPART = {
   tmiExemple: 30, // tranche marginale d'imposition de l'année de versement (%) — illustratif
   indemniteLegaleMiseRetraiteExemple: 12000, // indemnité légale ou conventionnelle de l'exemple « mise à la retraite » (€) — illustratif
   salaireBrutAnneePrecedenteExemple: 36000, // rémunération brute de l'année civile précédente (€) — illustratif
-  multipleSalaireExoneration: 2, // exonération : 2 fois la rémunération brute annuelle de l'année précédente — impots.gouv.fr, À VÉRIFIER
-  multiplePassPlafondExoneration: 5, // plafond : 5 fois le PASS (235 500 € en 2025 selon impots.gouv.fr ; PASS 2026 lu dans PER_PLAFOND) — À VÉRIFIER
+  multipleSalaireExoneration: 2, // exonération : 2 fois la rémunération brute annuelle de l'année civile précédente — impots.gouv.fr « Indemnités de retraite » (relu le 29 novembre 2026)
+  multiplePassPlafondExoneration: 5, // plafond : 5 fois le PASS (235 500 € en 2025 = 5 × 47 100 € selon impots.gouv.fr ; 2026 : 5 × PER_PLAFOND.pass2026 = 240 300 €, page officielle non encore mise à jour)
   revenuActiviteAnneePrecedenteExemple: 45000, // revenu d'activité net de l'année précédente pour le plafond PER (€) — illustratif
   reportPlafondExemple: 2000, // plafond PER non utilisé reportable (€) — illustratif
   versementPerExemple: 6000, // versement sur PER financé par l'indemnité (€) — illustratif
   maj: "novembre 2026",
-  source: "impots.gouv.fr, rubrique « Indemnités de retraite » ; service-public.gouv.fr (indemnités de fin de contrat) ; Code du travail art. L. 1237-7 et s. ; CGI art. 80 duodecies — À VÉRIFIER (plafonds 2026, quotient)",
+  source: "impots.gouv.fr, rubrique « Indemnités de retraite » (relue le 29 novembre 2026 : quotient ouvert à la fraction imposable des indemnités de départ et de mise à la retraite, case 0XX, sans condition de montant) ; Code du travail art. L. 1237-7 et s. ; CGI art. 80 duodecies et 163-0 A — plafond 2026 en euros à confirmer quand impots.gouv.fr aura actualisé la page",
 };
 
 // Guide « débloquer son PEE / PERCO au départ en retraite »
 export const V4_EPARGNE_SALARIALE = {
   encoursPeeExemple: 18000, // encours du PEE de l'exemple (€) — illustratif
   gainsPeeExemple: 4000, // dont gains (€) — illustratif
-  psGainsPct: 18.6, // prélèvements sociaux sur les gains — taux 2026 supposé aligné sur le PER (FISCALITE.prelevementsSociaux.per) — À VÉRIFIER pour le PEE
+  psGainsPct: 18.6, // prélèvements sociaux sur les gains — taux 2026 de droit commun (F2329, vérifiée le 30 juin 2026 ; F10260 Perco, vérifiée le 1er juin 2026, cite 18,6 %) ; « taux historiques » pour les gains sur sommes placées avant 2018
   delaiBlocagePeeAnnees: 5, // indisponibilité du PEE à compter de chaque versement (années) — F31622
   delaiDemandeMois: 6, // délai de demande pour la plupart des cas de déblocage anticipé (mois) — F31622
-  seuilRenteConvertibleMensuel: 110, // rente d'un montant mensuel ≤ 110 € convertible en capital d'un commun accord — F36526
+  seuilRenteConvertibleMensuel: 110, // rente d'un montant mensuel ≤ 110 € convertible en capital d'un commun accord — F34982 (vérifiée le 12 octobre 2026)
   maj: "novembre 2026",
-  source: "service-public.gouv.fr, fiches F31622 (vérifiée le 27 novembre 2026), F36526 (vérifiée le 12 octobre 2026) et F2885 ; AMF « Épargne salariale : débloquer les fonds » — taux de prélèvements sociaux des gains du PEE à confirmer, À VÉRIFIER",
+  source: "service-public.gouv.fr, fiches F31622 (vérifiée le 27 novembre 2026 : la rupture du contrat de travail est un cas de déblocage, demande à tout moment ; « admission à la retraite » citée comme justificatif), F2885 (vérifiée le 27 novembre 2026 : rupture « démission, licenciement, retraite, préretraite »), F34982 (vérifiée le 12 octobre 2026), F10260 et F2329 ; AMF « Épargne salariale : débloquer les fonds »",
 };
 
 // ---- Vague 4 · lot 2 : retraite progressive (démarche), versement pour la retraite, reconstitution de carrière ----
 // Blocs datés novembre 2026. Valeurs légales tirées de service-public.gouv.fr (F12842, vérifiée le
 // 17 novembre 2025 ; F32743, vérifiée le 1er janvier 2026) — À VÉRIFIER avant publication.
 export const V4_PROGRESSIVE_DEMARCHE = {
-  lettreEmployeurMoisAvant: 2, // lettre recommandée avec AR à l'employeur au moins 2 mois avant la date souhaitée (F12842) — À VÉRIFIER
-  dossierEnregistreJours: 90, // dossier en ligne enregistrable 90 jours avant transmission (F12842) — À VÉRIFIER
+  lettreEmployeurMoisAvant: 2, // lettre recommandée avec AR à l'employeur au moins 2 mois avant la date souhaitée (F12842, relue le 29 novembre 2026)
+  dossierEnregistreJours: 90, // dossier en ligne enregistrable 90 jours au maximum avant transmission (F12842, relue le 29 novembre 2026)
   // Exemple composite de démarche (hypothèses, sans lien avec un cas réel)
   debutExemple: { annee: 2027, mois: 9 }, // début de la retraite progressive au 1er septembre 2027
   moisLettreAvantDebutExemple: 5, // lettre envoyée 5 mois avant le début (hypothèse)
@@ -1228,18 +1228,20 @@ export const V4_PROGRESSIVE_DEMARCHE = {
   salaireBrutMensuelTempsPleinExemple: 3500, // € bruts mensuels à temps complet (hypothèse)
   pensionProvisoireMensuelleExemple: 1900, // retraite provisoire entière estimée (base + complémentaire), donnée posée (€)
   maj: "novembre 2026",
-  source: "service-public.gouv.fr, fiche F12842 ; lassuranceretraite.fr ; valeurs complémentaires dans RETRAITE_PROGRESSIVE_CUMUL — À VÉRIFIER",
+  source: "service-public.gouv.fr, fiche F12842 (vérifiée le 17 novembre 2025, relue le 29 novembre 2026 : âge, 150 trimestres, quotité 40-80 %, lettre 2 mois avant, réponse sous 2 mois, demande au plus tôt 5 mois avant, enregistrement 90 jours) ; lassuranceretraite.fr ; valeurs complémentaires dans RETRAITE_PROGRESSIVE_CUMUL",
 };
 
 export const V4_RACHAT_TRIMESTRES = {
-  ageMinEtudesEtIncompletes: 20, // âge minimal pour racheter études / années incomplètes (F32743) — À VÉRIFIER
-  ageMaxRachat: 67, // rachat possible avant 67 ans, tant qu'aucune pension n'est demandée (F32743) — À VÉRIFIER
+  ageMinEtudesEtIncompletes: 20, // âge minimal pour racheter études / années incomplètes (F32743 : « au moins 20 ans et moins de 67 ans »)
+  ageMaxRachat: 67, // rachat possible avant 67 ans, tant qu'aucune pension n'est demandée (F32743)
   trimestresMaxParAnneeCivile: 4, // plafond par année civile rachetée (F32743)
-  delaiReponseCaisseMois: 2, // la Carsat répond sous 2 mois ; sans réponse, la demande est rejetée (F32743) — À VÉRIFIER
+  plafondTrimestresStages: 2, // stages : 2 trimestres au plus, hors plafond de 12 (F32743)
+  delaiReponseCaisseMois: 2, // l'absence de réponse dans les 2 mois suivant la réception de la demande vaut rejet (F32743)
   echelonnement2a8Trimestres: [1, 3], // durées d'étalement possibles, en années (F32743)
   echelonnement9aPlusTrimestres: [1, 3, 5], // idem pour 9 trimestres ou plus (F32743)
+  dateExclusionCarriereLongue: "13 octobre 2008", // versements études / années incomplètes demandés depuis cette date : non retenus comme cotisés pour la carrière longue (circulaire Cnav n° 2026-29, cf. GuideRetraiteAnticipeeCarriereLongue)
   maj: "novembre 2026",
-  source: "service-public.gouv.fr, fiche F32743 (vérifiée le 1er janvier 2026) ; lassuranceretraite.fr, rubrique « Racheter des trimestres » — À VÉRIFIER (majoration annuelle du solde en cas d'étalement : taux non repris ici)",
+  source: "service-public.gouv.fr, fiche F32743 (vérifiée le 1er janvier 2026, relue le 29 novembre 2026 : âges, plafonds, rejet implicite à 2 mois, étalement 1-3 / 1-3-5 ans avec majoration selon l'indice prévisionnel des prix hors tabac, non prise en compte pour l'ouverture d'une retraite anticipée, rachat de points Agirc-Arrco distinct) ; BOFiP BOI-IR-BASE-20-60-10, § 150-160 (rachats déductibles de la rémunération brute de l'année du rachat, CGI art. 83, 1° ; à défaut des pensions, puis du revenu global) ; lassuranceretraite.fr, rubrique « Racheter des trimestres »",
 };
 
 // Exemple composite « rachat de trimestres ou PER » — hypothèses d'illustration, aucun tarif réel
@@ -1252,8 +1254,12 @@ export const V4_RACHAT_OU_PER = {
   tmiRetraite: 11, // % : tranche marginale à la retraite
   rendementsScenarios: [0, 2, 4], // rendements annuels NETS de frais, scénarios d'illustration, ni prévision ni promesse (%)
   dureeDecaissementAns: 20, // durée sur laquelle le capital PER est converti en revenu mensuel dans l'exemple (années)
+  // Le rachat d'un salarié se déduit de la rémunération brute (CGI art. 83, 1°), donc AVANT l'abattement
+  // forfaitaire de 10 % (PER_PLAFOND.tauxAbattementFraisProfessionnels) : économie ≈ versement × 90 % × TMI
+  // pour un salarié au forfait (hors plancher/plafond de l'abattement). Le versement PER se déduit du revenu
+  // global : économie = versement × TMI, dans la limite du plafond disponible.
   maj: "novembre 2026",
-  source: "hypothèses d'illustration pédagogique (novembre 2026) ; décote : REGIME_GENERAL ; pension type : ILLUSTRATIF — À VÉRIFIER",
+  source: "hypothèses d'illustration pédagogique (novembre 2026) ; décote : REGIME_GENERAL ; pension type : ILLUSTRATIF ; déduction : BOFiP BOI-IR-BASE-20-60-10 § 150 et CGI art. 83",
 };
 
 export const V4_RECONSTITUTION_CARRIERE = {
@@ -1291,8 +1297,8 @@ export const V4_INV200 = {
   capital: 200000, // somme à placer (€)
   depenseMensuelle: 3000, // dépenses courantes mensuelles du foyer (€)
   age: 58, // âge du foyer composite
-  tmi: 41, // TMI supposée (%)
-  revenuNetImposable: 90000, // salaire net imposable avant abattement de 10 % (€)
+  tmi: 41, // TMI supposée du foyer (%) — hypothèse de revenus cumulés du couple (le seul salaire ci-dessous ne suffirait pas à 2 parts)
+  revenuNetImposable: 90000, // salaire net imposable, avant abattement de 10 %, du conjoint qui verse sur le PER (plafond individuel) (€)
   nombreEnfants: 2, // pour l'illustration de la transmission
   nombreAssureursAv: 2, // assureurs entre lesquels la poche assurance-vie est répartie
   montantImmoComparaison: 60000, // somme comparée entre SCPI, locatif en direct et PEA (€)
@@ -1300,7 +1306,7 @@ export const V4_INV200 = {
   partGainsRetraitPct: 30, // part de gains du retrait (%) — hypothèse de calcul, non un rendement attendu
   tmiSortieHypothese: 30, // TMI supposée à la sortie (%)
   maj: "novembre 2026",
-  source: "hypothèses d'illustration pédagogique (novembre 2026) ; FGAP (70 000 €, GARANTIES) et garantie des dépôts (100 000 €, V3_AVA_GARANTIE_DEPOTS) à confirmer sur les sites des fonds de garantie — À VÉRIFIER",
+  source: "hypothèses d'illustration pédagogique (novembre 2026) ; FGAP : 70 000 € par assuré, tous contrats chez la même société (fgap.fr, FAQ, consultée le 29 novembre 2026 ; Code des assurances art. R423-7, cité par l'ACPR) ; garantie des dépôts : 100 000 € par déposant et par établissement (garantiedesdepots.fr ; economie.gouv.fr, fiche du 21 janvier 2026) ; PS de 18,6 % sur les gains du PER, y compris assurantiel : position DGFiP rapportée le 13 janvier 2026, sans instruction publiée — À VÉRIFIER",
 };
 
 // ---- Vague 4 : guide « ouvrir un PEA à 60 ans ou plus » (novembre 2026) ----
@@ -1314,7 +1320,7 @@ export const V4_PEA60 = {
   valeurAvant5Ans: 66000, // valeur du plan à 4 ans, pour l'exemple de clôture avant 5 ans (€)
   agesOuvertureGrille: [60, 65, 70, 75], // âges d'ouverture comparés pour l'horizon de 5 ans
   maj: "novembre 2026",
-  source: "service-public.gouv.fr, fiches F2385 et F22449 ; CMF art. L. 221-30 et s. ; CGI art. 150-0 A, 157 ; hypothèses d'illustration — À VÉRIFIER (taux de prélèvements sociaux selon la date d'acquisition des gains, régime social de la rente viagère)",
+  source: "service-public.gouv.fr, fiches F2385 (vérifiée le 22 mai 2026, consultée le 29 novembre 2026 : retraits après 5 ans sans clôture ni blocage des versements ; rente viagère réservée au PEA assurance, exonérée d'IR après 5 ans, prélèvements sociaux sur une fraction selon l'âge au premier versement) et F22449 ; CMF art. L. 221-30 et s. ; CGI art. 150-0 A, 157 ; hypothèses d'illustration",
 };
 
 // ---- Vague 4 : guide « ouvrir une assurance-vie luxembourgeoise : démarche » (novembre 2026) ----
@@ -1325,9 +1331,10 @@ export const V4_AVLUX = {
   capital: 200000, // valeur du contrat de l'exemple (€)
   grilleFictive: { entreePct: 1.0, gestionPct: 0.8 }, // frais sur versement et frais de gestion annuels de la grille fictive (%) — À VÉRIFIER
   dureeAnnees: 10, // durée de l'exemple de frais cumulés (années), encours supposé constant
-  formulaireDeclaration: "3916-bis", // déclaration annuelle des contrats d'assurance-vie souscrits hors de France (impots.gouv.fr)
+  formulaireDeclaration: "n° 3916", // contrats d'assurance-vie souscrits hors de France : volet 3916, cadre 7 de l'imprimé unique (CGI art. 1649 AA) — le volet 3916-bis vise les comptes d'actifs numériques (CGI art. 1649 bis C)
+  formulaireUnique: "n° 3916-3916 bis", // intitulé de l'imprimé unique (millésime 2026, mars 2026) et du parcours en ligne
   maj: "novembre 2026",
-  source: "impots.gouv.fr, page « Comment déclarer mes comptes et mes contrats d'assurance vie détenus à l'étranger ? » (mise à jour mars 2026) ; CGI art. 125-0 A et 990 I ; hypothèses d'illustration — À VÉRIFIER (exceptions à l'obligation de déclaration, sanctions, modalités de paiement de l'impôt)",
+  source: "impots.gouv.fr, page « Comment déclarer mes comptes et mes contrats d'assurance vie détenus à l'étranger ? » (mise à jour du 10 mars 2026) ; imprimé n° 3916-3916 bis, millésime 2026 (cadre 7 : contrat de capitalisation ou placement de même nature, notamment assurance-vie ; CGI art. 1649 AA, 1766) ; formulaire n° 2778-SD (acompte sur produits de contrats de source étrangère) ; CGI art. 125-0 A, 125 D, 990 I ; hypothèses d'illustration — À VÉRIFIER (montant de l'amende CGI art. 1766, prise en charge de l'acompte par l'assureur)",
 };
 
 // ---- Vague 4 — lot 5 (novembre 2026) : modifier la clause, prêt viager, vendre la résidence principale, SCPI en nue-propriété ----
@@ -1336,7 +1343,7 @@ export const V4_AVA_CLAUSE_MODIF = {
   beneficiairesAvant: 2, // bénéficiaires de la clause d'origine dans l'exemple (illustratif)
   beneficiairesApres: 3, // après ajout d'un petit-enfant (illustratif)
   maj: "novembre 2026",
-  source: "service-public.gouv.fr, fiche F2386 (modifier la clause bénéficiaire, acceptation) ; Code des assurances, art. L132-8 et L132-9 ; CGI art. 990 I ; capital et taux lus dans V3_AVA_CLAUSE et TRANSMISSION — À VÉRIFIER",
+  source: "service-public.gouv.fr, fiche F2386 (vérifiée le 25 septembre 2026 : modification libre sauf acceptation, accord de l'assuré, testament) ; Code des assurances, art. L132-8 (bénéficiaire non nommé identifié à l'exigibilité) et L132-9 ; CGI art. 990 I ; capital et taux lus dans V3_AVA_CLAUSE et TRANSMISSION",
 };
 
 export const V4_VIAGER_PVH = {
@@ -1345,23 +1352,26 @@ export const V4_VIAGER_PVH = {
   pretPctValeur: 30, // part de la valeur avancée par le prêteur dans l'exemple (%) — dans la fourchette citée par justice.fr
   fourchettePretPctMin: 15, // fourchette générale du prêt viager hypothécaire (% de la valeur du bien), justice.fr — À VÉRIFIER
   fourchettePretPctMax: 75,
-  tauxAnnuelCapitalise: 6, // taux annuel effectif supposé, intérêts capitalisés (%) — hypothèse, le taux réel dépend du prêteur et reste plafonné par l'usure
+  tauxAnnuelCapitalise: 6, // taux annuel effectif supposé, intérêts capitalisés (%) — hypothèse, le taux réel dépend du prêteur et reste plafonné par l'usure (6,64 % pour les prêts > 6 000 € selon justice.fr, consulté le 29/11/2026)
   dureeAnnees: 12, // durée de vie du prêt dans l'exemple (années) — illustratif
   loyerMensuelAlternative: 1200, // loyer supposé dans l'alternative « vendre et louer » (€/mois) — illustratif
-  delaiReflexionJours: 10, // délai minimal entre réception de l'offre et signature (jours calendaires), justice.fr — À VÉRIFIER
+  delaiReflexionJours: 10, // délai minimal entre réception de l'offre et signature (jours calendaires) — justice.fr, vérifié le 29/11/2026
+  renteAnnuelleViagerExemple: 12000, // rente annuelle de viager de l'exemple fiscal (€) — illustratif
   maj: "novembre 2026",
-  source: "justice.fr, fiche « Prêt viager hypothécaire » (mise à jour du 26 août 2025) ; Code de la consommation, art. L315-1 et suivants ; service-public.gouv.fr, fiche F2762 (vente en viager) ; hypothèses d'illustration — À VÉRIFIER",
+  source: "justice.fr, fiche « Prêt viager hypothécaire » (consultée le 29 novembre 2026 : fourchette 15-75 %, délai de 10 jours, dette des héritiers limitée à la valeur du bien) ; Code de la consommation, art. L315-1 et suivants ; service-public.gouv.fr, fiche F2762 (vente en viager) ; BOFiP BOI-RFPI-PVI-10-40-10, § 90 (cession de la nue-propriété de la résidence principale) ; hypothèses d'illustration",
 };
 
 export const V4_VENTE_RP = {
   prixVente: 450000, // prix de vente de la résidence principale de l'exemple (€) — illustratif
   prixRachat: 280000, // prix d'un logement plus petit, ancien (€) — illustratif
   fraisAgenceVentePct: 5, // honoraires d'agence à la charge du vendeur, hypothèse (%) — très variable, À VÉRIFIER
-  fraisNotaireAnciennePct: 7.5, // « frais de notaire » sur un logement ancien, ordre de grandeur (%) — notaires.fr, À VÉRIFIER (taux départementaux)
+  fraisNotaireAnciennePct: 7.5, // « frais de notaire » sur un logement ancien, ordre de grandeur (%) — milieu de la fourchette 7-8 % de FRAIS_TYPES.fraisNotaireAncien ; À VÉRIFIER (droits départementaux relevés dans de nombreux départements depuis 2025)
   diagnosticsDemenagement: 6000, // diagnostics, déménagement, remise en état (€) — hypothèse
   loyerMensuel: 1400, // loyer d'un logement équivalent dans l'alternative « vendre et louer » (€/mois) — illustratif
+  delaiNormalVenteRepereAns: 1, // délai de vente après départ « en principe maximal » dans un contexte économique normal — BOFiP BOI-RFPI-PVI-10-40-10, § 190
+  delaiVenteEhpadAns: 2, // ancienne résidence principale d'une personne entrée en établissement pour personnes âgées : vente dans les 2 ans (CGI art. 150 U, II-1° ter, conditions de revenus et d'IFI) — F10864, vérifiée le 15 avril 2026
   maj: "novembre 2026",
-  source: "CGI art. 150 U, II-1° (exonération de la plus-value de résidence principale) ; BOFiP BOI-RFPI-PVI-10-40-10 ; service-public.gouv.fr, fiche F10864 ; notaires.fr (frais d'acquisition dans l'ancien) ; hypothèses d'illustration — À VÉRIFIER",
+  source: "CGI art. 150 U, II-1° et 1° ter (exonération de la plus-value de résidence principale) ; BOFiP BOI-RFPI-PVI-10-40-10 (§ 90, § 190, consulté le 29 novembre 2026) ; service-public.gouv.fr, fiche F10864 (vérifiée le 15 avril 2026) ; CGI art. 764 bis (abattement de succession sur la résidence principale) ; notaires.fr (frais d'acquisition dans l'ancien) ; hypothèses d'illustration",
 };
 
 export const V4_SCPI_NP = {
@@ -1372,8 +1382,9 @@ export const V4_SCPI_NP = {
   dureeMaxAnnees: 15,
   baissePrixPartPct: 15, // baisse du prix de part dans le scénario défavorable (%) — lu dans IMMO_EXEMPLES.scpiCredit.baissePrixPart
   tmiComparees: [11, 30, 41], // tranches marginales comparées (%), lues dans FISCALITE.tmiOptions
+  ageExemple: 54, // âge de l'investisseuse de l'exemple (ans) — illustratif ; échéance = ageExemple + dureeAnnees
   maj: "novembre 2026",
-  source: "CGI art. 669 (barème fiscal de l'usufruit temporaire) et 968 (IFI : usufruitier) ; BOFiP BOI-PAT-IFI-20-20-30-10 ; AMF, guide « Investir dans une SCPI » (2023) ; taux de distribution, TMI et prélèvements sociaux lus dans IMMO_EXEMPLES et FISCALITE ; décote et traitement de l'IFI à confirmer dans la note d'information de l'offre — À VÉRIFIER",
+  source: "CGI art. 669 (barème fiscal de l'usufruit temporaire) et 968 (IFI : usufruitier imposé en pleine propriété ; exceptions limitées aux cas a à c de l'article, étrangères à l'achat d'une nue-propriété de SCPI auprès d'une société de gestion) ; BOFiP BOI-PAT-IFI-20-20-30-10 ; CGI art. 1133 (réunion de l'usufruit sans impôt) ; AMF, guide « Investir dans une SCPI » (2023) ; taux de distribution, TMI et prélèvements sociaux lus dans IMMO_EXEMPLES et FISCALITE ; décote : hypothèse d'école — À VÉRIFIER offre par offre",
 };
 
 // ---- Vague 4 — lot 3 : guide « majoration de pension pour enfants et trimestres » ----
@@ -1391,6 +1402,7 @@ export const V4_MAJORATION_ENFANTS = {
   trimestresEducationAChoisir: 2, // trimestres répartis au choix des parents
   delaiChoixPartageMois: 6, // délai de choix, à compter du 4e anniversaire de la naissance ou de l'adoption (mois)
   jourParTrimestreCongeParental: 90, // congé parental : 90 jours = 1 trimestre, arrondi au trimestre supérieur
+  anneeTauxUniqueComplementaire: 2012, // Agirc-Arrco : majoration de 10 % sur les points acquis depuis 2012 ; avant, taux variables selon les caisses (fiche « Décrypter la majoration pour enfants », Agirc-Arrco, 02/2025)
   // Exemple composite (aucun lien avec un cas réel)
   nbEnfantsExemple: 3,
   pensionBaseMensuelleExemple: 1300, // pension de base mensuelle brute avant majoration (€)
@@ -1425,7 +1437,9 @@ export const V4_CUMUL_DEMARCHES = {
 // ---- Vague 4 — lot 3 : guide « retraite à l'étranger » ----
 // Bloc daté novembre 2026 — À VÉRIFIER (lassuranceretraite.fr, page « Démarches quand on vit à l'étranger »).
 export const V4_RETRAITE_ETRANGER = {
-  tauxCotisationMaladiePensionEtranger: 3.2, // cotisation d'assurance maladie pouvant être prélevée sur la pension versée à l'étranger (%) — selon l'Assurance retraite, sous conditions — À VÉRIFIER
+  tauxCotisationMaladiePensionEtranger: 3.2, // cotisation d'assurance maladie sur la pension de base versée à l'étranger (%) — Assurance retraite (page « Démarches quand on vit à l'étranger ») et Cleiss, vérifié le 29 novembre 2026
+  tauxCotisationMaladieComplementaireEtranger: 4.2, // idem sur la pension complémentaire, « en règle générale » (%) — Cleiss (partir à la retraite dans un autre pays), vérifié le 29 novembre 2026 ; CSS art. D. 242-8
+  anneesAssuranceNationaliteEtrangere: 15, // assurés de nationalité étrangère : cotisation maladie si au moins 15 ans d'assurance vieillesse en France (Assurance retraite)
   delaiContactCaisseMois: 5, // contacter la caisse compétente environ 5 mois avant la date de retraite souhaitée (Assurance retraite, retraite à l'international)
   maj: "novembre 2026",
   source: "lassuranceretraite.fr (démarches quand on vit à l'étranger ; transmettre mon certificat de vie ; mes droits retraite en cas d'expatriation) ; impots.gouv.fr (rubrique international particulier) — À VÉRIFIER",
@@ -1448,11 +1462,11 @@ export const V4_INV200_REPARTITION = { per: 40000, av: 80000, pea: 40000, immo: 
 
 // Guide « débloquer son PEE / PERCO au départ en retraite » — complément transfert PER collectif
 export const V4_EPARGNE_SALARIALE_TRANSFERT = {
-  delaiTransfertCollectifMois: 3, // délai maximal de transfert d'un PER d'entreprise collectif — service-public F36526 (vérifiée le 12 octobre 2026) — À VÉRIFIER
-  dispenseRfrSeul: 25000, // dispense du prélèvement de 12,8 % sur les gains en capital : RFR maximal, célibataire (€) — F36526 — À VÉRIFIER
-  dispenseRfrCouple: 50000, // idem, couple soumis à imposition commune (€) — À VÉRIFIER
+  delaiTransfertCollectifMois: 3, // délai maximal de transfert d'un PER d'entreprise collectif — service-public F34982 (vérifiée le 12 octobre 2026)
+  dispenseRfrSeul: 25000, // dispense du prélèvement de 12,8 % sur les gains en capital : RFR de l'avant-dernière année inférieur à ce montant, célibataire (€) — F34982
+  dispenseRfrCouple: 50000, // idem, couple soumis à imposition commune (€) — F34982
   maj: "novembre 2026",
-  source: "service-public.gouv.fr, fiche F36526 — À VÉRIFIER",
+  source: "service-public.gouv.fr, fiche F34982 « Plan d'épargne retraite (PER) », vérifiée le 12 octobre 2026 (relue le 29 novembre 2026)",
 };
 
 // Exemple composite du guide « retraite à l'étranger » (illustration, novembre 2026 — À VÉRIFIER)

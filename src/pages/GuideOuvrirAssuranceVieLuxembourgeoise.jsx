@@ -50,11 +50,11 @@ const totalImpot = r2(ir + ps);
 const sources = [
   {
     label:
-      "impots.gouv.fr, « Comment déclarer mes comptes et mes contrats d'assurance vie détenus à l'étranger ? » (déclaration 3916-bis)",
+      "impots.gouv.fr, « Comment déclarer mes comptes et mes contrats d'assurance vie détenus à l'étranger ? » (imprimé n° 3916-3916 bis, mise à jour du 10 mars 2026)",
     url: "https://www.impots.gouv.fr/international-particulier/questions/je-viens-ou-je-reviens-en-france-et-je-ne-conserve-pas-dinterets",
   },
   {
-    label: "impots.gouv.fr, formulaire n° 3916 et 3916-bis : déclaration des comptes et contrats détenus à l'étranger",
+    label: "impots.gouv.fr, formulaire n° 3916-3916 bis : comptes et contrats d'assurance-vie détenus à l'étranger (volet 3916), comptes d'actifs numériques (volet 3916-bis)",
     url: "https://impots.gouv.fr/formulaire/3916/declaration-par-un-resident-dun-compte-letranger-ou-dun-contrat-de-capitalisation-o",
   },
   {
@@ -195,8 +195,8 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
             par écrit comment il est rémunéré (commissions de l'assureur, honoraires, ou les deux) :
             cela fait partie du coût réel. Un bilan patrimonial indépendant peut être facturé de{" "}
             {euros(CONSEIL.honorairesBilanPatrimonial.min)} à {euros(CONSEIL.honorairesBilanPatrimonial.max)} environ, selon le périmètre. Méfiez-vous des
-            démarchages promettant un avantage fiscal ou un rendement garanti : ni l'un ni l'autre
-            n'existe.
+            démarchages promettant un avantage fiscal propre au Luxembourg ou un rendement garanti
+            sur des unités de compte : ni l'un ni l'autre n'existe.
           </p>
 
           <h2 id="securite">Triangle de sécurité, super-privilège, LPS : que contrôler à la souscription ?</h2>
@@ -250,18 +250,20 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
           </ul>
           <p>
             Un dossier complet évite des allers-retours ; l'assureur peut demander des pièces
-            supplémentaires selon le montant. Le délai de renonciation de {renonciation} jours à
-            compter de la conclusion est un repère courant pour les contrats d'assurance-vie, à
-            confirmer sur votre contrat.
+            supplémentaires selon le montant. Le délai de renonciation prévu par le Code des
+            assurances (art. L132-5-1) est de {renonciation} jours calendaires à compter du moment
+            où vous êtes informé de la conclusion du contrat : vérifiez qu'il figure, avec son
+            modèle de lettre, dans la documentation remise.
           </p>
 
           <h2 id="declaration">Comment déclarer le contrat à l'administration fiscale ?</h2>
           <p>
             Le contrat d'assurance-vie souscrit hors de France doit être déclaré chaque année avec
-            la déclaration de revenus, au moyen du formulaire {H.formulaireDeclaration} (le formulaire
-            3916 vise les comptes bancaires). Une déclaration est établie pour chaque contrat ; en
-            ligne, elle se fait dans un parcours dédié de la déclaration de revenus. Précisions
-            pratiques :
+            la déclaration de revenus, sur l'imprimé unique {H.formulaireUnique} : le contrat relève
+            du volet {H.formulaireDeclaration} (cadre réservé aux contrats de capitalisation et
+            d'assurance-vie), le volet 3916-bis visant, lui, les comptes d'actifs numériques. Une
+            déclaration est établie pour chaque contrat ; en ligne, elle se fait dans un parcours
+            dédié de la déclaration de revenus. Précisions pratiques :
           </p>
           <ol>
             <li>
@@ -274,16 +276,20 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
             </li>
             <li>
               <strong>Déclarer aussi les gains</strong> lors d'un rachat : l'assureur étant établi hors
-              de France, l'impôt et les prélèvements sociaux sont en principe réglés via votre avis
-              d'impôt plutôt que retenus à la source (modalités à vérifier avec l'assureur).
+              de France, l'acompte d'impôt et les prélèvements sociaux ne sont pas toujours retenus à
+              la source. S'il ne s'en charge pas, c'est à vous de les verser (formulaire
+              n° 2778-SD, dans les quinze premiers jours du mois suivant le rachat), puis de
+              déclarer le rachat avec vos revenus : demandez par écrit à l'assureur ce qu'il prend
+              en charge.
+              {/* À VÉRIFIER : prise en charge de l'acompte de 12,8 %/7,5 % et des PS par les assureurs luxembourgeois (mandat, CGI art. 125 D) ; délai 2778-SD lu sur la notice 2026 */}
             </li>
           </ol>
           <p>
-            Les sanctions en cas d'omission peuvent être lourdes et l'administration peut remonter
-            plusieurs années en arrière : voir la page officielle citée en source et la notice du
-            formulaire. Des exceptions à l'obligation de déclaration existent dans certains cas : en
-            l'absence de certitude, présumez que la déclaration est requise et confirmez avec votre
-            conseil. Voir aussi{" "}
+            Les sanctions en cas d'omission peuvent être lourdes (amende par contrat non déclaré)
+            et l'administration peut remonter plusieurs années en arrière : voir la page officielle
+            citée en source et la notice du formulaire. Les exceptions publiées par
+            l'administration visent certains comptes de paiement en ligne, pas les contrats
+            d'assurance-vie. Voir aussi{" "}
             <a href="/guide/declarer-rachat-assurance-vie-sortie-per">
               déclarer un rachat d'assurance-vie
             </a>
@@ -477,22 +483,23 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
 
           <h3>Faut-il déclarer une assurance-vie luxembourgeoise aux impôts ?</h3>
           <p>
-            Oui, en principe : un contrat souscrit hors de France se déclare chaque année avec la
-            déclaration de revenus (formulaire {H.formulaireDeclaration}). Des exceptions existent : à
-            confirmer avec l'assureur ou votre conseil.
+            Oui : un contrat souscrit hors de France se déclare chaque année avec la déclaration de
+            revenus (imprimé {H.formulaireUnique}, volet {H.formulaireDeclaration}), même sans
+            rachat dans l'année.
           </p>
 
-          <h3>Qu'est-ce que le formulaire 3916-bis ?</h3>
+          <h3>Formulaire 3916 ou 3916-bis : lequel remplir ?</h3>
           <p>
-            C'est la déclaration des contrats d'assurance-vie ou de capitalisation souscrits hors de
-            France, par un résident fiscal français. Le formulaire 3916 vise, lui, les comptes
-            bancaires à l'étranger.
+            Les deux figurent sur un même imprimé, {H.formulaireUnique}. Un contrat d'assurance-vie
+            ou de capitalisation souscrit hors de France se déclare dans le volet{" "}
+            {H.formulaireDeclaration}, comme les comptes bancaires à l'étranger ; le volet 3916-bis
+            concerne les comptes d'actifs numériques (cryptoactifs).
           </p>
 
           <h3>L'assurance-vie luxembourgeoise est-elle imposée comme une assurance-vie française ?</h3>
           <p>
             Oui, pour un résident fiscal français : mêmes règles sur les rachats (article 125-0 A) et
-            sur le décès (article 990 I). L'exemple de ce guide le montre.
+            sur le décès (articles 990 I et 757 B). L'exemple de ce guide le montre.
           </p>
 
           <h3>Quel montant minimum pour ouvrir une assurance-vie luxembourgeoise ?</h3>
@@ -505,7 +512,7 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
           <h3>Peut-on souscrire sans se déplacer au Luxembourg ?</h3>
           <p>
             Dans la plupart des cas, oui : la souscription se fait à distance par l'intermédiaire,
-            avec signature électronique ou papier, selon l'assureur (à confirmer).
+            avec signature électronique ou papier, selon l'assureur.
           </p>
 
           <h3>Une assurance-vie luxembourgeoise est-elle plus sûre ?</h3>

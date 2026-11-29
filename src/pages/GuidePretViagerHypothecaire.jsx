@@ -31,7 +31,7 @@ const capitalApresLoyers = capitalVente - loyersCumules; // hors tout rendement 
 const tranche = RENTE_VIAGERE.fractionImposableRvto.find(
   (t) => P.agePret >= t.ageMin && P.agePret <= t.ageMax
 );
-const renteAnnuelleExemple = 12000;
+const renteAnnuelleExemple = P.renteAnnuelleViagerExemple;
 const fractionImposable = (renteAnnuelleExemple * tranche.partImposable) / 100;
 
 const sources = [
@@ -129,7 +129,9 @@ export default function GuidePretViagerHypothecaire() {
           <p>
             Vous restez propriétaire et occupant : pas de déménagement, pas de transfert de
             propriété. En contrepartie, le bien reste hypothéqué, et vos héritiers devront, au décès,
-            rembourser la dette ou vendre le bien pour la solder. Ce produit n'est aujourd'hui
+            rembourser la dette ou laisser vendre le bien pour la solder. Si la vente ne couvre pas
+            la dette, ils n'ont pas à payer la différence : selon justice.fr, leur responsabilité est
+            limitée à la valeur du bien hypothéqué, et aucun autre bien ne peut être saisi. Ce produit n'est aujourd'hui
             proposé que par quelques établissements spécialisés.
           </p>
 
@@ -312,7 +314,7 @@ export default function GuidePretViagerHypothecaire() {
                 </tr>
                 <tr>
                   <td>À votre décès</td>
-                  <td>Dette (capital + intérêts) à solder par les héritiers</td>
+                  <td>Dette (capital + intérêts) à solder, dans la limite de la valeur du bien</td>
                   <td>Rien à rendre ; la rente s'arrête, le bien ne vous appartient plus</td>
                   <td>Idem</td>
                 </tr>
@@ -339,8 +341,9 @@ export default function GuidePretViagerHypothecaire() {
             exemple {euros(fractionImposable)} imposables pour une rente de {euros(renteAnnuelleExemple)}{" "}
             par an), plus prélèvements sociaux, selon les règles en vigueur à vérifier. Détails dans{" "}
             <a href="/guide/fiscalite-rente-viagere-titre-onereux">fiscalité de la rente viagère à titre onéreux</a>.
-            L'exonération de plus-value s'apprécie sur la résidence principale à la date de la vente
-            (vérifier la doctrine BOFiP). Le viager ne se compare donc pas qu'en euros : on renonce
+            L'exonération de plus-value suppose que le logement soit votre résidence principale au
+            jour de la vente ; elle reste applicable si vous ne cédez que la nue-propriété en
+            gardant l'usufruit (BOFiP, BOI-RFPI-PVI-10-40-10, § 90). Le viager ne se compare donc pas qu'en euros : on renonce
             à la propriété et à toute revalorisation du bien, définitivement, alors que le prêt
             laisse la propriété mais endette.
           </p>
@@ -390,7 +393,8 @@ export default function GuidePretViagerHypothecaire() {
             </li>
             <li>
               <strong>La succession se réduit.</strong> Vos héritiers reçoivent un bien net de la dette ;
-              ils peuvent aussi devoir vendre dans de mauvaises conditions.
+              ils peuvent aussi devoir vendre dans de mauvaises conditions. Leur engagement reste
+              toutefois limité à la valeur du bien.
             </li>
             <li>
               <strong>Le prix du bien peut baisser</strong>, tandis que la dette, elle, continue de
@@ -472,8 +476,9 @@ export default function GuidePretViagerHypothecaire() {
           <h3>Que se passe-t-il au décès de l'emprunteur ?</h3>
           <p>
             Les héritiers doivent rembourser la dette (capital et intérêts) s'ils veulent garder le
-            bien, ou le vendre pour la solder. L'offre de prêt informe sur leurs droits ; lisez-la
-            avec eux.
+            bien, ou le laisser vendre pour la solder. Si le prix de vente est inférieur à la dette,
+            ils n'ont pas à payer la différence ; s'il est supérieur, l'excédent revient à la
+            succession. L'offre de prêt informe sur leurs droits ; lisez-la avec eux.
           </p>
           <h3>Un prêt viager hypothécaire est-il imposable ?</h3>
           <p>

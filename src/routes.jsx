@@ -1278,7 +1278,7 @@ export const routesMeta = [
     path: "/guide/ouvrir-assurance-vie-luxembourgeoise-etapes",
     title: "Ouvrir une assurance-vie luxembourgeoise : étapes",
     description:
-      "Ouvrir une assurance-vie luxembourgeoise : intermédiaire, dossier, déclaration 3916-bis, triangle de sécurité, frais et fiscalité française identique.",
+      "Ouvrir une assurance-vie luxembourgeoise : intermédiaire, dossier, déclaration du contrat (3916), frais et fiscalité française identique.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],

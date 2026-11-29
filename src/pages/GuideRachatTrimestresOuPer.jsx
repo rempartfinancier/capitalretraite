@@ -18,10 +18,18 @@ const pct1 = (n) =>
 const an1 = (n) =>
   n.toLocaleString("fr-FR", { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + " ans";
 
-// ---- Côté rachat ----
+// ---- Déduction à l'entrée ----
+// PER : déduction du revenu global (dans la limite du plafond disponible) → versement × TMI.
+// Rachat d'un salarié : déduction de la rémunération brute (CGI art. 83, 1°), avant l'abattement
+// forfaitaire de 10 % → versement × 90 % × TMI pour un salarié au forfait.
 const devis = X.devisHypothetiqueTotal;
-const economieEntree = (devis * X.tmiEntree) / 100;
+const abattement = PER_PLAFOND.tauxAbattementFraisProfessionnels; // 10 %
+const economiePer = (devis * X.tmiEntree) / 100;
+const coutNetPer = devis - economiePer;
+const economieEntree = (devis * (100 - abattement) * X.tmiEntree) / 10000;
 const coutNet = devis - economieEntree;
+
+// ---- Côté rachat (option 1 : seule la décote est effacée) ----
 const gainMensuelBrut =
   (ILLUSTRATIF.pensionMensuelleIllustrative * REGIME_GENERAL.decoteParTrimestre * X.trimestresRachetesExemple) / 100;
 const gainAnnuelBrut = gainMensuelBrut * 12;
@@ -89,11 +97,12 @@ export default function GuideRachatTrimestresOuPer() {
           <div className="resume-executif">
             <p>
               <strong>L'essentiel :</strong> le rachat de trimestres achète un morceau de pension
-              viagère du régime général, garanti par la règle mais non transmissible et
-              irréversible ; le PER constitue un capital (ou une rente) dont le montant dépend des
-              supports et reste lié à un risque de perte en capital. Sur l'exemple fictif de ce
-              guide, un versement de {euros(devis)} coûte {euros(coutNet)} net de déduction dans les
-              deux cas ; le rachat donne {euros(gainMensuelBrut)} bruts par mois à vie, le PER entre{" "}
+              viagère du régime général, fixé par les règles de calcul en vigueur mais non
+              transmissible et irréversible ; le PER constitue un capital (ou une rente) dont le
+              montant dépend des supports et reste lié à un risque de perte en capital. Sur
+              l'exemple fictif de ce guide, un versement de {euros(devis)} coûte, net de déduction,
+              {" "}{euros(coutNet)} pour le rachat et {euros(coutNetPer)} pour le PER (la déduction
+              du rachat passe par le salaire, avant l'abattement de {abattement} %) ; le rachat donne {euros(gainMensuelBrut)} bruts par mois à vie, le PER entre{" "}
               {euros(scenariosPer[0].mensuel)} et {euros(scenariosPer[scenariosPer.length - 1].mensuel)} par mois pendant{" "}
               {X.dureeDecaissementAns} ans selon un rendement hypothétique. Aucun des deux ne
               « gagne » en général : tout dépend de l'objectif, de l'âge, du devis réel et de la
@@ -163,11 +172,15 @@ export default function GuideRachatTrimestresOuPer() {
                 </tr>
                 <tr>
                   <td>Déductibilité</td>
-                  <td>Déductible du revenu imposable (F32743), étalée si le paiement l'est</td>
                   <td>
-                    Déductible dans la limite d'un plafond lié aux revenus d'activité (
-                    {PER_PLAFOND.tauxRevenusActivite} % du revenu de l'année précédente, sous
-                    conditions), jusqu'à {PER_PLAFOND.ageFinDeduction} ans
+                    Déductible sans plafond (F32743) : pour un salarié, du salaire brut de l'année
+                    du versement, donc avant l'abattement de {abattement} % ; étalée si le paiement
+                    l'est
+                  </td>
+                  <td>
+                    Déductible du revenu global dans la limite d'un plafond lié aux revenus
+                    d'activité ({PER_PLAFOND.tauxRevenusActivite} % du revenu de l'année précédente,
+                    sous conditions), pour les versements effectués avant {PER_PLAFOND.ageFinDeduction} ans
                   </td>
                 </tr>
                 <tr>
@@ -196,7 +209,7 @@ export default function GuideRachatTrimestresOuPer() {
                 <tr>
                   <td>Âge</td>
                   <td>Avant {G.ageMaxRachat} ans et avant toute demande de pension (F32743)</td>
-                  <td>Tout âge d'ouverture ; déduction limitée après {PER_PLAFOND.ageFinDeduction} ans</td>
+                  <td>Tout âge d'ouverture ; plus de déduction à partir de {PER_PLAFOND.ageFinDeduction} ans</td>
                 </tr>
               </tbody>
             </table>
@@ -218,11 +231,28 @@ export default function GuideRachatTrimestresOuPer() {
           </div>
           <p>
             Paul verse {euros(devis)} (devis pour {X.trimestresRachetesExemple} trimestres, ou
-            versement sur PER), avec une tranche marginale de {X.tmiEntree} %. L'économie d'impôt est
-            la même dans les deux cas : {euros(devis)} × {X.tmiEntree} % = {euros(economieEntree)},
-            soit un coût net de {euros(coutNet)}.
+            versement sur PER), avec une tranche marginale de {X.tmiEntree} %. Les deux
+            déductions ne pèsent pas tout à fait pareil :
           </p>
-          <h3>Côté rachat</h3>
+          <ul>
+            <li>
+              <strong>PER</strong> : déduction du revenu global, à condition de disposer d'un
+              plafond suffisant (reports des années précédentes compris) : {euros(devis)} ×{" "}
+              {X.tmiEntree} % = {euros(economiePer)}, soit un coût net de {euros(coutNetPer)} ;
+            </li>
+            <li>
+              <strong>Rachat</strong> : déduction du salaire brut, avant l'abattement forfaitaire de{" "}
+              {abattement} % : {euros(devis)} × {100 - abattement} % × {X.tmiEntree} % ={" "}
+              {euros(economieEntree)}, soit un coût net de {euros(coutNet)} (la déduction est entière
+              aux frais réels).
+            </li>
+          </ul>
+          <p>
+            Dans les deux cas, on suppose que toute la somme déduite reste dans la tranche à{" "}
+            {X.tmiEntree} % ; une déduction aussi importante peut en partie faire descendre dans la
+            tranche inférieure.
+          </p>
+          <h3>Côté rachat (option 1, taux seul)</h3>
           <div className="table-scroll">
             <table>
               <thead>
@@ -265,9 +295,9 @@ export default function GuideRachatTrimestresOuPer() {
             </table>
           </div>
           <p>
-            Dans cet exemple, la pension supplémentaire doit être perçue pendant plus de{" "}
-            {Math.ceil(seuilApresIr)} ans pour rembourser le coût net, hors prélèvements sociaux sur
-            pension. Si la durée de perception est plus courte, l'opération est perdante ; si elle
+            Dans cet exemple, la pension supplémentaire doit être perçue pendant environ{" "}
+            {an1(seuilApresIr)} pour rembourser le coût net, hors prélèvements sociaux sur pension
+            (qui allongeraient encore ce délai). Si la durée de perception est plus courte, l'opération est perdante ; si elle
             est plus longue, le gain se poursuit tant que la pension est servie.
           </p>
           <h3>Côté PER</h3>
@@ -354,7 +384,7 @@ export default function GuideRachatTrimestresOuPer() {
             <li><strong>Prendre le scénario favorable.</strong> Un rendement hypothétique n'est pas une promesse.</li>
             <li><strong>Négliger la longévité.</strong> Elle fait basculer le rachat de perdant à gagnant, mais personne ne la connaît à l'avance.</li>
             <li><strong>Oublier la fiscalité de sortie du PER.</strong> Le capital déduit à l'entrée est imposé à la sortie ; voir <a href="/guide/fiscalite-sortie-per">la fiscalité de sortie</a>.</li>
-            <li><strong>Racheter pour la carrière longue sans vérifier.</strong> Ce qui compte pour les conditions d'un départ anticipé est à confirmer avec la caisse.</li>
+            <li><strong>Racheter pour la carrière longue.</strong> Les trimestres rachetés ne sont pas pris en compte pour ouvrir le droit à une retraite anticipée (F32743) ; faites confirmer votre cas par la caisse.</li>
             <li><strong>Négliger la transmission.</strong> Aucun capital ne se transmet avec le rachat.</li>
           </ul>
 
@@ -395,7 +425,9 @@ export default function GuideRachatTrimestresOuPer() {
 
           <h3>Le rachat de trimestres est-il plus avantageux fiscalement qu'un PER ?</h3>
           <p>
-            Les deux sont déductibles, avec des règles et des plafonds différents. À la sortie, la
+            Les deux sont déductibles, selon des règles différentes : le rachat sans plafond, sur le
+            salaire (avant l'abattement de {abattement} %) ; le PER sur le revenu global, dans la
+            limite d'un plafond. À la sortie, la
             pension est imposable ; le capital du PER aussi, selon sa composition.
           </p>
 

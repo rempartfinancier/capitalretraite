@@ -32,16 +32,20 @@ const sources = [
   },
   {
     label:
-      "Service-Public.gouv.fr — Plan d'épargne retraite (PER) d'entreprise collectif, fiche F36526 (sortie, fiscalité, transfert)",
+      "Service-Public.gouv.fr — Épargne salariale, participation et intéressement, fiche F36526 (page d'ensemble)",
     url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F36526",
   },
   {
-    label: "Service-Public.gouv.fr — Plan d'épargne entreprise (PEE), fiche F2885",
+    label: "Service-Public.gouv.fr — Plan d'épargne entreprise (PEE), fiche F2885 (vérifiée le 27 novembre 2026)",
     url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2885",
   },
   {
+    label: "Service-Public.gouv.fr — Plan d'épargne pour la retraite collectif (Perco), fiche F10260 (sortie et fiscalité)",
+    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F10260",
+  },
+  {
     label:
-      "Service-Public.gouv.fr — Plan d'épargne retraite (PER), fiche F34982",
+      "Service-Public.gouv.fr — Plan d'épargne retraite (PER), fiche F34982 (PER d'entreprise collectif : sortie, fiscalité, transfert ; vérifiée le 12 octobre 2026)",
     url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F34982",
   },
   {
@@ -75,9 +79,10 @@ export default function GuideDebloquerPeePerco() {
             <p>
               <strong>L'essentiel :</strong> au départ à la retraite, trois situations se
               distinguent. Le PEE est bloqué {E.delaiBlocagePeeAnnees} ans à compter de chaque
-              versement : les sommes de plus de {E.delaiBlocagePeeAnnees} ans sont disponibles, les
-              autres restent indisponibles sauf cas de déblocage anticipé, et la fiche de
-              service-public.gouv.fr ne cite pas le départ à la retraite parmi eux. Le PERCO et le
+              versement : les sommes de plus de {E.delaiBlocagePeeAnnees} ans sont disponibles, et
+              les plus récentes peuvent aussi être débloquées, car le départ à la retraite met fin
+              au contrat de travail, et la rupture du contrat figure parmi les cas de déblocage
+              anticipé, sans délai de demande (service-public.gouv.fr, fiches F31622 et F2885). Le PERCO et le
               PER d'entreprise collectif, eux, sont bloqués jusqu'à la retraite : au départ,
               l'épargne devient accessible en capital, en rente ou en combinant les deux, sur
               demande. Dans tous les cas, rien n'est automatique : il faut demander la sortie au
@@ -138,7 +143,7 @@ export default function GuideDebloquerPeePerco() {
                   <td>{E.delaiBlocagePeeAnnees} ans à compter de chaque versement</td>
                   <td>
                     Sommes de plus de {E.delaiBlocagePeeAnnees} ans disponibles à tout moment ; les
-                    autres restent bloquées sauf cas de déblocage anticipé
+                    autres déblocables au titre de la rupture du contrat de travail, sur demande
                   </td>
                 </tr>
                 <tr>
@@ -158,11 +163,13 @@ export default function GuideDebloquerPeePerco() {
             Précision importante sur le PEE : selon la fiche F31622 de service-public.gouv.fr
             (vérifiée le 27 novembre 2026), les cas de déblocage anticipé du PEE sont une liste
             précise (mariage, naissance du troisième enfant, achat de la résidence principale,
-            licenciement, invalidité, décès et d'autres) dans laquelle le départ à la retraite ne
-            figure pas. Certains établissements le mentionnent dans leurs documents : vérifiez dans
-            le règlement de votre plan et auprès du teneur de compte, car l'enjeu n'est pas le même
-            pour des sommes disponibles depuis plus de {E.delaiBlocagePeeAnnees} ans (aucune
-            condition) et pour des sommes plus récentes.
+            rupture du contrat de travail, invalidité, décès et d'autres). Le départ à la retraite
+            n'y figure pas sous ce nom, mais il met fin au contrat de travail : la fiche F2885 cite
+            la retraite parmi les ruptures du contrat, et la fiche F31622 retient l'admission à la
+            retraite comme justificatif. La demande peut alors être faite à tout moment, sans le
+            délai de {E.delaiDemandeMois} mois. Faites confirmer les pièces demandées par le
+            teneur de compte ; les sommes de plus de {E.delaiBlocagePeeAnnees} ans, elles, sont
+            disponibles sans condition.
           </p>
 
           <h2 id="etapes">Comment débloquer son épargne salariale, étape par étape ?</h2>
@@ -212,8 +219,14 @@ export default function GuideDebloquerPeePerco() {
               pension ou attestation), tel que le règlement le demande.
             </li>
             <li>
-              Pour un déblocage anticipé : le justificatif propre au cas invoqué, à produire dans
-              le délai de {E.delaiDemandeMois} mois suivant l'événement pour la plupart des cas.
+              Pour débloquer les sommes récentes du PEE au départ : un justificatif de fin de
+              contrat (par exemple l'attestation d'admission à la retraite), sans condition de
+              délai.
+            </li>
+            <li>
+              Pour un autre cas de déblocage anticipé : le justificatif propre au cas invoqué, à
+              produire dans le délai de {E.delaiDemandeMois} mois suivant l'événement pour la
+              plupart des cas.
             </li>
             <li>Attestations de départ de l'entreprise, si vos coordonnées de contact ont changé.</li>
           </ul>
@@ -228,8 +241,9 @@ export default function GuideDebloquerPeePerco() {
             <li>
               <strong>Délai de demande de déblocage anticipé :</strong> pour la plupart des cas du
               PEE et du PERCO, la demande se fait dans les {E.delaiDemandeMois} mois suivant
-              l'événement ; certains cas (licenciement, invalidité, décès, surendettement) ne sont
-              pas soumis à ce délai, selon la fiche F31622.
+              l'événement ; certains cas (rupture du contrat de travail, dont le départ à la
+              retraite, invalidité, décès, surendettement, violences conjugales, activité de proche
+              aidant) ne sont pas soumis à ce délai, selon la fiche F31622.
             </li>
             <li>
               <strong>Frais de tenue de compte :</strong> après le départ de l'entreprise, ils
@@ -244,7 +258,7 @@ export default function GuideDebloquerPeePerco() {
 
           <h2 id="fiscalite">Quelle fiscalité à la sortie ?</h2>
           <p>
-            D'après service-public.gouv.fr (F31622 et F36526), la logique est la suivante.
+            D'après service-public.gouv.fr (F31622, F10260 et F34982), la logique est la suivante.
           </p>
           <div className="table-scroll">
             <table>
@@ -259,12 +273,12 @@ export default function GuideDebloquerPeePerco() {
                 <tr>
                   <td>PEE et participation, sommes débloquées</td>
                   <td>Exonérées</td>
-                  <td>Prélèvements sociaux : taux à confirmer pour le PEE</td>
+                  <td>Prélèvements sociaux sur la part de gains ({nb(E.psGainsPct)} % en 2026)</td>
                 </tr>
                 <tr>
                   <td>PERCO</td>
-                  <td>Exonérées</td>
-                  <td>Prélèvements sociaux sur la part de gains</td>
+                  <td>Capital exonéré ; rente imposée sur une fraction qui dépend de l'âge</td>
+                  <td>Prélèvements sociaux sur la part de gains ({nb(E.psGainsPct)} % en 2026)</td>
                 </tr>
                 <tr>
                   <td>PER collectif : versements volontaires déduits</td>
@@ -283,9 +297,10 @@ export default function GuideDebloquerPeePerco() {
             Pour une sortie en capital d'un PER collectif, il est possible de demander une dispense
             du prélèvement de {nb(FISCALITE.pfuIR)} % à la source sur les gains si le revenu fiscal de référence est
             inférieur à {euros(T.dispenseRfrSeul)} (personne seule) ou {euros(T.dispenseRfrCouple)} (couple
-            soumis à imposition commune) : à confirmer avec la fiche F36526. Le taux des
-            prélèvements sociaux sur les gains est de {nb(E.psGainsPct)} % dans notre hypothèse de
-            travail, à confirmer pour chaque plan : voir la fiche F2329 pour les taux en vigueur. Le
+            soumis à imposition commune), selon la fiche F34982. Le taux des prélèvements sociaux
+            sur les gains est de {nb(E.psGainsPct)} % en 2026 (fiches F10260 et F2329) ; les gains
+            des sommes placées avant 2018 peuvent relever de « taux historiques », que le relevé
+            du teneur de compte détaille. Le
             détail de l'imposition d'un capital PER figure dans notre guide sur{" "}
             <a href="/guide/fiscalite-sortie-per">la fiscalité de sortie du PER</a>.
           </p>
@@ -296,7 +311,7 @@ export default function GuideDebloquerPeePerco() {
             combinant les deux, selon les sommes et le règlement. Les sommes issues de versements
             obligatoires de l'employeur ne peuvent en revanche être récupérées qu'en rente ; une
             rente de {euros(E.seuilRenteConvertibleMensuel)} par mois ou moins peut être convertie en capital, d'un commun
-            accord avec l'assureur (F36526).
+            accord avec l'assureur (F34982).
           </p>
           <ul>
             <li>
@@ -321,7 +336,7 @@ export default function GuideDebloquerPeePerco() {
           <p>
             Après avoir quitté l'entreprise, vous pouvez transférer un PER d'entreprise collectif
             vers un autre plan d'épargne retraite à tout moment ; le transfert doit être réalisé
-            dans un délai de {T.delaiTransfertCollectifMois} mois (F36526). Les frais sont nuls
+            dans un délai de {T.delaiTransfertCollectifMois} mois (F34982). Les frais sont nuls
             après {V3_PER_TRANSFERT.anneesFraisNuls} ans de détention, et plafonnés à{" "}
             {nb(V3_PER_TRANSFERT.fraisMaxPctAvantAnnees)} % de l'encours avant (à confirmer contrat
             par contrat). Les anciens produits (PERCO) peuvent aussi être transférés vers un PER
@@ -349,8 +364,8 @@ export default function GuideDebloquerPeePerco() {
           <div className="note">
             <p>
               Les montants ci-dessous sont des hypothèses d'illustration, sans lien avec un cas
-              réel. Le taux de prélèvements sociaux appliqué aux gains est une hypothèse de travail à
-              confirmer. Ils ne constituent ni une prévision ni un conseil personnalisé.
+              réel. Le taux de prélèvements sociaux appliqué aux gains est celui de 2026 ; des gains
+              anciens (sommes placées avant 2018) peuvent relever de taux historiques. Ils ne constituent ni une prévision ni un conseil personnalisé.
             </p>
           </div>
           <div className="table-scroll">
@@ -397,13 +412,13 @@ export default function GuideDebloquerPeePerco() {
           <h2 id="pieges">Quels pièges éviter ?</h2>
           <ul>
             <li>
-              <strong>Croire que le PEE se débloque automatiquement au départ.</strong> Seules les
-              sommes de plus de {E.delaiBlocagePeeAnnees} ans sont libres ; le départ à la retraite
-              n'est pas, selon la fiche officielle, un cas de déblocage anticipé.
+              <strong>Croire que le PEE se débloque automatiquement au départ.</strong> Rien n'est
+              versé sans demande : les sommes de plus de {E.delaiBlocagePeeAnnees} ans sont libres,
+              les plus récentes se débloquent au titre de la rupture du contrat, sur justificatif.
             </li>
             <li>
               <strong>Laisser passer le délai de {E.delaiDemandeMois} mois</strong> d'un déblocage
-              anticipé, qui n'a ensuite plus lieu d'être.
+              anticipé qui y est soumis (mariage, achat de la résidence principale…).
             </li>
             <li>
               <strong>Oublier un plan dormant</strong> chez un ancien employeur ou un ancien teneur
@@ -452,8 +467,9 @@ export default function GuideDebloquerPeePerco() {
           <h3>Comment débloquer un PEE au départ à la retraite ?</h3>
           <p>
             Les sommes de plus de {E.delaiBlocagePeeAnnees} ans sont disponibles : il suffit d'en
-            faire la demande au teneur de compte. Pour les sommes plus récentes, il faut un cas de
-            déblocage anticipé : la fiche F31622 n'y inclut pas le départ à la retraite.
+            faire la demande au teneur de compte. Les sommes plus récentes peuvent être débloquées
+            au titre de la rupture du contrat de travail, que le départ à la retraite entraîne :
+            la demande se fait à tout moment, avec un justificatif de fin de contrat (F31622).
           </p>
 
           <h3>Comment débloquer l'épargne salariale à la retraite ?</h3>
@@ -470,8 +486,9 @@ export default function GuideDebloquerPeePerco() {
 
           <h3>Le PERCO est-il imposable à la sortie ?</h3>
           <p>
-            Les sommes sont exonérées d'impôt sur le revenu ; la part de gains supporte des
-            prélèvements sociaux (service-public.gouv.fr, F31622).
+            En capital, les sommes sont exonérées d'impôt sur le revenu et seule la part de gains
+            supporte les prélèvements sociaux ; en rente, une fraction de la rente, qui dépend de
+            l'âge au premier versement, est imposable (service-public.gouv.fr, F10260).
           </p>
 
           <h3>Faut-il déclarer le déblocage du PERCO ou du PEE aux impôts ?</h3>

@@ -60,7 +60,7 @@ const sources = [
   },
   {
     label: "Agirc-Arrco — Demander sa retraite complémentaire",
-    url: "https://www.agirc-arrco.fr/particuliers/demander-sa-retraite/",
+    url: "https://www.agirc-arrco.fr/particuliers/ma-retraite/demander-ma-retraite/faire-ma-demande-de-retraite/",
   },
   {
     label: "Légifrance — Code de la sécurité sociale et code du travail (textes en vigueur)",
@@ -424,10 +424,14 @@ export default function GuideRetraiteProgressiveDemarche() {
           </p>
 
           <h3>Peut-on débloquer son PER ou son PERCO en retraite progressive ?</h3>
+          {/* À VÉRIFIER : effet de la retraite progressive (pension liquidée à titre provisoire) sur la sortie d'un PER
+              (CMF art. L224-1 : « au plus tôt à compter de la date de liquidation de sa pension ou de l'âge légal ») — non tranché
+              par F12842 ; formulation neutre retenue. */}
           <p>
-            La retraite progressive ne constitue pas, en soi, la liquidation de la retraite au sens
-            des plans d'épargne ; les conditions de sortie dépendent du contrat et de la
-            réglementation. Voir{" "}
+            La fiche officielle de la retraite progressive ne traite pas de l'épargne retraite. Un
+            PER peut en tout cas être débloqué à partir de l'âge légal de départ ; avant, le fait
+            de percevoir une fraction de pension à titre provisoire ne vaut pas forcément sortie
+            du plan : interrogez le gestionnaire. Voir{" "}
             <a href="/guide/liquider-son-per-a-la-retraite-demarche">la liquidation du PER</a> et
             vérifiez le règlement de votre plan.
           </p>

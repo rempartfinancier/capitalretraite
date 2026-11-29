@@ -1,5 +1,5 @@
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
-import { RETRAITE_PROGRESSIVE_CUMUL, V4_CUMUL_DEMARCHES, euros } from "../components/hypotheses.js";
+import { RETRAITE_PROGRESSIVE_CUMUL, V4_CUMUL_DEMARCHES, euros, pct } from "../components/hypotheses.js";
 
 // ---- Paramètres lus dans hypotheses.js (aucun chiffre en dur) ----
 const R = RETRAITE_PROGRESSIVE_CUMUL;
@@ -55,7 +55,7 @@ const sources = [
   {
     label:
       "Agirc-Arrco — retraite complémentaire : demande de retraite et situation de cumul",
-    url: "https://www.agirc-arrco.fr/particuliers/demander-sa-retraite/",
+    url: "https://www.agirc-arrco.fr/particuliers/",
   },
 ];
 
@@ -208,7 +208,7 @@ export default function GuideCumulEmploiRetraiteDemarches() {
                 <tr>
                   <td>Pension avant 2027, cumul plafonné</td>
                   <td>
-                    Pensions + {tauxRetenu} % du revenu d'activité ne doivent pas dépasser le plus
+                    Pensions + {pct(tauxRetenu)} du revenu d'activité ne doivent pas dépasser le plus
                     avantageux entre {tauxSmic} % du Smic ({euros(plafond160)} bruts par mois) et le
                     dernier salaire
                   </td>
@@ -242,8 +242,10 @@ export default function GuideCumulEmploiRetraiteDemarches() {
           <p>
             Dans le cumul plafonné, l'activité n'ouvre aucun nouveau droit et les pensions ne sont
             pas recalculées. Dans le cumul intégral, l'activité peut ouvrir de nouveaux droits
-            auprès de la caisse de base concernée, avec une pension complémentaire plafonnée
-            et obtenue une seule fois par caisse ; chez le dernier employeur, un supplément
+            auprès de la caisse de base concernée : une nouvelle pension de base, sans majoration
+            pour enfants, plafonnée à {R.tauxPassSecondePension} % du PASS (soit{" "}
+            {euros((R.pass2026 * R.tauxPassSecondePension) / 100)} bruts par an en 2026) et
+            obtenue une seule fois par caisse ; chez le dernier employeur, un supplément
             n'est acquis que si la reprise intervient au moins {delaiEmployeur} mois après la retraite.
             Pour les pensions à partir de 2027, de nouveaux droits ne s'ouvrent qu'à partir de {ageLibre} ans.
             Des droits Agirc-Arrco complémentaires peuvent aussi être acquis. Les montants exacts
@@ -289,7 +291,7 @@ export default function GuideCumulEmploiRetraiteDemarches() {
               <tbody>
                 <tr>
                   <td>Revenu d'activité retenu</td>
-                  <td>{euros(C.revenuActiviteMensuelA)} × {tauxRetenu} %</td>
+                  <td>{euros(C.revenuActiviteMensuelA)} × {pct(tauxRetenu)}</td>
                   <td>{euros(revenuRetenuA)}</td>
                 </tr>
                 <tr>

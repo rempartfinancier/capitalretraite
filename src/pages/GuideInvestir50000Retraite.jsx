@@ -548,7 +548,7 @@ export default function GuideInvestir50000Retraite() {
                   <td>vous n'avez pas de réserve ou un crédit à taux élevé à solder</td>
                 </tr>
                 <tr>
-                  <td>la TMI est de 30 % ou plus et le plafond PER est disponible</td>
+                  <td>la TMI est de {pct(FISCALITE.tmiOptions[2])} ou plus et le plafond PER est disponible</td>
                   <td>la TMI est faible, ou le plafond est déjà consommé</td>
                 </tr>
                 <tr>

@@ -71,8 +71,8 @@ export default function GuideCsgRetraite() {
           <div className="resume-executif">
             <p>
               <strong>L'essentiel :</strong> le taux de CSG appliqué à votre pension ne dépend pas
-              de son montant mais du revenu fiscal de référence (RFR) de votre foyer, lu sur
-              l'avis d'imposition d'il y a deux ans. Quatre niveaux existent : taux zéro, taux
+              de son montant mais du revenu fiscal de référence (RFR) de votre foyer d'il y a deux
+              ans (en 2026, le RFR 2024, qui figure sur l'avis d'imposition reçu en 2025). Quatre niveaux existent : taux zéro, taux
               réduit ({pc(C.reduit.csg)}), taux médian ({pc(C.median.csg)}) et taux normal (
               {pc(C.normal.csg)}), auxquels s'ajoutent la CRDS ({pc(C.median.crds)}) et, selon le
               cas, la Casa ({pc(C.median.casa)}). Pour une personne seule, les seuils de la fiche
@@ -221,8 +221,8 @@ export default function GuideCsgRetraite() {
           <h2 id="etapes">Comment vérifier son taux, étape par étape ?</h2>
           <ol>
             <li>
-              <strong>Retrouver l'avis d'imposition</strong> de l'année concernée (celui qui a
-              servi de référence : l'avant-dernier pour la pension de l'année en cours) dans
+              <strong>Retrouver l'avis d'imposition</strong> qui sert de référence (pour la
+              pension de 2026, l'avis reçu en 2025, qui porte sur les revenus 2024) dans
               l'espace particulier de impots.gouv.fr.
             </li>
             <li>
@@ -261,7 +261,8 @@ export default function GuideCsgRetraite() {
             </li>
             <li>
               <strong>Un revenu exceptionnel :</strong> vente d'un bien, rachat d'assurance-vie ou
-              sortie de PER en capital peuvent suffire à faire changer de niveau l'année suivante.
+              sortie de PER en capital peuvent suffire à faire changer de niveau deux ans plus
+              tard (le RFR d'une année sert au taux de CSG de l'année N + 2).
             </li>
           </ul>
 
@@ -271,8 +272,8 @@ export default function GuideCsgRetraite() {
             que si le revenu fiscal de référence a dépassé le plafond du taux réduit pendant{" "}
             {C.anneesConsecutivesFranchissement} années consécutives. Cette règle de lissage évite
             qu'un pic de revenus isolé fasse basculer durablement le retraité. Elle ne joue pas
-            dans l'autre sens ni entre les autres niveaux : veillez à relire la fiche pour votre
-            situation.
+            à la baisse, et la fiche ne la mentionne pas pour les autres passages (du taux zéro
+            au taux réduit, du taux médian au taux normal) : relisez-la pour votre situation.
           </p>
           <ul>
             <li>
@@ -376,7 +377,7 @@ export default function GuideCsgRetraite() {
             </li>
             <li>
               <strong>Ignorer l'effet d'une opération ponctuelle.</strong> Une plus-value ou un
-              rachat peut faire basculer le taux l'année suivante.
+              rachat peut faire basculer le taux deux ans plus tard.
             </li>
             <li>
               <strong>Oublier les parts supplémentaires.</strong> Les seuils augmentent avec le

@@ -88,7 +88,7 @@ export default function GuideIndemniteDepartRetraite() {
               comme un salaire, au titre de l'année de versement. Lors d'une mise à la retraite
               décidée par l'employeur, elle est exonérée dans la limite du plus élevé de trois
               montants, au-delà seule la fraction excédentaire est imposée (impots.gouv.fr). Dans
-              les deux cas, la somme s'ajoute à vos autres revenus de l'année du départ : elle peut
+              les deux cas, la part imposable s'ajoute à vos autres revenus de l'année du départ : elle peut
               donc faire monter la tranche marginale, d'où l'intérêt de décider de son usage avant
               de la recevoir.
             </p>
@@ -266,9 +266,10 @@ export default function GuideIndemniteDepartRetraite() {
           </p>
           <ul>
             <li>
-              <strong>Conditions :</strong> elles dépendent de la nature du revenu, de son caractère
-              exceptionnel et de votre situation ; vérifiez-les sur la notice de la déclaration de
-              l'année avant d'y compter.
+              <strong>Conditions :</strong> selon impots.gouv.fr, le quotient peut être demandé pour
+              la fraction imposable d'une indemnité de départ volontaire ou de mise à la retraite,
+              sans condition de montant ; elle se déclare alors en case 0XX, et non dans les cases
+              de salaires 1AJ ou 1BJ. Relisez la notice de l'année avant de valider.
             </li>
             <li>
               <strong>Gain variable :</strong> il est faible, voire nul, si votre revenu est déjà
@@ -287,8 +288,10 @@ export default function GuideIndemniteDepartRetraite() {
             <a href="/guide/plafond-per-versement-avant-31-decembre-2026">le plafond de déduction PER</a>.
             Le plafond de l'année se calcule en principe à partir des revenus d'activité de l'année
             précédente, ce qui est un point favorable l'année du départ : l'année précédente est
-            encore une année de salaire complet. À l'inverse, le plafond de l'année suivante sera
-            bien plus bas, car il reposera sur une année incomplète.
+            encore une année de salaire complet. À l'inverse, le plafond de l'année suivante
+            reposera sur une année d'activité incomplète : il sera souvent plus bas, sans
+            descendre sous le plancher de {nb(PER_PLAFOND.tauxPlancherPass)} % du plafond de la
+            sécurité sociale.
           </p>
           <ul>
             <li>
@@ -318,7 +321,10 @@ export default function GuideIndemniteDepartRetraite() {
             <p>
               Les montants ci-dessous sont des hypothèses d'illustration, sans lien avec un cas
               réel. L'impôt réel dépend du barème et de l'ensemble des revenus ; l'estimation
-              ci-dessous applique simplement la tranche marginale indiquée. Ils ne constituent ni
+              ci-dessous applique simplement la tranche marginale indiquée, sans tenir compte de
+              la déduction forfaitaire de {nb(PER_PLAFOND.tauxAbattementFraisProfessionnels)} %
+              pour frais professionnels (plafonnée) dont l'indemnité, déclarée avec les salaires,
+              peut bénéficier. Ils ne constituent ni
               une prévision ni un conseil personnalisé.
             </p>
           </div>
@@ -393,8 +399,8 @@ export default function GuideIndemniteDepartRetraite() {
               quoi couvrir la transition avant la première pension.
             </li>
             <li>
-              <strong>Compter sur le quotient sans vérifier ses conditions.</strong> Il ne vaut pas
-              dans tous les cas.
+              <strong>Compter sur le quotient sans mesurer son effet.</strong> Son gain est faible,
+              voire nul, si votre tranche est déjà basse.
             </li>
             <li>
               <strong>Oublier le plafond PER</strong> : un versement supérieur n'est pas déductible.
@@ -462,8 +468,9 @@ export default function GuideIndemniteDepartRetraite() {
 
           <h3>Peut-on étaler l'imposition de l'indemnité ?</h3>
           <p>
-            Un système du quotient existe, optionnel, selon les conditions décrites par
-            l'administration. Vérifiez qu'il s'applique à votre cas avant d'en tenir compte.
+            Oui, par le système du quotient, optionnel : selon impots.gouv.fr, il vaut pour la
+            fraction imposable de l'indemnité, sans condition de montant, à déclarer en case 0XX.
+            Son intérêt dépend de votre tranche d'imposition.
           </p>
 
           <h3>Peut-on verser son indemnité de départ sur un PER ?</h3>
@@ -523,7 +530,7 @@ export default function GuideIndemniteDepartRetraite() {
               Cette analyse est générale et ne constitue pas un conseil personnalisé : le régime de
               votre indemnité dépend de votre contrat, de votre convention collective et de votre
               situation fiscale. Les règles citées sont celles en vigueur en novembre 2026 ; les
-              plafonds d'exonération et les conditions du système du quotient sont à confirmer sur
+              plafonds d'exonération en euros et les modalités du système du quotient sont à confirmer sur
               la page officielle et sur la notice de la déclaration. Les cas chiffrés sont des
               illustrations pédagogiques. Les placements en unités de compte présentent un risque de
               perte en capital ; les performances passées ne préjugent pas des performances futures.

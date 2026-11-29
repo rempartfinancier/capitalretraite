@@ -39,7 +39,7 @@ const sources = [
   },
   {
     label: "Agirc-Arrco — Demander sa retraite complémentaire et mettre à jour sa carrière",
-    url: "https://www.agirc-arrco.fr/particuliers/demander-sa-retraite/",
+    url: "https://www.agirc-arrco.fr/particuliers/ma-retraite/demander-ma-retraite/faire-ma-demande-de-retraite/",
   },
   {
     label:
@@ -476,7 +476,7 @@ export default function GuideReconstitutionCarriere() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Une carrière corrigée à temps, c'est une pension sécurisée. Faisons le point sur la vôtre." />
+      <CtaBanner title="Une carrière corrigée à temps, c'est une pension calculée sur des bases justes. Faisons le point sur la vôtre." />
     </>
   );
 }

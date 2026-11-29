@@ -4,6 +4,7 @@ import {
   ENRICH_EPPEA_PEA,
   ENVELOPPES_NOV2026,
   FISCALITE,
+  RENTE_VIAGERE,
   V4_PEA60,
   euros,
   pct,
@@ -53,6 +54,10 @@ const solde = r2(ecartFiscal - gardeCumulMax);
 
 // Rente : ordre de grandeur, non garanti
 const renteAnnuelle = de(H.valeurApres5Ans, tauxConversion);
+// Fraction de la rente soumise aux prélèvements sociaux, à l'âge du seuil de 5 ans de l'exemple
+const ageRente = H.ageOuverture + delai;
+const trancheRvto = RENTE_VIAGERE.fractionImposableRvto.find((t) => ageRente >= t.ageMin && ageRente <= t.ageMax);
+const fractionRente = trancheRvto.partImposable;
 
 const sources = [
   {
@@ -101,7 +106,7 @@ export default function GuideOuvrirPea60Ans() {
               <strong>L'essentiel :</strong> on peut ouvrir un PEA à tout âge à partir de {ageMin} ans :
               aucun âge maximum n'existe. L'enjeu est ailleurs : l'exonération d'impôt sur le
               revenu sur les gains ne joue qu'après {delai} ans, et un retrait avant ce seuil
-              clôture en principe le plan. Ouvert à 62 ans, un PEA atteint ce seuil à{" "}
+              clôture en principe le plan. Ouvert à {H.ageOuverture} ans, un PEA atteint ce seuil à{" "}
               {H.ageOuverture + delai} ans. Dans l'exemple de ce guide, le même gain de{" "}
               {euros(gainsPlan)} supporte {euros(totalPeaApres)} de prélèvements dans un PEA de plus de{" "}
               {delai} ans, contre {euros(totalCto)} sur un compte-titres ordinaire, sans que cela
@@ -162,7 +167,8 @@ export default function GuideOuvrirPea60Ans() {
             L'avantage fiscal du PEA tient à l'ancienneté : après {delai} ans, les gains ne
             supportent plus d'impôt sur le revenu, mais seulement des prélèvements sociaux. Avant ce
             seuil, un retrait entraîne en principe la clôture du plan, avec imposition des gains,
-            sauf cas de déblocage prévus par la loi (par exemple invalidité ou licenciement). Le
+            sauf cas de déblocage prévus par la loi (par exemple licenciement, invalidité ou mise à
+            la retraite anticipée du titulaire ou de son conjoint). Le
             tableau montre à quel âge le seuil tombe selon l'âge d'ouverture.
           </p>
           <div className="table-scroll">
@@ -202,10 +208,10 @@ export default function GuideOuvrirPea60Ans() {
             elle est conservée en cas de transfert vers un autre établissement. Si vous avez déjà un
             PEA de plus de {delai} ans, inutile d'en ouvrir un second : il est interdit, et le plan
             existant permet de nouveaux versements dans la limite du plafond. Si vous n'en avez pas,
-            ouvrir maintenant fait démarrer le décompte. Un PEA-PME, lui, se décompte à part : à
-            confirmer auprès de l'établissement. Depuis la loi Pacte de 2019, un retrait après{" "}
-            {delai} ans ne ferme plus le plan (les anciennes règles liées à l'ouverture avant cette
-            réforme ne s'appliquent plus à ces retraits, à vérifier fiche F2385). Voir aussi{" "}
+            ouvrir maintenant fait démarrer le décompte. Un PEA-PME, plan distinct, a sa propre
+            date d'ouverture. Depuis la loi Pacte de 2019, un retrait partiel après {delai} ans ne
+            ferme plus le plan et n'empêche plus de nouveaux versements ; seul un retrait total le
+            clôture. Voir aussi{" "}
             <a href="/guide/transferer-son-pea-procedure-frais">le transfert de PEA</a>.
           </p>
 
@@ -243,7 +249,8 @@ export default function GuideOuvrirPea60Ans() {
           <p>
             Le PEA classique est plafonné à {euros(plafond)} de versements, hors gains. Le PEA-PME
             dispose d'un plafond propre, avec un plafond cumulé de {euros(plafondCumule)} pour les
-            deux plans, soit {euros(plafondPme)} de capacité supplémentaire. Le PEA-PME est investi
+            deux plans, soit au moins {euros(plafondPme)} de capacité supplémentaire une fois le PEA
+            classique rempli. Le PEA-PME est investi
             dans des petites et moyennes entreprises : le risque est plus élevé et la liquidité des
             titres plus faible. À 60 ans ou plus, il ne se justifie, s'il se justifie, que pour une
             petite part de l'ensemble.
@@ -313,8 +320,11 @@ export default function GuideOuvrirPea60Ans() {
               avec versements possibles ensuite (exemple A).
             </li>
             <li>
-              <strong>Rente viagère</strong> : le PEA peut être converti en rente après {delai} ans,
-              exonérée d'impôt sur le revenu, avec un régime social à vérifier selon l'âge. Avec le
+              <strong>Rente viagère</strong> : seul un PEA ouvert auprès d'un assureur (PEA
+              « assurance ») peut être converti en rente viagère. Versée après {delai} ans, elle est
+              exonérée d'impôt sur le revenu, mais une fraction de son montant, fixée selon l'âge au
+              premier versement ({fractionRente} % si la rente débute {trancheRvto.libelle}), supporte les
+              prélèvements sociaux. Avec le
               taux de conversion indicatif de {pct(tauxConversion)} à 65 ans, {euros(H.valeurApres5Ans)} donneraient
               environ {euros(renteAnnuelle)} par an, sans garantie et sans capital transmissible.
             </li>
@@ -459,7 +469,8 @@ export default function GuideOuvrirPea60Ans() {
 
           <h3>Le PEA peut-il me donner un revenu à la retraite ?</h3>
           <p>
-            Par retraits partiels ou par rente viagère après {delai} ans. Aucun revenu n'est garanti
+            Par retraits partiels après {delai} ans, ou par rente viagère pour un PEA « assurance ».
+            Aucun revenu n'est garanti
             : tout dépend des marchés et de la durée.
           </p>
 

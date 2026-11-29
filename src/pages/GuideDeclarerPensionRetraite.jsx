@@ -157,7 +157,8 @@ export default function GuideDeclarerPensionRetraite() {
             </li>
             <li>
               <strong>Contrôler la rubrique « Pensions, retraites, rentes ».</strong> Chaque
-              montant pré-rempli doit correspondre à une caisse et à une année complète.
+              montant pré-rempli doit correspondre à une caisse et aux mois de pension versés dans
+              l'année.
             </li>
             <li>
               <strong>Vérifier les salaires de l'année du départ.</strong> Les derniers salaires,

@@ -1,6 +1,7 @@
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import {
   REGIME_GENERAL,
+  PER_PLAFOND,
   V4_RACHAT_TRIMESTRES,
   V4_RACHAT_OU_PER,
   euros,
@@ -10,13 +11,17 @@ import {
 const G = V4_RACHAT_TRIMESTRES;
 const X = V4_RACHAT_OU_PER;
 const plafond = REGIME_GENERAL.rachatTrimestresPlafond;
+const abattement = PER_PLAFOND.tauxAbattementFraisProfessionnels; // 10 %
 
-// ---- Exemple chiffré : devis FICTIF étalé sur 3 ans, déduction à la TMI ----
+// ---- Exemple chiffré : devis FICTIF étalé sur 3 ans ----
+// Le rachat se déduit de la rémunération brute (CGI art. 83, 1°), avant l'abattement forfaitaire
+// de 10 % : le revenu imposable baisse de 90 % du versement pour un salarié au forfait.
 const devis = X.devisHypothetiqueTotal;
 const anneesEtalement = G.echelonnement2a8Trimestres[1]; // 3
 const mensualite = devis / (anneesEtalement * 12);
 const versementAnnuel = devis / anneesEtalement;
-const economieAnnuelle = (versementAnnuel * X.tmiEntree) / 100;
+const baisseRevenuAnnuelle = (versementAnnuel * (100 - abattement)) / 100;
+const economieAnnuelle = (baisseRevenuAnnuelle * X.tmiEntree) / 100;
 const economieTotale = economieAnnuelle * anneesEtalement;
 const coutNet = devis - economieTotale;
 
@@ -38,7 +43,11 @@ const sources = [
   },
   {
     label:
-      "Impots.gouv.fr — portail de la déclaration de revenus (charges déductibles du revenu global)",
+      "BOFiP — BOI-IR-BASE-20-60-10, § 150 à 160 : les rachats de cotisations de retraite sont déductibles de la rémunération brute de l'année du rachat (CGI, art. 83, 1°)",
+    url: "https://bofip.impots.gouv.fr/node/4551",
+  },
+  {
+    label: "Impots.gouv.fr — portail de la déclaration de revenus",
     url: "https://www.impots.gouv.fr",
   },
   {
@@ -73,12 +82,12 @@ export default function GuideRacheterTrimestresDemarche() {
               <strong>L'essentiel :</strong> racheter des trimestres (le « versement pour la
               retraite ») se demande à la Carsat après une simulation sur le site de l'Assurance
               retraite. Vous choisissez entre l'option 1 (le rachat améliore seulement le taux de
-              la pension) et l'option 2 (il améliore aussi la durée d'assurance). La caisse répond
-              en {G.delaiReponseCaisseMois} mois, vous confirmez, puis vous payez, en une fois ou
-              par prélèvements échelonnés (de {G.echelonnement2a8Trimestres[0]} à{" "}
-              {G.echelonnement2a8Trimestres[1]} ans pour 2 à 8 trimestres). Les sommes versées sont
-              déductibles du revenu imposable. Le total ne peut pas dépasser {plafond} trimestres
-              hors stages. Le <em>prix</em> d'un trimestre, lui, est traité dans un autre guide.
+              la pension) et l'option 2 (il améliore aussi la durée d'assurance). Sans réponse de la
+              caisse dans les {G.delaiReponseCaisseMois} mois, la demande est rejetée ; si elle est
+              acceptée, vous confirmez puis vous payez, en une fois ou par prélèvements échelonnés
+              (de {G.echelonnement2a8Trimestres[0]} à {G.echelonnement2a8Trimestres[1]} ans pour 2 à
+              8 trimestres). Les sommes versées sont déductibles du salaire imposable, sans plafond.
+              Le total ne peut pas dépasser {plafond} trimestres hors stages. Le <em>prix</em> d'un trimestre, lui, est traité dans un autre guide.
             </p>
           </div>
 
@@ -122,7 +131,7 @@ export default function GuideRacheterTrimestresDemarche() {
             années incomplètes (moins de 4 trimestres validés). Dans les deux cas, il faut avoir au
             moins {G.ageMinEtudesEtIncompletes} ans, ne pas encore avoir atteint {G.ageMaxRachat}{" "}
             ans, et ne pas avoir demandé sa pension. Les stages en entreprise obéissent à des règles
-            distinctes, avec un plafond séparé.
+            distinctes, avec un plafond séparé de {G.plafondTrimestresStages} trimestres.
           </p>
           <p>
             Le plafond est de {plafond} trimestres au total hors stages, et de{" "}
@@ -155,8 +164,9 @@ export default function GuideRacheterTrimestresDemarche() {
               est précisé par la caisse.
             </li>
             <li>
-              <strong>Attendre la réponse.</strong> La Carsat répond dans un délai de{" "}
-              {G.delaiReponseCaisseMois} mois ; sans réponse, la demande est rejetée (F32743).
+              <strong>Attendre la réponse.</strong> La Carsat vérifie les conditions ; l'absence de
+              réponse dans les {G.delaiReponseCaisseMois} mois suivant la réception de la demande vaut
+              rejet (F32743).
             </li>
             <li>
               <strong>Recevoir l'« évaluation de versement pour la retraite »</strong> puis renvoyer
@@ -197,12 +207,16 @@ export default function GuideRacheterTrimestresDemarche() {
             </table>
           </div>
           <p>
-            Le choix est définitif une fois la demande confirmée. Selon la fiche officielle, les
-            trimestres rachetés ne comptent pas toujours pour les conditions d'une retraite
-            anticipée : si vous visez une{" "}
-            <a href="/guide/retraite-anticipee-carriere-longue-conditions">carrière longue</a>, faites
-            confirmer par votre caisse ce qui est retenu avant de payer. L'effet sur la retraite
-            complémentaire est à vérifier de la même façon.
+            Le choix est définitif une fois la demande confirmée. Quelle que soit l'option, la
+            fiche officielle précise que les trimestres rachetés ne sont pas pris en compte pour
+            ouvrir le droit à une retraite anticipée : pour la{" "}
+            <a href="/guide/retraite-anticipee-carriere-longue-conditions">carrière longue</a>, les
+            versements au titre des études ou des années incomplètes demandés depuis le{" "}
+            {G.dateExclusionCarriereLongue} ne comptent pas comme cotisés. Côté retraite
+            complémentaire, le rachat au régime général n'ajoute aucun point Agirc-Arrco ; un rachat
+            de points distinct, réservé aux périodes rachetées au régime général, se demande à
+            l'Agirc-Arrco. En revanche, atteindre le taux plein au régime de base supprime la
+            minoration de la complémentaire liée aux trimestres manquants.
           </p>
 
           <h2 id="etalement">Peut-on payer en plusieurs fois ?</h2>
@@ -219,11 +233,16 @@ export default function GuideRacheterTrimestresDemarche() {
           <h2 id="deduction">Le rachat est-il déductible des impôts ?</h2>
           <p>
             Oui : les sommes versées pour les études, les années incomplètes et les stages sont
-            déductibles du revenu imposable (F32743). L'économie dépend de votre tranche marginale
-            d'imposition : plus elle est élevée, plus la déduction réduit le coût net. En cas de
-            paiement échelonné, les montants effectivement versés chaque année sont ceux à
-            déclarer ; vérifiez le traitement exact sur impots.gouv.fr ou auprès du service des
-            impôts. Gardez les attestations de paiement de la caisse pour la déclaration.
+            déductibles du revenu imposable (F32743), sans plafond. Pour un salarié, elles se
+            déduisent de la rémunération brute de l'année du versement (BOFiP,
+            BOI-IR-BASE-20-60-10, § 150), donc avant l'abattement forfaitaire de {abattement} % pour
+            frais professionnels : au forfait, le revenu imposable baisse d'environ{" "}
+            {100 - abattement} % du versement (la totalité aux frais réels). Sans salaire, la
+            déduction se fait sur les pensions, puis sur le revenu global. L'économie dépend
+            ensuite de votre tranche marginale d'imposition. En cas de paiement échelonné, ce sont
+            les montants effectivement versés chaque année qui se déduisent ; vérifiez la case à
+            remplir dans la notice de la déclaration sur impots.gouv.fr. Gardez les attestations de
+            paiement de la caisse.
           </p>
           <p>
             Précision utile : la déduction réduit votre impôt une fois ; elle ne rend pas le rachat
@@ -241,7 +260,8 @@ export default function GuideRacheterTrimestresDemarche() {
           </div>
           <p>
             Nadia reçoit un devis de {euros(devis)} pour {X.trimestresRachetesExemple} trimestres,
-            avec une tranche marginale de {X.tmiEntree} %. Elle choisit un étalement sur{" "}
+            avec une tranche marginale de {X.tmiEntree} % ; elle déclare ses salaires avec
+            l'abattement forfaitaire de {abattement} %. Elle choisit un étalement sur{" "}
             {anneesEtalement} ans.
           </p>
           <div className="table-scroll">
@@ -261,8 +281,13 @@ export default function GuideRacheterTrimestresDemarche() {
                   <td>{euros(versementAnnuel)}</td>
                 </tr>
                 <tr>
+                  <td>Baisse du revenu imposable (après abattement de {abattement} %)</td>
+                  <td>{euros(versementAnnuel)} × {100 - abattement} %</td>
+                  <td>{euros(baisseRevenuAnnuelle)}</td>
+                </tr>
+                <tr>
                   <td>Économie d'impôt annuelle</td>
-                  <td>{euros(versementAnnuel)} × {X.tmiEntree} %</td>
+                  <td>{euros(baisseRevenuAnnuelle)} × {X.tmiEntree} %</td>
                   <td>{euros(economieAnnuelle)}</td>
                 </tr>
                 <tr>
@@ -367,15 +392,17 @@ export default function GuideRacheterTrimestresDemarche() {
 
           <h3>Le rachat de trimestres est-il déductible des impôts ?</h3>
           <p>
-            Oui, du revenu imposable, pour les études, les années incomplètes et les stages. Gardez
-            les attestations de la caisse.
+            Oui, sans plafond, pour les études, les années incomplètes et les stages : pour un
+            salarié, du salaire imposable de l'année du versement. Gardez les attestations de la
+            caisse.
           </p>
 
           <h3>Peut-on racheter ses trimestres en plusieurs fois ?</h3>
           <p>
             Oui, par prélèvements mensuels de {G.echelonnement2a8Trimestres[0]} à{" "}
-            {G.echelonnement2a8Trimestres[1]} ans pour 2 à 8 trimestres (et jusqu'à 5 ans à partir de
-            9 trimestres), avec une majoration annuelle du solde au-delà d'un an.
+            {G.echelonnement2a8Trimestres[1]} ans pour 2 à 8 trimestres (et jusqu'à{" "}
+            {G.echelonnement9aPlusTrimestres[G.echelonnement9aPlusTrimestres.length - 1]} ans à partir
+            de 9 trimestres), avec une majoration annuelle du solde au-delà d'un an.
           </p>
 
           <h3>Rachat de trimestres avant 40 ans, est-ce intéressant ?</h3>
@@ -387,8 +414,10 @@ export default function GuideRacheterTrimestresDemarche() {
 
           <h3>Le rachat de trimestres compte-t-il pour la carrière longue ?</h3>
           <p>
-            Pas nécessairement : les règles sont spécifiques et évoluent. Demandez la confirmation
-            écrite à la caisse avant tout paiement.
+            En règle générale, non : les trimestres rachetés ne sont pas pris en compte pour ouvrir
+            le droit à une retraite anticipée (F32743), et les versements pour études ou années
+            incomplètes demandés depuis le {G.dateExclusionCarriereLongue} ne comptent pas comme
+            cotisés. Demandez la confirmation écrite à la caisse avant tout paiement.
           </p>
 
           <h3>Peut-on se faire rembourser un rachat de trimestres ?</h3>

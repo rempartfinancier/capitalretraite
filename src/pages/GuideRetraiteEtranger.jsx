@@ -1,5 +1,5 @@
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
-import { V4_RETRAITE_ETRANGER, V4_RETRAITE_ETRANGER_EXEMPLE, euros } from "../components/hypotheses.js";
+import { V4_RETRAITE_ETRANGER, V4_RETRAITE_ETRANGER_EXEMPLE, euros, pct } from "../components/hypotheses.js";
 
 // ---- Paramètres lus dans hypotheses.js (aucun chiffre en dur) ----
 const E = V4_RETRAITE_ETRANGER;
@@ -183,8 +183,9 @@ export default function GuideRetraiteEtranger() {
             La résidence fiscale n'est pas la même chose que l'adresse postale ou la
             nationalité. En droit français, une personne est en général considérée comme
             fiscalement domiciliée en France si son foyer ou son lieu de séjour principal s'y
-            trouve, si elle y exerce son activité professionnelle, ou si le centre de ses
-            intérêts économiques s'y situe (article 4 B du code général des impôts). Une même
+            trouve, si elle y exerce une activité professionnelle à titre principal, ou si le
+            centre de ses intérêts économiques s'y situe (article 4 B du code général des impôts) :
+            un seul de ces critères suffit. Une même
             personne peut avoir un lien avec deux pays : c'est la convention fiscale conclue
             entre la France et l'autre État qui tranche alors.
           </p>
@@ -202,8 +203,10 @@ export default function GuideRetraiteEtranger() {
             Selon l'Assurance retraite, la CSG, la CRDS et la Casa ne sont pas prélevées sur la
             retraite si le domicile fiscal est hors de France. En revanche, une cotisation
             d'assurance maladie peut être prélevée sur la pension versée à l'étranger, au taux
-            de {tauxMaladie} %, si vous relevez d'un régime français obligatoire, ou si vous êtes de
-            nationalité étrangère avec au moins 15 ans d'assurance vieillesse en France. Ces
+            de {pct(tauxMaladie)} sur la pension de base, si vous relevez d'un régime français
+            obligatoire, ou si vous êtes de nationalité étrangère avec au moins {E.anneesAssuranceNationaliteEtrangere} ans d'assurance
+            vieillesse en France. Selon le Cleiss, le taux est en règle générale de{" "}
+            {pct(E.tauxCotisationMaladieComplementaireEtranger)} sur la retraite complémentaire. Ces
             conditions précises sont à confirmer avec votre caisse.
           </p>
           <p>
@@ -262,8 +265,8 @@ export default function GuideRetraiteEtranger() {
             </p>
           </div>
           <p>
-            Nadia perçoit une pension brute de {euros(pension)} par mois. Si une cotisation
-            d'assurance maladie de {tauxMaladie} % s'appliquait, l'effet serait le suivant, avant
+            Nadia perçoit une pension de base brute de {euros(pension)} par mois. Si une cotisation
+            d'assurance maladie de {pct(tauxMaladie)} s'appliquait, l'effet serait le suivant, avant
             toute imposition dans son pays de résidence.
           </p>
           <div className="table-scroll">
@@ -278,7 +281,7 @@ export default function GuideRetraiteEtranger() {
               <tbody>
                 <tr>
                   <td>Cotisation d'assurance maladie éventuelle</td>
-                  <td>{euros(pension)} × {tauxMaladie} %</td>
+                  <td>{euros(pension)} × {pct(tauxMaladie)}</td>
                   <td>{euros(cotisation)}</td>
                 </tr>
                 <tr>

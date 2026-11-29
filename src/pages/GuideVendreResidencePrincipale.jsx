@@ -77,7 +77,8 @@ export default function GuideVendreResidencePrincipale() {
             <p>
               <strong>L'essentiel :</strong> la plus-value sur la vente de votre résidence principale
               est en principe exonérée d'impôt sur le revenu et de prélèvements sociaux (CGI,
-              art. 150 U, II-1°, à vérifier dans le BOFiP). Ce qui coûte, ce sont les frais, pas
+              art. 150 U, II-1°), si le logement est bien votre résidence principale au jour de la
+              vente. Ce qui coûte, ce sont les frais, pas
               l'impôt. Dans l'exemple de cette page, vendre {euros(V.prixVente)} et racheter{" "}
               {euros(V.prixRachat)} libère {euros(capitalA)} après {euros(fraisTotauxA)} de frais
               ({pctFr(fraisPctPrixVente)} du prix de vente) ; vendre et louer libère {euros(capitalB)}, mais le
@@ -142,8 +143,18 @@ export default function GuideVendreResidencePrincipale() {
             </li>
             <li>
               <strong>Si vous avez déjà déménagé</strong> avant la vente, l'exonération reste possible
-              si la vente intervient dans un délai « normal » ; ce délai s'apprécie au cas par cas,
-              selon la doctrine du BOFiP, à relire avant d'attendre trop longtemps.
+              si vous avez occupé le logement jusqu'à sa mise en vente, que la vente intervient dans
+              un délai « normal » et que le logement n'a été ni loué ni prêté entre-temps. Ce délai
+              s'apprécie au cas par cas (marché local, prix demandé, démarches de vente) ; dans un
+              contexte normal, le BOFiP retient en principe {V.delaiNormalVenteRepereAns} an au
+              maximum (BOI-RFPI-PVI-10-40-10, § 190).
+            </li>
+            <li>
+              <strong>Si vous êtes entré en établissement pour personnes âgées</strong> (Ehpad par
+              exemple), la vente de l'ancienne résidence principale peut être exonérée si elle
+              intervient dans les {V.delaiVenteEhpadAns} ans suivant l'entrée, sous conditions de
+              revenus et à condition de ne pas être redevable de l'IFI (CGI, art. 150 U, II-1° ter ;
+              fiche F10864).
             </li>
             <li>
               <strong>Un bien loué n'est pas concerné</strong>, même s'il constitue la résidence
@@ -252,6 +263,7 @@ export default function GuideVendreResidencePrincipale() {
               <strong>Diagnostics immobiliers</strong> obligatoires, à la charge du vendeur.
             </li>
             <li>
+              {/* À VÉRIFIER : taux de frais d'acquisition dans l'ancien (droits départementaux relevés dans de nombreux départements depuis 2025) */}
               <strong>Frais d'acquisition du nouveau bien</strong> : environ {pctFr(V.fraisNotaireAnciennePct)} du
               prix dans l'ancien (ordre de grandeur, variable selon le département et le bien).
             </li>
@@ -399,8 +411,9 @@ export default function GuideVendreResidencePrincipale() {
             </li>
             <li>
               <strong>Certains avantages attachés à la résidence principale disparaissent</strong>,
-              comme l'abattement spécifique de succession réservé, sous conditions, au logement du
-              conjoint ou des proches qui l'occupent (à vérifier auprès d'un notaire).
+              comme l'abattement de succession de l'article 764 bis du CGI, réservé à la résidence
+              principale occupée au décès par le conjoint, le partenaire de Pacs ou un enfant
+              mineur ou majeur protégé.
             </li>
             <li>
               <strong>Le logement peut aussi se donner</strong> avec réserve d'usufruit : voir{" "}
@@ -439,8 +452,8 @@ export default function GuideVendreResidencePrincipale() {
           <h2 id="pieges">Quels pièges éviter ?</h2>
           <ul>
             <li>
-              <strong>Oublier les frais d'un nouvel achat</strong> : ils pèsent autant que l'impôt
-              évité.
+              <strong>Oublier les frais d'un nouvel achat</strong> : la plus-value est exonérée,
+              mais ces frais, eux, sont bien réels.
             </li>
             <li>
               <strong>Vendre sans solution de logement durable</strong> : un loyer qui monte ou un
@@ -503,8 +516,10 @@ export default function GuideVendreResidencePrincipale() {
           </p>
           <h3>Y a-t-il un impôt sur la vente de la résidence principale ?</h3>
           <p>
-            La plus-value est en principe exonérée (CGI, art. 150 U, II-1°). Vérifiez les conditions
-            dans le BOFiP, en particulier si vous avez déjà quitté le logement.
+            La plus-value est en principe exonérée (CGI, art. 150 U, II-1°) si le logement est votre
+            résidence principale au jour de la vente. Si vous l'avez déjà quitté, la vente doit
+            intervenir dans un délai normal, en principe {V.delaiNormalVenteRepereAns} an au maximum
+            selon le BOFiP, sans location entre-temps.
           </p>
           <h3>Vaut-il mieux vendre et louer ou racheter plus petit ?</h3>
           <p>
@@ -526,7 +541,9 @@ export default function GuideVendreResidencePrincipale() {
           <h3>Peut-on vendre sa résidence principale et rester dedans ?</h3>
           <p>
             Oui, dans le cadre d'un viager occupé : la propriété est transférée à l'acheteur, mais
-            le vendeur conserve un droit d'usage et d'habitation ou l'usufruit. Voir notre{" "}
+            le vendeur conserve un droit d'usage et d'habitation ou l'usufruit. La cession de la
+            seule nue-propriété de la résidence principale reste exonérée de plus-value (BOFiP,
+            BOI-RFPI-PVI-10-40-10, § 90). Voir notre{" "}
             <a href="/guide/pret-viager-hypothecaire-ou-viager-retraite">guide sur le viager</a>.
           </p>
           <h3>Que devient la succession si j'ai vendu mon logement ?</h3>
