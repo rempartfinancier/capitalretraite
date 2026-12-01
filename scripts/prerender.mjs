@@ -38,9 +38,47 @@ function breadcrumbJsonLd(breadcrumb) {
   };
 }
 
+const publisher = {
+  "@type": "Organization",
+  name: "Capital Retraite — Le Rempart Financier (EXP Capital)",
+  url: SITE_URL,
+};
+
+// Article + FAQPage : uniquement pour les routes qui déclarent dates et/ou FAQ.
+function articleJsonLd(meta, canonical) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: meta.h1 || meta.title,
+    description: meta.description,
+    inLanguage: "fr-FR",
+    mainEntityOfPage: canonical,
+    datePublished: meta.datePublished,
+    dateModified: meta.dateModified || meta.datePublished,
+    author: { "@type": "Person", name: "Alexandre Pollet", jobTitle: "Conseiller en gestion de patrimoine", worksFor: { "@type": "Organization", name: "EXP Capital" } },
+    publisher,
+  };
+}
+
+function faqJsonLd(faq) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map(({ q, a }) => ({
+      "@type": "Question",
+      name: q,
+      acceptedAnswer: { "@type": "Answer", text: a },
+    })),
+  };
+}
+
 function buildHead(meta) {
   const canonical = SITE_URL + (meta.path === "/" ? "/" : meta.path);
   const jsonld = meta.path === "/" ? orgJsonLd : breadcrumbJsonLd(meta.breadcrumb);
+  const extra = [];
+  if (meta.datePublished) extra.push(articleJsonLd(meta, canonical));
+  if (meta.faq && meta.faq.length) extra.push(faqJsonLd(meta.faq));
+  const isArticle = Boolean(meta.datePublished);
   return [
     `<title>${meta.title}</title>`,
     `<meta name="description" content="${meta.description.replace(/"/g, "&quot;")}" />`,
@@ -48,9 +86,16 @@ function buildHead(meta) {
     `<meta property="og:title" content="${meta.title.replace(/"/g, "&quot;")}" />`,
     `<meta property="og:description" content="${meta.description.replace(/"/g, "&quot;")}" />`,
     `<meta property="og:url" content="${canonical}" />`,
-    `<meta property="og:type" content="website" />`,
+    `<meta property="og:type" content="${isArticle ? "article" : "website"}" />`,
     `<meta property="og:locale" content="fr_FR" />`,
+    ...(isArticle
+      ? [
+          `<meta property="article:published_time" content="${meta.datePublished}" />`,
+          `<meta property="article:modified_time" content="${meta.dateModified || meta.datePublished}" />`,
+        ]
+      : []),
     `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>`,
+    ...extra.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`),
   ].join("\n    ");
 }
 

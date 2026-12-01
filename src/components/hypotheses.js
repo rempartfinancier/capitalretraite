@@ -1476,3 +1476,151 @@ export const V4_RETRAITE_ETRANGER_EXEMPLE = {
   maj: "novembre 2026",
   source: "hypothèse d'illustration pédagogique ; taux lu dans V4_RETRAITE_ETRANGER — À VÉRIFIER",
 };
+
+// ============================================================
+// VAGUE 5 — cluster « retraite par capitalisation » (décembre 2026)
+// Tous ces blocs sont À VÉRIFIER par Fabienne avant publication.
+// Chiffres lus dans les documents primaires le 1er décembre 2026
+// (notes de recherche : fiche de faits macro). Aucune projection du site.
+// ============================================================
+export const V5_MAJ = "1er décembre 2026";
+
+// COR — rapport annuel de juin 2026 (publié le 11 juin 2026), scénario de référence :
+// productivité horaire 0,7 %/an, fécondité 1,45 dès 2028, solde migratoire +150 000/an,
+// chômage 7,0 %, loi de 2023 et suspension LFSS 2026 intégrées.
+export const V5_COR = {
+  millesime: "juin 2026",
+  soldeSysteme2025MdEur: -5.1, // Md€, hors charges et produits financiers
+  soldeSysteme2025PtPib: -0.2,
+  soldeProjetePtPib: { 2030: -0.2, 2045: -0.9, 2070: -2.4 }, // scénario de référence (productivité 0,7 %)
+  soldeProjete2070Variantes: { productivite04: -3.1, productivite07: -2.4, productivite10: -1.7 }, // points de PIB en 2070
+  scenariosProductivite: [0.4, 0.7, 1.0], // % par an (le COR 2025 et 2026 ne présentent que ces trois)
+  depensesPibPct: { 2025: 14.1, 2045: 14.2, 2070: 15.3 },
+  depenses2025MdEur: 422,
+  ressourcesPibPct: { 2025: 13.9, 2070: 12.9 },
+  ageDepartMoyen: { 2025: 63.1, apres2040: 64.6 }, // âge conjoncturel moyen de départ (ans et dixièmes)
+  ratio20_64sur65plus: { 2009: 3.6, 2025: 2.5, 2070: 1.62 }, // rapport démographique 20-64 ans / 65 ans et plus
+  cotisants2025Millions: 30.6,
+  retraitesDroitDirect2025Millions: 17.4,
+  cotisants2070Millions: 28.9,
+  retraitesDroitDirect2070Millions: 22.1,
+  pensionRelativeRevenuActivitePct: { 2025: 54.6, 2070: 45.3 }, // pension moyenne / revenu d'activité moyen
+  niveauDeVieRelatifRetraitesPct: { 2023: 100.2, 2070: 90.3 },
+  coR2025Solde2070PtPib: -1.4, // rapport de juin 2025 (hypothèses démographiques INSEE 2021)
+  maj: "décembre 2026",
+  source:
+    "COR, rapport annuel de juin 2026, synthèse et version complète (cor-retraites.fr) ; rapport de juin 2025 pour la comparaison. Le déficit 2070 passe de -1,4 à -2,4 points de PIB entre les deux rapports surtout à cause de nouvelles hypothèses démographiques (fécondité 1,45 au lieu de 1,8). Ratio 20-64/65+ : définition du COR ; le rapport cotisants/retraités de droit direct (≈ 1,76 en 2025 calculé par nos soins) est un autre indicateur — À VÉRIFIER",
+};
+
+// Âge légal et durée : LFSS 2026 (loi n° 2025-1403 du 30 décembre 2025), art. 105.
+export const V5_LOI = {
+  lfss2026Article: 105,
+  agelegalGele: "62 ans et 9 mois du 1er septembre 2026 au 1er janvier 2028 (assurés atteignant l'âge d'ouverture des droits sur cette période)",
+  reformeReference: "loi du 14 avril 2023 (relèvement progressif de l'âge légal à 64 ans), dont la montée en charge est suspendue temporairement",
+  ageEffectifFin2024: "62 ans et 11 mois", // âge conjoncturel de départ effectif, DREES éd. 2026
+  maj: "décembre 2026",
+  source: "Direction de la sécurité sociale (evaluation.securite-sociale.fr), L'Assurance retraite (actualité carrière longue 2026), DREES éd. 2026 — la durée d'assurance exacte par génération n'a pas été relue dans le texte de loi : ne pas la citer — À VÉRIFIER",
+};
+
+// France : poids de la capitalisation dans le système (DREES éd. 2026, données 2024).
+export const V5_FRANCE = {
+  retraitesDroitDirectMillions2024: 17.3,
+  depensesMdEur2024: 395,
+  depensesPibPct2024Drees: 13.5, // champ DREES (le COR retient 13,9 % en 2024 : champ différent)
+  pensionMoyenneBrute: 1752, // € bruts/mois, droit direct, résidents en France, tous régimes
+  pensionMoyenneNetteApresPS: 1626,
+  cotisationsSupplementairesMdEur2024: 21.4,
+  partCotisationsSupplementairesPct: 5, // ≈ 5 % de l'ensemble des cotisations retraite
+  prestationsSupplementairesMdEur2024: 8.9,
+  partPrestationsSupplementairesPct: 2, // ≈ 2 % de l'ensemble des prestations
+  perEncoursMdEur: 150.4, // au 31/12/2025, tous PER (DG Trésor, 5 juin 2026)
+  perTitulairesMillions: 12.9,
+  perIndividuelMdEur: 88.5,
+  perCollectifMdEur: 33.86,
+  perObligatoireMdEur: 28.04,
+  perDateCommercialisation: "1er octobre 2019 (loi PACTE)",
+  frrActifNetMdEur: 20.7, // fin 2025
+  rafpActifNetMdEur: 53.6, // valeur économique au 31/12/2025
+  rafpCreation: 2005,
+  rafpAgentsCotisantsMillions: 4.4,
+  rafpRendementAnnualiseDepuisCreationPct: 4.7,
+  assuranceVieEncoursMdEur: 2107, // fin 2025 (presse spécialisée relayant France Assureurs : confiance moyenne)
+  agircArrcoReservesMdEur: 91.2, // 31/12/2025, extrait de communiqué non relu — À VÉRIFIER, ne pas citer sans contrôle
+  maj: "décembre 2026",
+  source:
+    "DREES, Les retraités et les retraites, éd. 2026 ; DG Trésor, 5 juin 2026 ; rapports annuels 2025 du FRR et de l'ERAFP ; assurance-vie : presse spécialisée relayant France Assureurs (source primaire non lue) ; Agirc-Arrco : extrait non confirmé — À VÉRIFIER",
+};
+
+// Comparaison internationale : OCDE, Pensions at a Glance 2025 (tableaux 9.2 et 4.4).
+// actifs = actifs des prestataires de retraite en % du PIB, fin 2024 ou dernière année disponible ;
+// remplacement = taux de remplacement net, carrière complète au salaire moyen, régimes obligatoires.
+export const V5_PAYS = {
+  lignes: [
+    { pays: "Danemark", actifsPibPct: 206.4, remplacementNetPct: 77.1, agePension: 74 },
+    { pays: "Pays-Bas", actifsPibPct: 150.9, remplacementNetPct: 96.0, agePension: 70 },
+    { pays: "Australie", actifsPibPct: 135.1, remplacementNetPct: 53.0, agePension: 67 },
+    { pays: "Suède", actifsPibPct: 115.8, remplacementNetPct: 66.3, agePension: 70 },
+    { pays: "Royaume-Uni", actifsPibPct: 78.4, remplacementNetPct: 54.2, agePension: 68 },
+    { pays: "Chili", actifsPibPct: 59.3, remplacementNetPct: 61.3, agePension: 65 },
+    { pays: "France", actifsPibPct: 12.9, remplacementNetPct: 70.0, agePension: 65 },
+    { pays: "Allemagne", actifsPibPct: 6.4, remplacementNetPct: 53.3, agePension: 67 },
+  ],
+  moyenneOcdeActifsPibPct: 95.2, // total OCDE, tableau 9.2
+  moyenneOcdeRemplacementNetPct: 63.2,
+  reservesPubliquesFrancePibPct: 7.3,
+  actifsOcde2025PibPct: 106, // Pensions Outlook 2026 : actifs de retraite OCDE fin 2025
+  suedeCotisationTotalPct: 18.5, // dont 16 % compte notionnel (répartition) et 2,5 % comptes individuels capitalisés
+  suedeCotisationNotionnellePct: 16,
+  suedeCotisationPremiumPct: 2.5,
+  royaumeUniAutoEnrolmentTotalPct: 8, // minimum, dont 3 % employeur et 5 % salarié
+  royaumeUniAutoEnrolmentEmployeurPct: 3,
+  australieSuperGuaranteePct: 12, // depuis le 1er juillet 2025
+  chiliCotisationEmployeurNouvellePct: 7, // loi 21.735 (2025), montée en charge progressive
+  chiliCotisationEmployeurTotalPct: 8.5, // 7 % + 1,5 % existant, à terme
+  paysBasTransitionLimite: "1er janvier 2028 (loi sur l'avenir des pensions, en vigueur depuis le 1er juillet 2023)",
+  maj: "décembre 2026",
+  source:
+    "OCDE, Pensions at a Glance 2025 (PDF lu), tableaux 9.2 et 4.4 — taux de remplacement non strictement comparables (périmètre, âge de pension, carrière type) ; Danemark et Pays-Bas : une part importante des actifs relève de fonds de pension professionnels collectifs obligatoires ou quasi obligatoires ; Pensionsmyndigheten ; GOV.UK ; note technique chilienne ; calendrier néerlandais : source secondaire — À VÉRIFIER",
+};
+
+// Risques : repères d'inflation et de longévité (INSEE).
+export const V5_RISQUES = {
+  inflationAnnuelleFrancePct: { 2022: 5.2, 2023: 4.9, 2024: 2.0, 2025: 0.9 }, // IPC, moyenne annuelle
+  esperanceVie60Femmes2025: 27.9, // années restant à vivre à 60 ans, 2025 provisoire
+  esperanceVie60Hommes2025: 23.9,
+  esperanceVieNaissanceFemmes2025: 85.9,
+  esperanceVieNaissanceHommes2025: 80.3,
+  maj: "décembre 2026",
+  source: "INSEE, Informations rapides (IPC, janvier 2026) ; INSEE Première n° 2087, bilan démographique 2025 (13 janvier 2026) — l'espérance de vie à 65 ans n'est pas confirmée : utiliser l'espérance de vie à 60 ans — À VÉRIFIER",
+};
+
+// Scénarios d'illustration (euros constants, rendement NET de frais et d'inflation, par an).
+// Ce ne sont pas des prévisions : ils encadrent l'incertitude. Rendements nominaux de référence :
+// voir RENDEMENTS ; inflation de référence : RENDEMENTS.inflationLongTerme.
+export const V5_SCENARIOS = {
+  defavorable: { libelle: "défavorable", rendementReelPct: 0 },
+  median: { libelle: "médian", rendementReelPct: 2 },
+  favorable: { libelle: "favorable", rendementReelPct: 4 },
+  ageDepart: 65, // lu dans CAPITAL_COMPLEMENT.ageDepart
+  dureeRetraiteAnnees: 25, // lu dans CAPITAL_COMPLEMENT.dureeRetraiteAnnees
+  complementsMensuelsVisesEur: [500, 1000], // en euros constants (pouvoir d'achat d'aujourd'hui)
+  ages: [30, 40, 50, 55],
+  fraisAnnuelsComparaisonPct: { faibles: 0.5, moyens: 1.5, eleves: 2.5 }, // illustration de l'effet des frais (cf. FRAIS_TYPES)
+  rendementBrutFraisPct: 5, // rendement brut annuel (hors inflation) pour l'illustration des frais, = ILLUSTRATIF.tauxDynamique
+  inflationPct: 2, // = RENDEMENTS.inflationLongTerme.moyen
+  versementMensuelRef: 300, // = SIMU_DEFAUTS.versementMensuel
+  maj: "décembre 2026",
+  source: "hypothèses d'illustration pédagogique (décembre 2026) ; jamais une projection ni une promesse — À VÉRIFIER",
+};
+
+// Calendrier d'actualité (dates confirmées uniquement).
+export const V5_CALENDRIER = {
+  presidentiellePremierTour: "18 avril 2027",
+  presidentielleSecondTour: "2 mai 2027",
+  corRapportAnnuel: "juin de chaque année (2026 : 11 juin)",
+  csrAvis: "juillet de chaque année (2026 : 9 juillet)",
+  per: "statistiques PER du Trésor : début juin (2026 : 5 juin)",
+  plfss: "dépôt début octobre, vote fin d'année, décision du Conseil constitutionnel fin décembre",
+  maj: "décembre 2026",
+  source: "Service-Public.gouv.fr (dates de l'élection) ; COR ; DG Trésor ; DSS — À VÉRIFIER",
+};
