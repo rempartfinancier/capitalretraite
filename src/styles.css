@@ -106,7 +106,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 }
 .brand-name em { color: var(--cuivre); font-style: normal; }
 .brand-sub { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--marine-40); }
-.main-nav { display: flex; align-items: center; gap: 1.4rem; }
+.main-nav { display: flex; align-items: center; gap: 1.1rem; }
 .main-nav a { color: var(--marine); font-size: 0.95rem; font-weight: 500; }
 .main-nav a:hover { color: var(--cuivre-fonce); text-decoration: none; }
 .nav-toggle { display: none; background: none; border: 1px solid var(--gris-filet); border-radius: var(--radius); padding: 0.4rem 0.7rem; font-size: 0.9rem; color: var(--marine); cursor: pointer; }
@@ -662,3 +662,28 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .sommaire strong { color: var(--marine); display: block; margin-bottom: 0.5rem; }
 .sommaire ol { margin: 0 0 0 1.2rem; }
 .sommaire li { margin-bottom: 0.25rem; }
+
+/* ---------- Refonte « retraite par capitalisation » (vague 6) ---------- */
+.parcours-liste { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.2rem; }
+.parcours-etape { border: 1px solid var(--gris-filet); border-radius: var(--radius); padding: 1.3rem; background: var(--blanc); }
+.parcours-num { display: inline-flex; align-items: center; justify-content: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--cuivre-pale); color: var(--cuivre-fonce); font-weight: 700; margin-bottom: 0.6rem; }
+.parcours-etape h3 { margin-bottom: 0.4rem; }
+.parcours-etape ul { list-style: none; margin: 0.8rem 0 0; padding: 0; }
+.parcours-etape ul li { margin-bottom: 0.35rem; }
+.brique-bandeau { background: var(--cuivre-pale); border-bottom: 1px solid var(--gris-filet); padding: 0.9rem 0; font-size: 0.92rem; color: var(--marine); }
+.confiance-liste { list-style: none; margin: 1.5rem 0 0; padding: 0; display: grid; gap: 0.9rem; max-width: 760px; }
+.confiance-liste li { padding-left: 1.2rem; border-left: 3px solid var(--cuivre); }
+.hub-etape { scroll-margin-top: 90px; padding-top: 2rem; }
+.hub-etape h2 .hub-num { color: var(--cuivre); margin-right: 0.4rem; }
+.hub-liens { list-style: none; margin: 0.8rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0.4rem 1.5rem; }
+.hub-liens li { padding: 0.35rem 0; border-bottom: 1px solid var(--ivoire); }
+.hub-sommaire { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.2rem; }
+.hub-sommaire a { border: 1px solid var(--gris-filet); border-radius: 999px; padding: 0.3rem 0.8rem; font-size: 0.85rem; color: var(--marine); background: var(--blanc); }
+.hub-sommaire a:hover { border-color: var(--cuivre); text-decoration: none; }
+.footer-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1.5rem; margin-bottom: 1.5rem; }
+.footer-cols h2 { font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--blanc); margin: 0 0 0.6rem; font-family: var(--font-body); }
+.footer-cols ul { list-style: none; margin: 0; padding: 0; }
+.footer-cols li { margin-bottom: 0.35rem; }
+.faq-liste details { border-bottom: 1px solid var(--gris-filet); padding: 0.8rem 0; }
+.faq-liste summary { cursor: pointer; font-weight: 600; color: var(--marine); }
+.faq-liste details p { margin-top: 0.6rem; }

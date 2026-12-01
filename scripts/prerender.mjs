@@ -15,6 +15,9 @@ const { render, routesMeta, SITE_URL } = await import(
   path.join(root, "dist-server", "entry-server.js")
 );
 
+const { FAQ_HUB } = await import(path.join(root, "src", "lib", "hub-capitalisation.js"));
+const { FAQ_OFFRE } = await import(path.join(root, "src", "lib", "faq-offre.js"));
+
 const template = fs.readFileSync(path.join(dist, "index.html"), "utf-8");
 
 const orgJsonLd = {
@@ -38,9 +41,55 @@ function breadcrumbJsonLd(breadcrumb) {
   };
 }
 
+const websiteJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Capital Retraite",
+  url: SITE_URL + "/",
+  inLanguage: "fr-FR",
+  publisher: { "@type": "Organization", name: "EXP Capital", url: SITE_URL },
+};
+
+// FinancialService sobre : identité et zone, sans note, sans tarif, sans promesse.
+const financialServiceJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FinancialService",
+  name: "Capital Retraite — EXP Capital",
+  url: SITE_URL + "/",
+  legalName: "EXP Capital",
+  identifier: [
+    { "@type": "PropertyValue", name: "RCS Versailles", value: "987 986 247" },
+    { "@type": "PropertyValue", name: "ORIAS", value: "25005915" },
+  ],
+  areaServed: "FR",
+  availableLanguage: "fr",
+  sameAs: ["https://rempartfinancier.fr"],
+};
+
+function faqJsonLd(items) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: items.map(({ q, a }) => ({
+      "@type": "Question",
+      name: q,
+      acceptedAnswer: { "@type": "Answer", text: a },
+    })),
+  };
+}
+
+function extraJsonLd(meta) {
+  if (meta.jsonLd === "hub") return [faqJsonLd(FAQ_HUB)];
+  if (meta.jsonLd === "offre") return [financialServiceJsonLd, faqJsonLd(FAQ_OFFRE)];
+  return [];
+}
+
 function buildHead(meta) {
   const canonical = SITE_URL + (meta.path === "/" ? "/" : meta.path);
-  const jsonld = meta.path === "/" ? orgJsonLd : breadcrumbJsonLd(meta.breadcrumb);
+  const jsonlds =
+    meta.path === "/"
+      ? [orgJsonLd, websiteJsonLd, financialServiceJsonLd]
+      : [breadcrumbJsonLd(meta.breadcrumb), ...extraJsonLd(meta)];
   return [
     `<title>${meta.title}</title>`,
     `<meta name="description" content="${meta.description.replace(/"/g, "&quot;")}" />`,
@@ -50,7 +99,7 @@ function buildHead(meta) {
     `<meta property="og:url" content="${canonical}" />`,
     `<meta property="og:type" content="website" />`,
     `<meta property="og:locale" content="fr_FR" />`,
-    `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>`,
+    ...jsonlds.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`),
   ].join("\n    ");
 }
 

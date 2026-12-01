@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { CtaBanner } from "../components/Layout.jsx";
+import { PILIER } from "../components/Parcours.jsx";
 
 const cards = [
   {
@@ -34,17 +35,25 @@ export default function Strategies() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Panorama</span>
-          <h1>5 stratégies pour construire votre capital retraite</h1>
+          <span className="eyebrow">Panorama des briques</span>
+          <h1>Les 5 briques d'une retraite par capitalisation</h1>
           <p className="sub">
             Il n'existe pas de « meilleur placement retraite » dans l'absolu. Il existe une bonne
-            articulation pour votre situation.
+            articulation de ces briques pour votre situation.
           </p>
         </div>
       </section>
 
       <section className="section">
         <div className="container prose">
+          <p>
+            Construire une retraite par capitalisation, c'est assembler des briques : on
+            capitalise avec le PER, l'assurance-vie, le PEA et l'immobilier, puis on transforme
+            le capital en revenus avec la décumulation. Chaque page ci-dessous décrit une brique ;
+            la démarche complète est détaillée dans le{" "}
+            <Link to="/retraite-par-capitalisation">hub retraite par capitalisation</Link> et dans
+            le <Link to={PILIER}>guide complet</Link>.
+          </p>
           <p>
             Le bon choix dépend de quatre paramètres : votre <strong>âge</strong> (et donc votre
             horizon avant la retraite), votre <strong>tranche marginale d'imposition</strong>,
@@ -62,7 +71,7 @@ export default function Strategies() {
           <div className="card-grid">
             {cards.map((c, i) => (
               <Link key={c.to} to={c.to} className="card">
-                <span className="card-kicker">Stratégie 0{i + 1}</span>
+                <span className="card-kicker">Brique {i + 1} sur 5</span>
                 <h3>{c.title}</h3>
                 <p>{c.text}</p>
                 <span className="card-more">Lire la page complète →</span>
