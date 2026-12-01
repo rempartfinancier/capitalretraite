@@ -6,33 +6,33 @@ import { ParcoursEtapes, ConfianceBloc, PILIER } from "../components/Parcours.js
 const strategies = [
   {
     to: "/strategies/per",
-    kicker: "Stratégie 01",
+    kicker: "Brique 01",
     title: "PER",
     text: "Déduire aujourd'hui, percevoir demain : l'avantage fiscal à l'entrée, ses conditions et ses contreparties.",
   },
   {
     to: "/strategies/assurance-vie-retraite",
-    kicker: "Stratégie 02",
+    kicker: "Brique 02",
     title: "Assurance-vie retraite",
     text: "Souplesse, fiscalité après 8 ans, rachats programmés : l'enveloppe polyvalente au service de la retraite.",
   },
   {
     to: "/strategies/pea-retraite",
-    kicker: "Stratégie 03",
+    kicker: "Brique 03",
     title: "PEA retraite",
-    text: "Capitaliser en actions sur longue durée, puis sortir en rente défiscalisée : un levier souvent sous-estimé.",
-  },
-  {
-    to: "/strategies/decumulation",
-    kicker: "Stratégie 04",
-    title: "Décumulation",
-    text: "Convertir un capital en revenus sans se tromper d'ordre, de timing ni de fiscalité. Le sujet oublié.",
+    text: "Capitaliser en actions sur longue durée, puis sortir en rente viagère exonérée d'impôt sur le revenu (prélèvements sociaux dus) : un levier souvent sous-estimé.",
   },
   {
     to: "/strategies/immobilier-retraite",
-    kicker: "Stratégie 05",
+    kicker: "Brique 04",
     title: "Immobilier retraite",
     text: "SCPI à crédit, LMNP, démembrement : la place de la pierre dans une stratégie retraite équilibrée.",
+  },
+  {
+    to: "/strategies/decumulation",
+    kicker: "Brique 05",
+    title: "Décumulation",
+    text: "Convertir un capital en revenus sans se tromper d'ordre, de timing ni de fiscalité. Le sujet oublié.",
   },
 ];
 
@@ -147,7 +147,7 @@ export default function Home() {
               <span className="card-kicker">Article phare — PEA</span>
               <h3>PEA : banque ou courtier en ligne ?</h3>
               <p>
-                Le même PEA peut coûter dix fois plus cher selon l'établissement. Droits de garde,
+                Le même PEA peut coûter nettement plus cher selon l'établissement. Droits de garde,
                 courtage, fonds maison : le comparatif pour choisir — ou transférer.
               </p>
               <span className="card-more">Lire l'enquête →</span>
@@ -183,7 +183,7 @@ export default function Home() {
       <section className="section section-ivoire">
         <div className="container">
           <span className="eyebrow">Pourquoi capitaliser : trois constats</span>
-          <h2>Ce que votre banque ne prend pas le temps de vous expliquer</h2>
+          <h2>Trois constats avant de commencer à épargner</h2>
           <div className="realites">
             <div className="realite">
               <span className="num">1</span>
@@ -200,7 +200,7 @@ export default function Home() {
               <p>
                 À effort d'épargne identique, un PER, une assurance-vie et un PEA ne produisent pas
                 le même résultat net. La fiscalité à l'entrée, pendant la vie du contrat et à la
-                sortie change la donne — parfois du simple au double sur le revenu réellement perçu.
+                sortie change la donne — avec un écart parfois important sur le revenu réellement perçu.
               </p>
             </div>
             <div className="realite">
@@ -275,7 +275,7 @@ export default function Home() {
             <Link to="/guide/combien-faut-il-epargner-pour-la-retraite" className="card">
               <span className="card-kicker">Guide</span>
               <h3>Combien faut-il vraiment épargner pour la retraite ?</h3>
-              <p>La question n°1 — avec des ordres de grandeur honnêtes, pas un chiffre magique.</p>
+              <p>Une question très fréquente — avec des ordres de grandeur honnêtes, pas un chiffre magique.</p>
               <span className="card-more">Lire le guide →</span>
             </Link>
             <Link to="/guide/per-vs-assurance-vie-retraite" className="card">

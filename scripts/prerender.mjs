@@ -23,7 +23,7 @@ const template = fs.readFileSync(path.join(dist, "index.html"), "utf-8");
 const orgJsonLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
-  name: "Capital Retraite — Le Rempart Financier",
+  name: "Capital Retraite — EXP Capital",
   url: SITE_URL,
   sameAs: ["https://rempartfinancier.fr"],
 };
@@ -63,7 +63,6 @@ const financialServiceJsonLd = {
   ],
   areaServed: "FR",
   availableLanguage: "fr",
-  sameAs: ["https://rempartfinancier.fr"],
 };
 
 function faqJsonLd(items) {

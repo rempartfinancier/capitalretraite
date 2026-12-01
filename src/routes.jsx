@@ -1350,7 +1350,7 @@ export const routesMeta = [
     path: "/comment-nous-travaillons",
     title: "Comment nous travaillons : méthode et rémunération",
     description:
-      "Notre méthode, notre indépendance, la façon dont nous sommes rémunérés et les conflits d'intérêts possibles, à connaître avant de nous confier un dossier.",
+      "Notre méthode, la façon dont nous sommes rémunérés et les conflits d'intérêts possibles, à connaître avant de nous confier un dossier retraite.",
     breadcrumb: [["Accueil", "/"], ["Comment nous travaillons", "/comment-nous-travaillons"]],
   },
   {

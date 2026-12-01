@@ -10,7 +10,7 @@ export default function CommentNousTravaillons() {
           <span className="eyebrow">Transparence</span>
           <h1>Comment nous travaillons</h1>
           <p className="sub">
-            Méthode, indépendance, rémunération, cadre réglementaire : ce que vous devez savoir
+            Méthode, rémunération, cadre réglementaire : ce que vous devez savoir
             avant de faire confiance à un conseiller, et à ce site.
           </p>
         </div>
@@ -32,14 +32,15 @@ export default function CommentNousTravaillons() {
             <li>vérifier les faits, à commencer par le relevé de carrière ;</li>
             <li>chiffrer un objectif avec des hypothèses prudentes et explicites ;</li>
             <li>comparer plusieurs solutions, y compris ne rien changer ;</li>
-            <li>mettre en place ce que vous avez décidé, puis suivre dans le temps.</li>
+            <li>mettre en place ce que vous avez décidé ;</li>
+            <li>suivre dans le temps et préparer la sortie en revenus.</li>
           </ol>
           <p>
             Le détail de ces étapes figure dans la page{" "}
             <Link to="/accompagnement-retraite-capitalisation">accompagnement</Link>.
           </p>
 
-          <h2>Indépendance</h2>
+          <h2>Plusieurs solutions comparées</h2>
           <p>
             Notre objectif est de présenter des solutions adaptées à votre situation, pas d'écouler
             une gamme. Il n'existe aucune solution universelle : le meilleur choix dépend de votre

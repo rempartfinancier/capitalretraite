@@ -145,7 +145,7 @@ export default function AccompagnementCapitalisation() {
                 </tr>
                 <tr>
                   <td>Pistes d'articulation entre enveloppes, avec leurs contreparties</td>
-                  <td>Gestion sous mandat, sauf mention contraire écrite</td>
+                  <td>Gestion sous mandat</td>
                 </tr>
                 <tr>
                   <td>Mise en place et suivi, selon les modalités convenues par écrit</td>

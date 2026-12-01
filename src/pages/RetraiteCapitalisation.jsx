@@ -26,9 +26,9 @@ function ListeLiens({ liens }) {
 const BRIQUES = [
   ["/strategies/per", "PER", "Déduction à l'entrée, capital bloqué jusqu'à la retraite."],
   ["/strategies/assurance-vie-retraite", "Assurance-vie", "Souplesse et transmission, fiscalité adoucie après 8 ans."],
-  ["/strategies/pea-retraite", "PEA", "Actions sur longue durée, sortie exonérée d'impôt sur le revenu après 5 ans."],
-  ["/strategies/decumulation", "Décumulation", "Transformer le capital en revenus sans l'épuiser."],
+  ["/strategies/pea-retraite", "PEA", "Actions sur longue durée, sortie exonérée d'impôt sur le revenu après 5 ans (prélèvements sociaux dus)."],
   ["/strategies/immobilier-retraite", "Immobilier", "SCPI, LMNP, démembrement : des revenus, avec leurs risques."],
+  ["/strategies/decumulation", "Décumulation", "Transformer le capital en revenus sans l'épuiser."],
 ];
 
 export default function RetraiteCapitalisation() {
@@ -105,10 +105,10 @@ export default function RetraiteCapitalisation() {
           <h2>Les étapes de la décision</h2>
           {ETAPES_HUB.map((e) => (
             <div key={e.id} id={e.id} className="hub-etape">
-              <h2>
+              <h3>
                 <span className="hub-num">{e.num}.</span>
                 {e.titre}
-              </h2>
+              </h3>
               <p style={{ maxWidth: "700px" }}>{e.intro}</p>
               <ListeLiens liens={e.liens} />
             </div>

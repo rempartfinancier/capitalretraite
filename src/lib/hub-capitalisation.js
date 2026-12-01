@@ -235,7 +235,7 @@ export const PROFILS_HUB = [
   },
   {
     id: "30-40",
-    titre: "30-40 ans : le temps pour alliés",
+    titre: "30-40 ans : le temps pour allié",
     texte: "Horizon de 25 à 35 ans : l'effort mensuel est plus léger et les frais pèsent plus longtemps.",
     liens: [
       "/guide/preparer-sa-retraite-a-40-ans",

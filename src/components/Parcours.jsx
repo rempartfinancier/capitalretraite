@@ -79,12 +79,12 @@ const BRIQUES = {
     role: "Capitaliser en actions sur longue durée, avec une sortie exonérée d'impôt sur le revenu sur les gains après cinq ans (prélèvements sociaux dus) et le risque de marché qui va avec.",
   },
   decumulation: {
-    n: 4,
+    n: 5,
     nom: "la décumulation",
     role: "La dernière étape d'une retraite par capitalisation : transformer le capital en revenus, dans le bon ordre, sans l'épuiser trop tôt.",
   },
   immobilier: {
-    n: 5,
+    n: 4,
     nom: "l'immobilier",
     role: "Compléter la capitalisation financière par des revenus tirés de la pierre, avec ses délais, sa fiscalité et ses risques propres.",
   },
@@ -126,7 +126,7 @@ export function ConfianceBloc() {
         source unique, datée et marquée « à vérifier » (dernière révision : {HYPOTHESES_MAJ}).
       </li>
       <li>
-        <strong>Méthode et rémunération exposées.</strong>{" "}
+        <strong>Méthode exposée, rémunération précisée par écrit avant tout engagement.</strong>{" "}
         <Link to="/comment-nous-travaillons">Comment nous travaillons</Link>.
       </li>
       <li>

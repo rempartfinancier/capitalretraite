@@ -19,14 +19,14 @@ const cards = [
     text: "Capitaliser en actions européennes sur 10 à 20 ans, puis sortir en capital exonéré d'impôt sur les plus-values ou en rente viagère défiscalisée. Puissant, mais exposé à la volatilité des marchés.",
   },
   {
-    to: "/strategies/decumulation",
-    title: "La décumulation",
-    text: "L'étape que presque personne ne prépare : dans quel ordre puiser dans ses enveloppes, à quel rythme, avec quelle fiscalité — et comment ne pas épuiser son capital trop tôt.",
-  },
-  {
     to: "/strategies/immobilier-retraite",
     title: "L'immobilier retraite",
     text: "SCPI à crédit, LMNP, usufruit temporaire, démembrement : la pierre comme source de revenus complémentaires — avec ses délais, sa fiscalité et ses risques propres.",
+  },
+  {
+    to: "/strategies/decumulation",
+    title: "La décumulation",
+    text: "L'étape que presque personne ne prépare : dans quel ordre puiser dans ses enveloppes, à quel rythme, avec quelle fiscalité — et comment ne pas épuiser son capital trop tôt.",
   },
 ];
 
