@@ -137,3 +137,22 @@ export function LiensConnexes({ titre = "Pour aller plus loin", liens }) {
     </>
   );
 }
+
+// Convention de calcul commune à tous les exemples chiffrés du cluster :
+// permet au lecteur de refaire les calculs (relecture : « convention affichée nulle part »).
+export function ConventionCalcul() {
+  return (
+    <div className="note">
+      <p>
+        <strong>Convention de calcul des exemples.</strong> Les rendements sont exprimés en
+        termes réels : après inflation et après frais, en euros constants (pouvoir d'achat
+        d'aujourd'hui). Le taux annuel est converti en taux mensuel équivalent
+        ((1 + taux)<sup>1/12</sup> − 1) ; les versements sont mensuels et constants, effectués
+        en fin de mois ; aucun impôt n'est déduit sauf mention contraire. Pour tenir compte des
+        frais, on soustrait simplement leur taux annuel du rendement (approximation
+        pédagogique). Un rendement réel de 0 % n'est pas un plancher : le pouvoir d'achat peut
+        aussi diminuer ou le capital se réduire.
+      </p>
+    </div>
+  );
+}
