@@ -72,6 +72,62 @@ const categories = [
     ],
   },
   {
+    id: "capitalisation",
+    name: "Retraite par capitalisation",
+    items: [
+      {
+        to: "/guide/retraite-par-capitalisation-guide-complet",
+        title: "Retraite par capitalisation : le guide complet",
+        text: "Définition, enveloppes en France, pays étrangers, risques, fiscalité et plan d'action : la référence sur la capitalisation.",
+      },
+      {
+        to: "/guide/capitalisation-ou-repartition-differences-risques",
+        title: "Capitalisation ou répartition : différences, rendement, risques",
+        text: "Qui paie, qui porte quel risque, quel rendement : les deux logiques comparées sans parti pris.",
+      },
+      {
+        to: "/guide/retraite-par-capitalisation-en-france-quelles-enveloppes",
+        title: "Retraite par capitalisation en France : quelles enveloppes ?",
+        text: "PER, épargne salariale, RAFP, assurance-vie, PEA, immobilier : ce qui existe en France et ses limites.",
+      },
+      {
+        to: "/guide/retraite-par-capitalisation-pays-etrangers-enseignements",
+        title: "Retraite par capitalisation à l'étranger : pays et enseignements",
+        text: "Pays-Bas, Danemark, Suède, Royaume-Uni, Australie, Chili : données OCDE et enseignements prudents.",
+      },
+      {
+        to: "/guide/retraite-par-repartition-est-elle-en-danger-ce-que-dit-le-cor",
+        title: "La retraite par répartition est-elle en danger ? Ce que dit le COR",
+        text: "Ce que projette le COR, ce qui est certain, ce qui ne l'est pas, et ce que chacun peut faire sans dramatiser.",
+      },
+      {
+        to: "/guide/combien-capitaliser-pour-sa-retraite-selon-age-et-revenu",
+        title: "Combien capitaliser pour sa retraite selon l'âge et le revenu",
+        text: "Capital et effort d'épargne à 30, 40, 50 et 55 ans pour viser 500 ou 1 000 € par mois, en trois scénarios.",
+      },
+      {
+        to: "/guide/risques-retraite-par-capitalisation-inflation-krach-longevite",
+        title: "Risques de la retraite par capitalisation : inflation, krach, longévité",
+        text: "Inflation, krach, ordre des rendements, longévité, frais, règles : chaque risque, son ordre de grandeur, ses parades.",
+      },
+      {
+        to: "/guide/fiscalite-retraite-par-capitalisation-per-assurance-vie-pea",
+        title: "Fiscalité de la retraite par capitalisation : PER, assurance-vie, PEA",
+        text: "Entrée, détention, sortie : la fiscalité comparée du PER, de l'assurance-vie et du PEA, exemples calculés.",
+      },
+      {
+        to: "/guide/capitalisation-retraite-fonctionnaires-independants-cadres",
+        title: "Capitaliser sa retraite : fonctionnaires, indépendants, cadres",
+        text: "RAFP, Préfon, PER, Madelin, Agirc-Arrco : compléter sa retraite selon son statut, avec cas chiffrés.",
+      },
+      {
+        to: "/guide/construire-sa-retraite-par-capitalisation-plan-pas-a-pas",
+        title: "Construire sa retraite par capitalisation : plan pas à pas",
+        text: "Objectif, enveloppes, ETF, SCPI, LMNP, couple : un plan en étapes, avec erreurs fréquentes et check-list.",
+      },
+    ],
+  },
+  {
     id: "comparatifs",
     name: "Comparatifs entre enveloppes",
     items: [
@@ -626,6 +682,12 @@ const CATEGORY_IDS = categories.map((c) => c.id);
 // Un article par enveloppe : le meilleur point d'entrée pour un visiteur qui
 // découvre le site et n'a pas encore de question précise en tête.
 const featured = [
+  {
+    to: "/guide/retraite-par-capitalisation-guide-complet",
+    badge: "Capitalisation",
+    title: "Retraite par capitalisation : le guide complet",
+    text: "Définition, enveloppes en France, pays étrangers, risques, fiscalité et plan d'action, sources officielles à l'appui.",
+  },
   {
     to: "/guide/meilleure-enveloppe-retraite",
     badge: "Vue d'ensemble",

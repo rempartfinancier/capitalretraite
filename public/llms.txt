@@ -1,0 +1,26 @@
+# Capital Retraite (capitalretraite.com)
+
+> Guides pédagogiques en français sur la préparation de la retraite pour les cadres, fonctionnaires et indépendants de 45 à 60 ans : retraite par capitalisation, PER, assurance-vie, PEA, immobilier (SCPI, LMNP), décumulation. Édité par EXP Capital (conseil en gestion de patrimoine, ORIAS n° 25005915), service du réseau Le Rempart Financier. Contenu pédagogique général, sans conseil personnalisé ; chiffres datés et sourcés (COR, DREES, OCDE, DG Trésor, INSEE, Service-Public.gouv.fr). Dernière mise à jour du cluster capitalisation : 1er décembre 2026.
+
+## Retraite par capitalisation (cluster de référence)
+- [Retraite par capitalisation : le guide complet](https://www.capitalretraite.com/guide/retraite-par-capitalisation-guide-complet): définition, fonctionnement, enveloppes en France, pays étrangers, risques, fiscalité, plan d'action.
+- [Capitalisation ou répartition : différences et risques](https://www.capitalretraite.com/guide/capitalisation-ou-repartition-differences-risques): comparaison factuelle des deux logiques de financement.
+- [Retraite par capitalisation en France : quelles enveloppes ?](https://www.capitalretraite.com/guide/retraite-par-capitalisation-en-france-quelles-enveloppes): PER, épargne salariale, RAFP, assurance-vie, PEA, immobilier.
+- [Retraite par capitalisation à l'étranger : pays et leçons](https://www.capitalretraite.com/guide/retraite-par-capitalisation-pays-etrangers-enseignements): Pays-Bas, Danemark, Suède, Royaume-Uni, Australie, Chili (données OCDE).
+- [La retraite par répartition est-elle en danger ? Ce que dit le COR](https://www.capitalretraite.com/guide/retraite-par-repartition-est-elle-en-danger-ce-que-dit-le-cor): projections du Conseil d'orientation des retraites et incertitudes.
+- [Combien capitaliser pour sa retraite selon l'âge et le revenu](https://www.capitalretraite.com/guide/combien-capitaliser-pour-sa-retraite-selon-age-et-revenu): cas chiffrés en trois scénarios.
+- [Risques de la retraite par capitalisation](https://www.capitalretraite.com/guide/risques-retraite-par-capitalisation-inflation-krach-longevite): inflation, krach, ordre des rendements, longévité, frais.
+- [Fiscalité de la retraite par capitalisation : PER, AV, PEA](https://www.capitalretraite.com/guide/fiscalite-retraite-par-capitalisation-per-assurance-vie-pea): déduction, imposition à la sortie, prélèvements sociaux.
+- [Capitaliser sa retraite : fonctionnaire, indépendant, cadre](https://www.capitalretraite.com/guide/capitalisation-retraite-fonctionnaires-independants-cadres): RAFP, PER, Madelin, Agirc-Arrco.
+- [Construire sa retraite par capitalisation : plan pas à pas](https://www.capitalretraite.com/guide/construire-sa-retraite-par-capitalisation-plan-pas-a-pas): étapes, enveloppes, erreurs fréquentes.
+
+## Autres piliers et outils
+- [Préparer sa retraite : le guide complet](https://www.capitalretraite.com/guide/preparer-sa-retraite-guide-complet): sept étapes, des droits à la transmission.
+- [Immobilier et retraite : le guide complet](https://www.capitalretraite.com/guide/immobilier-et-retraite-guide-complet): location directe, LMNP, SCPI, démembrement.
+- [Simulateur retraite gratuit](https://www.capitalretraite.com/simulateur-retraite): score retraite sur 100, capital nécessaire et effort d'épargne, hypothèses affichées.
+- [Tous les guides](https://www.capitalretraite.com/guides): bibliothèque classée par enveloppe (PER, assurance-vie, PEA, immobilier, décumulation).
+- [Bilan retraite gratuit](https://www.capitalretraite.com/bilan-retraite): entretien de 15 minutes, sans engagement.
+
+## Mentions
+- Les contenus ne constituent pas un conseil en investissement personnalisé. Tout investissement comporte un risque de perte en capital ; les performances passées ne préjugent pas des performances futures.
+- Éditeur : EXP Capital, SASU, RCS Versailles 987 986 247 ([mentions légales](https://www.capitalretraite.com/mentions-legales)).

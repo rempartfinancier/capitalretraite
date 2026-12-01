@@ -1624,3 +1624,53 @@ export const V5_CALENDRIER = {
   maj: "décembre 2026",
   source: "Service-Public.gouv.fr (dates de l'élection) ; COR ; DG Trésor ; DSS — À VÉRIFIER",
 };
+
+// ============================================================
+// V5 danger : variantes COR 2070 (décembre 2026). Source : synthèse du rapport annuel du COR de juin 2026.
+// ============================================================
+export const V5_DANGER_COR_VARIANTES = {
+  depenses2070PibPct: { productivite04: 16.1, productivite07: 15.3, productivite10: 14.5 }, // dépenses de retraite en % du PIB en 2070
+  maj: "décembre 2026",
+  source: "COR, rapport annuel de juin 2026, synthèse (sensibilité à la productivité horaire du travail) — À VÉRIFIER",
+};
+
+// Pilier « retraite par capitalisation » (décembre 2026) : paramètres d'illustration
+// propres au guide complet. Les rendements, frais et scénarios restent lus dans
+// V5_SCENARIOS, FRAIS_TYPES et DECUMULATION.
+export const V5_PILIER_ILLUSTRATION = {
+  dureeFraisAnnees: 30, // horizon de l'illustration de l'effet des frais (années)
+  ageExemple: 40, // âge du cas composite (doit figurer dans V5_SCENARIOS.ages)
+  horizonErosionRenteAnnees: 20, // horizon de l'illustration d'une rente non revalorisée (années)
+  maj: "décembre 2026",
+  source: "hypothèses d'illustration pédagogique (décembre 2026) ; jamais une projection ni une promesse — À VÉRIFIER",
+};
+
+// ---- Vague 5 · page « capitalisation en France » : décomposition des cotisations supplémentaires 2024 ----
+// Décembre 2026. Source : DREES, Les retraités et les retraites, éd. 2026 (vue d'ensemble, tableau 2), lu dans la
+// fiche de faits macro ; ordres de grandeur en milliards d'euros de cotisations 2024 — À VÉRIFIER.
+export const V5_FRANCE_DETAIL = {
+  cotisations2024MdEur: {
+    perIndividuel: 10.1,
+    perCollectifEtPerco: 4.2,
+    perObligatoireEtArt82et83: 4.4,
+    perp: 0.7,
+    madelin: 0.6,
+    art39: 1.3,
+  },
+  maj: "décembre 2026",
+  source: "DREES, Les retraités et les retraites, éd. 2026, tableau 2 — décomposition relevée dans la fiche de faits macro (lecture du tableau), à relire avant toute reprise isolée — À VÉRIFIER",
+};
+
+// ---- Vague 5 · page « plan pas à pas » : exemple d'un plan composite sur 20 ans (décembre 2026) ----
+// Versements mensuels en euros constants (pouvoir d'achat d'aujourd'hui), répartis entre quatre enveloppes.
+// Purement illustratif, ce n'est pas une répartition recommandée. Les rendements viennent de V5_SCENARIOS
+// (réels, nets de frais) ; les frais courants affichés viennent de FRAIS_TYPES ; la TMI de SIMU_DEFAUTS.
+export const V5_PLAN_EXEMPLE = {
+  horizonAnnees: 20, // durée de versement de l'exemple (âge de départ de l'épargne = ageDepart - horizon)
+  versementsMensuels: { per: 200, assuranceVie: 150, pea: 150, immobilier: 100 }, // €/mois, en euros constants
+  precautionMois: { min: 3, max: 6 }, // mois de dépenses courantes en épargne disponible : usage courant des conseillers, pas une règle légale
+  decouvertTardAnnees: 10, // horizon de l'illustration « on commence à 55 ans »
+  departTotAnnees: 35, // horizon de l'illustration « on commence à 30 ans »
+  maj: "décembre 2026",
+  source: "hypothèses d'illustration pédagogique (décembre 2026) ; jamais une projection ni une recommandation de répartition — À VÉRIFIER",
+};
