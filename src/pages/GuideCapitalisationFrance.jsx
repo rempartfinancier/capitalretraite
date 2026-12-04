@@ -14,6 +14,8 @@ import {
 import {
   V5_FRANCE,
   V5_FRANCE_DETAIL,
+  V5_LMNP_PS,
+  V5_ANCIENS_PRODUITS,
   V5_SCENARIOS,
   V5_MAJ,
   FISCALITE,
@@ -39,6 +41,7 @@ const md = (n) => `${fr(n)} Md€`;
 const VERSEMENT = S.versementMensuelRef;
 const DUREE = S.ageDepart - 40; // départ à 65 ans, début à 40 ans
 const TMI = FISCALITE.tmiOptions[2]; // 30 %
+const arr = (n) => Math.round(n / 100) * 100;
 const scenarios = ["defavorable", "median", "favorable"].map((k) => {
   const r = S[k].rendementReelPct;
   const capital = capitalConstitue(VERSEMENT, r, DUREE);
@@ -91,7 +94,7 @@ export default function GuideCapitalisationFrance() {
             {F.partPrestationsSupplementairesPct} % des prestations ({md(F.prestationsSupplementairesMdEur2024)})
             en 2024. Selon la DG Trésor, les PER cumulaient {md(F.perEncoursMdEur)} d'encours fin 2025
             pour {fr(F.perTitulairesMillions)} millions de titulaires. Le RAFP, créé en {F.rafpCreation},
-            est le seul régime obligatoire par capitalisation. Le choix d'une enveloppe dépend de la
+            est le principal régime obligatoire par capitalisation. Le choix d'une enveloppe dépend de la
             fiscalité, de l'horizon et du besoin de disponibilité ; ce guide n'est pas un conseil
             personnalisé.
           </EnBref>
@@ -112,10 +115,10 @@ export default function GuideCapitalisationFrance() {
 
           <h2 id="existe">La retraite par capitalisation existe-t-elle en France ?</h2>
           <Reponse>
-            Oui, mais surtout sous forme facultative. Les régimes obligatoires de base et
-            complémentaires reposent sur la répartition ; la capitalisation vient en supplément,
-            via le PER, l'épargne salariale ou d'autres placements, et de façon obligatoire dans un
-            seul cas : le RAFP des agents de la fonction publique, créé en {F.rafpCreation}.
+            Oui. Elle n'est obligatoire que pour un public précis, les agents de la fonction
+            publique, via le RAFP créé en {F.rafpCreation}. Pour tous les autres, elle est facultative
+            et s'ajoute aux régimes de base et complémentaires, qui fonctionnent par répartition :
+            PER, épargne salariale et, au sens large, assurance-vie ou PEA.
           </Reponse>
           <Definition terme="Retraite par capitalisation">
             mécanisme dans lequel chaque épargnant constitue, par ses versements et leurs
@@ -127,7 +130,7 @@ export default function GuideCapitalisationFrance() {
             En France, la pension de la plupart des retraités provient donc de la répartition :
             régime général, régimes de la fonction publique, régimes des indépendants et retraites
             complémentaires comme l'Agirc-Arrco. Selon la DREES, les régimes obligatoires
-            fonctionnent par répartition, à l'exception du RAFP, et les dispositifs supplémentaires
+            fonctionnent par répartition, à de rares exceptions près, dont le RAFP, et les dispositifs supplémentaires
             fonctionnent uniquement par capitalisation. Ces derniers sont facultatifs, à quelques
             exceptions près : certains contrats d'entreprise sont obligatoires pour une catégorie
             de salariés (voir la partie sur le PER obligatoire).
@@ -158,14 +161,14 @@ export default function GuideCapitalisationFrance() {
             épargné.
           </p>
           <Tableau
-            legende="Cotisations 2024 aux dispositifs de retraite supplémentaire, en milliards d'euros (DREES, édition 2026, ordres de grandeur)"
+            legende="Cotisations 2024 aux dispositifs de retraite supplémentaire, en milliards d'euros (DREES, édition 2026, principaux dispositifs, ordres de grandeur arrondis : la somme peut différer du total de 21,4 Md€)"
             colonnes={["Dispositif", "Cotisations 2024", "Remarque"]}
             lignes={[
               ["PER individuel", md(D.perIndividuel), "Souscrit à titre personnel"],
               ["PER d'entreprise collectif et Perco", md(D.perCollectifEtPerco), "Épargne salariale, versements de l'employeur inclus"],
               ["PER obligatoire et contrats art. 82/83", md(D.perObligatoireEtArt82et83), "Réservé à des catégories de salariés"],
-              ["PERP", md(D.perp), "Contrats anciens, toujours alimentés"],
-              ["Contrats Madelin", md(D.madelin), "Contrats anciens des indépendants"],
+              ["PERP", md(D.perp), "Contrats anciens, non commercialisés depuis le " + V5_ANCIENS_PRODUITS.finCommercialisation],
+              ["Contrats Madelin", md(D.madelin), "Contrats anciens des indépendants, non commercialisés depuis le " + V5_ANCIENS_PRODUITS.finCommercialisation],
               ["Contrats « article 39 » (prestations définies)", md(D.art39), "Régimes d'entreprise à prestations définies"],
             ]}
           />
@@ -178,8 +181,8 @@ export default function GuideCapitalisationFrance() {
           <h2 id="per">Que sont le PER et les anciens contrats retraite ?</h2>
           <Reponse>
             Le plan d'épargne retraite (PER), créé par la loi PACTE et commercialisé depuis le{" "}
-            {F.perDateCommercialisation}, remplace les anciens produits d'épargne retraite pour les
-            nouveaux souscripteurs. Il comprend trois compartiments : individuel, collectif et
+            {F.perDateCommercialisation}, remplace les anciens produits d'épargne retraite, dont la
+            commercialisation a cessé le {V5_ANCIENS_PRODUITS.finCommercialisation}. Il comprend trois compartiments : individuel, collectif et
             obligatoire. Fin 2025, il cumulait {md(F.perEncoursMdEur)} d'encours (DG Trésor).
           </Reponse>
           <Definition terme="PER (plan d'épargne retraite)">
@@ -206,10 +209,12 @@ export default function GuideCapitalisationFrance() {
             bloquée, et la sortie est imposée selon des règles propres, détaillées dans le guide sur la{" "}
             <a href="/guide/fiscalite-sortie-per">fiscalité de la sortie du PER</a>.
           </p>
-          <h3>Et PERP, Madelin, Préfon ?</h3>
+          <h3>Et les anciens contrats (PERP, Madelin, contrats des agents publics) ?</h3>
           <p>
-            Les contrats antérieurs au PER (PERP, contrats Madelin, Préfon et d'autres) existent
-            encore pour leurs détenteurs : la DREES chiffre leurs cotisations 2024 (voir le tableau
+            Le PERP et les contrats Madelin ne sont plus commercialisés depuis le{" "}
+            {V5_ANCIENS_PRODUITS.finCommercialisation} (réforme issue de la loi PACTE) ; les contrats déjà ouverts sont
+            maintenus et peuvent être transférés vers un PER. Il existe aussi des contrats facultatifs
+            réservés aux agents publics, devenus des PER individuels. La DREES chiffre les cotisations 2024 des anciens contrats (voir le tableau
             plus haut). Leurs règles de transfert, de frais et de sortie varient d'un contrat à
             l'autre, et nous ne les détaillons pas ici : le contrat lui-même et l'organisme
             gestionnaire font foi. Pour les indépendants, voir{" "}
@@ -225,7 +230,7 @@ export default function GuideCapitalisationFrance() {
           <Reponse>
             L'épargne salariale (PEE, PER collectif) place des sommes issues de l'entreprise :
             intéressement, participation, abondement. Le RAFP est un régime obligatoire par
-            capitalisation pour les fonctionnaires. Dans les deux cas, l'épargnant a peu ou pas de
+            capitalisation pour les agents publics. Dans les deux cas, l'épargnant a peu ou pas de
             choix sur l'allocation, et les règles de disponibilité diffèrent du PER individuel.
           </Reponse>
           <h3>Épargne salariale</h3>
@@ -246,6 +251,8 @@ export default function GuideCapitalisationFrance() {
             décembre 2025. Son rendement annualisé depuis la création est de{" "}
             {fr(F.rafpRendementAnnualiseDepuisCreationPct)} % selon le même rapport : une
             performance passée de ce gestionnaire, qui ne préjuge pas de ses résultats futurs.
+            La prestation est versée en rente à partir d'un certain nombre de points acquis, et en
+            capital en dessous de ce seuil (règle fixée par décret).
             Pour comprendre ce que le RAFP change à la retraite d'un fonctionnaire, voir{" "}
             <a href="/guide/retraite-fonctionnaires-completer">compléter la retraite d'un fonctionnaire</a>{" "}
             et la page consacrée aux{" "}
@@ -287,14 +294,14 @@ export default function GuideCapitalisationFrance() {
           <p>
             L'immobilier locatif, direct ou via des parts de SCPI, relève d'une logique de revenus
             complémentaires plutôt que de capitalisation « retraite ». Il suppose de la concentration
-            (un bien, un marché), de la liquidité limitée et une fiscalité des revenus fonciers ou
-            des BIC. Nous y consacrons des guides dédiés :{" "}
+            (un bien, un marché), de la liquidité limitée et une fiscalité des revenus fonciers (SCPI, location nue) ou
+            des BIC (location meublée). Nous y consacrons des guides dédiés :{" "}
             <a href="/guide/immobilier-et-retraite-guide-complet">immobilier et retraite</a>,{" "}
             <a href="/guide/scpi-preparer-sa-retraite">SCPI et retraite</a> et{" "}
             <a href="/guide/lmnp-ou-locatif-nu">LMNP ou location nue</a>. Pour comparer des véhicules
             immobiliers, un lien vers un site partenaire du réseau :{" "}
-            <a href="https://immobilierpassif.com" target="_blank" rel="noopener noreferrer">immobilierpassif.com</a>
-            ; et, pour une souscription accompagnée, un autre lien vers un site partenaire du réseau :{" "}
+            <a href="https://immobilierpassif.com" target="_blank" rel="noopener noreferrer">immobilierpassif.com</a>{" "}
+            et, pour de l'information sur les SCPI, un autre site partenaire du réseau :{" "}
             <a href="https://scpirentable.fr" target="_blank" rel="noopener noreferrer">scpirentable.fr</a>.
             Ces liens ne constituent ni un classement ni une recommandation de produit.
           </p>
@@ -311,8 +318,8 @@ export default function GuideCapitalisationFrance() {
             dans les articles sur les fonds de pension. Un fonds de pension, au sens habituel, gère
             l'épargne de salariés ou d'adhérents pour leur verser une rente ou un capital. Le FRR,
             lui, est un outil de l'État dont les versements sont fixés par la loi. En termes de
-            comparaison internationale, l'OCDE distingue d'ailleurs les actifs de retraite
-            privés et les réserves publiques (voir notre page sur les{" "}
+            comparaison internationale, l'OCDE distingue d'ailleurs les actifs des prestataires
+            de retraite et les réserves publiques (voir notre page sur les{" "}
             <a href="/guide/retraite-par-capitalisation-pays-etrangers-enseignements">pays étrangers</a>).
           </p>
 
@@ -324,17 +331,17 @@ export default function GuideCapitalisationFrance() {
             les fiches officielles.
           </Reponse>
           <Tableau
-            legende="Comparatif des enveloppes de capitalisation en France (aperçu synthétique, règles de décembre 2026, À VÉRIFIER pour votre cas)"
+            legende="Comparatif des enveloppes de capitalisation en France (aperçu synthétique, règles en vigueur en décembre 2026, à vérifier selon votre situation)"
             colonnes={["Enveloppe", "Objectif", "Déduction à l'entrée", "Blocage", "Sortie", "Fiscalité (une ligne)", "Limites"]}
             lignes={[
-              ["PER individuel", "Retraite", "Oui, dans le plafond", "Jusqu'à la retraite (exceptions légales)", "Rente ou capital, selon le compartiment", "Versements déduits : imposés à la sortie ; gains soumis aux prélèvements sociaux (" + pct(PS.per) + ")", "Épargne indisponible ; effet dépendant de votre TMI"],
-              ["Épargne salariale (PEE, PER collectif)", "Épargne d'entreprise", "Selon les sommes (abondement)", "PEE : " + V4_EPARGNE_SALARIALE.delaiBlocagePeeAnnees + " ans ; PER collectif : retraite", "Capital ou rente", "Gains soumis aux prélèvements sociaux (" + pct(V4_EPARGNE_SALARIALE.psGainsPct) + ")", "Choix de supports limité, dépend de l'employeur"],
-              ["RAFP (fonctionnaires)", "Retraite additionnelle", "Cotisation obligatoire", "Jusqu'à la retraite", "Rente (en principe)", "Régime obligatoire : règles propres", "Pas de choix ; montant modeste selon les primes"],
-              ["Anciens contrats (PERP, Madelin, Préfon)", "Retraite", "Selon le contrat", "Selon le contrat", "Selon le contrat", "Selon le contrat", "Règles variables : se référer au contrat"],
+              ["PER individuel", "Retraite", "Oui, dans le plafond", "Jusqu'à la retraite (exceptions légales)", "Rente ou capital, selon le compartiment", "Versements déduits : barème à la sortie ; gains en capital : PFU " + pct(FISCALITE.pfuIR) + " + PS " + pct(PS.per) + " ; rente : régime des pensions si versements déduits", "Épargne indisponible ; effet dépendant de votre TMI"],
+              ["Épargne salariale (PEE, PER collectif)", "Épargne d'entreprise", "Intéressement, participation et abondement exonérés d'impôt sur le revenu ; versements volontaires sur PER collectif déductibles (plafond PER)", "PEE : " + V4_EPARGNE_SALARIALE.delaiBlocagePeeAnnees + " ans ; PER collectif : retraite", "Capital ou rente", "Gains soumis aux prélèvements sociaux (" + pct(V4_EPARGNE_SALARIALE.psGainsPct) + ")", "Choix de supports limité, dépend de l'employeur"],
+              ["RAFP (fonctionnaires)", "Retraite additionnelle", "Cotisation obligatoire", "Jusqu'à la retraite", "Rente, ou capital sous un seuil de points", "Régime obligatoire : règles propres", "Pas de choix ; montant modeste selon les primes"],
+              ["Anciens contrats (PERP, Madelin, autres)", "Retraite", "Selon le contrat", "Selon le contrat", "Selon le contrat", "Selon le contrat", "Règles variables : se référer au contrat"],
               ["Assurance-vie", "Épargne polyvalente, transmission", "Non", "Aucun (rachats possibles)", "Rachats ou rente viagère", "Après 8 ans : " + pct(FISCALITE.avTauxReduitApres8Ans) + " d'IR (cas éligibles), abattement ; PS " + pct(PS.assuranceVie), "Frais, offre variable, risque en unités de compte"],
               ["PEA", "Actions à long terme", "Non", "Retrait avant " + FISCALITE.peaExonerationIRApres + " ans : clôture (exceptions)", "Capital ou rente", "Après " + FISCALITE.peaExonerationIRApres + " ans : IR exonéré, PS " + pct(PS.pea), "Plafond de versements, actions uniquement"],
               ["Compte-titres ordinaire", "Épargne libre", "Non", "Aucun", "Cession à tout moment", "PFU environ " + pct(pfuTotal) + " sur les gains", "Pas d'avantage fiscal spécifique"],
-              ["Immobilier (SCPI, LMNP)", "Revenus complémentaires", "Non (cas particuliers)", "Faible liquidité", "Revenus ou revente", "Revenus fonciers ou BIC ; PS " + pct(PS.immobilier), "Concentration, liquidité, frais d'entrée"],
+              ["Immobilier (SCPI, LMNP)", "Revenus complémentaires", "Non (cas particuliers)", "Faible liquidité", "Revenus ou revente", "Revenus fonciers : PS " + pct(V5_LMNP_PS.revenusFonciersPct) + " ; BIC en LMNP : PS " + pct(V5_LMNP_PS.lmnpBicPct) + " ; plus-values immobilières : PS " + pct(PS.immobilier), "Concentration, liquidité, frais d'entrée"],
             ]}
           />
           <p>
@@ -349,7 +356,7 @@ export default function GuideCapitalisationFrance() {
 
           <h2 id="qui">Qui a une retraite par capitalisation ?</h2>
           <Reponse>
-            Les fonctionnaires, de façon obligatoire via le RAFP, et les salariés dont l'entreprise
+            Les agents publics, de façon obligatoire via le RAFP, et les salariés dont l'entreprise
             propose un PER collectif ou obligatoire. Tous les autres ne l'ont que s'ils épargnent
             eux-mêmes : indépendants, salariés, retraités. La capitalisation est donc inégalement
             répartie, selon le statut et la capacité d'épargne.
@@ -360,14 +367,14 @@ export default function GuideCapitalisationFrance() {
             lignes={[
               ["Fonctionnaire", "RAFP ; PER individuel", "RAFP : oui", "La part de primes détermine la base de cotisation du RAFP"],
               ["Salarié du privé", "Épargne salariale, PER collectif ou obligatoire, PER individuel", "Selon l'entreprise", "Vérifier les accords d'entreprise et l'abondement"],
-              ["Indépendant", "PER individuel, anciens contrats Madelin", "Non", "Pas de régime d'entreprise : l'épargne dépend de vous"],
+              ["Indépendant", "PER individuel, anciens contrats Madelin", "Non", "Régimes obligatoires propres (base, complémentaire), mais pas d'abondement d'entreprise : l'épargne supplémentaire dépend de vous"],
               ["Épargnant sans statut particulier", "Assurance-vie, PEA, compte-titres, PER", "Non", "Aucune obligation, aucune aide automatique"],
               ["Retraité", "Contrats existants ; placement du capital", "Non", "Le capital accumulé finance une partie de la retraite, avec risque de longévité"],
             ]}
           />
           <p>
             Cette diversité explique pourquoi le nombre de titulaires de PER ({fr(F.perTitulairesMillions)} millions)
-            ne dit rien du montant moyen épargné : beaucoup de comptes sont modestes. Pour les cadres,
+            ne dit rien du montant épargné par chacun. Pour les cadres,
             l'articulation avec la retraite complémentaire est détaillée dans{" "}
             <a href="/guide/retraite-complementaire-agirc-arrco-cadres-calcul">l'Agirc-Arrco des cadres</a>.
             Pour situer votre pension future, vous pouvez{" "}
@@ -386,7 +393,7 @@ export default function GuideCapitalisationFrance() {
               <strong>Avez-vous besoin de disponibilité ?</strong> Si l'épargne peut servir avant la
               retraite (projet, aléas), une enveloppe souple (assurance-vie, PEA après quelques
               années) limite le risque d'être bloqué. Si l'objectif est strictement la retraite, le
-              blocage du PER devient moins gênant, voire une discipline utile.
+              blocage du PER est moins gênant, mais il reste une contrainte (déblocages anticipés limités).
             </li>
             <li>
               <strong>Quelle est votre tranche marginale d'imposition ?</strong> La déduction à
@@ -429,8 +436,9 @@ export default function GuideCapitalisationFrance() {
           <Reponse>
             Dans l'exemple composite de Claire, {VERSEMENT} € par mois de 40 à {S.ageDepart} ans
             représentent {euros(totalVerse)} versés. Selon le rendement réel retenu (0, 2 ou 4 % par
-            an, hors inflation et net de frais), le capital va de {euros(scenarios[0].capital)} à{" "}
-            {euros(scenarios[2].capital)} en euros constants. Ce n'est pas une prévision.
+            an, hors inflation et net de frais), le capital serait d'environ {euros(arr(scenarios[0].capital))},{" "}
+            {euros(arr(scenarios[1].capital))} ou {euros(arr(scenarios[2].capital))} en euros constants. Un
+            rendement réel négatif, donc un capital inférieur aux versements, reste possible. Ce n'est pas une prévision.
           </Reponse>
           <div className="note">
             <p>
@@ -443,12 +451,12 @@ export default function GuideCapitalisationFrance() {
             </p>
           </div>
           <Tableau
-            legende="Capital constitué et complément mensuel soutenable, trois scénarios (euros constants, avant fiscalité de sortie)"
-            colonnes={["Scénario", "Rendement réel annuel", "Capital à " + S.ageDepart + " ans", "Complément mensuel pendant " + S.dureeRetraiteAnnees + " ans"]}
-            lignes={scenarios.map((s) => [s.nom, pct(s.r), euros(s.capital), euros(s.rente)])}
+            legende="Capital constitué et retrait mensuel possible, trois scénarios (euros constants, avant fiscalité de sortie ; capital épuisé à l'issue de la période de retrait)"
+            colonnes={["Scénario", "Rendement réel annuel", "Capital à " + S.ageDepart + " ans", "Retrait mensuel possible pendant " + S.dureeRetraiteAnnees + " ans (capital épuisé ensuite)"]}
+            lignes={scenarios.map((s) => [s.nom, pct(s.r), euros(arr(s.capital)), euros(s.rente)])}
           />
           <p>
-            Deux enseignements prudents. D'abord, l'écart entre les scénarios est considérable : la
+            Le scénario défavorable (0 % réel) n'est pas un plancher : un rendement réel négatif reste possible, et le capital serait alors inférieur, en pouvoir d'achat, aux sommes versées. Deux enseignements prudents. D'abord, l'écart entre les scénarios est considérable : la
             même épargne donne un complément mensuel de {euros(scenarios[0].rente)} dans le scénario
             défavorable et de {euros(scenarios[2].rente)} dans le scénario favorable. Ensuite, ces
             montants sont des compléments, pas des pensions : ils s'ajoutent à la pension de la
@@ -465,7 +473,7 @@ export default function GuideCapitalisationFrance() {
           </p>
           <ARetenir
             points={[
-              "La capitalisation existe en France sous forme facultative, avec un seul régime obligatoire : le RAFP.",
+              "La capitalisation existe en France sous forme facultative, avec, comme principal régime obligatoire par capitalisation, le RAFP.",
               "Selon la DREES, elle pèse environ " + F.partCotisationsSupplementairesPct + " % des cotisations et " + F.partPrestationsSupplementairesPct + " % des prestations en 2024.",
               "Le PER (" + md(F.perEncoursMdEur) + " d'encours, " + fr(F.perTitulairesMillions) + " M de titulaires) est l'enveloppe dédiée ; l'assurance-vie, le PEA et le compte-titres sont des enveloppes d'épargne polyvalentes.",
               "Le FRR n'est pas un fonds individuel ; l'Agirc-Arrco reste un régime par répartition.",
@@ -557,6 +565,7 @@ export default function GuideCapitalisationFrance() {
               ["/guide/fiscalite-retraite-par-capitalisation-per-assurance-vie-pea", "Fiscalité de la capitalisation : PER, assurance-vie, PEA"],
               ["/guide/preparer-sa-retraite-guide-complet", "Préparer sa retraite : le guide complet"],
               ["/guide/combien-epargner-par-mois-pour-la-retraite-selon-age", "Combien épargner par mois selon l'âge"],
+              ["/guide/completer-sa-retraite-sans-per", "Compléter sa retraite sans PER : les alternatives"],
               ["/simulateur-retraite", "Simulateur de retraite"],
             ]}
           />

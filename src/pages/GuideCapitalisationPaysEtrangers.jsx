@@ -11,7 +11,7 @@ import {
   Sources,
   LiensConnexes,
 } from "../components/Contenu.jsx";
-import { V5_PAYS, V5_FRANCE, V5_MAJ } from "../components/hypotheses.js";
+import { V5_PAYS, V5_PAYS_AUTRES, V5_FRANCE, V5_MAJ } from "../components/hypotheses.js";
 import { pickSources } from "../lib/capitalisation-sources.js";
 import { FAQ } from "../lib/capitalisation-faq/pays.js";
 
@@ -26,8 +26,8 @@ const PAYS_BAS = L("Pays-Bas");
 
 // Exemple calculé : écarts d'actifs et de taux de remplacement (lecture, pas causalité).
 const ratioDanemarkFrance = DANEMARK.actifsPibPct / FRANCE.actifsPibPct;
-const ratioMoyenneFrance = P.moyenneOcdeActifsPibPct / FRANCE.actifsPibPct;
 const ecartRemplacementFranceAustralie = FRANCE.remplacementNetPct - AUSTRALIE.remplacementNetPct;
+const ecartRemplacementPaysBasFrance = PAYS_BAS.remplacementNetPct - FRANCE.remplacementNetPct;
 const ecartRemplacementPaysBasDanemark = PAYS_BAS.remplacementNetPct - DANEMARK.remplacementNetPct;
 const un = (n) => n.toLocaleString("fr-FR", { minimumFractionDigits: 0, maximumFractionDigits: 1 });
 
@@ -71,7 +71,8 @@ export default function GuideCapitalisationPaysEtrangers() {
             selon l'OCDE (Pensions at a Glance 2025), les actifs de retraite représentent{" "}
             {fr(DANEMARK.actifsPibPct)} % du PIB au Danemark, {fr(PAYS_BAS.actifsPibPct)} % aux
             Pays-Bas et {fr(AUSTRALIE.actifsPibPct)} % en Australie, contre {fr(FRANCE.actifsPibPct)} %
-            en France et {fr(P.moyenneOcdeActifsPibPct)} % en moyenne dans l'OCDE. Aucun pays ne
+            en France ; l'ensemble de la zone OCDE atteint {fr(P.moyenneOcdeActifsPibPct)} % (agrégat pondéré, tiré par
+            les États-Unis). Aucun des pays étudiés ici ne
             repose sur la seule capitalisation : la plupart combinent une pension publique, une
             part obligatoire ou quasi obligatoire et de l'épargne individuelle. Ces systèmes ne sont
             pas directement transposables, et les taux de remplacement ne sont pas strictement
@@ -96,12 +97,13 @@ export default function GuideCapitalisationPaysEtrangers() {
           <Reponse>
             Selon l'OCDE (Pensions at a Glance 2025), les actifs de retraite varient de{" "}
             {fr(L("Allemagne").actifsPibPct)} % du PIB en Allemagne à {fr(DANEMARK.actifsPibPct)} % au
-            Danemark, pour une moyenne de {fr(P.moyenneOcdeActifsPibPct)} %. Les taux de remplacement
+            Danemark ; pour l'ensemble de la zone OCDE, le rapport entre actifs totaux et somme des PIB est de{" "}
+            {fr(P.moyenneOcdeActifsPibPct)} %, un chiffre tiré par les États-Unis (71 % des actifs). Les taux de remplacement
             net, eux, s'écartent moins et ne sont pas liés de façon simple au poids des actifs.
           </Reponse>
           <Definition terme="Actifs de retraite en % du PIB">
-            valeur des actifs détenus par les fonds de pension et autres prestataires de retraite
-            privés, rapportée au produit intérieur brut du pays. C'est un indicateur du poids de la
+            valeur des actifs détenus par les fonds de pension, contrats d'assurance retraite et autres
+            prestataires de retraite, hors réserves publiques des régimes par répartition, rapportée au produit intérieur brut du pays. C'est un indicateur du poids de la
             capitalisation, pas du niveau des pensions.
           </Definition>
           <Definition terme="Taux de remplacement net">
@@ -114,7 +116,7 @@ export default function GuideCapitalisationPaysEtrangers() {
             colonnes={["Pays", "Actifs de retraite, % du PIB", "Taux de remplacement net", "Âge de pension (modèle OCDE)"]}
             lignes={[
               ...P.lignes.map((l) => [l.pays, fr(l.actifsPibPct) + " %", fr(l.remplacementNetPct) + " %", l.agePension + " ans"]),
-              ["Moyenne OCDE", fr(P.moyenneOcdeActifsPibPct) + " %", fr(P.moyenneOcdeRemplacementNetPct) + " %", "n.a."],
+              ["Ensemble OCDE (agrégé)", fr(P.moyenneOcdeActifsPibPct) + " %", fr(P.moyenneOcdeRemplacementNetPct) + " %", "n.a."],
             ]}
           />
           <div className="note">
@@ -169,9 +171,8 @@ export default function GuideCapitalisationPaysEtrangers() {
             Les Pays-Bas combinent des fonds professionnels collectifs et une pension publique. Le
             système est en pleine réforme : la loi sur l'avenir des pensions, en vigueur depuis le 1er
             juillet 2023, organise le passage vers de nouveaux contrats à cotisations définies, avec
-            une date limite de transition fixée au {P.paysBasTransitionLimite.split(" (")[0]}. Ce calendrier a déjà été
-            ajusté et dépend de sources secondaires dans notre veille : à vérifier avant toute
-            reprise. Le taux de remplacement net de l'OCDE est de {fr(PAYS_BAS.remplacementNetPct)} %, le
+            une date limite de transition fixée au {P.paysBasTransitionLimite.split(" (")[0]}. Ce calendrier, plusieurs fois ajusté, s'étend jusqu'en 2028 selon les informations
+            disponibles à la date de publication. Le taux de remplacement net de l'OCDE est de {fr(PAYS_BAS.remplacementNetPct)} %, le
             plus élevé du tableau, pour un âge de pension de {PAYS_BAS.agePension} ans dans le modèle.
           </p>
           <h3>Danemark</h3>
@@ -179,8 +180,7 @@ export default function GuideCapitalisationPaysEtrangers() {
             Le Danemark présente le niveau d'actifs le plus élevé ({fr(DANEMARK.actifsPibPct)} % du
             PIB) et un taux de remplacement net de {fr(DANEMARK.remplacementNetPct)} %, pour un âge de
             pension de {DANEMARK.agePension} ans dans le modèle de l'OCDE : un âge relevé, qui fait
-            partie de la comparaison. Nous ne détaillons pas ici les règles danoises faute de source
-            primaire lue ; les chiffres cités sont ceux de l'OCDE.
+            partie de la comparaison. Nous nous limitons ici aux chiffres de l'OCDE.
           </p>
 
           <h2 id="suede">Que fait la Suède ?</h2>
@@ -215,36 +215,35 @@ export default function GuideCapitalisationPaysEtrangers() {
             L'auto-enrolment est un exemple de « nudge » : l'adhésion est la règle par défaut, le
             salarié pouvant en sortir. Les actifs de retraite représentent {fr(L("Royaume-Uni").actifsPibPct)} %
             du PIB, et le taux de remplacement net de l'OCDE est de {fr(L("Royaume-Uni").remplacementNetPct)} %. Une
-            seconde Pensions Commission, créée en 2025, a publié un rapport intérimaire en 2026 qui
-            conclut, selon le gouvernement britannique, à une sous-épargne de nombreux actifs ; son
-            rapport final est attendu au printemps 2027. Nous n'avons pas relu son contenu en détail.
+            seconde Pensions Commission, créée en 2025, doit rendre son rapport final au printemps 2027.
           </p>
 
           <h2 id="australie-chili">Australie et Chili : quelles obligations ?</h2>
           <Reponse>
             L'Australie impose une cotisation employeur de {fr(P.australieSuperGuaranteePct)} % depuis le
             1er juillet 2025 (super guarantee). Le Chili a réformé en 2025 son système de comptes
-            individuels : une nouvelle cotisation employeur s'ajoute, pour atteindre à terme{" "}
-            {fr(P.chiliCotisationEmployeurTotalPct)} %, avec une composante de redistribution.
+            individuels : une nouvelle cotisation employeur s'ajoute à la cotisation salariale de 10 %, pour atteindre
+            {" "}{fr(P.chiliCotisationEmployeurTotalPct)} % du salaire à terme, avec une composante de redistribution.
           </Reponse>
           <h3>Australie</h3>
           <p>
             Les actifs de retraite atteignent {fr(AUSTRALIE.actifsPibPct)} % du PIB. Le taux de
             remplacement net de l'OCDE est de {fr(AUSTRALIE.remplacementNetPct)} % pour l'homme au
             salaire moyen, l'OCDE présentant aussi une valeur pour les femmes. Le taux de
-            cotisation de {fr(P.australieSuperGuaranteePct)} % est, d'après nos sources secondaires,
-            le dernier relèvement légiféré.
+            cotisation de {fr(P.australieSuperGuaranteePct)} % est, selon les informations publiques
+            disponibles à la date de mise à jour, le dernier relèvement légiféré.
           </p>
           <h3>Chili</h3>
           <p>
-            La loi n° 21.735 (2025) ajoute une cotisation employeur de {P.chiliCotisationEmployeurNouvellePct} %,
-            en montée en charge progressive, à la cotisation existante de 1,5 %, soit{" "}
-            {fr(P.chiliCotisationEmployeurTotalPct)} % au total à terme, selon la note technique du
-            gouvernement chilien. Elle introduit aussi une composante de redistribution : l'OCDE
+            La loi n° 21.735 (2025) crée une cotisation employeur qui atteindra{" "}
+            {fr(P.chiliCotisationEmployeurTotalPct)} % du salaire en 2033 (dont 4,5 % vers les comptes
+            individuels et le reste vers un nouveau Seguro Social), en plus de la cotisation salariale
+            de 10 % aux comptes individuels ; elle absorbe l'ancienne prime d'assurance
+            invalidité-survie, selon la note technique du gouvernement chilien. Elle introduit aussi une composante de redistribution : l'OCDE
             parle de réforme systémique. Les actifs représentent {fr(L("Chili").actifsPibPct)} % du
             PIB, et le taux de remplacement net est de {fr(L("Chili").remplacementNetPct)} % pour les
-            hommes. Cette réforme montre qu'un système de comptes individuels peut être corrigé quand
-            les pensions sont jugées insuffisantes.
+            hommes. Cette réforme montre qu'un système de comptes individuels peut être réformé lorsque le
+            législateur estime les pensions insuffisantes, comme l'indique l'exposé de la loi.
           </p>
 
           <h2 id="norvege">La Norvège a-t-elle un fonds de pension ?</h2>
@@ -258,28 +257,29 @@ export default function GuideCapitalisationPaysEtrangers() {
             NBIM publie chaque année ses résultats, qui concernent la performance d'un fonds
             souverain (voir le communiqué sur les résultats 2025). Cette performance n'est pas celle
             d'un système de retraite : elle ne dit rien des pensions des Norvégiens. Nous ne reprenons
-            donc pas de chiffre sur ce fonds dans notre tableau, et nous ne savons pas dans quelle
-            mesure l'OCDE l'intègre dans les actifs de retraite norvégiens.
+            donc pas de chiffre sur ce fonds dans notre tableau et nous nous limitons ici aux
+            chiffres de l'OCDE.
           </p>
 
           <h2 id="etats-unis-canada">Et les États-Unis et le Canada ?</h2>
           <Reponse>
             Les États-Unis et le Canada associent une pension publique à une épargne retraite
-            d'employeur ou individuelle, à fort poids de la capitalisation. L'OCDE les situe parmi les
-            pays aux actifs de retraite les plus élevés. Leurs mécanismes sont propres à chaque pays
+            d'employeur ou individuelle, à fort poids de la capitalisation. Selon l'OCDE, leurs actifs
+            de retraite atteignent {fr(V5_PAYS_AUTRES.etatsUnisActifsPibPct)} % du PIB aux États-Unis et{" "}
+            {fr(V5_PAYS_AUTRES.canadaActifsPibPct)} % au Canada. Leurs mécanismes sont propres à chaque pays
             et ne se transposent pas tels quels.
           </Reponse>
           <p>
             Nous ne détaillons pas ces deux pays ici : leurs systèmes (comptes d'employeur,
             comptes individuels, régimes publics) relèvent d'une fiscalité et d'un droit du travail
-            spécifiques, et nous n'avons pas relu de source primaire dédiée. Les chiffres complets
+            spécifiques, et nous nous limitons ici aux chiffres de l'OCDE. Les chiffres complets
             figurent dans les tableaux de l'OCDE cités en source.
           </p>
 
           <h2 id="france">Où se situe la France ?</h2>
           <Reponse>
             Selon l'OCDE, les actifs de retraite de la France représentent {fr(FRANCE.actifsPibPct)} %
-            du PIB, contre {fr(P.moyenneOcdeActifsPibPct)} % en moyenne dans l'OCDE, auxquels
+            du PIB, contre {fr(P.moyenneOcdeActifsPibPct)} % pour l'ensemble de la zone OCDE (agrégat pondéré), auxquels
             s'ajoutent des réserves publiques de {fr(P.reservesPubliquesFrancePibPct)} % du PIB. Le
             taux de remplacement net est de {fr(FRANCE.remplacementNetPct)} %.
           </Reponse>
@@ -350,9 +350,10 @@ export default function GuideCapitalisationPaysEtrangers() {
           <h2 id="exemple">Que montre un calcul simple sur ces chiffres ?</h2>
           <Reponse>
             Rapportés à la France, les actifs de retraite sont environ {un(ratioDanemarkFrance)} fois
-            plus élevés au Danemark et {un(ratioMoyenneFrance)} fois plus élevés dans la moyenne de
-            l'OCDE. Pourtant, le taux de remplacement net de la France est supérieur de{" "}
-            {un(ecartRemplacementFranceAustralie)} points à celui de l'Australie.
+            plus élevés au Danemark, alors que la moitié des pays de l'OCDE sont sous{" "}
+            {V5_PAYS_AUTRES.ocdeMedianeSousPct} % du PIB. Le taux de remplacement net de la France est supérieur de{" "}
+            {un(ecartRemplacementFranceAustralie)} points à celui de l'Australie, mais inférieur de{" "}
+            {un(ecartRemplacementPaysBasFrance)} points à celui des Pays-Bas.
           </Reponse>
           <div className="note">
             <p>
@@ -400,17 +401,17 @@ export default function GuideCapitalisationPaysEtrangers() {
           <h2 id="incertitudes">Ce que nous ne savons pas</h2>
           <Reponse>
             Nous ne savons pas comment ces systèmes évolueront, ni si leurs réformes en cours
-            atteindront leurs objectifs. Plusieurs informations reposent sur des sources secondaires
-            (calendrier néerlandais, rapport de la Pensions Commission) ou n'ont pas été relues en
-            détail. Les chiffres sont datés de décembre 2026.
+            atteindront leurs objectifs. Plusieurs calendriers (Pays-Bas, Royaume-Uni) peuvent encore
+            être ajustés. Les chiffres sont datés de décembre 2026.
           </Reponse>
           <p>
             Les actifs et les taux de remplacement sont ceux de l'édition 2025 de l'OCDE ; une
             édition plus récente pourra les modifier, d'autant que les données ont des millésimes
             différents selon les pays (fin 2024 ou dernière année disponible). Selon l'OCDE (Pensions
             Outlook 2026), les actifs de retraite de l'ensemble de ses pays atteignent{" "}
-            {fr(P.actifsOcde2025PibPct)} % du PIB fin 2025 : le tableau ci-dessus utilise la série
-            du Pensions at a Glance 2025, d'où une moyenne de {fr(P.moyenneOcdeActifsPibPct)} %.
+            {fr(P.actifsOcde2025PibPct)} % du PIB fin 2025, réserves publiques comprises ; le tableau
+            ci-dessus (Pensions at a Glance 2025, fin 2024) ne retient que les actifs des prestataires
+            de retraite, hors réserves publiques, d'où {fr(P.moyenneOcdeActifsPibPct)} %.
           </p>
 
           <FaqSection items={FAQ} />

@@ -3,19 +3,19 @@ import { AGIRC_ARRCO, CADRE_FONCTIONNAIRE, V5_FRANCE, euros } from "../../compon
 export const FAQ = [
   {
     q: "La retraite des fonctionnaires est-elle par capitalisation ?",
-    a: `Pour l'essentiel, non : la pension civile est financée par répartition. Seule exception, le régime additionnel de la fonction publique (RAFP), obligatoire depuis ${V5_FRANCE.rafpCreation}, fonctionne par capitalisation sur une partie des primes. Selon l'ERAFP (rapport annuel 2025), il comptait ${V5_FRANCE.rafpAgentsCotisantsMillions.toLocaleString("fr-FR")} millions d'agents cotisants.`,
+    a: `Pour l'essentiel, non : la pension civile est financée par répartition. Selon la DREES, les régimes obligatoires fonctionnent par répartition à de rares exceptions près, par exemple le régime additionnel de la fonction publique (RAFP), obligatoire depuis ${V5_FRANCE.rafpCreation}, qui fonctionne par capitalisation sur une partie des primes. Au-delà d'un certain nombre de points, sa prestation est versée en rente ; en dessous, en capital. Selon l'ERAFP (rapport annuel 2025), il comptait ${V5_FRANCE.rafpAgentsCotisantsMillions.toLocaleString("fr-FR")} millions d'agents cotisants.`,
   },
   {
     q: "Pourquoi les primes ne comptent-elles pas dans la pension d'un fonctionnaire ?",
     a: `La pension civile se calcule sur le traitement indiciaire brut détenu depuis au moins ${CADRE_FONCTIONNAIRE.moisReferenceFonctionnaire} mois, au taux maximal de ${CADRE_FONCTIONNAIRE.tauxLiquidationMaxFonctionnaire} %, et non sur les primes. Une partie de celles-ci donne des droits au RAFP, dans la limite de ses règles. Plus la part de primes est élevée, plus le taux de remplacement global baisse.`,
   },
   {
-    q: "Un fonctionnaire peut-il ouvrir un PER ?",
-    a: "Oui : tout résident peut ouvrir un PER individuel, y compris un agent public, avec la déduction des versements dans la limite du plafond. Certaines associations proposent aussi des contrats dédiés à la fonction publique, dont les conditions de versement et de sortie varient. Il faut comparer frais, supports et modalités de sortie dans la notice avant de choisir.",
+    q: "Quel statut a le plus besoin de capitaliser ?",
+    a: "Aucun statut n'a un besoin universel : cela dépend de l'écart entre la pension estimée et le niveau de vie visé. Le fonctionnaire dont la part de primes est élevée, le cadre dont le salaire dépasse nettement le plafond de la sécurité sociale et l'indépendant sans épargne d'entreprise ont chacun un écart propre, qui se chiffre à partir du relevé de carrière et d'info-retraite.fr.",
   },
   {
-    q: "Un indépendant peut-il encore souscrire un contrat Madelin ?",
-    a: "Les contrats Madelin existants continuent de fonctionner selon leurs conditions, mais la création du PER par la loi PACTE (2019) a mis fin à leur commercialisation pour de nouveaux contrats. Un indépendant qui démarre aujourd'hui ouvre en général un PER individuel. Les règles de transfert d'un Madelin vers un PER se vérifient contrat par contrat.",
+    q: "Fonctionnaire : PER individuel ou PER réservé aux agents publics, que choisir ?",
+    a: "Les deux sont des PER individuels, avec la déduction des versements dans la limite du plafond. Certaines associations proposent un PER réservé aux agents publics (actuels ou anciens) et à leurs conjoints, qui fonctionne souvent en points ; les conditions de versement, de frais et de sortie varient. Il faut comparer frais, supports et modalités de sortie dans la notice avant de choisir.",
   },
   {
     q: "Un cadre du privé a-t-il intérêt à capitaliser pour sa retraite ?",

@@ -10,6 +10,7 @@ import {
   FaqSection,
   Sources,
   LiensConnexes,
+  ConventionCalcul,
 } from "../components/Contenu.jsx";
 import {
   V5_MAJ,
@@ -19,7 +20,6 @@ import {
   V5_PAYS,
   V5_RISQUES,
   V5_SCENARIOS,
-  V5_CALENDRIER,
   V5_PILIER_ILLUSTRATION,
   FRAIS_TYPES,
   FISCALITE,
@@ -149,26 +149,25 @@ export default function GuidePilierCapitalisation() {
       <section className="section">
         <div className="container prose">
           <EnBref>
-            La retraite par capitalisation consiste à épargner pour soi-même pendant sa vie
-            active : les sommes sont placées, produisent des revenus, et le capital accumulé
-            finance sa propre retraite, en rente ou en capital. En France, elle reste un
-            complément de la retraite par répartition : selon la DREES (édition 2026, données
-            2024), la retraite supplémentaire représente environ{" "}
+            Avec la capitalisation, votre complément de retraite vient de ce que vous avez mis de
+            côté et fait fructifier, et non des cotisations des actifs du moment. En France, c'est
+            un étage d'appoint : selon la DREES (édition 2026, données 2024), la retraite
+            supplémentaire représente environ{" "}
             {pct(V5_FRANCE.partCotisationsSupplementairesPct)} des cotisations et{" "}
             {pct(V5_FRANCE.partPrestationsSupplementairesPct)} des prestations de retraite. Le PER,
             son principal outil, totalise {md(V5_FRANCE.perEncoursMdEur)} d'encours fin 2025 selon
             la DG Trésor. Selon le COR (rapport de juin 2026), le système par répartition
             présenterait un besoin de financement de {pts(V5_COR.soldeProjetePtPib[2070])} points
-            de PIB en 2070 dans le scénario de référence, ce qui appelle des ajustements, pas sa
-            disparition. Capitaliser expose à la perte en capital, à l'inflation et aux frais :
+            de PIB en 2070 dans le scénario de référence ; aucune projection officielle n'envisage
+            sa disparition. Capitaliser expose à la perte en capital, à l'inflation et aux frais :
             sur {P.dureeFraisAnnees} ans, passer de {pct(S.fraisAnnuelsComparaisonPct.faibles)} à{" "}
-            {pct(S.fraisAnnuelsComparaisonPct.eleves)} de frais annuels réduit le capital final
-            d'environ {Math.round(partPerdue)} % dans notre illustration.
+            {pct(S.fraisAnnuelsComparaisonPct.eleves)} de frais annuels ({pct(S.fraisAnnuelsComparaisonPct.eleves - S.fraisAnnuelsComparaisonPct.faibles)} d'écart) réduit le
+            capital final d'environ {Math.round(partPerdue)} % dans cet exemple.
           </EnBref>
 
           <p>
             « Faut-il se constituer sa propre retraite par capitalisation, et si oui, avec quoi
-            et combien ? » C'est la question que nous posent le plus souvent les épargnants de 35
+            et combien ? » C'est une question fréquente chez les épargnants de 35
             à 55 ans, surtout quand le sujet revient dans l'actualité. Prenons Claire, {P.ageExemple} ans,
             salariée cadre, exemple illustratif sans lien avec un cas réel : elle a lu que « la
             retraite par répartition va disparaître », hésite entre un PER, une assurance-vie et
@@ -185,17 +184,17 @@ export default function GuidePilierCapitalisation() {
           {/* ------------------------------------------------------------ */}
           <h2 id="definition">Qu'est-ce que la retraite par capitalisation ?</h2>
           <Reponse>
-            La retraite par capitalisation est un mode de financement des retraites dans lequel
-            chaque assuré, seul ou via son employeur, accumule pendant sa vie active un capital
-            placé sur les marchés financiers ou immobiliers. À la retraite, ce capital et ses
-            revenus lui sont reversés, sous forme de rente viagère, de capital ou de retraits
-            progressifs.
+            Dans un système par capitalisation, ce que vous versez pendant votre carrière, seul ou
+            avec votre employeur, est placé sur un compte à votre nom ou dans un fonds collectif.
+            Votre retraite dépend ensuite de trois choses : les sommes versées, leur rendement net
+            de frais et la durée de placement, et non des cotisations des actifs du moment. Le
+            capital est servi en rente viagère, en une fois ou par retraits programmés.
           </Reponse>
           <Definition terme="Retraite par capitalisation">
-            mode de financement où les cotisations ou versements d'une personne sont placés et
-            accumulés sur un compte (individuel ou collectif) pendant sa vie active, puis servent
-            à payer sa propre retraite. Le montant final dépend des sommes versées, de la durée,
-            du rendement des placements, des frais et de la fiscalité.
+            organisation où chaque personne finance sa pension avec ses propres versements,
+            investis pendant sa carrière sur un compte individuel ou collectif. Le montant final
+            n'est pas défini à l'avance : il dépend des sommes versées, de la durée, du rendement
+            des placements, des frais et de la fiscalité.
           </Definition>
           <p>
             Le mot « capitalisation » renvoie à l'idée que les intérêts, dividendes et loyers
@@ -236,6 +235,7 @@ export default function GuidePilierCapitalisation() {
             assurance-vie, PEA, épargne salariale), investie sur des supports plus ou moins
             risqués : fonds en euros, fonds obligataires, fonds actions ou ETF, SCPI.
           </p>
+          <ConventionCalcul />
           <p>
             Ordre de grandeur, sur hypothèses illustratives : {euros(vRef)} versés chaque mois
             pendant {S.dureeRetraiteAnnees} ans représentent {euros(vRef * 12 * S.dureeRetraiteAnnees)}{" "}
@@ -276,7 +276,7 @@ export default function GuidePilierCapitalisation() {
             Exemple illustratif, sans lien avec un cas réel. Un capital de{" "}
             {euros(capitalDecaissement)} à {S.ageDepart} ans, converti en rente viagère à un taux de
             conversion de {pct(tauxConv)} (ordre de grandeur indicatif des barèmes d'assureurs,
-            qui varie selon le contrat, l'âge et les options), donne environ{" "}
+            qui varie selon le contrat, l'âge et les options), donnerait environ{" "}
             {euros(renteViagereMensuelle)} par mois à vie. Le même capital, laissé placé à{" "}
             {pct(S.median.rendementReelPct)} de rendement réel et retiré par mensualités constantes
             sur {S.dureeRetraiteAnnees} ans, permet environ {euros(retraitMensuel)} par mois en euros
@@ -343,8 +343,8 @@ export default function GuidePilierCapitalisation() {
           {/* ------------------------------------------------------------ */}
           <h2 id="france">La retraite par capitalisation existe-t-elle en France ?</h2>
           <Reponse>
-            Oui, mais comme complément. Les régimes obligatoires fonctionnent par répartition, à
-            l'exception du RAFP des fonctionnaires. Selon la DREES (édition 2026, données 2024), la
+            Oui, mais comme complément. Selon la DREES, les régimes obligatoires fonctionnent par répartition, à
+            de rares exceptions près, dont le RAFP des fonctionnaires. Selon la DREES (édition 2026, données 2024), la
             retraite supplémentaire par capitalisation représente environ{" "}
             {pct(V5_FRANCE.partCotisationsSupplementairesPct)} des cotisations retraite et{" "}
             {pct(V5_FRANCE.partPrestationsSupplementairesPct)} des prestations versées.
@@ -375,7 +375,7 @@ export default function GuidePilierCapitalisation() {
               {md(V5_FRANCE.perObligatoireMdEur)} en PER obligatoire d'entreprise.
             </li>
             <li>
-              <strong>Le RAFP</strong> (retraite additionnelle de la fonction publique) : seul
+              <strong>Le RAFP</strong> (retraite additionnelle de la fonction publique) : principal
               régime obligatoire par capitalisation, créé en {V5_FRANCE.rafpCreation}. Son actif net
               atteint {md(V5_FRANCE.rafpActifNetMdEur)} en valeur économique fin 2025 et{" "}
               {nb(V5_FRANCE.rafpAgentsCotisantsMillions)} millions d'agents y ont cotisé, selon son
@@ -414,7 +414,7 @@ export default function GuidePilierCapitalisation() {
           <Reponse>
             Quatre familles dominent : le PER (déduction fiscale à l'entrée, argent bloqué jusqu'à
             la retraite sauf exceptions), l'assurance-vie (souplesse, fiscalité allégée après huit
-            ans, transmission), le PEA (actions européennes, exonération d'impôt sur les gains après
+            ans, transmission), le PEA (actions européennes, exonération d'impôt sur le revenu sur les gains après
             cinq ans) et l'épargne salariale. L'immobilier locatif ou les SCPI complètent souvent.
           </Reponse>
           <Tableau
@@ -424,7 +424,7 @@ export default function GuidePilierCapitalisation() {
               ["PER individuel", "Versements déductibles du revenu imposable, dans un plafond", "Bloqué jusqu'à la retraite, sauf cas de déblocage anticipé (dont résidence principale)", "Imposition à la sortie ; intérêt faible si le taux marginal d'imposition est bas"],
               ["PER d'entreprise (collectif, obligatoire)", "Abondement ou cotisations de l'employeur", "Bloqué jusqu'à la retraite, sauf exceptions", "Choix de supports limité ; dépend de l'employeur"],
               ["Assurance-vie", "Souplesse, fiscalité allégée après 8 ans, transmission", "Disponible à tout moment (rachat)", "Pas d'avantage à l'entrée ; frais variables selon les contrats"],
-              ["PEA", "Gains exonérés d'impôt sur le revenu après 5 ans", "Retraits possibles ; avant 5 ans, conséquences fiscales", `Actions européennes ; plafond de versements de ${euros(ENVELOPPES_NOV2026.peaPlafondVersements)}`],
+              ["PEA", "Gains exonérés d'impôt sur le revenu après 5 ans", "Retraits possibles sans clôture après 5 ans ; avant, un retrait entraîne en principe la clôture du plan (sauf exceptions) et l'imposition des gains", `Actions européennes ; plafond de versements de ${euros(ENVELOPPES_NOV2026.peaPlafondVersements)}`],
               ["Épargne salariale (PEE)", "Abondement de l'employeur, participation, intéressement", "Bloqué 5 ans en général, sauf cas de déblocage", "Fonds proposés par l'entreprise, parfois coûteux"],
               ["Immobilier locatif, SCPI", "Revenus réguliers, actif tangible", "Faible liquidité ; délai de revente", "Frais d'entrée élevés, gestion, fiscalité des loyers"],
             ]}
@@ -433,8 +433,8 @@ export default function GuidePilierCapitalisation() {
             Aucune enveloppe n'est « la meilleure » dans l'absolu. Le PER est surtout intéressant
             quand le taux marginal d'imposition est élevé pendant la vie active et devrait baisser
             à la retraite ; l'assurance-vie convient mieux à qui veut garder l'accès à son argent
-            ou préparer une transmission ; le PEA est un outil efficace pour la part actions à long
-            terme. Notre comparatif{" "}
+            ou préparer une transmission ; le PEA est adapté à la part actions européennes à long
+            terme, avec un risque de perte en capital. Notre comparatif{" "}
             <a href="/guide/per-vs-assurance-vie-retraite">PER ou assurance-vie pour la retraite</a>{" "}
             détaille l'arbitrage le plus fréquent, et{" "}
             <a href="/guide/pea-ou-per-pour-la-retraite">PEA ou PER pour la retraite</a> le second.
@@ -450,21 +450,21 @@ export default function GuidePilierCapitalisation() {
           <Reponse>
             Presque tous les pays de l'OCDE combinent répartition et capitalisation, dans des
             proportions très variables. Selon l'OCDE (Pensions at a Glance 2025), les actifs de
-            retraite dépassent le PIB au Danemark, aux Pays-Bas, en Australie et en
+            retraite dépassent le PIB dans huit pays de l'OCDE, dont le Danemark, les Pays-Bas, l'Australie et la
             Suède, contre {pct(france.actifsPibPct)} du PIB en France, où la répartition domine.
           </Reponse>
-          <Tableau
-            legende="Actifs de retraite et taux de remplacement : quelques pays (OCDE, Pensions at a Glance 2025)"
-            colonnes={["Pays", "Actifs de retraite (% du PIB)", "Taux de remplacement net, salaire moyen", "Âge de pension du modèle OCDE"]}
-            lignes={V5_PAYS.lignes.map((l) => [l.pays, pct(l.actifsPibPct), pct(l.remplacementNetPct), `${l.agePension} ans`])}
-          />
           <p>
             Lecture : les actifs de retraite sont ceux des fonds de pension et autres prestataires
-            de retraite, fin 2024 ou dernière année disponible ; la moyenne de l'OCDE est de{" "}
-            {pct(V5_PAYS.moyenneOcdeActifsPibPct)} du PIB. Le taux de remplacement net est celui que
-            l'OCDE calcule pour une carrière complète au salaire moyen, régimes obligatoires
-            uniquement (moyenne OCDE : {pct(V5_PAYS.moyenneOcdeRemplacementNetPct)}). Ces taux ne
-            sont pas strictement comparables d'un pays à l'autre.
+            de retraite, fin 2024 ou dernière année disponible, hors réserves publiques. Ils
+            atteignent {pct(V5_PAYS.lignes[0].actifsPibPct)} du PIB au Danemark et{" "}
+            {pct(V5_PAYS.lignes[1].actifsPibPct)} aux Pays-Bas, contre {pct(france.actifsPibPct)} en
+            France ({pct(V5_PAYS.reservesPubliquesFrancePibPct)} avec les réserves publiques). L'ensemble de la
+            zone OCDE atteint {pct(V5_PAYS.moyenneOcdeActifsPibPct)} du PIB : c'est un agrégat
+            (actifs totaux rapportés à la somme des PIB), tiré par les États-Unis, et non la
+            situation d'un pays moyen. Les taux de remplacement nets de l'OCDE (carrière complète au
+            salaire moyen, régimes obligatoires) ne sont pas strictement comparables d'un pays à
+            l'autre. Le tableau des huit pays est dans{" "}
+            <a href="/guide/retraite-par-capitalisation-pays-etrangers-enseignements">retraite par capitalisation à l'étranger : pays et enseignements</a>.
           </p>
           <p>
             Trois enseignements prudents ressortent. D'abord, un stock élevé de capitalisation ne
@@ -478,9 +478,7 @@ export default function GuidePilierCapitalisation() {
             combine une pension en compte notionnel (répartition, {pct(V5_PAYS.suedeCotisationNotionnellePct)}{" "}
             de cotisation) et une part capitalisée ({pct(V5_PAYS.suedeCotisationPremiumPct)}),
             les Pays-Bas basculent vers des contrats à cotisations définies, le Chili a réformé
-            son système en 2025 en ajoutant une cotisation employeur. Le détail, pays par pays, est
-            dans{" "}
-            <a href="/guide/retraite-par-capitalisation-pays-etrangers-enseignements">retraite par capitalisation à l'étranger : pays et enseignements</a>.
+            son système en 2025 en ajoutant une cotisation employeur.
           </p>
 
           {/* ------------------------------------------------------------ */}
@@ -489,7 +487,7 @@ export default function GuidePilierCapitalisation() {
             Selon le COR (rapport de juin 2026), le système resterait en besoin de financement
             dans tous ses scénarios, de {pts(V5_COR.soldeProjete2070Variantes.productivite10)} à{" "}
             {pts(V5_COR.soldeProjete2070Variantes.productivite04)} points de PIB en 2070, et la
-            pension moyenne baisserait par rapport aux revenus d'activité. Aucune projection
+            pension moyenne baisserait par rapport aux revenus d'activité, à législation inchangée. Aucune projection
             officielle n'annonce sa disparition : le système peut s'ajuster par plusieurs leviers.
           </Reponse>
           <p>
@@ -515,10 +513,12 @@ export default function GuidePilierCapitalisation() {
           <p>
             Deux précisions. Ces chiffres dépendent fortement des hypothèses : le déficit projeté
             en 2070 est passé de {pts(V5_COR.coR2025Solde2070PtPib)} point de PIB (rapport de 2025)
-            à {pts(V5_COR.soldeProjetePtPib[2070])} points (rapport de 2026), surtout parce que les
-            hypothèses démographiques ont été revues, non parce que les règles ont changé. Et le COR
-            raisonne à législation constante : il décrit ce qui se passerait si rien ne changeait,
-            ce qui n'arrive jamais sur 50 ans.
+            à {pts(V5_COR.soldeProjetePtPib[2070])} points (rapport de 2026), surtout, selon le COR,
+            à cause de la baisse de l'hypothèse de fécondité (1,45 au lieu de 1,8) et de nouvelles
+            hypothèses de revalorisation du point Agirc-Arrco à partir de 2038. Et le COR raisonne
+            à législation constante : il décrit ce qui se passerait si rien ne changeait, ce qui est
+            peu probable sur un horizon de 50 ans, compte tenu des réformes passées (2010, 2014,
+            2023, 2025).
           </p>
           <p>
             Côté législation, la loi de financement de la sécurité sociale pour 2026 (article{" "}
@@ -529,9 +529,9 @@ export default function GuidePilierCapitalisation() {
           <p>
             Le système peut s'ajuster par plusieurs leviers (cotisations, âge de départ et durée
             d'assurance, indexation des pensions, autres ressources), dont le choix relève du débat
-            public. Pour l'épargnant, la conséquence pratique est un taux de remplacement
-            probablement plus faible pour les générations futures, d'où l'intérêt d'estimer sa
-            propre pension avec notre guide{" "}
+            public. Le COR projette, à législation constante, un rapport entre pension moyenne
+            et revenu d'activité en baisse pour les générations futures ; d'où l'intérêt d'estimer
+            sa propre pension avec notre guide{" "}
             <a href="/guide/estimer-sa-pension-retraite-taux-de-remplacement">estimer sa pension et son taux de remplacement</a>.
             L'analyse complète des scénarios est dans{" "}
             <a href="/guide/retraite-par-repartition-est-elle-en-danger-ce-que-dit-le-cor">la retraite par répartition est-elle en danger ? Ce que dit le COR</a>.
@@ -573,8 +573,10 @@ export default function GuidePilierCapitalisation() {
           <h3>Les inconvénients, dits clairement</h3>
           <ul>
             <li>
-              <strong>Rien n'est garanti</strong>, sauf sur les fonds en euros, dont le rendement
-              est limité. Le capital investi en actions peut baisser fortement, y compris juste
+              <strong>Rien n'est garanti</strong>, sauf le capital investi sur les fonds en euros
+              (garantie donnée par l'assureur, éventuellement nette des frais de gestion, et dépendante
+              de sa solidité financière), dont le rendement est limité et peut être inférieur à
+              l'inflation. Le capital investi en actions peut baisser fortement, y compris juste
               avant la retraite.
             </li>
             <li>
@@ -611,8 +613,10 @@ export default function GuidePilierCapitalisation() {
             Les frais annuels varient d'environ {fourchette({ min: fraisInternetMin, max: fraisInternetMax })}{" "}
             sur un contrat en ligne investi en ETF à {fourchette({ min: fraisBanqueMin, max: fraisBanqueMax })}{" "}
             sur un contrat bancaire traditionnel avec des fonds maison, selon nos ordres de
-            grandeur. Sur {P.dureeFraisAnnees} ans, un tel écart peut réduire le capital final
-            d'environ {Math.round(partPerdue)} %, à versements et rendement brut identiques.
+            grandeur. Sur {P.dureeFraisAnnees} ans, un écart de frais de{" "}
+            {pct(niveauxFrais[2].frais - niveauxFrais[0].frais)} par an ({pct(niveauxFrais[0].frais)} contre{" "}
+            {pct(niveauxFrais[2].frais)}) réduit le capital final d'environ {Math.round(partPerdue)} %
+            dans l'exemple ci-dessous, à versements et rendement brut identiques.
           </Reponse>
           <p>
             Les frais d'une retraite par capitalisation s'empilent : frais sur versements, frais de
@@ -631,14 +635,19 @@ export default function GuidePilierCapitalisation() {
               ["Surcoût d'une gestion pilotée", fourchette(FRAIS_TYPES.gestionPiloteeSurcout), fourchette(FRAIS_TYPES.gestionPiloteeSurcout)],
             ]}
           />
+          <p>
+            Ordres de grandeur observés par l'auteur, non exhaustifs : certains contrats bancaires
+            sont peu chargés et certains contrats en ligne coûteux ; ils ne comprennent pas
+            l'éventuel service de conseil.
+          </p>
           <h3>L'effet des frais : un calcul sur {P.dureeFraisAnnees} ans</h3>
           <p>
             Exemple illustratif, sans lien avec un cas réel. Hypothèses : {euros(vRef)} versés
-            chaque mois pendant {P.dureeFraisAnnees} ans (soit {euros(totalVerse)} au total), un
+            chaque mois pendant {P.dureeFraisAnnees} ans, versement non revalorisé (soit {euros(totalVerse)} au total), un
             rendement brut de {pct(S.rendementBrutFraisPct)} par an avant frais, identique dans les
             trois cas, et trois niveaux de frais annuels totaux. Montants en euros courants, puis
             convertis en pouvoir d'achat d'aujourd'hui avec une inflation de {pct(S.inflationPct)}{" "}
-            par an. Les frais sur versements ne sont pas inclus, ce qui avantage les contrats qui
+            par an. Le rendement net est approché en soustrayant simplement les frais du rendement brut. Les frais sur versements ne sont pas inclus, ce qui avantage les contrats qui
             en prélèvent.
           </p>
           <Tableau
@@ -674,7 +683,7 @@ export default function GuidePilierCapitalisation() {
           {/* ------------------------------------------------------------ */}
           <h2 id="risques">Quels sont les risques de la retraite par capitalisation ?</h2>
           <Reponse>
-            Six risques principaux : la perte en capital (krach), la séquence des rendements (une
+            Les principaux risques sont la perte en capital (krach), la séquence des rendements (une
             baisse juste avant ou après le départ), l'inflation, la longévité (vivre plus longtemps
             que son capital), les frais, et le changement de règles fiscales ou légales. Ils se
             réduisent par la durée, la diversification et le choix du mode de sortie.
@@ -698,10 +707,12 @@ export default function GuidePilierCapitalisation() {
               au bout de {S.dureeRetraiteAnnees} ans.
             </li>
             <li>
-              <strong>Le risque de longévité</strong> : selon l'INSEE (bilan démographique 2025),
-              l'espérance de vie à 60 ans est de {nb(V5_RISQUES.esperanceVie60Femmes2025)} ans pour
-              les femmes et de {nb(V5_RISQUES.esperanceVie60Hommes2025)} ans pour les hommes : une
-              moyenne, ce qui signifie qu'une part importante des retraités vit plus longtemps.
+              <strong>Le risque de longévité</strong> : selon l'INSEE (bilan démographique 2025,
+              espérance de vie du moment, provisoire), l'espérance de vie à 60 ans est de{" "}
+              {nb(V5_RISQUES.esperanceVie60Femmes2025)} ans pour les femmes et de{" "}
+              {nb(V5_RISQUES.esperanceVie60Hommes2025)} ans pour les hommes. C'est une moyenne qui
+              ne tient pas compte des progrès futurs : une part importante des retraités vit plus
+              longtemps.
             </li>
             <li>
               <strong>Le risque réglementaire</strong> : fiscalité, plafonds, conditions de sortie
@@ -722,7 +733,7 @@ export default function GuidePilierCapitalisation() {
           <Reponse>
             Tout dépend de l'enveloppe. Le PER offre une déduction à l'entrée, puis une imposition
             à la sortie. L'assurance-vie n'offre rien à l'entrée mais allège l'impôt sur les gains
-            après huit ans. Le PEA exonère d'impôt sur le revenu les gains après cinq ans. Les
+            après huit ans. Passé cinq ans, le PEA ne supporte plus d'impôt sur le revenu sur les gains. Les
             prélèvements sociaux restent dus : {pct(ps.per)} ou {pct(ps.assuranceVie)} selon les
             cas.
           </Reponse>
@@ -740,17 +751,18 @@ export default function GuidePilierCapitalisation() {
               retraite.
             </li>
             <li>
-              <strong>Assurance-vie</strong> : après {AV_RACHAT.dureeTauxReduitAnnees} ans, les
-              gains retirés bénéficient d'un abattement annuel de {euros(FISCALITE.avAbattementAnnuelSeul)}{" "}
-              (personne seule) ou {euros(FISCALITE.avAbattementAnnuelCouple)} (couple), puis d'un
-              taux réduit de {pct(FISCALITE.avTauxReduitApres8Ans)} jusqu'à{" "}
-              {euros(AV_RACHAT.seuilPrimesTauxReduit)} de primes ; seule la part de gains de chaque
-              rachat est imposée. Les prélèvements sociaux restent à {pct(ps.assuranceVie)}.
+              <strong>Assurance-vie</strong> : une fois le contrat âgé de {AV_RACHAT.dureeTauxReduitAnnees} ans, les
+              gains rachetés chaque année échappent à l'impôt sur le revenu jusqu'à{" "}
+              {euros(FISCALITE.avAbattementAnnuelSeul)} (personne seule) ou{" "}
+              {euros(FISCALITE.avAbattementAnnuelCouple)} (couple), puis sont taxés à{" "}
+              {pct(FISCALITE.avTauxReduitApres8Ans)} tant que le total des primes nettes (tous
+              contrats, par assuré) ne dépasse pas {euros(AV_RACHAT.seuilPrimesTauxReduit)} ; seule
+              la part de gains de chaque rachat est imposée. Les prélèvements sociaux restent à {pct(ps.assuranceVie)}.
             </li>
             <li>
-              <strong>PEA</strong> : après {FISCALITE.peaExonerationIRApres} ans, les gains sont
-              exonérés d'impôt sur le revenu, mais restent soumis aux prélèvements sociaux de{" "}
-              {pct(ps.pea)}.
+              <strong>PEA</strong> : passé {FISCALITE.peaExonerationIRApres} ans, le plan ne supporte
+              plus d'impôt sur le revenu sur les gains ; seuls restent dus les prélèvements sociaux
+              ({pct(ps.pea)}).
             </li>
           </ul>
           <p>
@@ -779,7 +791,9 @@ export default function GuidePilierCapitalisation() {
             nets de frais et d'inflation (« réels ») : {pct(S.defavorable.rendementReelPct)} dans le
             scénario défavorable, {pct(S.median.rendementReelPct)} dans le scénario médian,{" "}
             {pct(S.favorable.rendementReelPct)} dans le scénario favorable. Ce ne sont ni des
-            prévisions ni des promesses, mais des bornes de réflexion. Le capital est supposé
+            prévisions ni des promesses, mais des repères de réflexion. Le scénario défavorable
+            n'est pas un plancher : un rendement réel négatif reste possible, et le capital serait
+            alors inférieur, en pouvoir d'achat, aux sommes versées. Le capital est supposé
             rester placé au même rendement pendant les retraits ; fiscalité non incluse.
           </p>
           <Tableau
@@ -791,7 +805,7 @@ export default function GuidePilierCapitalisation() {
             Lecture : dans le scénario défavorable, sans rendement réel, il faut épargner chaque
             mois autant qu'on souhaite percevoir, pendant une durée équivalente. Dans le scénario
             favorable, les revenus du capital font une partie du travail. Pour viser{" "}
-            {euros(renteHaute)} par mois, les montants doublent : de {env(cas[2].capitalHaut)} à{" "}
+            {euros(renteHaute)} par mois, les montants sont à peu près doublés : de {env(cas[2].capitalHaut)} à{" "}
             {env(cas[0].capitalHaut)} de capital selon le scénario.
           </p>
           <p>
@@ -919,7 +933,7 @@ export default function GuidePilierCapitalisation() {
           {/* ------------------------------------------------------------ */}
           <h2 id="plan">Comment se constituer une retraite par capitalisation, étape par étape ?</h2>
           <Reponse>
-            La démarche tient en six étapes : estimer sa pension, fixer un objectif de revenu,
+            La démarche comporte quelques étapes : estimer sa pension, fixer un objectif de revenu,
             constituer une épargne de précaution, choisir les enveloppes selon sa fiscalité et ses
             besoins de disponibilité, définir une allocation qui se sécurise avec l'âge, puis
             suivre et ajuster chaque année, jusqu'au choix du mode de sortie.
@@ -1020,10 +1034,7 @@ export default function GuidePilierCapitalisation() {
             par des acteurs privés. Chaque option comporte des coûts et des risques différents.
           </Reponse>
           <p>
-            Le sujet revient régulièrement dans le débat public, notamment à l'approche de
-            l'élection présidentielle, dont les deux tours sont fixés au{" "}
-            {V5_CALENDRIER.presidentiellePremierTour} et au {V5_CALENDRIER.presidentielleSecondTour}{" "}
-            (Service-Public.gouv.fr). Ce guide ne commente aucune proposition particulière : il
+            Le sujet revient régulièrement dans le débat public. Ce guide ne commente aucune proposition particulière : il
             présente les questions de conception que toute proposition doit trancher, et les
             arguments avancés de part et d'autre, sans les hiérarchiser.
           </p>
@@ -1060,9 +1071,8 @@ export default function GuidePilierCapitalisation() {
             financement des entreprises et la constitution d'un patrimoine par les salariés. Les critiques soulignent le transfert du
             risque de marché vers les ménages, le coût de la transition, les frais de gestion, les
             inégalités d'accès et le fait qu'un capital placé dépend lui aussi de la croissance et
-            de la démographie. Le COR rappelle, dans son rapport de juin 2026, que ses projections
-            reposent sur l'hypothèse de structures de patrimoine inchangées et que les assurés
-            peuvent aussi accroître leur effort d'épargne. Aucune donnée disponible ne tranche ce
+            de la démographie. Le COR précise, de son côté, dans son rapport de juin 2026, que ses projections
+            reposent sur l'hypothèse de structures de patrimoine inchangées. Aucune donnée disponible ne tranche ce
             débat à elle seule : il relève de choix collectifs.
           </p>
 
@@ -1075,7 +1085,7 @@ export default function GuidePilierCapitalisation() {
             stratégie doit donc rester robuste à plusieurs scénarios plutôt que parier sur un seul.
           </Reponse>
           <ul>
-            <li>Les rendements futurs : les scénarios de ce guide ({pct(S.defavorable.rendementReelPct)}, {pct(S.median.rendementReelPct)} et {pct(S.favorable.rendementReelPct)} réels) sont des bornes de réflexion, pas des prévisions.</li>
+            <li>Les rendements futurs : les scénarios de ce guide ({pct(S.defavorable.rendementReelPct)}, {pct(S.median.rendementReelPct)} et {pct(S.favorable.rendementReelPct)} réels) sont des repères de réflexion, pas des prévisions.</li>
             <li>L'évolution de la législation : la suspension de la réforme de 2023 est temporaire, et les lois de financement de la sécurité sociale sont votées chaque année.</li>
             <li>La fiscalité de l'épargne, dont les taux de prélèvements sociaux ont déjà été modifiés en 2026.</li>
             <li>Votre propre parcours : carrière, revenus, santé, situation familiale, qui pèsent plus que tout scénario macroéconomique.</li>
@@ -1088,12 +1098,12 @@ export default function GuidePilierCapitalisation() {
             lignes={[
               ["Retraite par capitalisation", "Financement de sa retraite par un capital accumulé et placé pendant la vie active."],
               ["Retraite par répartition", "Financement des pensions d'une année par les cotisations des actifs de la même année."],
-              ["Taux de remplacement", "Rapport entre la première pension et le dernier revenu d'activité."],
+              ["Taux de remplacement", "Rapport entre la première pension et le dernier revenu d'activité (l'OCDE le calcule par rapport au salaire moyen de carrière)."],
               ["Cotisations définies", "Régime où seul le montant versé est connu ; la rente dépend des rendements obtenus."],
               ["Prestations définies", "Régime où le montant de la rente est fixé à l'avance ; le gestionnaire porte le risque."],
               ["Rente viagère", "Revenu versé jusqu'au décès en échange d'un capital."],
               ["Taux de conversion", "Pourcentage du capital versé chaque année sous forme de rente viagère."],
-              ["Fonds en euros", "Support d'assurance dont le capital est garanti par l'assureur, au rendement limité."],
+              ["Fonds en euros", "Support d'assurance dont le capital est garanti par l'assureur (selon les contrats, net des frais de gestion), au rendement limité."],
               ["Unités de compte", "Supports d'investissement (fonds, ETF, SCPI) sans garantie en capital."],
               ["Gestion pilotée à horizon", "Allocation qui réduit progressivement la part d'actifs risqués à l'approche de la retraite."],
               ["Fonds de pension", "Organisme qui collecte et place des sommes pour financer des retraites."],
@@ -1107,10 +1117,12 @@ export default function GuidePilierCapitalisation() {
           <p>
             La retraite par capitalisation n'est ni une solution miracle ni une menace : c'est un
             outil, déjà présent en France sous forme de complément, dont l'intérêt dépend de la
-            situation de chacun. Les projections du COR indiquent que la répartition restera le
-            socle mais que la pension moyenne devrait baisser par rapport aux revenus d'activité.
-            Pour beaucoup d'actifs, épargner en complément relève donc de la prudence, pas de
-            l'anticipation d'une disparition.
+            situation de chacun. Dans toutes les projections du COR, la répartition reste le socle du
+            système ; à législation constante, la pension moyenne baisserait par rapport aux revenus
+            d'activité (de {pct(V5_COR.pensionRelativeRevenuActivitePct[2025])} en 2025 à{" "}
+            {pct(V5_COR.pensionRelativeRevenuActivitePct[2070])} en 2070 dans le scénario de
+            référence). Pour les actifs qui le peuvent, épargner en complément peut relever de la
+            prudence, selon leur situation ; ce n'est pas l'anticipation d'une disparition.
           </p>
           <p>
             Les paramètres décisifs sont connus : commencer tôt, maîtriser les frais, choisir des
@@ -1154,7 +1166,6 @@ export default function GuidePilierCapitalisation() {
               "pensionsmyndigheten",
               "govukAutoEnrolment",
               "chiliReforme",
-              "presidentielle2027",
               "spPerDeduction",
               "spAvRachat",
               "spPea",

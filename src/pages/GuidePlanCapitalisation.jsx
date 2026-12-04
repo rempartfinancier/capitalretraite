@@ -1,6 +1,7 @@
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import {
   ARetenir,
+  ConventionCalcul,
   Definition,
   EnBref,
   FaqSection,
@@ -20,7 +21,6 @@ import {
   SIMU_DEFAUTS,
   V4_EPARGNE_SALARIALE,
   V5_COR,
-  V5_FRANCE,
   V5_MAJ,
   V5_PLAN_EXEMPLE,
   V5_SCENARIOS,
@@ -48,7 +48,9 @@ const FE = FRAIS_TYPES;
 const pc = (n) => n.toLocaleString("fr-FR", { maximumFractionDigits: 1 }) + " %";
 const fourchette = (a, b) => `${a.toLocaleString("fr-FR")} à ${b.toLocaleString("fr-FR")} %`;
 
-const TOTAL_MENSUEL = V.per + V.assuranceVie + V.pea + V.immobilier;
+// Plan chiffré : trois enveloppes financières. La SCPI est traitée à part (frais d'entrée, loyers imposés chaque année).
+const TOTAL_MENSUEL = V.per + V.assuranceVie + V.pea;
+const arr = (n) => Math.round(n / 100) * 100;
 const TOTAL_VERSE = TOTAL_MENSUEL * 12 * N;
 const cap = (v, s) => capitalConstitue(v, s.rendementReelPct, N);
 const capTotal = (s) => cap(TOTAL_MENSUEL, s);
@@ -63,15 +65,22 @@ const fraisInternet = {
 // Part des versements dans le capital final (versement de référence), selon la durée d'épargne.
 const partVersements = (n, s) => Math.round(((REF * 12 * n) / capitalConstitue(REF, s.rendementReelPct, n)) * 100);
 
-// Couple.
+// Couple : un foyer marié ou pacsé n'a qu'une TMI ; deux TMI différentes ne valent que pour des concubins imposés séparément.
 const C = COUPLE_TRANSMISSION;
+const econFoyer = (C.versementPerExemple * TMI) / 100;
 const econHaut = (C.versementPerExemple * C.tmiConjointHaut) / 100;
 const econBas = (C.versementPerExemple * C.tmiConjointBas) / 100;
 
-// Effet des frais : même versement de référence, 3 niveaux de frais (cf. V5_SCENARIOS), rendement brut hors inflation.
+// SCPI détenue en direct, hors plan chiffré : capital avant revenus imposés, après frais d'entrée (majorant).
+const scpiApresFrais = (s, fraisPct) => cap(V.immobilier, s) * (1 - fraisPct / 100);
+
+// Effet des frais : même versement de référence, 3 niveaux de frais (cf. V5_SCENARIOS). Convention commune du cluster :
+// rendement brut converti en rendement réel (euros constants), dont on soustrait simplement les frais annuels.
 const FR = V5_SCENARIOS.fraisAnnuelsComparaisonPct;
 const brut = V5_SCENARIOS.rendementBrutFraisPct;
-const capFrais = (f) => capitalConstitue(REF, brut - f, N);
+const INFL = V5_SCENARIOS.inflationPct;
+const reelAvantFrais = ((1 + brut / 100) / (1 + INFL / 100) - 1) * 100;
+const capFrais = (f) => capitalConstitue(REF, reelAvantFrais - f, N);
 
 const sources = pickSources(
   "infoRetraite",
@@ -101,15 +110,13 @@ export default function GuidePlanCapitalisation() {
       <section className="section">
         <div className="container prose">
           <EnBref>
-            se constituer une retraite par capitalisation se fait en sept étapes : situer sa pension
-            future, fixer un complément visé, constituer une épargne de précaution, choisir et combiner
-            les enveloppes, choisir les supports, automatiser puis réviser, et préparer la sortie. Selon
-            la DREES (édition 2026), les cotisations d'épargne retraite supplémentaire représentent
-            environ {V5_FRANCE.partCotisationsSupplementairesPct} % des cotisations retraite en France
-            : la capitalisation est un complément, pas un substitut. Dans un exemple composite de{" "}
-            {euros(TOTAL_MENSUEL)} par mois pendant {N} ans, le capital va de {euros(capTotal(D))} à{" "}
-            {euros(capTotal(F))} selon trois scénarios d'illustration. Ce sont des hypothèses, pas des
-            prévisions.
+            la partie épargne d'une retraite par capitalisation se construit en six étapes : chiffrer l'écart
+            à combler, constituer une épargne de précaution, choisir et combiner les enveloppes, choisir
+            les supports, automatiser puis réviser, et préparer la sortie. Dans un exemple composite de{" "}
+            {euros(TOTAL_MENSUEL)} par mois pendant {N} ans sur trois enveloppes financières, le capital serait
+            d'environ {euros(arr(capTotal(D)))}, {euros(arr(capTotal(M)))} ou {euros(arr(capTotal(F)))} selon trois
+            scénarios d'illustration, et il pourrait être inférieur aux versements si le rendement réel était
+            négatif. Ce sont des hypothèses, pas des prévisions.
           </EnBref>
 
           <p>
@@ -117,24 +124,27 @@ export default function GuidePlanCapitalisation() {
             votre retraite, sans savoir par où commencer : PER, assurance-vie, SCPI, ETF ? Les questions
             tombent dans le désordre. Ce guide les remet dans l'ordre. Il ne dit pas quoi acheter : il
             décrit une méthode, ses coûts réels et ses limites, pour que vous puissiez en discuter
-            chiffres en main. Le{" "}
+            chiffres en main. Il ne traite que la partie épargne investie. Pour le tableau d'ensemble
+            (droits à pension, transmission, protection du conjoint), voyez{" "}
+            <a href="/guide/preparer-sa-retraite-guide-complet">préparer sa retraite : le guide complet en 7 étapes</a>.
+            Le{" "}
             <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet de la retraite par capitalisation</a>{" "}
             en pose le cadre général.
           </p>
+          <ConventionCalcul />
 
           <Sommaire
             items={[
-              ["etapes", "Les sept étapes en un coup d'œil"],
-              ["etape-1", "Étape 1 : situer son point de départ"],
-              ["etape-2", "Étape 2 : fixer l'objectif et l'horizon"],
-              ["etape-3", "Étape 3 : l'épargne de précaution"],
-              ["etape-4", "Étape 4 : choisir et combiner les enveloppes"],
-              ["etape-5", "Étape 5 : choisir les supports"],
-              ["etape-6", "Étape 6 : automatiser et réviser"],
-              ["etape-7", "Étape 7 : préparer la sortie"],
+              ["etapes", "Les six étapes en un coup d'œil"],
+              ["etape-1", "Étape 1 : chiffrer l'écart à combler"],
+              ["etape-3", "Étape 2 : l'épargne de précaution"],
+              ["etape-4", "Étape 3 : choisir et combiner les enveloppes"],
+              ["etape-5", "Étape 4 : choisir les supports"],
+              ["etape-6", "Étape 5 : automatiser et réviser"],
+              ["etape-7", "Étape 6 : préparer la sortie"],
               ["couple", "En couple ou en famille"],
               ["tard-tot", "Commencer tard, tôt, ou jeune"],
-              ["exemple", "Exemple d'un plan composite sur 20 ans"],
+              ["exemple", "Exemple d'un plan composite sur 20 ans, SCPI à part"],
               ["erreurs", "Les 10 erreurs fréquentes"],
               ["checklist", "Check-list"],
               ["pour-qui", "Pour qui, pour qui pas"],
@@ -144,21 +154,20 @@ export default function GuidePlanCapitalisation() {
             ]}
           />
 
-          <h2 id="etapes">Comment se constituer une retraite par capitalisation en sept étapes ?</h2>
+          <h2 id="etapes">Comment construire sa partie épargne en six étapes ?</h2>
           <Reponse>
-            On procède dans l'ordre : mesurer ce que les régimes obligatoires verseront, décider
-            du complément visé, sécuriser une réserve disponible, puis seulement choisir enveloppes et
+            On procède dans l'ordre : chiffrer l'écart entre la pension attendue et le revenu visé,
+            sécuriser une réserve disponible, puis seulement choisir enveloppes et
             supports, automatiser les versements, et organiser la sortie. Inverser l'ordre, par exemple
             commencer par un produit, est l'erreur la plus courante.
           </Reponse>
           <Definition terme="Retraite par capitalisation">
             mécanisme dans lequel on épargne pendant la vie active et où le capital constitué, avec ses
-            gains éventuels, finance un revenu à la retraite. À l'inverse, dans la retraite par
-            répartition, les cotisations des actifs financent les pensions des retraités du moment.
+            gains éventuels, finance un revenu à la retraite. Ici, le revenu futur dépend donc de
+            ce que l'on a mis de côté et de ce que ces sommes auront rapporté, non d'un droit acquis.
           </Definition>
           <ol>
-            <li><strong>Situer son point de départ</strong> : relevé de carrière, estimation de pension.</li>
-            <li><strong>Fixer l'objectif</strong> : complément mensuel en euros constants et horizon.</li>
+            <li><strong>Chiffrer l'écart à combler</strong> : pension estimée, complément visé en euros constants, horizon.</li>
             <li><strong>Constituer une épargne de précaution</strong> avant d'immobiliser quoi que ce soit.</li>
             <li><strong>Choisir et combiner les enveloppes</strong> : PER, assurance-vie, PEA, épargne salariale, immobilier.</li>
             <li><strong>Choisir les supports</strong> : ETF ou fonds actifs, fonds euros, unités de compte, gestion pilotée ou libre.</li>
@@ -166,10 +175,10 @@ export default function GuidePlanCapitalisation() {
             <li><strong>Préparer la sortie</strong> : ordre de retrait, fiscalité, rente ou capital.</li>
           </ol>
 
-          <h2 id="etape-1">Étape 1 : comment situer son point de départ ?</h2>
+          <h2 id="etape-1">Étape 1 : comment chiffrer l'écart à combler ?</h2>
           <Reponse>
             Il faut connaître la pension que vous pouvez raisonnablement attendre des régimes
-            obligatoires. Le portail officiel info-retraite.fr donne votre relevé de carrière et une
+            obligatoires, puis fixer un complément mensuel en euros constants et un horizon. Le portail officiel info-retraite.fr donne votre relevé de carrière et une
             estimation de pension. Vérifiez qu'aucune période n'y manque : un trimestre oublié modifie
             l'écart à combler.
           </Reponse>
@@ -185,17 +194,12 @@ export default function GuidePlanCapitalisation() {
           <ul>
             <li>Téléchargez votre relevé sur info-retraite.fr et vérifiez années, employeurs, trimestres.</li>
             <li>Lancez l'estimation de pension à l'âge visé, puis à un âge plus tardif : la différence est instructive.</li>
-            <li>Notez la pension nette estimée : c'est la base de l'étape 2.</li>
+            <li>Notez la pension nette estimée : c'est la base du complément à viser.</li>
           </ul>
-
-          <h2 id="etape-2">Étape 2 : quel complément viser, et sur quel horizon ?</h2>
-          <Reponse>
-            Fixez un complément mensuel en euros constants, c'est-à-dire en pouvoir d'achat
-            d'aujourd'hui, et un horizon : l'âge de début de l'épargne et l'âge de départ. Ces deux
-            paramètres déterminent l'effort mensuel à fournir, bien plus que le choix d'un produit précis.
-          </Reponse>
           <p>
-            Le raisonnement part de la dépense, pas du capital : de combien de revenu mensuel ai-je
+            Le complément se fixe en euros constants, c'est-à-dire en pouvoir d'achat d'aujourd'hui, avec un
+            horizon : l'âge de début de l'épargne et l'âge de départ. Ces deux paramètres déterminent
+            l'effort mensuel à fournir, bien plus que le choix d'un produit précis. Le raisonnement part de la dépense, pas du capital : de combien de revenu mensuel ai-je
             besoin à la retraite, et que couvre déjà la pension estimée ? L'écart est le complément à
             financer. Raisonner en euros constants évite l'illusion monétaire : {euros(V5_SCENARIOS.complementsMensuelsVisesEur[1])} dans
             vingt ans n'achèteront pas la même chose qu'aujourd'hui, car l'inflation érode le pouvoir
@@ -205,7 +209,7 @@ export default function GuidePlanCapitalisation() {
             <a href="/simulateur-retraite">simulateur de retraite</a>.
           </p>
 
-          <h2 id="etape-3">Étape 3 : faut-il une épargne de précaution avant de capitaliser ?</h2>
+          <h2 id="etape-3">Étape 2 : faut-il une épargne de précaution avant de capitaliser ?</h2>
           <Reponse>
             Oui, dans la plupart des situations. Le repère usuel est de {P.precautionMois.min} à{" "}
             {P.precautionMois.max} mois de dépenses courantes disponibles et sans risque de perte en
@@ -221,7 +225,7 @@ export default function GuidePlanCapitalisation() {
             souvent les moins disponibles : c'est une raison de plus de constituer la réserve en premier.
           </p>
 
-          <h2 id="etape-4">Étape 4 : quelles enveloppes choisir et comment les combiner ?</h2>
+          <h2 id="etape-4">Étape 3 : quelles enveloppes choisir et comment les combiner ?</h2>
           <Reponse>
             Aucune enveloppe ne fait tout. Le PER sert à épargner jusqu'à la retraite avec une déduction
             fiscale, l'assurance-vie à rester souple et à transmettre, le PEA à investir en actions, l'épargne
@@ -278,15 +282,15 @@ export default function GuidePlanCapitalisation() {
               [
                 "Ai-je une épargne de précaution disponible ?",
                 "Passer à la question suivante",
-                "La constituer d'abord (étape 3)",
+                "La constituer d'abord (étape 2)",
               ],
               [
                 "Mon employeur propose-t-il un abondement en épargne salariale ?",
-                "À étudier en priorité : l'abondement est un apport supplémentaire, avec un blocage",
+                "À étudier : l'abondement est un apport supplémentaire, en contrepartie d'un blocage et d'un choix de fonds limité",
                 "Passer à la question suivante",
               ],
               [
-                `Ma tranche marginale d'imposition est-elle élevée (par exemple ${pct(TMI)} ou plus) ?`,
+                `Ma tranche marginale d'imposition (TMI) est-elle élevée (par exemple ${pct(TMI)} ou plus) ?`,
                 "Le PER mérite examen : la déduction pèse davantage, mais l'imposition à la sortie reste à anticiper",
                 "La déduction est moins déterminante : assurance-vie ou PEA gardent plus de souplesse",
               ],
@@ -313,12 +317,12 @@ export default function GuidePlanCapitalisation() {
             <a href="/guide/immobilier-et-retraite-guide-complet">immobilier et retraite</a>. Pour comparer
             des véhicules immobiliers, un lien vers un site partenaire du réseau :{" "}
             <a href="https://immobilierpassif.com" target="_blank" rel="noopener noreferrer">immobilierpassif.com</a>
-            ; et, pour une souscription accompagnée, un autre lien vers un site partenaire du réseau :{" "}
+            ; et, pour s'informer sur les SCPI, un autre lien vers un site partenaire du réseau :{" "}
             <a href="https://scpirentable.fr" target="_blank" rel="noopener noreferrer">scpirentable.fr</a>.
             Ces liens ne constituent ni un classement ni une recommandation de produit.
           </p>
 
-          <h2 id="etape-5">Étape 5 : quels supports choisir (ETF, fonds actifs, fonds euros) ?</h2>
+          <h2 id="etape-5">Étape 4 : quels supports choisir (ETF, fonds actifs, fonds euros) ?</h2>
           <Reponse>
             L'enveloppe est un contenant ; le support est ce qu'il contient. Les frais des supports pèsent
             lourd sur vingt ans. Les ETF coûtent en général moins cher que les fonds actifs, les fonds
@@ -338,8 +342,9 @@ export default function GuidePlanCapitalisation() {
           />
           <p>
             Pour mesurer l'effet, prenons {euros(REF)} par mois pendant {N} ans avec un rendement brut de{" "}
-            {pct(brut)} par an avant inflation (hypothèse d'illustration). Avec des frais annuels de{" "}
-            {pct(FR.faibles)}, le capital atteint {euros(capFrais(FR.faibles))} ; avec {pct(FR.moyens)}, {euros(capFrais(FR.moyens))} ;
+            {pct(brut)} par an avant inflation, soit environ {pc(reelAvantFrais)} en rendement réel avant frais
+            (hypothèse d'illustration). On soustrait les frais annuels de ce rendement réel. Avec des frais annuels de{" "}
+            {pct(FR.faibles)}, le capital atteint {euros(capFrais(FR.faibles))} en euros constants ; avec {pct(FR.moyens)}, {euros(capFrais(FR.moyens))} ;
             avec {pct(FR.eleves)}, {euros(capFrais(FR.eleves))}. L'écart entre frais faibles et élevés est de{" "}
             {euros(capFrais(FR.faibles) - capFrais(FR.eleves))}, soit environ{" "}
             {pct(Math.round(((capFrais(FR.faibles) - capFrais(FR.eleves)) / capFrais(FR.faibles)) * 100))} du capital. Un fonds actif plus cher peut se
@@ -363,7 +368,7 @@ export default function GuidePlanCapitalisation() {
             </li>
           </ul>
 
-          <h2 id="etape-6">Étape 6 : comment automatiser et réviser son plan ?</h2>
+          <h2 id="etape-6">Étape 5 : comment automatiser et réviser son plan ?</h2>
           <Reponse>
             Mettez en place un virement mensuel programmé, puis faites une revue par an : montant versé,
             frais, répartition, objectif. Avec l'âge, on réduit progressivement la part des supports les
@@ -390,7 +395,7 @@ export default function GuidePlanCapitalisation() {
             c'est à vous de la programmer. Dans les deux cas, ce n'est pas une garantie.
           </p>
 
-          <h2 id="etape-7">Étape 7 : comment préparer la sortie ?</h2>
+          <h2 id="etape-7">Étape 6 : comment préparer la sortie ?</h2>
           <Reponse>
             La sortie se prépare avant la retraite : dans quel ordre retirer, avec quelle fiscalité, en
             capital, en rente ou en retraits programmés. Le même capital ne coûte pas le même impôt selon
@@ -407,7 +412,7 @@ export default function GuidePlanCapitalisation() {
 
           <ARetenir
             points={[
-              "Un plan se construit dans l'ordre : point de départ, objectif, réserve, enveloppes, supports, automatisation, sortie.",
+              "Un plan se construit dans l'ordre : écart à combler, réserve, enveloppes, supports, automatisation, sortie.",
               "Les frais et la durée comptent davantage que le produit « à la mode ».",
               "La désensibilisation et la revue annuelle font partie du plan, pas d'une option.",
               "Aucun scénario n'est garanti : le capital peut être inférieur aux versements.",
@@ -416,15 +421,18 @@ export default function GuidePlanCapitalisation() {
 
           <h2 id="couple">Comment capitaliser en couple ou en famille ?</h2>
           <Reponse>
-            À deux, on peut répartir les versements selon les tranches d'imposition et les besoins de chacun,
-            multiplier les abattements, et organiser la protection du conjoint via la clause bénéficiaire et
-            la réversion. L'équilibre entre conjoints se discute : l'argent d'un PER est personnel.
+            À deux, chacun a son propre plafond de déduction (mutualisable entre conjoints mariés ou pacsés),
+            et l'on peut organiser la protection du conjoint via la clause bénéficiaire et la réversion. Pour un
+            couple marié ou pacsé, une seule tranche d'imposition s'applique au foyer, quel que soit le conjoint qui verse.
+            L'équilibre entre conjoints se discute : l'argent d'un PER est personnel.
           </Reponse>
           <p>
-            Avec un versement de {euros(C.versementPerExemple)} sur un PER, l'économie d'impôt est de{" "}
-            {euros(econHaut)} pour le conjoint taxé à {pct(C.tmiConjointHaut)}, et de {euros(econBas)} pour celui taxé à{" "}
-            {pct(C.tmiConjointBas)} (hypothèses d'illustration, dans les limites du plafond de chacun). Sur
-            l'assurance-vie après {AV_RACHAT.dureeTauxReduitAnnees} ans, l'abattement annuel sur les gains
+            Pour un couple marié ou pacsé, l'économie d'impôt dépend de la tranche d'imposition du foyer, quel
+            que soit le conjoint qui verse : {euros(C.versementPerExemple)} versés sur un PER à {pct(TMI)} font
+            économiser {euros(econFoyer)} (hypothèse d'illustration, dans les limites des plafonds, qui sont individuels
+            mais mutualisables, case 6QR de la déclaration). Pour des concubins, imposés séparément, chacun déduit de
+            son propre revenu : {euros(econHaut)} à {pct(C.tmiConjointHaut)} contre {euros(econBas)} à{" "}
+            {pct(C.tmiConjointBas)}. Sur l'assurance-vie après {AV_RACHAT.dureeTauxReduitAnnees} ans, l'abattement annuel sur les gains
             est de {euros(FISCALITE.avAbattementAnnuelSeul)} pour une personne seule et {euros(FISCALITE.avAbattementAnnuelCouple)} pour un
             couple soumis à imposition commune. Cela ne dit pas qu'il faut égaliser les patrimoines : l'équité
             entre conjoints, le régime matrimonial et la transmission pèsent aussi.
@@ -443,7 +451,8 @@ export default function GuidePlanCapitalisation() {
           <h2 id="tard-tot">Que faire quand on commence tard (50-55 ans) ou tôt (30 ans) ?</h2>
           <Reponse>
             Commencer tard demande plus d'effort et réduit la marge d'erreur ; commencer tôt rend l'effort mensuel
-            plus faible et moins dépendant du rendement. Dans les deux cas, on ne rattrape pas le temps par
+            plus faible ; en contrepartie, une part plus importante du capital final dépend des rendements, qui ne
+            sont pas garantis. Dans les deux cas, on ne rattrape pas le temps par
             la prise de risque : on ajuste le versement, l'âge de départ ou le complément visé.
           </Reponse>
           <p>
@@ -459,7 +468,8 @@ export default function GuidePlanCapitalisation() {
             ]}
           />
           <p>
-            Lecture : dans le scénario défavorable, tous les versements sont restitués mais rien de plus ; dans
+            Lecture : dans le scénario défavorable (rendement réel de {pct(D.rendementReelPct)}, qui n'est pas un plancher : un rendement négatif reste possible),
+            les versements sont tout juste restitués, sans gain ; dans
             le scénario favorable, les gains représentent une part importante du capital après {P.departTotAnnees} ans,
             et une part nettement plus faible après {P.decouvertTardAnnees} ans.
           </p>
@@ -480,14 +490,16 @@ export default function GuidePlanCapitalisation() {
 
           <h2 id="exemple">À quoi ressemble un plan composite sur 20 ans, avec frais et fiscalité ?</h2>
           <Reponse>
-            Voici un plan à quatre enveloppes de {euros(TOTAL_MENSUEL)} par mois sur {N} ans, avec frais et
-            fiscalité de sortie résumés en une ligne chacune. Le résultat varie sensiblement selon
+            Voici un plan à trois enveloppes financières de {euros(TOTAL_MENSUEL)} par mois sur {N} ans, avec frais et
+            fiscalité de sortie résumés en une ligne chacune. La SCPI, dont les frais d'entrée et la fiscalité
+            annuelle diffèrent, est traitée à part. Le résultat varie sensiblement selon
             le scénario : c'est la raison d'être de ces fourchettes. Exemple illustratif, sans lien avec un cas réel.
           </Reponse>
           <p>
             Hypothèses affichées : épargne de {AGE_DEBUT} à {AGE_DEP} ans, versements constants en euros
             constants, rendements réels nets de frais de {pct(D.rendementReelPct)}, {pct(M.rendementReelPct)} et {pct(F.rendementReelPct)} par an
-            (les mêmes pour toutes les enveloppes, par simplification), tranche marginale d'imposition de{" "}
+            (les mêmes pour les trois enveloppes financières, par simplification ; un rendement réel de {pct(D.rendementReelPct)} n'est
+            pas un plancher), tranche marginale d'imposition de{" "}
             {pct(TMI)}. La répartition ci-dessous est un exemple, pas une recommandation.
           </p>
           <Tableau
@@ -498,13 +510,13 @@ export default function GuidePlanCapitalisation() {
                 "PER",
                 euros(V.per),
                 `${fourchette(fraisInternet.min, fraisInternet.max)} par an (contrat en ligne, supports ETF)`,
-                `Versements déduits du revenu imposable (économie annuelle de ${euros(economiePerAn)} à ${pct(TMI)}) ; à la sortie en capital, versements déduits au barème, gains au PFU (${pct(FISCALITE.pfuIR)} + ${pct(PS.per)})`,
+                `Versements déduits du revenu imposable (économie annuelle de ${euros(economiePerAn)} à ${pct(TMI)}) ; à la sortie en capital, versements déduits au barème, gains au prélèvement forfaitaire unique (${pct(FISCALITE.pfuIR)} d'impôt + ${pct(PS.per)} de prélèvements sociaux)`,
               ],
               [
                 "Assurance-vie",
                 euros(V.assuranceVie),
                 `${fourchette(fraisInternet.min, fraisInternet.max)} par an (contrat en ligne, supports ETF)`,
-                `Après ${AV_RACHAT.dureeTauxReduitAnnees} ans : gains à ${pct(FISCALITE.avTauxReduitApres8Ans)} (versements de moins de ${euros(AV_RACHAT.seuilPrimesTauxReduit)}) après abattement, plus ${pct(PS.assuranceVie)} de prélèvements sociaux`,
+                `Après ${AV_RACHAT.dureeTauxReduitAnnees} ans : gains à ${pct(FISCALITE.avTauxReduitApres8Ans)} pour la part des primes nettes (tous contrats, versées depuis le 27 septembre 2017) ne dépassant pas ${euros(AV_RACHAT.seuilPrimesTauxReduit)}, taux plus élevé au-delà, après abattement, plus ${pct(PS.assuranceVie)} de prélèvements sociaux`,
               ],
               [
                 "PEA",
@@ -512,34 +524,41 @@ export default function GuidePlanCapitalisation() {
                 `${fourchette(FE.etf.fraisCourants.min, FE.etf.fraisCourants.max)} par an (ETF) plus frais de courtage à vérifier`,
                 `Après ${FISCALITE.peaExonerationIRApres} ans : exonération d'impôt sur le revenu des gains, prélèvements sociaux de ${pct(PS.pea)}`,
               ],
-              [
-                "Immobilier (SCPI en exemple)",
-                euros(V.immobilier),
-                `Entrée : ${fourchette(FE.scpiEntree.min, FE.scpiEntree.max)} ; frais de gestion intégrés au prix de la part`,
-                `Revenus fonciers au barème (${pct(TMI)} en exemple) plus ${pct(PS.immobilier)} de prélèvements sociaux`,
-              ],
               ["Total", euros(TOTAL_MENSUEL), "—", `Total versé en ${N} ans : ${euros(TOTAL_VERSE)}`],
             ]}
           />
           <Tableau
-            legende={`Résultat après ${N} ans, en euros constants, avant fiscalité de sortie`}
+            legende={`Résultat après ${N} ans, en euros constants, avant fiscalité de sortie (trois enveloppes financières)`}
             colonnes={["Enveloppe", ...SC.map((s) => `Scénario ${s.libelle} (${pct(s.rendementReelPct)} réel par an)`)]}
             lignes={[
               ["PER", ...SC.map((s) => euros(cap(V.per, s)))],
               ["Assurance-vie", ...SC.map((s) => euros(cap(V.assuranceVie, s)))],
               ["PEA", ...SC.map((s) => euros(cap(V.pea, s)))],
-              ["Immobilier", ...SC.map((s) => euros(cap(V.immobilier, s)))],
-              ["Capital total", ...SC.map((s) => euros(capTotal(s)))],
+              ["Capital total (arrondi)", ...SC.map((s) => euros(arr(capTotal(s))))],
               [`Complément mensuel sur ${DUREE} ans à ${AGE_DEP} ans`, ...SC.map((s) => euros(complement(s)))],
             ]}
           />
           <p>
-            Lecture : pour {euros(TOTAL_VERSE)} versés, le capital est de {euros(capTotal(D))} dans le scénario défavorable,
-            {" "}{euros(capTotal(M))} dans le médian et {euros(capTotal(F))} dans le favorable. Le complément correspondant,
-            consommé sur {DUREE} ans, va de {euros(complement(D))} à {euros(complement(F))} par mois, avant fiscalité de sortie. Le versement
+            Lecture : pour {euros(TOTAL_VERSE)} versés, le capital serait d'environ {euros(arr(capTotal(D)))} dans le scénario défavorable,
+            {" "}{euros(arr(capTotal(M)))} dans le médian et {euros(arr(capTotal(F)))} dans le favorable ; il pourrait être
+            inférieur aux versements si le rendement réel était négatif. Le complément correspondant,
+            consommé sur {DUREE} ans, serait d'environ {euros(complement(D))}, {euros(complement(M))} ou {euros(complement(F))} par mois, avant fiscalité de sortie. Le versement
             net d'effort sur le PER est de {euros(effortNetPer)} par mois après économie d'impôt, si le
             plafond de déduction le permet et à condition que l'on soit imposable à {pct(TMI)} ; cette économie sera
             en partie reprise à la sortie. Ces chiffres sont des illustrations, jamais des prévisions.
+          </p>
+          <h3>La SCPI, hors du plan chiffré</h3>
+          <p>
+            Prenons {euros(V.immobilier)} par mois de SCPI détenues en direct, pendant {N} ans, soit {euros(V.immobilier * 12 * N)} versés.
+            Les frais d'entrée ({fourchette(FE.scpiEntree.min, FE.scpiEntree.max)}) réduisent d'emblée la somme investie, et les revenus
+            fonciers sont imposés chaque année au barème ({pct(TMI)} en exemple) plus {pct(PS.immobilier)} de prélèvements sociaux : ils
+            ne capitalisent donc pas en franchise d'impôt. Même en appliquant les rendements réels du tableau
+            (alors que les loyers distribués ne sont pas réinvestis tels quels) et en ne déduisant que les frais d'entrée, le
+            capital serait au plus de {euros(arr(scpiApresFrais(D, FE.scpiEntree.max)))} à {euros(arr(scpiApresFrais(D, FE.scpiEntree.min)))} dans le scénario défavorable,
+            de {euros(arr(scpiApresFrais(M, FE.scpiEntree.max)))} à {euros(arr(scpiApresFrais(M, FE.scpiEntree.min)))} dans le médian et
+            de {euros(arr(scpiApresFrais(F, FE.scpiEntree.max)))} à {euros(arr(scpiApresFrais(F, FE.scpiEntree.min)))} dans le favorable : ces montants sont des
+            majorants, car l'imposition annuelle des loyers n'y figure pas. La valeur de la part peut baisser et la revente n'est
+            pas garantie.
           </p>
           <p>
             Un conseiller en gestion de patrimoine facturera des honoraires ou percevra des rétrocessions,
@@ -569,7 +588,7 @@ export default function GuidePlanCapitalisation() {
 
           <h2 id="checklist">Quelle check-list imprimable pour son plan retraite ?</h2>
           <Reponse>
-            Cette check-list reprend les sept étapes sous forme de cases à cocher. Imprimez-la, remplissez-la
+            Cette check-list reprend les six étapes sous forme de cases à cocher. Imprimez-la, remplissez-la
             avec vos chiffres, et revenez-y chaque année. Elle structure la discussion avec un conseiller ou la
             réflexion personnelle ; elle ne remplace ni l'un ni l'autre.
           </Reponse>
@@ -610,7 +629,8 @@ export default function GuidePlanCapitalisation() {
 
           <h2 id="incertitudes">Ce que nous ne savons pas</h2>
           <ul>
-            <li>Le rendement réel net de frais des prochaines décennies : les trois scénarios encadrent, ils ne prévoient pas.</li>
+            <li>L'évolution des plafonds de déduction et des frais futurs de vos contrats, qui modifieront l'effort réel à fournir.</li>
+            <li>Ce que sera votre situation dans dix ans (revenus, famille, tranche d'imposition) : un plan se révise.</li>
             <li>Le niveau futur de votre pension : il dépend de votre carrière et de règles qui peuvent évoluer.</li>
             <li>La fiscalité future des enveloppes d'épargne retraite, de l'assurance-vie et du PEA.</li>
             <li>Votre durée de vie : le capital est dimensionné sur {DUREE} ans, sans certitude que ce soit la bonne durée.</li>
@@ -623,8 +643,9 @@ export default function GuidePlanCapitalisation() {
             Un plan de retraite par capitalisation tient moins au choix d'un produit qu'à une méthode : mesurer
             l'écart, fixer un objectif en euros constants, protéger une réserve, répartir entre enveloppes
             complémentaires, surveiller les frais, automatiser, puis préparer la sortie. Les chiffres de ce guide
-            encadrent l'incertitude sans la lever : pour {euros(TOTAL_MENSUEL)} par mois pendant {N} ans, le résultat
-            va de {euros(capTotal(D))} à {euros(capTotal(F))}.
+            illustrent l'incertitude sans la lever : pour {euros(TOTAL_MENSUEL)} par mois pendant {N} ans sur trois enveloppes financières, le résultat
+            serait d'environ {euros(arr(capTotal(D)))}, {euros(arr(capTotal(M)))} ou {euros(arr(capTotal(F)))} selon le scénario, et pourrait
+            être inférieur aux versements.
           </p>
           <p>
             Pour tester vos propres hypothèses, utilisez le <a href="/simulateur-retraite">simulateur de retraite</a>.
@@ -635,6 +656,7 @@ export default function GuidePlanCapitalisation() {
           <LiensConnexes
             liens={[
               ["/guide/retraite-par-capitalisation-guide-complet", "Retraite par capitalisation : le guide complet"],
+              ["/guide/preparer-sa-retraite-guide-complet", "Préparer sa retraite : le guide complet en 7 étapes"],
               ["/guide/combien-capitaliser-pour-sa-retraite-selon-age-et-revenu", "Combien capitaliser pour sa retraite selon l'âge et le revenu"],
               ["/guide/retraite-par-capitalisation-en-france-quelles-enveloppes", "La retraite par capitalisation en France : quelles enveloppes"],
               ["/guide/fiscalite-retraite-par-capitalisation-per-assurance-vie-pea", "Fiscalité de la retraite par capitalisation : PER, assurance-vie, PEA"],

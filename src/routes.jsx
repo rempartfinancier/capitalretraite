@@ -1417,17 +1417,17 @@ export const routesMeta = [
   },
   {
     path: "/guide/combien-capitaliser-pour-sa-retraite-selon-age-et-revenu",
-    title: "Combien capitaliser pour sa retraite selon l'âge et le revenu",
-    h1: "Combien capitaliser pour sa retraite selon l'âge et le revenu",
+    title: "Combien capitaliser pour sa retraite ? 3 scénarios chiffrés",
+    h1: "Combien capitaliser pour sa retraite : trois scénarios chiffrés",
     description:
-      "Combien épargner pour compenser une baisse de revenu à 30, 40, 50 ou 55 ans : cas chiffrés en trois scénarios et lien vers le simulateur retraite gratuit.",
+      "Sans compter sur la pension : capital à constituer et effort mensuel selon l'âge, pour un rendement réel de 0, 2 ou 4 % par an, avec trois cas types.",
     datePublished: "2026-12-01",
     dateModified: "2026-12-01",
     faq: FAQ_COMBIEN,
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],
-      ["Combien capitaliser pour sa retraite selon l'âge et le revenu", "/guide/combien-capitaliser-pour-sa-retraite-selon-age-et-revenu"],
+      ["Combien capitaliser pour sa retraite : trois scénarios", "/guide/combien-capitaliser-pour-sa-retraite-selon-age-et-revenu"],
     ],
   },
   {
@@ -1465,7 +1465,7 @@ export const routesMeta = [
     title: "Capitaliser sa retraite : fonctionnaire, indépendant, cadre",
     h1: "Capitaliser sa retraite : fonctionnaires, indépendants, cadres",
     description:
-      "RAFP et Préfon, PER et Madelin, Agirc-Arrco : comment compléter sa retraite par capitalisation selon son statut de fonctionnaire, d'indépendant ou de cadre.",
+      "RAFP et PER, anciens contrats Madelin, Agirc-Arrco : compléter sa retraite par capitalisation selon son statut : fonctionnaire, indépendant ou cadre.",
     datePublished: "2026-12-01",
     dateModified: "2026-12-01",
     faq: FAQ_STATUTS,

@@ -5,6 +5,7 @@ import {
   V5_PLAN_EXEMPLE,
   V5_SCENARIOS,
   COUPLE_TRANSMISSION,
+  SIMU_DEFAUTS,
   euros,
   pct,
 } from "../../components/hypotheses.js";
@@ -19,11 +20,11 @@ const actifs = FRAIS_TYPES.fondsActionsClassiques.fraisCourants;
 export const FAQ = [
   {
     q: "Comment se constituer une retraite par capitalisation, concrètement ?",
-    a: `En sept étapes : situer sa pension future, fixer un complément visé et un horizon, constituer une épargne de précaution, choisir et combiner les enveloppes, choisir les supports, automatiser et réviser chaque année, puis préparer la sortie. Chaque étape a un coût et une limite, détaillés dans ce guide. Il s'agit d'une démarche générale, à adapter à votre situation.`,
+    a: `En six étapes : chiffrer l'écart à combler (pension estimée, complément visé, horizon), constituer une épargne de précaution, choisir et combiner les enveloppes, choisir les supports, automatiser et réviser chaque année, puis préparer la sortie. Chaque étape a un coût et une limite, détaillés dans ce guide. Il s'agit d'une démarche générale, à adapter à votre situation.`,
   },
   {
-    q: "Par où commencer pour préparer sa retraite par capitalisation ?",
-    a: `Par votre relevé de carrière et l'estimation de pension sur info-retraite.fr : sans elle, impossible de mesurer l'écart à combler. Ensuite, vérifiez que vous disposez de ${P.precautionMois.min} à ${P.precautionMois.max} mois de dépenses en épargne disponible, usage courant et non règle légale. Ce n'est qu'après que le choix des enveloppes se pose.`,
+    q: "Faut-il un conseiller pour se constituer une retraite par capitalisation ?",
+    a: `Non, ce n'est pas obligatoire. Un conseiller facture des honoraires ou perçoit des rétrocessions, en échange d'une analyse de votre situation globale ; gérer seul coûte moins cher mais demande du temps, de la méthode et de la discipline. Dans les deux cas, comparez les frais totaux avant de vous engager et vérifiez l'agrément de l'intermédiaire.`,
   },
   {
     q: "Faut-il d'abord un PER, une assurance-vie ou un PEA ?",
@@ -39,7 +40,7 @@ export const FAQ = [
   },
   {
     q: "Peut-on se constituer une retraite par capitalisation en couple ?",
-    a: `Oui, et la répartition entre conjoints compte. Pour ${euros(COUPLE_TRANSMISSION.versementPerExemple)} versés sur un PER, l'économie d'impôt est de ${euros((COUPLE_TRANSMISSION.versementPerExemple * COUPLE_TRANSMISSION.tmiConjointHaut) / 100)} dans la tranche à ${pct(COUPLE_TRANSMISSION.tmiConjointHaut)} et de ${euros((COUPLE_TRANSMISSION.versementPerExemple * COUPLE_TRANSMISSION.tmiConjointBas) / 100)} dans celle à ${pct(COUPLE_TRANSMISSION.tmiConjointBas)}. Les clauses bénéficiaires et la réversion se prévoient aussi.`,
+    a: `Oui. Pour un couple marié ou pacsé, imposé ensemble, l'économie d'impôt d'un versement sur un PER dépend de la tranche d'imposition du foyer, quel que soit le conjoint qui verse : ${euros(COUPLE_TRANSMISSION.versementPerExemple)} versés à ${pct(SIMU_DEFAUTS.tmiActuelle)} font économiser ${euros((COUPLE_TRANSMISSION.versementPerExemple * SIMU_DEFAUTS.tmiActuelle) / 100)}. Chaque conjoint a son plafond, mutualisable. Seuls des concubins, imposés séparément, ont des tranches différentes (par exemple ${pct(COUPLE_TRANSMISSION.tmiConjointHaut)} contre ${pct(COUPLE_TRANSMISSION.tmiConjointBas)}). Les clauses bénéficiaires et la réversion se prévoient aussi.`,
   },
   {
     q: "Est-il trop tard pour capitaliser à 55 ans ?",
@@ -47,6 +48,6 @@ export const FAQ = [
   },
   {
     q: "Comment capitaliser pour sa retraite quand on est jeune ?",
-    a: `Le temps est le principal atout : après ${P.departTotAnnees} ans, les versements ne représentent que ${pct(part(P.departTotAnnees, F.rendementReelPct))} du capital dans le scénario favorable. Un jeune actif peut commencer par de petits montants automatiques, après une épargne de précaution, en privilégiant des enveloppes souples. Le rendement n'est jamais garanti et le scénario défavorable existe (${pct(part(P.departTotAnnees, D.rendementReelPct))} de versements).`,
+    a: `Le temps est le principal atout : après ${P.departTotAnnees} ans, les versements ne représentent que ${pct(part(P.departTotAnnees, F.rendementReelPct))} du capital dans le scénario favorable. Un jeune actif peut commencer par de petits montants automatiques, après une épargne de précaution, en privilégiant des enveloppes souples. Le rendement n'est jamais garanti et le scénario défavorable existe (${pct(part(P.departTotAnnees, D.rendementReelPct))} de versements, sans gain ; un rendement réel négatif reste possible).`,
   },
 ];

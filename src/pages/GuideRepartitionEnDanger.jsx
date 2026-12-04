@@ -14,6 +14,7 @@ import {
 import {
   V5_MAJ,
   V5_COR,
+  V5_COR_RATIO_COTISANTS,
   V5_LOI,
   V5_SCENARIOS,
   V5_DANGER_COR_VARIANTES,
@@ -32,8 +33,7 @@ const pts = (n) => `${n1(n)} pt de PIB`;
 
 const COR = V5_COR;
 const VAR = V5_DANGER_COR_VARIANTES.depenses2070PibPct;
-const ratioCotisants2025 = COR.cotisants2025Millions / COR.retraitesDroitDirect2025Millions;
-const ratioCotisants2070 = COR.cotisants2070Millions / COR.retraitesDroitDirect2070Millions;
+const RATIO = V5_COR_RATIO_COTISANTS;
 
 // ---- Exemple chiffré : compléter modestement une pension, depuis 40 ans ----
 const COMPLEMENT = 200; // € par mois, euros constants (illustration)
@@ -163,10 +163,11 @@ export default function GuideRepartitionEnDanger() {
           </p>
           <p>
             Une comparaison utile : dans son rapport de juin 2025, le COR projetait un solde de{" "}
-            {n1(COR.coR2025Solde2070PtPib)} point de PIB en 2070 ; celui de 2026 projette{" "}
-            {n1(COR.soldeProjetePtPib[2070])}. Cet écart tient surtout à de nouvelles hypothèses
-            démographiques (fécondité de 1,45 au lieu de 1,8), non à un changement des règles de
-            retraite. Cela montre combien ces projections dépendent de leurs hypothèses.
+            {n1(COR.coR2025Solde2070PtPib)} points de PIB en 2070 ; celui de 2026 projette{" "}
+            {n1(COR.soldeProjetePtPib[2070])}. Cet écart tient surtout, selon le COR, à la révision de la
+            fécondité (1,45 enfant par femme au lieu de 1,8) et à de nouvelles hypothèses de
+            revalorisation du point Agirc-Arrco à partir de 2038 ; le rapport de 2026 intègre aussi
+            la suspension décidée par la LFSS 2026. Cela montre combien ces projections dépendent de leurs hypothèses.
           </p>
 
           <h2 id="scenarios">Quels sont les trois scénarios du COR ?</h2>
@@ -180,9 +181,9 @@ export default function GuideRepartitionEnDanger() {
             legende={`Sensibilité à la productivité horaire, projection pour 2070 (COR, ${COR.millesime})`}
             colonnes={["Productivité horaire (par an)", "Dépenses de retraite en 2070", "Solde en 2070"]}
             lignes={[
-              [`${n1(COR.scenariosProductivite[0])} % (prudent)`, `${n1(VAR.productivite04)} % du PIB`, pts(COR.soldeProjete2070Variantes.productivite04)],
+              [`${n1(COR.scenariosProductivite[0])} % (faible productivité)`, `${n1(VAR.productivite04)} % du PIB`, pts(COR.soldeProjete2070Variantes.productivite04)],
               [`${n1(COR.scenariosProductivite[1])} % (référence)`, `${n1(VAR.productivite07)} % du PIB`, pts(COR.soldeProjete2070Variantes.productivite07)],
-              [`${n1(COR.scenariosProductivite[2])} % (favorable)`, `${n1(VAR.productivite10)} % du PIB`, pts(COR.soldeProjete2070Variantes.productivite10)],
+              [`${n1(COR.scenariosProductivite[2])} % (productivité élevée)`, `${n1(VAR.productivite10)} % du PIB`, pts(COR.soldeProjete2070Variantes.productivite10)],
             ]}
           />
           <p>
@@ -210,7 +211,7 @@ export default function GuideRepartitionEnDanger() {
               [
                 "Cotisants / retraités de droit direct",
                 "Personnes qui cotisent rapportées aux retraités percevant une pension à titre propre",
-                `environ ${n1(ratioCotisants2025)} en 2025 et ${n1(ratioCotisants2070)} en 2070, selon nos calculs à partir des effectifs du COR (${n1(COR.cotisants2025Millions)} millions de cotisants et ${n1(COR.retraitesDroitDirect2025Millions)} millions de retraités en 2025)`,
+                `${n1(RATIO[2025])} en 2025 (${n1(RATIO[2002])} en 2002) et ${n1(RATIO[2070])} en 2070 dans le scénario de référence, selon le COR (rapport annuel 2026, partie 2, fig. 2.3)`,
               ],
             ]}
           />
@@ -250,7 +251,7 @@ export default function GuideRepartitionEnDanger() {
             colonnes={["Niveau de certitude", "Éléments", "Pourquoi"]}
             lignes={[
               [
-                "Constaté",
+                "Constaté ou estimé à titre provisoire",
                 `Solde 2025 (${n1(COR.soldeSysteme2025MdEur)} Md€) ; dépenses (${COR.depenses2025MdEur} Md€) ; âge de départ effectif`,
                 "Données observées, publiées par le COR et la DREES",
               ],
@@ -273,8 +274,9 @@ export default function GuideRepartitionEnDanger() {
           />
           <p>
             Le COR le précise dans ses rapports : ses chiffres sont des projections conditionnelles
-            à des hypothèses, non des prévisions. Un écart d'un dixième de point de productivité
-            ou une année de fécondité plus élevée change sensiblement la trajectoire.
+            à des hypothèses, non des prévisions. Un écart de 0,3 point de productivité annuelle déplace le
+            solde 2070 d'environ 0,7 point de PIB (de {n1(COR.soldeProjetePtPib[2070])} à{" "}
+            {n1(COR.soldeProjete2070Variantes.productivite04)} ou {n1(COR.soldeProjete2070Variantes.productivite10)}), selon le COR.
           </p>
 
           <h2 id="leviers">Quels leviers existent pour équilibrer le système ?</h2>
@@ -291,7 +293,7 @@ export default function GuideRepartitionEnDanger() {
               ["Cotisations", "Augmente les ressources du système", "Réduit les revenus nets d'activité ou pèse sur le coût du travail"],
               ["Âge d'ouverture des droits ou durée d'assurance", "Augmente le nombre de cotisants et réduit la durée des pensions", "Effort inégal selon les métiers, la santé et l'emploi des seniors"],
               ["Indexation ou niveau des pensions", "Réduit les dépenses", "Réduit le pouvoir d'achat des retraités"],
-              ["Ressources complémentaires (impôts, taxes, transferts)", "Augmente les ressources", "Les choix de financement relèvent d'arbitrages de politique publique"],
+              ["Ressources complémentaires (impôts, taxes, transferts)", "Augmente les ressources", "Hausse d'autres prélèvements, réduction d'autres dépenses publiques ou recours à l'endettement"],
             ]}
           />
           <p>
@@ -302,19 +304,21 @@ export default function GuideRepartitionEnDanger() {
 
           <h2 id="2050">Peut-on compter sur sa retraite en 2040 ou en 2050 ?</h2>
           <Reponse>
-            Il est raisonnable de compter sur une pension, mais son niveau exact en 2040 ou 2050
-            n'est pas connu. Le COR projette une pension moyenne en baisse relative par rapport aux
+            Aucun scénario du COR ne prévoit l'arrêt du versement des pensions ; leur niveau exact en
+            2040 ou 2050 n'est pas connu. Le COR projette une pension moyenne en baisse relative par rapport aux
             revenus d'activité, de {n1(COR.pensionRelativeRevenuActivitePct[2025])} % en 2025 à{" "}
             {n1(COR.pensionRelativeRevenuActivitePct[2070])} % en 2070. Votre situation personnelle
             reste déterminante.
           </Reponse>
           <p>
-            Les requêtes « retraite en 2040 » ou « retraite en 2050 » appellent la même précision :
+            Les questions sur la retraite en 2040 ou en 2050 appellent la même précision :
             les horizons du COR vont jusqu'en 2070 et reposent sur la loi actuelle. Pour 2040, le
             COR projette un âge conjoncturel moyen de départ de {n1(COR.ageDepartMoyen.apres2040)} ans,
             atteint à partir des années 2040. Pour 2050, on ne peut qu'indiquer la tendance : les
             pensions progresseraient moins vite que les salaires, et le niveau de vie relatif des
-            retraités baisserait légèrement. Cela ne signifie pas une baisse du montant nominal
+            retraités baisserait, de {n1(COR.niveauDeVieRelatifRetraitesPct[2023])} % en 2023 à{" "}
+            {n1(COR.niveauDeVieRelatifRetraitesPct[2070])} % en 2070 dans le scénario de référence
+            (environ 10 points). Cela ne signifie pas une baisse du montant nominal
             des pensions, mais une évolution du niveau relatif.
           </p>
           <p>
@@ -384,8 +388,9 @@ export default function GuideRepartitionEnDanger() {
           />
           <p>
             L'écart entre scénarios est le risque propre à la capitalisation : l'effort à fournir
-            varie du simple au double ou davantage. Il illustre aussi pourquoi la prudence consiste à
-            dimensionner l'effort sur un scénario modéré, et à réviser régulièrement. Pour d'autres
+            varie de 75 € à 200 € par mois, soit près de trois fois plus. Il illustre pourquoi il
+            peut être utile de tester l'effort dans plusieurs scénarios, y compris défavorable, et de
+            le réviser régulièrement. Pour d'autres
             âges et revenus, voir{" "}
             <a href="/guide/combien-capitaliser-pour-sa-retraite-selon-age-et-revenu">
               combien capitaliser selon l'âge et le revenu
@@ -436,7 +441,7 @@ export default function GuideRepartitionEnDanger() {
             Nous ne savons pas quelles réformes seront décidées, ni quelle sera la croissance des
             trente prochaines années. Le COR actualise ses projections chaque année, en juin, et les
             chiffres peuvent changer : le déficit projeté pour 2070 est passé de{" "}
-            {n1(COR.coR2025Solde2070PtPib)} à {n1(COR.soldeProjetePtPib[2070])} point de PIB entre les
+            {n1(COR.coR2025Solde2070PtPib)} à {n1(COR.soldeProjetePtPib[2070])} points de PIB entre les
             rapports de 2025 et de 2026. Les chiffres de cette page sont datés ({V5_MAJ}).
           </p>
 

@@ -1,6 +1,7 @@
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import {
   ARetenir,
+  ConventionCalcul,
   Definition,
   EnBref,
   FaqSection,
@@ -118,6 +119,7 @@ export default function GuideRisquesCapitalisation() {
             et la page sur{" "}
             <a href="/guide/combien-capitaliser-pour-sa-retraite-selon-age-et-revenu">combien capitaliser selon l'âge et le revenu</a>.
           </p>
+          <ConventionCalcul />
 
           <Sommaire
             items={[
@@ -131,7 +133,7 @@ export default function GuideRisquesCapitalisation() {
               ["faillite", "La défaillance d'un établissement"],
               ["repartition", "Capitalisation et répartition : ce qui change"],
               ["tableau", "Tableau : risque, réponse, limite"],
-              ["pour-qui", "Pour qui c'est risqué, pour qui ça l'est moins"],
+              ["pour-qui", "Pour qui ces risques sont plus ou moins supportables"],
               ["erreurs", "Erreurs fréquentes et check-list"],
               ["incertitudes", "Ce que nous ne savons pas"],
               ["faq", "Questions fréquentes"],
@@ -159,7 +161,8 @@ export default function GuideRisquesCapitalisation() {
             Pour chaque risque, nous donnons le mécanisme, un ordre de grandeur, ce que l'on peut faire
             et ce que l'on ne peut pas éliminer. Les scénarios de référence sont ceux de nos autres pages :
             rendement réel de {pct(D.rendementReelPct)} (défavorable), {pct(M.rendementReelPct)} (médian) et{" "}
-            {pct(F.rendementReelPct)} (favorable), à titre d'illustration et sans promesse.
+            {pct(F.rendementReelPct)} (favorable), à titre d'illustration et sans promesse. Le scénario défavorable
+            n'est pas un plancher : un rendement réel négatif reste possible.
           </p>
 
           <h2 id="marche">Que se passe-t-il en cas de krach, et pourquoi l'ordre des rendements compte-t-il ?</h2>
@@ -177,9 +180,9 @@ export default function GuideRisquesCapitalisation() {
           </p>
           <p>
             <strong>Exemple illustratif, sans lien avec un cas réel.</strong> Un capital de {euros(CAP)}, un
-            retrait fixe de {euros(RETRAIT)} par an en début d'année, puis le rendement de l'année. Deux
-            séquences de dix rendements annuels purement illustratives, non historiques : mêmes valeurs, ordre
-            inversé, donc même moyenne arithmétique ({pct(CALCULS_RISQUES.moyenne)} par an).
+            retrait fixe de {euros(RETRAIT)} par an, non revalorisé, en début d'année, puis le rendement de l'année.
+            Deux séquences de dix rendements annuels nominaux, purement illustratives et non historiques : mêmes valeurs,
+            ordre inversé, donc même moyenne arithmétique ({pct(CALCULS_RISQUES.moyenne)} par an).
           </p>
           <Tableau
             legende={`Capital restant en fin d'année (départ : ${euros(CAP)}, retrait de ${euros(RETRAIT)} par an)`}
@@ -197,7 +200,7 @@ export default function GuideRisquesCapitalisation() {
             <li><strong>Diversifier</strong> entre classes d'actifs, zones géographiques et supports pour ne pas dépendre d'un seul marché.</li>
             <li><strong>Allonger l'horizon :</strong> sur de longues durées, les baisses ont été en moyenne en partie compensées par des hausses, sans garantie.</li>
             <li><strong>Désensibiliser progressivement :</strong> réduire la part d'actions à l'approche du départ, comme le prévoient les gestions « à horizon ».</li>
-            <li><strong>Mixer fonds en euros et unités de compte :</strong> le fonds en euros n'est pas exposé aux variations de marché, mais son rendement est plus faible (moyenne indicative de {pct(RENDEMENTS.fondsEuros.moyen)}, voir nos hypothèses).</li>
+            <li><strong>Mixer fonds en euros et unités de compte :</strong> le capital du fonds en euros est garanti par l'assureur, mais son rendement, qui dépend lui aussi des marchés (obligataires surtout), est plus faible et varie chaque année (de l'ordre de {pct(RENDEMENTS.fondsEuros.moyen)} en moyenne en {RENDEMENTS.fondsEuros.periode}).</li>
             <li><strong>Garder de la liquidité :</strong> une réserve couvrant quelques années de retraits évite de vendre en période de baisse.</li>
             <li><strong>Retirer de façon flexible :</strong> réduire les retraits après une mauvaise année diminue l'effet de séquence.</li>
           </ul>
@@ -243,7 +246,7 @@ export default function GuideRisquesCapitalisation() {
             C'est le risque de longévité : épuiser le capital avant la fin de sa vie. Selon l'INSEE,
             l'espérance de vie à 60 ans était en 2025 de {dec(V5_RISQUES.esperanceVie60Hommes2025)} ans pour les
             hommes et de {dec(V5_RISQUES.esperanceVie60Femmes2025)} ans pour les femmes (données provisoires) : ce
-            sont des moyennes, une personne sur deux les dépasse.
+            sont des moyennes d'espérance de vie du moment : une part importante des retraités vit plus longtemps.
           </Reponse>
           <p>
             Prévoir {DUREE} ans de retraite, jusqu'à {AGE_DEP + DUREE} ans, est un choix de planification, pas une
@@ -271,14 +274,16 @@ export default function GuideRisquesCapitalisation() {
           <h2 id="frais">Combien les frais coûtent-ils sur 25 ans ?</h2>
           <Reponse>
             Les frais réduisent le rendement chaque année, et l'effet se cumule. Dans notre illustration,
-            {" "}{euros(REF)} par mois pendant {DUREE} ans à {pct(BRUT)} de rendement brut donnent {euros(fraisFaibles.capital)} avec{" "}
+            {" "}{euros(REF)} par mois pendant {DUREE} ans à {pct(BRUT)} de rendement brut avant inflation donnent {euros(fraisFaibles.capital)} avec{" "}
             {pct(fraisFaibles.frais)} de frais annuels, mais {euros(fraisEleves.capital)} avec {pct(fraisEleves.frais)}, en euros constants.
+            Les frais sont soustraits du rendement réel.
           </Reponse>
           <p>
             <strong>Exemple illustratif, sans lien avec un cas réel.</strong> Hypothèses : versement de{" "}
             {euros(REF)} par mois pendant {DUREE} ans (total versé : {euros(totalVerse)}), rendement brut de {pct(BRUT)} par
-            an, inflation de {pct(INFL)}, trois niveaux de frais annuels totaux (contrat, supports, mandat éventuel).
-            L'approximation est additive (rendement brut moins frais) et pédagogique.
+            an avant inflation, inflation de {pct(INFL)}, soit environ {pct(r1(((1 + BRUT / 100) / (1 + INFL / 100) - 1) * 100))} de
+            rendement réel avant frais, et trois niveaux de frais annuels totaux (contrat, supports, mandat éventuel). On
+            soustrait simplement les frais de ce rendement réel : l'approximation est additive et pédagogique.
           </p>
           <Tableau
             legende={`Effet des frais sur le capital constitué après ${DUREE} ans (euros constants)`}
@@ -352,8 +357,8 @@ export default function GuideRisquesCapitalisation() {
           <h2 id="faillite">Que se passe-t-il si l'assureur, la banque ou le gestionnaire fait défaut ?</h2>
           <Reponse>
             Des mécanismes de garantie existent mais ne couvrent pas tout. Pour les contrats d'assurance de
-            personnes, le fonds de garantie (FGAP) intervient dans la limite d'un plafond de{" "}
-            {euros(GARANTIES.fgapPlafondParAssureParAssureur)} par assuré et par assureur selon nos hypothèses, à vérifier. Il ne
+            personnes, le fonds de garantie (FGAP) intervient dans la limite de{" "}
+            {euros(GARANTIES.fgapPlafondParAssureParAssureur)} par assuré et par assureur pour l'assurance-vie (plafond spécifique plus élevé pour certaines rentes), selon le FGAP. Il ne
             protège pas contre les pertes de valeur des supports de marché.
           </Reponse>
           <p>
@@ -382,8 +387,8 @@ export default function GuideRisquesCapitalisation() {
             {pct(V5_COR.pensionRelativeRevenuActivitePct[2025])} en 2025, avec une productivité de{" "}
             {pct(V5_COR.scenariosProductivite[1])} par an ; les variantes à {pct(V5_COR.scenariosProductivite[0])} et{" "}
             {pct(V5_COR.scenariosProductivite[2])} donnent d'autres résultats. Le système peut évoluer par plusieurs leviers
-            (cotisations, âge de départ, indexation, ressources) ; nous ne tranchons pas entre eux. Les deux approches
-            sont complémentaires plutôt qu'opposées pour la plupart des ménages. Voir{" "}
+            (cotisations, âge de départ, indexation, ressources) ; nous ne tranchons pas entre eux. Pour la plupart des ménages,
+            les deux coexistent déjà : pension de répartition et, le cas échéant, épargne personnelle. Voir{" "}
             <a href="/guide/capitalisation-ou-repartition-differences-risques">capitalisation ou répartition : différences et risques</a>{" "}
             et <a href="/guide/retraite-par-repartition-est-elle-en-danger-ce-que-dit-le-cor">ce que dit le COR</a>.
           </p>
@@ -415,7 +420,12 @@ export default function GuideRisquesCapitalisation() {
             ]}
           />
 
-          <h2 id="pour-qui">Pour qui est-ce plus risqué, et pour qui l'est-ce moins ?</h2>
+          <h2 id="pour-qui">Pour qui ces risques sont-ils plus supportables, et pour qui le sont-ils moins ?</h2>
+          <p>
+            Les risques pèsent surtout sur ceux qui n'ont ni marge ni autre revenu, et moins sur ceux qui ont du temps, une
+            réserve et de la diversification. Dans le bloc ci-dessous, la colonne « adapté » désigne les profils pour lesquels
+            ces risques sont plus supportables, la colonne « moins adapté » ceux pour lesquels ils le sont moins.
+          </p>
           <PourQui
             pour={[
               "Une personne qui dispose d'un horizon d'au moins une dizaine d'années, d'une épargne de précaution et d'autres revenus que le capital.",

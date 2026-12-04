@@ -1,6 +1,7 @@
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import {
   ARetenir,
+  ConventionCalcul,
   Definition,
   EnBref,
   FaqSection,
@@ -14,11 +15,13 @@ import {
 import {
   AV_RACHAT,
   FISCALITE,
+  IMMO,
   PER_PLAFOND,
   PER_PLAFOND_EXEMPLES,
   RENTE_VIAGERE,
   SIMU_DEFAUTS,
   TRANSMISSION,
+  V5_FIN_ANCIENS_PRODUITS,
   V5_MAJ,
   euros,
   pct,
@@ -77,12 +80,16 @@ const scenariosTmi = [
 // Plafond PER : règle et deux profils composites.
 const plancher = (PER_PLAFOND.pass2025 * PER_PLAFOND.tauxPlancherPass) / 100;
 const plafondMax = (PER_PLAFOND.pass2025 * PER_PLAFOND.multiplePassMaximum * PER_PLAFOND.tauxRevenusActivite) / 100;
-const plafondDe = (revenu) =>
-  Math.min(plafondMax, Math.max(plancher, (Math.min(revenu, PER_PLAFOND.pass2025 * PER_PLAFOND.multiplePassMaximum) * PER_PLAFOND.tauxRevenusActivite) / 100));
+// Même méthode que le guide du plafond : le salaire net imposable est d'abord ramené au revenu net de frais (abattement de 10 %).
+const netDeFrais = (salaire) => (salaire * (100 - PER_PLAFOND.tauxAbattementFraisProfessionnels)) / 100;
+const plafondDe = (revenuNet) =>
+  Math.min(plafondMax, Math.max(plancher, (Math.min(revenuNet, PER_PLAFOND.pass2025 * PER_PLAFOND.multiplePassMaximum) * PER_PLAFOND.tauxRevenusActivite) / 100));
 const pA = PER_PLAFOND_EXEMPLES.profilA;
 const pB = PER_PLAFOND_EXEMPLES.profilB;
-const plafondA = plafondDe(pA.salaireNetImposable2025);
-const plafondB = plafondDe(pB.salaireNetImposable2025);
+const netA = netDeFrais(pA.salaireNetImposable2025);
+const netB = netDeFrais(pB.salaireNetImposable2025);
+const plafondA = plafondDe(netA);
+const plafondB = plafondDe(netB);
 const reportB = pB.nonUtilise2023 + pB.nonUtilise2024 + pB.nonUtilise2025;
 const economieMille = (PER_PLAFOND_EXEMPLES.versementUnitaire * tmiEntree) / 100;
 
@@ -93,6 +100,7 @@ const fraction65 = RENTE_VIAGERE.fractionImposableRvto.find(
 const renteAnnuelleExemple = 12000;
 const renteImposable = (renteAnnuelleExemple * fraction65.partImposable) / 100;
 const renteImpotIR = (renteImposable * RENTE_VIAGERE.tauxMarginalIllustratif) / 100;
+const renteImpotPS = (renteImposable * RENTE_VIAGERE.prelevementsSociauxRvto) / 100;
 
 const sources = pickSources(
   "spPerDeduction",
@@ -129,7 +137,10 @@ export default function GuideFiscaliteCapitalisation() {
             compte-titres, mais de {pct(PS.assuranceVie)} sur les rachats d'assurance-vie. Pour un
             versement de {euros(versement)} et {euros(gains)} de gains, le net en poche varie de{" "}
             {euros(ctoNet)} (compte-titres) à {euros(avNet)} (assurance-vie de plus de{" "}
-            {AV_RACHAT.dureeTauxReduitAnnees} ans), avant tout effet de la déduction du PER.
+            {AV_RACHAT.dureeTauxReduitAnnees} ans) hors PER ; le PER laisse {euros(perNet)} dans
+            notre exemple, pour un effort net de {euros(efforts)} grâce à {euros(economieEntree)}{" "}
+            d'économie à l'entrée. La fourchette complète, PER compris, va donc de {euros(perNet)} à{" "}
+            {euros(avNet)}, mais les efforts consentis ne sont pas les mêmes.
           </EnBref>
 
           <p>
@@ -177,7 +188,9 @@ export default function GuideFiscaliteCapitalisation() {
           <ol>
             <li>
               <strong>Entrée.</strong> Le versement est-il déductible du revenu imposable ? Seuls
-              les versements volontaires sur un PER peuvent l'être, dans la limite d'un plafond.
+              les versements volontaires sur un PER peuvent l'être, dans la limite d'un plafond
+              (ainsi que ceux des anciens contrats PERP ou Madelin encore alimentés, fermés aux
+              nouvelles souscriptions depuis le {V5_FIN_ANCIENS_PRODUITS.date}).
             </li>
             <li>
               <strong>Détention.</strong> Les gains sont-ils imposés chaque année ? Dans le PER, l'assurance-vie
@@ -217,19 +230,19 @@ export default function GuideFiscaliteCapitalisation() {
                 "PER",
                 "Versements volontaires déductibles du revenu imposable, dans le plafond (option de ne pas déduire)",
                 "Pas d'impôt sur les gains tant qu'ils restent dans le plan",
-                `Capital : versements déduits au barème, gains au taux forfaitaire de ${pct(pfu)} plus ${pct(PS.per)} de prélèvements sociaux. Rente : régime des pensions`,
+                `Capital : versements déduits au barème, gains au taux forfaitaire de ${pct(pfu)} plus ${pct(PS.per)} de prélèvements sociaux ; versements non déduits : exonérés d'impôt sur le revenu (gains imposés). Rente : régime des pensions si les versements ont été déduits, régime des rentes viagères à titre onéreux (fraction imposable selon l'âge) s'ils ne l'ont pas été`,
               ],
               [
                 "Assurance-vie",
                 "Aucune déduction",
                 "Pas d'impôt sur le revenu tant que rien n'est retiré ; prélèvements sociaux annuels sur les fonds en euros",
-                `Avant ${AV_RACHAT.dureeTauxReduitAnnees} ans : ${pct(pfu)} plus ${pct(PS.assuranceVie)}. Après : abattement annuel puis ${pct(FISCALITE.avTauxReduitApres8Ans)} (primes sous ${euros(AV_RACHAT.seuilPrimesTauxReduit)}), plus ${pct(PS.assuranceVie)}`,
+                `Avant ${AV_RACHAT.dureeTauxReduitAnnees} ans : ${pct(pfu)} plus ${pct(PS.assuranceVie)}. Après : abattement annuel puis ${pct(FISCALITE.avTauxReduitApres8Ans)} tant que le total des primes nettes (tous contrats, par assuré) ne dépasse pas ${euros(AV_RACHAT.seuilPrimesTauxReduit)} (au-delà, ${pct(pfu)} sur la fraction correspondante), plus ${pct(PS.assuranceVie)}`,
               ],
               [
                 "PEA",
                 "Aucune déduction",
                 "Pas d'impôt sur les gains tant qu'ils restent dans le plan",
-                `Après ${FISCALITE.peaExonerationIRApres} ans : exonération d'impôt sur le revenu, prélèvements sociaux de ${pct(PS.pea)}. Avant : en principe clôture du plan et imposition`,
+                `Après ${FISCALITE.peaExonerationIRApres} ans : exonération d'impôt sur le revenu, prélèvements sociaux de ${pct(PS.pea)}. Avant : tout retrait entraîne en principe la clôture du plan, sauf cas prévus par la loi (licenciement, invalidité, mise à la retraite anticipée, création ou reprise d'entreprise), et les gains sont imposés`,
               ],
               [
                 "Compte-titres ordinaire",
@@ -239,8 +252,8 @@ export default function GuideFiscaliteCapitalisation() {
               ],
               [
                 "Immobilier locatif",
-                "Aucune déduction du revenu global (selon le régime)",
-                `Revenus fonciers au barème plus ${pct(PS.immobilier)} de prélèvements sociaux`,
+                `L'achat n'est pas déductible ; en location nue au régime réel, un déficit foncier (hors intérêts d'emprunt) peut s'imputer sur le revenu global dans la limite de ${euros(IMMO.scpiFiscalite.deficitFoncierPlafondRevenuGlobal)} par an`,
+                `Revenus fonciers au barème plus ${pct(PS.immobilier)} de prélèvements sociaux ; location meublée (LMNP, bénéfices industriels et commerciaux) : prélèvements sociaux de ${pct(IMMO.lmnp.psMeuble)} depuis 2026, l'exclusion visant seulement les revenus fonciers et les plus-values immobilières`,
                 "Régime des plus-values immobilières, variable selon la durée de détention",
               ],
             ]}
@@ -248,7 +261,7 @@ export default function GuideFiscaliteCapitalisation() {
           <p>
             Ce tableau est volontairement synthétique : chaque case a ses exceptions (primes
             versées avant le 27 septembre 2017, ancien PEA, PER non déduit, régime d'imposition des
-            revenus fonciers…). Le détail figure dans les guides spécialisés cités plus bas. Pour
+            revenus fonciers ou de la location meublée…). Le détail figure dans les guides spécialisés cités plus bas. Pour
             comparer les enveloppes sur d'autres critères que l'impôt (frais, liquidité, risques),
             voir{" "}
             <a href="/guide/per-vs-assurance-vie-retraite">PER ou assurance-vie pour la retraite</a>{" "}
@@ -258,10 +271,11 @@ export default function GuideFiscaliteCapitalisation() {
           <h2 id="exemple">Que reste-t-il en poche pour 10 000 € versés ?</h2>
           <Reponse>
             Dans l'exemple ci-dessous, pour {euros(versement)} versés et {euros(gains)} de gains
-            supposés, le net après impôt et prélèvements sociaux va de {euros(ctoNet)} sur un
-            compte-titres à {euros(avNet)} sur une assurance-vie de plus de{" "}
-            {AV_RACHAT.dureeTauxReduitAnnees} ans. Le PER, lui, offre {euros(economieEntree)}{" "}
-            d'économie à l'entrée à {pct(tmiEntree)} de TMI.
+            supposés, le net après impôt et prélèvements sociaux va, hors PER, de {euros(ctoNet)}{" "}
+            sur un compte-titres à {euros(avNet)} sur une assurance-vie de plus de{" "}
+            {AV_RACHAT.dureeTauxReduitAnnees} ans. Le PER laisse {euros(perNet)} pour un effort net
+            de {euros(efforts)}, grâce à {euros(economieEntree)} d'économie à l'entrée à{" "}
+            {pct(tmiEntree)} de tranche marginale d'imposition (TMI).
           </Reponse>
           <p>
             <strong>Hypothèses de l'exemple (illustratif, sans lien avec un cas réel).</strong>{" "}
@@ -270,9 +284,10 @@ export default function GuideFiscaliteCapitalisation() {
             d'imposition de {pct(tmiEntree)} à l'entrée et de {pct(tmiSortie)} à la sortie du PER ;
             personne seule ; contrat et plan ouverts depuis plus de {AV_RACHAT.dureeTauxReduitAnnees}{" "}
             ans (assurance-vie) et plus de {FISCALITE.peaExonerationIRApres} ans (PEA) ; primes
-            d'assurance-vie sous {euros(AV_RACHAT.seuilPrimesTauxReduit)} ; impôt du versement du
+            d'assurance-vie sous le seuil de {euros(AV_RACHAT.seuilPrimesTauxReduit)} de primes nettes (tous contrats) ; impôt du versement du
             PER calculé à la TMI (approximation : un retrait important peut changer de tranche).
           </p>
+          <ConventionCalcul />
           <Tableau
             legende={`Même versement de ${euros(versement)} et ${euros(gains)} de gains, selon l'enveloppe`}
             colonnes={["Enveloppe", "Impôt sur le revenu", "Prélèvements sociaux", "Net en poche", "À noter"]}
@@ -289,14 +304,14 @@ export default function GuideFiscaliteCapitalisation() {
                 `${euros(avIR)} (gains sous l'abattement de ${euros(FISCALITE.avAbattementAnnuelSeul)})`,
                 euros(avPS),
                 euros(avNet),
-                "Disponible à tout moment ; l'abattement est annuel",
+                `Disponible à tout moment ; l'abattement est annuel ; en trésorerie, l'assureur prélève en principe ${pct(FISCALITE.avTauxReduitApres8Ans)} à la source, restitués à la déclaration s'ils excèdent l'impôt dû`,
               ],
               [
                 `PEA de plus de ${FISCALITE.peaExonerationIRApres} ans`,
                 euros(0),
                 euros(peaPS),
                 euros(peaNet),
-                `Plafond de versements ; retraits avant ${FISCALITE.peaExonerationIRApres} ans pénalisés`,
+                `Plafond de versements ; retrait avant ${FISCALITE.peaExonerationIRApres} ans : clôture du plan en principe`,
               ],
               [
                 `Assurance-vie de moins de ${AV_RACHAT.dureeTauxReduitAnnees} ans`,
@@ -315,11 +330,12 @@ export default function GuideFiscaliteCapitalisation() {
             ]}
           />
           <p>
-            <strong>Comment lire ce tableau.</strong> À {pct(tmiEntree)} puis {pct(tmiSortie)}, le
-            PER laisse {euros(perNet)} pour un effort net de {euros(efforts)} : c'est l'effet de la
-            déduction, bien supérieur à l'écart entre les enveloppes sur les gains. Mais ce
-            résultat repose sur une hypothèse forte, une TMI qui baisse à la retraite (voir plus
-            bas), et sur un argent indisponible. L'assurance-vie de plus de{" "}
+            <strong>Comment lire ce tableau.</strong> Dans cet exemple, avec une TMI qui passe de{" "}
+            {pct(tmiEntree)} à {pct(tmiSortie)}, le PER laisse {euros(perNet)} pour un effort net de{" "}
+            {euros(efforts)} : l'effet de la déduction y dépasse l'écart entre les enveloppes sur
+            les gains. Ce résultat repose sur une hypothèse forte, une TMI qui baisse à la retraite
+            (voir plus bas) ; avec une TMI identique à l'entrée et à la sortie, cet avantage
+            disparaît, et l'argent reste indisponible. L'assurance-vie de plus de{" "}
             {AV_RACHAT.dureeTauxReduitAnnees} ans et le PEA laissent respectivement {euros(avNet)}{" "}
             et {euros(peaNet)} pour un effort de {euros(versement)}, sans blocage.
           </p>
@@ -353,7 +369,7 @@ export default function GuideFiscaliteCapitalisation() {
           <Reponse>
             Selon les barèmes en vigueur en décembre 2026, les prélèvements sociaux sont de{" "}
             {pct(PS.per)} sur le PER, le PEA et le compte-titres, et de {pct(PS.assuranceVie)} sur
-            les rachats d'assurance-vie et les revenus fonciers. L'écart vient de la loi de
+            les rachats d'assurance-vie, les revenus fonciers et les plus-values immobilières. L'écart vient de la loi de
             financement de la sécurité sociale pour 2026, qui a relevé le taux sans viser
             l'assurance-vie.
           </Reponse>
@@ -361,8 +377,9 @@ export default function GuideFiscaliteCapitalisation() {
             Les prélèvements sociaux (CSG, CRDS et contributions annexes) s'appliquent aux gains,
             quel que soit votre niveau de revenu. Jusqu'en 2025, ils étaient de {pct(PS.assuranceVie)}{" "}
             presque partout. Depuis le 1er janvier 2026, le taux a été porté à {pct(PS.per)} pour
-            les revenus du capital de droit commun, mais le texte exclut l'assurance-vie et les
-            revenus fonciers, qui restent à {pct(PS.assuranceVie)}. Concrètement, sur {euros(gains)}{" "}
+            les revenus du capital de droit commun, mais le texte exclut l'assurance-vie, les revenus
+            fonciers et les plus-values immobilières, qui restent à {pct(PS.assuranceVie)}. La
+            location meublée (LMNP) n'est pas exclue et passe à {pct(IMMO.lmnp.psMeuble)}. Concrètement, sur {euros(gains)}{" "}
             de gains, la différence est de{" "}
             {euros(((PS.per - PS.assuranceVie) * gains) / 100)}. Des taux historiques peuvent subsister
             pour certains gains anciens (par exemple sur des fonds en euros) : le taux exact se
@@ -373,8 +390,16 @@ export default function GuideFiscaliteCapitalisation() {
               rel="noopener noreferrer"
             >
               F2329 de service-public.gouv.fr
-            </a>
-            . C'est un point qui a déjà changé, et qui peut encore changer.
+            </a>{" "}
+            (pour le PER, la fiche{" "}
+            <a
+              href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34982"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              F34982
+            </a>{" "}
+            donne le même taux sur les gains). C'est un point qui a déjà changé, et qui peut encore changer.
           </p>
 
           <h2 id="piege-per">Le PER est-il vraiment défiscalisant ?</h2>
@@ -431,7 +456,7 @@ export default function GuideFiscaliteCapitalisation() {
           <h2 id="plafond">Combien peut-on déduire, et que devient le plafond non utilisé ?</h2>
           <Reponse>
             Le plafond de déduction d'un salarié est de {PER_PLAFOND.tauxRevenusActivite} % des
-            revenus d'activité nets de l'année précédente, dans la limite de{" "}
+            revenus d'activité nets de frais de l'année précédente, dans la limite de{" "}
             {PER_PLAFOND.multiplePassMaximum} fois le plafond de la sécurité sociale, avec un
             plancher de {PER_PLAFOND.tauxPlancherPass} % de ce plafond. La part non utilisée est
             reportable sur plusieurs années.
@@ -439,16 +464,20 @@ export default function GuideFiscaliteCapitalisation() {
           <p>
             Sur la base du plafond annuel de la sécurité sociale de 2025 ({euros(PER_PLAFOND.pass2025)}),
             le plancher est de {euros(plancher)} et le plafond maximal de {euros(plafondMax)} pour
-            des versements en 2026. Deux profils composites, sans lien avec un cas réel :
+            des versements en 2026. Le salaire net imposable est d'abord ramené au revenu net de
+            frais par l'abattement de {pct(PER_PLAFOND.tauxAbattementFraisProfessionnels)}. Deux
+            profils composites, sans lien avec un cas réel :
           </p>
           <ul>
             <li>
-              Revenu d'activité net de {euros(pA.salaireNetImposable2025)} : {PER_PLAFOND.tauxRevenusActivite} %
-              donnent {euros((pA.salaireNetImposable2025 * PER_PLAFOND.tauxRevenusActivite) / 100)}, inférieur au
+              Salaire net imposable de {euros(pA.salaireNetImposable2025)}, soit {euros(netA)} après
+              l'abattement de {pct(PER_PLAFOND.tauxAbattementFraisProfessionnels)} : {PER_PLAFOND.tauxRevenusActivite} %
+              donnent {euros((netA * PER_PLAFOND.tauxRevenusActivite) / 100)}, inférieur au
               plancher : le plafond retenu est de {euros(plafondA)}.
             </li>
             <li>
-              Revenu d'activité net de {euros(pB.salaireNetImposable2025)} : plafond de {euros(plafondB)}, auquel
+              Salaire net imposable de {euros(pB.salaireNetImposable2025)}, soit {euros(netB)} après
+              abattement : plafond de {euros(plafondB)}, auquel
               s'ajoutent {euros(reportB)} de plafonds non utilisés de 2023 à 2025, soit {euros(plafondB + reportB)}{" "}
               déductibles au maximum sur l'année.
             </li>
@@ -458,7 +487,9 @@ export default function GuideFiscaliteCapitalisation() {
             {PER_PLAFOND.reportAnneesPlafondsJusqua2025} ans ; à partir de celui de 2026, la durée
             de report est de {PER_PLAFOND.reportAnneesPlafondsDepuis2026} ans. À {pct(tmiEntree)} de
             TMI, {euros(PER_PLAFOND_EXEMPLES.versementUnitaire)} versés économisent{" "}
-            {euros(economieMille)} d'impôt, dans la limite du plafond disponible. Les règles
+            {euros(economieMille)} d'impôt, dans la limite du plafond disponible, que diminuent les
+            cotisations de retraite obligatoires et l'abondement de l'employeur sur l'épargne
+            salariale. Les règles
             (conjoint, épargne salariale, indépendants) sont détaillées dans{" "}
             <a href="/guide/plafond-per-versement-avant-31-decembre-2026">
               plafond du PER et versement avant le 31 décembre 2026
@@ -477,9 +508,10 @@ export default function GuideFiscaliteCapitalisation() {
           <h2 id="rente-capital">Rente ou capital : quelle différence d'impôt ?</h2>
           <Reponse>
             Un capital est imposé l'année du retrait, avec le risque de passer dans une tranche
-            supérieure ; une rente viagère l'est chaque année, en s'étalant. La rente d'un PER suit
-            le régime des pensions ; celle d'une assurance-vie à titre onéreux n'est imposée que sur
-            une fraction, fixée selon l'âge au premier versement.
+            supérieure ; une rente viagère l'est chaque année, en s'étalant. La rente d'un PER issue de
+            versements déduits suit le régime des pensions ; celle issue de versements non déduits,
+            comme celle d'une assurance-vie à titre onéreux, n'est imposée que sur une fraction,
+            fixée selon l'âge au premier versement.
           </Reponse>
           <p>
             Pour une assurance-vie transformée en rente viagère à titre onéreux, la fraction
@@ -495,9 +527,12 @@ export default function GuideFiscaliteCapitalisation() {
             {RENTE_VIAGERE.ageConversionIllustratif} ans est imposable sur {pct(fraction65.partImposable)},
             soit {euros(renteImposable)}. À {pct(RENTE_VIAGERE.tauxMarginalIllustratif)} de TMI,
             l'impôt sur le revenu annuel est de {euros(renteImpotIR)}. Les prélèvements sociaux
-            s'ajoutent sur cette fraction, avec un taux à vérifier selon le texte applicable. La
-            fraction est fixée une fois pour toutes. Pour la rente d'un PER (régime des pensions,
-            abattement et prélèvements sociaux spécifiques), la fiscalité exacte est présentée dans
+            ({pct(RENTE_VIAGERE.prelevementsSociauxRvto)} selon les barèmes de décembre 2026)
+            s'appliquent à la même fraction, soit {euros(renteImpotPS)} dans l'exemple. La
+            fraction est fixée une fois pour toutes. Pour la rente d'un PER, tout dépend de la
+            nature des versements : déduits, ils suivent le régime des pensions (avec son abattement
+            et ses prélèvements sociaux spécifiques) ; non déduits, ils suivent le régime des
+            rentes viagères à titre onéreux. La fiscalité exacte est présentée dans
             notre guide sur la{" "}
             <a href="/guide/fiscalite-rente-viagere-titre-onereux">
               fiscalité de la rente viagère à titre onéreux

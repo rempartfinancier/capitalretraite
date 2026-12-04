@@ -11,12 +11,13 @@ import {
   Sources,
   LiensConnexes,
 } from "../components/Contenu.jsx";
-import { V5_MAJ, V5_FRANCE, V5_PAYS, V5_SCENARIOS, euros } from "../components/hypotheses.js";
+import { V5_MAJ, V5_FRANCE, V5_PAYS, V5_SCENARIOS, V5_RAFP, euros } from "../components/hypotheses.js";
 import { capitalConstitue, renteDepuisCapital } from "../lib/capitalisation-calculs.js";
 import { pickSources } from "../lib/capitalisation-sources.js";
 import { FAQ } from "../lib/capitalisation-faq/repartition-vs.js";
 
 const n1 = (n) => n.toLocaleString("fr-FR", { maximumFractionDigits: 1 });
+const nb0 = (n) => n.toLocaleString("fr-FR");
 const FR = V5_PAYS.lignes.find((l) => l.pays === "France");
 const DK = V5_PAYS.lignes.find((l) => l.pays === "Danemark");
 const NL = V5_PAYS.lignes.find((l) => l.pays === "Pays-Bas");
@@ -32,8 +33,8 @@ const lignesExemple = ["defavorable", "median", "favorable"].map((k) => {
   return [
     s.libelle.charAt(0).toUpperCase() + s.libelle.slice(1),
     `${n1(s.rendementReelPct)} % par an`,
-    euros(capital),
-    euros(rente),
+    euros(Math.round(capital / 100) * 100),
+    euros(Math.round(rente / 10) * 10),
   ];
 });
 const verse = VERSEMENT * 12 * DUREE_EPARGNE;
@@ -41,7 +42,7 @@ const verse = VERSEMENT * 12 * DUREE_EPARGNE;
 const SOMMAIRE = [
   ["difference", "Quelle différence entre répartition et capitalisation ?"],
   ["risques", "Qui porte quels risques ?"],
-  ["tableau", "Le tableau comparatif honnête"],
+  ["tableau", "Le tableau comparatif"],
   ["rentable", "Quel système est le plus rentable ?"],
   ["pour-contre", "Pourquoi certains sont pour, d'autres contre ?"],
   ["transition", "Transition et « double paiement » : de quoi parle-t-on ?"],
@@ -72,7 +73,7 @@ export default function GuideCapitalisationOuRepartition() {
             la retraite par répartition utilise les cotisations des actifs d'aujourd'hui pour payer
             les pensions d'aujourd'hui, la retraite par capitalisation transforme votre propre
             épargne en capital ou en rente. Selon la DREES (édition 2026), les régimes obligatoires
-            français fonctionnent par répartition, à l'exception du RAFP, et la retraite
+            français fonctionnent par répartition, à de rares exceptions près (dont le RAFP), et la retraite
             supplémentaire par capitalisation pèse environ {V5_FRANCE.partCotisationsSupplementairesPct} %
             des cotisations retraite. Aucun des deux systèmes n'est « sans risque » : ils exposent
             à des risques différents, et les combiner permet de ne pas dépendre d'un seul.
@@ -164,7 +165,7 @@ export default function GuideCapitalisationOuRepartition() {
             .
           </p>
 
-          <h2 id="tableau">Le tableau comparatif honnête</h2>
+          <h2 id="tableau">Le tableau comparatif</h2>
           <Reponse>
             Les deux systèmes diffèrent par leur financement, leur lien entre cotisation et
             prestation, leurs risques et leur souplesse. Le tableau ci-dessous les compare sur les
@@ -182,7 +183,7 @@ export default function GuideCapitalisationOuRepartition() {
               ["Solidarité entre personnes", "Forte (droits familiaux, minima, réversion)", "Faible par construction, sauf mécanismes collectifs"],
               ["Inégalités de départ", "Réduites par les règles collectives", "Dépendent de la capacité d'épargne de chacun"],
               ["Souplesse individuelle", "Faible : âge et durée fixés par la loi", "Plus forte : montants et choix de sortie, dans le cadre de chaque enveloppe"],
-              ["Frais de gestion", "Pas de frais de gestion individuels visibles pour l'assuré", "Frais visibles et récurrents, à comparer avec soin"],
+              ["Frais de gestion", "Pas de frais de gestion individuels visibles pour l'assuré (la gestion des caisses a un coût, supporté collectivement)", "Frais visibles et récurrents, à comparer avec soin"],
               ["Transmission", "Limitée (pension de réversion, selon conditions)", "Possible selon l'enveloppe (assurance-vie, PER)"],
             ]}
           />
@@ -221,8 +222,8 @@ export default function GuideCapitalisationOuRepartition() {
             Comparer les deux sur un seul chiffre revient à comparer des choses différentes :
             la répartition offre une prestation définie par des règles collectives, la
             capitalisation un résultat incertain mais personnel. Le débat est plutôt de savoir
-            quels risques on préfère accepter, et dans quelle proportion. Une personne qui
-            s'appuie à 100 % sur un seul mécanisme dépend entièrement de ses risques propres.
+            quels risques on préfère accepter, et dans quelle proportion. Chaque mécanisme
+            a ses propres risques : s'appuyer sur un seul, c'est être exposé à ceux-là seulement.
           </p>
 
           <h2 id="pour-contre">Pourquoi certains sont pour, d'autres contre ?</h2>
@@ -288,8 +289,8 @@ export default function GuideCapitalisationOuRepartition() {
             Cette confusion est fréquente : parce qu'un régime détient des réserves financières, on
             le croit « par capitalisation ». Or une réserve sert à lisser les à-coups (une année de
             conjoncture difficile), non à financer individuellement chaque retraite. Selon la DREES
-            (édition 2026), les régimes obligatoires fonctionnent par répartition, à l'exception du
-            RAFP ; les dispositifs supplémentaires, eux, fonctionnent uniquement par capitalisation.
+            (édition 2026), les régimes obligatoires fonctionnent par répartition, à de rares
+            exceptions près, dont le RAFP ; les dispositifs supplémentaires, eux, fonctionnent uniquement par capitalisation.
             Pour ce qui est du détail de la gestion de l'Agirc-Arrco, consultez directement le site
             du régime.
           </p>
@@ -299,7 +300,7 @@ export default function GuideCapitalisationOuRepartition() {
             Le RAFP (régime additionnel de la fonction publique), créé en {V5_FRANCE.rafpCreation},
             est un régime obligatoire et collectif fonctionnant par capitalisation. Il montre qu'on
             peut capitaliser sans individualiser totalement : les cotisations sont gérées
-            collectivement, les prestations sont servies sous forme de rente.
+            collectivement, les prestations sont servies en rente, ou en capital pour les droits inférieurs à {nb0(V5_RAFP.seuilPointsCapital)} points.
           </Reponse>
           <p>
             Selon son rapport annuel 2025, l'actif net du RAFP atteignait {n1(V5_FRANCE.rafpActifNetMdEur)} Md€ en
@@ -318,9 +319,11 @@ export default function GuideCapitalisationOuRepartition() {
           <p>
             Dans les pays où la capitalisation est importante, elle prend souvent cette forme
             collective et professionnelle. Selon l'OCDE (Pensions at a Glance 2025), les actifs de
-            retraite représentaient {n1(DK.actifsPibPct)} % du PIB au Danemark et {n1(NL.actifsPibPct)} %
-            aux Pays-Bas, contre {n1(FR.actifsPibPct)} % en France. Ces chiffres ne se comparent
-            pas directement : les périmètres et les règles diffèrent. En France, le Fonds de
+            retraite (fin 2024, actifs des fonds et contrats de retraite) représentaient {n1(DK.actifsPibPct)} % du
+            PIB au Danemark et {n1(NL.actifsPibPct)} % aux Pays-Bas, contre {n1(FR.actifsPibPct)} % en
+            France, hors réserves publiques ({n1(V5_PAYS.reservesPubliquesFrancePibPct)} % du PIB pour la
+            France, FRR compris). Ces chiffres ne se comparent pas directement : les périmètres et
+            les règles diffèrent. En France, le Fonds de
             réserve pour les retraites (FRR) détient pour sa part {n1(V5_FRANCE.frrActifNetMdEur)} Md€
             d'actif net fin 2025, selon son rapport annuel : un fonds de réserve public, distinct des
             régimes de retraite eux-mêmes.
@@ -366,10 +369,10 @@ export default function GuideCapitalisationOuRepartition() {
           </ol>
           <ARetenir
             points={[
-              "La répartition et la capitalisation reposent sur des mécanismes et des risques différents : elles se complètent plus qu'elles ne s'opposent.",
+              "La répartition et la capitalisation reposent sur des risques différents et coexistent déjà dans le système français.",
               "Aucun des deux ne garantit un niveau de retraite : l'un dépend de règles collectives, l'autre des marchés et des frais.",
               "Le rendement implicite de la répartition et celui de la capitalisation ne se comparent pas sur un seul chiffre.",
-              "L'Agirc-Arrco est un régime par répartition avec réserves, le RAFP un régime obligatoire par capitalisation.",
+              "L'Agirc-Arrco est un régime par répartition avec réserves ; le RAFP est un régime obligatoire par capitalisation.",
               "Diversifier ses sources de revenu à la retraite est une façon de se couvrir contre plusieurs risques.",
             ]}
           />
@@ -386,20 +389,23 @@ export default function GuideCapitalisationOuRepartition() {
               Exemple illustratif, sans lien avec un cas réel. Hypothèses : versement mensuel de{" "}
               {euros(VERSEMENT)} pendant {DUREE_EPARGNE} ans, soit {euros(verse)} versés au total ;
               rendement annuel réel (net de frais et d'inflation) constant, de 0 %, 2 % ou 4 % selon
-              le scénario ; capital ensuite converti en rente mensuelle sur {DUREE_RETRAIT} ans, au
-              même rendement ; montants en euros constants (pouvoir d'achat d'aujourd'hui), avant
-              fiscalité. Ces scénarios encadrent l'incertitude : ils ne sont ni une prévision ni une
-              promesse.
+              le scénario ; capital ensuite retiré par mensualités constantes sur {DUREE_RETRAIT} ans, au
+              même rendement (il n'en reste rien au-delà : ce n'est pas une rente viagère) ; montants en euros constants (pouvoir d'achat d'aujourd'hui), avant
+              fiscalité. Ces scénarios servent de repères : ils ne sont ni une prévision ni une
+              promesse. Montants arrondis.
             </p>
           </div>
           <Tableau
-            legende="Capital et rente illustratifs selon le scénario (euros constants, avant impôt)"
-            colonnes={["Scénario", "Rendement réel", "Capital au départ", "Rente mensuelle sur 25 ans"]}
+            legende="Capital et retraits mensuels illustratifs selon le scénario (euros constants, avant impôt, arrondis)"
+            colonnes={["Scénario", "Rendement réel", "Capital au départ", "Retrait mensuel pendant 25 ans (capital épuisé ensuite)"]}
             lignes={lignesExemple}
           />
           <p>
-            Dans le scénario défavorable, le capital est égal aux sommes versées : l'épargne n'a
-            fait que préserver le pouvoir d'achat. Ce résultat illustre que, en capitalisation,
+            Dans le scénario défavorable (0 % réel), le capital est égal aux sommes versées : l'épargne n'a
+            fait que préserver le pouvoir d'achat. Ce scénario n'est pas un plancher : un rendement
+            réel négatif reste possible (baisse des marchés, frais ou rendement inférieurs à
+            l'inflation), et le capital serait alors inférieur, en pouvoir d'achat, aux sommes
+            versées. Ce résultat illustre que, en capitalisation,
             c'est l'épargnant qui porte l'écart entre les scénarios. Pour dimensionner un objectif
             plus précis, voir{" "}
             <a href="/guide/combien-capitaliser-pour-sa-retraite-selon-age-et-revenu">
@@ -412,8 +418,8 @@ export default function GuideCapitalisationOuRepartition() {
           <PourQui
             pour={[
               "Vous voulez comprendre la différence avant d'ouvrir un PER ou une assurance-vie.",
-              "Vous vous demandez si votre retraite obligatoire suffira sans y répondre à la place du COR.",
-              "Vous souhaitez comparer des mécanismes sur des bases honnêtes, avec leurs limites.",
+              "Vous vous demandez si votre retraite obligatoire suffira, et voulez les éléments pour en juger.",
+              "Vous souhaitez comparer des mécanismes à partir de sources officielles, avec leurs limites.",
             ]}
             pasPour={[
               "Vous cherchez un avis sur un débat politique : cette page n'en prend aucun.",

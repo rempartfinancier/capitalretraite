@@ -4,7 +4,6 @@
 import {
   V5_FRANCE,
   V5_COR,
-  V5_PAYS,
   V5_SCENARIOS,
   DECUMULATION,
   euros,
@@ -25,19 +24,11 @@ const env = (n) => euros(Math.round(n / 100) * 100);
 export const FAQ = [
   {
     q: "Qu'est-ce que la retraite par capitalisation, en termes simples ?",
-    a: `C'est un système où chacun épargne pour sa propre retraite : les sommes versées pendant la vie active sont placées (actions, obligations, immobilier, fonds en euros), produisent des revenus, et le capital accumulé est reversé à la retraite sous forme de rente ou de capital. Le montant final n'est pas garanti : il dépend des versements, de la durée, des rendements, des frais et de la fiscalité.`,
-  },
-  {
-    q: "La retraite par capitalisation existe-t-elle en France ?",
-    a: `Oui, mais comme complément. Selon la DREES (édition 2026, données 2024), la retraite supplémentaire, financée par capitalisation, représente environ ${pct(V5_FRANCE.partCotisationsSupplementairesPct)} des cotisations retraite et ${pct(V5_FRANCE.partPrestationsSupplementairesPct)} des prestations. Le PER totalise ${nb(V5_FRANCE.perEncoursMdEur)} Md€ d'encours fin 2025 (DG Trésor). Le RAFP des fonctionnaires est le seul régime obligatoire fonctionnant par capitalisation.`,
+    a: `Votre pension dépend de ce que vous avez versé et fait fructifier, et non des cotisations des actifs du moment : les versements de la vie active sont placés (actions, obligations, immobilier, fonds en euros), puis le capital est servi à la retraite en rente, en capital ou par retraits programmés. Le montant final n'est pas garanti : il dépend des versements, de la durée, des rendements, des frais et de la fiscalité.`,
   },
   {
     q: "La retraite par capitalisation est-elle obligatoire en France ?",
-    a: `Pour la plupart des actifs, non : ouvrir un PER ou épargner sur une assurance-vie reste un choix individuel. Il existe deux exceptions partielles : le RAFP, régime additionnel obligatoire par capitalisation des fonctionnaires créé en ${V5_FRANCE.rafpCreation}, et les PER obligatoires mis en place par certaines entreprises pour une catégorie de salariés. Le régime de base et l'Agirc-Arrco fonctionnent par répartition.`,
-  },
-  {
-    q: "Quelle différence entre retraite par répartition et retraite par capitalisation ?",
-    a: `En répartition, les cotisations des actifs d'une année paient les pensions des retraités de la même année : le système repose sur l'emploi, les salaires et la démographie. En capitalisation, chacun accumule un capital placé qui lui reviendra : le résultat dépend des marchés, des frais et de la durée. Les deux sont exposés à l'économie, mais par des canaux différents.`,
+    a: `Pour la plupart des actifs, non : ouvrir un PER ou épargner sur une assurance-vie reste un choix individuel. Il existe des exceptions partielles : le RAFP, régime additionnel obligatoire par capitalisation des fonctionnaires créé en ${V5_FRANCE.rafpCreation}, et les PER obligatoires mis en place par certaines entreprises pour une catégorie de salariés. Selon la DREES, les régimes obligatoires fonctionnent par répartition, à de rares exceptions près dont le RAFP ; le régime de base et l'Agirc-Arrco en font partie.`,
   },
   {
     q: "Quels sont les inconvénients de la retraite par capitalisation ?",
@@ -48,15 +39,15 @@ export const FAQ = [
     a: `Pour ${euros(renteCible)} par mois pendant ${S.dureeRetraiteAnnees} ans en euros constants, il faut environ ${env(capDefavorable)} à ${pct(S.defavorable.rendementReelPct)} de rendement réel, ${env(capMedian)} à ${pct(S.median.rendementReelPct)} et ${env(capFavorable)} à ${pct(S.favorable.rendementReelPct)} (illustrations, pas des promesses). Avec une rente viagère à un taux de conversion de ${pct(tauxConv)}, il faudrait environ ${env(capViager)}, pour une rente à vie mais généralement non indexée sur l'inflation.`,
   },
   {
-    q: "Quels pays ont une retraite par capitalisation ?",
-    a: `Presque tous les pays combinent répartition et capitalisation, dans des proportions très différentes. Selon l'OCDE (Pensions at a Glance 2025), les actifs de retraite les plus élevés rapportés au PIB se trouvent notamment au Danemark, aux Pays-Bas, en Australie et en Suède, contre ${pct(V5_PAYS.lignes.find((l) => l.pays === "France").actifsPibPct)} du PIB en France. Ces pays gardent tous une pension publique de base, et leurs dispositifs sont souvent collectifs ou obligatoires.`,
-  },
-  {
-    q: "L'Agirc-Arrco est-elle une retraite par capitalisation ?",
-    a: `Non. L'Agirc-Arrco, retraite complémentaire obligatoire des salariés du privé, fonctionne par répartition, avec un système de points : les cotisations de l'année financent les pensions de l'année. Le régime détient des réserves de précaution placées sur les marchés, mais elles servent à amortir les déséquilibres, pas à constituer un compte individuel pour chaque salarié comme dans la capitalisation.`,
-  },
-  {
     q: "La retraite par répartition va-t-elle disparaître ?",
-    a: `Rien dans les projections officielles ne l'indique. Le COR (rapport de juin ${V5_COR.millesime.split(" ")[1]}) projette un besoin de financement de ${nb(Math.abs(V5_COR.soldeProjetePtPib[2070]))} points de PIB en 2070 dans son scénario de référence, avec une pension moyenne qui baisse par rapport aux revenus d'activité. Le système peut s'ajuster par plusieurs leviers : cotisations, âge de départ, indexation des pensions, ressources affectées.`,
+    a: `Rien dans les projections officielles ne l'indique. Le COR (rapport de juin ${V5_COR.millesime.split(" ")[1]}) projette, à législation constante, un besoin de financement de ${nb(Math.abs(V5_COR.soldeProjetePtPib[2070]))} points de PIB en 2070 dans son scénario de référence, avec une pension moyenne qui baisserait par rapport aux revenus d'activité. Le système peut s'ajuster par plusieurs leviers : cotisations, âge de départ, indexation des pensions, ressources affectées.`,
+  },
+  {
+    q: "Comment simuler sa retraite par capitalisation ?",
+    a: `Il faut fixer trois paramètres : le complément mensuel visé, la durée d'épargne et un rendement réel net de frais, que l'on teste en plusieurs scénarios (par exemple ${pct(S.defavorable.rendementReelPct)}, ${pct(S.median.rendementReelPct)} et ${pct(S.favorable.rendementReelPct)} par an en euros constants, sans garantie). On en déduit le capital nécessaire puis le versement mensuel. Un scénario à 0 % réel n'est pas un plancher : un rendement négatif reste possible. Le simulateur de retraite du site permet de tester ses propres paramètres.`,
+  },
+  {
+    q: "Quel rendement réel retenir pour simuler une retraite par capitalisation ?",
+    a: `Aucun rendement n'est garanti : mieux vaut raisonner en fourchette. Ce guide retient ${pct(S.defavorable.rendementReelPct)}, ${pct(S.median.rendementReelPct)} et ${pct(S.favorable.rendementReelPct)} par an, nets de frais et d'inflation, comme repères de réflexion et non comme prévisions. Un rendement réel négatif reste possible, surtout à horizon court ou avec des frais élevés.`,
   },
 ];

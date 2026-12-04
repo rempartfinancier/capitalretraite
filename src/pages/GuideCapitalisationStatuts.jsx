@@ -1,6 +1,7 @@
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import {
   ARetenir,
+  ConventionCalcul,
   Definition,
   EnBref,
   FaqSection,
@@ -17,6 +18,7 @@ import {
   CADRE_FONCTIONNAIRE,
   ESTIMATION_PENSION_NOV2026,
   V4_EPARGNE_SALARIALE,
+  V5_ANCIENS_PRODUITS,
   V5_FRANCE,
   V5_MAJ,
   V5_SCENARIOS,
@@ -95,12 +97,12 @@ export default function GuideCapitalisationStatuts() {
         <div className="container prose">
           <EnBref>
             le besoin de retraite par capitalisation ne se pose pas au même endroit selon le statut.
-            Le fonctionnaire voit sa pension calculée sur son traitement indiciaire des{" "}
-            {CADRE_FONCTIONNAIRE.moisReferenceFonctionnaire} derniers mois, hors primes (taux
+            Le fonctionnaire voit sa pension calculée sur le traitement indiciaire détenu depuis au
+            moins {CADRE_FONCTIONNAIRE.moisReferenceFonctionnaire} mois, hors primes (taux
             maximal de {pct(CADRE_FONCTIONNAIRE.tauxLiquidationMaxFonctionnaire)}) ; le cadre du
             privé voit la part de salaire au-delà de {euros(AGIRC_ARRCO.pass2026)} (plafond de la
             sécurité sociale 2026) ne compter que pour la complémentaire Agirc-Arrco ;
-            l'indépendant n'a pas de complémentaire de salarié. Dans nos exemples composites,
+            l'indépendant a ses propres régimes obligatoires (base et complémentaire), mais ni épargne salariale ni abondement. Dans nos exemples composites,
             l'écart avec un taux de remplacement de {cible} % représente environ{" "}
             {euros(arr(Math.min(ecartF, ecartC)))} par mois pour le fonctionnaire comme pour le cadre, avant toute
             épargne. Selon l'ERAFP, le RAFP, par capitalisation et obligatoire depuis{" "}
@@ -112,7 +114,7 @@ export default function GuideCapitalisationStatuts() {
             « Ma retraite me suffira-t-elle ? » Une fonctionnaire reçoit une estimation de pension
             honorable mais calculée sur son seul traitement de base ; un cadre découvre que son
             salaire au-delà du plafond de la sécurité sociale rapporte peu de droits ; un
-            indépendant constate l'absence de complémentaire d'entreprise. Chacun a un manque
+            indépendant constate l'absence d'épargne d'entreprise et d'abondement. Chacun a un manque
             différent, donc des enveloppes naturelles différentes. Ce guide les passe en revue, en
             complément du{" "}
             <a href="/guide/retraite-par-capitalisation-guide-complet">
@@ -125,7 +127,7 @@ export default function GuideCapitalisationStatuts() {
             items={[
               ["pourquoi-statut", "Pourquoi le statut change-t-il l'enjeu de la capitalisation ?"],
               ["fonctionnaire", "Fonctionnaire : où est le manque, quelles enveloppes ?"],
-              ["independant", "Indépendant : quelle capitalisation sans complémentaire de salarié ?"],
+              ["independant", "Indépendant : quelle capitalisation sans épargne d'entreprise ?"],
               ["cadre", "Cadre du privé : que faire de la tranche au-delà du plafond ?"],
               ["tableau", "Quelle enveloppe pour quel profil ?"],
               ["cas", "Quel effort d'épargne pour combler l'écart ?"],
@@ -142,7 +144,7 @@ export default function GuideCapitalisationStatuts() {
             Parce que chaque régime obligatoire calcule la pension sur une assiette différente, et
             laisse donc un manque différent. Fonctionnaire : traitement indiciaire, primes à part.
             Cadre : salaire plafonné pour la base, points pour la complémentaire. Indépendant :
-            revenu d'activité, sans complémentaire d'entreprise. La capitalisation vient combler le
+            revenu d'activité, sans épargne d'entreprise. La capitalisation vient combler le
             trou propre à chacun.
           </Reponse>
           <Definition terme="Taux de remplacement">
@@ -170,12 +172,12 @@ export default function GuideCapitalisationStatuts() {
 
           <h2 id="fonctionnaire">Fonctionnaire : où est le manque, quelles enveloppes ?</h2>
           <Reponse>
-            La pension d'un fonctionnaire se calcule sur le traitement indiciaire des{" "}
-            {CADRE_FONCTIONNAIRE.moisReferenceFonctionnaire} derniers mois, au taux maximal de{" "}
+            La pension d'un fonctionnaire se calcule sur le traitement indiciaire détenu depuis au
+            moins {CADRE_FONCTIONNAIRE.moisReferenceFonctionnaire} mois, au taux maximal de{" "}
             {pct(CADRE_FONCTIONNAIRE.tauxLiquidationMaxFonctionnaire)}, primes exclues. Le manque est
             donc d'autant plus grand que la part de primes est élevée. Les enveloppes naturelles :
-            le RAFP (déjà obligatoire), un PER individuel, ou un contrat dédié à la fonction
-            publique.
+            le RAFP (déjà obligatoire) et un PER individuel, éventuellement proposé par une
+            association réservée aux agents publics.
           </Reponse>
           <p>
             Avec une rémunération totale de {euros(remuF)} dont {pct(partPrimes)} de primes sur le
@@ -192,7 +194,8 @@ export default function GuideCapitalisationStatuts() {
           <p>
             Le RAFP vise précisément ce manque : régime obligatoire fonctionnant par points et par
             capitalisation depuis {V5_FRANCE.rafpCreation}, il est alimenté par des cotisations sur
-            les primes, dans des limites fixées par ses règles. Selon l'ERAFP (rapport annuel 2025),
+            les primes, dans des limites fixées par ses règles. La prestation est versée en rente à
+            partir d'un certain nombre de points acquis, et en capital en dessous de ce seuil. Selon l'ERAFP (rapport annuel 2025),
             son actif net atteignait {nf(V5_FRANCE.rafpActifNetMdEur)} Md€ fin 2025 pour{" "}
             {nf(V5_FRANCE.rafpAgentsCotisantsMillions)} millions d'agents cotisants, et son rendement
             annualisé depuis la création s'établissait à {nf(V5_FRANCE.rafpRendementAnnualiseDepuisCreationPct)} %
@@ -201,11 +204,12 @@ export default function GuideCapitalisationStatuts() {
             points.
           </p>
           <p>
-            Au-delà du RAFP, la capitalisation facultative passe par un PER individuel, ou par un
-            contrat d'épargne retraite réservé à la fonction publique comme Préfon. Les conditions
-            de versement, de déduction, de frais et de sortie (rente ou capital) varient selon le
-            contrat : nous n'en généralisons pas les règles, et la notice doit être comparée à celle
-            d'un PER ordinaire avant tout choix. Pour approfondir, voir{" "}
+            Au-delà du RAFP, la capitalisation facultative passe par un PER individuel, y compris un
+            PER réservé aux agents publics (actuels ou anciens) et à leurs conjoints, proposé par
+            certaines associations, qui fonctionne souvent en points. Les conditions de versement,
+            de déduction, de frais et de sortie (rente ou capital) varient selon le contrat : nous
+            n'en généralisons pas les règles, et la notice doit être comparée à celle d'un PER
+            classique avant tout choix. Pour approfondir, voir{" "}
             <a href="/guide/retraite-fonctionnaires-completer">
               comment compléter la retraite d'un fonctionnaire
             </a>
@@ -217,21 +221,24 @@ export default function GuideCapitalisationStatuts() {
             .
           </p>
 
-          <h2 id="independant">Indépendant : quelle capitalisation sans complémentaire de salarié ?</h2>
+          <h2 id="independant">Indépendant : quelle capitalisation sans épargne d'entreprise ?</h2>
           <Reponse>
-            Un indépendant cotise à son régime obligatoire mais ne bénéficie ni d'abondement
-            employeur, ni de PER collectif, ni d'épargne salariale (sauf situation particulière). Le
-            manque se comble surtout par un PER individuel, dont les versements sont déductibles
-            dans un plafond propre aux indépendants. Les contrats Madelin existants restent
-            possibles.
+            Un indépendant cotise à ses régimes obligatoires (base et complémentaire) mais ne bénéficie
+            d'aucun abondement employeur, sauf s'il emploie des salariés et met en place un plan
+            d'épargne salariale, auquel il peut alors adhérer. Le manque se comble surtout par un PER
+            individuel, dont les versements sont déductibles dans un plafond propre aux indépendants.
+            Les contrats Madelin existants sont maintenus, mais fermés aux nouvelles adhésions.
           </Reponse>
           <p>
-            Contrairement au salarié, l'indépendant finance seul l'intégralité de son effort
-            d'épargne : pas de PEE avec abondement, pas de participation. En contrepartie, la
+            Les artisans et commerçants cotisent à la retraite complémentaire obligatoire des
+            indépendants (RCI) ; les professions libérales relèvent d'une section de la CNAVPL (ou de
+            la CNBF pour les avocats). Mais, contrairement au salarié, l'indépendant finance seul
+            l'intégralité de son effort d'épargne supplémentaire : pas de PEE avec abondement, pas de participation. En contrepartie, la
             déduction des versements sur un PER s'applique aussi, avec un plafond calculé à partir
-            du bénéfice et non du salaire. Les contrats Madelin souscrits avant la création du PER
-            (loi PACTE, 2019) continuent de fonctionner selon leurs conditions ; les nouveaux
-            contrats ne sont plus commercialisés. Le guide{" "}
+            du bénéfice et non du salaire. Les contrats Madelin ne peuvent plus être souscrits depuis le{" "}
+            {V5_ANCIENS_PRODUITS.finCommercialisation} (réforme issue de la loi PACTE) ; ceux ouverts
+            avant cette date continuent de fonctionner selon leurs conditions et peuvent être
+            transférés vers un PER individuel. Le guide{" "}
             <a href="/guide/retraite-independants-per-ou-madelin">
               retraite des indépendants : PER ou Madelin
             </a>{" "}
@@ -305,19 +312,19 @@ export default function GuideCapitalisationStatuts() {
             lignes={[
               [
                 "Fonctionnaire",
-                `Primes exclues de l'assiette de la pension (traitement des ${CADRE_FONCTIONNAIRE.moisReferenceFonctionnaire} derniers mois)`,
-                "RAFP (déjà en place), PER individuel, contrat dédié à la fonction publique, assurance-vie, PEA",
-                "Comparer les frais et les modalités de sortie des contrats dédiés ; mesurer le RAFP avant d'épargner en plus",
+                `Primes exclues de l'assiette de la pension (traitement détenu depuis au moins ${CADRE_FONCTIONNAIRE.moisReferenceFonctionnaire} mois)`,
+                "RAFP (déjà en place), PER individuel (dont PER réservé aux agents publics), assurance-vie, PEA",
+                "Comparer les frais et les modalités de sortie des PER réservés aux agents publics ; mesurer le RAFP avant d'épargner en plus",
               ],
               [
                 "Indépendant",
-                "Pas de complémentaire de salarié ni d'abondement employeur",
+                "Pas d'épargne salariale ni d'abondement employeur (régimes obligatoires de base et complémentaire déjà en place)",
                 "PER individuel (déduction selon le bénéfice), Madelin existant, assurance-vie, PEA",
                 "Revenus irréguliers : versements flexibles ; vérifier le plafond propre aux indépendants",
               ],
               [
                 "Cadre du privé",
-                `Salaire au-delà de ${euros(AGIRC_ARRCO.pass2026)}, peu pris en compte`,
+                `Salaire au-delà de ${euros(AGIRC_ARRCO.pass2026)}, couvert par la seule complémentaire Agirc-Arrco`,
                 "Épargne salariale, PER collectif, PER obligatoire d'entreprise, PER individuel, assurance-vie",
                 `Blocage du PEE (${V4_EPARGNE_SALARIALE.delaiBlocagePeeAnnees} ans) ; frais des fonds d'entreprise ; règles de sortie du contrat obligatoire`,
               ],
@@ -335,6 +342,8 @@ export default function GuideCapitalisationStatuts() {
             .
           </p>
 
+          <ConventionCalcul />
+
           <h2 id="cas">Quel effort d'épargne pour combler l'écart ?</h2>
           <Reponse>
             Dans nos exemples composites, combler un écart de {euros(arr(ecartF))} à {euros(ecartI)} par
@@ -348,8 +357,8 @@ export default function GuideCapitalisationStatuts() {
             versements mensuels constants, puis un revenu complémentaire pendant {dureeRetraite} ans,
             en euros constants (pouvoir d'achat d'aujourd'hui). L'écart à combler est : fonctionnaire,{" "}
             {euros(arr(ecartF))} par mois (écart entre {cible} % de la rémunération et la pension
-            civile à taux maximal, avant RAFP) ; cadre, {euros(arr(ecartC))} par mois (même cible,
-            calcul ci-dessus) ; indépendant, {euros(ecartI)} par mois (hypothèse de départ, sans
+            civile à taux maximal, avant RAFP) ; cadre, environ {euros(arr(ecartC))} par mois (même cible,
+            calcul ci-dessus, valeur calculée arrondie à la dizaine) ; indépendant, {euros(ecartI)} par mois (hypothèse de départ, sans
             calcul de pension). Les rendements réels sont ceux des scénarios défavorable (
             {pct(V5_SCENARIOS.defavorable.rendementReelPct)}), médian (
             {pct(V5_SCENARIOS.median.rendementReelPct)}) et favorable (
@@ -374,7 +383,7 @@ export default function GuideCapitalisationStatuts() {
             un versement de {euros(calc(arr(ecartF), V5_SCENARIOS.median.rendementReelPct).versement)} par mois pendant{" "}
             {annees} ans. Dans le scénario défavorable (rendement réel nul), il faut verser{" "}
             {euros(calc(arr(ecartF), V5_SCENARIOS.defavorable.rendementReelPct).versement)} par mois :
-            le rendement n'apporte rien, seul l'effort compte. Dans le scénario favorable, l'effort
+            le rendement n'apporte rien, seul l'effort compte ; un rendement réel négatif, qui alourdirait encore l'effort, reste possible, car 0 % n'est pas un plancher. Dans le scénario favorable, l'effort
             tombe à {euros(calc(arr(ecartF), V5_SCENARIOS.favorable.rendementReelPct).versement)}, sans
             que ce rendement soit garanti. Pour affiner selon votre âge, voir{" "}
             <a href="/guide/combien-capitaliser-pour-sa-retraite-selon-age-et-revenu">
@@ -392,7 +401,7 @@ export default function GuideCapitalisationStatuts() {
           </div>
           <ARetenir
             points={[
-              "Le manque de retraite n'est pas le même selon le statut : primes pour le fonctionnaire, tranche au-delà du plafond pour le cadre, absence de complémentaire pour l'indépendant.",
+              "Le manque de retraite n'est pas le même selon le statut : primes pour le fonctionnaire, tranche au-delà du plafond pour le cadre, pas d'épargne d'entreprise ni d'abondement pour l'indépendant.",
               "Le RAFP est la capitalisation obligatoire des agents publics, mais ses droits dépendent des primes perçues.",
               "L'écart se chiffre d'abord avec votre relevé de carrière et info-retraite.fr, avant de choisir une enveloppe.",
               "L'effort d'épargne dépend beaucoup du rendement réel, qui n'est pas garanti : tester plusieurs scénarios.",
@@ -436,7 +445,7 @@ export default function GuideCapitalisationStatuts() {
           <PourQui
             pour={[
               "Agents publics avec une forte part de primes, conscients de l'écart",
-              "Indépendants sans régime complémentaire, prêts à des versements flexibles",
+              "Indépendants sans épargne d'entreprise, prêts à des versements flexibles",
               "Cadres dont le salaire dépasse nettement le plafond de la sécurité sociale",
             ]}
             pasPour={[
@@ -475,8 +484,8 @@ export default function GuideCapitalisationStatuts() {
           </Reponse>
           <p>
             Les paramètres des régimes évoluent chaque année (valeur du point, plafond de la
-            sécurité sociale) et les règles peuvent changer. Les conditions du RAFP, de Préfon, des
-            contrats Madelin et des PER obligatoires varient selon le contrat et l'entreprise : nous
+            sécurité sociale) et les règles peuvent changer. Les conditions du RAFP, des contrats réservés
+            aux agents publics, des contrats Madelin et des PER obligatoires varient selon le contrat et l'entreprise : nous
             ne les chiffrons pas ici et renvoyons aux notices. Le rendement du RAFP est passé, et ne
             préjuge pas du futur. Enfin, notre taux de remplacement visé de {cible} % est un repère
             d'illustration, non une norme.
@@ -488,8 +497,8 @@ export default function GuideCapitalisationStatuts() {
           <p>
             Le statut décide de l'endroit où la retraite par répartition laisse un manque, et donc
             de la capitalisation utile. Le fonctionnaire a un taux de remplacement qui dépend de sa
-            part de primes, le cadre voit la part de salaire au-delà du plafond mal couverte, et
-            l'indépendant doit tout construire seul. Dans les trois cas, l'ordre est le même :
+            part de primes, le cadre voit la part de salaire au-delà du plafond couverte par la seule complémentaire, et
+            l'indépendant finance seul son épargne supplémentaire. Dans les trois cas, l'ordre est le même :
             estimer l'écart, recenser l'existant, puis choisir l'enveloppe selon la fiscalité, les
             frais et la liquidité. Pour passer des moyennes à vos chiffres, le{" "}
             <a href="/bilan-retraite">bilan retraite</a> permet d'en discuter.

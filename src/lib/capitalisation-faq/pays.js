@@ -1,29 +1,30 @@
-import { V5_PAYS } from "../../components/hypotheses.js";
+import { V5_PAYS, V5_PAYS_AUTRES } from "../../components/hypotheses.js";
 
 const P = V5_PAYS;
 const ligne = (nom) => P.lignes.find((l) => l.pays === nom);
 const fr = (n) => n.toLocaleString("fr-FR");
+const A = V5_PAYS_AUTRES;
 
 export const FAQ = [
   {
     q: "Quels pays ont une retraite par capitalisation ?",
-    a: `Aucun pays de l'OCDE n'est purement capitalisé. Selon l'OCDE (Pensions at a Glance 2025), les actifs de retraite dépassent 100 % du PIB au Danemark (${fr(ligne("Danemark").actifsPibPct)} %), aux Pays-Bas (${fr(ligne("Pays-Bas").actifsPibPct)} %) et en Australie (${fr(ligne("Australie").actifsPibPct)} %). Ces pays combinent presque toujours capitalisation et pension publique.`,
+    a: `Aucun des pays étudiés ici n'est purement capitalisé. Selon l'OCDE (Pensions at a Glance 2025), les actifs de retraite dépassent 100 % du PIB dans huit pays, dont le Danemark (${fr(ligne("Danemark").actifsPibPct)} %), l'Islande (${fr(A.islandeActifsPibPct)} %), la Suisse (${fr(A.suisseActifsPibPct)} %), le Canada (${fr(A.canadaActifsPibPct)} %), les États-Unis (${fr(A.etatsUnisActifsPibPct)} %), les Pays-Bas (${fr(ligne("Pays-Bas").actifsPibPct)} %), l'Australie (${fr(ligne("Australie").actifsPibPct)} %) et la Suède (${fr(ligne("Suède").actifsPibPct)} %). Ces pays combinent presque toujours capitalisation et pension publique.`,
   },
   {
     q: "Quels pays ont une retraite par répartition ?",
-    a: `La répartition domine en France, en Allemagne et dans la plupart des pays d'Europe continentale. Selon l'OCDE, les actifs de retraite représentent ${fr(ligne("France").actifsPibPct)} % du PIB en France et ${fr(ligne("Allemagne").actifsPibPct)} % en Allemagne, contre une moyenne de ${fr(P.moyenneOcdeActifsPibPct)} % dans l'OCDE. La répartition n'exclut pas des compléments par capitalisation.`,
+    a: `La répartition domine en France, en Allemagne et dans la plupart des pays d'Europe continentale. Selon l'OCDE, les actifs de retraite représentent ${fr(ligne("France").actifsPibPct)} % du PIB en France et ${fr(ligne("Allemagne").actifsPibPct)} % en Allemagne, contre ${fr(P.moyenneOcdeActifsPibPct)} % pour l'ensemble de la zone OCDE (actifs totaux rapportés à la somme des PIB, chiffre tiré par les États-Unis). La répartition n'exclut pas des compléments par capitalisation.`,
   },
   {
     q: "Quel pays a le meilleur système de retraite ?",
-    a: "Aucun classement ne fait consensus, car « meilleur » dépend de critères (niveau des pensions, soutenabilité, couverture, risque supporté). Les taux de remplacement de l'OCDE ne sont pas strictement comparables : périmètre, âge de pension et carrière type diffèrent. Les systèmes les mieux notés sont souvent mixtes et reposent sur une adhésion large.",
+    a: "Aucun classement ne fait consensus, car « meilleur » dépend de critères (niveau des pensions, soutenabilité, couverture, risque supporté). Les taux de remplacement de l'OCDE ne sont pas strictement comparables : périmètre, âge de pension et carrière type diffèrent. Les pays où la capitalisation pèse lourd la rendent généralement obligatoire ou quasi obligatoire (OCDE, Pensions at a Glance 2025).",
   },
   {
     q: "Comment fonctionne la retraite en Suède ?",
-    a: `La cotisation obligatoire est de ${fr(P.suedeCotisationTotalPct)} % de la base de pension, selon Pensionsmyndigheten : ${P.suedeCotisationNotionnellePct} % vont à la pension de revenu, un compte notionnel financé par répartition, et ${fr(P.suedeCotisationPremiumPct)} % à la pension « premium », un compte individuel capitalisé. C'est donc un système mixte, pas une capitalisation intégrale.`,
+    a: `La cotisation obligatoire est de ${fr(P.suedeCotisationTotalPct)} % de la base de pension, selon Pensionsmyndigheten : ${fr(P.suedeCotisationNotionnellePct)} % vont à la pension de revenu, un compte notionnel financé par répartition, et ${fr(P.suedeCotisationPremiumPct)} % à la pension « premium », un compte individuel capitalisé. C'est donc un système mixte, pas une capitalisation intégrale.`,
   },
   {
     q: "Comment fonctionne la retraite au Royaume-Uni ?",
-    a: `Une pension publique de base s'ajoute à l'épargne retraite d'entreprise. Selon GOV.UK, l'auto-enrolment inscrit automatiquement les salariés éligibles à un régime professionnel, avec une cotisation minimale de ${P.royaumeUniAutoEnrolmentTotalPct} % du revenu éligible, dont ${P.royaumeUniAutoEnrolmentEmployeurPct} % pour l'employeur. Le salarié peut choisir de sortir du dispositif.`,
+    a: `Une pension publique de base s'ajoute à l'épargne retraite d'entreprise. Selon GOV.UK, l'auto-enrolment inscrit automatiquement les salariés éligibles à un régime professionnel, avec une cotisation minimale de ${fr(P.royaumeUniAutoEnrolmentTotalPct)} % du revenu éligible, dont ${fr(P.royaumeUniAutoEnrolmentEmployeurPct)} % pour l'employeur. Le salarié peut choisir de sortir du dispositif.`,
   },
   {
     q: "La Norvège a-t-elle une retraite par capitalisation grâce à son fonds souverain ?",

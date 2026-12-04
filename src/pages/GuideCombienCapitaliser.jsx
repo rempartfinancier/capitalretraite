@@ -1,6 +1,7 @@
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import {
   ARetenir,
+  ConventionCalcul,
   Definition,
   EnBref,
   FaqSection,
@@ -47,6 +48,8 @@ const PENSION = CAPITAL_COMPLEMENT.pensionMensuelleNette;
 const ECART = REVENU - PENSION;
 const TAUX_REMPL = Math.round((PENSION / REVENU) * 100);
 
+// Capitaux affichés arrondis à la centaine (illustrations sur hypothèses : pas de fausse précision).
+const k100 = (n) => euros(Math.round(n / 100) * 100);
 const dec = (n, d = 1) => n.toLocaleString("fr-FR", { maximumFractionDigits: d });
 const capital = (compl, t) => capitalPourRente(compl, t, DUREE);
 const versement = (compl, t, age) => versementPourCapital(capital(compl, t), t, AGE_DEP - age);
@@ -60,7 +63,7 @@ const regle4 = (GRAND * 12) / (RETRAIT_CAPITAL.tauxRegle4Pct / 100);
 // Tableau 1 : capital à 65 ans pour chaque complément et chaque scénario.
 const lignesCapital = [PETIT, GRAND].map((c) => [
   `${euros(c)} par mois`,
-  ...SC.map((s) => euros(capital(c, s.rendementReelPct))),
+  ...SC.map((s) => k100(capital(c, s.rendementReelPct))),
   euros(c * 12 * DUREE),
 ]);
 
@@ -86,8 +89,8 @@ const lignesTemps = SC.map((s) => {
   const v50 = versement(GRAND, s.rendementReelPct, AGES[2]);
   return [
     s.libelle,
-    `${euros(v30)} (total versé : ${euros(total(v30, AGES[0]))})`,
-    `${euros(v50)} (total versé : ${euros(total(v50, AGES[2]))})`,
+    `${euros(v30)} (total versé : environ ${k100(total(v30, AGES[0]))})`,
+    `${euros(v50)} (total versé : environ ${k100(total(v50, AGES[2]))})`,
     `× ${dec(v50 / v30)}`,
   ];
 });
@@ -115,8 +118,8 @@ const lignesCas = cas.map(([nom, age, compl]) => [
   ...SC.map((s) => euros(versement(compl, s.rendementReelPct, age))),
 ]);
 
-// Vérification croisée : le versement calculé reconstitue bien le capital visé.
-const verifV = versement(GRAND, M.rendementReelPct, AGES[1]);
+// Vérification croisée : le versement affiché (arrondi à l'euro) reconstitue le capital visé, à l'arrondi près.
+const verifV = Math.round(versement(GRAND, M.rendementReelPct, AGES[1]));
 const verifK = capitalConstitue(verifV, M.rendementReelPct, annees(AGES[1]));
 
 const sources = pickSources("infoRetraite", "assuranceRetraite", "cor2026", "drees2026Fiche", "spAgeDepart", "amfEpargnants");
@@ -127,7 +130,7 @@ export default function GuideCombienCapitaliser() {
       <section className="page-header">
         <div className="container">
           <span className="eyebrow">Guide · Retraite par capitalisation · Cas chiffrés</span>
-          <h1>Combien capitaliser pour sa retraite selon l'âge et le revenu</h1>
+          <h1>Combien capitaliser pour sa retraite : trois scénarios chiffrés</h1>
           <p className="sub">
             Publié le {V5_MAJ} · mis à jour le {V5_MAJ}
           </p>
@@ -137,24 +140,31 @@ export default function GuideCombienCapitaliser() {
       <section className="section">
         <div className="container prose">
           <EnBref>
-            le capital à constituer dépend de l'écart entre le revenu visé et la pension estimée, de
-            la durée d'épargne et du rendement réel. Dans nos trois scénarios d'illustration
+            le capital à constituer dépend du complément mensuel visé, de la durée d'épargne et du
+            rendement réel, sans compter sur la pension : celle-ci s'estime à part, et ne sert ici
+            qu'à mesurer l'écart à financer. Dans nos trois scénarios d'illustration
             (rendement réel de {pct(D.rendementReelPct)}, {pct(M.rendementReelPct)} et{" "}
             {pct(F.rendementReelPct)} par an, net de frais et d'inflation), un complément de{" "}
             {euros(GRAND)} par mois pendant {DUREE} ans à partir de {AGE_DEP} ans demande entre{" "}
-            {euros(capital(GRAND, F.rendementReelPct))} et {euros(capital(GRAND, D.rendementReelPct))}{" "}
+            {k100(capital(GRAND, F.rendementReelPct))} et {k100(capital(GRAND, D.rendementReelPct))}{" "}
             de capital. Épargner à {AGES[1]} ans correspond alors à {euros(versement(GRAND, F.rendementReelPct, AGES[1]))}
             {" "}à {euros(versement(GRAND, D.rendementReelPct, AGES[1]))} par mois, contre{" "}
-            {euros(versement(GRAND, F.rendementReelPct, AGES[3]))} à {euros(versement(GRAND, D.rendementReelPct, AGES[3]))} à {AGES[3]} ans.
+            {euros(versement(GRAND, F.rendementReelPct, AGES[3]))} à {euros(versement(GRAND, D.rendementReelPct, AGES[3]))} à {AGES[3]} ans,
+            dans ces trois scénarios seulement : un rendement réel négatif exigerait davantage.
             Ces chiffres sont des illustrations sur hypothèses affichées, pas des prévisions.
           </EnBref>
 
           <p>
             Une salariée de 40 ans consulte son relevé de carrière, voit une pension estimée sensiblement
             inférieure à son revenu actuel et se demande : « Combien dois-je mettre de côté, et
-            depuis quand ? ». La réponse tient en quatre étapes et quelques tableaux. Ce guide les
-            déroule en euros constants, avec trois scénarios pour encadrer l'incertitude plutôt que
-            pour la masquer. Il complète le{" "}
+            depuis quand ? ». Ce guide répond par le capital à constituer et l'effort mensuel selon
+            l'âge, sans compter sur la pension : pour un complément visé, il chiffre trois scénarios
+            de rendement réel, en euros constants, pour encadrer l'incertitude plutôt que pour la
+            masquer. Pour une grille mensuelle par âge, voir{" "}
+            <a href="/guide/combien-epargner-par-mois-pour-la-retraite-selon-age">combien épargner par mois selon l'âge</a>{" "}
+            ; pour la méthode générale,{" "}
+            <a href="/guide/combien-faut-il-epargner-pour-la-retraite">combien faut-il épargner pour la retraite</a>.
+            Ce guide complète le{" "}
             <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet de la retraite par capitalisation</a>.
           </p>
 
@@ -169,7 +179,6 @@ export default function GuideCombienCapitaliser() {
               ["limites", "Ce que le capital ne couvre pas"],
               ["erreurs", "Erreurs fréquentes et check-list"],
               ["pour-qui", "Pour qui ce calcul est-il utile ?"],
-              ["autres-guides", "Quelle différence avec les autres guides « combien épargner » ?"],
               ["incertitudes", "Ce que nous ne savons pas"],
               ["faq", "Questions fréquentes"],
               ["synthese", "Notre analyse, en synthèse"],
@@ -225,8 +234,8 @@ export default function GuideCombienCapitaliser() {
             <strong>Exemple illustratif, sans lien avec un cas réel.</strong> Revenu visé :{" "}
             {euros(REVENU)} net par mois. Pension estimée : {euros(PENSION)} net par mois, soit un taux de
             remplacement de {pct(TAUX_REMPL)} dans l'exemple. Écart : {euros(ECART)} par mois. Capital
-            nécessaire à {AGE_DEP} ans pour {euros(ECART)} pendant {DUREE} ans : {euros(capital(ECART, D.rendementReelPct))} (scénario
-            défavorable), {euros(capital(ECART, M.rendementReelPct))} (médian) ou {euros(capital(ECART, F.rendementReelPct))} (favorable).
+            nécessaire à {AGE_DEP} ans pour {euros(ECART)} pendant {DUREE} ans : {k100(capital(ECART, D.rendementReelPct))} (scénario
+            défavorable), {k100(capital(ECART, M.rendementReelPct))} (médian) ou {k100(capital(ECART, F.rendementReelPct))} (favorable).
             À {AGES[1]} ans, l'effort mensuel correspondant est de {euros(versement(ECART, D.rendementReelPct, AGES[1]))},{" "}
             {euros(versement(ECART, M.rendementReelPct, AGES[1]))} ou {euros(versement(ECART, F.rendementReelPct, AGES[1]))}.
           </p>
@@ -234,24 +243,26 @@ export default function GuideCombienCapitaliser() {
             <strong>Hypothèses communes à tous les tableaux.</strong> Départ à {AGE_DEP} ans, {DUREE} ans
             de retraite financés (jusqu'à {AGE_DEP + DUREE} ans), versements mensuels constants en euros
             constants (c'est-à-dire revalorisés chaque année comme l'inflation), rendement réel
+            net de frais (les frais sont soustraits du rendement, comme dans la convention ci-dessous)
             identique pendant l'épargne et pendant la consommation du capital, capital épuisé à la
             dernière échéance. Un rendement réel de {pct(M.rendementReelPct)} correspond, avec une inflation de{" "}
             {pct(INFL)}, à un rendement nominal net de frais d'environ {pct(dec(nominal(M.rendementReelPct)))}{" "}
             : plus que la moyenne observée des fonds en euros ({pct(RENDEMENTS.fondsEuros.moyen)} en{" "}
-            {RENDEMENTS.fondsEuros.periode}, ordre de grandeur), moins que les actions à long terme
-            ({pct(RENDEMENTS.ucActionsLongTerme.min)} à {pct(RENDEMENTS.ucActionsLongTerme.max)}{" "}
-            avant frais, avec de fortes variations). Le scénario favorable ({pct(dec(nominal(F.rendementReelPct)))} nominal
+            {RENDEMENTS.fondsEuros.periode}, ordre de grandeur, avant prélèvements sociaux), mais
+            sans garantie. Le scénario favorable ({pct(dec(nominal(F.rendementReelPct)))} nominal
             net) suppose une part importante d'actions et la capacité d'en supporter les baisses.
             Les rendements passés ne préjugent pas des rendements futurs.
           </p>
+          <ConventionCalcul />
 
           <h2 id="capital-1000">Quel capital faut-il pour une rente de 1 000 € par mois ?</h2>
           <Reponse>
             Pour {euros(GRAND)} par mois pendant {DUREE} ans, en euros constants, il faut entre{" "}
-            {euros(capital(GRAND, F.rendementReelPct))} et {euros(capital(GRAND, D.rendementReelPct))} de capital
-            au départ, soit {euros(capital(GRAND, M.rendementReelPct))} dans le scénario médian. Plus le
-            rendement réel est élevé, moins le capital nécessaire est important, mais plus le
-            résultat est incertain.
+            {k100(capital(GRAND, F.rendementReelPct))} et {k100(capital(GRAND, D.rendementReelPct))} de capital
+            au départ, soit {k100(capital(GRAND, M.rendementReelPct))} dans le scénario médian, dans
+            ces trois scénarios seulement. Il s'agit de retraits programmés sur {DUREE} ans, pas d'une
+            rente viagère. Plus le rendement réel est élevé, moins le capital nécessaire est
+            important, mais plus le résultat est incertain.
           </Reponse>
           <Tableau
             legende={`Capital nécessaire à ${AGE_DEP} ans pour financer un complément mensuel pendant ${DUREE} ans (euros constants)`}
@@ -266,7 +277,9 @@ export default function GuideCombienCapitaliser() {
           />
           <p>
             Lecture : dans le scénario défavorable, le capital ne rapporte rien en termes réels, il est
-            simplement consommé : {euros(GRAND)} × 12 × {DUREE} = {euros(capital(GRAND, D.rendementReelPct))}.
+            simplement consommé. Ce scénario n'est pas un plancher : un rendement réel négatif reste
+            possible (krach, frais, rendement inférieur à l'inflation), et il faudrait alors davantage
+            de capital pour le même complément : {euros(GRAND)} × 12 × {DUREE} = {k100(capital(GRAND, D.rendementReelPct))}.
             Dans les deux autres, les rendements financent une partie des retraits. Un complément de{" "}
             {euros(PETIT)} par mois demande exactement la moitié du capital, la relation étant proportionnelle.
           </p>
@@ -312,10 +325,10 @@ export default function GuideCombienCapitaliser() {
           <p>
             Ces versements supposent de partir de zéro. Si vous avez déjà constitué une épargne, elle
             vient en déduction du capital à atteindre ; si vos revenus augmentent, vous pouvez
-            moduler l'effort dans le temps. Vérification croisée : à {AGES[1]} ans, verser{" "}
+            moduler l'effort dans le temps. Pour refaire le calcul : à {AGES[1]} ans, verser{" "}
             {euros(verifV)} par mois pendant {annees(AGES[1])} ans au rendement réel de{" "}
-            {pct(M.rendementReelPct)} reconstitue {euros(verifK)}, soit le capital visé de{" "}
-            {euros(capital(GRAND, M.rendementReelPct))}.
+            {pct(M.rendementReelPct)} reconstitue environ {k100(verifK)}, ce qui correspond au capital
+            visé de {k100(capital(GRAND, M.rendementReelPct))} à l'arrondi du versement près.
           </p>
           <p>
             Pour des repères d'âge plus détaillés, voir{" "}
@@ -325,8 +338,8 @@ export default function GuideCombienCapitaliser() {
 
           <h2 id="part-revenu">Quelle part de son revenu faut-il mettre de côté pour la retraite ?</h2>
           <Reponse>
-            Il n'existe pas de pourcentage universel. La règle des 10 à 15 % du revenu est un repère
-            de discussion souvent entendu, sans source officielle que nous puissions citer. Dans notre
+            Il n'existe pas de pourcentage universel. La règle des 10 à 15 % du revenu n'est qu'un
+            repère de discussion souvent entendu, non sourcé : nous ne pouvons citer aucune source officielle. Dans notre
             exemple, l'effort médian va d'environ {pct(part(versement(ECART, M.rendementReelPct, AGES[0])))} du
             revenu visé à {AGES[0]} ans à {pct(part(versement(ECART, M.rendementReelPct, AGES[2])))} à {AGES[2]} ans.
           </Reponse>
@@ -342,9 +355,9 @@ export default function GuideCombienCapitaliser() {
             lignes={lignesPart}
           />
           <p>
-            Deux enseignements. D'abord, la règle des 10 à 15 % peut suffire à 30 ans dans un
-            scénario médian ou favorable pour un écart de cette taille, mais elle est
-            insuffisante à 50 ans ou si le rendement réel est nul. Ensuite, l'écart lui-même change tout :
+            Deux enseignements. D'abord, à titre de repère non sourcé, un effort de 10 à 15 % du
+            revenu apparaît suffisant à 30 ans dans un scénario médian ou favorable pour un écart de
+            cette taille, mais il est insuffisant à 50 ans ou si le rendement réel est nul. Ensuite, l'écart lui-même change tout :
             un taux de remplacement de {pct(TAUX_REMPL)} laisse un écart bien plus faible qu'un taux de
             moitié moins élevé. D'où l'importance d'estimer la pension avant de fixer un objectif d'épargne.
           </p>
@@ -371,9 +384,13 @@ export default function GuideCombienCapitaliser() {
           />
           <p>
             Dans le scénario défavorable, le rendement réel étant nul, le temps ne joue que sur la
-            durée des versements : le total versé est identique ({euros(capital(GRAND, D.rendementReelPct))}).
+            durée des versements : le total versé est identique ({k100(capital(GRAND, D.rendementReelPct))}).
             Dès que le rendement réel est positif, commencer tôt réduit non seulement l'effort mensuel mais
-            aussi le total versé, puisque les rendements financent une partie du capital.
+            aussi le total versé, puisque les rendements financent une partie du capital. En
+            contrepartie, une part plus grande du capital final vient alors des rendements : l'écart
+            entre scénarios défavorable et favorable est de {dec(versement(GRAND, D.rendementReelPct, AGES[0]) / versement(GRAND, F.rendementReelPct, AGES[0]))} fois à {AGES[0]} ans
+            contre {dec(versement(GRAND, D.rendementReelPct, AGES[3]) / versement(GRAND, F.rendementReelPct, AGES[3]))} fois à {AGES[3]} ans. Commencer tôt ne rend donc pas l'effort moins dépendant du
+            rendement, qui n'est pas garanti.
           </p>
           <p>
             Autre lecture, en partant d'un versement de {euros(REF)} par mois (valeur par défaut de
@@ -458,15 +475,17 @@ export default function GuideCombienCapitaliser() {
             {dec(V5_RISQUES.esperanceVie60Femmes2025)} ans pour les femmes et de{" "}
             {dec(V5_RISQUES.esperanceVie60Hommes2025)} ans pour les hommes en 2025 (INSEE, données provisoires),
             soit environ {Math.round(60 + V5_RISQUES.esperanceVie60Hommes2025)} à {Math.round(60 + V5_RISQUES.esperanceVie60Femmes2025)} ans
-            en moyenne : une personne sur deux dépasse cet âge. Un capital prévu pour {DUREE} ans, jusqu'à{" "}
+            en moyenne. Il s'agit d'une moyenne et d'une espérance de vie du moment, qui ne tient pas
+            compte des progrès futurs : une part importante des personnes, souvent plus de la moitié,
+            vit au-delà de cet âge. Un capital prévu pour {DUREE} ans, jusqu'à{" "}
             {AGE_DEP + DUREE} ans, peut donc être épuisé trop tôt. Prolonger de cinq ans, par exemple
-            ({DUREE + 5} ans de retraite), demande {euros(capitalPourRente(GRAND, M.rendementReelPct, DUREE + 5))} dans le scénario médian pour {euros(GRAND)}{" "}
-            par mois, au lieu de {euros(capital(GRAND, M.rendementReelPct))}. La page{" "}
+            ({DUREE + 5} ans de retraite), demande {k100(capitalPourRente(GRAND, M.rendementReelPct, DUREE + 5))} dans le scénario médian pour {euros(GRAND)}{" "}
+            par mois, au lieu de {k100(capital(GRAND, M.rendementReelPct))}. La page{" "}
             <a href="/guide/risques-retraite-par-capitalisation-inflation-krach-longevite">risques de la retraite par capitalisation</a>{" "}
             détaille ce risque et ses parades.
           </p>
           <p>
-            <strong>Fiscalité et frais.</strong> Les rendements des scénarios sont supposés nets de frais.
+            <strong>Fiscalité et frais.</strong> Les rendements des scénarios sont réels et nets de frais : les frais sont soustraits du rendement réel, par approximation pédagogique.
             La fiscalité à la sortie (prélèvements sociaux, impôt sur le revenu selon l'enveloppe) vient
             réduire le revenu réellement perçu : voir{" "}
             <a href="/guide/fiscalite-retraite-par-capitalisation-per-assurance-vie-pea">la fiscalité de la retraite par capitalisation</a>.
@@ -521,25 +540,6 @@ export default function GuideCombienCapitaliser() {
             ]}
           />
 
-          <h2 id="autres-guides">Quelle différence avec les autres guides « combien épargner » ?</h2>
-          <Reponse>
-            Les guides existants partent d'un rendement et d'un versement pour calculer un capital,
-            ou d'un objectif pour calculer un versement mensuel. Cette page prend un angle différent :
-            elle encadre le résultat par trois scénarios en euros constants et l'exprime selon
-            l'âge, le complément visé et la part du revenu.
-          </Reponse>
-          <p>
-            Le guide{" "}
-            <a href="/guide/combien-epargner-par-mois-pour-la-retraite-selon-age">combien épargner par mois pour la retraite selon l'âge</a>{" "}
-            propose un tableau mensuel standard à rendement unique ; le guide{" "}
-            <a href="/guide/combien-faut-il-epargner-pour-la-retraite">combien faut-il épargner pour la retraite</a>{" "}
-            traite de la méthode générale. La présente page se concentre sur la comparaison de
-            scénarios défavorable, médian et favorable, sans supposer que la retraite par répartition
-            serait inexistante : elle montre ce qu'il faut capitaliser pour un complément donné. Pour la
-            construction pas à pas d'un plan, voir{" "}
-            <a href="/guide/construire-sa-retraite-par-capitalisation-plan-pas-a-pas">construire sa retraite par capitalisation pas à pas</a>.
-          </p>
-
           <h2 id="incertitudes">Ce que nous ne savons pas</h2>
           <ul>
             <li>Le rendement réel net de frais des prochaines décennies : les trois scénarios encadrent, ils ne prévoient pas.</li>
@@ -553,9 +553,11 @@ export default function GuideCombienCapitaliser() {
           <h2 id="synthese">Notre analyse, en synthèse</h2>
           <p>
             Le bon montant à capitaliser n'est pas un chiffre à retenir mais une fourchette à comprendre.
-            Pour {euros(GRAND)} par mois pendant {DUREE} ans, elle va de {euros(capital(GRAND, F.rendementReelPct))} à{" "}
-            {euros(capital(GRAND, D.rendementReelPct))}, et l'effort mensuel dépend surtout de l'âge de début :
-            plus on commence tôt, plus l'effort est modéré et moins il dépend du rendement. Chacun doit
+            Pour {euros(GRAND)} par mois pendant {DUREE} ans, elle va de {k100(capital(GRAND, F.rendementReelPct))} à{" "}
+            {k100(capital(GRAND, D.rendementReelPct))} dans nos trois scénarios (un rendement réel négatif
+            exigerait davantage), et l'effort mensuel dépend surtout de l'âge de début : plus on
+            commence tôt, plus l'effort mensuel est modéré ; en contrepartie, une part plus grande du
+            capital final dépend des rendements, qui ne sont pas garantis. Chacun doit
             ensuite choisir son niveau de risque, sa liquidité et son enveloppe.
           </p>
           <p>

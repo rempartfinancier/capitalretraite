@@ -6,11 +6,11 @@ const fr = (n) => n.toLocaleString("fr-FR");
 export const FAQ = [
   {
     q: "La retraite par capitalisation existe-t-elle en France ?",
-    a: `Oui, mais elle est facultative pour l'essentiel. Les régimes obligatoires de base et complémentaires fonctionnent par répartition. La capitalisation passe par des dispositifs supplémentaires (PER, épargne salariale, assurance-vie, PEA) et, de façon obligatoire, par le RAFP pour les fonctionnaires, créé en ${F.rafpCreation}. Selon la DREES, elle pèse environ ${F.partCotisationsSupplementairesPct} % des cotisations retraite.`,
+    a: `Elle existe, mais à petite échelle. Les régimes obligatoires de base et complémentaires fonctionnent par répartition. La capitalisation passe par la retraite supplémentaire (PER, Perco, anciens contrats comme le PERP ou le Madelin, contrats d'entreprise), qui pèse environ ${fr(F.partCotisationsSupplementairesPct)} % des cotisations retraite selon la DREES, par le RAFP, obligatoire pour les agents publics et créé en ${F.rafpCreation}, et, hors de ces statistiques, par l'épargne libre (assurance-vie, PEA).`,
   },
   {
     q: "Quel poids pèse la capitalisation dans les retraites françaises ?",
-    a: `Selon la DREES (édition 2026, données 2024), les dispositifs de retraite supplémentaire, tous par capitalisation, représentent ${fr(F.cotisationsSupplementairesMdEur2024)} milliards d'euros de cotisations, soit environ ${F.partCotisationsSupplementairesPct} % de l'ensemble, et ${fr(F.prestationsSupplementairesMdEur2024)} milliards de prestations, soit environ ${F.partPrestationsSupplementairesPct} %. La répartition reste donc très majoritaire.`,
+    a: `Selon la DREES (édition 2026, données 2024), les dispositifs de retraite supplémentaire, tous par capitalisation, représentent ${fr(F.cotisationsSupplementairesMdEur2024)} milliards d'euros de cotisations, soit environ ${fr(F.partCotisationsSupplementairesPct)} % de l'ensemble, et ${fr(F.prestationsSupplementairesMdEur2024)} milliards de prestations, soit environ ${fr(F.partPrestationsSupplementairesPct)} %. La répartition reste donc très majoritaire.`,
   },
   {
     q: "Le PER est-il une retraite par capitalisation ?",
@@ -18,19 +18,19 @@ export const FAQ = [
   },
   {
     q: "Qu'est-ce que le RAFP, la retraite additionnelle de la fonction publique ?",
-    a: `Le RAFP est un régime obligatoire par capitalisation, créé en ${F.rafpCreation} pour les agents de la fonction publique. Il repose sur une cotisation assise sur les primes et accessoires de rémunération, non prises en compte dans le calcul de la pension principale. Selon son rapport annuel 2025, son actif net atteignait ${fr(F.rafpActifNetMdEur)} milliards d'euros en valeur économique fin 2025.`,
+    a: `Le RAFP est un régime obligatoire par capitalisation, créé en ${F.rafpCreation} pour les agents publics. Il repose sur une cotisation assise sur les primes et accessoires de rémunération, non prises en compte dans le calcul de la pension principale. Selon son rapport annuel 2025, son actif net atteignait ${fr(F.rafpActifNetMdEur)} milliards d'euros en valeur économique fin 2025. La prestation est versée en rente à partir d'un certain nombre de points acquis, et en capital en dessous de ce seuil.`,
   },
   {
     q: "L'Agirc-Arrco est-elle une retraite par capitalisation ?",
-    a: "Non. L'Agirc-Arrco est un régime de retraite complémentaire par répartition, par points : les cotisations des actifs financent les pensions versées la même année. Le régime conserve des réserves de précaution, mais elles ne constituent pas une épargne individuelle. Selon la DREES, les régimes obligatoires fonctionnent par répartition, à l'exception du RAFP.",
+    a: "Non. L'Agirc-Arrco est un régime de retraite complémentaire par répartition, par points : les cotisations des actifs financent les pensions versées la même année. Le régime conserve des réserves de précaution, mais elles ne constituent pas une épargne individuelle. Selon la DREES, les régimes obligatoires fonctionnent par répartition, à de rares exceptions près, dont le RAFP.",
   },
   {
     q: "Le fonds de réserve pour les retraites (FRR) est-il un fonds de pension ?",
     a: `Non. Le FRR est une réserve publique collective, pas un fonds individuel : aucun Français n'y détient de compte. Selon son rapport annuel 2025, son actif net s'élevait à ${fr(F.frrActifNetMdEur)} milliards d'euros fin 2025. Il ne verse pas de pension directement et ne doit pas être confondu avec un produit d'épargne retraite.`,
   },
   {
-    q: "Quelle enveloppe choisir pour préparer sa retraite par capitalisation ?",
-    a: "Il n'existe pas d'enveloppe universelle. Le PER offre une déduction à l'entrée mais bloque l'épargne ; l'assurance-vie reste souple et utile à la transmission ; le PEA concentre l'épargne sur les actions, avec une fiscalité favorable après cinq ans. Le choix dépend de votre tranche d'imposition, de votre horizon et du besoin de disponibilité. Un bilan personnalisé permet de comparer.",
+    q: "Le PER obligatoire d'entreprise (ex-article 83) est-il de la capitalisation ?",
+    a: `Oui : c'est un contrat de retraite supplémentaire par capitalisation, souscrit par l'employeur, auquel les salariés d'une catégorie donnée cotisent obligatoirement. Selon la DG Trésor, les PER obligatoires représentaient ${fr(F.perObligatoireMdEur)} milliards d'euros d'encours fin 2025. C'est donc une capitalisation obligatoire pour les salariés concernés, mais propre à l'entreprise : les règles de sortie se lisent dans la notice.`,
   },
   {
     q: "Peut-on cumuler PER, assurance-vie et PEA pour la retraite ?",

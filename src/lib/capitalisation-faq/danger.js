@@ -1,4 +1,4 @@
-import { V5_COR } from "../../components/hypotheses.js";
+import { V5_COR, V5_COR_RATIO_COTISANTS } from "../../components/hypotheses.js";
 
 const n1 = (n) => n.toLocaleString("fr-FR", { maximumFractionDigits: 1 });
 const n2 = (n) => n.toLocaleString("fr-FR", { maximumFractionDigits: 2 });
@@ -7,7 +7,7 @@ const abs = Math.abs;
 export const FAQ = [
   {
     q: "La retraite par répartition va-t-elle disparaître ?",
-    a: `Aucun scénario du COR (rapport de ${V5_COR.millesime}) ne projette l'arrêt du système. Le COR projette un besoin de financement qui se creuse avec le temps (${n1(abs(V5_COR.soldeProjetePtPib[2070]))} point de PIB en 2070 dans le scénario de référence). Les paramètres (cotisations, âge, indexation, ressources) peuvent être modifiés par le législateur.`,
+    a: `Aucun scénario du COR (rapport de ${V5_COR.millesime}) ne projette l'arrêt du système. Le COR projette un besoin de financement qui se creuse avec le temps (${n1(abs(V5_COR.soldeProjetePtPib[2070]))} points de PIB en 2070 dans le scénario de référence). Les paramètres (cotisations, âge, indexation, ressources) peuvent être modifiés par le législateur.`,
   },
   {
     q: "Que dit le COR sur l'avenir des retraites ?",
@@ -15,7 +15,7 @@ export const FAQ = [
   },
   {
     q: "Quel est le ratio cotisants/retraités ?",
-    a: `Il dépend de la définition. Le COR publie un ratio démographique entre les 20-64 ans et les 65 ans et plus : ${n1(V5_COR.ratio20_64sur65plus[2025])} en 2025, environ ${n2(V5_COR.ratio20_64sur65plus[2070])} en 2070. Le rapport entre cotisants et retraités effectifs est plus bas, de l'ordre de ${n1(V5_COR.cotisants2025Millions / V5_COR.retraitesDroitDirect2025Millions)} en 2025 selon nos calculs sur les effectifs du COR.`,
+    a: `Il dépend de la définition. Le COR publie un ratio démographique entre les 20-64 ans et les 65 ans et plus : ${n1(V5_COR.ratio20_64sur65plus[2025])} en 2025, environ ${n2(V5_COR.ratio20_64sur65plus[2070])} en 2070. Le rapport entre cotisants et retraités effectifs est plus bas : ${n1(V5_COR_RATIO_COTISANTS[2025])} en 2025 et ${n1(V5_COR_RATIO_COTISANTS[2070])} en 2070 dans le scénario de référence, selon le COR (rapport annuel 2026, fig. 2.3).`,
   },
   {
     q: "Quelle retraite en 2050 ?",

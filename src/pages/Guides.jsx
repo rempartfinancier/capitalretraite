@@ -102,8 +102,8 @@ const categories = [
       },
       {
         to: "/guide/combien-capitaliser-pour-sa-retraite-selon-age-et-revenu",
-        title: "Combien capitaliser pour sa retraite selon l'âge et le revenu",
-        text: "Capital et effort d'épargne à 30, 40, 50 et 55 ans pour viser 500 ou 1 000 € par mois, en trois scénarios.",
+        title: "Combien capitaliser pour sa retraite : trois scénarios chiffrés",
+        text: "Sans compter sur la pension : capital et effort d'épargne à 30, 40, 50 et 55 ans pour viser 500 ou 1 000 € par mois, en trois scénarios.",
       },
       {
         to: "/guide/risques-retraite-par-capitalisation-inflation-krach-longevite",
@@ -118,7 +118,7 @@ const categories = [
       {
         to: "/guide/capitalisation-retraite-fonctionnaires-independants-cadres",
         title: "Capitaliser sa retraite : fonctionnaires, indépendants, cadres",
-        text: "RAFP, Préfon, PER, Madelin, Agirc-Arrco : compléter sa retraite selon son statut, avec cas chiffrés.",
+        text: "RAFP, PER, anciens contrats Madelin, Agirc-Arrco : compléter sa retraite selon son statut, avec cas chiffrés.",
       },
       {
         to: "/guide/construire-sa-retraite-par-capitalisation-plan-pas-a-pas",

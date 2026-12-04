@@ -1509,7 +1509,7 @@ export const V5_COR = {
   coR2025Solde2070PtPib: -1.4, // rapport de juin 2025 (hypothèses démographiques INSEE 2021)
   maj: "décembre 2026",
   source:
-    "COR, rapport annuel de juin 2026, synthèse et version complète (cor-retraites.fr) ; rapport de juin 2025 pour la comparaison. Le déficit 2070 passe de -1,4 à -2,4 points de PIB entre les deux rapports surtout à cause de nouvelles hypothèses démographiques (fécondité 1,45 au lieu de 1,8). Ratio 20-64/65+ : définition du COR ; le rapport cotisants/retraités de droit direct (≈ 1,76 en 2025 calculé par nos soins) est un autre indicateur — À VÉRIFIER",
+    "COR, rapport annuel de juin 2026, synthèse et version complète (cor-retraites.fr) ; rapport de juin 2025 pour la comparaison. Le déficit 2070 passe de -1,4 à -2,4 points de PIB entre les deux rapports en raison de nouvelles hypothèses démographiques (fécondité 1,45 au lieu de 1,8), de la revalorisation Agirc-Arrco dès 2038 et de l'intégration de la suspension de 2023-2026 (selon le COR). Ratio 20-64/65+ : définition du COR ; le rapport cotisants/retraités de droit direct (≈ 1,8 en 2025 et ≈ 1,3 en 2070) est publié par le COR (rapport 2026, fig. 2.3) — À VÉRIFIER",
 };
 
 // Âge légal et durée : LFSS 2026 (loi n° 2025-1403 du 30 décembre 2025), art. 105.
@@ -1565,10 +1565,10 @@ export const V5_PAYS = {
     { pays: "France", actifsPibPct: 12.9, remplacementNetPct: 70.0, agePension: 65 },
     { pays: "Allemagne", actifsPibPct: 6.4, remplacementNetPct: 53.3, agePension: 67 },
   ],
-  moyenneOcdeActifsPibPct: 95.2, // total OCDE, tableau 9.2
+  moyenneOcdeActifsPibPct: 95.2, // agrégat OCDE pondéré par les PIB (tableau 9.2) — pas une moyenne simple des pays
   moyenneOcdeRemplacementNetPct: 63.2,
   reservesPubliquesFrancePibPct: 7.3,
-  actifsOcde2025PibPct: 106, // Pensions Outlook 2026 : actifs de retraite OCDE fin 2025
+  actifsOcde2025PibPct: 106, // Pensions Outlook 2026 : actifs de retraite OCDE fin 2025, y compris réserves publiques de retraite
   suedeCotisationTotalPct: 18.5, // dont 16 % compte notionnel (répartition) et 2,5 % comptes individuels capitalisés
   suedeCotisationNotionnellePct: 16,
   suedeCotisationPremiumPct: 2.5,
@@ -1673,4 +1673,40 @@ export const V5_PLAN_EXEMPLE = {
   departTotAnnees: 35, // horizon de l'illustration « on commence à 30 ans »
   maj: "décembre 2026",
   source: "hypothèses d'illustration pédagogique (décembre 2026) ; jamais une projection ni une recommandation de répartition — À VÉRIFIER",
+};
+
+// Ratio cotisants/retraités publié par le COR (RA 2026, partie 2, fig. 2.3), scénario de référence.
+export const V5_COR_RATIO_COTISANTS = { 2002: 2.1, 2025: 1.8, 2070: 1.3 };
+
+// ---- Vague 5 · relecture : LMNP (BIC) et fin de commercialisation des anciens produits (décembre 2026) ----
+// Prélèvements sociaux sur les revenus de location meublée non professionnelle (BIC) : 18,6 % depuis 2026.
+// Ne pas lire FISCALITE.prelevementsSociaux.immobilier (17,2 %) pour la LMNP : cette clé ne vaut que pour les
+// revenus fonciers (SCPI, location nue) et les plus-values immobilières.
+export const V5_LMNP_PS = {
+  lmnpBicPct: 18.6,
+  revenusFonciersPct: 17.2,
+  source: "service-public.gouv.fr, fiche F2329 (prélèvements sociaux, vérifiée le 30 juin 2026) : 18,6 % sur la location meublée non professionnelle, 17,2 % sur les revenus fonciers — À VÉRIFIER",
+  maj: "décembre 2026",
+};
+
+// PERP, contrats Madelin, Perco et contrats art. 83 : plus commercialisés depuis le 1er octobre 2020 (loi PACTE) ;
+// contrats existants maintenus, transfert vers un PER possible.
+export const V5_ANCIENS_PRODUITS = {
+  finCommercialisation: "1er octobre 2020",
+  source: "service-public.gouv.fr (actualité « Épargne retraite : PERP, contrat Madelin, Perco... ne sont plus commercialisés depuis le 1er octobre 2020 ») ; loi PACTE du 22 mai 2019 — À VÉRIFIER",
+  maj: "décembre 2026",
+};
+
+// RAFP : en dessous de ce nombre de points, les droits sont versés en capital et non en rente (RAFP, RA 2025).
+export const V5_RAFP = { seuilPointsCapital: 5125 };
+
+// Autres pays de l'OCDE dont les actifs de retraite dépassent 100 % du PIB (PAG 2025, tableau 9.2).
+export const V5_PAYS_AUTRES = { islandeActifsPibPct: 191.3, suisseActifsPibPct: 166.9, canadaActifsPibPct: 157.9, etatsUnisActifsPibPct: 153.3, ocdeMedianeSousPct: 26 };
+
+// ---- Vague 5 · relecture : date de fin de commercialisation des anciens produits (PERP, Madelin, art. 83, Perco) ----
+// Service-Public F34982 (vérifiée le 12 octobre 2026) : fin de commercialisation des PERP et Madelin et fin de mise en place des Perco au 1er octobre 2020.
+export const V5_FIN_ANCIENS_PRODUITS = {
+  date: "1er octobre 2020",
+  maj: "décembre 2026",
+  source: "service-public.gouv.fr, fiche F34982 (vérifiée le 12 octobre 2026)",
 };
