@@ -675,6 +675,77 @@ const categories = [
       },
     ],
   },
+  {
+    id: "capitalisation-questions",
+    name: "Capitalisation : coûts, risques, comparatifs, avis",
+    items: [
+      {
+        to: "/guide/combien-coute-une-retraite-par-capitalisation",
+        title: "Combien coûte une retraite par capitalisation ?",
+        text: "Frais par enveloppe, deux montages chiffrés sur 20 ans, coût du conseil, fiscalité de sortie et coûts cachés.",
+      },
+      {
+        to: "/guide/frais-de-gestion-effet-sur-20-ans-epargne-retraite",
+        title: "Frais de gestion : leur effet sur 20 ans",
+        text: "Grille de capital final selon les frais et l'horizon, part absorbée, règle du point de frais et lecture d'un relevé.",
+      },
+      {
+        to: "/guide/sept-erreurs-plan-capitalisation-retraite",
+        title: "Les 7 erreurs d'un plan de capitalisation retraite",
+        text: "Sept erreurs, leur mécanisme, un coût chiffré quand il est calculable, la parade et une check-list d'auto-audit.",
+      },
+      {
+        to: "/guide/inconvenients-retraite-par-capitalisation",
+        title: "Inconvénients de la retraite par capitalisation",
+        text: "Dix risques de la capitalisation individuelle, chiffrés, avec parades et limites : ce que les promoteurs taisent.",
+      },
+      {
+        to: "/guide/krach-avant-la-retraite-que-faire",
+        title: "Krach avant la retraite : que faire ?",
+        text: "Trois baisses hypothétiques, trois moments : effet sur le capital et la rente, effet de séquence, parades et check-list.",
+      },
+      {
+        to: "/guide/per-assurance-vie-pea-scpi-capitaliser-matrice-de-decision",
+        title: "PER, assurance-vie, PEA, SCPI : la matrice de décision",
+        text: "Dix critères, un arbre en cinq étapes et quatre cas chiffrés pour répartir son épargne entre PER, assurance-vie, PEA et SCPI.",
+      },
+      {
+        to: "/guide/capitalisation-individuelle-collective-fonds-de-pension",
+        title: "Capitalisation individuelle, collective, fonds de pension",
+        text: "PER individuel, plan d'entreprise, RAFP, fonds de pension : qui décide, qui porte le risque, et ce que vaut un abondement.",
+      },
+      {
+        to: "/guide/capitaliser-immobilier-ou-bourse-retraite",
+        title: "Immobilier ou bourse pour capitaliser",
+        text: "ETF, locatif direct ou SCPI : frais, levier, liquidité, fiscalité et exemple chiffré à capital égal sur 20 ans.",
+      },
+      {
+        to: "/guide/avis-per-retraite-ce-que-disent-les-chiffres",
+        title: "Avis sur le PER pour la retraite",
+        text: "Avis PER retraite : biais des avis en ligne, grille de notation en 5 critères, chiffres d'adoption, limites.",
+      },
+      {
+        to: "/guide/avis-assurance-vie-retraite-ce-que-disent-les-chiffres",
+        title: "Avis sur l'assurance-vie pour la retraite",
+        text: "Avis assurance-vie retraite : grille de notation en 5 critères, fiscalité après 8 ans, transmission, limites.",
+      },
+      {
+        to: "/guide/avis-fonds-euros-etf-monde-scpi-retraite",
+        title: "Avis fonds en euros, ETF monde et SCPI",
+        text: "Avis fonds en euros, ETF monde, SCPI : grille de notation en 5 critères, ordres de grandeur, frais et risques.",
+      },
+      {
+        to: "/guide/meilleures-facons-de-capitaliser-pour-sa-retraite-selon-son-profil",
+        title: "Meilleures façons de capitaliser pour sa retraite selon son profil",
+        text: "Cinq profils composites chiffrés, des enveloppes (pas des produits), un ordre de priorité et les limites de la méthode.",
+      },
+      {
+        to: "/guide/choisir-per-assurance-vie-courtier-pea-scpi-grille-de-notation",
+        title: "Choisir un PER, une assurance-vie, un courtier PEA, une SCPI : la grille",
+        text: "Une grille de 100 points par instrument, des seuils rouge/orange/vert, deux exemples fictifs et une fiche à remplir.",
+      },
+    ],
+  },
 ];
 
 const CATEGORY_IDS = categories.map((c) => c.id);

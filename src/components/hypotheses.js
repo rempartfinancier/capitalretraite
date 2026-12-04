@@ -1710,3 +1710,276 @@ export const V5_FIN_ANCIENS_PRODUITS = {
   maj: "décembre 2026",
   source: "service-public.gouv.fr, fiche F34982 (vérifiée le 12 octobre 2026)",
 };
+
+// ---- Vague 6 « Big 5 » (coûts, problèmes, comparatifs, avis, meilleurs) — décembre 2026 ----
+// Socle commun des exemples chiffrés. Hypothèses d'illustration pédagogique, jamais des projections :
+// TOUTES les valeurs sont À VÉRIFIER (Fabienne) avant publication. Les blocs propres à chaque page
+// sont ajoutés plus bas, préfixés V6_<SUJET>.
+export const V6_BIG5 = {
+  publie: { iso: "2026-12-01", affiche: "1er décembre 2026" }, // date de publication des pages Big 5
+  modifie: { iso: "2026-12-01", affiche: "1er décembre 2026" },
+  maj: "décembre 2026",
+  versementMensuel: 300, // versement mensuel type des exemples (€) — lu aussi dans SIMU_DEFAUTS.versementMensuel
+  dureeAnnees: 20, // horizon type d'un plan de capitalisation (années)
+  horizonsAnnees: [10, 20, 30], // horizons comparés dans les grilles (années)
+  rendementBrutIllustratif: 4.0, // rendement annuel brut de frais, hypothèse d'école, NON une prévision (% ; = SIMU_DEFAUTS.rendementAnnuel)
+  rendementsGrille: [2.0, 4.0, 6.0], // grille de sensibilité du rendement brut annuel (%)
+  fraisAnnuelsGrille: [0.3, 0.8, 1.5, 2.5], // frais annuels totaux comparés (% de l'encours) : type ETF en ligne → contrat bancaire cher
+  inflationIllustrative: 2.0, // % par an, cible BCE (lu dans RENDEMENTS.inflationLongTerme)
+  renteCiblesGrille: [500, 1000, 1500, 2000], // rentes mensuelles complémentaires visées (€/mois), illustratif
+  dureeRetraiteAnnees: 25, // durée de décaissement de l'exemple (années)
+  source:
+    "hypothèses d'illustration pédagogique (décembre 2026) ; fourchettes de frais et de rendement lues dans FRAIS_TYPES, RENDEMENTS et SIMU_DEFAUTS — À VÉRIFIER ; aucune projection de rendement",
+};
+
+// ---- Vague 6 « Big 5 » — pages « avis » (décembre 2026) : PER, assurance-vie, fonds en euros / ETF monde / SCPI ----
+// Chiffres d'adoption du PER lus dans la publication de la DG Trésor du 5 juin 2026 (encours au 31 décembre 2025).
+// Exemples = illustrations composites, jamais des projections ; TOUT est À VÉRIFIER (Fabienne) avant publication.
+export const V6_AVIS_PER = {
+  encoursMdEur: 150.4, // encours total des PER au 31 décembre 2025 (Md€)
+  encoursPerIndividuelMdEur: 88.5, // dont PER individuel (Md€)
+  titulairesMillions: 12.9, // nombre de titulaires de PER (millions)
+  datePublication: "5 juin 2026", // date de la publication de la DG Trésor
+  dateEncours: "31 décembre 2025",
+  versementMensuel: 300, // € par mois, lu dans V6_BIG5.versementMensuel
+  dureeAnnees: 20,
+  rendementBrutPct: 4.0, // hypothèse d'école avant frais, non une prévision
+  fraisAnnuelsPct: 0.8, // frais annuels totaux de l'exemple (lu dans SIMU_DEFAUTS.fraisAnnuels)
+  tmiEntreePct: 30,
+  tmiSortieBassePct: 11,
+  tmiSortieHautePct: 30,
+  maj: "décembre 2026",
+  source:
+    "DG Trésor, « Le PER franchit le cap des 150 milliards d'euros d'encours », 5 juin 2026 (encours 150,4 Md€ au 31 décembre 2025 ; 12,9 millions de titulaires) ; exemple chiffré : hypothèses d'illustration pédagogique — À VÉRIFIER",
+};
+
+export const V6_AVIS_AV = {
+  versementMensuel: 300,
+  dureeAnnees: 20,
+  rendementBrutPct: 4.0,
+  fraisAnnuelsPct: 0.8,
+  partFondsEurosPct: 40, // part en fonds en euros du contrat composite de l'exemple (%)
+  rendementFondsEurosPct: 2.6, // lu dans RENDEMENTS.fondsEuros.moyen (net de frais de gestion du contrat)
+  rendementUcPct: 6.0, // hypothèse d'école, entre RENDEMENTS.ucActionsLongTerme.min et .max, avant frais
+  maj: "décembre 2026",
+  source: "hypothèses d'illustration pédagogique (décembre 2026) ; rendements lus dans RENDEMENTS, fiscalité lue dans FISCALITE et AV_RACHAT — À VÉRIFIER ; aucune projection",
+};
+
+export const V6_AVIS_CLASSES = {
+  versementMensuel: 300,
+  dureeAnnees: 20,
+  repartition: { fondsEuros: 50, etfMonde: 30, scpi: 20 }, // répartition COMPOSITE NON RECOMMANDÉE, pour illustrer le calcul (%)
+  fraisEtfPct: 0.3, // frais courants d'un ETF type (lu dans FRAIS_TYPES.etf.fraisCourants)
+  maj: "décembre 2026",
+  source: "hypothèses d'illustration pédagogique (décembre 2026) ; rendements lus dans RENDEMENTS (fondsEuros, ucActionsLongTerme, scpi) et frais dans FRAIS_TYPES — ordres de grandeur, À VÉRIFIER ; non garanti",
+};
+
+// ---- Vague 6 Big 5 · lettre e : « meilleures façons de capitaliser selon son profil » — décembre 2026 ----
+// Cinq profils COMPOSITES (sans lien avec une personne réelle). Hypothèses d'illustration pédagogique,
+// jamais des recommandations d'allocation ni des projections — À VÉRIFIER (Fabienne).
+// Revenus = nets imposables annuels (servent au seul calcul du plafond de déduction PER d'un salarié).
+// « repartition » = part du versement mensuel total (%), somme = 100.
+export const V6_MEILLEURES = {
+  maj: "décembre 2026",
+  fraisMoyenIllustratifPct: 0.8, // frais annuels totaux moyens retenus (= V6_BIG5.fraisAnnuelsGrille[1])
+  profils: [
+    { id: "cadre", libelle: "Cadre de 45 ans, TMI élevée", age: 45, tmi: 41, ageDepart: 65, revenuNetImposable: 90000, versementMensuel: 700, capitalInitial: 0, repartition: { per: 40, av: 30, pea: 30 } },
+    { id: "fonctionnaire", libelle: "Fonctionnaire de 50 ans", age: 50, tmi: 30, ageDepart: 62, revenuNetImposable: 48000, versementMensuel: 500, capitalInitial: 0, repartition: { per: 40, av: 40, pea: 20 } },
+    { id: "independant", libelle: "Indépendant de 42 ans", age: 42, tmi: 30, ageDepart: 65, revenuNetImposable: 0, versementMensuel: 600, capitalInitial: 0, repartition: { per: 50, av: 30, pea: 20 } },
+    { id: "proche", libelle: "Salarié de 58 ans proche du départ", age: 58, tmi: 30, ageDepart: 64, revenuNetImposable: 70000, versementMensuel: 800, capitalInitial: 80000, repartition: { per: 30, av: 50, pea: 20 } },
+    { id: "couple", libelle: "Couple de 52 ans avec résidence principale", age: 52, tmi: 30, ageDepart: 64, revenuNetImposable: 80000, versementMensuel: 700, capitalInitial: 60000, repartition: { per: 30, av: 40, pea: 30 } },
+  ],
+  partActionsProcheDepartPct: 40, // part du capital exposée aux marchés dans l'exemple de séquence défavorable du profil proche du départ (%)
+  source: "hypothèses d'illustration pédagogique (décembre 2026) ; frais lus dans V6_BIG5 et FRAIS_TYPES, rendements dans V6_BIG5 et RENDEMENTS, plafond PER dans PER_PLAFOND — À VÉRIFIER ; aucune projection de rendement",
+};
+
+// ---- Vague 6 Big 5 · lettre e : « grille de notation PER, assurance-vie, courtier PEA, SCPI » — décembre 2026 ----
+// Notation de DEUX contrats FICTIFS d'assurance-vie (« contrat A », « contrat B »), construits
+// à l'intérieur des fourchettes de FRAIS_TYPES : ils ne décrivent aucun contrat réel.
+// Barème : vert = 100 % des points du critère, orange = 50 %, rouge = 0 — convention de la grille, À VÉRIFIER.
+// Valeurs des frais en % ; « niveaux » = couleur retenue pour chaque critère (ordre = critères de la grille AV).
+export const V6_GRILLE = {
+  maj: "décembre 2026",
+  pointsOrange: 50, // part des points accordée pour un critère orange (%)
+  contratA: { entreePct: 2.0, gestionPct: 0.9, supportsPct: 1.8, niveauxQualitatifs: ["orange", "orange", "vert", "vert", "orange"] },
+  contratB: { entreePct: 0, gestionPct: 0.5, supportsPct: 0.3, niveauxQualitatifs: ["orange", "vert", "vert", "orange", "vert"] },
+  // ordre des critères qualitatifs : étendue des supports, clarté documentaire, solidité de l'assureur, options de sortie, absence de pièges
+  versementMensuel: 300, // = V6_BIG5.versementMensuel
+  dureeAnnees: 20, // = V6_BIG5.dureeAnnees
+  source: "contrats fictifs construits dans les fourchettes de FRAIS_TYPES (grilles tarifaires publiques, ordres de grandeur) — hypothèses d'illustration pédagogique, À VÉRIFIER contrat par contrat",
+};
+
+// ---- Vague 6 Big 5 · « Combien coûte une retraite par capitalisation » (décembre 2026) ----
+// Paramètres propres à la page de coût global. Les frais des deux montages sont les MILIEUX des
+// fourchettes de FRAIS_TYPES ; versement, durée et rendement brut viennent de V6_BIG5. Illustration
+// pédagogique, jamais une projection — TOUTES les valeurs sont À VÉRIFIER.
+export const V6_COUT_CAPI = {
+  retrocessionHypothesePct: 0.75, // rétrocession annuelle retenue (milieu de CONSEIL.retrocessionAnnuelleTypique, % de l'encours)
+  intervalleMiseAJourAns: 5, // honoraires : un bilan initial puis une mise à jour tous les 5 ans (hypothèse d'école)
+  bilanMiseAJourEuros: 500, // coût d'une mise à jour = bas de CONSEIL.honorairesBilanPatrimonial (€)
+  gainsAbattementUnAn: true, // rachat total en une seule année : un seul abattement annuel de l'assurance-vie utilisé
+  maj: "décembre 2026",
+  source:
+    "milieux des fourchettes de FRAIS_TYPES et CONSEIL (ordres de grandeur, À VÉRIFIER contrat par contrat) ; fiscalité lue dans FISCALITE et AV_RACHAT ; hypothèses d'illustration pédagogique (décembre 2026), aucune projection de rendement — À VÉRIFIER",
+};
+
+// ---- Vague 6 Big 5 · « Frais de gestion : effet sur 20 ans » (décembre 2026) ----
+export const V6_FRAIS20 = {
+  baisseMarchePct: 20, // baisse de marché illustrative après laquelle un épargnant vend (%) — hypothèse, non un historique
+  capitalVendu: 60000, // capital concerné par la vente de l'exemple (€)
+  retrocessionConseilPct: 0.75, // coût annuel d'un conseil rémunéré à l'encours (milieu de CONSEIL.retrocessionAnnuelleTypique, %)
+  maj: "décembre 2026",
+  source: "hypothèses d'illustration pédagogique (décembre 2026) ; fourchettes de frais lues dans FRAIS_TYPES et CONSEIL — À VÉRIFIER ; aucune projection de rendement",
+};
+
+// ---- Vague 6 Big 5 · « Les 7 erreurs d'un plan de capitalisation » (décembre 2026) ----
+// Séquences et montants d'ILLUSTRATION (ni historiques, ni prévisions) — À VÉRIFIER.
+export const V6_SEPT_ERREURS = {
+  retardAnnees: 10, // années perdues en commençant plus tard (erreur 1)
+  sequenceBaisseReprise: [-20, 6, 6, 6], // 1 baisse de 20 % puis 3 années à +6 % : séquence d'école (%)
+  rendementLiquiditesVendeur: 1.5, // rendement annuel supposé de l'argent resté sur un support sans risque après la vente (%)
+  capitalVendeur: 100000, // capital de départ de l'exemple de vente après baisse (€)
+  concentration: { capital: 100000, partLignePct: 40, baisseLignePct: 50, nbLignesDiversifie: 10 }, // exemple de concentration (€, %)
+  fiscaliteGainsRetrait: 40000, // gains d'un rachat d'assurance-vie, avant / après 8 ans (€)
+  reserve: { besoinImprevu: 15000, baisseMarchePct: 20 }, // besoin de trésorerie imprévu pendant une baisse (€, %)
+  maj: "décembre 2026",
+  source: "hypothèses d'illustration pédagogique (décembre 2026) ; taux et seuils fiscaux lus dans FISCALITE, AV_RACHAT et TRANSMISSION ; rendements lus dans RENDEMENTS et SIMU_DEFAUTS — À VÉRIFIER ; aucune projection de rendement",
+};
+
+// ---- Vague 6 Big 5 (lettre b) — « Inconvénients de la retraite par capitalisation » (décembre 2026) ----
+// Hypothèses d'illustration pédagogique, jamais des projections. Taux/frais lus dans V6_BIG5,
+// SIMU_DEFAUTS, DECUMULATION et RENDEMENTS. À VÉRIFIER (Fabienne).
+export const V6_INCONVENIENTS = {
+  maj: "décembre 2026",
+  horizonsLongeviteAnnees: [25, 30, 35], // durées de retraite comparées (années)
+  revenuNetMensuelExemple: 3000, // revenu net mensuel d'un foyer composite, pour exprimer l'effort d'épargne (€)
+  perAgeMinimumOuvertureFlexible: "âge légal de départ (sorties anticipées limitées aux cas prévus par la loi)", // formule sans chiffre
+  source:
+    "hypothèses d'illustration pédagogique (décembre 2026) ; rendements et frais lus dans V6_BIG5, SIMU_DEFAUTS, DECUMULATION et FRAIS_TYPES — ordres de grandeur, À VÉRIFIER ; aucune projection de rendement",
+};
+
+// ---- Vague 6 Big 5 (lettre b) — « Krach juste avant la retraite : que faire ? » (décembre 2026) ----
+// Baisses d'actions HYPOTHÉTIQUES (scénarios de sensibilité), non historiques. Séquences de
+// rendements du décaissement lues dans RETRAIT_CAPITAL. À VÉRIFIER (Fabienne).
+export const V6_KRACH = {
+  maj: "décembre 2026",
+  dureePlanAnnees: 30, // durée de constitution de l'exemple (années)
+  baissesPct: [20, 35, 50], // baisses hypothétiques du capital investi en actions (%), scénarios de sensibilité
+  anneesDuKrach: [1, 15, 30], // année de constitution à la fin de laquelle la baisse survient (30 = dernière année)
+  partsActionsDesensibilisation: [100, 60, 30], // part du capital en actions avant la retraite (%) : la poche restante est supposée stable (fonds en euros)
+  anneesReserveGrille: [2, 3, 5], // réserve de liquidité exprimée en années de retraits
+  retraitReduitPct: 20, // réduction temporaire des retraits dans l'exemple de retraits flexibles (%)
+  anneesRetraitReduit: 3, // durée de cette réduction (années)
+  source:
+    "hypothèses d'illustration pédagogique (décembre 2026) ; rendements lus dans V6_BIG5 et SIMU_DEFAUTS ; séquences et capital de retrait lus dans RETRAIT_CAPITAL ; aucune baisse présentée comme historique ni comme prévision — À VÉRIFIER",
+};
+
+// ---- Vague 6 Big 5 (lettre b) — « Capitaliser : immobilier ou bourse ? » (décembre 2026) ----
+// Cas composite à capital égal (100 000 € au départ, 20 ans). Taux de marché lus dans RENDEMENTS,
+// FRAIS_TYPES, V3_IMM_COMPARATIF et IMMO ; fiscalité lue dans FISCALITE et IMMO.scpiFiscalite.
+// Simplifications assumées : pas de frais de revente, pas de travaux lourds, TMI constante. À VÉRIFIER.
+export const V6_IMMOBOURSE = {
+  maj: "décembre 2026",
+  capitalInitial: 100000, // € disponibles au départ, identiques dans les trois cas
+  dureeAnnees: 20, // = V6_BIG5.dureeAnnees
+  tmi: 30, // tranche marginale d'imposition supposée, constante (%) — lue aussi dans V3_IMM_COMPARATIF.tmi
+  bourse: {
+    rendementsBrutsGrille: [3.0, 5.0, 7.0], // défavorable / médian / favorable (%) ; médian = ILLUSTRATIF.tauxDynamique
+    fraisEtfPct: 0.4, // haut de FRAIS_TYPES.etf.fraisCourants (%)
+    fraisContratPct: 0.6, // haut de FRAIS_TYPES.contratInternet.gestionAnnuelle (%)
+  },
+  scpi: {
+    tauxDistribution: 4.5, // % du prix de souscription (V3_IMM_COMPARATIF.scpi.tauxDistribution)
+    fraisSouscriptionPct: 10, // % (V3_IMM_COMPARATIF.scpi.fraisSouscriptionPct)
+    variationPrixPartGrille: [-15, 0, 5], // variation du prix de part sur la période : défavorable / médian / favorable (%)
+  },
+  direct: {
+    rendementBrut: 4.0, // % du prix du bien (RENDEMENTS.locatifDirect.moyen)
+    fraisNotairePct: 7.5, // % (milieu de FRAIS_TYPES.immobilierLocatif.fraisNotaireAncien)
+    moisVacanceParAn: 1, // mois de loyers perdus par an (vacance, impayés)
+    chargesNonRecuperablesPct: 20, // % des loyers encaissés (taxe foncière, copropriété non récupérable, assurance, entretien)
+    gestionDelegueePct: 7, // % des loyers (milieu de FRAIS_TYPES.immobilierLocatif.fraisGestionLocative)
+    revalorisationGrillePct: [0, 2, 3], // évolution annuelle du prix du bien : défavorable / médian / favorable (%)
+    credit: { montant: 100000, taux: 3.5, dureeAnnees: 20, baisseValeurPct: 10 }, // exemple de levier (hors assurance emprunteur)
+  },
+  tauxReinvestissementRevenus: 2.6, // % : revenus nets réinvestis en fonds en euros (RENDEMENTS.fondsEuros.moyen)
+  source:
+    "hypothèses d'illustration pédagogique (décembre 2026), dans les fourchettes de RENDEMENTS, FRAIS_TYPES, IMMO et V3_IMM_COMPARATIF ; plus-values immobilières : abattements de IMMO.scpiFiscalite (service-public.gouv.fr, fiche F10864) ; prélèvements sociaux : FISCALITE ; aucune projection — À VÉRIFIER",
+};
+
+// ---- Vague 6 Big 5 · lettre c · « matrice de décision PER / assurance-vie / PEA / SCPI » — décembre 2026 ----
+// Bloc daté décembre 2026 — TOUT est À VÉRIFIER (par Fabienne). Quatre cas composites purement illustratifs
+// (sans lien avec un cas réel), répartition illustrative NON recommandée. Les montants mensuels sont par enveloppe (€) ;
+// le rendement brut et les frais sont ceux du socle V6_BIG5 (identiques pour toutes les enveloppes pour isoler l'effet fiscal).
+export const V6_MATRICE = {
+  tauxBrutPct: 4.0, // = V6_BIG5.rendementBrutIllustratif (hypothèse d'école, non une prévision)
+  fraisPct: 0.8, // = V6_BIG5.fraisAnnuelsGrille[1], frais annuels totaux de l'exemple
+  tmiSortiePerHypothese: 11, // = SIMU_DEFAUTS.tmiRetraite
+  gainsBaseSortie: 5000, // gains de la comparaison de fiscalité de sortie, identique pour chaque enveloppe (€)
+  tmiComparaisonSortie: 30, // TMI de la comparaison de sortie (%), lue dans FISCALITE.tmiOptions
+  scpiFraisEntreePct: 10, // milieu de la fourchette FRAIS_TYPES.scpiEntree (8 à 12 %) — À VÉRIFIER
+  scpiDistributionPct: 4.7, // = RENDEMENTS.scpi.moyen, taux de distribution non garanti — À VÉRIFIER
+  cas: [
+    { id: "cadre", libelle: "Cadre du privé, 48 ans", age: 48, tmi: 41, revenuNetImposable: 95000, versements: { per: 350, av: 210, pea: 140 }, capitalInitial: { av: 0, scpi: 0 }, ageDepart: 64 },
+    { id: "fonctionnaire", libelle: "Fonctionnaire, 52 ans", age: 52, tmi: 30, revenuNetImposable: 52000, versements: { per: 120, av: 160, pea: 120 }, capitalInitial: { av: 0, scpi: 0 }, ageDepart: 64 },
+    { id: "couple", libelle: "Salarié en couple, 50 ans, souhait de transmission", age: 50, tmi: 30, revenuNetImposable: 60000, versements: { per: 100, av: 300, pea: 100 }, capitalInitial: { av: 0, scpi: 20000 }, ageDepart: 64 },
+    { id: "proche", libelle: "Salarié de 58 ans à six ans du départ", age: 58, tmi: 30, revenuNetImposable: 55000, versements: { per: 100, av: 350, pea: 50 }, capitalInitial: { av: 80000, scpi: 0 }, ageDepart: 64 },
+  ],
+  maj: "décembre 2026",
+  source:
+    "hypothèses d'illustration pédagogique (décembre 2026) ; barèmes lus dans FISCALITE, AV_RACHAT, PER_PLAFOND ; frais lus dans FRAIS_TYPES ; taux SCPI : ordre de grandeur, À VÉRIFIER ; aucune projection de rendement ni recommandation d'allocation",
+};
+
+// ---- Vague 6 Big 5 · lettre c · « capitalisation individuelle, collective, fonds de pension » — décembre 2026 ----
+// Bloc daté décembre 2026 — TOUT est À VÉRIFIER (par Fabienne).
+export const V6_COLLECTIF = {
+  // Règles du PER d'entreprise collectif lues dans la fiche service-public.gouv.fr F34982 (consultée le 1er décembre 2026)
+  abondementMultipleMax: 3, // l'abondement ne peut dépasser 3 fois le versement du salarié — À VÉRIFIER
+  abondementPlafondAnnuel: 7690, // et ne peut dépasser ce montant annuel (€) — À VÉRIFIER (millésime à confirmer)
+  ancienneteMaxMois: 3, // ancienneté maximale exigible pour adhérer (mois)
+  transfertEnPosteTousLesAns: 3, // transfert pendant la présence dans l'entreprise : une fois tous les 3 ans
+  transfertObligatoireDelaiMois: 3, // PER obligatoire : transfert possible à la fin de l'obligation d'adhérer, délai max (mois)
+  transfertIndividuelGratuitApresAns: 5, // PER individuel : transfert gratuit après 5 ans de détention
+  transfertIndividuelFraisMaxPct: 1, // sinon frais plafonnés à 1 % de l'épargne accumulée (%)
+  // Exemple d'abondement (composite, sans lien avec un cas réel)
+  versementSalarieMensuel: 100, // versement volontaire du salarié (€/mois)
+  abondementTauxPct: 100, // abondement hypothétique prévu par le règlement du plan (% du versement)
+  dureeAnnees: 20, // durée de l'exemple principal (années)
+  tauxBrutPct: 4.0, // rendement brut d'école (= V6_BIG5.rendementBrutIllustratif)
+  fraisIndividuelPct: 0.8, // frais annuels totaux du PER individuel de l'exemple (%)
+  fraisCollectifBasPct: 0.8, // frais annuels du plan collectif, hypothèse basse (%)
+  fraisCollectifHautPct: 3.0, // frais annuels du plan collectif, hypothèse haute (= ILLUSTRATIF.fraisFondsEpargneSalariale) — ordre de grandeur, À VÉRIFIER
+  grilleVersementMensuel: 150, // versement mensuel de la grille d'abondement (€)
+  grilleTauxAbondementPct: [0, 50, 100, 200], // taux d'abondement comparés (%)
+  grilleDureeAnnees: 15,
+  // RAFP — ERAFP, rapport annuel 2025 (lu en décembre 2026)
+  rafp: {
+    actifsMdEur: 53.6, // actifs au 31 décembre 2025 (Md€)
+    cotisantsMillions: 4.4, // agents cotisants (millions)
+    employeurs: 43000, // employeurs publics cotisants
+    tauxCotisationPct: 10, // taux global sur l'assiette, réparti à parts égales (5 % employeur, 5 % agent)
+    plafondAssietteSurTraitementPct: 20, // assiette (primes et rémunérations accessoires) cotisée jusqu'à 20 % du traitement indiciaire brut
+    valeurAcquisitionPoint2025: 1.4394, // € ; 143,94 € de cotisations = 100 points
+    valeurServicePoint2025: 0.05593, // € de rente annuelle par point
+    renteMoyenneLiquidee2025: 536, // rente annuelle moyenne liquidée en 2025 (€)
+    seuilPointsCapital: 5125, // à partir de ce nombre de points : rente ; en dessous : capital
+    tauxRendementInterne: 4.7, // % annualisé depuis la création (8,6 % en 2025)
+    membresConseil: 19,
+    traitementIndiciaireExemple: 36000, // traitement indiciaire brut annuel de l'exemple (€) — hypothèse d'école
+    partPrimesExemplePct: 25, // = CADRE_FONCTIONNAIRE.partPrimesExemple
+    anneesExemple: 30,
+  },
+  // OCDE — Pensions Outlook 2026 (lu en décembre 2026)
+  ocde: {
+    actifsBillionsUsd: 78, // actifs de retraite fin 2025 (milliers de milliards de dollars)
+    reservesPublicRepartitionBillionsUsd: 7.3,
+    partPibPct: 106,
+    pays100pct: 8, // pays de l'OCDE au-dessus de 100 % du PIB
+    pays20pct: 17, // pays de l'OCDE sous 20 % du PIB
+    pays20a50: 9,
+    nbPaysOcde: 38,
+  },
+  maj: "décembre 2026",
+  source:
+    "service-public.gouv.fr, fiche F34982 (types de PER, abondement, sorties, transferts) ; ERAFP, rapport annuel 2025 ; OCDE, Pensions Outlook 2026 ; FRPS : ordonnance n° 2017-484 du 6 avril 2017 et Code des assurances, titre VIII (L381-1 s.), Légifrance non testable par robot — À VÉRIFIER ; exemples = hypothèses d'illustration pédagogique (décembre 2026), jamais des projections",
+};

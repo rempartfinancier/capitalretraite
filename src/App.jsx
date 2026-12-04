@@ -100,6 +100,19 @@ import GuideModifierClauseBeneficiaire from "./pages/GuideModifierClauseBenefici
 import GuidePretViagerHypothecaire from "./pages/GuidePretViagerHypothecaire.jsx";
 import GuideVendreResidencePrincipale from "./pages/GuideVendreResidencePrincipale.jsx";
 import GuideScpiDemembrementTemporaire from "./pages/GuideScpiDemembrementTemporaire.jsx";
+import GuideCoutCapitalisation from "./pages/GuideCoutCapitalisation.jsx";
+import GuideFraisEffet20Ans from "./pages/GuideFraisEffet20Ans.jsx";
+import GuideSeptErreursCapitalisation from "./pages/GuideSeptErreursCapitalisation.jsx";
+import GuideInconvenientsCapitalisation from "./pages/GuideInconvenientsCapitalisation.jsx";
+import GuideKrachAvantRetraite from "./pages/GuideKrachAvantRetraite.jsx";
+import GuideMatriceCapitalisation from "./pages/GuideMatriceCapitalisation.jsx";
+import GuideCapitalisationIndivCollective from "./pages/GuideCapitalisationIndivCollective.jsx";
+import GuideImmobilierOuBourseCapitalisation from "./pages/GuideImmobilierOuBourseCapitalisation.jsx";
+import GuideAvisPer from "./pages/GuideAvisPer.jsx";
+import GuideAvisAssuranceVie from "./pages/GuideAvisAssuranceVie.jsx";
+import GuideAvisFondsEurosEtfScpi from "./pages/GuideAvisFondsEurosEtfScpi.jsx";
+import GuideMeilleuresFacons from "./pages/GuideMeilleuresFacons.jsx";
+import GuideGrilleChoix from "./pages/GuideGrilleChoix.jsx";
 import GuideRetraiteProgressiveOuCumul from "./pages/GuideRetraiteProgressiveOuCumul.jsx";
 import GuideCombienRetirerCapital from "./pages/GuideCombienRetirerCapital.jsx";
 import GuideCapitalCompleterPension from "./pages/GuideCapitalCompleterPension.jsx";
@@ -316,6 +329,19 @@ export default function App() {
           <Route path="/accompagnement-retraite-capitalisation" element={<AccompagnementCapitalisation />} />
           <Route path="/comment-nous-travaillons" element={<CommentNousTravaillons />} />
           <Route path="/pour-qui-retraite-capitalisation" element={<PourQuiCapitalisation />} />
+          <Route path="/guide/combien-coute-une-retraite-par-capitalisation" element={<GuideCoutCapitalisation />} />
+          <Route path="/guide/frais-de-gestion-effet-sur-20-ans-epargne-retraite" element={<GuideFraisEffet20Ans />} />
+          <Route path="/guide/sept-erreurs-plan-capitalisation-retraite" element={<GuideSeptErreursCapitalisation />} />
+          <Route path="/guide/inconvenients-retraite-par-capitalisation" element={<GuideInconvenientsCapitalisation />} />
+          <Route path="/guide/krach-avant-la-retraite-que-faire" element={<GuideKrachAvantRetraite />} />
+          <Route path="/guide/per-assurance-vie-pea-scpi-capitaliser-matrice-de-decision" element={<GuideMatriceCapitalisation />} />
+          <Route path="/guide/capitalisation-individuelle-collective-fonds-de-pension" element={<GuideCapitalisationIndivCollective />} />
+          <Route path="/guide/capitaliser-immobilier-ou-bourse-retraite" element={<GuideImmobilierOuBourseCapitalisation />} />
+          <Route path="/guide/avis-per-retraite-ce-que-disent-les-chiffres" element={<GuideAvisPer />} />
+          <Route path="/guide/avis-assurance-vie-retraite-ce-que-disent-les-chiffres" element={<GuideAvisAssuranceVie />} />
+          <Route path="/guide/avis-fonds-euros-etf-monde-scpi-retraite" element={<GuideAvisFondsEurosEtfScpi />} />
+          <Route path="/guide/meilleures-facons-de-capitaliser-pour-sa-retraite-selon-son-profil" element={<GuideMeilleuresFacons />} />
+          <Route path="/guide/choisir-per-assurance-vie-courtier-pea-scpi-grille-de-notation" element={<GuideGrilleChoix />} />
           <Route path="*" element={<Home />} />
         </Routes>
       </Layout>
