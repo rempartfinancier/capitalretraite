@@ -133,18 +133,18 @@ export default function GuideAvisFondsEurosEtfScpi() {
           <Sommaire
             items={[
               ["avis-en-ligne", "Pourquoi les avis en ligne sur ces placements sont-ils peu fiables ?"],
-              ["grille", "Comment notons-nous ces trois classes : la grille en 5 critères"],
+              ["grille", "Comment notons-nous ces trois classes sur 5 critères ?"],
               ["fonds-euros", "Fonds en euros : que valent-ils pour la retraite ?"],
               ["etf-monde", "ETF actions monde : que valent-ils pour la retraite ?"],
               ["scpi", "SCPI : que valent-elles pour la retraite ?"],
-              ["comparatif", "Tableau comparatif noté des trois classes"],
-              ["exemple", "Exemple chiffré : une répartition composite, non recommandée"],
-              ["scenarios", "Scénarios et ce que nous ne savons pas"],
+              ["comparatif", "Quelles notes pour les trois classes, côte à côte ?"],
+              ["exemple", "Que donne une répartition composite, non recommandée ?"],
+              ["scenarios", "Quels scénarios, et que ne savons-nous pas ?"],
               ["questions", "Quelles questions poser avant de choisir ?"],
-              ["methode", "Méthode et limites"],
-              ["conflits", "Indépendance et conflits d'intérêts"],
+              ["methode", "Quelle méthode, et quelles limites ?"],
+              ["conflits", "Quels conflits d'intérêts devez-vous connaître ?"],
               ["faq", "Questions fréquentes"],
-              ["synthese", "Notre analyse, en synthèse"],
+              ["synthese", "Que retenir de notre analyse ?"],
             ]}
           />
 
@@ -155,8 +155,8 @@ export default function GuideAvisFondsEurosEtfScpi() {
             qu'un épargnant a gagné ou perdu sur une période, pas ce que vous obtiendrez sur la vôtre.
           </Reponse>
           <ol>
-            <li><strong>Biais de sélection</strong> : écrivent surtout les très satisfaits et les très mécontents.</li>
-            <li><strong>Affiliation</strong> : un site rémunéré à la souscription peut valoriser les placements qui le rémunèrent le mieux ; exigez de savoir comment il est financé.</li>
+            <li><strong>Biais de sélection</strong> : un épargnant prend la plume après une très bonne ou une très mauvaise année, rarement entre les deux.</li>
+            <li><strong>Affiliation</strong> : un comparateur payé par la société de gestion ou le distributeur a intérêt à mettre en avant ses partenaires ; vérifiez sa source de revenus.</li>
             <li><strong>Rendement passé</strong> : le meilleur rendement d'une année est souvent un mauvais indicateur de la suivante ; les avis le suivent, rarement l'anticipent.</li>
             <li><strong>Absence de profil</strong> : un fonds en euros peut satisfaire un épargnant prudent et décevoir un épargnant à 20 ans de l'horizon ; l'avis ne distingue pas.</li>
           </ol>
@@ -166,10 +166,10 @@ export default function GuideAvisFondsEurosEtfScpi() {
             active, voyez <a href="/guide/etf-ou-fonds-actifs">ETF ou fonds actifs</a>.
           </p>
 
-          <h2 id="grille">Comment notons-nous ces trois classes : la grille en 5 critères</h2>
+          <h2 id="grille">Comment notons-nous ces trois classes sur 5 critères ?</h2>
           <Reponse>
-            Nous notons de 1 à 5 cinq critères, une note haute étant toujours favorable à
-            l'épargnant : coût, risque de perte, disponibilité, fiscalité et adéquation retraite.
+            Chaque classe est notée de 1 (défavorable) à 5 (favorable à l'épargnant) sur cinq
+            critères : coût, risque de perte, disponibilité, fiscalité et adéquation retraite.
             La moyenne est pondérée selon la TMI. La grille est identique à celle appliquée au PER
             et à l'assurance-vie.
           </Reponse>
@@ -244,8 +244,8 @@ export default function GuideAvisFondsEurosEtfScpi() {
 
           <h2 id="scpi">SCPI : que valent-elles pour la retraite ?</h2>
           <Reponse>
-            Une SCPI (société civile de placement immobilier) permet de détenir des parts d'un
-            parc immobilier géré par une société de gestion. Le taux de distribution moyen est de
+            Avec une SCPI, on achète des parts d'un patrimoine immobilier mutualisé, confié à une
+            société de gestion. Le taux de distribution moyen est de
             l'ordre de {plage(sc.min, sc.max)} dans nos hypothèses, non garanti, avec des frais d'entrée
             de l'ordre de {plage(FRAIS_TYPES.scpiEntree.min, FRAIS_TYPES.scpiEntree.max)}. Note : {noteTexte(n("scpi"))}.
           </Reponse>
@@ -264,14 +264,14 @@ export default function GuideAvisFondsEurosEtfScpi() {
           <p>
             Pour approfondir : <a href="/guide/scpi-preparer-sa-retraite">les SCPI pour préparer sa
             retraite</a> et <a href="/guide/comment-choisir-une-scpi-checklist">la check-list pour choisir
-            une SCPI</a>. Un site partenaire du réseau traite aussi ce sujet :{" "}
+            une SCPI</a>. Le sujet est aussi traité sur{" "}
             <a href="https://scpirentable.fr" target="_blank" rel="noopener noreferrer">scpirentable.fr</a> (lien vers un site partenaire du réseau).
           </p>
 
-          <h2 id="comparatif">Tableau comparatif noté des trois classes</h2>
+          <h2 id="comparatif">Quelles notes pour les trois classes, côte à côte ?</h2>
           <Reponse>
-            Sur la grille commune, les fonds en euros dominent le risque, les ETF le coût, et les
-            SCPI ne dominent aucun critère. Les notes moyennes vont de {noteTexte(n("scpi"))} à{" "}
+            Sur la grille commune, les fonds en euros ont la meilleure note de risque, les ETF la
+            meilleure note de coût, et les SCPI n'ont la meilleure note sur aucun critère. Les notes moyennes vont de {noteTexte(n("scpi"))} à{" "}
             {noteTexte(n("etfMonde"))} : des classes complémentaires, pas des concurrentes.
           </Reponse>
           <Tableau
@@ -292,12 +292,12 @@ export default function GuideAvisFondsEurosEtfScpi() {
           <ARetenir
             points={[
               "Les fonds en euros achètent de la sécurité au prix d'un rendement faible ; ils ne remplacent pas une poche de croissance.",
-              "Les ETF actions monde offrent le meilleur rapport coût/potentiel de la grille, au prix d'un risque de perte réel.",
+              "Les ETF actions monde ont la meilleure note de coût de la grille, mais l'une des plus basses sur le risque de perte : leur potentiel n'est jamais garanti.",
               "Les SCPI sont les moins bien notées, ce qui ne les disqualifie pas : leur rôle (revenus, diversification) est distinct et leurs frais d'entrée doivent être justifiés.",
             ]}
           />
 
-          <h2 id="exemple">Exemple chiffré : une répartition composite, non recommandée</h2>
+          <h2 id="exemple">Que donne une répartition composite, non recommandée ?</h2>
           <Reponse>
             Avec {euros(H.versementMensuel)} par mois pendant {H.dureeAnnees} ans ({euros(verse)} versés)
             répartis {p.fondsEuros} % fonds en euros, {p.etfMonde} % ETF actions monde et {p.scpi} % SCPI,
@@ -325,11 +325,11 @@ export default function GuideAvisFondsEurosEtfScpi() {
             <a href="/simulateur-retraite">le simulateur retraite</a>.
           </p>
 
-          <h2 id="scenarios">Scénarios et ce que nous ne savons pas</h2>
+          <h2 id="scenarios">Quels scénarios, et que ne savons-nous pas ?</h2>
           <Reponse>
             Un plan sain survit à plusieurs scénarios, pas seulement au médian. Les risques propres
             à chaque classe sont différents : inflation pour les fonds en euros, séquence de marché
-            pour les ETF, liquidité et vacance pour les SCPI. Le diversifier n'élimine pas le risque.
+            pour les ETF, liquidité et vacance pour les SCPI. Diversifier n'élimine pas le risque.
           </Reponse>
           <PourQui
             pour={[
@@ -362,7 +362,8 @@ export default function GuideAvisFondsEurosEtfScpi() {
           <Reponse>
             Pour chaque support, demandez par écrit les frais totaux, la liquidité réelle, le risque
             maximal envisageable, la fiscalité dans votre enveloppe et la rémunération de votre
-            interlocuteur. Une réponse qui se limite au rendement passé est un signal d'alerte.
+            interlocuteur. Une réponse qui se limite au rendement passé, sans chiffrer les frais, est un
+            signal d'alerte.
           </Reponse>
           <ol>
             <li>Quels sont tous les frais, à l'entrée, annuels et à la sortie ?</li>
@@ -372,7 +373,7 @@ export default function GuideAvisFondsEurosEtfScpi() {
             <li>Comment mon interlocuteur est-il rémunéré (honoraires, commissions) ?</li>
           </ol>
 
-          <h2 id="methode">Méthode et limites</h2>
+          <h2 id="methode">Quelle méthode, et quelles limites ?</h2>
           <Reponse>
             La note mesure un jugement éditorial sur cinq critères, daté de {DATE_NOTATION}, pour
             trois classes d'actifs « moyennes ». Elle ne mesure ni la satisfaction des clients, ni la
@@ -383,11 +384,11 @@ export default function GuideAvisFondsEurosEtfScpi() {
             <li><strong>Objet noté</strong> : une classe d'actifs ; pas un fonds, pas un ETF, pas une SCPI particulière, pas une société.</li>
             <li><strong>Sources</strong> : textes officiels et publications institutionnelles en fin de page ; rendements et frais lus dans nos hypothèses de {DATE_NOTATION}, en ordres de grandeur À VÉRIFIER.</li>
             <li><strong>Notes</strong> : attribuées par l'équipe éditoriale, sans enquête auprès de clients ; contestables et révisées avec les données.</li>
-            <li><strong>Absence de données de satisfaction</strong> : aucun avis, témoignage ou étoile n'a été collecté ni recomposé.</li>
+            <li><strong>Pas de satisfaction client</strong> : la note ne s'appuie sur aucun avis, témoignage ni classement d'internautes.</li>
             <li><strong>Limite principale</strong> : les classes sont notées isolément ; en pratique, elles se combinent et se détiennent dans des enveloppes qui changent coûts et fiscalité.</li>
           </ul>
 
-          <h2 id="conflits">Indépendance et conflits d'intérêts</h2>
+          <h2 id="conflits">Quels conflits d'intérêts devez-vous connaître ?</h2>
           <p>{CONFLIT_INTERETS}</p>
           <p>
             Cette page ne cite aucun produit ni aucune société. Le lien vers un site partenaire du
@@ -399,7 +400,7 @@ export default function GuideAvisFondsEurosEtfScpi() {
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Que retenir de notre analyse ?</h2>
           <p>
             Fonds en euros, ETF actions monde et SCPI ne sont pas des concurrents mais des briques
             aux rôles distincts. Sur notre grille neutre, ils obtiennent {noteTexte(n("fondsEuros"))},{" "}

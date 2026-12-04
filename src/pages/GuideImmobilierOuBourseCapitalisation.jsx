@@ -23,7 +23,7 @@ import {
   euros,
   pct,
 } from "../components/hypotheses.js";
-import { capitalConstitue, fmt, renteDepuisCapital } from "../lib/big5-calculs.js";
+import { capitalConstitue, fmt } from "../lib/big5-calculs.js";
 import { pickSources } from "../lib/big5-sources.js";
 
 // ---- Paramètres lus dans hypotheses.js (aucun chiffre en dur) ----
@@ -80,7 +80,9 @@ const rendementNetDirect = (loyerNetApresImpot / cap0) * 100;
 
 // Levier : même apport, crédit en plus
 const K = D.credit;
-const mensualite = renteDepuisCapital(K.montant, K.taux, K.dureeAnnees);
+// Mensualité d'un prêt amortissable : convention bancaire du taux mensuel proportionnel (taux nominal ÷ 12)
+const tauxMensuelCredit = K.taux / 100 / 12;
+const mensualite = (K.montant * tauxMensuelCredit) / (1 - Math.pow(1 + tauxMensuelCredit, -K.dureeAnnees * 12));
 const bienCredit = (cap0 + K.montant) / (1 + D.fraisNotairePct / 100);
 const loyerNetMensCredit =
   (((bienCredit * D.rendementBrut) / 100) * ((12 - D.moisVacanceParAn) / 12) * (100 - D.chargesNonRecuperablesPct - D.gestionDelegueePct)) / 100 / 12;
@@ -150,11 +152,11 @@ export default function GuideImmobilierOuBourseCapitalisation() {
       <section className="section">
         <div className="container prose">
           <EnBref>
-            la bourse (ETF) offre frais bas, liquidité et diversification ; l'immobilier direct
-            apporte levier et revenus, mais concentration, gestion et faible liquidité ; la SCPI
-            délègue la gestion au prix de frais d'entrée élevés. À {euros(cap0)} de départ et {an}{" "}
+            la bourse (ETF) offre frais bas, liquidité et diversification ; l'immobilier direct,
+            levier et revenus, mais concentration et faible liquidité ; la SCPI délègue la gestion
+            contre des frais d'entrée élevés. À {euros(cap0)} de départ et {an}{" "}
             ans, le scénario médian donne {euros(mediane(b).net20)} (bourse), {euros(mediane(d).total)}{" "}
-            (locatif direct) et {euros(mediane(s).total)} (SCPI), avant toute prévision.
+            (locatif direct) et {euros(mediane(s).total)} (SCPI), sans valeur de prévision.
           </EnBref>
 
           <p>
@@ -163,9 +165,9 @@ export default function GuideImmobilierOuBourseCapitalisation() {
             c'est moins cher et plus simple ». Les deux phrases sont partielles. Ce guide compare
             des classes d'actifs, pas des produits : mêmes {euros(cap0)} au départ, même durée de{" "}
             {an} ans, et trois façons de les placer, avec les frais, la fiscalité et les
-            risques qui vont avec. Pour le cadre général, voir{" "}
+            risques qui vont avec. Les principes communs à toutes les enveloppes sont posés dans{" "}
             <a href="/guide/retraite-par-capitalisation-guide-complet">le guide complet de la retraite par capitalisation</a>{" "}
-            et <a href="/retraite-par-capitalisation">la page de référence</a>.
+            et sur la page <a href="/retraite-par-capitalisation">retraite par capitalisation</a>.
           </p>
 
           <Sommaire
@@ -177,9 +179,9 @@ export default function GuideImmobilierOuBourseCapitalisation() {
               ["fiscalite", "Quelle fiscalité : IFI, loyers, plus-values ?"],
               ["marche", "Que dit le marché des SCPI ?"],
               ["pourqui", "Pour qui chaque option, et quand l'éviter ?"],
-              ["erreurs", "Erreurs fréquentes et ce que nous ne savons pas"],
+              ["erreurs", "Quelles erreurs éviter, et que ne savons-nous pas ?"],
               ["faq", "Questions fréquentes"],
-              ["synthese", "Notre analyse, en synthèse"],
+              ["synthese", "Que retenir de notre analyse ?"],
             ]}
           />
 
@@ -380,12 +382,11 @@ export default function GuideImmobilierOuBourseCapitalisation() {
 
           <h2 id="fiscalite">Quelle fiscalité : IFI, loyers, plus-values ?</h2>
           <Reponse>
-            Les loyers nets sont imposés au barème de l'impôt sur le revenu et à {pct(psImmo)} de
-            prélèvements sociaux ; la plus-value de revente est imposée à {pct(F.pvIR)} plus{" "}
-            {pct(psImmo)}, avec des abattements selon la durée ; l'IFI s'applique au-delà de{" "}
-            {euros(F.ifiSeuilAssujettissement)} de patrimoine immobilier net taxable. La bourse en
-            PEA bénéficie d'une sortie sans impôt sur le revenu après {FISCALITE.peaExonerationIRApres}{" "}
-            ans.
+            Les loyers nets subissent le barème de l'impôt sur le revenu et {pct(psImmo)} de
+            prélèvements sociaux ; la plus-value, {pct(F.pvIR)} plus {pct(psImmo)}, avec abattements
+            pour durée ; l'IFI, au-delà de {euros(F.ifiSeuilAssujettissement)} d'immobilier net
+            taxable. La bourse en PEA sort sans impôt sur le revenu après{" "}
+            {FISCALITE.peaExonerationIRApres} ans.
           </Reponse>
           <Tableau
             legende="Fiscalité comparée (taux lus dans nos paramètres de décembre 2026, À VÉRIFIER)"
@@ -473,7 +474,7 @@ export default function GuideImmobilierOuBourseCapitalisation() {
             ]}
           />
 
-          <h2 id="erreurs">Erreurs fréquentes et ce que nous ne savons pas</h2>
+          <h2 id="erreurs">Quelles erreurs éviter, et que ne savons-nous pas ?</h2>
           <ul>
             <li>Comparer un rendement brut immobilier à un rendement net de frais en bourse : les bases diffèrent.</li>
             <li>Oublier la vacance, la taxe foncière, les travaux et l'impôt dans le calcul du locatif.</li>
@@ -494,7 +495,7 @@ export default function GuideImmobilierOuBourseCapitalisation() {
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Que retenir de notre analyse ?</h2>
           <p>
             Bourse ou immobilier n'est pas la bonne question : la bonne question est ce qu'on est
             prêt à gérer, à immobiliser et à risquer. À {euros(cap0)} et {an} ans, notre scénario

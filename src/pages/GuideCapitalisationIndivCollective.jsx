@@ -112,14 +112,14 @@ const sommaire = [
   ["individuelle", "Que recouvre la capitalisation individuelle ?"],
   ["collective", "Que recouvre la capitalisation collective via l'entreprise ?"],
   ["fonds-pension", "Qu'est-ce qu'un fonds de pension, et en existe-t-il en France ?"],
-  ["rafp", "Le RAFP : un régime public par capitalisation"],
-  ["tableau", "Le tableau comparatif : gouvernance, frais, portabilité, risque"],
-  ["abondement", "Combien vaut l'abondement ? Exemples chiffrés"],
+  ["rafp", "Qu'est-ce que le RAFP, régime public par capitalisation ?"],
+  ["tableau", "Comment se comparent gouvernance, frais, portabilité et risque ?"],
+  ["abondement", "Combien vaut l'abondement, en exemples chiffrés ?"],
   ["ocde", "Que montre le panorama international ?"],
   ["choisir", "Comment articuler les trois ?"],
-  ["erreurs", "Erreurs fréquentes"],
+  ["erreurs", "Quelles erreurs fréquentes éviter ?"],
   ["faq", "Questions fréquentes"],
-  ["synthese", "Notre analyse, en synthèse"],
+  ["synthese", "Que retenir de notre analyse ?"],
 ];
 
 export default function GuideCapitalisationIndivCollective() {
@@ -239,7 +239,7 @@ export default function GuideCapitalisationIndivCollective() {
             logique : à cotisations définies, le risque de marché reste le vôtre.
           </p>
 
-          <h2 id="rafp">Le RAFP : un régime public par capitalisation</h2>
+          <h2 id="rafp">Qu'est-ce que le RAFP, régime public par capitalisation ?</h2>
           <Reponse>
             Le RAFP, retraite additionnelle de la fonction publique, est un régime obligatoire par
             points et par capitalisation créé en 2005 : {fmt(R.cotisantsMillions)} millions d'agents
@@ -270,7 +270,7 @@ export default function GuideCapitalisationIndivCollective() {
             <a href="/guide/retraite-fonctionnaires-completer">compléter sa retraite de fonctionnaire</a>.
           </p>
 
-          <h2 id="tableau">Le tableau comparatif : gouvernance, frais, portabilité, risque</h2>
+          <h2 id="tableau">Comment se comparent gouvernance, frais, portabilité et risque ?</h2>
           <Reponse>
             Les trois modèles se distinguent par la gouvernance et l'aide de l'employeur, pas par la
             nature des marchés. Le tableau compare huit points : qui décide du placement, les frais,
@@ -296,7 +296,7 @@ export default function GuideCapitalisationIndivCollective() {
             pour une sortie en capital se lit dans le rapport annuel ; nous ne l'interprétons pas davantage.
           </p>
 
-          <h2 id="abondement">Combien vaut l'abondement ? Exemples chiffrés</h2>
+          <h2 id="abondement">Combien vaut l'abondement, en exemples chiffrés ?</h2>
           <Reponse>
             Pour {euros(v)} versés chaque mois pendant {duree} ans, un abondement de{" "}
             {pct(C.abondementTauxPct)} fait passer le capital estimé de {euros(capIndiv)} à{" "}
@@ -407,7 +407,7 @@ export default function GuideCapitalisationIndivCollective() {
             ]}
           />
 
-          <h2 id="erreurs">Erreurs fréquentes</h2>
+          <h2 id="erreurs">Quelles erreurs fréquentes éviter ?</h2>
           <ul>
             <li>
               <strong>Croire que « collectif » veut dire « garanti ».</strong> Un plan d'entreprise
@@ -419,8 +419,9 @@ export default function GuideCapitalisationIndivCollective() {
             </li>
             <li>
               <strong>Oublier le plafond commun de déduction.</strong> Les versements volontaires sur
-              un PER d'entreprise et sur un PER individuel se partagent le plafond de déduction du
-              foyer fiscal.
+              un PER d'entreprise et sur un PER individuel se partagent le même plafond de
+              déduction, propre à chaque membre du foyer (mutualisable entre conjoints sur option),
+              et ce plafond est réduit de l'abondement et des cotisations obligatoires de l'employeur.
             </li>
             <li>
               <strong>Confondre RAFP et PER.</strong> Le RAFP est obligatoire, en points, non
@@ -432,7 +433,7 @@ export default function GuideCapitalisationIndivCollective() {
             </li>
           </ul>
 
-          <h2 id="inconnu">Ce que nous ne savons pas</h2>
+          <h2 id="inconnu">Que ne savons-nous pas ?</h2>
           <p>
             Nous ne connaissons pas le règlement de votre plan, ses frais réels ni le taux
             d'abondement que votre employeur applique. Les paramètres du RAFP changent chaque année
@@ -442,7 +443,7 @@ export default function GuideCapitalisationIndivCollective() {
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Que retenir de notre analyse ?</h2>
           <p>
             La capitalisation individuelle donne le contrôle ; la collective apporte, quand il existe,
             l'abondement ; les régimes en points mutualisent le risque. Un fonds de pension n'est pas
@@ -473,12 +474,13 @@ export default function GuideCapitalisationIndivCollective() {
           <div className="note">
             <p>
               <strong>Note de conformité.</strong> Contenu pédagogique et général, sans conseil
-              personnalisé ni recommandation de produit. Les exemples sont des composites sans lien
-              avec un cas réel ; les rendements sont des hypothèses d'école, jamais des projections.
+              personnalisé ni recommandation de produit. Les cas présentés sont fictifs et
+              composites ; les rendements retenus sont des hypothèses d'école, pas des projections.
               Les rendements passés ne préjugent pas des rendements futurs. Règles de service-public.gouv.fr
               et chiffres des rapports cités à vérifier sur les sources officielles. Ce site est édité
-              par EXP Capital, cabinet de conseil en gestion de patrimoine : un accompagnement peut
-              être rémunéré, ce qui constitue un conflit d'intérêts potentiel que nous signalons.
+              par EXP Capital, cabinet de conseil en gestion de patrimoine (CIF) : un accompagnement
+              peut être rémunéré (honoraires et/ou commissions selon la mission, communiqués avant
+              tout engagement), ce qui constitue un conflit d'intérêts potentiel que nous signalons.
             </p>
           </div>
 

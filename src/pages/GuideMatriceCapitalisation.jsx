@@ -132,7 +132,7 @@ const abAv = TRANSMISSION.abattementSuccessionAvParBeneficiaire;
 
 export const FAQ = [
   {
-    q: "PER, assurance-vie ou PEA : lequel choisir pour la retraite ?",
+    q: "Comment comparer PER, assurance-vie et PEA dans une même matrice ?",
     a: `Aucune des trois enveloppes ne gagne partout. Le PER vaut surtout pour une tranche marginale d'imposition élevée et un horizon long, car la déduction à l'entrée est son avantage propre ; l'assurance-vie offre la souplesse et la transmission ; le PEA convient à un capital en actions détenu au moins ${dureePea} ans. Le choix dépend de la réserve, de la TMI, de l'horizon, de la liquidité voulue et de la transmission.`,
   },
   {
@@ -163,15 +163,15 @@ export const FAQ = [
 
 const sommaire = [
   ["matrice", "Quelle enveloppe choisir pour capitaliser ?"],
-  ["criteres", "Que comparer dans la matrice ? Dix critères"],
-  ["arbre", "Comment décider : l'arbre en cinq étapes"],
+  ["criteres", "Quels dix critères comparer dans la matrice ?"],
+  ["arbre", "Comment décider en cinq étapes ?"],
   ["sortie", "Combien coûtent " + euros(gains) + " de gains à la sortie ?"],
   ["cas", "Quatre cas composites chiffrés"],
   ["scenarios", "Que change l'hypothèse de rendement ?"],
   ["erreurs", "Quelles erreurs de lecture faire avec la matrice ?"],
-  ["inconnu", "Ce que nous ne savons pas"],
+  ["inconnu", "Que ne savons-nous pas ?"],
   ["faq", "Questions fréquentes"],
-  ["synthese", "Notre analyse, en synthèse"],
+  ["synthese", "Que retenir de notre analyse ?"],
 ];
 
 export default function GuideMatriceCapitalisation() {
@@ -200,12 +200,11 @@ export default function GuideMatriceCapitalisation() {
       <section className="section">
         <div className="container prose">
           <EnBref>
-            pour capitaliser en vue de la retraite, le PER se distingue par la déduction à
-            l'entrée (utile surtout si la tranche marginale est élevée), l'assurance-vie par sa
-            souplesse et sa transmission, le PEA par l'exonération d'impôt sur le revenu après{" "}
+            pour la retraite par capitalisation, le PER se distingue par la déduction à l'entrée
+            (utile si la tranche marginale est élevée), l'assurance-vie par souplesse et
+            transmission, le PEA par l'exonération d'impôt sur le revenu après{" "}
             {dureePea} ans, la SCPI par ses revenus fonciers sans plafond. Aucune enveloppe ne
-            l'emporte partout : on décide dans l'ordre réserve, TMI, horizon, liquidité,
-            transmission.
+            l'emporte partout : on tranche par réserve, TMI, horizon, liquidité puis transmission.
           </EnBref>
 
           <p>
@@ -249,7 +248,7 @@ export default function GuideMatriceCapitalisation() {
             ci-dessous la traite en direct, car c'est ce cas qui diffère vraiment des trois autres.
           </p>
 
-          <h2 id="criteres">Que comparer dans la matrice ? Dix critères</h2>
+          <h2 id="criteres">Quels dix critères comparer dans la matrice ?</h2>
           <Reponse>
             Dix critères suffisent : déduction à l'entrée, plafond, disponibilité, fiscalité de
             sortie, prélèvements sociaux, frais typiques, risque, transmission, sortie en rente et
@@ -341,7 +340,7 @@ export default function GuideMatriceCapitalisation() {
             <a href="/guide/frais-de-gestion-effet-sur-20-ans-epargne-retraite">l'effet des frais sur vingt ans</a>.
           </p>
 
-          <h2 id="arbre">Comment décider : l'arbre de décision en cinq étapes</h2>
+          <h2 id="arbre">Comment décider en cinq étapes ?</h2>
           <Reponse>
             Cinq questions, dans cet ordre : la réserve de précaution est-elle constituée ? Quelle
             est la TMI ? De combien d'années dispose-t-on ? A-t-on besoin d'un accès rapide à
@@ -431,9 +430,9 @@ export default function GuideMatriceCapitalisation() {
           <h2 id="sortie">Combien coûtent {euros(gains)} de gains à la sortie, selon l'enveloppe ?</h2>
           <Reponse>
             Pour {euros(gains)} de gains et une TMI de {pct(tmiS)}, la facture fiscale va d'environ{" "}
-            {euros(totPea)} (PEA de plus de {dureePea} ans) à {euros(totScpi)} (loyers de SCPI en
-            direct). L'assurance-vie de plus de {dureeAv} ans se situe à {euros(totAvApres8)}. Mais
-            ce tableau ne compare que les gains : il ignore la déduction du PER à l'entrée.
+            {euros(totAvApres8)} (assurance-vie de plus de {dureeAv} ans, grâce à l'abattement annuel) à{" "}
+            {euros(totScpi)} (loyers de SCPI en direct). Le PEA de plus de {dureePea} ans se situe à{" "}
+            {euros(totPea)}. Ce tableau ignore la déduction du PER à l'entrée.
           </Reponse>
           <Tableau
             legende={`Impôt et prélèvements sociaux sur ${euros(gains)} de gains (ou de loyers nets pour la SCPI), TMI de ${pct(tmiS)}, personne seule, primes d'assurance-vie sous le seuil de ${euros(AV_RACHAT.seuilPrimesTauxReduit)}. Calculs d'illustration.`}
@@ -655,7 +654,7 @@ export default function GuideMatriceCapitalisation() {
             ]}
           />
 
-          <h2 id="inconnu">Ce que nous ne savons pas</h2>
+          <h2 id="inconnu">Que ne savons-nous pas ?</h2>
           <p>
             Nous ne connaissons ni votre TMI à la retraite (elle dépend de votre pension, du barème
             et de la législation de l'époque), ni l'évolution de la fiscalité sur vingt ans, ni
@@ -666,7 +665,7 @@ export default function GuideMatriceCapitalisation() {
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Que retenir de notre analyse ?</h2>
           <p>
             Capitaliser pour la retraite revient moins à choisir une enveloppe qu'à les assembler :
             une réserve disponible, une part sur le PER si la TMI justifie la déduction, une
@@ -700,7 +699,8 @@ export default function GuideMatriceCapitalisation() {
               avec un cas réel ; les rendements sont des hypothèses d'école, jamais des projections.
               Les rendements passés ne préjugent pas des rendements futurs. Barèmes à vérifier sur
               les sources officielles. Ce site est édité par EXP Capital, cabinet de conseil en
-              gestion de patrimoine : un accompagnement peut être rémunéré, ce qui constitue un
+              gestion de patrimoine (CIF) : un accompagnement peut être rémunéré (honoraires et/ou
+              commissions selon la mission, communiqués avant tout engagement), ce qui constitue un
               conflit d'intérêts potentiel que nous signalons.
             </p>
           </div>

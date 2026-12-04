@@ -136,7 +136,7 @@ export const FAQ = [
   },
   {
     q: "Comment réduire le coût d'une retraite par capitalisation ?",
-    a: `Quatre leviers : comparer le total annuel des frais (contrat plus supports), éviter les frais d'entrée quand une alternative existe, limiter les arbitrages inutiles et choisir sciemment le mode de rémunération du conseil. Sur ${N} ans, un écart de frais de ${pct(fraisAnBq - fraisAnLigne)} par an change le capital final d'environ ${euros(ecartMontages)} dans notre illustration.`,
+    a: `Quatre leviers : comparer le total annuel des frais (contrat plus supports), éviter les frais d'entrée quand une alternative existe, limiter les arbitrages inutiles et choisir sciemment le mode de rémunération du conseil. Sur ${N} ans, un écart de frais de ${pct(fraisAnBq - fraisAnLigne)} par an, plus ${pct(bq.entree - ligne.entree)} de frais sur chaque versement, change le capital final d'environ ${euros(ecartMontages)} dans notre illustration.`,
   },
 ];
 
@@ -159,11 +159,11 @@ export default function GuideCoutCapitalisation() {
       <section className="section">
         <div className="container prose">
           <EnBref>
-            une retraite par capitalisation coûte deux types de prélèvements : des frais (entrée,
-            gestion, supports, arbitrage, courtage, conseil) et une fiscalité à la sortie. Pour{" "}
+            une retraite par capitalisation coûte des frais (entrée, gestion, supports,
+            arbitrages, conseil) et une fiscalité à la sortie. Pour{" "}
             {euros(V)} par mois pendant {N} ans à {pct(BRUT)} brut, nos hypothèses donnent{" "}
-            {euros(coutBq)} de frais avec un contrat bancaire traditionnel contre {euros(coutLigne)}{" "}
-            avec un contrat en ligne, soit {euros(ecartMontages)} d'écart de capital final.
+            {euros(coutBq)} de frais avec un contrat bancaire classique contre {euros(coutLigne)}{" "}
+            en ligne, soit {euros(ecartMontages)} d'écart de capital final.
           </EnBref>
 
           <p>
@@ -187,10 +187,10 @@ export default function GuideCoutCapitalisation() {
               ["fiscalite", "Que coûte la fiscalité à la sortie, distincte des frais ?"],
               ["caches", "Quels coûts cachés : inflation, transfert, arbitrages ?"],
               ["reduire", "Comment faire baisser le coût sans prendre plus de risque ?"],
-              ["pour-qui", "Quand le coût se justifie, quand le questionner"],
-              ["limites", "Ce que nous ne savons pas"],
+              ["pour-qui", "Quand le coût se justifie-t-il, quand le questionner ?"],
+              ["limites", "Que ne savons-nous pas ?"],
               ["faq", "Questions fréquentes"],
-              ["synthese", "Notre analyse, en synthèse"],
+              ["synthese", "Que retenir de notre analyse ?"],
             ]}
           />
 
@@ -512,7 +512,7 @@ export default function GuideCoutCapitalisation() {
             <a href="/guide/sept-erreurs-plan-capitalisation-retraite">les 7 erreurs d'un plan de capitalisation</a>.
           </p>
 
-          <h2 id="pour-qui">Quand le coût se justifie, quand le questionner</h2>
+          <h2 id="pour-qui">Quand le coût se justifie-t-il, quand le questionner ?</h2>
           <PourQui
             titrePour="Un coût plus élevé peut se justifier si"
             titrePasPour="À questionner dans ces cas"
@@ -540,7 +540,7 @@ export default function GuideCoutCapitalisation() {
             d'hypothèses, pas des prévisions.
           </p>
 
-          <h2 id="limites">Ce que nous ne savons pas</h2>
+          <h2 id="limites">Que ne savons-nous pas ?</h2>
           <ul>
             <li>Les frais exacts de votre contrat : seuls ses documents contractuels font foi.</li>
             <li>Le rendement brut futur de vos supports, qui peut être inférieur comme supérieur aux hypothèses.</li>
@@ -558,7 +558,7 @@ export default function GuideCoutCapitalisation() {
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Que retenir de notre analyse ?</h2>
           <p>
             Le coût d'une retraite par capitalisation tient à peu de chiffres : le total annuel
             des frais (de l'ordre de {pct(fraisAnLigne)} à {pct(fraisAnBq)} dans nos exemples), le

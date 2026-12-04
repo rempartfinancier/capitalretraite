@@ -105,7 +105,7 @@ export const FAQ = [
     a: `Oui. Les supports en actions et en immobilier peuvent baisser, y compris l'année du départ, et les supports garantis en capital peuvent perdre en pouvoir d'achat : avec ${pct(infl)} d'inflation par an, ${euros(capNet)} n'achètent plus que ${euros(capReel)} de biens d'aujourd'hui au bout de ${an} ans. Une perte totale est improbable sur un portefeuille diversifié, mais une perte en capital temporaire ou durable est possible.`,
   },
   {
-    q: "Le PER est-il vraiment bloqué jusqu'à la retraite ?",
+    q: "Le blocage du PER est-il un inconvénient de la capitalisation ?",
     a: `Pour l'essentiel oui : le PER est conçu pour une sortie à l'âge de la retraite, avec des déblocages anticipés limités aux cas prévus par la loi (achat de la résidence principale, accidents de la vie comme l'invalidité, le décès du conjoint ou le surendettement). Ce n'est pas un compte disponible à tout moment, ce qui est un avantage de discipline et un inconvénient de souplesse.`,
   },
   {
@@ -174,18 +174,18 @@ export default function GuideInconvenientsCapitalisation() {
           <Sommaire
             items={[
               ["inconvenients", "Quels sont les inconvénients de la retraite par capitalisation ?"],
-              ["marche", "Peut-on perdre de l'argent ? Risque de marché et de séquence"],
+              ["marche", "Peut-on perdre de l'argent (risque de marché et de séquence) ?"],
               ["inflation", "L'inflation grignote-t-elle le capital ?"],
               ["longevite", "Que se passe-t-il si l'on vit plus longtemps que son capital ?"],
               ["frais", "Combien les frais retirent-ils sur 20 ans ?"],
               ["illiquidite", "Un PER est-il bloqué, et la fiscalité peut-elle changer ?"],
               ["acces", "La capitalisation est-elle accessible à tous ?"],
-              ["verites", "Ce que les promoteurs taisent, ce que les détracteurs exagèrent"],
+              ["verites", "Que taisent les promoteurs, qu'exagèrent les détracteurs ?"],
               ["inadapte", "Pour qui la capitalisation est-elle inadaptée ?"],
-              ["inconnu", "Ce que nous ne savons pas"],
-              ["erreurs", "Erreurs fréquentes et check-list"],
+              ["inconnu", "Que ne savons-nous pas ?"],
+              ["erreurs", "Quelles erreurs éviter, et avec quelle check-list ?"],
               ["faq", "Questions fréquentes"],
-              ["synthese", "Notre analyse, en synthèse"],
+              ["synthese", "Que retenir de notre analyse ?"],
             ]}
           />
 
@@ -270,12 +270,12 @@ export default function GuideInconvenientsCapitalisation() {
           />
           <p>
             Cette liste n'est pas un argument contre la capitalisation : la retraite par
-            répartition porte d'autres risques (démographiques, politiques, de niveau des
+            répartition porte d'autres risques (démographiques, réglementaires, de niveau des
             pensions) que traitent d'autres guides. Elle sert à répondre à une question simple :
             qu'est-ce que je prends en charge si j'épargne moi-même pour ma retraite ?
           </p>
 
-          <h2 id="marche">Peut-on perdre de l'argent ? Risque de marché et de séquence</h2>
+          <h2 id="marche">Peut-on perdre de l'argent (risque de marché et de séquence) ?</h2>
           <Reponse>
             Oui. Un support investi en actions ou en immobilier peut baisser, y compris l'année
             du départ. Le risque de séquence désigne l'ordre des rendements : une baisse juste
@@ -312,7 +312,7 @@ export default function GuideInconvenientsCapitalisation() {
           <ARetenir
             points={[
               "Le risque de marché se gère par l'horizon et la diversification, il ne disparaît pas.",
-              "Le risque de séquence est maximal autour du départ : c'est le moment où il faut avoir sécurisé une partie du capital.",
+              "Le risque de séquence est maximal autour du départ : c'est le moment où une partie du capital gagne à être sécurisée.",
               "Un support garanti en capital écarte la perte nominale, pas la perte de pouvoir d'achat.",
             ]}
           />
@@ -449,12 +449,13 @@ export default function GuideInconvenientsCapitalisation() {
             <a href="/guide/combien-epargner-par-mois-pour-la-retraite-selon-age">combien épargner par mois selon l'âge</a>.
           </p>
 
-          <h2 id="verites">Ce que les promoteurs taisent, ce que les détracteurs exagèrent</h2>
+          <h2 id="verites">Que taisent les promoteurs, qu'exagèrent les détracteurs ?</h2>
           <Reponse>
             Les promoteurs taisent que le rendement n'est pas garanti, que les frais se cumulent
             et que le risque est individuel. Les détracteurs exagèrent quand ils présentent la
             capitalisation comme un pari ou un casino : un portefeuille diversifié, détenu
-            longtemps et à frais maîtrisés, n'a rien d'un pari.
+            longtemps et à frais maîtrisés, ne relève pas du pari, même s'il reste exposé à un
+            risque de perte en capital.
           </Reponse>
           <Tableau
             legende="Deux discours, deux omissions"
@@ -522,7 +523,7 @@ export default function GuideInconvenientsCapitalisation() {
             info-retraite.fr est la première étape, avant de dimensionner un effort d'épargne.
           </p>
 
-          <h2 id="inconnu">Ce que nous ne savons pas</h2>
+          <h2 id="inconnu">Que ne savons-nous pas ?</h2>
           <ul>
             <li>Les rendements des vingt prochaines années : les scénarios de ce guide sont des sensibilités.</li>
             <li>L'inflation future, et donc le rendement réel que vous obtiendrez.</li>
@@ -531,7 +532,7 @@ export default function GuideInconvenientsCapitalisation() {
             <li>Votre comportement en cas de forte baisse, que vous ne connaîtrez qu'en la vivant.</li>
           </ul>
 
-          <h2 id="erreurs">Erreurs fréquentes et check-list</h2>
+          <h2 id="erreurs">Quelles erreurs éviter, et avec quelle check-list ?</h2>
           <Reponse>
             Les erreurs les plus fréquentes sont d'investir sans réserve de liquidité, de juger un
             produit sur son seul avantage fiscal, d'ignorer les frais totaux, de tout exposer aux
@@ -550,7 +551,7 @@ export default function GuideInconvenientsCapitalisation() {
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Que retenir de notre analyse ?</h2>
           <p>
             La retraite par capitalisation est un outil, avec un coût caché : la solitude du
             risque. Marché, séquence, inflation, longévité, frais, liquidité, fiscalité et
@@ -601,7 +602,10 @@ export default function GuideInconvenientsCapitalisation() {
               composites pédagogiques, sans lien avec un cas réel ; les rendements et frais sont
               des hypothèses d'école, non des prévisions. Tout investissement comporte un risque
               de perte en capital ; les performances passées ne préjugent pas des performances
-              futures.
+              futures. Ce site est édité par EXP Capital, cabinet de conseil en gestion de
+              patrimoine (CIF) : un accompagnement peut être rémunéré (honoraires et/ou commissions
+              selon la mission, communiqués avant tout engagement), ce qui constitue un conflit
+              d'intérêts potentiel que nous signalons.
             </p>
           </div>
           <AuthorBox />

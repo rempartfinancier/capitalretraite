@@ -74,7 +74,7 @@ export const FAQ = [
     a: "Avec prudence. Les avis viennent d'épargnants qui choisissent d'écrire, souvent après une bonne année de marché ou un incident, et parfois de sites rémunérés à la commission. Ils renseignent surtout sur le service, rarement sur le coût réel ni sur l'adéquation à votre profil. Les frais et les supports se vérifient dans les documents du contrat.",
   },
   {
-    q: "L'assurance-vie est-elle un bon outil pour la retraite ?",
+    q: "Quelle note globale donnez-vous à l'assurance-vie pour la retraite ?",
     a: `C'est une enveloppe souple, pas un rendement. Notre grille éditoriale lui donne ${noteTexte(noteAv)} en pondération neutre : disponibilité, fiscalité après ${dureeAv} ans et transmission la servent bien, les frais et le risque dépendent des supports. Jugement daté de ${DATE_NOTATION}, à confronter à votre situation.`,
   },
   {
@@ -118,8 +118,8 @@ export default function GuideAvisAssuranceVie() {
       <section className="section">
         <div className="container prose">
           <EnBref>
-            L'assurance-vie est une enveloppe souple, dont la qualité dépend des supports (fonds en
-            euros ou unités de compte), des frais et de la durée de détention. Sur notre grille
+            l'assurance-vie est une enveloppe souple, qui vaut ce que valent ses supports (fonds
+            en euros, unités de compte) et ses frais. Sur notre grille
             éditoriale en 5 critères, elle obtient {noteTexte(noteAv)} : forte sur la disponibilité,
             la fiscalité après {dureeAv} ans et la transmission. Jugement daté de {DATE_NOTATION},
             sur une catégorie, sans contrat nommé.
@@ -133,36 +133,36 @@ export default function GuideAvisAssuranceVie() {
           <Sommaire
             items={[
               ["avis-en-ligne", "Pourquoi les avis en ligne sur l'assurance-vie sont-ils peu fiables ?"],
-              ["grille", "Comment notons-nous l'assurance-vie : la grille en 5 critères"],
+              ["grille", "Comment notons-nous l'assurance-vie sur 5 critères ?"],
               ["notes", "Quelles notes pour l'assurance-vie, critère par critère ?"],
               ["fonds-euros-uc", "Fonds en euros ou unités de compte : que change la composition ?"],
               ["fiscalite", "Que change la fiscalité après 8 ans ?"],
-              ["transmission", "Transmission et garantie : points forts et vigilances"],
-              ["exemple", "Exemple chiffré : rachat total après 20 ans"],
-              ["points-forts", "Points forts et limites de l'assurance-vie"],
-              ["scenarios", "Scénarios et ce que nous ne savons pas"],
+              ["transmission", "Quels points forts et vigilances pour la transmission et la garantie ?"],
+              ["exemple", "Que donne un rachat total après 20 ans ?"],
+              ["points-forts", "Quels sont les points forts et les limites de l'assurance-vie ?"],
+              ["scenarios", "Quels scénarios, et que ne savons-nous pas ?"],
               ["questions", "Quelles questions poser avant de choisir ?"],
-              ["methode", "Méthode et limites"],
-              ["conflits", "Indépendance et conflits d'intérêts"],
+              ["methode", "Quelle méthode, et quelles limites ?"],
+              ["conflits", "Quels conflits d'intérêts devez-vous connaître ?"],
               ["faq", "Questions fréquentes"],
-              ["synthese", "Notre analyse, en synthèse"],
+              ["synthese", "Que retenir de notre analyse ?"],
             ]}
           />
 
           <h2 id="avis-en-ligne">Pourquoi les avis en ligne sur l'assurance-vie sont-ils peu fiables ?</h2>
           <Reponse>
-            Parce qu'ils reposent sur un échantillon non représentatif, parfois rémunéré, sur des
-            performances passées et sans connaître votre profil. Un avis dit qu'un contrat a convenu
+            Parce que leurs auteurs ne sont pas représentatifs, que certains sites sont rémunérés
+            et que l'avis porte sur le passé, sans connaître votre profil. Un avis dit qu'un contrat a convenu
             à son auteur ; il ne dit ni les frais payés, ni le risque pris, ni la TMI, ni l'horizon.
           </Reponse>
           <ol>
             <li>
-              <strong>Biais de sélection</strong> : écrivent surtout les très satisfaits et les très
-              mécontents. Le contrat « ordinaire » ne suscite pas d'avis.
+              <strong>Biais de sélection</strong> : un contrat « ordinaire », sans incident ni
+              surprise, ne suscite presque jamais d'avis.
             </li>
             <li>
               <strong>Affiliation</strong> : un site rémunéré à la souscription peut mettre en avant
-              les contrats qui le rémunèrent le mieux. Exigez de savoir comment il gagne sa vie.
+              les contrats qui le rémunèrent le mieux. Il est légitime de demander comment il est rémunéré.
             </li>
             <li>
               <strong>Rendement passé</strong> : le rendement d'un fonds en euros ou d'un support
@@ -182,10 +182,10 @@ export default function GuideAvisAssuranceVie() {
             assurance-vie rapporte peu</a>.
           </p>
 
-          <h2 id="grille">Comment notons-nous l'assurance-vie : la grille en 5 critères</h2>
+          <h2 id="grille">Comment notons-nous l'assurance-vie sur 5 critères ?</h2>
           <Reponse>
-            Nous notons de 1 à 5 cinq critères, une note haute étant toujours favorable à l'épargnant :
-            coût, risque de perte, disponibilité, fiscalité d'entrée et de sortie, adéquation à la
+            Chaque critère reçoit une note de 1 à 5, la note 5 étant la plus favorable à
+            l'épargnant : coût, risque de perte, disponibilité, fiscalité d'entrée et de sortie, adéquation à la
             retraite. La moyenne est pondérée selon la TMI. La grille est strictement la même que
             pour le PER et pour les classes d'actifs.
           </Reponse>
@@ -215,7 +215,8 @@ export default function GuideAvisAssuranceVie() {
             {NOTES.assuranceVie.risque}/5, disponibilité {NOTES.assuranceVie.disponibilite}/5,
             fiscalité {NOTES.assuranceVie.fiscalite}/5, adéquation retraite{" "}
             {NOTES.assuranceVie.adequation}/5, soit {noteTexte(noteAv)} en pondération neutre
-            ({noteTexte(noteAvHaute)} TMI élevée, {noteTexte(noteAvBasse)} TMI faible).
+            ({noteTexte(noteAvHaute)} TMI élevée, {noteTexte(noteAvBasse)} TMI faible). Sa
+            souplesse fait sa force ; son coût dépend surtout du contrat choisi.
           </Reponse>
           <Tableau
             legende={`Notes éditoriales de l'assurance-vie (jugement de ${DATE_NOTATION})`}
@@ -278,23 +279,24 @@ export default function GuideAvisAssuranceVie() {
             <a href="/guide/pea-ou-assurance-vie">le comparatif PEA ou assurance-vie</a>.
           </p>
 
-          <h2 id="transmission">Transmission et garantie : points forts et vigilances</h2>
+          <h2 id="transmission">Quels points forts et vigilances pour la transmission et la garantie ?</h2>
           <Reponse>
             Pour les versements avant 70 ans, chaque bénéficiaire peut recevoir hors succession
             jusqu'à {euros(TRANSMISSION.abattementSuccessionAvParBeneficiaire)} sans droits ; après 70 ans,
             l'abattement est de {euros(TRANSMISSION.abattementSuccessionAvApres70Collectif)} pour l'ensemble des
-            bénéficiaires. Le fonds de garantie couvre jusqu'à {euros(GARANTIES.fgapPlafondParAssureParAssureur)}{" "}
-            par assuré et par assureur.
+            bénéficiaires. Le fonds de garantie couvre, en cas de défaillance de l'assureur, jusqu'à{" "}
+            {euros(GARANTIES.fgapPlafondParAssureParAssureur)} par assuré et par assureur (plafond à vérifier).
           </Reponse>
           <p>
             Ces montants sont des ordres de grandeur légaux à vérifier à la date de votre décision :
-            les abattements relèvent de l'article 990 I du code général des impôts, le plafond du fonds de
+            les abattements relèvent des articles 990 I (versements avant 70 ans) et 757 B (versements
+            après 70 ans) du code général des impôts, le plafond du fonds de
             garantie du code des assurances. La clause
             bénéficiaire, trop souvent laissée à sa rédaction standard, conditionne l'efficacité de
             l'ensemble : une clause inadaptée peut effacer l'avantage.
           </p>
 
-          <h2 id="exemple">Exemple chiffré : un rachat total après {H.dureeAnnees} ans</h2>
+          <h2 id="exemple">Que donne un rachat total après {H.dureeAnnees} ans ?</h2>
           <Reponse>
             Avec {euros(H.versementMensuel)} par mois pendant {H.dureeAnnees} ans ({euros(verse)} versés)
             et {pct(tauxNet)} net, le capital est de l'ordre de {euros(capital)}, dont {euros(gains)} de
@@ -356,11 +358,12 @@ export default function GuideAvisAssuranceVie() {
             ]}
           />
 
-          <h2 id="scenarios">Scénarios et ce que nous ne savons pas</h2>
+          <h2 id="scenarios">Quels scénarios, et que ne savons-nous pas ?</h2>
           <Reponse>
             Trois lectures de l'exemple, en sensibilité d'hypothèses et non en prévision : une
             composition prudente, mixte ou dynamique. Les écarts montrent le poids du rendement
-            supposé et des frais, deux paramètres que personne ne connaît à l'avance.
+            supposé et des frais, deux paramètres que personne ne connaît à l'avance, ni l'assureur
+            ni le conseiller.
           </Reponse>
           <Tableau
             legende="Sensibilité du capital de l'exemple à la composition du contrat"
@@ -412,7 +415,7 @@ export default function GuideAvisAssuranceVie() {
             ]}
           />
 
-          <h2 id="methode">Méthode et limites</h2>
+          <h2 id="methode">Quelle méthode, et quelles limites ?</h2>
           <Reponse>
             La note mesure un jugement éditorial sur cinq critères, daté de {DATE_NOTATION}, pour
             une enveloppe assurance-vie « moyenne ». Elle ne mesure ni la satisfaction des clients,
@@ -423,11 +426,11 @@ export default function GuideAvisAssuranceVie() {
             <li><strong>Objet noté</strong> : l'enveloppe assurance-vie, supposée mêler fonds en euros et unités de compte ; pas un contrat, pas un assureur.</li>
             <li><strong>Sources</strong> : textes officiels et publications institutionnelles en fin de page ; ordres de grandeur de rendements et de frais lus dans nos hypothèses de {DATE_NOTATION} (À VÉRIFIER).</li>
             <li><strong>Notes</strong> : attribuées par l'équipe éditoriale, sans enquête auprès de clients ; contestables et révisées avec la réglementation.</li>
-            <li><strong>Absence de données de satisfaction</strong> : aucun avis, témoignage ou étoile n'a été collecté ni recomposé.</li>
+            <li><strong>Aucun avis client</strong> : ni étoiles, ni témoignages, ni enquête de satisfaction n'entrent dans la note.</li>
             <li><strong>Limite principale</strong> : la grille ne distingue pas un contrat bancaire traditionnel d'un contrat en ligne, dont les frais diffèrent fortement.</li>
           </ul>
 
-          <h2 id="conflits">Indépendance et conflits d'intérêts</h2>
+          <h2 id="conflits">Quels conflits d'intérêts devez-vous connaître ?</h2>
           <p>{CONFLIT_INTERETS}</p>
           <p>
             Cette page ne cite aucun assureur ni contrat. Nous vous invitons à confronter notre
@@ -439,7 +442,7 @@ export default function GuideAvisAssuranceVie() {
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Que retenir de notre analyse ?</h2>
           <p>
             L'assurance-vie obtient {noteTexte(noteAv)} sur notre grille neutre. C'est une enveloppe
             polyvalente : elle ne bloque pas l'argent, offre un cadre fiscal favorable après{" "}

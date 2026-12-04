@@ -121,10 +121,10 @@ export default function GuideFraisEffet20Ans() {
               ["rendement", "L'effet change-t-il selon le rendement brut ?"],
               ["conseil", "À partir de quand un conseil payant se justifie-t-il ?"],
               ["releve", "Comment lire ses frais sur un relevé ?"],
-              ["pour-qui", "Quand s'en préoccuper, quand relativiser"],
-              ["limites", "Ce que nous ne savons pas"],
+              ["pour-qui", "Quand s'en préoccuper, quand relativiser ?"],
+              ["limites", "Que ne savons-nous pas ?"],
               ["faq", "Questions fréquentes"],
-              ["synthese", "Notre analyse, en synthèse"],
+              ["synthese", "Que retenir de notre analyse ?"],
             ]}
           />
 
@@ -201,7 +201,7 @@ export default function GuideFraisEffet20Ans() {
           <p>
             Pourquoi cet effet grandit-il ? Parce que le prélèvement annuel suit l'encours. À
             {" "}{HOR[0]} ans le capital est modeste et le prélèvement aussi ; à {HMAX} ans le
-            capital est plus de {fmt(sansFrais(HMAX) / sansFrais(HOR[0]), 0)} fois plus grand, donc le
+            capital est plus de {Math.floor(sansFrais(HMAX) / sansFrais(HOR[0]))} fois plus grand, donc le
             prélèvement annuel aussi, et chaque euro prélevé ne rapporte plus rien ensuite. La
             règle est une aide à la mémorisation : refaites le calcul avec votre propre
             rendement avant de vous y fier.
@@ -288,7 +288,7 @@ export default function GuideFraisEffet20Ans() {
             pour l'arbitrage entre supports, <a href="/guide/etf-ou-fonds-actifs">ETF ou fonds actifs</a>.
           </p>
 
-          <h2 id="pour-qui">Quand s'en préoccuper, quand relativiser</h2>
+          <h2 id="pour-qui">Quand s'en préoccuper, quand relativiser ?</h2>
           <PourQui
             titrePour="S'en préoccuper en priorité si"
             titrePasPour="Relativiser si"
@@ -306,7 +306,7 @@ export default function GuideFraisEffet20Ans() {
             ]}
           />
 
-          <h2 id="limites">Ce que nous ne savons pas</h2>
+          <h2 id="limites">Que ne savons-nous pas ?</h2>
           <ul>
             <li>Le rendement brut futur : il peut être inférieur ou supérieur à l'hypothèse d'école.</li>
             <li>Si une gestion plus chère fera mieux ou moins bien qu'une gestion moins chère : cela varie selon les périodes.</li>
@@ -322,7 +322,7 @@ export default function GuideFraisEffet20Ans() {
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Que retenir de notre analyse ?</h2>
           <p>
             Les frais annuels agissent comme un impôt sur l'encours : discret chaque année,
             lourd sur {N} ou {HMAX} ans. Dans nos hypothèses, un point de frais retire de l'ordre

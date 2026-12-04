@@ -23,7 +23,7 @@ import {
   V6_GRILLE,
   euros,
 } from "../components/hypotheses.js";
-import { coutDesFrais, fmt } from "../lib/big5-calculs.js";
+import { capitalConstitue, fmt, tauxNetFrais } from "../lib/big5-calculs.js";
 import { pickSources } from "../lib/big5-sources.js";
 
 // ---- Seuils lus dans FRAIS_TYPES / RENDEMENTS / PEA_LIGNE_NOV2026 (ordres de grandeur, À VÉRIFIER) ----
@@ -65,11 +65,14 @@ const A = noter(G.contratA);
 const Bc = noter(G.contratB);
 const fraisTotA = G.contratA.gestionPct + G.contratA.supportsPct;
 const fraisTotB = G.contratB.gestionPct + G.contratB.supportsPct;
-const ecartFrais =
-  coutDesFrais(G.versementMensuel, B.rendementBrutIllustratif, fraisTotA, G.dureeAnnees) -
-  coutDesFrais(G.versementMensuel, B.rendementBrutIllustratif, fraisTotB, G.dureeAnnees);
-const coutA = coutDesFrais(G.versementMensuel, B.rendementBrutIllustratif, fraisTotA, G.dureeAnnees);
-const coutB = coutDesFrais(G.versementMensuel, B.rendementBrutIllustratif, fraisTotB, G.dureeAnnees);
+// Coût des frais = capital sans frais − capital après frais d'entrée (sur chaque versement) et frais annuels
+const capSansFrais = capitalConstitue(G.versementMensuel, B.rendementBrutIllustratif, G.dureeAnnees);
+const coutContrat = (c, fraisTot) =>
+  capSansFrais -
+  capitalConstitue(G.versementMensuel * (1 - c.entreePct / 100), tauxNetFrais(B.rendementBrutIllustratif, fraisTot), G.dureeAnnees);
+const coutA = coutContrat(G.contratA, fraisTotA);
+const coutB = coutContrat(G.contratB, fraisTotB);
+const ecartFrais = coutA - coutB;
 const lib = { vert: "vert", orange: "orange", rouge: "rouge" };
 
 const peaH = PEA_LIGNE_NOV2026.grilleHaute;
@@ -169,10 +172,10 @@ export default function GuideGrilleChoix() {
               ["pieges", "Pièges de démarchage"],
               ["verifier", "ORIAS et AMF : que vérifier ?"],
               ["fiche", "Fiche à remplir"],
-              ["methode", "Méthode et limites"],
-              ["independance", "Indépendance et conflits d'intérêts"],
+              ["methode", "Quelle méthode, et quelles limites ?"],
+              ["independance", "Quels conflits d'intérêts devez-vous connaître ?"],
               ["faq", "Questions fréquentes"],
-              ["synthese", "Notre analyse, en synthèse"],
+              ["synthese", "Que retenir de notre analyse ?"],
             ]}
           />
 
@@ -191,7 +194,7 @@ export default function GuideGrilleChoix() {
           <ol>
             <li>Rassemblez les documents officiels de l'offre (voir la colonne « où trouver »).</li>
             <li>Relevez chaque donnée et classez-la en rouge, orange ou vert.</li>
-            <li>Additionnez les points : au-delà de 75, l'offre est solide sur ces critères ; entre 50 et 75, à discuter ; en dessous de 50, à écarter ou à renégocier (repères de lecture, pas une norme).</li>
+            <li>Additionnez les points : au-delà de 75, l'offre est solide sur ces critères ; entre 50 et 75, à discuter ; en dessous de 50, à examiner de près ou à renégocier (repères de lecture, pas une norme).</li>
             <li>Comparez deux ou trois offres sur la même grille, avec les mêmes hypothèses.</li>
           </ol>
           <p>
@@ -236,7 +239,7 @@ export default function GuideGrilleChoix() {
             legende={`Grille assurance-vie (100 points) — seuils en % : ${aOrdre}`}
             colonnes={["Critère", "Pts", "Où trouver", "Rouge", "Orange", "Vert"]}
             lignes={[
-              ["Frais d'entrée sur versements", poidsNum.entree, "Notice, grille tarifaire", `plus de ${p1(seuils.entree.orange)} %`, `de ${p1(seuils.entree.vert)} à ${p1(seuils.entree.orange)} % exclu`, `${p1(seuils.entree.vert)} %`],
+              ["Frais d'entrée sur versements", poidsNum.entree, "Notice, grille tarifaire", `plus de ${p1(seuils.entree.orange)} %`, `plus de ${p1(seuils.entree.vert)} % et jusqu'à ${p1(seuils.entree.orange)} %`, `${p1(seuils.entree.vert)} %`],
               ["Frais de gestion annuels", poidsNum.gestion, "Notice, conditions générales", `plus de ${p1(seuils.gestion.orange)} %`, `de ${p1(seuils.gestion.vert)} à ${p1(seuils.gestion.orange)} %`, `${p1(seuils.gestion.vert)} % ou moins`],
               ["Frais courants des supports", poidsNum.supports, "DIC / DICI de chaque support", `plus de ${p1(seuils.supports.orange)} %`, `de ${p1(seuils.supports.vert)} à ${p1(seuils.supports.orange)} %`, `${p1(seuils.supports.vert)} % ou moins`],
               [critQualAv[0][0], critQualAv[0][1], "Liste des supports de la notice", "choix étroit, fonds maison", "choix moyen", "fonds euros, UC variées, ETF"],
@@ -264,7 +267,7 @@ export default function GuideGrilleChoix() {
             colonnes={["Critère", "Pts", "Où trouver", "Rouge", "Orange", "Vert"]}
             lignes={[
               ["Courtage par ordre", 20, "Grille tarifaire publique", `plus de ${p1(peaH.courtagePct)} %`, `de ${p1(peaB.courtagePct)} à ${p1(peaH.courtagePct)} %`, `${p1(peaB.courtagePct)} % ou moins`],
-              ["Droits de garde annuels", 15, "Grille tarifaire", `plus de ${p1(peaH.droitsGardePct)} %`, `de ${p1(peaB.droitsGardePct)} à ${p1(peaH.droitsGardePct)} % exclu`, `${p1(peaB.droitsGardePct)} %`],
+              ["Droits de garde annuels", 15, "Grille tarifaire", `plus de ${p1(peaH.droitsGardePct)} %`, `plus de ${p1(peaB.droitsGardePct)} % et jusqu'à ${p1(peaH.droitsGardePct)} %`, `${p1(peaB.droitsGardePct)} %`],
               ["Frais de transfert sortant", 10, "Grille tarifaire", `au-delà de ${euros(tr.parLigne)} par ligne ou ${euros(tr.total)} au total`, "à la limite", "gratuit ou très en deçà"],
               ["Frais courants des ETF ou fonds proposés", 15, "DIC / DICI", `plus de ${p1(actifs.min)} %`, `de ${p1(etf.max)} à ${p1(actifs.min)} %`, `${p1(etf.max)} % ou moins`],
               ["Univers d'investissement", 10, "Catalogue de l'établissement", "peu d'ETF éligibles au PEA", "choix moyen", "large choix d'ETF éligibles"],
@@ -329,8 +332,8 @@ export default function GuideGrilleChoix() {
           <p>
             <strong>Effet sur le capital :</strong> avec {euros(G.versementMensuel)} par mois pendant {G.dureeAnnees} ans et un rendement
             brut illustratif de {p1(B.rendementBrutIllustratif)} % par an (hypothèse d'école, ni prévision ni garantie),
-            des frais annuels totaux de {p1(fraisTotA)} % (contrat A) retirent de l'ordre de {euros(coutA)} au capital final,
-            contre {euros(coutB)} pour {p1(fraisTotB)} % (contrat B) : un écart d'environ {euros(ecartFrais)}. Le contrat A n'est pas « mauvais » pour autant :
+            des frais d'entrée de {p1(G.contratA.entreePct)} % et des frais annuels totaux de {p1(fraisTotA)} % (contrat A) retirent de l'ordre de {euros(coutA)} au capital final,
+            contre {euros(coutB)} pour {p1(G.contratB.entreePct)} % d'entrée et {p1(fraisTotB)} % par an (contrat B) : un écart d'environ {euros(ecartFrais)}. Le contrat A n'est pas « mauvais » pour autant :
             sa solidité ou un service que vous valorisez peuvent justifier un surcoût, c'est précisément ce que la grille rend visible.
           </p>
           <p>
@@ -413,12 +416,12 @@ export default function GuideGrilleChoix() {
             ]}
           />
 
-          <h2 id="methode">Méthode et limites</h2>
+          <h2 id="methode">Quelle méthode, et quelles limites ?</h2>
           <Reponse>
             Les pondérations sont le choix éditorial de l'auteur, fondé sur le poids des frais récurrents
             sur longue durée et sur la qualité des documents ; elles ne sont pas une norme. Les
-            seuils proviennent de fourchettes de frais de nos hypothèses de {B.maj}. Aucune donnée de
-            satisfaction de clients n'a été utilisée.
+            seuils proviennent de fourchettes de frais de nos hypothèses de {B.maj}. La grille ignore
+            volontairement les avis et notes de satisfaction des clients.
           </Reponse>
           <ul>
             <li><strong>Ce que la note mesure :</strong> le coût, la lisibilité, l'étendue et la souplesse d'une offre d'après ses documents officiels.</li>
@@ -427,7 +430,7 @@ export default function GuideGrilleChoix() {
             <li><strong>Date de l'analyse :</strong> {B.maj}. Aucun produit, société, courtier, assureur ou SCPI n'est nommé ; aucun avis de client n'est cité.</li>
           </ul>
 
-          <h2 id="independance">Indépendance et conflits d'intérêts</h2>
+          <h2 id="independance">Quels conflits d'intérêts devez-vous connaître ?</h2>
           <p>
             Ce site est édité par EXP Capital, cabinet de conseil en gestion de patrimoine (CIF) : un
             accompagnement peut être rémunéré (honoraires et/ou commissions selon la mission,
@@ -438,7 +441,7 @@ export default function GuideGrilleChoix() {
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Que retenir de notre analyse ?</h2>
           <p>
             Choisir sans classement est possible : on note des critères, pas des marques. Les frais
             récurrents et la clarté des documents pèsent le plus, parce qu'ils s'appliquent chaque année

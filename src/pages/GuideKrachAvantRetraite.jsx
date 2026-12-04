@@ -169,7 +169,7 @@ export default function GuideKrachAvantRetraite() {
             sensibilité, volontairement non historiques : le but est de mesurer un ordre de
             grandeur, pas de prédire. Pour le cadre général, voir{" "}
             <a href="/guide/retraite-par-capitalisation-guide-complet">le guide complet de la retraite par capitalisation</a>{" "}
-            et <a href="/retraite-par-capitalisation">la page de référence</a>.
+            et la page <a href="/retraite-par-capitalisation">retraite par capitalisation</a>.
           </p>
 
           <Sommaire
@@ -179,12 +179,12 @@ export default function GuideKrachAvantRetraite() {
               ["sequence", "Qu'est-ce que le risque de séquence au décaissement ?"],
               ["parades", "Quelles parades avant et après le départ ?"],
               ["desensibiliser", "Désensibiliser : combien cela change-t-il ?"],
-              ["reserve", "Une réserve de liquidité de quelques années de retraits"],
-              ["pendant", "Que faire pendant la baisse ? Check-list"],
-              ["pourqui", "Quand ces parades valent le coup, quand les éviter"],
-              ["erreurs", "Erreurs fréquentes et ce que nous ne savons pas"],
+              ["reserve", "Faut-il une réserve de liquidité de quelques années de retraits ?"],
+              ["pendant", "Que faire pendant la baisse ?"],
+              ["pourqui", "Quand ces parades valent-elles le coup, quand les éviter ?"],
+              ["erreurs", "Quelles erreurs face à un krach, et quelles inconnues ?"],
               ["faq", "Questions fréquentes"],
-              ["synthese", "Notre analyse, en synthèse"],
+              ["synthese", "Que retenir de notre analyse ?"],
             ]}
           />
 
@@ -391,12 +391,12 @@ export default function GuideKrachAvantRetraite() {
             capital, tolérance à la baisse), à examiner cas par cas.
           </p>
 
-          <h2 id="reserve">Une réserve de liquidité de quelques années de retraits</h2>
+          <h2 id="reserve">Faut-il une réserve de liquidité de quelques années de retraits ?</h2>
           <Reponse>
             Mettre de côté, sur un support stable, l'équivalent de deux à cinq années de retraits
             permet de ne pas vendre pendant la baisse. Pour {euros(retrait)} de retraits annuels,
             cela représente de {euros(reserves[0].montant)} à {euros(reserves[reserves.length - 1].montant)},
-            soit {fmt(reserves[0].part)} % à {fmt(reserves[reserves.length - 1].part)} d'un capital
+            soit {fmt(reserves[0].part)} % à {fmt(reserves[reserves.length - 1].part)} % d'un capital
             de {euros(cap0)}.
           </Reponse>
           <Tableau
@@ -413,7 +413,7 @@ export default function GuideKrachAvantRetraite() {
             flexibilité se complètent : l'une finance, l'autre réduit le besoin.
           </p>
 
-          <h2 id="pendant">Que faire pendant la baisse ? Check-list</h2>
+          <h2 id="pendant">Que faire pendant la baisse ?</h2>
           <Reponse>
             Ne pas décider dans l'urgence : relire le plan écrit à l'avance, vérifier la réserve
             de liquidité, réduire temporairement les retraits si le budget le permet, et ne pas
@@ -431,7 +431,7 @@ export default function GuideKrachAvantRetraite() {
             <li>Prendre un avis, au cas par cas, avant toute décision irréversible.</li>
           </ol>
 
-          <h2 id="pourqui">Quand ces parades valent le coup, quand les éviter</h2>
+          <h2 id="pourqui">Quand ces parades valent-elles le coup, quand les éviter ?</h2>
           <PourQui
             titrePour="Quand les parades ont du sens"
             titrePasPour="Quand les éviter ou les repenser"
@@ -449,7 +449,7 @@ export default function GuideKrachAvantRetraite() {
             ]}
           />
 
-          <h2 id="erreurs">Erreurs fréquentes et ce que nous ne savons pas</h2>
+          <h2 id="erreurs">Quelles erreurs face à un krach, et quelles inconnues ?</h2>
           <ul>
             <li>Vendre en pleine baisse pour « arrêter les dégâts », puis racheter plus haut.</li>
             <li>Attendre le rebond pour partir, sans plan B si la baisse dure.</li>
@@ -467,7 +467,7 @@ export default function GuideKrachAvantRetraite() {
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Que retenir de notre analyse ?</h2>
           <p>
             Un krach juste avant la retraite est le pire moment pour un capital individuel : il
             est au maximum et ne peut plus être reconstitué. Dans notre exemple, la même baisse de{" "}
@@ -519,7 +519,10 @@ export default function GuideKrachAvantRetraite() {
               pédagogiques, sans lien avec un cas réel ; les baisses, rendements et frais sont des
               hypothèses d'école, non des prévisions ni des épisodes historiques. Tout
               investissement comporte un risque de perte en capital ; les performances passées ne
-              préjugent pas des performances futures.
+              préjugent pas des performances futures. Ce site est édité par EXP Capital, cabinet de
+              conseil en gestion de patrimoine (CIF) : un accompagnement peut être rémunéré
+              (honoraires et/ou commissions selon la mission, communiqués avant tout engagement),
+              ce qui constitue un conflit d'intérêts potentiel que nous signalons.
             </p>
           </div>
           <AuthorBox />

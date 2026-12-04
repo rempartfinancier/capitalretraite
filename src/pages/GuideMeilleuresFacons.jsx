@@ -93,11 +93,11 @@ export const FAQ = [
   },
   {
     q: "Quel est le meilleur placement pour la retraite d'un fonctionnaire ?",
-    a: "Il dépend du niveau de primes, qui comptent peu dans la pension, et du taux de remplacement visé. Un PER, une assurance-vie et un PEA se combinent selon la tranche d'imposition et le besoin de liquidité. La retraite additionnelle de la fonction publique reste modeste : il faut chiffrer l'écart avec son dernier revenu avant de choisir.",
+    a: "Il dépend du niveau de primes, qui comptent peu dans la pension, et du taux de remplacement visé. Un PER, une assurance-vie et un PEA se combinent selon la tranche d'imposition et le besoin de liquidité. La retraite additionnelle de la fonction publique reste modeste : chiffrer l'écart avec son dernier revenu est un préalable utile avant de choisir.",
   },
   {
     q: "Un indépendant peut-il utiliser les mêmes enveloppes qu'un salarié ?",
-    a: "Oui pour l'assurance-vie et le PEA, qui ne dépendent pas du statut. Pour le PER, le plafond de déduction d'un travailleur non salarié se calcule sur le bénéfice professionnel et suit des règles propres. Il faut le faire confirmer par son comptable ou sa caisse avant de verser, et conserver une réserve pour les années creuses.",
+    a: "Oui pour l'assurance-vie et le PEA, qui ne dépendent pas du statut. Pour le PER, le plafond de déduction d'un travailleur non salarié se calcule sur le bénéfice professionnel et suit des règles propres. Mieux vaut le faire confirmer par son comptable ou sa caisse avant de verser, et conserver une réserve pour les années creuses.",
   },
   {
     q: "Que faire à 58 ans pour sa retraite par capitalisation ?",
@@ -167,11 +167,11 @@ export default function GuideMeilleuresFacons() {
               ["recap", "Tableau récapitulatif et ordre de priorité"],
               ["difference", "En quoi diffère-t-il du comparatif des enveloppes ?"],
               ["sensibilite", "Que change un autre rendement ?"],
-              ["inconnu", "Ce que nous ne savons pas, erreurs fréquentes"],
-              ["methode", "Méthode et limites"],
-              ["independance", "Indépendance et conflits d'intérêts"],
+              ["inconnu", "Que ne savons-nous pas, et quelles erreurs éviter ?"],
+              ["methode", "Quelle méthode, et quelles limites ?"],
+              ["independance", "Quels conflits d'intérêts devez-vous connaître ?"],
               ["faq", "Questions fréquentes"],
-              ["synthese", "Notre analyse, en synthèse"],
+              ["synthese", "Que retenir de notre analyse ?"],
             ]}
           />
 
@@ -220,7 +220,7 @@ export default function GuideMeilleuresFacons() {
           <p>
             <strong>Briques candidates :</strong> {rep(cadre)} du versement mensuel de {euros(cadre.versementMensuel)}.{" "}
             <strong>Pourquoi :</strong> à {pct(cadre.tmi)} de TMI, la déduction des versements sur
-            PER est le principal levier ; l'assurance-vie et le PEA gardent des sommes accessibles.
+            PER peut constituer le principal levier ; l'assurance-vie et le PEA gardent des sommes accessibles.
             Le <a href="/guide/per-ou-assurance-vie-selon-age-et-tmi">guide PER ou assurance-vie selon l'âge et la TMI</a>{" "}
             détaille cet arbitrage.
           </p>
@@ -309,8 +309,8 @@ export default function GuideMeilleuresFacons() {
           <p>
             <strong>Points de vigilance :</strong> après {AV_RACHAT.dureeTauxReduitAnnees} ans de contrat, la
             fiscalité des gains d'assurance-vie devient plus douce : l'ancienneté de la poche d'assurance-vie compte
-            autant que son montant. Il faut aussi anticiper la TMI de retraite pour juger si la déduction du PER vaut encore
-            le coup.
+            autant que son montant. Anticiper la TMI de retraite aide aussi à juger si la déduction du PER garde un
+            intérêt.
           </p>
 
           <h3 id="profil-couple">Profil 5 : le couple de {couple.age} ans avec résidence principale et patrimoine immobilier</h3>
@@ -325,7 +325,7 @@ export default function GuideMeilleuresFacons() {
           </p>
           <p>
             <strong>Exemple chiffré :</strong> {euros(couple.capitalInitial)} plus {euros(couple.versementMensuel)} par mois sur {couple.horizon} ans :
-            {" "}{euros(couple.verse)} versés et de l'ordre de {euros(couple.median)} à {fmt(tauxNet, 1)} % net. En couple, l'abattement annuel
+            {" "}{euros(couple.verse)} versés et de l'ordre de {euros(couple.median)} à {fmt(tauxNet, 1)} % net. Pour un couple marié ou pacsé soumis à imposition commune, l'abattement annuel
             sur les gains d'assurance-vie après {AV_RACHAT.dureeTauxReduitAnnees} ans est de {euros(abattAvCouple)} (contre {euros(FISCALITE.avAbattementAnnuelSeul)} pour une personne seule), avec {pct(psAv)} de prélèvements
             sociaux sur les gains ; chaque conjoint peut aussi ouvrir son propre PEA, plafonné à {euros(plafondPea)} de versements.
           </p>
@@ -339,7 +339,7 @@ export default function GuideMeilleuresFacons() {
           <ARetenir
             points={[
               "Le meilleur choix dépend de six critères : objectif, horizon, TMI, tolérance à la perte, liquidité, transmission.",
-              `Une TMI de ${pct(cadre.tmi)} rend la déduction du PER déterminante ; une TMI basse la rend secondaire.`,
+              `Une TMI de ${pct(cadre.tmi)} rend souvent la déduction du PER déterminante ; une TMI basse la rend secondaire.`,
               "Plus l'horizon est court, moins on peut se permettre le risque de séquence.",
               "Un patrimoine déjà très immobilier plaide pour diversifier vers des actifs financiers liquides.",
             ]}
@@ -356,7 +356,7 @@ export default function GuideMeilleuresFacons() {
             legende={`Profil → briques → ordre de priorité (illustratif, hypothèses de ${V6_MEILLEURES.maj})`}
             colonnes={["Profil", "Briques candidates", "Ordre de priorité à étudier", "Versé / capital illustratif"]}
             lignes={[
-              [`Cadre ${cadre.age} ans, TMI ${pct(cadre.tmi)}`, rep(cadre), "1. réserve ; 2. PER jusqu'au plafond ; 3. assurance-vie ; 4. PEA", `${euros(cadre.verse)} / ${euros(cadre.median)}`],
+              [`Cadre ${cadre.age} ans, TMI ${pct(cadre.tmi)}`, rep(cadre), "1. réserve ; 2. PER dans la limite du plafond ; 3. assurance-vie ; 4. PEA", `${euros(cadre.verse)} / ${euros(cadre.median)}`],
               [`Fonctionnaire ${fonct.age} ans`, rep(fonct), "1. réserve ; 2. chiffrer l'écart de revenu ; 3. PER et assurance-vie ; 4. PEA", `${euros(fonct.verse)} / ${euros(fonct.median)}`],
               [`Indépendant ${indep.age} ans`, rep(indep), "1. réserve élargie ; 2. assurance-vie ; 3. PER dans le plafond TNS ; 4. PEA", `${euros(indep.verse)} / ${euros(indep.median)}`],
               [`Salarié ${proche.age} ans`, rep(proche), "1. sécuriser les premières années de retrait ; 2. PER si TMI > TMI de retraite ; 3. assurance-vie", `${euros(proche.verse)} / ${euros(proche.median)}`],
@@ -375,8 +375,8 @@ export default function GuideMeilleuresFacons() {
           <Reponse>
             Le comparatif des enveloppes part de l'objectif (consommer, transmettre, rester
             polyvalent) et classe chaque enveloppe selon ce qu'elle fait de mieux. Cette page part
-            de la personne : elle assemble plusieurs enveloppes pour un profil donné et chiffre
-            l'assemblage.
+            de la personne : elle assemble plusieurs enveloppes pour un profil donné, puis chiffre
+            cet assemblage sur la durée.
           </Reponse>
           <p>
             Les deux lectures se complètent : la première éclaire le rôle de chaque enveloppe ; la
@@ -389,8 +389,8 @@ export default function GuideMeilleuresFacons() {
           <h2 id="sensibilite">Que change un autre rendement ?</h2>
           <Reponse>
             Le rendement est l'hypothèse la plus incertaine : à {fmt(rBas, 1)} %, {fmt(taux, 1)} % ou{" "}
-            {fmt(rHaut, 1)} % brut, le capital d'un même plan varie dans un rapport proche de un à
-            deux sur vingt ans. Les chiffres ci-dessous sont une sensibilité d'hypothèses, jamais une
+            {fmt(rHaut, 1)} % brut, le capital d'un même plan varie dans un rapport de l'ordre de un
+            à un et demi sur vingt ans. Les chiffres ci-dessous sont une sensibilité d'hypothèses, jamais une
             prévision.
           </Reponse>
           <Tableau
@@ -419,7 +419,7 @@ export default function GuideMeilleuresFacons() {
             ]}
           />
 
-          <h2 id="inconnu">Ce que nous ne savons pas, et les erreurs fréquentes</h2>
+          <h2 id="inconnu">Que ne savons-nous pas, et quelles erreurs éviter ?</h2>
           <Reponse>
             Nous ne savons ni les rendements futurs, ni la fiscalité des prochaines années, ni la
             situation de la personne derrière le profil. Les erreurs les plus fréquentes viennent
@@ -438,7 +438,7 @@ export default function GuideMeilleuresFacons() {
             et <a href="/guide/inconvenients-retraite-par-capitalisation">les inconvénients de la retraite par capitalisation</a>.
           </p>
 
-          <h2 id="methode">Méthode et limites</h2>
+          <h2 id="methode">Quelle méthode, et quelles limites ?</h2>
           <Reponse>
             Nous avons retenu six critères, bâti cinq profils composites aux versements, durées et
             revenus affichés, calculé les exemples avec une formule de capitalisation mensuelle et
@@ -452,7 +452,7 @@ export default function GuideMeilleuresFacons() {
             <li><strong>Aucun produit n'est nommé</strong> : les profils parlent d'enveloppes ; aucun avis de client n'est cité ou inventé.</li>
           </ul>
 
-          <h2 id="independance">Indépendance et conflits d'intérêts</h2>
+          <h2 id="independance">Quels conflits d'intérêts devez-vous connaître ?</h2>
           <p>
             Ce site est édité par EXP Capital, cabinet de conseil en gestion de patrimoine (CIF) : un
             accompagnement peut être rémunéré (honoraires et/ou commissions selon la mission,
@@ -463,11 +463,11 @@ export default function GuideMeilleuresFacons() {
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Que retenir de notre analyse ?</h2>
           <p>
             Il n'existe pas de meilleure façon de capitaliser pour sa retraite, mais il existe des
             combinaisons cohérentes avec une situation. À {pct(cadre.tmi)} de TMI, la déduction du
-            PER occupe le premier rang ; à l'approche du départ, la gestion du risque de séquence passe
+            PER devient un levier important ; à l'approche du départ, la gestion du risque de séquence passe
             devant la recherche de rendement ; pour un indépendant, la liquidité et la réserve précèdent
             l'épargne bloquée ; pour un couple déjà propriétaire, la diversification hors immobilier
             compte autant que l'effort mensuel. Les chiffres de cette page sont des illustrations : leur

@@ -75,7 +75,7 @@ export const FAQ = [
     a: "Trois limites reviennent : l'argent est bloqué jusqu'à la retraite sauf cas de déblocage anticipé prévus par la loi, la sortie est imposée, et l'avantage fiscal disparaît si votre TMI à la sortie est égale ou supérieure à celle de l'entrée. Les frais du contrat et des supports peuvent aussi réduire le gain.",
   },
   {
-    q: "À partir de quelle TMI le PER devient-il intéressant ?",
+    q: "L'écart de TMI entre l'entrée et la sortie change-t-il notre avis sur le PER ?",
     a: `Il n'existe pas de seuil légal : tout dépend de l'écart entre la TMI d'entrée et celle de la sortie. Dans notre exemple, une déduction à ${pct(H.tmiEntreePct)} puis une sortie à ${pct(H.tmiSortieBassePct)} donne un avantage net, alors qu'une sortie à ${pct(H.tmiSortieHautePct)} l'annule. À simuler cas par cas.`,
   },
   {
@@ -107,8 +107,8 @@ export default function GuideAvisPer() {
       <section className="section">
         <div className="container prose">
           <EnBref>
-            Le plan d'épargne retraite (PER) pèse {fmt(H.encoursMdEur, 1)} milliards d'euros d'encours
-            au {H.dateEncours} selon la DG Trésor, mais l'adoption ne dit rien de votre cas. Sur
+            le plan d'épargne retraite (PER) pèse {fmt(H.encoursMdEur, 1)} milliards d'euros d'encours
+            au {H.dateEncours} (DG Trésor), ce qui ne dit rien de votre cas. Sur
             notre grille éditoriale en 5 critères, le PER obtient {noteTexte(notePer)} : fort pour
             la retraite et la fiscalité d'entrée, faible sur la disponibilité. Jugement daté de{" "}
             {DATE_NOTATION}, sans produit nommé.
@@ -124,17 +124,17 @@ export default function GuideAvisPer() {
             items={[
               ["avis-en-ligne", "Pourquoi les avis en ligne sur un PER sont-ils peu fiables ?"],
               ["adoption", "Que disent les chiffres officiels d'adoption du PER ?"],
-              ["grille", "Comment notons-nous le PER : la grille en 5 critères"],
+              ["grille", "Comment notons-nous le PER sur 5 critères ?"],
               ["notes", "Quelles notes pour le PER, critère par critère ?"],
-              ["points-forts", "Points forts et limites du PER"],
+              ["points-forts", "Quels sont les points forts et les limites du PER ?"],
               ["profil", "La note change-t-elle selon la TMI ?"],
-              ["exemple", "Exemple chiffré : l'avantage fiscal selon la TMI à la sortie"],
+              ["exemple", "Quel avantage fiscal du PER selon la TMI à la sortie ?"],
               ["scenarios", "Scénarios : que se passe-t-il si les hypothèses changent ?"],
               ["questions", "Quelles questions poser avant de choisir ?"],
-              ["methode", "Méthode et limites"],
-              ["conflits", "Indépendance et conflits d'intérêts"],
+              ["methode", "Quelle méthode, et quelles limites ?"],
+              ["conflits", "Quels conflits d'intérêts devez-vous connaître ?"],
               ["faq", "Questions fréquentes"],
-              ["synthese", "Notre analyse, en synthèse"],
+              ["synthese", "Que retenir de notre analyse ?"],
             ]}
           />
 
@@ -204,7 +204,7 @@ export default function GuideAvisPer() {
             deux enveloppes.
           </p>
 
-          <h2 id="grille">Comment notons-nous le PER : la grille en 5 critères</h2>
+          <h2 id="grille">Comment notons-nous le PER sur 5 critères ?</h2>
           <Reponse>
             Nous notons de 1 à 5 cinq critères, une note haute étant toujours favorable à
             l'épargnant : coût, risque de perte, disponibilité, fiscalité d'entrée et de sortie,
@@ -238,7 +238,8 @@ export default function GuideAvisPer() {
             Notre jugement de {DATE_NOTATION} : coût {NOTES.per.cout}/5, risque de perte{" "}
             {NOTES.per.risque}/5, disponibilité {dispo}/5, fiscalité {NOTES.per.fiscalite}/5,
             adéquation retraite {NOTES.per.adequation}/5, soit {noteTexte(notePer)} en pondération
-            neutre. Le PER excelle pour la retraite et bloque l'argent : c'est son principe.
+            neutre. Le PER est conçu pour la retraite et bloque l'argent jusqu'à la liquidation : c'est
+            son principe même.
           </Reponse>
           <Tableau
             legende={`Notes éditoriales du PER (jugement de ${DATE_NOTATION})`}
@@ -264,7 +265,7 @@ export default function GuideAvisPer() {
             titrePour="Points forts"
             titrePasPour="Limites"
             pour={[
-              "Réduction d'impôt différée : les versements volontaires peuvent être déduits du revenu imposable, dans la limite du plafond individuel.",
+              "Impôt différé : les versements volontaires peuvent être déduits du revenu imposable, dans la limite du plafond individuel ; l'impôt est reporté à la sortie, pas effacé.",
               "Discipline : le blocage limite la tentation de dépenser l'épargne, ce qui compte pour un horizon de 10 à 20 ans.",
               "Sortie en capital ou en rente selon le cas, avec possibilité de mixer les deux.",
               "Transfert possible d'un contrat à un autre, ce qui permet de renégocier les frais.",
@@ -280,7 +281,7 @@ export default function GuideAvisPer() {
             points={[
               "Le PER est une enveloppe fiscale et contractuelle, pas un rendement : la performance vient des supports choisis.",
               "Son atout fiscal tient à l'écart de TMI entre l'entrée et la sortie, pas au simple fait de déduire.",
-              "Son défaut principal est la disponibilité : il ne convient pas à une épargne dont vous pourriez avoir besoin avant la retraite.",
+              "Son défaut principal est la disponibilité : il se prête mal à une épargne dont on pourrait avoir besoin avant la retraite.",
             ]}
           />
 
@@ -308,7 +309,7 @@ export default function GuideAvisPer() {
             l'âge et la TMI</a>.
           </p>
 
-          <h2 id="exemple">Exemple chiffré : l'avantage fiscal du PER selon la TMI à la sortie</h2>
+          <h2 id="exemple">Quel avantage fiscal du PER selon la TMI à la sortie ?</h2>
           <Reponse>
             Avec {euros(H.versementMensuel)} par mois pendant {H.dureeAnnees} ans, soit{" "}
             {euros(verse)} versés, une déduction à {pct(H.tmiEntreePct)} représente {euros(economieEntree)}{" "}
@@ -341,9 +342,9 @@ export default function GuideAvisPer() {
 
           <h2 id="scenarios">Scénarios : que se passe-t-il si les hypothèses changent ?</h2>
           <Reponse>
-            Le PER ne supprime pas l'incertitude : un krach avant la sortie, des frais plus lourds
-            ou une TMI de sortie plus élevée dégradent le résultat. Les trois scénarios ci-dessous
-            sont des sensibilités d'hypothèses, jamais des prévisions.
+            Le PER ne supprime pas l'incertitude : un krach juste avant la sortie, des frais plus
+            lourds que prévu ou une TMI de sortie plus élevée dégradent le résultat. Les trois
+            scénarios ci-dessous sont des sensibilités d'hypothèses, jamais des prévisions.
           </Reponse>
           <Tableau
             legende="Sensibilité de l'exemple (versements identiques, sortie en capital)"
@@ -401,7 +402,7 @@ export default function GuideAvisPer() {
             ]}
           />
 
-          <h2 id="methode">Méthode et limites</h2>
+          <h2 id="methode">Quelle méthode, et quelles limites ?</h2>
           <Reponse>
             La note mesure un jugement éditorial sur cinq critères, daté de {DATE_NOTATION}, pour
             une enveloppe « moyenne ». Elle ne mesure ni la satisfaction réelle des clients, ni la
@@ -416,11 +417,12 @@ export default function GuideAvisPer() {
             <li><strong>Limite principale</strong> : les notes portent sur des moyennes ; votre cas peut s'en écarter fortement.</li>
           </ul>
 
-          <h2 id="conflits">Indépendance et conflits d'intérêts</h2>
+          <h2 id="conflits">Quels conflits d'intérêts devez-vous connaître ?</h2>
           <p>{CONFLIT_INTERETS}</p>
           <p>
-            Nous ne percevons aucune rémunération d'un contrat cité sur cette page, puisqu'aucun
-            n'est cité. Nous vous invitons à comparer notre grille à d'autres sources, notamment
+            Cette page ne cite aucun contrat ni assureur et ne renvoie vers aucune souscription. Si
+            vous faites appel à un accompagnement, sa rémunération éventuelle vous est communiquée
+            avant tout engagement. Nous vous invitons à comparer notre grille à d'autres sources, notamment
             celles de l'<a href="https://www.amf-france.org/fr/espace-epargnants" target="_blank" rel="noopener noreferrer">AMF</a>.
             Notre démarche est détaillée dans la page sur{" "}
             <a href="/guide/combien-coute-un-conseiller-en-gestion-de-patrimoine">le coût d'un conseiller en gestion de patrimoine</a>.
@@ -428,9 +430,9 @@ export default function GuideAvisPer() {
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Que retenir de notre analyse ?</h2>
           <p>
-            Le PER est une bonne enveloppe quand trois conditions sont réunies : une TMI élevée à
+            Le PER tend à être pertinent quand trois conditions sont réunies : une TMI élevée à
             l'entrée, une TMI plus basse prévisible à la sortie et une épargne réellement
             disponible à la retraite. Il obtient {noteTexte(notePer)} sur notre grille neutre,
             {" "}{noteTexte(notePerHaute)} pour une TMI élevée et {noteTexte(notePerBasse)} pour une

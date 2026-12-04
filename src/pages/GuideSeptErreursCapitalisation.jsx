@@ -97,7 +97,7 @@ export const FAQ = [
     a: `Dans nos illustrations, les plus coûteuses sont commencer ${E.retardAnnees} ans plus tard (de l'ordre de ${euros(capTot - capTard)} de capital en moins à ${euros(V)} par mois), accepter des frais élevés (${euros(capFraisBas - capFraisHaut)} d'écart entre ${pct(fraisBas)} et ${pct(fraisHaut)} sur ${N} ans) et vendre après une baisse de marché. Hypothèses d'école, non des prévisions.`,
   },
   {
-    q: "Est-il trop tard pour commencer à épargner pour la retraite à 50 ans ?",
+    q: "Combien coûte, en effort mensuel, le fait de commencer tard ?",
     a: `Non, mais l'effort doit être plus élevé. Pour atteindre le capital qu'un plan de ${N + retard} ans aurait constitué à ${euros(V)} par mois, il faudrait verser environ ${euros(versTard)} par mois pendant ${N} ans dans nos hypothèses, soit ${fmt(versTard / V)} fois plus. Commencer tard reste préférable à ne pas commencer.`,
   },
   {
@@ -141,10 +141,9 @@ export default function GuideSeptErreursCapitalisation() {
       <section className="section">
         <div className="container prose">
           <EnBref>
-            les sept erreurs qui dégradent le plus un plan de capitalisation sont : commencer trop
-            tard, subir des frais élevés, tout placer en fonds en euros, vendre après une baisse,
-            se concentrer, ignorer la fiscalité de sortie et négliger réserve et clause
-            bénéficiaire. Dans nos hypothèses, commencer {retard} ans plus tard coûte de l'ordre de{" "}
+            sept erreurs dégradent le plus un plan de capitalisation : commencer tard, subir des
+            frais élevés, tout placer en fonds en euros, vendre après une baisse, se concentrer,
+            ignorer la fiscalité de sortie, négliger réserve et clause bénéficiaire. Commencer {retard} ans plus tard coûte de l'ordre de{" "}
             {euros(capTot - capTard)} de capital à {euros(V)} par mois.
           </EnBref>
 
@@ -168,10 +167,10 @@ export default function GuideSeptErreursCapitalisation() {
               ["concentration", "Erreur 5 : se concentrer"],
               ["fiscalite", "Erreur 6 : ignorer la fiscalité et l'ordre de sortie"],
               ["reserve", "Erreur 7 : pas de réserve, pas de clause bénéficiaire à jour"],
-              ["recap", "Les 7 erreurs en un coup d'œil"],
-              ["audit", "Check-list d'auto-audit"],
+              ["recap", "Quelles sont les 7 erreurs, en un coup d'œil ?"],
+              ["audit", "Comment auditer son propre plan ?"],
               ["faq", "Questions fréquentes"],
-              ["synthese", "Notre analyse, en synthèse"],
+              ["synthese", "Que retenir de notre analyse ?"],
             ]}
           />
 
@@ -263,7 +262,7 @@ export default function GuideSeptErreursCapitalisation() {
           <Reponse>
             Pour {euros(gains)} de gains d'assurance-vie retirés, l'impôt est d'environ{" "}
             {euros(avant8)} avant {AV_RACHAT.dureeTauxReduitAnnees} ans et {euros(apres8)} après, dans nos
-            hypothèses de personne seule : {euros(avant8 - apres8)} d'écart pour avoir mal choisi la date.
+            hypothèses de personne seule : {euros(avant8 - apres8)} d'écart pour avoir simplement mal choisi la date du rachat.
           </Reponse>
           <p>
             Hypothèses : avant {AV_RACHAT.dureeTauxReduitAnnees} ans, prélèvement forfaitaire de{" "}
@@ -297,7 +296,7 @@ export default function GuideSeptErreursCapitalisation() {
             chaque événement de vie.
           </p>
 
-          <h2 id="recap">Les 7 erreurs en un coup d'œil</h2>
+          <h2 id="recap">Quelles sont les 7 erreurs, en un coup d'œil ?</h2>
           <Tableau
             legende={`Synthèse chiffrée (illustrations ${maj}, hypothèses affichées, À VÉRIFIER)`}
             colonnes={["Erreur", "Mécanisme", "Coût illustré", "Parade"]}
@@ -329,7 +328,7 @@ export default function GuideSeptErreursCapitalisation() {
             ]}
           />
 
-          <h2 id="audit">Check-list d'auto-audit</h2>
+          <h2 id="audit">Comment auditer son propre plan ?</h2>
           <Definition terme="Auto-audit">
             revue annuelle de son plan de capitalisation à partir de questions fermées, qui permet
             de repérer une erreur avant qu'elle ne coûte.
@@ -374,7 +373,7 @@ export default function GuideSeptErreursCapitalisation() {
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Que retenir de notre analyse ?</h2>
           <p>
             Les sept erreurs ont un point commun : elles sont invisibles année après année et
             visibles seulement au bilan. Dans nos illustrations, les deux plus coûteuses
@@ -406,6 +405,10 @@ export default function GuideSeptErreursCapitalisation() {
               composites pédagogiques, sans lien avec un cas réel, calculés sur des hypothèses
               affichées ; aucun rendement n'est promis. Tout investissement comporte un risque de
               perte en capital ; les performances passées ne préjugent pas des performances futures.
+              Ce site est édité par EXP Capital, cabinet de conseil en gestion de patrimoine (CIF) :
+              un accompagnement peut être rémunéré (honoraires et/ou commissions selon la mission,
+              communiqués avant tout engagement), ce qui constitue un conflit d'intérêts potentiel
+              que nous signalons.
             </p>
           </div>
           <AuthorBox />
