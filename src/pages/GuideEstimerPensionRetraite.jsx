@@ -420,6 +420,7 @@ export default function GuideEstimerPensionRetraite() {
 
           <h2 id="aller-plus-loin">Pour aller plus loin</h2>
           <ul>
+            <li><a href="/guide/retraite-par-repartition-est-elle-en-danger-ce-que-dit-le-cor">La retraite par répartition est-elle en danger ? Ce que dit le COR</a></li>
             <li><a href="/guide/age-de-depart-retraite-trimestres-duree-assurance">Âge de départ, trimestres et durée d'assurance : les repères</a></li>
             <li><a href="/guide/combien-faut-il-epargner-pour-la-retraite">Combien faut-il épargner pour la retraite ?</a></li>
             <li><a href="/guide/capital-necessaire-completer-pension-retraite-65-ans">Quel capital pour compléter sa pension ?</a></li>

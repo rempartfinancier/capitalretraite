@@ -1,37 +1,38 @@
 import { Link } from "react-router-dom";
 import { CtaBanner } from "../components/Layout.jsx";
 import { FormLeadMagnet } from "../components/Forms.jsx";
+import { ParcoursEtapes, ConfianceBloc, PILIER } from "../components/Parcours.jsx";
 
 const strategies = [
   {
     to: "/strategies/per",
-    kicker: "Stratégie 01",
+    kicker: "Brique 01",
     title: "PER",
     text: "Déduire aujourd'hui, percevoir demain : l'avantage fiscal à l'entrée, ses conditions et ses contreparties.",
   },
   {
     to: "/strategies/assurance-vie-retraite",
-    kicker: "Stratégie 02",
+    kicker: "Brique 02",
     title: "Assurance-vie retraite",
     text: "Souplesse, fiscalité après 8 ans, rachats programmés : l'enveloppe polyvalente au service de la retraite.",
   },
   {
     to: "/strategies/pea-retraite",
-    kicker: "Stratégie 03",
+    kicker: "Brique 03",
     title: "PEA retraite",
-    text: "Capitaliser en actions sur longue durée, puis sortir en rente défiscalisée : un levier souvent sous-estimé.",
-  },
-  {
-    to: "/strategies/decumulation",
-    kicker: "Stratégie 04",
-    title: "Décumulation",
-    text: "Convertir un capital en revenus sans se tromper d'ordre, de timing ni de fiscalité. Le sujet oublié.",
+    text: "Capitaliser en actions sur longue durée, puis sortir en rente viagère exonérée d'impôt sur le revenu (prélèvements sociaux dus) : un levier souvent sous-estimé.",
   },
   {
     to: "/strategies/immobilier-retraite",
-    kicker: "Stratégie 05",
+    kicker: "Brique 04",
     title: "Immobilier retraite",
     text: "SCPI à crédit, LMNP, démembrement : la place de la pierre dans une stratégie retraite équilibrée.",
+  },
+  {
+    to: "/strategies/decumulation",
+    kicker: "Brique 05",
+    title: "Décumulation",
+    text: "Convertir un capital en revenus sans se tromper d'ordre, de timing ni de fiscalité. Le sujet oublié.",
   },
 ];
 
@@ -41,18 +42,19 @@ export default function Home() {
       {/* HERO */}
       <section className="hero">
         <div className="container">
-          <span className="eyebrow">Conseil retraite sur mesure</span>
-          <h1>Construisez votre capital retraite avec méthode.</h1>
+          <span className="eyebrow">Retraite par capitalisation</span>
+          <h1>Construire sa retraite par capitalisation, avec méthode.</h1>
           <p className="sub">
-            Vous avez travaillé dur. Votre retraite mérite une stratégie — pas un produit vendu à
-            la va-vite.
+            La retraite par répartition reste la base. La capitalisation sert à financer l'écart
+            avec le niveau de vie que vous visez : comprendre, comparer, puis agir — sans promesse
+            de rendement et en regardant les risques en face.
           </p>
           <div className="hero-ctas">
             <Link to="/bilan-retraite" className="btn btn-primary">
               Faire mon bilan retraite gratuit
             </Link>
-            <Link to="/contact" className="btn btn-secondary">
-              Nous contacter
+            <Link to="/retraite-par-capitalisation" className="btn btn-secondary">
+              Explorer la démarche
             </Link>
           </div>
           <p style={{ marginTop: "1rem" }}>
@@ -75,6 +77,39 @@ export default function Home() {
               <strong>90 ans +</strong>
               <span>durer</span>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* PARCOURS 3 ÉTAPES + ENTRÉES */}
+      <section className="section section-ivoire">
+        <div className="container">
+          <ParcoursEtapes />
+          <div className="card-grid">
+            <Link to={PILIER} className="card">
+              <span className="card-kicker">Comprendre</span>
+              <h3>Retraite par capitalisation : le guide complet</h3>
+              <p>Définition, fonctionnement, limites et risques, et place de la capitalisation à côté de la répartition.</p>
+              <span className="card-more">Lire le guide →</span>
+            </Link>
+            <Link to="/guide/meilleure-enveloppe-retraite" className="card">
+              <span className="card-kicker">Comparer</span>
+              <h3>Quelle enveloppe pour quel objectif ?</h3>
+              <p>PER, assurance-vie, PEA, immobilier : un classement par objectif plutôt qu'un vainqueur unique.</p>
+              <span className="card-more">Voir le comparatif →</span>
+            </Link>
+            <Link to="/simulateur-retraite" className="card">
+              <span className="card-kicker">Agir</span>
+              <h3>Estimer l'écart à financer</h3>
+              <p>Un diagnostic en 3 minutes, hypothèses affichées : l'écart de revenus et l'effort d'épargne correspondant.</p>
+              <span className="card-more">Lancer le simulateur →</span>
+            </Link>
+            <Link to="/retraite-par-capitalisation" className="card">
+              <span className="card-kicker">Tout le site</span>
+              <h3>La carte de la démarche</h3>
+              <p>Les guides classés par étape de la décision et par profil : cadre, fonctionnaire, indépendant, couple.</p>
+              <span className="card-more">Ouvrir le hub →</span>
+            </Link>
           </div>
         </div>
       </section>
@@ -112,7 +147,7 @@ export default function Home() {
               <span className="card-kicker">Article phare — PEA</span>
               <h3>PEA : banque ou courtier en ligne ?</h3>
               <p>
-                Le même PEA peut coûter dix fois plus cher selon l'établissement. Droits de garde,
+                Le même PEA peut coûter nettement plus cher selon l'établissement. Droits de garde,
                 courtage, fonds maison : le comparatif pour choisir — ou transférer.
               </p>
               <span className="card-more">Lire l'enquête →</span>
@@ -147,8 +182,8 @@ export default function Home() {
       {/* PROBLÈME — 3 réalités */}
       <section className="section section-ivoire">
         <div className="container">
-          <span className="eyebrow">Trois réalités à regarder en face</span>
-          <h2>Ce que votre banque ne prend pas le temps de vous expliquer</h2>
+          <span className="eyebrow">Pourquoi capitaliser : trois constats</span>
+          <h2>Trois constats avant de commencer à épargner</h2>
           <div className="realites">
             <div className="realite">
               <span className="num">1</span>
@@ -165,7 +200,7 @@ export default function Home() {
               <p>
                 À effort d'épargne identique, un PER, une assurance-vie et un PEA ne produisent pas
                 le même résultat net. La fiscalité à l'entrée, pendant la vie du contrat et à la
-                sortie change la donne — parfois du simple au double sur le revenu réellement perçu.
+                sortie change la donne — avec un écart parfois important sur le revenu réellement perçu.
               </p>
             </div>
             <div className="realite">
@@ -184,8 +219,8 @@ export default function Home() {
       {/* LES 5 STRATÉGIES */}
       <section className="section">
         <div className="container">
-          <span className="eyebrow">La méthode avant le produit</span>
-          <h2>Cinq stratégies, un seul bon ordre : le vôtre</h2>
+          <span className="eyebrow">Les briques d'une retraite par capitalisation</span>
+          <h2>Cinq briques, un seul bon ordre : le vôtre</h2>
           <p style={{ maxWidth: "640px" }}>
             Aucune de ces briques n'est bonne ou mauvaise en soi. Ce qui compte, c'est leur
             articulation avec votre âge, votre tranche d'imposition, votre horizon et votre besoin
@@ -197,12 +232,12 @@ export default function Home() {
                 <span className="card-kicker">{s.kicker}</span>
                 <h3>{s.title}</h3>
                 <p>{s.text}</p>
-                <span className="card-more">Comprendre cette stratégie →</span>
+                <span className="card-more">Comprendre cette brique →</span>
               </Link>
             ))}
             <Link to="/strategies" className="card">
               <span className="card-kicker">Vue d'ensemble</span>
-              <h3>Les 5 stratégies comparées</h3>
+              <h3>Les 5 briques comparées</h3>
               <p>Comment ces briques s'articulent selon votre profil — et par où commencer.</p>
               <span className="card-more">Voir le panorama →</span>
             </Link>
@@ -214,11 +249,8 @@ export default function Home() {
       <section className="section section-ivoire">
         <div className="container">
           <span className="eyebrow">Pourquoi nous faire confiance</span>
-          <h2>Un conseil qui montre son travail</h2>
-          <ul className="reassurance-list">
-            <li>Aucun produit maison, aucune gamme à écouler.</li>
-            <li>EXP Capital, SASU au capital de 1 000 €, RCS Versailles 987 986 247, ORIAS n° 25005915.</li>
-          </ul>
+          <h2>Un site qui montre son travail</h2>
+          <ConfianceBloc />
           <p style={{ marginTop: "1.5rem" }}>
             Notre cabinet de conseil patrimonial global :{" "}
             <a href="https://rempartfinancier.fr" target="_blank" rel="noopener noreferrer">
@@ -243,7 +275,7 @@ export default function Home() {
             <Link to="/guide/combien-faut-il-epargner-pour-la-retraite" className="card">
               <span className="card-kicker">Guide</span>
               <h3>Combien faut-il vraiment épargner pour la retraite ?</h3>
-              <p>La question n°1 — avec des ordres de grandeur honnêtes, pas un chiffre magique.</p>
+              <p>Une question très fréquente — avec des ordres de grandeur honnêtes, pas un chiffre magique.</p>
               <span className="card-more">Lire le guide →</span>
             </Link>
             <Link to="/guide/per-vs-assurance-vie-retraite" className="card">

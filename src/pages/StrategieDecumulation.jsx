@@ -1,3 +1,4 @@
+import { BriqueBandeau } from "../components/Parcours.jsx";
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import { TableRenteVsRetraits } from "../components/Simulateurs.jsx";
 import {
@@ -29,6 +30,7 @@ export default function StrategieDecumulation() {
           </p>
         </div>
       </section>
+      <BriqueBandeau id="decumulation" />
 
       <section className="section">
         <div className="container prose">

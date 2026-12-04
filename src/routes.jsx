@@ -1,21 +1,33 @@
 // Source de vérité unique : routes, métadonnées SEO, fils d'Ariane.
 // Utilisée par l'app (client + SSR) ET par scripts/prerender.mjs.
 
+import { FAQ as FAQ_PILIER } from "./lib/capitalisation-faq/pilier.js";
+import { FAQ as FAQ_REPARTITION_VS } from "./lib/capitalisation-faq/repartition-vs.js";
+import { FAQ as FAQ_FRANCE } from "./lib/capitalisation-faq/france.js";
+import { FAQ as FAQ_PAYS } from "./lib/capitalisation-faq/pays.js";
+import { FAQ as FAQ_DANGER } from "./lib/capitalisation-faq/danger.js";
+import { FAQ as FAQ_COMBIEN } from "./lib/capitalisation-faq/combien.js";
+import { FAQ as FAQ_RISQUES } from "./lib/capitalisation-faq/risques.js";
+import { FAQ as FAQ_FISCALITE } from "./lib/capitalisation-faq/fiscalite.js";
+import { FAQ as FAQ_STATUTS } from "./lib/capitalisation-faq/statuts.js";
+import { FAQ as FAQ_PLAN } from "./lib/capitalisation-faq/plan.js";
+
 export const SITE_URL = "https://www.capitalretraite.com";
 
 export const routesMeta = [
   {
     path: "/",
-    title: "Capital Retraite — Construisez votre capital retraite avec méthode",
+    title: "Retraite par capitalisation : comprendre, comparer, agir",
     description:
-      "Conseil retraite sur mesure pour cadres et fonctionnaires de 45 à 60 ans : PER, assurance-vie, PEA, décumulation, immobilier. Bilan retraite gratuit en 15 minutes.",
+      "Construire sa retraite par capitalisation en complément de la répartition : guides, comparatifs PER, assurance-vie, PEA, simulateur et bilan gratuit.",
+    jsonLd: "home",
     breadcrumb: null,
   },
   {
     path: "/bilan-retraite",
-    title: "Bilan retraite personnalisé gratuit — Capital Retraite",
+    title: "Bilan retraite capitalisation gratuit en 15 minutes",
     description:
-      "Un audit de votre situation retraite en 15 minutes par visio : lacune de revenus projetée, enveloppes sous-utilisées, optimisations immédiates. Gratuit, sans engagement.",
+      "Un échange de 15 minutes en visio pour situer votre retraite par capitalisation : écart à financer, enveloppes existantes, pistes. Gratuit, sans engagement.",
     breadcrumb: [["Accueil", "/"], ["Bilan retraite", "/bilan-retraite"]],
   },
   {
@@ -34,9 +46,9 @@ export const routesMeta = [
   },
   {
     path: "/strategies",
-    title: "5 stratégies pour construire votre capital retraite",
+    title: "Les 5 briques d'une retraite par capitalisation",
     description:
-      "PER, assurance-vie, PEA, décumulation, immobilier : cinq stratégies retraite expliquées sans jargon. Le bon choix dépend de votre âge, de votre TMI et de votre horizon.",
+      "PER, assurance-vie, PEA, immobilier, décumulation : les cinq briques d'une retraite par capitalisation, comparées selon votre âge, votre TMI et votre horizon.",
     breadcrumb: [["Accueil", "/"], ["Stratégies", "/strategies"]],
   },
   {
@@ -1327,6 +1339,329 @@ export const routesMeta = [
       ["Accueil", "/"],
       ["Guides", "/guides"],
       ["SCPI en démembrement temporaire avant la retraite", "/guide/scpi-demembrement-temporaire-retraite"],
+    ],
+  },
+  {
+    path: "/retraite-par-capitalisation",
+    title: "Retraite par capitalisation : étapes, profils et guides",
+    description:
+      "Construire une retraite par capitalisation : comprendre, chiffrer, comparer les enveloppes, mettre en place, décaisser. Guides par étape et profil.",
+    breadcrumb: [["Accueil", "/"], ["Retraite par capitalisation", "/retraite-par-capitalisation"]],
+    jsonLd: "hub",
+  },
+  {
+    path: "/accompagnement-retraite-capitalisation",
+    title: "Accompagnement retraite par capitalisation — Capital Retraite",
+    description:
+      "Construire sa retraite par capitalisation avec un accompagnement : étapes, livrables, inclus et non inclus, questions fréquentes. Sans promesse de rendement.",
+    breadcrumb: [["Accueil", "/"], ["Accompagnement", "/accompagnement-retraite-capitalisation"]],
+    jsonLd: "offre",
+  },
+  {
+    path: "/comment-nous-travaillons",
+    title: "Comment nous travaillons : méthode et rémunération",
+    description:
+      "Notre méthode, la façon dont nous sommes rémunérés et les conflits d'intérêts possibles, à connaître avant de nous confier un dossier retraite.",
+    breadcrumb: [["Accueil", "/"], ["Comment nous travaillons", "/comment-nous-travaillons"]],
+  },
+  {
+    path: "/pour-qui-retraite-capitalisation",
+    title: "Retraite par capitalisation : pour qui, pour qui pas ?",
+    description:
+      "La retraite par capitalisation est-elle adaptée à votre situation ? Profils concernés, cas où ce n'est pas la priorité, questions à se poser avant de commencer.",
+    breadcrumb: [["Accueil", "/"], ["Pour qui, pour qui pas", "/pour-qui-retraite-capitalisation"]],
+  },
+  {
+    path: "/guide/retraite-par-capitalisation-guide-complet",
+    title: "Retraite par capitalisation : le guide complet (2026)",
+    h1: "Retraite par capitalisation : le guide complet",
+    description:
+      "Définition, fonctionnement, enveloppes en France, pays étrangers, risques, fiscalité et plan d'action : le guide complet de la retraite par capitalisation.",
+    datePublished: "2026-12-01",
+    dateModified: "2026-12-01",
+    faq: FAQ_PILIER,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Retraite par capitalisation : le guide complet", "/guide/retraite-par-capitalisation-guide-complet"],
+    ],
+  },
+  {
+    path: "/guide/capitalisation-ou-repartition-differences-risques",
+    title: "Capitalisation ou répartition : différences et risques",
+    h1: "Capitalisation ou répartition : différences, rendement, risques",
+    description:
+      "Répartition ou capitalisation : principes, rendement, risques, transition. Tableau comparatif honnête et sans parti pris, avec les sources officielles.",
+    datePublished: "2026-12-01",
+    dateModified: "2026-12-01",
+    faq: FAQ_REPARTITION_VS,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Capitalisation ou répartition : différences et risques", "/guide/capitalisation-ou-repartition-differences-risques"],
+    ],
+  },
+  {
+    path: "/guide/retraite-par-capitalisation-en-france-quelles-enveloppes",
+    title: "Retraite par capitalisation en France : quelles enveloppes ?",
+    h1: "Retraite par capitalisation en France : quelles enveloppes ?",
+    description:
+      "Existe-t-elle en France ? PER, épargne salariale, RAFP, assurance-vie, PEA, immobilier : le tableau des enveloppes de capitalisation et leurs limites.",
+    datePublished: "2026-12-01",
+    dateModified: "2026-12-01",
+    faq: FAQ_FRANCE,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Retraite par capitalisation en France : quelles enveloppes ?", "/guide/retraite-par-capitalisation-en-france-quelles-enveloppes"],
+    ],
+  },
+  {
+    path: "/guide/retraite-par-capitalisation-pays-etrangers-enseignements",
+    title: "Retraite par capitalisation à l'étranger : pays et leçons",
+    h1: "Retraite par capitalisation à l'étranger : pays et enseignements",
+    description:
+      "Pays-Bas, Danemark, Suède, Royaume-Uni, Australie, Chili : actifs des fonds de pension, taux de remplacement OCDE et enseignements prudents pour la France.",
+    datePublished: "2026-12-01",
+    dateModified: "2026-12-01",
+    faq: FAQ_PAYS,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Retraite par capitalisation à l'étranger : pays et leçons", "/guide/retraite-par-capitalisation-pays-etrangers-enseignements"],
+    ],
+  },
+  {
+    path: "/guide/retraite-par-repartition-est-elle-en-danger-ce-que-dit-le-cor",
+    title: "Retraite par répartition en danger ? Ce que dit le COR",
+    h1: "La retraite par répartition est-elle en danger ? Ce que dit le COR",
+    description:
+      "Déficit projeté, âge de départ, ratio actifs/retraités : ce que disent le COR et les chiffres officiels sur l'avenir de la répartition, avec leurs incertitudes.",
+    datePublished: "2026-12-01",
+    dateModified: "2026-12-01",
+    faq: FAQ_DANGER,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Retraite par répartition en danger ? Ce que dit le COR", "/guide/retraite-par-repartition-est-elle-en-danger-ce-que-dit-le-cor"],
+    ],
+  },
+  {
+    path: "/guide/combien-capitaliser-pour-sa-retraite-selon-age-et-revenu",
+    title: "Combien capitaliser pour sa retraite ? 3 scénarios chiffrés",
+    h1: "Combien capitaliser pour sa retraite : trois scénarios chiffrés",
+    description:
+      "Sans compter sur la pension : capital à constituer et effort mensuel selon l'âge, pour un rendement réel de 0, 2 ou 4 % par an, avec trois cas types.",
+    datePublished: "2026-12-01",
+    dateModified: "2026-12-01",
+    faq: FAQ_COMBIEN,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Combien capitaliser pour sa retraite : trois scénarios", "/guide/combien-capitaliser-pour-sa-retraite-selon-age-et-revenu"],
+    ],
+  },
+  {
+    path: "/guide/risques-retraite-par-capitalisation-inflation-krach-longevite",
+    title: "Risques de la retraite par capitalisation : inflation, krach",
+    h1: "Risques de la retraite par capitalisation : inflation, krach, longévité",
+    description:
+      "Inflation, krach, ordre des rendements, longévité, frais, changement de règles : les risques d'une retraite par capitalisation, et comment les réduire.",
+    datePublished: "2026-12-01",
+    dateModified: "2026-12-01",
+    faq: FAQ_RISQUES,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Risques de la retraite par capitalisation : inflation, krach", "/guide/risques-retraite-par-capitalisation-inflation-krach-longevite"],
+    ],
+  },
+  {
+    path: "/guide/fiscalite-retraite-par-capitalisation-per-assurance-vie-pea",
+    title: "Fiscalité de la retraite par capitalisation : PER, AV, PEA",
+    h1: "Fiscalité de la retraite par capitalisation : PER, assurance-vie, PEA",
+    description:
+      "Déduction à l'entrée, imposition à la sortie : fiscalité comparée du PER, de l'assurance-vie et du PEA, avec les prélèvements sociaux de 18,6 % et 17,2 %.",
+    datePublished: "2026-12-01",
+    dateModified: "2026-12-01",
+    faq: FAQ_FISCALITE,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Fiscalité de la retraite par capitalisation : PER, AV, PEA", "/guide/fiscalite-retraite-par-capitalisation-per-assurance-vie-pea"],
+    ],
+  },
+  {
+    path: "/guide/capitalisation-retraite-fonctionnaires-independants-cadres",
+    title: "Capitaliser sa retraite : fonctionnaire, indépendant, cadre",
+    h1: "Capitaliser sa retraite : fonctionnaires, indépendants, cadres",
+    description:
+      "RAFP et PER, anciens contrats Madelin, Agirc-Arrco : compléter sa retraite par capitalisation selon son statut : fonctionnaire, indépendant ou cadre.",
+    datePublished: "2026-12-01",
+    dateModified: "2026-12-01",
+    faq: FAQ_STATUTS,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Capitaliser sa retraite : fonctionnaire, indépendant, cadre", "/guide/capitalisation-retraite-fonctionnaires-independants-cadres"],
+    ],
+  },
+  {
+    path: "/guide/construire-sa-retraite-par-capitalisation-plan-pas-a-pas",
+    title: "Construire sa retraite par capitalisation : plan pas à pas",
+    h1: "Construire sa retraite par capitalisation : plan pas à pas",
+    description:
+      "Les étapes pour capitaliser en vue de la retraite : objectif, enveloppes, ETF, SCPI, LMNP, couple, erreurs fréquentes et check-list, sans promesse de rendement.",
+    datePublished: "2026-12-01",
+    dateModified: "2026-12-01",
+    faq: FAQ_PLAN,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Construire sa retraite par capitalisation : plan pas à pas", "/guide/construire-sa-retraite-par-capitalisation-plan-pas-a-pas"],
+    ],
+  },
+  {
+    path: "/guide/combien-coute-une-retraite-par-capitalisation",
+    title: "Combien coûte une retraite par capitalisation ? Frais réels",
+    description:
+      "Frais d'entrée, de gestion, de supports, de conseil et fiscalité de sortie : le coût global d'un plan de capitalisation, chiffré sur 20 ans à 300 €/mois.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Coût d'une retraite par capitalisation", "/guide/combien-coute-une-retraite-par-capitalisation"],
+    ],
+  },
+  {
+    path: "/guide/frais-de-gestion-effet-sur-20-ans-epargne-retraite",
+    title: "Frais de gestion : effet sur 20 ans d'épargne retraite",
+    description:
+      "Capital final selon les frais (0,3 à 2,5 %) et l'horizon (10, 20, 30 ans) à 300 €/mois : part absorbée, règle du point de frais, lecture d'un relevé.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Effet des frais sur 20 ans", "/guide/frais-de-gestion-effet-sur-20-ans-epargne-retraite"],
+    ],
+  },
+  {
+    path: "/guide/sept-erreurs-plan-capitalisation-retraite",
+    title: "7 erreurs d'un plan de capitalisation retraite : coût et parade",
+    description:
+      "Commencer trop tard, frais élevés, 100 % fonds euros, vendre après une baisse, concentration, fiscalité, absence de réserve : coût chiffré et parade.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["7 erreurs de capitalisation", "/guide/sept-erreurs-plan-capitalisation-retraite"],
+    ],
+  },
+  {
+    path: "/guide/inconvenients-retraite-par-capitalisation",
+    title: "Inconvénients de la retraite par capitalisation : risques",
+    description:
+      "Risque de marché, de séquence, inflation, longévité, frais, PER bloqué : les inconvénients de la capitalisation, chiffrés, avec parades et limites.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Inconvénients de la capitalisation", "/guide/inconvenients-retraite-par-capitalisation"],
+    ],
+  },
+  {
+    path: "/guide/krach-avant-la-retraite-que-faire",
+    title: "Krach avant la retraite : que faire ? Scénarios chiffrés",
+    description:
+      "Une forte baisse juste avant le départ pèse sur votre capital. Scénarios chiffrés, effet de séquence, parades et check-list, sans promesse de rendement.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Krach avant la retraite", "/guide/krach-avant-la-retraite-que-faire"],
+    ],
+  },
+  {
+    path: "/guide/per-assurance-vie-pea-scpi-capitaliser-matrice-de-decision",
+    title: "PER, assurance-vie, PEA ou SCPI : matrice de décision",
+    description:
+      "PER, assurance-vie, PEA ou SCPI pour capitaliser : matrice sur dix critères, arbre de décision en cinq étapes et quatre cas chiffrés. Mise à jour décembre 2026.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Matrice de décision des enveloppes", "/guide/per-assurance-vie-pea-scpi-capitaliser-matrice-de-decision"],
+    ],
+  },
+  {
+    path: "/guide/capitalisation-individuelle-collective-fonds-de-pension",
+    title: "Capitalisation individuelle, collective, fonds de pension",
+    description:
+      "Capitalisation individuelle, collective ou fonds de pension : gouvernance, frais, abondement, portabilité, RAFP et risque comparés, avec exemples chiffrés.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Individuelle, collective, fonds de pension", "/guide/capitalisation-individuelle-collective-fonds-de-pension"],
+    ],
+  },
+  {
+    path: "/guide/capitaliser-immobilier-ou-bourse-retraite",
+    title: "Immobilier ou bourse pour la retraite : comparatif chiffré",
+    description:
+      "Bourse (ETF), locatif direct ou SCPI : frais, levier, liquidité, fiscalité et exemple chiffré sur 20 ans à capital égal, hypothèses affichées.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Immobilier ou bourse", "/guide/capitaliser-immobilier-ou-bourse-retraite"],
+    ],
+  },
+  {
+    path: "/guide/avis-per-retraite-ce-que-disent-les-chiffres",
+    title: "Avis PER retraite : ce que disent les chiffres",
+    description:
+      "Avis PER retraite : pourquoi les avis en ligne trompent, notre grille de notation sur 5 critères, chiffres d'adoption officiels, limites et conflits d'intérêts.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Avis PER retraite", "/guide/avis-per-retraite-ce-que-disent-les-chiffres"],
+    ],
+  },
+  {
+    path: "/guide/avis-assurance-vie-retraite-ce-que-disent-les-chiffres",
+    title: "Avis assurance-vie retraite : ce que disent les chiffres",
+    description:
+      "Avis assurance-vie retraite : biais des avis en ligne, grille de notation sur 5 critères, fiscalité après 8 ans, transmission, limites et conflits d'intérêts.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Avis assurance-vie retraite", "/guide/avis-assurance-vie-retraite-ce-que-disent-les-chiffres"],
+    ],
+  },
+  {
+    path: "/guide/avis-fonds-euros-etf-monde-scpi-retraite",
+    title: "Avis fonds en euros, ETF monde, SCPI pour la retraite",
+    description:
+      "Avis fonds en euros, ETF monde, SCPI pour la retraite : grille de notation en 5 critères, ordres de grandeur de rendement, frais, risques, aucun produit nommé.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Avis fonds euros, ETF monde, SCPI", "/guide/avis-fonds-euros-etf-monde-scpi-retraite"],
+    ],
+  },
+  {
+    path: "/guide/meilleures-facons-de-capitaliser-pour-sa-retraite-selon-son-profil",
+    title: "Meilleures façons de capitaliser pour sa retraite selon profil",
+    description:
+      "Meilleures façons de capitaliser pour sa retraite : 5 profils chiffrés (cadre, fonctionnaire, indépendant, 58 ans, couple), briques, priorités, limites.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Meilleures façons de capitaliser, par profil", "/guide/meilleures-facons-de-capitaliser-pour-sa-retraite-selon-son-profil"],
+    ],
+  },
+  {
+    path: "/guide/choisir-per-assurance-vie-courtier-pea-scpi-grille-de-notation",
+    title: "Choisir un PER, assurance-vie, courtier PEA, SCPI : grille",
+    description:
+      "Grille de notation sur 100 points pour choisir un PER, une assurance-vie, un courtier PEA ou une SCPI : critères, seuils, exemples fictifs, fiche à remplir.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Grille de notation PER, assurance-vie, PEA, SCPI", "/guide/choisir-per-assurance-vie-courtier-pea-scpi-grille-de-notation"],
     ],
   },
   {

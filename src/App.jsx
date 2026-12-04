@@ -4,6 +4,10 @@ import { getMeta } from "./routes.jsx";
 import Layout from "./components/Layout.jsx";
 
 import Home from "./pages/Home.jsx";
+import RetraiteCapitalisation from "./pages/RetraiteCapitalisation.jsx";
+import AccompagnementCapitalisation from "./pages/AccompagnementCapitalisation.jsx";
+import CommentNousTravaillons from "./pages/CommentNousTravaillons.jsx";
+import PourQuiCapitalisation from "./pages/PourQuiCapitalisation.jsx";
 import BilanRetraite from "./pages/BilanRetraite.jsx";
 import LeadMagnetAuditAssuranceVie from "./pages/LeadMagnetAuditAssuranceVie.jsx";
 import SimulateurRetraite from "./pages/SimulateurRetraite.jsx";
@@ -96,6 +100,19 @@ import GuideModifierClauseBeneficiaire from "./pages/GuideModifierClauseBenefici
 import GuidePretViagerHypothecaire from "./pages/GuidePretViagerHypothecaire.jsx";
 import GuideVendreResidencePrincipale from "./pages/GuideVendreResidencePrincipale.jsx";
 import GuideScpiDemembrementTemporaire from "./pages/GuideScpiDemembrementTemporaire.jsx";
+import GuideCoutCapitalisation from "./pages/GuideCoutCapitalisation.jsx";
+import GuideFraisEffet20Ans from "./pages/GuideFraisEffet20Ans.jsx";
+import GuideSeptErreursCapitalisation from "./pages/GuideSeptErreursCapitalisation.jsx";
+import GuideInconvenientsCapitalisation from "./pages/GuideInconvenientsCapitalisation.jsx";
+import GuideKrachAvantRetraite from "./pages/GuideKrachAvantRetraite.jsx";
+import GuideMatriceCapitalisation from "./pages/GuideMatriceCapitalisation.jsx";
+import GuideCapitalisationIndivCollective from "./pages/GuideCapitalisationIndivCollective.jsx";
+import GuideImmobilierOuBourseCapitalisation from "./pages/GuideImmobilierOuBourseCapitalisation.jsx";
+import GuideAvisPer from "./pages/GuideAvisPer.jsx";
+import GuideAvisAssuranceVie from "./pages/GuideAvisAssuranceVie.jsx";
+import GuideAvisFondsEurosEtfScpi from "./pages/GuideAvisFondsEurosEtfScpi.jsx";
+import GuideMeilleuresFacons from "./pages/GuideMeilleuresFacons.jsx";
+import GuideGrilleChoix from "./pages/GuideGrilleChoix.jsx";
 import GuideRetraiteProgressiveOuCumul from "./pages/GuideRetraiteProgressiveOuCumul.jsx";
 import GuideCombienRetirerCapital from "./pages/GuideCombienRetirerCapital.jsx";
 import GuideCapitalCompleterPension from "./pages/GuideCapitalCompleterPension.jsx";
@@ -124,6 +141,16 @@ import GuideAvFondsEurosUc55Ans from "./pages/GuideAvFondsEurosUc55Ans.jsx";
 import GuideCompleterRetraiteSansPer from "./pages/GuideCompleterRetraiteSansPer.jsx";
 import GuideRetraiteCoupleTransmission from "./pages/GuideRetraiteCoupleTransmission.jsx";
 import GuideRetraiteCadreOuFonctionnaire from "./pages/GuideRetraiteCadreOuFonctionnaire.jsx";
+import GuidePilierCapitalisation from "./pages/GuidePilierCapitalisation.jsx";
+import GuideCapitalisationOuRepartition from "./pages/GuideCapitalisationOuRepartition.jsx";
+import GuideCapitalisationFrance from "./pages/GuideCapitalisationFrance.jsx";
+import GuideCapitalisationPaysEtrangers from "./pages/GuideCapitalisationPaysEtrangers.jsx";
+import GuideRepartitionEnDanger from "./pages/GuideRepartitionEnDanger.jsx";
+import GuideCombienCapitaliser from "./pages/GuideCombienCapitaliser.jsx";
+import GuideRisquesCapitalisation from "./pages/GuideRisquesCapitalisation.jsx";
+import GuideFiscaliteCapitalisation from "./pages/GuideFiscaliteCapitalisation.jsx";
+import GuideCapitalisationStatuts from "./pages/GuideCapitalisationStatuts.jsx";
+import GuidePlanCapitalisation from "./pages/GuidePlanCapitalisation.jsx";
 import GuidePilierPreparerRetraite from "./pages/GuidePilierPreparerRetraite.jsx";
 import GuidePilierImmobilierRetraite from "./pages/GuidePilierImmobilierRetraite.jsx";
 import Contact from "./pages/Contact.jsx";
@@ -246,6 +273,16 @@ export default function App() {
           <Route path="/guide/completer-sa-retraite-sans-per" element={<GuideCompleterRetraiteSansPer />} />
           <Route path="/guide/epargne-retraite-en-couple-et-transmission" element={<GuideRetraiteCoupleTransmission />} />
           <Route path="/guide/retraite-cadre-ou-fonctionnaire-comparaison" element={<GuideRetraiteCadreOuFonctionnaire />} />
+          <Route path="/guide/retraite-par-capitalisation-guide-complet" element={<GuidePilierCapitalisation />} />
+          <Route path="/guide/capitalisation-ou-repartition-differences-risques" element={<GuideCapitalisationOuRepartition />} />
+          <Route path="/guide/retraite-par-capitalisation-en-france-quelles-enveloppes" element={<GuideCapitalisationFrance />} />
+          <Route path="/guide/retraite-par-capitalisation-pays-etrangers-enseignements" element={<GuideCapitalisationPaysEtrangers />} />
+          <Route path="/guide/retraite-par-repartition-est-elle-en-danger-ce-que-dit-le-cor" element={<GuideRepartitionEnDanger />} />
+          <Route path="/guide/combien-capitaliser-pour-sa-retraite-selon-age-et-revenu" element={<GuideCombienCapitaliser />} />
+          <Route path="/guide/risques-retraite-par-capitalisation-inflation-krach-longevite" element={<GuideRisquesCapitalisation />} />
+          <Route path="/guide/fiscalite-retraite-par-capitalisation-per-assurance-vie-pea" element={<GuideFiscaliteCapitalisation />} />
+          <Route path="/guide/capitalisation-retraite-fonctionnaires-independants-cadres" element={<GuideCapitalisationStatuts />} />
+          <Route path="/guide/construire-sa-retraite-par-capitalisation-plan-pas-a-pas" element={<GuidePlanCapitalisation />} />
           <Route path="/guide/preparer-sa-retraite-guide-complet" element={<GuidePilierPreparerRetraite />} />
           <Route path="/guide/immobilier-et-retraite-guide-complet" element={<GuidePilierImmobilierRetraite />} />
           <Route path="/guide/ouvrir-un-per-etapes-documents-delais" element={<GuideOuvrirPerEtapes />} />
@@ -288,6 +325,23 @@ export default function App() {
           <Route path="/guide/pret-viager-hypothecaire-ou-viager-retraite" element={<GuidePretViagerHypothecaire />} />
           <Route path="/guide/vendre-sa-residence-principale-completer-retraite" element={<GuideVendreResidencePrincipale />} />
           <Route path="/guide/scpi-demembrement-temporaire-retraite" element={<GuideScpiDemembrementTemporaire />} />
+          <Route path="/retraite-par-capitalisation" element={<RetraiteCapitalisation />} />
+          <Route path="/accompagnement-retraite-capitalisation" element={<AccompagnementCapitalisation />} />
+          <Route path="/comment-nous-travaillons" element={<CommentNousTravaillons />} />
+          <Route path="/pour-qui-retraite-capitalisation" element={<PourQuiCapitalisation />} />
+          <Route path="/guide/combien-coute-une-retraite-par-capitalisation" element={<GuideCoutCapitalisation />} />
+          <Route path="/guide/frais-de-gestion-effet-sur-20-ans-epargne-retraite" element={<GuideFraisEffet20Ans />} />
+          <Route path="/guide/sept-erreurs-plan-capitalisation-retraite" element={<GuideSeptErreursCapitalisation />} />
+          <Route path="/guide/inconvenients-retraite-par-capitalisation" element={<GuideInconvenientsCapitalisation />} />
+          <Route path="/guide/krach-avant-la-retraite-que-faire" element={<GuideKrachAvantRetraite />} />
+          <Route path="/guide/per-assurance-vie-pea-scpi-capitaliser-matrice-de-decision" element={<GuideMatriceCapitalisation />} />
+          <Route path="/guide/capitalisation-individuelle-collective-fonds-de-pension" element={<GuideCapitalisationIndivCollective />} />
+          <Route path="/guide/capitaliser-immobilier-ou-bourse-retraite" element={<GuideImmobilierOuBourseCapitalisation />} />
+          <Route path="/guide/avis-per-retraite-ce-que-disent-les-chiffres" element={<GuideAvisPer />} />
+          <Route path="/guide/avis-assurance-vie-retraite-ce-que-disent-les-chiffres" element={<GuideAvisAssuranceVie />} />
+          <Route path="/guide/avis-fonds-euros-etf-monde-scpi-retraite" element={<GuideAvisFondsEurosEtfScpi />} />
+          <Route path="/guide/meilleures-facons-de-capitaliser-pour-sa-retraite-selon-son-profil" element={<GuideMeilleuresFacons />} />
+          <Route path="/guide/choisir-per-assurance-vie-courtier-pea-scpi-grille-de-notation" element={<GuideGrilleChoix />} />
           <Route path="*" element={<Home />} />
         </Routes>
       </Layout>
