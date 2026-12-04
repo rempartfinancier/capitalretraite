@@ -182,26 +182,28 @@ export default function GuideRetraiteCoupleTransmission() {
             déclaration.
           </p>
           <p>
-            L'avantage fiscal à l'entrée est proportionnel à la TMI de celui qui déduit. Illustration
+            L'avantage fiscal à l'entrée est proportionnel à la TMI du foyer fiscal. Un couple marié ou pacsé,
+            imposé ensemble, n'a qu'une seule TMI : l'économie est la même quel que soit le conjoint qui verse.
+            Deux TMI différentes ne se rencontrent que chez des concubins, imposés séparément. Illustration
             avec un versement de {euros(C.versementPerExemple)} :
           </p>
           <div className="table-scroll">
             <table>
               <thead>
                 <tr>
-                  <th>Qui déduit le versement ?</th>
+                  <th>Situation</th>
                   <th>TMI retenue</th>
                   <th>Réduction d'impôt à l'entrée</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td>Conjoint le mieux rémunéré</td>
+                  <td>Couple marié ou pacsé (foyer unique, TMI du foyer en exemple), quel que soit le conjoint qui verse</td>
                   <td>{pct(C.tmiConjointHaut)}</td>
                   <td>{euros(economieImpot(C.versementPerExemple, C.tmiConjointHaut))}</td>
                 </tr>
                 <tr>
-                  <td>Conjoint le moins bien rémunéré</td>
+                  <td>Concubin imposé séparément, faible TMI en exemple</td>
                   <td>{pct(C.tmiConjointBas)}</td>
                   <td>{euros(economieImpot(C.versementPerExemple, C.tmiConjointBas))}</td>
                 </tr>
@@ -209,13 +211,12 @@ export default function GuideRetraiteCoupleTransmission() {
             </table>
           </div>
           <p>
-            L'écart est de {euros(ecartTmi)} pour {euros(C.versementPerExemple)} versés. Mais ce
+            Pour des concubins, l'écart entre une TMI de {pct(C.tmiConjointHaut)} et de {pct(C.tmiConjointBas)} est de {euros(ecartTmi)} pour {euros(C.versementPerExemple)} versés. Mais ce
             n'est qu'une face du calcul : l'économie d'impôt est un report de fiscalité, car la
             sortie, en capital comme en rente, est imposée selon les règles propres au PER (voir{" "}
-            <a href="/guide/fiscalite-sortie-per">la fiscalité à la sortie du PER</a>). Le PER ouvert
-            au nom du conjoint le moins imposé peut paraître moins avantageux à l'entrée ; il peut
-            l'être davantage si ce même conjoint a une retraite plus faible et sortira donc, plus
-            tard, dans une tranche plus basse. Ce raisonnement est conditionnel : il suppose des
+            <a href="/guide/fiscalite-sortie-per">la fiscalité à la sortie du PER</a>). Pour un couple marié
+            ou pacsé, la sortie est elle aussi imposée au niveau du foyer ; pour des concubins, un PER ouvert
+            au nom de celui qui sera le moins imposé à la retraite peut être plus avantageux. Ce raisonnement est conditionnel : il suppose des
             hypothèses sur les revenus futurs, impossibles à garantir.
           </p>
           <p>

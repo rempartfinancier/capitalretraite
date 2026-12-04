@@ -1,6 +1,17 @@
 // Source de vérité unique : routes, métadonnées SEO, fils d'Ariane.
 // Utilisée par l'app (client + SSR) ET par scripts/prerender.mjs.
 
+import { FAQ as FAQ_PILIER } from "./lib/capitalisation-faq/pilier.js";
+import { FAQ as FAQ_REPARTITION_VS } from "./lib/capitalisation-faq/repartition-vs.js";
+import { FAQ as FAQ_FRANCE } from "./lib/capitalisation-faq/france.js";
+import { FAQ as FAQ_PAYS } from "./lib/capitalisation-faq/pays.js";
+import { FAQ as FAQ_DANGER } from "./lib/capitalisation-faq/danger.js";
+import { FAQ as FAQ_COMBIEN } from "./lib/capitalisation-faq/combien.js";
+import { FAQ as FAQ_RISQUES } from "./lib/capitalisation-faq/risques.js";
+import { FAQ as FAQ_FISCALITE } from "./lib/capitalisation-faq/fiscalite.js";
+import { FAQ as FAQ_STATUTS } from "./lib/capitalisation-faq/statuts.js";
+import { FAQ as FAQ_PLAN } from "./lib/capitalisation-faq/plan.js";
+
 export const SITE_URL = "https://www.capitalretraite.com";
 
 export const routesMeta = [
@@ -1359,6 +1370,156 @@ export const routesMeta = [
     description:
       "La retraite par capitalisation est-elle adaptée à votre situation ? Profils concernés, cas où ce n'est pas la priorité, questions à se poser avant de commencer.",
     breadcrumb: [["Accueil", "/"], ["Pour qui, pour qui pas", "/pour-qui-retraite-capitalisation"]],
+  },
+  {
+    path: "/guide/retraite-par-capitalisation-guide-complet",
+    title: "Retraite par capitalisation : le guide complet (2026)",
+    h1: "Retraite par capitalisation : le guide complet",
+    description:
+      "Définition, fonctionnement, enveloppes en France, pays étrangers, risques, fiscalité et plan d'action : le guide complet de la retraite par capitalisation.",
+    datePublished: "2026-12-01",
+    dateModified: "2026-12-01",
+    faq: FAQ_PILIER,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Retraite par capitalisation : le guide complet", "/guide/retraite-par-capitalisation-guide-complet"],
+    ],
+  },
+  {
+    path: "/guide/capitalisation-ou-repartition-differences-risques",
+    title: "Capitalisation ou répartition : différences et risques",
+    h1: "Capitalisation ou répartition : différences, rendement, risques",
+    description:
+      "Répartition ou capitalisation : principes, rendement, risques, transition. Tableau comparatif honnête et sans parti pris, avec les sources officielles.",
+    datePublished: "2026-12-01",
+    dateModified: "2026-12-01",
+    faq: FAQ_REPARTITION_VS,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Capitalisation ou répartition : différences et risques", "/guide/capitalisation-ou-repartition-differences-risques"],
+    ],
+  },
+  {
+    path: "/guide/retraite-par-capitalisation-en-france-quelles-enveloppes",
+    title: "Retraite par capitalisation en France : quelles enveloppes ?",
+    h1: "Retraite par capitalisation en France : quelles enveloppes ?",
+    description:
+      "Existe-t-elle en France ? PER, épargne salariale, RAFP, assurance-vie, PEA, immobilier : le tableau des enveloppes de capitalisation et leurs limites.",
+    datePublished: "2026-12-01",
+    dateModified: "2026-12-01",
+    faq: FAQ_FRANCE,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Retraite par capitalisation en France : quelles enveloppes ?", "/guide/retraite-par-capitalisation-en-france-quelles-enveloppes"],
+    ],
+  },
+  {
+    path: "/guide/retraite-par-capitalisation-pays-etrangers-enseignements",
+    title: "Retraite par capitalisation à l'étranger : pays et leçons",
+    h1: "Retraite par capitalisation à l'étranger : pays et enseignements",
+    description:
+      "Pays-Bas, Danemark, Suède, Royaume-Uni, Australie, Chili : actifs des fonds de pension, taux de remplacement OCDE et enseignements prudents pour la France.",
+    datePublished: "2026-12-01",
+    dateModified: "2026-12-01",
+    faq: FAQ_PAYS,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Retraite par capitalisation à l'étranger : pays et leçons", "/guide/retraite-par-capitalisation-pays-etrangers-enseignements"],
+    ],
+  },
+  {
+    path: "/guide/retraite-par-repartition-est-elle-en-danger-ce-que-dit-le-cor",
+    title: "Retraite par répartition en danger ? Ce que dit le COR",
+    h1: "La retraite par répartition est-elle en danger ? Ce que dit le COR",
+    description:
+      "Déficit projeté, âge de départ, ratio actifs/retraités : ce que disent le COR et les chiffres officiels sur l'avenir de la répartition, avec leurs incertitudes.",
+    datePublished: "2026-12-01",
+    dateModified: "2026-12-01",
+    faq: FAQ_DANGER,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Retraite par répartition en danger ? Ce que dit le COR", "/guide/retraite-par-repartition-est-elle-en-danger-ce-que-dit-le-cor"],
+    ],
+  },
+  {
+    path: "/guide/combien-capitaliser-pour-sa-retraite-selon-age-et-revenu",
+    title: "Combien capitaliser pour sa retraite ? 3 scénarios chiffrés",
+    h1: "Combien capitaliser pour sa retraite : trois scénarios chiffrés",
+    description:
+      "Sans compter sur la pension : capital à constituer et effort mensuel selon l'âge, pour un rendement réel de 0, 2 ou 4 % par an, avec trois cas types.",
+    datePublished: "2026-12-01",
+    dateModified: "2026-12-01",
+    faq: FAQ_COMBIEN,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Combien capitaliser pour sa retraite : trois scénarios", "/guide/combien-capitaliser-pour-sa-retraite-selon-age-et-revenu"],
+    ],
+  },
+  {
+    path: "/guide/risques-retraite-par-capitalisation-inflation-krach-longevite",
+    title: "Risques de la retraite par capitalisation : inflation, krach",
+    h1: "Risques de la retraite par capitalisation : inflation, krach, longévité",
+    description:
+      "Inflation, krach, ordre des rendements, longévité, frais, changement de règles : les risques d'une retraite par capitalisation, et comment les réduire.",
+    datePublished: "2026-12-01",
+    dateModified: "2026-12-01",
+    faq: FAQ_RISQUES,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Risques de la retraite par capitalisation : inflation, krach", "/guide/risques-retraite-par-capitalisation-inflation-krach-longevite"],
+    ],
+  },
+  {
+    path: "/guide/fiscalite-retraite-par-capitalisation-per-assurance-vie-pea",
+    title: "Fiscalité de la retraite par capitalisation : PER, AV, PEA",
+    h1: "Fiscalité de la retraite par capitalisation : PER, assurance-vie, PEA",
+    description:
+      "Déduction à l'entrée, imposition à la sortie : fiscalité comparée du PER, de l'assurance-vie et du PEA, avec les prélèvements sociaux de 18,6 % et 17,2 %.",
+    datePublished: "2026-12-01",
+    dateModified: "2026-12-01",
+    faq: FAQ_FISCALITE,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Fiscalité de la retraite par capitalisation : PER, AV, PEA", "/guide/fiscalite-retraite-par-capitalisation-per-assurance-vie-pea"],
+    ],
+  },
+  {
+    path: "/guide/capitalisation-retraite-fonctionnaires-independants-cadres",
+    title: "Capitaliser sa retraite : fonctionnaire, indépendant, cadre",
+    h1: "Capitaliser sa retraite : fonctionnaires, indépendants, cadres",
+    description:
+      "RAFP et PER, anciens contrats Madelin, Agirc-Arrco : compléter sa retraite par capitalisation selon son statut : fonctionnaire, indépendant ou cadre.",
+    datePublished: "2026-12-01",
+    dateModified: "2026-12-01",
+    faq: FAQ_STATUTS,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Capitaliser sa retraite : fonctionnaire, indépendant, cadre", "/guide/capitalisation-retraite-fonctionnaires-independants-cadres"],
+    ],
+  },
+  {
+    path: "/guide/construire-sa-retraite-par-capitalisation-plan-pas-a-pas",
+    title: "Construire sa retraite par capitalisation : plan pas à pas",
+    h1: "Construire sa retraite par capitalisation : plan pas à pas",
+    description:
+      "Les étapes pour capitaliser en vue de la retraite : objectif, enveloppes, ETF, SCPI, LMNP, couple, erreurs fréquentes et check-list, sans promesse de rendement.",
+    datePublished: "2026-12-01",
+    dateModified: "2026-12-01",
+    faq: FAQ_PLAN,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Construire sa retraite par capitalisation : plan pas à pas", "/guide/construire-sa-retraite-par-capitalisation-plan-pas-a-pas"],
+    ],
   },
   {
     path: "/contact",
