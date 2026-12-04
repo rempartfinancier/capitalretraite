@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { getMeta } from "../routes.jsx";
+import { SITE_MAJ, PILIER } from "./Parcours.jsx";
 
 const HUB_URL = "https://rempartfinancier.fr";
 
@@ -29,9 +30,11 @@ function Header() {
           Menu
         </button>
         <nav id="main-nav" className={`main-nav${open ? " open" : ""}`} onClick={() => setOpen(false)}>
+          <Link to="/retraite-par-capitalisation">Capitalisation</Link>
           <Link to="/strategies">Stratégies</Link>
           <Link to="/simulateur-retraite">Simulateur</Link>
           <Link to="/guides">Guides</Link>
+          <Link to="/comment-nous-travaillons">Notre méthode</Link>
           <Link to="/contact">Contact</Link>
           <Link to="/bilan-retraite" className="btn btn-primary">
             Bilan retraite gratuit
@@ -63,6 +66,38 @@ function Footer() {
   return (
     <footer className="site-footer">
       <div className="container">
+        <div className="footer-cols">
+          <nav aria-label="Comprendre">
+            <h2>Comprendre</h2>
+            <ul>
+              <li><Link to="/retraite-par-capitalisation">Retraite par capitalisation</Link></li>
+              <li><Link to={PILIER}>Le guide complet</Link></li>
+              <li><Link to="/guide/preparer-sa-retraite-guide-complet">Préparer sa retraite</Link></li>
+            </ul>
+          </nav>
+          <nav aria-label="Comparer">
+            <h2>Comparer</h2>
+            <ul>
+              <li><Link to="/strategies">Les 5 briques</Link></li>
+              <li><Link to="/strategies/per">PER</Link></li>
+              <li><Link to="/strategies/assurance-vie-retraite">Assurance-vie</Link></li>
+              <li><Link to="/strategies/pea-retraite">PEA</Link></li>
+              <li><Link to="/strategies/immobilier-retraite">Immobilier</Link></li>
+              <li><Link to="/strategies/decumulation">Décumulation</Link></li>
+              <li><Link to="/guides">Tous les guides</Link></li>
+            </ul>
+          </nav>
+          <nav aria-label="Agir">
+            <h2>Agir</h2>
+            <ul>
+              <li><Link to="/simulateur-retraite">Simulateur retraite</Link></li>
+              <li><Link to="/bilan-retraite">Bilan retraite</Link></li>
+              <li><Link to="/accompagnement-retraite-capitalisation">Accompagnement</Link></li>
+              <li><Link to="/pour-qui-retraite-capitalisation">Pour qui, pour qui pas</Link></li>
+              <li><Link to="/comment-nous-travaillons">Comment nous travaillons</Link></li>
+            </ul>
+          </nav>
+        </div>
         <p className="footer-brand">
           © {year} capitalretraite.com — Un service{" "}
           <a href={HUB_URL} target="_blank" rel="noopener noreferrer">
@@ -75,6 +110,7 @@ function Footer() {
           constituent pas un conseil personnalisé en investissement. Tout investissement comporte
           des risques, dont la perte partielle ou totale du capital investi.
         </p>
+        <p>Parcours « retraite par capitalisation » mis à jour le {SITE_MAJ}.</p>
         <p>
           <a href="tel:+33184163791">01 84 16 37 91</a>
         </p>

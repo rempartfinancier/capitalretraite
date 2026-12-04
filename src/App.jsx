@@ -4,6 +4,10 @@ import { getMeta } from "./routes.jsx";
 import Layout from "./components/Layout.jsx";
 
 import Home from "./pages/Home.jsx";
+import RetraiteCapitalisation from "./pages/RetraiteCapitalisation.jsx";
+import AccompagnementCapitalisation from "./pages/AccompagnementCapitalisation.jsx";
+import CommentNousTravaillons from "./pages/CommentNousTravaillons.jsx";
+import PourQuiCapitalisation from "./pages/PourQuiCapitalisation.jsx";
 import BilanRetraite from "./pages/BilanRetraite.jsx";
 import LeadMagnetAuditAssuranceVie from "./pages/LeadMagnetAuditAssuranceVie.jsx";
 import SimulateurRetraite from "./pages/SimulateurRetraite.jsx";
@@ -288,6 +292,10 @@ export default function App() {
           <Route path="/guide/pret-viager-hypothecaire-ou-viager-retraite" element={<GuidePretViagerHypothecaire />} />
           <Route path="/guide/vendre-sa-residence-principale-completer-retraite" element={<GuideVendreResidencePrincipale />} />
           <Route path="/guide/scpi-demembrement-temporaire-retraite" element={<GuideScpiDemembrementTemporaire />} />
+          <Route path="/retraite-par-capitalisation" element={<RetraiteCapitalisation />} />
+          <Route path="/accompagnement-retraite-capitalisation" element={<AccompagnementCapitalisation />} />
+          <Route path="/comment-nous-travaillons" element={<CommentNousTravaillons />} />
+          <Route path="/pour-qui-retraite-capitalisation" element={<PourQuiCapitalisation />} />
           <Route path="*" element={<Home />} />
         </Routes>
       </Layout>

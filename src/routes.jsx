@@ -6,16 +6,17 @@ export const SITE_URL = "https://www.capitalretraite.com";
 export const routesMeta = [
   {
     path: "/",
-    title: "Capital Retraite — Construisez votre capital retraite avec méthode",
+    title: "Retraite par capitalisation : comprendre, comparer, agir",
     description:
-      "Conseil retraite sur mesure pour cadres et fonctionnaires de 45 à 60 ans : PER, assurance-vie, PEA, décumulation, immobilier. Bilan retraite gratuit en 15 minutes.",
+      "Construire sa retraite par capitalisation en complément de la répartition : guides, comparatifs PER, assurance-vie, PEA, simulateur et bilan gratuit.",
+    jsonLd: "home",
     breadcrumb: null,
   },
   {
     path: "/bilan-retraite",
-    title: "Bilan retraite personnalisé gratuit — Capital Retraite",
+    title: "Bilan retraite capitalisation gratuit en 15 minutes",
     description:
-      "Un audit de votre situation retraite en 15 minutes par visio : lacune de revenus projetée, enveloppes sous-utilisées, optimisations immédiates. Gratuit, sans engagement.",
+      "Un échange de 15 minutes en visio pour situer votre retraite par capitalisation : écart à financer, enveloppes existantes, pistes. Gratuit, sans engagement.",
     breadcrumb: [["Accueil", "/"], ["Bilan retraite", "/bilan-retraite"]],
   },
   {
@@ -34,9 +35,9 @@ export const routesMeta = [
   },
   {
     path: "/strategies",
-    title: "5 stratégies pour construire votre capital retraite",
+    title: "Les 5 briques d'une retraite par capitalisation",
     description:
-      "PER, assurance-vie, PEA, décumulation, immobilier : cinq stratégies retraite expliquées sans jargon. Le bon choix dépend de votre âge, de votre TMI et de votre horizon.",
+      "PER, assurance-vie, PEA, immobilier, décumulation : les cinq briques d'une retraite par capitalisation, comparées selon votre âge, votre TMI et votre horizon.",
     breadcrumb: [["Accueil", "/"], ["Stratégies", "/strategies"]],
   },
   {
@@ -1328,6 +1329,36 @@ export const routesMeta = [
       ["Guides", "/guides"],
       ["SCPI en démembrement temporaire avant la retraite", "/guide/scpi-demembrement-temporaire-retraite"],
     ],
+  },
+  {
+    path: "/retraite-par-capitalisation",
+    title: "Retraite par capitalisation : étapes, profils et guides",
+    description:
+      "Construire une retraite par capitalisation : comprendre, chiffrer, comparer les enveloppes, mettre en place, décaisser. Guides par étape et profil.",
+    breadcrumb: [["Accueil", "/"], ["Retraite par capitalisation", "/retraite-par-capitalisation"]],
+    jsonLd: "hub",
+  },
+  {
+    path: "/accompagnement-retraite-capitalisation",
+    title: "Accompagnement retraite par capitalisation — Capital Retraite",
+    description:
+      "Construire sa retraite par capitalisation avec un accompagnement : étapes, livrables, inclus et non inclus, questions fréquentes. Sans promesse de rendement.",
+    breadcrumb: [["Accueil", "/"], ["Accompagnement", "/accompagnement-retraite-capitalisation"]],
+    jsonLd: "offre",
+  },
+  {
+    path: "/comment-nous-travaillons",
+    title: "Comment nous travaillons : méthode et rémunération",
+    description:
+      "Notre méthode, la façon dont nous sommes rémunérés et les conflits d'intérêts possibles, à connaître avant de nous confier un dossier retraite.",
+    breadcrumb: [["Accueil", "/"], ["Comment nous travaillons", "/comment-nous-travaillons"]],
+  },
+  {
+    path: "/pour-qui-retraite-capitalisation",
+    title: "Retraite par capitalisation : pour qui, pour qui pas ?",
+    description:
+      "La retraite par capitalisation est-elle adaptée à votre situation ? Profils concernés, cas où ce n'est pas la priorité, questions à se poser avant de commencer.",
+    breadcrumb: [["Accueil", "/"], ["Pour qui, pour qui pas", "/pour-qui-retraite-capitalisation"]],
   },
   {
     path: "/contact",
