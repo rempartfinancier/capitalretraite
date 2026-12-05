@@ -278,16 +278,16 @@ export default function GuideCapitalisationIndivCollective() {
             risque porté.
           </Reponse>
           <Tableau
-            legende="Comparatif de trois modèles (décembre 2026). Règles de service-public.gouv.fr F34982, ERAFP 2025 ; frais : ordres de grandeur, À VÉRIFIER."
+            legende="Comparatif de trois modèles (décembre 2026). Règles de service-public.gouv.fr F34982, ERAFP 2025 ; frais : ordres de grandeur."
             colonnes={["Critère", "Individuelle (PER individuel, assurance-vie, PEA)", "Collective d'entreprise (PER d'entreprise, épargne salariale)", "Régime en points (RAFP)"]}
             lignes={[
               ["Qui décide du placement", "Vous, parmi les supports du contrat", "L'entreprise fixe le plan et les supports ; vous choisissez parmi eux", `Le conseil d'administration (${R.membresConseil} membres) fixe la politique de placement ; l'agent n'arbitre pas`],
               ["Gouvernance", "Contrat entre vous et l'assureur ou l'établissement", "Règlement de plan négocié ou décidé par l'employeur ; gestionnaire choisi par l'entreprise", "Établissement (ERAFP) dirigé par un conseil d'administration d'inspiration paritaire"],
-              ["Frais", "Choisis par vous : contrat en ligne ou bancaire, supports", `Selon le plan ; fonds d'épargne salariale souvent plus chers, de l'ordre de ${pct(C.fraisCollectifHautPct)} par an (hypothèse haute, À VÉRIFIER)`, "Frais de gestion intégrés au régime, non choisis par l'agent"],
-              ["Abondement employeur", "Aucun", `Possible : plafonné à ${C.abondementMultipleMax} fois votre versement et à ${euros(C.abondementPlafondAnnuel)} par an (À VÉRIFIER)`, `Cotisation employeur de ${parts} % de l'assiette`],
+              ["Frais", "Choisis par vous : contrat en ligne ou bancaire, supports", `Selon le plan ; fonds d'épargne salariale souvent plus chers, de l'ordre de ${pct(C.fraisCollectifHautPct)} par an (hypothèse haute)`, "Frais de gestion intégrés au régime, non choisis par l'agent"],
+              ["Abondement employeur", "Aucun", `Possible : plafonné à ${C.abondementMultipleMax} fois votre versement et à ${euros(C.abondementPlafondAnnuel)} par an (plafond de 16 % du PASS, valeur 2026)`, `Cotisation employeur de ${parts} % de l'assiette`],
               ["Portabilité", `Transfert vers un autre PER, gratuit après ${C.transfertIndividuelGratuitApresAns} ans`, `Après départ de l'entreprise : à tout moment ; en poste : une fois tous les ${C.transfertEnPosteTousLesAns} ans`, "Droits acquis en points, attachés à l'affiliation (pas de choix de gestionnaire)"],
               ["Sortie", "Capital, rente ou les deux (PER) ; retrait à tout moment (assurance-vie)", "Capital, rente ou mixte ; rente obligatoire pour les versements obligatoires", `Rente ; capital en dessous de ${fmt(R.seuilPointsCapital, 0)} points environ (rapport 2025)`],
-              ["Protection en cas de défaillance", `Contrats d'assurance : garantie de ${euros(fgap)} par assuré et par assureur (FGAP, À VÉRIFIER)`, "Selon le gestionnaire (assureur, société de gestion) : à lire dans le règlement", "Régime obligatoire ; un taux de couverture économique est publié chaque année dans le rapport de l'ERAFP"],
+              ["Protection en cas de défaillance", `Contrats d'assurance : garantie de ${euros(fgap)} par assuré et par assureur (FGAP)`, "Selon le gestionnaire (assureur, société de gestion) : à lire dans le règlement", "Régime obligatoire ; un taux de couverture économique est publié chaque année dans le rapport de l'ERAFP"],
               ["Risque porté", "L'épargnant (marchés, frais, longévité)", "L'épargnant sur les supports, avec un abondement en plus", "Mutualisé dans le régime ; la valeur du point est révisable"],
             ]}
           />
@@ -330,7 +330,7 @@ export default function GuideCapitalisationIndivCollective() {
           </p>
           <h3>Sensibilité au taux d'abondement</h3>
           <Tableau
-            legende={`${euros(gv)} versés par mois pendant ${gd} ans, net ${pct(nIndiv)}. L'abondement dépend du règlement du plan ; les plafonds légaux s'appliquent (À VÉRIFIER).`}
+            legende={`${euros(gv)} versés par mois pendant ${gd} ans, net ${pct(nIndiv)}. L'abondement dépend du règlement du plan ; les plafonds légaux s'appliquent.`}
             colonnes={["Taux d'abondement", "Abondement par an", "Dans les plafonds légaux ?", "Capital estimé", "Écart avec l'absence d'abondement"]}
             lignes={grille.map((g) => [
               pct(g.t),

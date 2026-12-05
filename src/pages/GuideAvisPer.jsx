@@ -317,7 +317,7 @@ export default function GuideAvisPer() {
             de TMI décide.
           </Reponse>
           <p>
-            Hypothèses (illustration composite, non une prévision, À VÉRIFIER) : versement de{" "}
+            Hypothèses (illustration composite, non une prévision) : versement de{" "}
             {euros(H.versementMensuel)} par mois pendant {H.dureeAnnees} ans, rendement brut de{" "}
             {pct(H.rendementBrutPct)} par an, frais annuels totaux de {pct(H.fraisAnnuelsPct)}, soit
             {" "}{pct(tauxNet)} net. Toutes les cotisations sont supposées déduites à {pct(H.tmiEntreePct)}.
@@ -411,7 +411,7 @@ export default function GuideAvisPer() {
           </Reponse>
           <ul>
             <li><strong>Objet noté</strong> : une enveloppe, supposée contenir des supports variés ; pas un contrat, pas un assureur.</li>
-            <li><strong>Sources</strong> : textes officiels et publications institutionnelles listés en fin de page, ordres de grandeur de frais lus dans nos hypothèses de {DATE_NOTATION} (À VÉRIFIER).</li>
+            <li><strong>Sources</strong> : textes officiels et publications institutionnelles listés en fin de page, ordres de grandeur de frais lus dans nos hypothèses de {DATE_NOTATION}.</li>
             <li><strong>Notes</strong> : attribuées par l'équipe éditoriale, sans enquête auprès de clients ; elles peuvent être contestées et seront révisées avec la réglementation.</li>
             <li><strong>Absence de données de satisfaction</strong> : aucun avis, témoignage ou étoile n'a été collecté ni recomposé.</li>
             <li><strong>Limite principale</strong> : les notes portent sur des moyennes ; votre cas peut s'en écarter fortement.</li>

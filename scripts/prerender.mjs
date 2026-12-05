@@ -82,7 +82,9 @@ function articleJsonLd(meta, canonical) {
     mainEntityOfPage: canonical,
     datePublished: meta.datePublished,
     dateModified: meta.dateModified || meta.datePublished,
-    author: { "@type": "Person", name: "Alexandre Pollet", jobTitle: "Conseiller en gestion de patrimoine", worksFor: { "@type": "Organization", name: "EXP Capital" } },
+    // Choix par défaut (réversible) : auteur = organisation éditrice. Pour un auteur nommé,
+    // remplacer cette ligne par un objet { "@type": "Person", name, jobTitle, worksFor }.
+    author: { ...publisher },
     publisher,
   };
 }

@@ -215,7 +215,7 @@ export default function GuideSeptErreursCapitalisation() {
           </Reponse>
           <p>
             Mécanisme : le rendement moyen des fonds en euros (de l'ordre de {pct(fe)} selon nos
-            hypothèses, À VÉRIFIER) est proche de l'inflation supposée ({pct(infl)}) : le pouvoir d'achat
+            hypothèses) est proche de l'inflation supposée ({pct(infl)}) : le pouvoir d'achat
             progresse peu. Il ne s'agit pas de déconseiller le fonds en euros, utile pour la
             réserve, la part sécurisée et l'approche du départ, mais de ne pas en faire l'unique
             poche d'un plan de vingt ans. L'erreur symétrique, tout en supports risqués à
@@ -268,8 +268,8 @@ export default function GuideSeptErreursCapitalisation() {
             Hypothèses : avant {AV_RACHAT.dureeTauxReduitAnnees} ans, prélèvement forfaitaire de{" "}
             {pct(FISCALITE.pfuIR)} plus prélèvements sociaux de {pct(FISCALITE.prelevementsSociaux.assuranceVie)} ;
             après, taux de {pct(FISCALITE.avTauxReduitApres8Ans)} sur les gains au-delà de l'abattement
-            annuel de {euros(FISCALITE.avAbattementAnnuelSeul)}, plus prélèvements sociaux
-            (À VÉRIFIER). Mécanisme : chaque enveloppe a sa propre règle, et l'ordre dans
+            annuel de {euros(FISCALITE.avAbattementAnnuelSeul)} (taux réduit applicable aux primes versées jusqu'à 150 000 €, 12,8 % au-delà), plus prélèvements sociaux.
+            Mécanisme : chaque enveloppe a sa propre règle, et l'ordre dans
             lequel on retire change le total d'impôt. Au-delà du retrait, la tranche marginale
             d'imposition à la sortie du PER est aussi à anticiper. Comment l'éviter : planifier
             les retraits plusieurs années à l'avance. Voir{" "}
@@ -292,13 +292,13 @@ export default function GuideSeptErreursCapitalisation() {
             non selon le testament ; un divorce, une naissance ou un décès peuvent la rendre
             inadaptée. Les abattements de transmission de l'assurance-vie (de l'ordre de{" "}
             {euros(TRANSMISSION.abattementSuccessionAvParBeneficiaire)} par bénéficiaire pour les versements
-            avant 70 ans, À VÉRIFIER) ne servent que si la clause est exacte et à jour. Relisez-la à
+            avant 70 ans) ne servent que si la clause est exacte et à jour. Relisez-la à
             chaque événement de vie.
           </p>
 
           <h2 id="recap">Quelles sont les 7 erreurs, en un coup d'œil ?</h2>
           <Tableau
-            legende={`Synthèse chiffrée (illustrations ${maj}, hypothèses affichées, À VÉRIFIER)`}
+            legende={`Synthèse chiffrée (illustrations ${maj}, hypothèses affichées)`}
             colonnes={["Erreur", "Mécanisme", "Coût illustré", "Parade"]}
             lignes={[
               [`1. Commencer ${retard} ans trop tard`, "moins d'années d'intérêts composés", `${euros(capTot - capTard)} de capital en moins`, "commencer petit, augmenter ensuite"],

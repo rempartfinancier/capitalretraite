@@ -285,7 +285,7 @@ export default function GuideInvestir200000Retraite() {
           </p>
           <ol>
             <li>
-              <strong>La réserve</strong> : disponible, sans risque de perte en capital.
+              <strong>La réserve</strong> : disponible, placée sur des supports sans exposition aux marchés financiers (livrets réglementés, par exemple, dans la limite de leurs plafonds).
             </li>
             <li>
               <strong>Le PER, si la TMI est élevée et le plafond disponible</strong> : le plafond

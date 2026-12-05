@@ -304,7 +304,7 @@ export default function GuideAvisAssuranceVie() {
             {euros(totalImpot)} d'impôt et de prélèvements.
           </Reponse>
           <p>
-            Hypothèses (illustration composite, non une prévision, À VÉRIFIER) : {pct(H.rendementBrutPct)} brut
+            Hypothèses (illustration composite, non une prévision) : {pct(H.rendementBrutPct)} brut
             moins {pct(H.fraisAnnuelsPct)} de frais annuels, primes versées après le 27 septembre 2017,
             primes non remboursées inférieures à {euros(AV_RACHAT.seuilPrimesTauxReduit)}, rachat total en
             une seule année, contribuable seul, prélèvements sociaux supposés non encore prélevés.
@@ -424,7 +424,7 @@ export default function GuideAvisAssuranceVie() {
           </Reponse>
           <ul>
             <li><strong>Objet noté</strong> : l'enveloppe assurance-vie, supposée mêler fonds en euros et unités de compte ; pas un contrat, pas un assureur.</li>
-            <li><strong>Sources</strong> : textes officiels et publications institutionnelles en fin de page ; ordres de grandeur de rendements et de frais lus dans nos hypothèses de {DATE_NOTATION} (À VÉRIFIER).</li>
+            <li><strong>Sources</strong> : textes officiels et publications institutionnelles en fin de page ; ordres de grandeur de rendements et de frais lus dans nos hypothèses de {DATE_NOTATION}.</li>
             <li><strong>Notes</strong> : attribuées par l'équipe éditoriale, sans enquête auprès de clients ; contestables et révisées avec la réglementation.</li>
             <li><strong>Aucun avis client</strong> : ni étoiles, ni témoignages, ni enquête de satisfaction n'entrent dans la note.</li>
             <li><strong>Limite principale</strong> : la grille ne distingue pas un contrat bancaire traditionnel d'un contrat en ligne, dont les frais diffèrent fortement.</li>

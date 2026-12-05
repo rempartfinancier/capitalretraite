@@ -157,7 +157,7 @@ export const FAQ = [
   },
   {
     q: "Quelle enveloppe pour transmettre un capital ?",
-    a: `L'assurance-vie dispose d'un régime de transmission spécifique : un abattement de ${euros(abAv)} par bénéficiaire pour les primes versées avant 70 ans, selon l'article 990 I du Code général des impôts (À VÉRIFIER). Le PEA et la SCPI entrent dans la succession selon les règles de droit commun. Le PER suit un régime de décès propre à chaque contrat, à lire avant de souscrire.`,
+    a: `L'assurance-vie dispose d'un régime de transmission spécifique : un abattement de ${euros(abAv)} par bénéficiaire pour les primes versées avant 70 ans, selon l'article 990 I du Code général des impôts. Le PEA et la SCPI entrent dans la succession selon les règles de droit commun. Le PER suit un régime de décès propre à chaque contrat, à lire avant de souscrire.`,
   },
 ];
 
@@ -253,8 +253,8 @@ export default function GuideMatriceCapitalisation() {
             Dix critères suffisent : déduction à l'entrée, plafond, disponibilité, fiscalité de
             sortie, prélèvements sociaux, frais typiques, risque, transmission, sortie en rente et
             horizon adapté. Le tableau ci-dessous les remplit pour les quatre candidats, avec les
-            paramètres en vigueur à notre date de révision (décembre 2026, À VÉRIFIER avant toute
-            décision).
+            paramètres en vigueur à notre date de révision (décembre 2026) ; à relire avant toute
+            décision.
           </Reponse>
           <Tableau
             legende="Matrice des enveloppes de capitalisation (décembre 2026). Paramètres légaux à vérifier sur les sources officielles."
@@ -334,8 +334,8 @@ export default function GuideMatriceCapitalisation() {
           />
           <p>
             Sources des paramètres : fiches service-public.gouv.fr sur le PER, l'assurance-vie et
-            le PEA, impots.gouv.fr, et nos hypothèses de frais (ordres de grandeur, À VÉRIFIER
-            contrat par contrat). Pour le détail des frais, voir{" "}
+            le PEA, impots.gouv.fr, et nos hypothèses de frais (ordres de grandeur, à confronter
+            aux conditions de chaque contrat). Pour le détail des frais, voir{" "}
             <a href="/guide/combien-coute-un-per">combien coûte un PER</a> et{" "}
             <a href="/guide/frais-de-gestion-effet-sur-20-ans-epargne-retraite">l'effet des frais sur vingt ans</a>.
           </p>

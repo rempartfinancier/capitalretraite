@@ -225,7 +225,7 @@ export default function GuideCoutCapitalisation() {
             sont des ordres de grandeur à vérifier contrat par contrat.
           </Reponse>
           <Tableau
-            legende={`Frais constatés par poste, ordres de grandeur (${maj}, À VÉRIFIER) : ${bqT.source}`}
+            legende={`Frais constatés par poste, ordres de grandeur (${maj}) : ${bqT.source}`}
             colonnes={["Enveloppe ou support", "Entrée", "Gestion annuelle", "Supports (frais courants)", "Arbitrage / transaction"]}
             lignes={[
               [
@@ -306,7 +306,7 @@ export default function GuideCoutCapitalisation() {
             le coût du montage bancaire est donc un minimum.
           </p>
           <Tableau
-            legende={`Calcul à ${euros(V)} par mois pendant ${N} ans, rendement brut ${pct(BRUT)} (hypothèse d'école, ${maj}, À VÉRIFIER)`}
+            legende={`Calcul à ${euros(V)} par mois pendant ${N} ans, rendement brut ${pct(BRUT)} (hypothèse d'école, ${maj})`}
             colonnes={["Poste", "Contrat bancaire traditionnel", "Contrat en ligne"]}
             lignes={[
               ["Frais d'entrée retenus", pct(bq.entree), pct(ligne.entree)],
@@ -368,7 +368,7 @@ export default function GuideCoutCapitalisation() {
             ou du fonds : vous ne recevez pas de facture séparée.
           </Definition>
           <Tableau
-            legende={`Deux manières de payer le conseil, sur ${N} ans (hypothèses ${maj}, À VÉRIFIER)`}
+            legende={`Deux manières de payer le conseil, sur ${N} ans (hypothèses ${maj})`}
             colonnes={["", "Rétrocessions", "Honoraires"]}
             lignes={[
               ["Hypothèse retenue", `${pct(retro)} par an de l'encours`, `un bilan initial (${euros(bilanInitial)}) puis une mise à jour de ${euros(V6_COUT_CAPI.bilanMiseAJourEuros)} tous les ${V6_COUT_CAPI.intervalleMiseAJourAns} ans`],
@@ -405,7 +405,7 @@ export default function GuideCoutCapitalisation() {
             sur les gains au-delà de l'abattement, prélèvements sociaux de {pct(ps)}.
           </p>
           <Tableau
-            legende={`Coût fiscal d'un rachat total après ${N} ans (illustration ${maj}, À VÉRIFIER)`}
+            legende={`Coût fiscal d'un rachat total après ${N} ans (illustration ${maj})`}
             colonnes={["", "Contrat bancaire", "Contrat en ligne"]}
             lignes={[
               ["Capital avant impôt", euros(capBq), euros(capLigne)],
@@ -424,7 +424,7 @@ export default function GuideCoutCapitalisation() {
             gains, les frais les amputent d'abord.
           </p>
           <Tableau
-            legende="Repères fiscaux de sortie par enveloppe (taux lus dans nos hypothèses, À VÉRIFIER)"
+            legende="Repères fiscaux de sortie par enveloppe (taux lus dans nos hypothèses)"
             colonnes={["Enveloppe", "Ce qui est imposé à la sortie", "Taux repères"]}
             lignes={[
               ["Assurance-vie (plus de 8 ans)", "les gains d'un rachat, après abattement annuel", `${pct(FISCALITE.avTauxReduitApres8Ans)} d'impôt (sous conditions) plus ${pct(FISCALITE.prelevementsSociaux.assuranceVie)} de prélèvements sociaux`],
@@ -463,13 +463,13 @@ export default function GuideCoutCapitalisation() {
               permettra. Une inflation de {pct(INFLATION)} par an (cible de la Banque centrale
               européenne) ôte {fmt((1 - reelLigne / capLigne) * 100)} % de pouvoir d'achat en {N}{" "}
               ans. Le rendement annuel moyen des fonds en euros, de l'ordre de {pct(RENDEMENTS.fondsEuros.moyen)}{" "}
-              selon nos hypothèses (À VÉRIFIER), laisse peu de marge face à elle.
+              selon nos hypothèses, laisse peu de marge face à elle.
             </li>
             <li>
               <strong>Frais de transfert :</strong> changer de contrat ou de courtier peut coûter. Pour
               le PEA, la loi encadre les frais de transfert de titres ; nos références sont de{" "}
               {euros(ENVELOPPES_NOV2026.peaFraisTransfertMax.parLigne)} par ligne et{" "}
-              {euros(ENVELOPPES_NOV2026.peaFraisTransfertMax.total)} au total (À VÉRIFIER). Pour
+              {euros(ENVELOPPES_NOV2026.peaFraisTransfertMax.total)} au total. Pour
               une assurance-vie, un transfert à date d'ancienneté conservée peut exister, mais les
               conditions varient selon le contrat et l'assureur : demandez-les par écrit.
             </li>

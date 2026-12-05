@@ -163,12 +163,8 @@ export function ArticleJsonLd({ path, titre, description, publie, modifie, faq }
     mainEntityOfPage: url,
     datePublished: publie.iso,
     dateModified: (modifie || publie).iso,
-    author: {
-      "@type": "Person",
-      name: "Alexandre Pollet",
-      jobTitle: "Conseiller en gestion de patrimoine",
-      worksFor: { "@type": "Organization", name: "EXP Capital" },
-    },
+    // Choix par défaut (réversible) : auteur = organisation éditrice, comme dans scripts/prerender.mjs.
+    author: { "@type": "Organization", name: "Capital Retraite — Le Rempart Financier (EXP Capital)", url: SITE_URL },
     publisher: { "@type": "Organization", name: "Capital Retraite — Le Rempart Financier (EXP Capital)", url: SITE_URL },
   };
   const faqLd = faq && faq.length

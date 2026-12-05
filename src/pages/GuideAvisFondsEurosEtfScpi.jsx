@@ -74,7 +74,7 @@ export const FAQ = [
   },
   {
     q: "Les fonds en euros sont-ils encore intéressants pour la retraite ?",
-    a: `Ils servent de poche de sécurité, pas de moteur de rendement. Nos hypothèses de ${DATE_NOTATION} situent le rendement de l'ordre de ${plage(fe.min, fe.max)} par an (moyenne de l'ordre de ${pct(fe.moyen)}, À VÉRIFIER, non garanti pour l'avenir). Sur notre grille, ils obtiennent ${noteTexte(n("fondsEuros"))}, car l'adéquation à un objectif de long terme est limitée.`,
+    a: `Ils servent de poche de sécurité, pas de moteur de rendement. Nos hypothèses de ${DATE_NOTATION} situent le rendement de l'ordre de ${plage(fe.min, fe.max)} par an (moyenne de l'ordre de ${pct(fe.moyen)}, non garanti pour l'avenir). Sur notre grille, ils obtiennent ${noteTexte(n("fondsEuros"))}, car l'adéquation à un objectif de long terme est limitée.`,
   },
   {
     q: "Un ETF actions monde est-il adapté à la retraite ?",
@@ -82,7 +82,7 @@ export const FAQ = [
   },
   {
     q: "Les SCPI sont-elles un bon complément de revenus à la retraite ?",
-    a: `Elles peuvent fournir des revenus potentiels réguliers (taux de distribution de l'ordre de ${plage(sc.min, sc.max)}, À VÉRIFIER, non garantis), mais avec des frais d'entrée élevés de l'ordre de ${plage(FRAIS_TYPES.scpiEntree.min, FRAIS_TYPES.scpiEntree.max)}, une liquidité limitée et une valeur des parts variable. Notre grille leur donne ${noteTexte(n("scpi"))}.`,
+    a: `Elles peuvent fournir des revenus potentiels réguliers (taux de distribution de l'ordre de ${plage(sc.min, sc.max)}, non garantis), mais avec des frais d'entrée élevés de l'ordre de ${plage(FRAIS_TYPES.scpiEntree.min, FRAIS_TYPES.scpiEntree.max)}, une liquidité limitée et une valeur des parts variable. Notre grille leur donne ${noteTexte(n("scpi"))}.`,
   },
   {
     q: "Quelle classe obtient la meilleure note sur votre grille ?",
@@ -206,8 +206,8 @@ export default function GuideAvisFondsEurosEtfScpi() {
             un rendement annuel variable annoncé en fin d'année, net des frais de gestion du contrat.
           </Definition>
           <ul>
-            <li><strong>Rendement</strong> : de l'ordre de {plage(fe.min, fe.max)} par an, millésime {fe.periode}, À VÉRIFIER ; non garanti pour l'avenir. Source : moyenne de marché publiée par le secteur, avant prélèvements sociaux.</li>
-            <li><strong>Frais</strong> : frais de gestion du contrat de l'ordre de {plage(FRAIS_TYPES.contratBancaireTraditionnel.gestionAnnuelle.min, FRAIS_TYPES.contratBancaireTraditionnel.gestionAnnuelle.max)} par an sur un contrat bancaire traditionnel, de l'ordre de {plage(FRAIS_TYPES.contratInternet.gestionAnnuelle.min, FRAIS_TYPES.contratInternet.gestionAnnuelle.max)} sur un contrat en ligne (À VÉRIFIER).</li>
+            <li><strong>Rendement</strong> : de l'ordre de {plage(fe.min, fe.max)} par an, millésime {fe.periode} ; non garanti pour l'avenir. Source : moyenne de marché publiée par le secteur, avant prélèvements sociaux.</li>
+            <li><strong>Frais</strong> : frais de gestion du contrat de l'ordre de {plage(FRAIS_TYPES.contratBancaireTraditionnel.gestionAnnuelle.min, FRAIS_TYPES.contratBancaireTraditionnel.gestionAnnuelle.max)} par an sur un contrat bancaire traditionnel, de l'ordre de {plage(FRAIS_TYPES.contratInternet.gestionAnnuelle.min, FRAIS_TYPES.contratInternet.gestionAnnuelle.max)} sur un contrat en ligne.</li>
             <li><strong>Risques</strong> : défaillance de l'assureur au-delà du plafond de garantie de l'ordre de {euros(GARANTIES.fgapPlafondParAssureParAssureur)} par assuré et par assureur (à vérifier), érosion du pouvoir d'achat si le rendement reste inférieur à l'inflation (hypothèse de l'ordre de {pct(R.inflationLongTerme.moyen)}).</li>
             <li><strong>Rôle possible</strong> : poche de sécurité, stabilisation d'un portefeuille à l'approche de la retraite, base de rachats programmés.</li>
             <li><strong>Liquidité</strong> : rachat possible, sous réserve du délai de traitement et de la fiscalité de l'enveloppe.</li>
@@ -230,8 +230,8 @@ export default function GuideAvisFondsEurosEtfScpi() {
             pays, sans chercher à le battre : sa valeur varie avec les marchés, sans garantie de capital.
           </Definition>
           <ul>
-            <li><strong>Rendement</strong> : moyennes annualisées historiques de l'ordre de {plage(uc.min, uc.max)} sur 20 à 30 ans (moyenne de l'ordre de {pct(uc.moyen)}), avant frais et fiscalité, À VÉRIFIER, non garanti pour l'avenir ; années négatives incluses.</li>
-            <li><strong>Frais</strong> : frais courants de l'ordre de {plage(FRAIS_TYPES.etf.fraisCourants.min, FRAIS_TYPES.etf.fraisCourants.max)}, contre {plage(FRAIS_TYPES.fondsActionsClassiques.fraisCourants.min, FRAIS_TYPES.fondsActionsClassiques.fraisCourants.max)} pour un fonds actions classique ; s'ajoutent les frais d'enveloppe et de courtage (À VÉRIFIER).</li>
+            <li><strong>Rendement</strong> : moyennes annualisées historiques de l'ordre de {plage(uc.min, uc.max)} sur 20 à 30 ans (moyenne de l'ordre de {pct(uc.moyen)}), avant frais et fiscalité, non garanti pour l'avenir ; années négatives incluses.</li>
+            <li><strong>Frais</strong> : frais courants de l'ordre de {plage(FRAIS_TYPES.etf.fraisCourants.min, FRAIS_TYPES.etf.fraisCourants.max)}, contre {plage(FRAIS_TYPES.fondsActionsClassiques.fraisCourants.min, FRAIS_TYPES.fondsActionsClassiques.fraisCourants.max)} pour un fonds actions classique ; s'ajoutent les frais d'enveloppe et de courtage.</li>
             <li><strong>Risques</strong> : baisse importante possible, y compris proche de la sortie ; risque de change ; concentration sur les grandes capitalisations.</li>
             <li><strong>Rôle possible</strong> : moteur de croissance d'un plan à horizon long, réduit progressivement à l'approche de la retraite.</li>
             <li><strong>Liquidité</strong> : forte (cotation quotidienne), sous réserve des conditions de l'enveloppe qui les contient.</li>
@@ -255,10 +255,10 @@ export default function GuideAvisFondsEurosEtfScpi() {
             sont garantis.
           </Definition>
           <ul>
-            <li><strong>Rendement</strong> : taux de distribution moyen de l'ordre de {plage(sc.min, sc.max)} (moyenne de l'ordre de {pct(sc.moyen)}), millésime {sc.periode}, À VÉRIFIER ; non garanti, avant fiscalité, à distinguer de la variation de la valeur des parts.</li>
-            <li><strong>Frais</strong> : frais de souscription historiques de l'ordre de {plage(FRAIS_TYPES.scpiEntree.min, FRAIS_TYPES.scpiEntree.max)} ; certaines formules sans frais d'entrée compensent par des frais de gestion plus élevés (À VÉRIFIER).</li>
+            <li><strong>Rendement</strong> : taux de distribution moyen de l'ordre de {plage(sc.min, sc.max)} (moyenne de l'ordre de {pct(sc.moyen)}), millésime {sc.periode} ; non garanti, avant fiscalité, à distinguer de la variation de la valeur des parts.</li>
+            <li><strong>Frais</strong> : frais de souscription historiques de l'ordre de {plage(FRAIS_TYPES.scpiEntree.min, FRAIS_TYPES.scpiEntree.max)} ; certaines formules sans frais d'entrée compensent par des frais de gestion plus élevés.</li>
             <li><strong>Risques</strong> : baisse de la valeur des parts, baisse des loyers, vacance locative, liquidité limitée (revente non immédiate, parfois impossible).</li>
-            <li><strong>Fiscalité</strong> : en détention directe, revenus fonciers au barème avec {pct(FISCALITE.prelevementsSociaux.immobilier)} de prélèvements sociaux ; via assurance-vie ou PER, la fiscalité de l'enveloppe s'applique (À VÉRIFIER).</li>
+            <li><strong>Fiscalité</strong> : en détention directe, revenus fonciers au barème avec {pct(FISCALITE.prelevementsSociaux.immobilier)} de prélèvements sociaux ; via assurance-vie ou PER, la fiscalité de l'enveloppe s'applique.</li>
             <li><strong>Rôle possible</strong> : diversification vers l'immobilier et revenus potentiels, à dimensionner prudemment.</li>
           </ul>
           <p>
@@ -305,7 +305,7 @@ export default function GuideAvisFondsEurosEtfScpi() {
             {" "}selon que l'on retient le bas ou le haut des fourchettes. Illustration, pas un conseil.
           </Reponse>
           <p>
-            Hypothèses (À VÉRIFIER, non garanti, avant fiscalité) : répartition fictive de{" "}
+            Hypothèses (non garanti, avant fiscalité) : répartition fictive de{" "}
             {p.fondsEuros} / {p.etfMonde} / {p.scpi} %, ETF net de {pct(H.fraisEtfPct)} de frais
             courants, rendements pris dans nos fourchettes de {DATE_NOTATION}, rendement constant,
             SCPI en taux de distribution. Ce n'est pas une répartition recommandée : elle sert
@@ -382,7 +382,7 @@ export default function GuideAvisFondsEurosEtfScpi() {
           </Reponse>
           <ul>
             <li><strong>Objet noté</strong> : une classe d'actifs ; pas un fonds, pas un ETF, pas une SCPI particulière, pas une société.</li>
-            <li><strong>Sources</strong> : textes officiels et publications institutionnelles en fin de page ; rendements et frais lus dans nos hypothèses de {DATE_NOTATION}, en ordres de grandeur À VÉRIFIER.</li>
+            <li><strong>Sources</strong> : textes officiels et publications institutionnelles en fin de page ; rendements et frais lus dans nos hypothèses de {DATE_NOTATION}, en ordres de grandeur indicatifs.</li>
             <li><strong>Notes</strong> : attribuées par l'équipe éditoriale, sans enquête auprès de clients ; contestables et révisées avec les données.</li>
             <li><strong>Pas de satisfaction client</strong> : la note ne s'appuie sur aucun avis, témoignage ni classement d'internautes.</li>
             <li><strong>Limite principale</strong> : les classes sont notées isolément ; en pratique, elles se combinent et se détiennent dans des enveloppes qui changent coûts et fiscalité.</li>
@@ -432,7 +432,7 @@ export default function GuideAvisFondsEurosEtfScpi() {
               une piste de réflexion à examiner cas par cas. Les notes sont un jugement éditorial
               daté de {DATE_NOTATION} sur des catégories, pas sur des produits ; elles ne reposent sur
               aucune donnée de satisfaction client. Les rendements cités sont des ordres de grandeur
-              À VÉRIFIER, non garantis ; les exemples sont des illustrations composites sans lien avec
+              indicatifs, non garantis ; les exemples sont des illustrations composites sans lien avec
               un cas réel. Tout investissement comporte un risque de perte en capital ; les
               performances passées ne préjugent pas des performances futures.
             </p>
