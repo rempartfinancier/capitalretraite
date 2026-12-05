@@ -363,8 +363,93 @@ export const IND_S15 = {
   scpiDureeRecommandee: "8 à 15 ans, voire plus", // durée de détention usuelle indiquée par l'AMF (« Investir en SCPI, est-ce pour vous ? »)
 };
 export const IND_S16 = {};
-export const IND_S17 = {};
-export const IND_S18 = {};
+export const IND_S17 = {
+  // Réformes et actualités touchant la retraite des indépendants. Sources (consultées le 6 décembre 2026) :
+  // entreprendre.service-public.gouv.fr, actualité A18879 (20/04/2026) ; Cnav, circulaire 2026-12 du 7/04/2026 (micro-entrepreneurs) ;
+  // Bpifrance Création, synthèse de la LFSS 2026 (janvier 2026, reprend Légifrance : loi n° 2025-1403 du 30/12/2025, JO du 31/12/2025) ;
+  // Assurance retraite, pages « rachat Madelin TI » et « cumul » (mises à jour le 02/11/2026). Légifrance non consulté directement :
+  // voir docs/a-verifier-ind-17.md. Seuil et règle du cumul 2027, PASS : importés de IND_S12.
+  source: "Service-public (A18879, 20/04/2026) ; Cnav, circulaire 2026-12 (07/04/2026) ; loi n° 2025-1403 du 30/12/2025 (LFSS 2026) ; Assurance retraite (02/11/2026) — consultés le 6 décembre 2026",
+  dateConsultation: "6 décembre 2026",
+  loiLfss: "loi n° 2025-1403 du 30 décembre 2025", // LFSS pour 2026
+  dateJoLfss: "31 décembre 2025",
+  ageLegalNes1969: 64, // ans — âge légal des assurés nés à partir du 1er janvier 1969
+  dateEffetAgeLegal: "1er septembre 2026", // pensions prenant effet à compter de cette date
+  dureeRequise: 172, // trimestres — générations nées à partir de 1966 (inchangé)
+  agesLegaux: [
+    // [génération, âge légal avant la LFSS 2026, âge légal après]
+    ["1966", "63 ans 6 mois", "63 ans 3 mois"],
+    ["1967", "63 ans 9 mois", "63 ans 6 mois"],
+    ["1968", "64 ans", "63 ans 9 mois"],
+    ["1969 et après", "64 ans", "64 ans"],
+  ],
+  abattementAssiettePct: 26, // % — abattement forfaitaire de la nouvelle assiette sociale
+  decretAssiette: "décret n° 2024-688 du 5 juillet 2024",
+  dateAssiette: "20 avril 2026", // publication de l'actualité Service-public A18879
+  circulaireMicro: "circulaire Cnav 2026-12 du 7 avril 2026",
+  decretAcre: "décret n° 2026-69 du 6 février 2026",
+  acreExonerationMaxPct: 25, // % des cotisations — Acre hors micro, assiette ≤ 75 % du PASS
+  acreSeuilAssiettePctPass: 75, // % du PASS
+  rachatAnneesRetro: 6, // années — période rachetable (rachat Madelin « TI »)
+};
+export const IND_S18 = {
+  // Pension moyenne et taux de remplacement des indépendants. Sources (consultées le 6 décembre 2026) :
+  // INSEE, Insee Références « Emploi et revenus des indépendants » (éd. 2025), fiche 1.11 « Pensions de retraite des non-salariés »
+  // (données DREES, EIR 2020) ; DREES, « Les retraités et les retraites » (éd. 2026), fiches 5 et 6 ; COR, Rapport annuel de juin 2026,
+  // partie 3, chapitre 3, tableau 3.3 (cas types, génération 1964, scénario de référence). Paramètres de calcul de l'exemple :
+  // repris des blocs sourcés IND_S01 / IND_S07 (Service-public F33841 et F33535, circulaire Cnav 2025-31).
+  source: "INSEE (Insee Références, éd. 2025, fiche 1.11) ; DREES, Les retraités et les retraites (éd. 2026) ; COR, rapport annuel de juin 2026 ; Service-public (F33841, F33535) — consultés le 6 décembre 2026",
+  // INSEE / DREES EIR 2020 — pension totale brute de droit direct, tous régimes, y compris majoration pour 3 enfants, fin 2020, € par mois
+  artisCommEffectifs2020: 500000, // anciens artisans et commerçants (régime principal), résidant en France
+  artisCommMoyenne2020: 1230, // € brut/mois
+  artisCommMediane2020: 1300, // € brut/mois
+  artisCommQ1: 870, // € brut/mois — un quart perçoit moins
+  artisCommQ3: 1720, // € brut/mois — un quart perçoit plus
+  artisCommFemmes2020: 820, // € brut/mois
+  artisCommHommes2020: 1380, // € brut/mois
+  ecartFemmesPct: 41, // % — écart de pension femmes/hommes parmi les artisans-commerçants (INSEE, fiche 1.11)
+  ensembleRetraites2020: 1540, // € brut/mois — ensemble des retraités fin 2020
+  // INSEE fiche 1.11, tableau 1 : [libellé, moyenne, Q1, Q3] en € brut/mois, fin 2020 (lignes autres que artisans-commerçants)
+  tableauInsee2020: [
+    ["dont femmes (artisans-commerçants)", 820, 520, 1230],
+    ["dont hommes (artisans-commerçants)", 1380, 1030, 1800],
+    ["Exploitants agricoles", 810, 710, 990],
+    ["Professions libérales", 2570, 1610, 3410],
+    ["Ensemble des retraités", 1540, 920, 2050],
+  ],
+  professionsLiberales2020: 2570, // € brut/mois — professions libérales, fin 2020
+  exploitantsAgricoles2020: 810, // € brut/mois — exploitants agricoles, fin 2020
+  // DREES éd. 2026, tableau 4 de la fiche 5 — pension brute mensuelle de droit direct, fin 2024
+  ensembleRetraites2024: 1750, // € — tous retraités de droit direct
+  regimeGeneral2024: 1610, // € — régime général à titre principal (inclut les indépendants de l'ex-SSI depuis 2020)
+  regimeGeneralFemmes2024: 1200,
+  regimeGeneralHommes2024: 2120,
+  regimeGeneralCarriereComplete2024: 2020, // € — retraités à carrière complète, régime général à titre principal
+  ensembleCarriereComplete2024: 2100, // € — tous retraités à carrière complète
+  // DREES éd. 2026, tableau 1 de la fiche 6 (montants 2020 par génération, SSI avant intégration au régime général)
+  ssiGeneration1936: 1120, // € brut/mois
+  ssiGeneration1942: 1230,
+  ssiGeneration1946: 1290,
+  ssiGeneration1950: 1260,
+  ssiGeneration1953: 1220,
+  // COR juin 2026, tableau 3.3 — taux de remplacement net, génération 1964, scénario de référence (pas de cas type d'indépendant non libéral)
+  corNonCadreAgeLegal: 75.2, // % — cas type n° 2, non-cadre du privé, départ à l'âge d'ouverture des droits (62,75 ans)
+  corCadreAgeLegal: 51.9, // % — cas type n° 1, cadre du privé
+  corAgriculteurAgeLegal: 78.3, // % — cas type n° 12, exploitant agricole
+  corMedecinAgeLegal: 44.9, // % — cas type n° 13, médecin, départ à 62 ans
+  corMedecinTauxPlein: 62.5, // % — cas type n° 13, départ au taux plein à 66,75 ans
+  // Exemple illustratif (hypothèses affichées dans la page)
+  exempleRevenuAnnuel: 30000, // € — revenu annuel moyen supposé, en euros constants de 2026
+  exempleTrimestres: 172, // trimestres validés (durée requise, générations 1966 et suivantes)
+  // Paramètres officiels 2026 de l'exemple (mêmes valeurs que IND_S01 : Service-public F33841, circulaire Cnav 2025-31)
+  tauxPlein: 50, // % du revenu annuel moyen
+  plafondRam: 48060, // € — revenu annuel moyen plafonné au PASS 2026
+  tauxRci1: 8.1, // % — cotisation RCI tranche 1 (jusqu'à 44 286 €)
+  valeurAchatPointRci: 21.726, // € — valeur d'achat du point RCI 2026
+  valeurServicePointRci: 1.347, // € par point et par an, au 1er janvier 2026
+  ageTauxPleinAuto: 67, // ans
+  dureeRequise: 172, // trimestres, générations 1966 et suivantes
+};
 export const IND_S19 = {};
 export const IND_S20 = {};
 export const IND_S21 = {};
