@@ -22,9 +22,12 @@ import { FAQ as FAQ_P_FISCAL } from "./lib/proteger-faq/fiscal.js";
 import { FAQ as FAQ_P_SECURISER } from "./lib/proteger-faq/securiser.js";
 import { FAQ as FAQ_P_CHECKLIST } from "./lib/proteger-faq/checklist.js";
 
+import { plRoutesMeta } from "./lib/pl-registry.js";
+import { FAQ_PL_HUB } from "./lib/pl-hub-faq.js";
+
 export const SITE_URL = "https://www.capitalretraite.com";
 
-export const routesMeta = [
+const baseRoutesMeta = [
   {
     path: "/",
     title: "Retraite par capitalisation : comprendre, comparer, agir",
@@ -1841,7 +1844,22 @@ export const routesMeta = [
       "Comment capitalretraite.com collecte, utilise et protège vos données personnelles. Vos droits RGPD et nos engagements de confidentialité.",
     breadcrumb: [["Accueil", "/"], ["Confidentialité", "/confidentialite"]],
   },
+  {
+    path: "/professions-liberales",
+    title: "Retraite des professions libérales : caisses, PER, épargne",
+    h1: "Retraite des professions libérales : caisses, Madelin, PER et épargne",
+    description:
+      "Médecins, avocats, architectes, infirmiers, experts-comptables, consultants : caisses de retraite, déduction fiscale, PER, cession de cabinet et guides par profession.",
+    datePublished: "2026-12-05",
+    dateModified: "2026-12-05",
+    faq: FAQ_PL_HUB,
+    breadcrumb: [["Accueil", "/"], ["Professions libérales", "/professions-liberales"]],
+  },
 ];
+
+// Pages de l'espace « Professions libérales » : lues automatiquement dans src/pages/pl/
+// (voir src/lib/pl-registry.js). Ne rien ajouter ici pour un nouveau contenu.
+export const routesMeta = [...baseRoutesMeta, ...plRoutesMeta];
 
 export function getMeta(pathname) {
   return routesMeta.find((r) => r.path === pathname) || routesMeta[0];

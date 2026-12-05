@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { CtaBanner } from "../components/Layout.jsx";
+import { plPublies } from "../lib/pl-registry.js";
 
 // Chaque guide n'apparaît qu'une fois, classé dans sa catégorie la plus utile
 // pour un visiteur qui découvre le site. Nouveau guide → ajouter une ligne ici.
@@ -803,6 +804,12 @@ const categories = [
     ],
   },
 ];
+
+// Catégorie « Professions libérales » : générée depuis src/pages/pl/ (aucune ligne à ajouter ici).
+const itemsPl = plPublies
+  .filter((e) => e.type !== "offre")
+  .map((e) => ({ to: e.meta.path, title: e.label, text: e.resume }));
+if (itemsPl.length) categories.push({ id: "professions-liberales", name: "Professions libérales", items: itemsPl });
 
 const CATEGORY_IDS = categories.map((c) => c.id);
 
