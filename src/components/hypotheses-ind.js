@@ -130,9 +130,63 @@ export const IND_S03 = {
   pensionMoyenneNonSalaries: 1180, // € brut mensuel, droit direct, tous régimes, fin 2020, ensemble des non-salariés
   anneePension: 2020, // année des données de pension citées
 };
-export const IND_S04 = {};
-export const IND_S05 = {};
-export const IND_S06 = {};
+export const IND_S04 = {
+  // Gérant majoritaire de SARL / gérant associé d'EURL (TNS). Sources consultées le 6 décembre 2026 :
+  // service-public.gouv.fr, fiche F38152 « Protection sociale du dirigeant de société » (vérifiée le 1er décembre 2026) ;
+  // fiche F33841 (retraite de l'EI, vérifiée le 13 mai 2026) ; fiche F23890 (vérifiée le 8 octobre 2026) ;
+  // fiche F37411 (SARL) ; Urssaf, « Cas particulier du gérant de SARL ou de SELARL » (urssaf.fr inaccessible pour les barèmes).
+  source: "Service-public (F38152, vérifiée le 1er décembre 2026 ; F33841 ; F23890 ; F37411) ; Urssaf, cas particulier du gérant de SARL — consultés le 6 décembre 2026",
+  annee: 2026,
+  pass2026: 48060, // € — PASS 2026
+  tauxBase: 17.87, // % — retraite de base, jusqu'à 1 PASS (revenus 2025 déclarés en 2026)
+  tauxBaseAuDela: 0.72, // % — retraite de base au-delà de 1 PASS
+  tauxRci1: 8.1, // % — RCI, première tranche
+  tauxRci2: 9.1, // % — RCI, jusqu'à 4 PASS
+  plafondRci2: 192240, // € — limite haute de l'assiette RCI (4 PASS)
+  cotisationMinimaleBase: 967, // € — cotisation minimale de retraite de base (F33841)
+  forfaitDebutBase2026: 1631, // € — retraite de base, forfait de début d'activité 2026 (F38152)
+  seuilDividendesPct: 10, // % du capital social détenu : seule la fraction de dividendes au-delà entre dans l'assiette (F38152)
+  abattementAssiettePct: 26, // % — abattement forfaitaire sur l'assiette à partir d'avril 2026 (F38152, F23890)
+  seuilMajoritairePct: 50, // % des parts : au-delà de 50 %, gérant majoritaire ; à 50 % ou moins, minoritaire ou égalitaire (F37411, Urssaf)
+  tauxPleinPct: 50, // % — taux plein de la retraite de base
+  meilleuresAnnees: 25, // années retenues pour le revenu annuel moyen
+  ageTauxPleinAuto: 67, // ans
+  dureeReferenceTrimestres: 172, // trimestres pour les générations nées à partir de 1966 (F33841)
+  trimestresCotisationMinimale: 3, // trimestres acquis avec la cotisation minimale de base (F33841)
+  valeurServicePointRci: 1.347, // € — valeur de service du point RCI au 1er janvier 2026
+  complementTnsPct: 15, // % — complément de déduction PER des TNS entre 1 et 8 PASS (BOFiP BOI-IR-BASE-20-50-20)
+};
+export const IND_S05 = {
+  // Président de SASU / SAS (dirigeant assimilé salarié). Sources consultées le 6 décembre 2026 :
+  // service-public.gouv.fr F2302 (vérifiée le 1er janvier 2026) ; Agirc-Arrco, fiche « Le mandataire social » (janvier 2019) ;
+  // France Travail, page « Entreprises, vérifiez les droits à l'assurance chômage de vos dirigeants ou associés » ;
+  // Info Retraite (glossaire, seuil de validation 2026). Taux Agirc-Arrco, PASS et valeurs du point : importés (hypotheses.js).
+  source: "Service-public (F2302, vérifiée le 1er janvier 2026), Agirc-Arrco (fiche « Le mandataire social »), France Travail (dirigeants et mandataires), Info Retraite — consultés le 6 décembre 2026",
+  annee: 2026,
+  articleAssimile: "L. 311-3 du code de la sécurité sociale", // article qui assimile le président de SAS/SASU rémunéré aux salariés (Agirc-Arrco)
+  tauxVieillesseDeplafonneeSalarie: 0.4, // % — part salariale, sur la totalité du salaire (Service-public F2302)
+  tauxVieillessePlafonneeSalarie: 6.9, // % — part salariale, sur le salaire jusqu'à 1 PASS (Service-public F2302)
+  revenuTrimestre: 1803, // € de rémunération brute pour valider 1 trimestre en 2026 (Info Retraite)
+  maxTrimestresAn: 4, // trimestres validables par an
+  exempleSalaireBrutAnnuel: 30000, // € brut/an — exemple illustratif (hypothèse, pas un cas réel)
+  exempleAnnees: 40, // années — durée de carrière supposée de l'exemple illustratif
+  exempleSalaireNul: 0, // € — président payé uniquement en dividendes (exemple)
+};
+export const IND_S06 = {
+  // Sources (consultées le 6 décembre 2026) : Code de commerce, art. L121-4 (Légifrance, en vigueur depuis le 1er janvier 2023,
+  // lu en direct) ; Urssaf, page « Réforme du statut de conjoint collaborateur » et page « Conjoint collaborateur » (dates
+  // transitoires, options d'assiette : extraits relevés via moteur de recherche, page non ouverte en direct, voir docs/a-verifier-ind-6.md) ;
+  // Assurance retraite, page « Racheter des trimestres » (conjoints collaborateurs non concernés par le rachat « Madelin ») ;
+  // Service-public fiche F33429. PASS 2026 : importé de hypotheses.js (PER_PLAFOND.pass2026).
+  source: "Code de commerce art. L121-4 (Légifrance), Urssaf (statut de conjoint collaborateur), Assurance retraite (rachat de trimestres), Service-public F33429",
+  dureeMaxStatutAns: 5, // ans cumulés, toutes entreprises confondues (Code de commerce, art. L121-4, IV bis)
+  finTransitionAnnee: 2026, // statut acquis avant le 1er janvier 2022 : conservé au plus tard jusqu'au 31 décembre 2026 (Urssaf)
+  exceptionGeneration: 1964, // nés en 1964 ou avant, statut acquis avant le 1er janvier 2022 : conservation possible jusqu'à 67 ans (Urssaf)
+  exceptionAge: 67, // ans
+  nbOptionsAssiette: 5, // options d'assiette pour artisans et commerçants (Urssaf)
+  fractionPassForfait: 3, // l'assiette forfaitaire par défaut vaut 1/3 du PASS (Urssaf)
+  tauxBaseIllustration: 17.87, // % — taux de la retraite de base d'un artisan ou commerçant en 2026 (IND_S02, Service-public F33841), appliqué ici à titre illustratif
+};
 export const IND_S07 = {
   source: "Service-public (fiches F23890 vérifiée le 8 octobre 2026 et F33535 vérifiée le 13 mai 2026) et Assurance retraite (page mise à jour le 2 novembre 2026), consultées le 6 décembre 2026",
   anneeIntegrationRegimeGeneral: 2020, // année d'intégration des indépendants au régime général (Assurance retraite)
@@ -158,7 +212,21 @@ export const IND_S08 = {
   source: "service-public.gouv.fr, fiche F34982 (vérifiée le 12 octobre 2026) ; impots.gouv.fr, contrats Madelin ; BOFiP BOI-IR-BASE-20-50-10 et BOI-IR-BASE-20-50-20",
   dateConsultation: "décembre 2026",
 };
-export const IND_S09 = {};
+export const IND_S09 = {
+  // Sources : service-public.gouv.fr, fiche « Plan d'épargne retraite (PER) » F34982 (vérifiée le 12 octobre 2026) ;
+  // BOFiP BOI-IR-BASE-20-50-10 (cotisations déductibles), BOI-IR-BASE-20-50-20 (limites de déduction) et BOI-IR-BASE-20-50-30
+  // (mutualisation, report), versions en vigueur depuis le 10 août 2026 (loi n° 2026-103 du 19 février 2026, art. 9 et 10) ;
+  // CGI art. 163 quatervicies et 154 bis. Consultées le 6 décembre 2026.
+  // Plafonds, durées de report, âge de fin de déduction : lus dans PER_PLAFOND (hypotheses.js). Aucun chiffre recopié ici.
+  source: "service-public.gouv.fr, fiche F34982 (vérifiée le 12 octobre 2026) ; BOFiP BOI-IR-BASE-20-50-10, -20 et -30 (en vigueur depuis le 10 août 2026) ; CGI, art. 163 quatervicies",
+  dateConsultation: "décembre 2026",
+  complementTnsPct: 15, // % — fraction du bénéfice comprise entre 1 et 8 PASS ouvrant une déduction complémentaire pour les non-salariés (BOFiP BOI-IR-BASE-20-50-20, § 340)
+  // Exemple illustratif (hypothèses pédagogiques, pas une projection ni un cas réel)
+  exempleBenefice: 60000, // € — bénéfice imposable de l'année précédente (2025), inférieur à 8 PASS
+  exempleVersement: 5000, // € — versement 2026 de l'exemple, inférieur au plafond brut
+  exempleTmi: 30, // % — TMI supposée à l'entrée
+  exempleTmiSortie: 11, // % — TMI supposée à la sortie
+};
 export const IND_S10 = {
   // Sources (consultées le 6 décembre 2026) : Assurance retraite, pages « Le rachat de trimestres » (rubrique « Je suis actif »),
   // « Simuler le coût d'un rachat de trimestres Madelin » et « Travailleurs indépendants : le rachat de trimestres » (mise à jour
