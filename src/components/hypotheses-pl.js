@@ -30,7 +30,15 @@ export const PL_S12 = {};
 export const PL_S13 = {};
 export const PL_S14 = {};
 export const PL_S15 = {};
-export const PL_S16 = {};
+export const PL_S16 = {
+  // Part des dividendes soumise à cotisations sociales pour le gérant majoritaire (SARL, SELARL) ou
+  // l'associé unique d'EURL, travailleur indépendant : fraction supérieure à 10 % du capital social
+  // (augmenté des primes d'émission et des sommes en compte courant d'associé), art. L. 131-6 CSS.
+  seuilDividendesCotisationsPct: 10, // % du capital social
+  // Madelin : fermé aux nouvelles souscriptions depuis le 1er octobre 2020 (loi PACTE).
+  madelinFermetureDate: "1er octobre 2020",
+  source: "Urssaf, notice déclaration de revenus des indépendants 2026 ; service-public.fr, fiches F38152 et F36240 (consultés en décembre 2026)",
+};
 export const PL_S17 = {};
 export const PL_S18 = {};
 export const PL_S19 = {};
