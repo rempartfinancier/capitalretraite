@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import {
   FISCALITE,
@@ -124,6 +125,7 @@ export default function GuideDeclarerVersementsPer() {
             ; ici, on s'intéresse à la déclaration.
           </p>
 
+          <p>Les libéraux ont un plafond et des modalités de déduction propres : voir <Link to="/professions-liberales/deduction-fiscale-retraite-liberaux">déduire ses versements retraite quand on est libéral</Link>.</p>
           <h2 id="principe">Comment déclarer un versement sur un PER ?</h2>
           <p>
             Les versements volontaires effectués sur un PER pendant l'année sont déclarés au

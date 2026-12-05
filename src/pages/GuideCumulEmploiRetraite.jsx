@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import { FISCALITE, HYPOTHESES_MAJ } from "../components/hypotheses.js";
 
@@ -68,6 +69,7 @@ export default function GuideCumulEmploiRetraite() {
             </ol>
           </div>
 
+          <p>Les règles diffèrent selon la caisse d'un libéral : voir <Link to="/professions-liberales/cumul-emploi-retraite-liberal">le cumul emploi-retraite d'un libéral</Link>.</p>
           <h2 id="definition">Qu'est-ce que le cumul emploi-retraite ?</h2>
           <p>
             Le cumul emploi-retraite désigne la situation d'un assuré qui perçoit une pension de

@@ -105,6 +105,7 @@ function Footer() {
           <nav aria-label="Agir">
             <h2>Agir</h2>
             <ul>
+              <li><Link to="/professions-liberales">Professions libérales</Link></li>
               <li><Link to="/simulateur-retraite">Simulateur retraite</Link></li>
               <li><Link to="/bilan-retraite">Bilan retraite</Link></li>
               <li><Link to="/accompagnement-retraite-capitalisation">Accompagnement</Link></li>

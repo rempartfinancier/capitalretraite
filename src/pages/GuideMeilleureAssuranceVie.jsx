@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import {
   RENDEMENTS,
@@ -136,6 +137,7 @@ export default function GuideMeilleureAssuranceVie() {
             </ol>
           </div>
 
+          <p>Pour un professionnel libéral, voir <Link to="/professions-liberales/assurance-vie-scpi-lmnp-liberaux">assurance-vie, SCPI et LMNP pour compléter sa retraite</Link>.</p>
           <h2 id="nexiste-pas">Existe-t-il vraiment une « meilleure » assurance-vie ?</h2>
           <p>
             Avant de comparer les catégories de contrats, il faut comprendre pourquoi les classements

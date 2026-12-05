@@ -181,7 +181,13 @@ for (const meta of routesMeta) {
       `- [${hub.h1 || hub.title}](${SITE_URL}${hub.path}): ${hub.description}`,
       ...plPublies.map((e) => `- [${e.label}](${SITE_URL}${e.meta.path}): ${e.resume}`),
     ];
-    llms = llms.replace(/\s*$/, "") + "\n\n## Professions libérales\n" + lignes.join("\n") + "\n";
+    // public/llms.txt contient déjà la section (placée en dernier) : on n'ajoute que les URL absentes.
+    if (llms.includes("## Professions libérales")) {
+      const manquantes = lignes.filter((l) => !llms.includes(l.match(/\((https:[^)]+)\)/)[1] + ")"));
+      if (manquantes.length) llms = llms.replace(/\s*$/, "") + "\n" + manquantes.join("\n") + "\n";
+    } else {
+      llms = llms.replace(/\s*$/, "") + "\n\n## Professions libérales\n" + lignes.join("\n") + "\n";
+    }
     fs.writeFileSync(llmsPath, llms);
   }
 }

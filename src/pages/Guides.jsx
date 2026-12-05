@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { CtaBanner } from "../components/Layout.jsx";
+import BlocLiberaux from "../components/BlocLiberaux.jsx";
 import { plPublies } from "../lib/pl-registry.js";
 
 // Chaque guide n'apparaît qu'une fois, classé dans sa catégorie la plus utile
@@ -946,6 +947,8 @@ export default function Guides() {
           </div>
         ))}
       </section>
+
+      <BlocLiberaux />
 
       <CtaBanner title="Vous ne trouvez pas la réponse à votre question ? Parlons-en directement." />
     </>

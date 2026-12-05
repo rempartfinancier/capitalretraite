@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import {
   REGIME_GENERAL,
@@ -124,6 +125,7 @@ export default function GuideRacheterTrimestresDemarche() {
             Il concerne les salariés du régime général.
           </p>
 
+          <p>Les libéraux relèvent de caisses propres : voir <Link to="/professions-liberales/rachat-trimestres-points-liberaux">racheter des trimestres ou des points quand on est libéral</Link>.</p>
           <h2 id="conditions">Peut-on racheter ses trimestres ?</h2>
           <p>
             D'après la fiche F32743 de service-public.gouv.fr, deux familles de périodes se rachètent

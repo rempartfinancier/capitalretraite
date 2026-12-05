@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
+import BlocLiberaux from "../components/BlocLiberaux.jsx";
 import { EnBref, FaqSection, Sommaire, Sources, Tableau } from "../components/Contenu.jsx";
 import { FISCALITE, V7_PROTEGER as V, euros, pct } from "../components/hypotheses.js";
 import { routesMeta } from "../routes.jsx";
@@ -295,6 +296,8 @@ export default function ProtegerEpargne() {
           <RiskNotice />
         </div>
       </section>
+
+      <BlocLiberaux />
 
       <CtaBanner title="Faire le point sur la protection de votre épargne : un point de départ pour votre bilan retraite." />
     </>

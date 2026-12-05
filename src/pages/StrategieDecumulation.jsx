@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { BriqueBandeau } from "../components/Parcours.jsx";
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import { TableRenteVsRetraits } from "../components/Simulateurs.jsx";
@@ -63,6 +64,7 @@ export default function StrategieDecumulation() {
             </ol>
           </div>
 
+          <p>Pour un libéral, les revenus de départ dépendent aussi de sa caisse : voir <Link to="/professions-liberales/cotisations-retraite-liberaux-regimes">cotisations et régimes de retraite des libéraux</Link>.</p>
           <h2 id="definition">Qu'est-ce que la décumulation ?</h2>
           <p>
             La décumulation est la phase où votre patrimoine cesse de croître pour financer votre
