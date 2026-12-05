@@ -2,6 +2,8 @@ import { useEffect } from "react";
 import { Routes, Route, useLocation } from "react-router-dom";
 import { getMeta } from "./routes.jsx";
 import Layout from "./components/Layout.jsx";
+import ProfessionsLiberales from "./pages/ProfessionsLiberales.jsx";
+import { plEntries } from "./lib/pl-registry.js";
 
 import Home from "./pages/Home.jsx";
 import RetraiteCapitalisation from "./pages/RetraiteCapitalisation.jsx";
@@ -362,6 +364,10 @@ export default function App() {
           <Route path="/guide/avis-fonds-euros-etf-monde-scpi-retraite" element={<GuideAvisFondsEurosEtfScpi />} />
           <Route path="/guide/meilleures-facons-de-capitaliser-pour-sa-retraite-selon-son-profil" element={<GuideMeilleuresFacons />} />
           <Route path="/guide/choisir-per-assurance-vie-courtier-pea-scpi-grille-de-notation" element={<GuideGrilleChoix />} />
+          <Route path="/professions-liberales" element={<ProfessionsLiberales />} />
+          {plEntries.map(({ meta, Component }) => (
+            <Route key={meta.path} path={meta.path} element={<Component />} />
+          ))}
           <Route path="*" element={<Home />} />
         </Routes>
       </Layout>

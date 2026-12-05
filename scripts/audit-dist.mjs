@@ -7,11 +7,13 @@ const files = walk(dist);
 const routes = new Set(files.map((f) => "/" + path.relative(dist, path.dirname(f)).replace(/\\/g, "/")).map((r) => (r === "/." ? "/" : r)));
 routes.add("/");
 const problems = [];
+const noindex = new Set();
 const titles = new Map(), descs = new Map();
 for (const f of files) {
   const route = "/" + path.relative(dist, path.dirname(f)).replace(/\\/g, "/");
   const r = route === "/." || route === "/" ? "/" : route;
   const h = fs.readFileSync(f, "utf8");
+  if (/<meta name="robots" content="noindex/.test(h)) noindex.add(r);
   const h1 = (h.match(/<h1[ >]/g) || []).length;
   if (h1 !== 1) problems.push(`${r}: ${h1} H1`);
   if (!new RegExp(`<link rel="canonical" href="https://www.capitalretraite.com${r === "/" ? "/" : r}"`).test(h)) problems.push(`${r}: canonical`);
@@ -27,9 +29,9 @@ for (const f of files) {
     if (!routes.has(l) && !fs.existsSync(path.join(dist, l.slice(1))) ) problems.push(`${r}: lien cassé ${l}`);
   }
 }
-const sm = fs.readFileSync("public/sitemap.xml", "utf8");
+const sm = fs.readFileSync("dist/sitemap.xml", "utf8");
 const smRoutes = new Set([...sm.matchAll(/<loc>https:\/\/www\.capitalretraite\.com([^<]*)<\/loc>/g)].map((m) => m[1].replace(/\/$/, "") || "/"));
-for (const r of routes) if (!smRoutes.has(r)) problems.push(`sitemap: manque ${r}`);
+for (const r of routes) if (!smRoutes.has(r) && !noindex.has(r)) problems.push(`sitemap: manque ${r}`);
 for (const r of smRoutes) if (!routes.has(r)) problems.push(`sitemap: route inconnue ${r}`);
 console.log(`${files.length} pages, ${smRoutes.size} URL au sitemap, ${problems.length} problème(s)`);
 problems.forEach((p) => console.log(" - " + p));

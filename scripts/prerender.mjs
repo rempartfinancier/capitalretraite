@@ -11,7 +11,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, "..");
 const dist = path.join(root, "dist");
 
-const { render, routesMeta, SITE_URL } = await import(
+const { render, routesMeta, SITE_URL, plPublies } = await import(
   path.join(root, "dist-server", "entry-server.js")
 );
 
@@ -104,6 +104,7 @@ function faqJsonLd(items) {
 function extraJsonLd(meta, canonical) {
   const out = [];
   if (meta.jsonLd === "hub") out.push(faqJsonLd(FAQ_HUB));
+  else if (meta.jsonLd === "pl-offre") out.push(financialServiceJsonLd);
   else if (meta.jsonLd === "offre") out.push(financialServiceJsonLd, faqJsonLd(FAQ_OFFRE));
   if (meta.datePublished) out.push(articleJsonLd(meta, canonical));
   if (meta.faq && meta.faq.length) out.push(faqJsonLd(meta.faq));
@@ -120,6 +121,7 @@ function buildHead(meta) {
   return [
     `<title>${meta.title}</title>`,
     `<meta name="description" content="${meta.description.replace(/"/g, "&quot;")}" />`,
+    ...(meta.temoin ? [`<meta name="robots" content="noindex, nofollow" />`] : []),
     `<link rel="canonical" href="${canonical}" />`,
     `<meta property="og:title" content="${meta.title.replace(/"/g, "&quot;")}" />`,
     `<meta property="og:description" content="${meta.description.replace(/"/g, "&quot;")}" />`,
@@ -144,7 +146,8 @@ for (const meta of routesMeta) {
     process.exitCode = 1;
     continue;
   }
-  const html = template
+  const base = meta.temoin ? template.replace(/\s*<meta name="robots" content="index, follow" \/>/, "") : template;
+  const html = base
     .replace("<!--app-head-->", buildHead(meta))
     .replace("<!--app-html-->", appHtml);
 
@@ -153,6 +156,34 @@ for (const meta of routesMeta) {
   fs.writeFileSync(path.join(outDir, "index.html"), html);
   ok++;
   console.log(`✓ ${meta.path} → ${path.relative(root, path.join(outDir, "index.html"))}`);
+}
+
+// Sitemap et llms.txt : complétés automatiquement pour toute route publique absente de
+// public/sitemap.xml (espace « Professions libérales » : aucun fichier partagé à éditer).
+{
+  const smPath = path.join(dist, "sitemap.xml");
+  let sm = fs.readFileSync(smPath, "utf-8");
+  const connues = new Set([...sm.matchAll(/<loc>https:\/\/www\.capitalretraite\.com([^<]*)<\/loc>/g)].map((m) => m[1].replace(/\/$/, "") || "/"));
+  const ajouts = routesMeta
+    .filter((m) => !m.temoin && !connues.has(m.path))
+    .map((m) => `  <url><loc>${SITE_URL}${m.path}</loc><priority>${m.path === "/professions-liberales" ? "0.9" : "0.7"}</priority></url>`);
+  if (ajouts.length) {
+    sm = sm.replace("</urlset>", ajouts.join("\n") + "\n</urlset>");
+    fs.writeFileSync(smPath, sm);
+  }
+  console.log(`Sitemap : ${ajouts.length} URL ajoutée(s) automatiquement.`);
+
+  const llmsPath = path.join(dist, "llms.txt");
+  if (fs.existsSync(llmsPath)) {
+    let llms = fs.readFileSync(llmsPath, "utf-8");
+    const hub = routesMeta.find((m) => m.path === "/professions-liberales");
+    const lignes = [
+      `- [${hub.h1 || hub.title}](${SITE_URL}${hub.path}): ${hub.description}`,
+      ...plPublies.map((e) => `- [${e.label}](${SITE_URL}${e.meta.path}): ${e.resume}`),
+    ];
+    llms = llms.replace(/\s*$/, "") + "\n\n## Professions libérales\n" + lignes.join("\n") + "\n";
+    fs.writeFileSync(llmsPath, llms);
+  }
 }
 
 // 404 : copie de la home rendue côté client (Hostinger sert 404.html si configuré)
