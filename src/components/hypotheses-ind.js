@@ -159,7 +159,44 @@ export const IND_S08 = {
   dateConsultation: "décembre 2026",
 };
 export const IND_S09 = {};
-export const IND_S10 = {};
+export const IND_S10 = {
+  // Sources (consultées le 6 décembre 2026) : Assurance retraite, pages « Le rachat de trimestres » (rubrique « Je suis actif »),
+  // « Simuler le coût d'un rachat de trimestres Madelin » et « Travailleurs indépendants : le rachat de trimestres » (mise à jour
+  // le 2 novembre 2026) ; Cnav, circulaire 2017-01 du 13 janvier 2017, fiche 4.14 « Rachat Madelin » (art. L. 634-2-1 CSS) ;
+  // service-public.gouv.fr, fiche F33841 (taux de base 2026) ; Cnav, circulaire 2026-07 (durée requise).
+  // Le taux de base, le seuil de revenu d'un trimestre et le taux de décote sont repris des blocs sourcés IND_S01 / IND_S07 (mêmes fiches).
+  source: "Assurance retraite (pages rachat de trimestres, rachat Madelin, mises à jour jusqu'au 2 novembre 2026) ; Cnav, circulaire 2017-01 (fiche 4.14) ; service-public.gouv.fr (F33841) — consultés le 6 décembre 2026",
+  annee: 2026,
+  anneesRachetables: 6, // dernières années rachetables dont les cotisations sont définitivement régularisées (Assurance retraite)
+  delaiRadiationMois: 12, // mois : demande possible jusqu'à 12 mois après la radiation (Assurance retraite)
+  delaiPaiementMois: 3, // mois pour régler le rachat après la proposition de la caisse (Assurance retraite)
+  trimestresParAn: 4, // trimestres validables par année civile
+  tauxBase: 17.87, // % — taux de cotisation de retraite de base, jusqu'à 1 PASS (2026), utilisé dans la formule du coût
+  revenuTrimestre: 1803, // € de revenu cotisé pour valider un trimestre (150 × Smic horaire 12,02 €, 2026)
+  tauxPleinPct: 50, // % du revenu annuel moyen
+  decotePctParTrimestre: 1.25, // % par trimestre manquant (20 maximum)
+  dureeRequise: 172, // trimestres, générations nées à partir de 1966
+  ageTauxPleinAuto: 67, // ans
+  coefficientsAge: [
+    ["moins de 30 ans", 0.98],
+    ["de 30 à 34 ans", 0.986],
+    ["de 35 à 39 ans", 0.992],
+    ["de 40 à 44 ans", 1],
+    ["de 45 à 49 ans", 1.013],
+    ["de 50 à 54 ans", 1.032],
+    ["de 55 à 59 ans", 1.064],
+    ["de 60 à 64 ans", 1.113],
+    ["65 ans et plus", 1.186],
+  ], // coefficient d'âge de la formule du coût, fiche Cnav 4.14 (circulaire 2017-01)
+  // Exemple illustratif (hypothèses pédagogiques, pas une projection ni un cas réel) :
+  exemple: {
+    revenuMoyenAnnuel: 20000, // € — moyenne annuelle des revenus cotisés (assiette) ET revenu annuel moyen de la pension
+    age: 57, // ans à la date de la demande (coefficient de la tranche 55 à 59 ans)
+    trimestresRachetes: 4, // trimestres manquants d'une même année, rachetés ensemble
+    dureeAvantRachat: 168, // trimestres au régime des indépendants avant rachat (carrière entièrement indépendante supposée)
+    revenuAnneeIncomplete: 3000, // € — revenu cotisé d'une année d'activité faible (illustration de la validation des trimestres)
+  },
+};
 export const IND_S11 = {};
 export const IND_S12 = {};
 export const IND_S13 = {};
