@@ -454,5 +454,13 @@ export const IND_S19 = {};
 export const IND_S20 = {};
 export const IND_S21 = {};
 export const IND_S22 = {};
-export const IND_S23 = {};
+export const IND_S23 = {
+  // Comparatif PER / Madelin existant / assurance-vie / SCPI pour un indépendant. Aucun chiffre nouveau : tout est importé.
+  // Sources (consultées le 6 décembre 2026) : service-public.gouv.fr, fiches F34982 (PER), F22414 (assurance-vie), F2329 (prélèvements sociaux) ;
+  // impots.gouv.fr, « Épargne retraite » ; BOFiP BOI-IR-BASE-20-50-20 ; ASPIM (communiqués du 10 février et du 5 août 2026) ; AMF (pages SCPI).
+  // Chiffres : PER_PLAFOND, FISCALITE, AV_RACHAT, TRANSMISSION, IMMO.scpiMarche (hypotheses.js) ; PL_S11 (fermeture du Madelin) ;
+  // IND_S09 (complément TNS de 15 %, exemple illustratif) ; IND_S15 (abattements de transmission de l'assurance-vie, F22414).
+  source: "service-public.gouv.fr (F34982, F22414, F2329) ; impots.gouv.fr ; BOFiP BOI-IR-BASE-20-50-20 ; ASPIM (2026) ; AMF — consultés le 6 décembre 2026",
+  dateConsultation: "décembre 2026",
+};
 export const IND_S24 = {};
