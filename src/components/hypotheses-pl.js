@@ -132,11 +132,206 @@ export const PL_S03 = {
   // Exemples illustratifs (hypothèses pédagogiques, pas une projection) : revenu net annuel constant, carrière de 35 ans
   exemples: { revenuA: 40000, revenuB: 80000, annees: 35 }, // € ; € ; années
 };
-export const PL_S04 = {};
-export const PL_S05 = {};
-export const PL_S06 = {};
-export const PL_S07 = {};
-export const PL_S08 = {};
+export const PL_S04 = {
+  // CAVEC (cavec.fr), pages « Vos cotisations retraite, prévoyance et options » et « Le calcul de votre retraite »,
+  // actualité « Tout ce qui change pour vous en 2026 » (12/01/2026), « Quand partir » et « Le cumul emploi-retraite »,
+  // consultées le 5 décembre 2026. Revenus 2025 pour les cotisations 2026.
+  annee: 2026,
+  source: "CAVEC : barèmes et pages officielles 2026 (cavec.fr), consultés en décembre 2026",
+  pass: 48060, // € — PASS 2026 (T1 de la base : jusqu'à 1 PASS)
+  base: { tauxT1: 8.73, tauxT2: 1.87, plafondT2: 240300, cotisationMin: 573, cotisationMax: 8690, valeurPoint: 0.6599, revenuTrimestre: 1803 }, // % ; % ; € (5 PASS) ; € ; € ; € (point 01/01/2026) ; € de revenu par trimestre validé
+  // Complémentaire : cotisation forfaitaire par classe (revenus 2025) : [classe, revenu min, revenu max, cotisation €, points]
+  classes: [
+    ["A", 0, 14919, 898, 54],
+    ["B", 14920, 31842, 3476, 209],
+    ["C", 31843, 44822, 5554, 334],
+    ["D", 44823, 65572, 8282, 498],
+    ["E", 65573, 81454, 12589, 757],
+    ["F", 81455, 99946, 18260, 1098],
+    ["G", 99947, 134854, 20222, 1216],
+    ["H", 134855, 181208, 25627, 1541],
+    ["I", 181209, null, 30616, 1841],
+  ],
+  complementaire: { valeurPoint: 1.385, prixPoint: 16.63, rendementPct: 8.33, rendementCiblePct: 7.7, cibleAnnee: 2036, salarieCotisation: 5554 }, // € ; € ; % ; % ; année ; € (classe C)
+  prevoyance: { classe1: 288, classe2: 396, classe3: 612, classe4: 828, capitalDeces1: 72713, capitalDeces4: 290850, ijJour: 130, ijJoursMax: 90 }, // € / an ; € ; € ; € / jour ; jours pris en charge par la CAVEC
+  ageTauxPleinAuto: 67, // ans
+  ageLegalNes1969: 64, // ans
+  trimestresNes1969: 172,
+  decotePct: 1.25, // % par trimestre manquant
+  surcotePct: 1.25, // % par trimestre supplémentaire
+  complAgeTauxPlein: 65, // ans
+  complMinoration: [["60", 25], ["61", 20], ["62", 15], ["63", 10], ["64", 5]], // âge ; % de minoration
+  majorationComplPct: 1.25, // % par trimestre après 65 ans (plafond 25 %)
+  reversion: { complementairePct: 60, basePct: 54, mariageMinAns: 2 }, // %
+  cumulPlafondPass: 1, // PASS : plafond des revenus d'activité si le taux plein n'est pas atteint partout
+  exemple: { annees: 35, revenu: 90000, base: 13735, complementaire: 53225 }, // exemple CAVEC : départ à 65 ans, € bruts / an
+};
+export const PL_S05 = {
+  // Légifrance : décret n° 2025-1076 du 10 novembre 2025 (art. 12, 13 et 14, section des auxiliaires médicaux) ;
+  // arrêté du 14 novembre 2025 (NOR TRSS2531915A, JORF du 20 novembre 2025) ; DREES, revenus 2021 des
+  // professionnels de santé libéraux (publié le 15 septembre 2026). Consultés le 5 décembre 2026.
+  source: "Décret n° 2025-1076 du 10 novembre 2025 et arrêté du 14 novembre 2025 (Légifrance) ; DREES, revenu des professionnels de santé libéraux",
+  annee: 2026,
+  complementaire: {
+    tauxProportionnel2026: 8.7, // % — cotisation proportionnelle du régime complémentaire 2026 (forfait supprimé)
+    assietteMinPass: 0.5, // PASS — début de l'assiette (revenus du régime de base)
+    assietteMaxPass: 3, // PASS — fin de l'assiette
+    forfait2025: 2312, // € — ancienne part forfaitaire (2025), supprimée au 1er janvier 2026
+    taux2025: 3, // % — ancien taux proportionnel (2025)
+    pointsForfaitHistorique: 8, // points par an (1996-2025) pour la part forfaitaire
+    pointsPropoMaxHistorique: 22, // points par an au maximum pour la part proportionnelle (1996-2025)
+  },
+  invaliditeDeces2025: 1022, // € — cotisation annuelle unique fixée pour 2025 (décret 2025-1076, art. 13)
+  revenusDrees2021: {
+    infirmiers: 57100, // € — revenu d'activité annuel moyen 2021 des infirmiers libéraux (€ constants)
+    kines: 51100, // € — idem, masseurs-kinésithérapeutes libéraux
+    evolInfirmiersPct: 3.0, // % par an depuis 2017
+    evolKinesPct: 1.4, // % par an depuis 2017
+  },
+  exempleRevenu: 40000, // € — revenu net d'activité illustratif (hypothèse pédagogique, pas une moyenne)
+};
+export const PL_S06 = {
+  // CAVP (cavp.fr), pages « Votre situation » et « Préparer votre retraite » consultées le 5 décembre 2026 :
+  // cotisations invalidité-décès, vieillesse de base, complémentaire ; calcul de la retraite ; âge de départ ; cumul ; réversion ; rachats ; chiffres des affiliés (31/12/2025).
+  source: "CAVP, pages « Vos cotisations », « Comment votre retraite est-elle calculée ? », « À quel âge prendre votre retraite ? », « Le cumul emploi-retraite », « La déduction fiscale » (cavp.fr, consultées le 5 décembre 2026)",
+  annee: 2026,
+  pass: 48060, // € — plafond de la Sécurité sociale 2026 (arrêté du 22 décembre 2025), tel que repris par la CAVP
+  base: { tauxT1: 8.73, tauxT2: 1.87, plafondT2Pass: 5, assietteMinimale: 5409, cotisationMinimale: 546, valeurPoint: 0.6599, pointsT1: 557, pointsT2: 25 }, // % ; % ; PASS ; € ; € ; € ; points ; points
+  complementaire: {
+    repartition: 7657, // € — part par répartition 2026
+    tauxAppelPct: 105.4, // % — taux d'appel 2026 (décret 2025-1076), l'excédent de 5,4 % ne crée aucun droit
+    capitalisationMin: 2906, // € — 2 fois la cotisation de référence
+    capitalisationMax: 17436, // € — 12 fois la cotisation de référence
+    cotisationReference: 1453, // €
+    allocationParAnnuite: 328.8, // € par annuité cotisée en 2026
+    annuitesCarriereEntiere: 42.5, // annuités
+    pensionCarriereEntiere: 13974, // € par an, taux plein à 67 ans
+    majoration3Enfants: 10, // %
+  },
+  invaliditeDeces: { cotisation: 696 }, // € — cotisation forfaitaire 2026
+  retraiteProgressiveAge: 60, // ans
+  ageTauxPleinComplementaire: 67, // ans — générations nées à partir de 1956
+  decoteParTrimestrePct: 1.25, // % par trimestre manquant
+  surcoteParTrimestrePct: 1.25, // % par trimestre supplémentaire (4 par an au plus)
+  cumul: { plafondRevenu: 48060, secondePensionBaseMax: 2403, coefSecondeComplementairePct: 25 }, // € nets/an ; € ; % de minoration en 2026
+  rachat: { trimestresBaseMax: 12, anneesCapitalisationMax: 6, ageLimite: 67 },
+  affilies: { actifs: 27582, retraitesDroitsDirects: 31101, total: 64464, date: "31 décembre 2025" },
+  reversionCapitalisationTaux: [50, 60, 70, 80, 90, 100], // %
+};
+export const PL_S07 = {
+  // CARPV, « Comprendre vos cotisations et prestations — Guide 2026 » (livret d'octobre 2026), rapport d'activité 2025,
+  // pages « Vos retraites », « Votre première année », « Votre prévoyance » de carpv.fr. Consultés le 5 décembre 2026.
+  source: "CARPV : livret cotisations et prestations 2026 (octobre 2026), rapport d'activité 2025 et pages « Vos retraites » de carpv.fr, consultés en décembre 2026",
+  annee: 2026,
+  // Régime de base des libéraux (RBL, géré par la CARPV pour le compte de la CNAVPL)
+  base: {
+    tauxT1: 8.73, // % jusqu'à 1 PASS (48 060 € en 2026)
+    tauxT2: 1.87, // % jusqu'à 5 PASS
+    plafondT2Pass: 5, // PASS
+    cotisationMin: 573, // € — cotisation minimale (revenus inférieurs à 5 409 €), 3 trimestres, 63,2 points
+    seuilCotisationMin: 5409, // €
+    cotisationDebut: 968, // € — forfait provisionnel des 2 premières années (assiette 9 131 €)
+    assietteDebut: 9131, // €
+    cotisationMax: 8690, // € — cotisation maximale, 582 points
+    pointsMax: 582, // points par an
+    valeurPoint: 0.6599, // € — prix de service du point au 1er janvier 2026
+    decotePct: 1.25, // % par trimestre manquant
+    surcotePct: 1.25, // % par trimestre cotisé au-delà (depuis septembre 2023)
+    majoration3EnfantsPct: 10, // %
+    ageTauxPlein: 67, // ans
+    abattementAssiettePct: 26, // % — abattement forfaitaire de la nouvelle assiette (LFSS 2024)
+    rachatTrimestresMax: 12, // trimestres
+    seuilTrimestre: 1803, // € — revenu professionnel validant un trimestre (150 h de SMIC)
+  },
+  // Régime complémentaire (spécifique à la profession, en points, par classes)
+  rc: {
+    prixAchatPoint: 602, // €
+    valeurPoint: 39.54, // € — prix de service du point en 2026
+    ageTauxPlein: 65, // ans
+    ageMini: 60, // ans
+    decotePct: 1.25, // % par trimestre manquant avant 65 ans
+    majoration3EnfantsPct: 10, // %
+    reversionPct: 60, // % au conjoint marié survivant
+    reversionIntegralePct: 100, // % avec majoration de cotisation
+    majorationReversionPct: 20, // % de cotisation en plus
+    allegementSeuil: 51330, // € d'assiette : en dessous, allègement possible
+    classes: [
+      { nom: "Classe B", assiette: "jusqu'à 76 994 €", cotisation: 10234, points: 17 },
+      { nom: "Classe C", assiette: "de 76 995 € à 102 659 €", cotisation: 12642, points: 21 },
+      { nom: "Classe D", assiette: "de 102 660 € à 128 324 €", cotisation: 15050, points: 25 },
+      { nom: "Classe E", assiette: "à partir de 128 325 €", cotisation: 16856, points: 28 },
+    ], // cotisation en € 2026 ; points acquis par an
+    allegements: [
+      { nom: "Super Spéciale I", assiette: "moins de 17 110 €", cotisation: 1204, points: 2 },
+      { nom: "Super Spéciale II", assiette: "de 17 110 € à 25 664 €", cotisation: 1806, points: 3 },
+      { nom: "Spéciale I", assiette: "de 25 665 € à 34 219 €", cotisation: 2408, points: 4 },
+      { nom: "Spéciale II", assiette: "de 34 220 € à 47 907 €", cotisation: 4816, points: 8 },
+      { nom: "Classe A", assiette: "de 47 908 € à 51 329 €", cotisation: 7224, points: 12 },
+    ],
+    rachatAgeMin: 55, // ans — surcotisation de rachat
+    rachatAgeMax: 59, // ans
+    rachatPartPointsPct: 25, // % des points acquis à 55 ans
+    rachatPointsMax: 125, // points
+    optionAgeMax: 60, // ans — pas d'option de classe supérieure après cet âge
+    optionDureeMini: 3, // ans
+    progressivePartMaxPct: 80, // % des points liquidables en retraite progressive
+  },
+  // Régime invalidité-décès (RID)
+  rid: {
+    minimum: 390, // € par an
+    medium: 780, // €
+    maximum: 1170, // €
+    mediumSpecial: 647.4, // € tarif spécial (moins de 35 ans à l'installation, 3 premières années)
+    maximumSpecial: 780, // €
+    capitalDeces: { minimum: 37985, medium: 75970, maximum: 113955 }, // €
+    renteInvalidite66: { minimum: 8560, medium: 17120, maximum: 25680 }, // € par an
+    renteInvalidite100: { minimum: 13375, medium: 26750, maximum: 40125 }, // € par an
+    seuilInvaliditePct: 66, // %
+    delaiInvaliditeAns: 1, // an
+    ijJours: 87, // jours d'indemnités journalières (au titre des 90 premiers jours)
+    ijDepuis: "1er juillet 2021",
+  },
+  cumul: { secondePensionMax: 2403, secondePensionPassPct: 5 }, // € par an en 2026 ; % du PASS
+  demographie: { cotisantsRC: 12239, allocatairesDroitDirect: 5095, ageMoyenDepartRC: "65 ans et 4 mois", annee: 2025 },
+  // Illustration pédagogique (hypothèses affichées dans la page, pas une projection)
+  exemple: { annees: 30, classe: "Classe B" }, // années de cotisation en classe B, barème 2026 constant
+};
+export const PL_S08 = {
+  // CPRN (officiel, cprn.fr, pages cotisations, âge de départ, prévoyance, réversion, consultées le 5/12/2026) ;
+  // CAVOM (officiel, cavom.net, pages cotisations, droits, prévoyance, cumul, consultées le 5/12/2026).
+  source: "CPRN et CAVOM, pages officielles consultées en décembre 2026",
+  annee: 2026,
+  cprn: {
+    baseMaxAnnuelle: 8690, // € : cotisation de base maximale 2026 (tranches 1 + 2)
+    basePointsT1Max: 525, // points maximum en tranche 1
+    basePointsT2Max: 25, // points maximum en tranche 2
+    baseValeurPoint: 0.6599, // € par point et par an au 01/01/2026
+    tauxSectionC: 4.1, // % de la moyenne sur 3 ans des produits de base de l'office
+    classesSectionB: 8, // classes de cotisation forfaitaire
+    pointsB: { min: 10, max: 80 }, // points forfaitaires, classe 1 à classe 8
+    invaliditeDeces: { cotisation: 1324, rente: 26400, capitalDeces: 110000, renteEducation: 19800 }, // € : cotisation annuelle 2026 ; rente annuelle brute jusqu'à 62 ans ; capital ; rente par enfant
+    decoteComplementairePct: 1.25, // % par trimestre d'anticipation (plafond 25 %)
+    decoteComplementaireMaxPct: 25, // %
+    surcoteComplementairePct: 1, // % par trimestre d'exercice supplémentaire, jusqu'à 70 ans
+    reversion: { basePct: 54, complementairePct: 60, ageBase: 55, ageComplementaire: 52 }, // % ; % ; ans ; ans
+  },
+  cavom: {
+    baseT1: 8.73, // % jusqu'à 1 PASS, à partir du 2e appel de cotisations 2026 (8,23 % auparavant)
+    baseT2: 1.87, // % jusqu'à 5 PASS
+    baseValeurPoint: 0.6599, // € au 01/01/2026
+    complementaireLiberal: 12.5, // % du revenu non salarié
+    complementairePlafondPass: 8, // PASS
+    assietteMinimalePassPct: 19, // % du PASS
+    complementaireSalarie: 7.5, // % de la rémunération brute
+    valeurServicePoint: 3.3745, // € au 01/01/2026 (revalorisation +1,30 %)
+    decoteComplementairePctAn: 5, // % par année manquante, définitive
+    ageTauxPleinComplementaire: 67, // ans
+    classesInvaliditeDeces: 4, // A à D
+    plafondPointsT1: 525,
+    plafondPointsT2: 25,
+  },
+  exempleProduits: 400000, // € : produits de base moyens d'un office, HYPOTHÈSE purement illustrative
+};
 export const PL_S09 = {
   // Sources : entreprendre.service-public.gouv.fr, fiches F23369 (retraite du micro-entrepreneur, vérifiée le 14 octobre 2026),
   // F33841 (retraite de l'EI, vérifiée le 13 mai 2026), F37353 (micro-social, vérifiée le 21 février 2026),
