@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { BriqueBandeau } from "../components/Parcours.jsx";
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import { SimulateurCapitalisation } from "../components/Simulateurs.jsx";
@@ -35,6 +36,7 @@ export default function StrategiePer() {
 
       <section className="section">
         <div className="container prose">
+          <p>Vous exercez en libéral ? Voir <Link to="/professions-liberales/per-madelin-liberaux">PER ou Madelin pour un libéral</Link>.</p>
           <h2>Comment fonctionne un PER</h2>
           <p>
             Le PER individuel est une enveloppe d'épargne bloquée jusqu'à la retraite (hors cas de

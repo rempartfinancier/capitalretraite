@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import {
   AGIRC_ARRCO,
@@ -136,6 +137,7 @@ export default function GuideEstimerPensionRetraite() {
             </ol>
           </div>
 
+          <p>Pour un professionnel libéral, le calcul diffère selon la caisse : voir <Link to="/professions-liberales/pension-moyenne-taux-remplacement-liberaux">pension moyenne et taux de remplacement des libéraux</Link>.</p>
           <h2 id="formule-base">Comment se calcule la retraite de base du régime général ?</h2>
           <p>
             La retraite de base d'un salarié du privé repose sur une formule en trois facteurs :

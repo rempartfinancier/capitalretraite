@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import {
   IMMO,
@@ -170,6 +171,7 @@ export default function GuideLmnpReforme() {
             </ol>
           </div>
 
+          <p>Pour un libéral qui envisage le LMNP comme complément de retraite, voir <Link to="/professions-liberales/assurance-vie-scpi-lmnp-liberaux">assurance-vie, SCPI et LMNP pour un libéral</Link>.</p>
           <h2 id="logique">Qu'a changé la loi de finances pour 2025 ?</h2>
           <p>
             Le texte à l'origine de la réforme est l'{L.texteReintegration}. Sa logique est

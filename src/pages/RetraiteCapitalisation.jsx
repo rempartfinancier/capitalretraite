@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
+import BlocLiberaux from "../components/BlocLiberaux.jsx";
 import { ParcoursEtapes, ConfianceBloc, PILIER, SITE_MAJ } from "../components/Parcours.jsx";
 import { routesMeta } from "../routes.jsx";
 import { ETAPES_HUB, PROFILS_HUB, FAQ_HUB } from "../lib/hub-capitalisation.js";
@@ -179,6 +180,8 @@ export default function RetraiteCapitalisation() {
           <RiskNotice />
         </div>
       </section>
+
+      <BlocLiberaux />
 
       <CtaBanner title="Situer votre démarche : le bilan retraite, sans engagement." />
     </>

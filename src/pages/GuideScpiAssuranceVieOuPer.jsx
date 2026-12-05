@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import {
   IMMO,
@@ -139,6 +140,7 @@ export default function GuideScpiAssuranceVieOuPer() {
             </ol>
           </div>
 
+          <p>Pour un professionnel libéral, un comparatif dédié met en regard <Link to="/professions-liberales/comparatif-per-assurance-vie-scpi-liberaux">PER, assurance-vie et SCPI</Link>.</p>
           <h2 id="trois-facons">Quelles sont les trois façons de détenir une SCPI ?</h2>
           <p>
             Une SCPI (société civile de placement immobilier) collecte l'argent de nombreux

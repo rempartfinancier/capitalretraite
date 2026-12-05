@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { CtaBanner } from "../components/Layout.jsx";
 import { FormLeadMagnet } from "../components/Forms.jsx";
 import { ParcoursEtapes, ConfianceBloc, PILIER } from "../components/Parcours.jsx";
+import BlocLiberaux from "../components/BlocLiberaux.jsx";
 
 const strategies = [
   {
@@ -244,6 +245,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <BlocLiberaux />
 
       {/* RÉASSURANCE */}
       <section className="section section-ivoire">

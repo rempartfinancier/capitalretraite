@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import { RENDEMENTS, FRAIS_TYPES, pct } from "../components/hypotheses.js";
 
@@ -70,6 +71,7 @@ export default function GuideIndependantsPerMadelin() {
             </ol>
           </div>
 
+          <p>Pour les professions libérales en particulier, notre guide <Link to="/professions-liberales/per-madelin-liberaux">PER ou Madelin pour un libéral</Link> détaille le cas des caisses spécifiques.</p>
           <h2 id="pourquoi">Pourquoi un indépendant a-t-il besoin d'une épargne retraite dédiée ?</h2>
           <p>
             Un salarié cumule, sans y penser, plusieurs strates de retraite : le régime de base, un

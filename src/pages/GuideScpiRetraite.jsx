@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import { IMMO, FISCALITE, euros, pct } from "../components/hypotheses.js";
 
@@ -117,6 +118,7 @@ export default function GuideScpiRetraite() {
             </ol>
           </div>
 
+          <p>Pour un professionnel libéral qui complète sa retraite, voir <Link to="/professions-liberales/assurance-vie-scpi-lmnp-liberaux">assurance-vie, SCPI et LMNP pour un libéral</Link>.</p>
           <h2 id="principe">Qu'est-ce qu'une SCPI et comment produit-elle un revenu ?</h2>
           <p>
             Une SCPI est une société gérée par un professionnel agréé, la société de gestion. Vous

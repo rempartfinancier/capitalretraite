@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import { SimulateurCapitalisation } from "../components/Simulateurs.jsx";
 import {
@@ -95,6 +96,7 @@ export default function GuidePerBancaire() {
             </ol>
           </div>
 
+          <p>Si vous exercez en libéral, le PER se combine avec le contrat Madelin : voir <Link to="/professions-liberales/per-madelin-liberaux">PER ou Madelin pour un libéral</Link>.</p>
           <h2 id="per-en-deux-phrases">1. Comment fonctionne un PER, concrètement ?</h2>
           <p>
             Première phrase : le PER est une enveloppe bloquée jusqu'à la retraite (hors cas de

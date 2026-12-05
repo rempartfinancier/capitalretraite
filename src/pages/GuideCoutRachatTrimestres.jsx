@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import {
   REGIME_GENERAL,
@@ -94,6 +95,7 @@ export default function GuideCoutRachatTrimestres() {
             </ol>
           </div>
 
+          <p>Pour un professionnel libéral, le rachat passe par la caisse de la profession : voir <Link to="/professions-liberales/rachat-trimestres-points-liberaux">racheter des trimestres ou des points</Link>.</p>
           <h2 id="definition">Qu'est-ce que le rachat de trimestres (versement pour la retraite) ?</h2>
           <p>
             Le rachat de trimestres, dont le nom administratif exact est « versement pour la

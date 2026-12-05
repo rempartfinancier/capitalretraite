@@ -576,3 +576,82 @@ export const PL_S24 = {
   source: "service-public.gouv.fr (fiches F34982, F22414, F2329) ; ASPIM, communiqués du 10 février et du 5 août 2026 ; AMF, guide « Investir dans une SCPI » ; impots.gouv.fr (consultés en décembre 2026)",
   dateConsultation: "décembre 2026",
 };
+export const PL_S25 = {
+  // Valeurs réglementaires (taux 8,7 %, assiette 0,5 à 3 PASS, invalidité-décès) reprises de PL_S05 (Légifrance : décret n° 2025-1076,
+  // arrêté du 14 novembre 2025). Ameli, « Zoom sur les orthophonistes libéraux » (données 2024, PDF du 15 décembre 2025), consultée le 6 décembre 2026 :
+  // aucun chiffre repris. Les valeurs de point CARPIMKO (complémentaire, ASV) n'ont pas pu être lues à la source : voir docs/a-verifier-pl-25.md.
+  annee: 2026,
+  source: "Décret n° 2025-1076 du 10 novembre 2025 et arrêté du 14 novembre 2025 (Légifrance) ; CARPIMKO ; Assurance maladie (ameli)",
+  exempleRevenu: 35000, // € — revenu net d'activité illustratif (hypothèse pédagogique, pas une moyenne de profession)
+  exempleRevenuBas: 20000, // € — second exemple illustratif
+};
+export const PL_S26 = {
+  // Cipav, pages « Qui est assuré à la Cipav » (liste des professions et codes APE), « À quel âge prendre ma retraite ? »,
+  // « Le cumul emploi-retraite » et actualité du 8 décembre 2026 « Cumul emploi-retraite : ce qu'il faut savoir en 2027 »,
+  // « La pension de retraite » (lacipav.fr, consultées le 6 décembre 2026). Barème de cotisation et valeurs du point : PL_S03.
+  annee: 2026,
+  source: "Cipav, pages « Qui est assuré à la Cipav », « À quel âge prendre ma retraite ? », « Le cumul emploi-retraite », « La pension de retraite » et actualité du 8 décembre 2026 (lacipav.fr)",
+  codeApe: "8690F", // code APE des psychologues et psychothérapeutes (liste Cipav)
+  ages: { legalMini: 62, legalMaxi: 64, tauxPleinSansDuree: 67, trimestresGen1965: 172, generationLegal64: 1969 }, // ans ; trimestres ; année de naissance
+  cumul2027: { entreeEnVigueur: "1er janvier 2027", plafondSansReduction: 7000, tauxReduction: 50 }, // € par an en 2027 ; % du dépassement
+  cumulActuel: { passReference: 47100 }, // € — plafond de cumul partiel cité par la Cipav (PASS 2025)
+  exempleMixte: { revenuLiberal: 25000 }, // € — revenu libéral annuel illustratif (hypothèse pédagogique)
+};
+export const PL_S27 = {
+  // Cipav, page « Qui est assuré à la Cipav » (liste des professions et codes APE, lacipav.fr) ; CNAVPL, « Guide 2026 » (éd. mars 2026,
+  // cotisations de début d'activité) et « Recueil statistique 2025 » (publié en avril 2026, exercice 2024 : pension moyenne de base, âge de liquidation).
+  // Consultés le 6 décembre 2026. Barème de cotisation et valeurs du point : PL_S03.
+  annee: 2026,
+  source: "Cipav, « Qui est assuré à la Cipav » ; CNAVPL, Guide 2026 et Recueil statistique 2025 (cnavpl.fr)",
+  codeApe: { osteopathe: "8690E", chiropracteur: "8690E", ergotherapeute: "8690E", dieteticien: "8690F" }, // codes APE de la liste Cipav
+  debutActivite: { assiettePassPct: 19, anneesAssietteForfaitaire: 2 }, // % du PASS ; années (régime de base, début d'activité)
+  statCnavpl: {
+    exercice: 2024,
+    pensionBaseMoyenneCipavAn: 2072, // € par an — pension moyenne du régime de base, titulaires de droit direct Cipav
+    pensionnesCipav: 171265, // titulaires de droit direct
+    ageLiquidationPL: 66.02, // ans — âge moyen de liquidation 2025, Cipav libéraux
+    ageLiquidationME: 67.35, // ans — idem, micro-entrepreneurs Cipav
+  },
+  exempleRevenu: 30000, // € — revenu net d'activité illustratif (hypothèse pédagogique)
+};
+export const PL_S28 = {
+  // Cnav, circulaire 2026-04 (rachats) et Cipav, fiche « Racheter des trimestres » : voir PL_S17 ; service-public.gouv.fr F17904 et
+  // Assurance retraite (retraite progressive : âge 60 ans, 150 trimestres, pensions à effet du 1er septembre 2025) : voir PL_S15.
+  // Arrêté du 22 décembre 2025 (PASS 2026). Consultés en décembre 2026.
+  source: "Cnav (circulaire 2026-04) ; Cipav ; Assurance retraite ; service-public.gouv.fr (A18825, F17904) ; arrêté du 22 décembre 2025 (consultés en décembre 2026)",
+  pass2026: 48060, // € — PASS 2026
+  rachatTrimestresMax: 12, // trimestres, tous motifs confondus (PL_S17)
+  rachatAgeMin: 20, // ans
+  rachatAgeMax: 67, // ans : demande avant 67 ans
+  progressiveAge: 60, // ans (pensions prenant effet depuis le 1er septembre 2025)
+  progressiveTrimestres: 150, // trimestres tous régimes de base confondus
+};
+export const PL_S29 = {
+  // Service-public.gouv.fr, actualité A18825 « Suspension de la réforme des retraites : qui est concerné ? » (27 février 2026) ;
+  // Assurance retraite, « Loi de financement de la Sécurité sociale adoptée : les principales mesures retraite » (mise à jour du 23 septembre 2026) ;
+  // CNAVPL (seuil du cumul 2027, voir PL_S15) ; MoneyVox/AFP du 3 juillet 2026 (Conférence Travail, Emploi, Retraites). Consultés en décembre 2026.
+  source: "Service-public.gouv.fr (A18825) ; Assurance retraite (23 septembre 2026) ; CNAVPL ; MoneyVox/AFP (3 juillet 2026) ; consultés en décembre 2026",
+  dateMaj: "6 décembre 2026",
+  loi: "loi n° 2025-1403 du 30 décembre 2025",
+  pass2026: 48060, // € — PASS 2026
+  seuilCumul2027: 7000, // € par an : seuil indiqué par la CNAVPL « pour 2027 », à fixer par décret
+  // [génération, âge légal, trimestres, avant la suspension] — retraites à effet du 1er septembre 2026
+  ages: [
+    ["1964", "62 ans 9 mois", "170", "63 ans, 171 trimestres"],
+    ["1965 (1er janvier au 31 mars)", "62 ans 9 mois", "170", "63 ans 3 mois, 172 trimestres"],
+    ["1965 (1er avril au 31 décembre)", "63 ans", "171", "63 ans 3 mois, 172 trimestres"],
+    ["1966", "63 ans 3 mois", "172", "63 ans 6 mois, 172 trimestres"],
+    ["1967", "63 ans 6 mois", "172", "63 ans 9 mois, 172 trimestres"],
+    ["1968", "63 ans 9 mois", "172", "64 ans, 172 trimestres"],
+    ["1969 et suivantes", "64 ans", "172", "64 ans, 172 trimestres"],
+  ],
+};
+export const PL_S30 = {
+  // Simulateur pédagogique. Taux de remplacement : seule valeur sourcée disponible dans les blocs existants = cas type médecin du COR
+  // (PL_S14.corMedecin, rapport de juin 2026, tableau 3.3). Pour toute autre caisse, aucune valeur n'est inventée : saisie libre.
+  tauxParCaisse: { CARMF: { basPct: PL_S14.corMedecin.trOuverture, hautPct: PL_S14.corMedecin.trDecote, source: "COR, rapport annuel de juin 2026, tableau 3.3 : cas type de médecin, génération 1960 (taux net à 62 ans et à 67 ans)" } },
+  margeTauxLibrePts: 5, // points de part et d'autre du taux saisi librement (hypothèse pédagogique du simulateur)
+  ecartRendementPts: 1, // points de part et d'autre du rendement hypothétique choisi par l'utilisateur
+  defauts: { revenuNetMensuel: 5000, age: 45, ageDepart: 65, epargneExistante: 0, rendementPct: 3, inflationPct: 2, objectifPct: PL_S14.exemple.objectifMaintienPct, dureeRetraiteAns: PL_S14.exemple.dureeRetraiteAns }, // valeurs d'exemple pédagogiques, ni prévisions ni recommandations
+  source: "COR (rapport de juin 2026) ; hypothèses de saisie propres au simulateur, à modifier par l'utilisateur ; consulté en décembre 2026",
+};

@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import {
   COUPLE_TRANSMISSION,
@@ -136,6 +137,7 @@ export default function GuideRetraiteCoupleTransmission() {
             </ol>
           </div>
 
+          <p>Si l'un des conjoints exerce en libéral, la cession du cabinet entre aussi en compte : voir <Link to="/professions-liberales/transmission-cabinet-patientele-retraite">céder son cabinet ou sa patientèle pour sa retraite</Link>.</p>
           <h2 id="deux-retraites">Deux retraites, deux tranches d'impôt : pourquoi raisonner à deux ?</h2>
           <p>
             Chaque conjoint acquiert ses propres droits : un relevé de carrière, des points

@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import {
   FRAIS_TYPES,
@@ -91,6 +92,7 @@ export default function GuideCoutPer() {
             </ol>
           </div>
 
+          <p>Pour un professionnel libéral, la déductibilité des versements suit des règles propres : voir <Link to="/professions-liberales/deduction-fiscale-retraite-liberaux">déduire ses versements retraite quand on est libéral</Link>.</p>
           <h2 id="entree">1. Les frais sur versement</h2>
           <p>
             C'est le premier prélèvement, retenu sur chaque versement avant même qu'il ne soit

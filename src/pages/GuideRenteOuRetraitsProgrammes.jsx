@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import { TableRenteVsRetraits } from "../components/Simulateurs.jsx";
 import {
@@ -55,6 +56,7 @@ export default function GuideRenteOuRetraitsProgrammes() {
             </ol>
           </div>
 
+          <p>Pour situer le revenu à compenser d'un professionnel libéral, voir <Link to="/professions-liberales/pension-moyenne-taux-remplacement-liberaux">pension moyenne et taux de remplacement des libéraux</Link>.</p>
           <h2 id="rente">La rente viagère : un revenu à vie contre un capital cédé</h2>
           <p>
             Le mécanisme est simple à énoncer : vous cédez un capital à un assureur, qui
