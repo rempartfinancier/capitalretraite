@@ -576,3 +576,9 @@ export const PL_S24 = {
   source: "service-public.gouv.fr (fiches F34982, F22414, F2329) ; ASPIM, communiqués du 10 février et du 5 août 2026 ; AMF, guide « Investir dans une SCPI » ; impots.gouv.fr (consultés en décembre 2026)",
   dateConsultation: "décembre 2026",
 };
+export const PL_S25 = {};
+export const PL_S26 = {};
+export const PL_S27 = {};
+export const PL_S28 = {};
+export const PL_S29 = {};
+export const PL_S30 = {};
