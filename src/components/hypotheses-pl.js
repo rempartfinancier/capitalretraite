@@ -577,8 +577,38 @@ export const PL_S24 = {
   dateConsultation: "décembre 2026",
 };
 export const PL_S25 = {};
-export const PL_S26 = {};
+export const PL_S26 = {
+  // Cipav, pages « Qui est assuré à la Cipav » (liste des professions et codes APE), « À quel âge prendre ma retraite ? »,
+  // « Le cumul emploi-retraite » et actualité du 8 décembre 2026 « Cumul emploi-retraite : ce qu'il faut savoir en 2027 »,
+  // « La pension de retraite » (lacipav.fr, consultées le 6 décembre 2026). Barème de cotisation et valeurs du point : PL_S03.
+  annee: 2026,
+  source: "Cipav, pages « Qui est assuré à la Cipav », « À quel âge prendre ma retraite ? », « Le cumul emploi-retraite », « La pension de retraite » et actualité du 8 décembre 2026 (lacipav.fr)",
+  codeApe: "8690F", // code APE des psychologues et psychothérapeutes (liste Cipav)
+  ages: { legalMini: 62, legalMaxi: 64, tauxPleinSansDuree: 67, trimestresGen1965: 172, generationLegal64: 1969 }, // ans ; trimestres ; année de naissance
+  cumul2027: { entreeEnVigueur: "1er janvier 2027", plafondSansReduction: 7000, tauxReduction: 50 }, // € par an en 2027 ; % du dépassement
+  cumulActuel: { passReference: 47100 }, // € — plafond de cumul partiel cité par la Cipav (PASS 2025)
+  exempleMixte: { revenuLiberal: 25000 }, // € — revenu libéral annuel illustratif (hypothèse pédagogique)
+};
 export const PL_S27 = {};
-export const PL_S28 = {};
+export const PL_S28 = {
+  // Cnav, circulaire 2026-04 (rachats) et Cipav, fiche « Racheter des trimestres » : voir PL_S17 ; service-public.gouv.fr F17904 et
+  // Assurance retraite (retraite progressive : âge 60 ans, 150 trimestres, pensions à effet du 1er septembre 2025) : voir PL_S15.
+  // Arrêté du 22 décembre 2025 (PASS 2026). Consultés en décembre 2026.
+  source: "Cnav (circulaire 2026-04) ; Cipav ; Assurance retraite ; service-public.gouv.fr (A18825, F17904) ; arrêté du 22 décembre 2025 (consultés en décembre 2026)",
+  pass2026: 48060, // € — PASS 2026
+  rachatTrimestresMax: 12, // trimestres, tous motifs confondus (PL_S17)
+  rachatAgeMin: 20, // ans
+  rachatAgeMax: 67, // ans : demande avant 67 ans
+  progressiveAge: 60, // ans (pensions prenant effet depuis le 1er septembre 2025)
+  progressiveTrimestres: 150, // trimestres tous régimes de base confondus
+};
 export const PL_S29 = {};
-export const PL_S30 = {};
+export const PL_S30 = {
+  // Simulateur pédagogique. Taux de remplacement : seule valeur sourcée disponible dans les blocs existants = cas type médecin du COR
+  // (PL_S14.corMedecin, rapport de juin 2026, tableau 3.3). Pour toute autre caisse, aucune valeur n'est inventée : saisie libre.
+  tauxParCaisse: { CARMF: { basPct: PL_S14.corMedecin.trOuverture, hautPct: PL_S14.corMedecin.trDecote, source: "COR, rapport annuel de juin 2026, tableau 3.3 : cas type de médecin, génération 1960 (taux net à 62 ans et à 67 ans)" } },
+  margeTauxLibrePts: 5, // points de part et d'autre du taux saisi librement (hypothèse pédagogique du simulateur)
+  ecartRendementPts: 1, // points de part et d'autre du rendement hypothétique choisi par l'utilisateur
+  defauts: { revenuNetMensuel: 5000, age: 45, ageDepart: 65, epargneExistante: 0, rendementPct: 3, inflationPct: 2, objectifPct: PL_S14.exemple.objectifMaintienPct, dureeRetraiteAns: PL_S14.exemple.dureeRetraiteAns }, // valeurs d'exemple pédagogiques, ni prévisions ni recommandations
+  source: "COR (rapport de juin 2026) ; hypothèses de saisie propres au simulateur, à modifier par l'utilisateur ; consulté en décembre 2026",
+};
