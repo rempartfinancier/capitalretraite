@@ -465,7 +465,25 @@ export const PL_S14 = {
   exemple: { revenuNetMensuel: 5000, objectifMaintienPct: 70, trBasPct: 45, trHautPct: 62.5, dureeRetraiteAns: 20 }, // € nets/mois ; % ; % ; % ; années
   source: "DREES (édition 2025), COR (rapport de juin 2026 et fiche CNAVPL de 2025), CARMF (mémento 2026), consultés en décembre 2026",
 };
-export const PL_S15 = {};
+export const PL_S15 = {
+  // CNAVPL, fiche « Le cumul emploi-retraite » (cnavpl.fr, espace documentaire, consultée en décembre 2026) ;
+  // CIPAV, fiche pratique « Le cumul emploi-retraite » 2026 et page « Retraite progressive » ;
+  // CARMF, « Guide du cumul retraite/activité libérale » (édition juin 2026) ; service-public.gouv.fr, fiche F13243
+  // (vérifiée le 12 novembre 2026) ; Assurance retraite, page « Retraite progressive » (consultées en décembre 2026).
+  source: "CNAVPL, fiche « Le cumul emploi-retraite » ; Cipav, fiche pratique cumul 2026 ; CARMF, guide du cumul (juin 2026) ; service-public.gouv.fr, fiche F13243 (vérifiée le 12 novembre 2026) ; Assurance retraite, retraite progressive (consultés en décembre 2026)",
+  pass2026: 48060, // € — PASS 2026 : plafond du cumul partiel (CNAVPL, Cipav, CARMF), même valeur que hypotheses.js
+  tauxPassSecondePension: 5, // % du PASS : plafond de la seconde pension, par régime (base ; complémentaire à la Cipav)
+  agePleinAutomatique: 67, // ans
+  seuilCumul2027: 7000, // € par an : seuil au-delà duquel la pension est réduite (première retraite de base à compter du 1er janvier 2027)
+  reductionAuDelaPct: 50, // % du dépassement du seuil, entre l'âge légal et 67 ans
+  limiteRetenueMensuelle: "un tiers", // la retenue ne peut réduire de plus d'un tiers le total des retraites versées
+  vacationsHeures: 910, // heures par an (ou 260 demi-journées) : vacations de médecins ou infirmiers retraités en établissement
+  vacationsDemiJournees: 260,
+  retraiteProgressiveAge: 60, // ans, effet à compter du 1er septembre 2025
+  retraiteProgressiveTrimestres: 150, // trimestres, tous régimes de base confondus
+  cipavRevenuMinProgressive: 21876.36, // € : 40 % du Smic annuel brut 2026, condition propre à la Cipav (page « Retraite progressive »)
+  carmfRemplacantSeuil: 19000, // € d'honoraires bruts par an : offre simplifiée Urssaf pour médecins remplaçants (CARMF)
+};
 export const PL_S16 = {
   // Part des dividendes soumise à cotisations sociales pour le gérant majoritaire (SARL, SELARL) ou
   // l'associé unique d'EURL, travailleur indépendant : fraction supérieure à 10 % du capital social
