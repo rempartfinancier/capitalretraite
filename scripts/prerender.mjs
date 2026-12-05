@@ -15,12 +15,15 @@ const { render, routesMeta, SITE_URL } = await import(
   path.join(root, "dist-server", "entry-server.js")
 );
 
+const { FAQ_HUB } = await import(path.join(root, "src", "lib", "hub-capitalisation.js"));
+const { FAQ_OFFRE } = await import(path.join(root, "src", "lib", "faq-offre.js"));
+
 const template = fs.readFileSync(path.join(dist, "index.html"), "utf-8");
 
 const orgJsonLd = {
   "@context": "https://schema.org",
   "@type": "Organization",
-  name: "Capital Retraite — Le Rempart Financier",
+  name: "Capital Retraite — EXP Capital",
   url: SITE_URL,
   sameAs: ["https://rempartfinancier.fr"],
 };
@@ -38,9 +41,80 @@ function breadcrumbJsonLd(breadcrumb) {
   };
 }
 
+const websiteJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "Capital Retraite",
+  url: SITE_URL + "/",
+  inLanguage: "fr-FR",
+  publisher: { "@type": "Organization", name: "EXP Capital", url: SITE_URL },
+};
+
+// FinancialService sobre : identité et zone, sans note, sans tarif, sans promesse.
+const financialServiceJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FinancialService",
+  name: "Capital Retraite — EXP Capital",
+  url: SITE_URL + "/",
+  legalName: "EXP Capital",
+  identifier: [
+    { "@type": "PropertyValue", name: "RCS Versailles", value: "987 986 247" },
+    { "@type": "PropertyValue", name: "ORIAS", value: "25005915" },
+  ],
+  areaServed: "FR",
+  availableLanguage: "fr",
+};
+
+const publisher = {
+  "@type": "Organization",
+  name: "Capital Retraite — Le Rempart Financier (EXP Capital)",
+  url: SITE_URL,
+};
+
+// Article + FAQPage : uniquement pour les routes qui déclarent dates et/ou FAQ.
+function articleJsonLd(meta, canonical) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: meta.h1 || meta.title,
+    description: meta.description,
+    inLanguage: "fr-FR",
+    mainEntityOfPage: canonical,
+    datePublished: meta.datePublished,
+    dateModified: meta.dateModified || meta.datePublished,
+    author: { "@type": "Person", name: "Alexandre Pollet", jobTitle: "Conseiller en gestion de patrimoine", worksFor: { "@type": "Organization", name: "EXP Capital" } },
+    publisher,
+  };
+}
+
+function faqJsonLd(items) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: items.map(({ q, a }) => ({
+      "@type": "Question",
+      name: q,
+      acceptedAnswer: { "@type": "Answer", text: a },
+    })),
+  };
+}
+
+function extraJsonLd(meta, canonical) {
+  const out = [];
+  if (meta.jsonLd === "hub") out.push(faqJsonLd(FAQ_HUB));
+  else if (meta.jsonLd === "offre") out.push(financialServiceJsonLd, faqJsonLd(FAQ_OFFRE));
+  if (meta.datePublished) out.push(articleJsonLd(meta, canonical));
+  if (meta.faq && meta.faq.length) out.push(faqJsonLd(meta.faq));
+  return out;
+}
+
 function buildHead(meta) {
   const canonical = SITE_URL + (meta.path === "/" ? "/" : meta.path);
-  const jsonld = meta.path === "/" ? orgJsonLd : breadcrumbJsonLd(meta.breadcrumb);
+  const jsonlds =
+    meta.path === "/"
+      ? [orgJsonLd, websiteJsonLd, financialServiceJsonLd]
+      : [breadcrumbJsonLd(meta.breadcrumb), ...extraJsonLd(meta, canonical)];
+  const isArticle = Boolean(meta.datePublished);
   return [
     `<title>${meta.title}</title>`,
     `<meta name="description" content="${meta.description.replace(/"/g, "&quot;")}" />`,
@@ -48,9 +122,15 @@ function buildHead(meta) {
     `<meta property="og:title" content="${meta.title.replace(/"/g, "&quot;")}" />`,
     `<meta property="og:description" content="${meta.description.replace(/"/g, "&quot;")}" />`,
     `<meta property="og:url" content="${canonical}" />`,
-    `<meta property="og:type" content="website" />`,
+    `<meta property="og:type" content="${isArticle ? "article" : "website"}" />`,
     `<meta property="og:locale" content="fr_FR" />`,
-    `<script type="application/ld+json">${JSON.stringify(jsonld)}</script>`,
+    ...(isArticle
+      ? [
+          `<meta property="article:published_time" content="${meta.datePublished}" />`,
+          `<meta property="article:modified_time" content="${meta.dateModified || meta.datePublished}" />`,
+        ]
+      : []),
+    ...jsonlds.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`),
   ].join("\n    ");
 }
 

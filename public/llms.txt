@@ -1,0 +1,47 @@
+# Capital Retraite (capitalretraite.com)
+
+> Site pédagogique sur la retraite par capitalisation en France : comprendre, comparer, agir. Il complète la retraite par répartition ; il ne promet aucun rendement et ne délivre pas de conseil personnalisé. Éditeur : EXP Capital, SASU, RCS Versailles 987 986 247, ORIAS n° 25005915. Dernière mise à jour du parcours : 1er décembre 2026.
+
+## Démarche
+- [Retraite par capitalisation : la démarche](https://www.capitalretraite.com/retraite-par-capitalisation): étapes de la décision et guides par profil
+- [Guide complet de la retraite par capitalisation](https://www.capitalretraite.com/guide/retraite-par-capitalisation-guide-complet)
+- [Préparer sa retraite : le guide complet](https://www.capitalretraite.com/guide/preparer-sa-retraite-guide-complet)
+
+## Cluster de référence : retraite par capitalisation
+- [Retraite par capitalisation : le guide complet](https://www.capitalretraite.com/guide/retraite-par-capitalisation-guide-complet): définition, fonctionnement, enveloppes en France, pays étrangers, risques, fiscalité, plan d'action.
+- [Capitalisation ou répartition : différences et risques](https://www.capitalretraite.com/guide/capitalisation-ou-repartition-differences-risques): comparaison factuelle des deux logiques de financement.
+- [Retraite par capitalisation en France : quelles enveloppes ?](https://www.capitalretraite.com/guide/retraite-par-capitalisation-en-france-quelles-enveloppes): PER, épargne salariale, RAFP, assurance-vie, PEA, immobilier.
+- [Retraite par capitalisation à l'étranger : pays et leçons](https://www.capitalretraite.com/guide/retraite-par-capitalisation-pays-etrangers-enseignements): Pays-Bas, Danemark, Suède, Royaume-Uni, Australie, Chili (données OCDE).
+- [La retraite par répartition est-elle en danger ? Ce que dit le COR](https://www.capitalretraite.com/guide/retraite-par-repartition-est-elle-en-danger-ce-que-dit-le-cor): projections du Conseil d'orientation des retraites et incertitudes.
+- [Combien capitaliser pour sa retraite : trois scénarios chiffrés](https://www.capitalretraite.com/guide/combien-capitaliser-pour-sa-retraite-selon-age-et-revenu): capital et effort selon l'âge, sans compter sur la pension.
+- [Risques de la retraite par capitalisation](https://www.capitalretraite.com/guide/risques-retraite-par-capitalisation-inflation-krach-longevite): inflation, krach, ordre des rendements, longévité, frais.
+- [Fiscalité de la retraite par capitalisation : PER, AV, PEA](https://www.capitalretraite.com/guide/fiscalite-retraite-par-capitalisation-per-assurance-vie-pea): déduction, imposition à la sortie, prélèvements sociaux.
+- [Capitaliser sa retraite : fonctionnaire, indépendant, cadre](https://www.capitalretraite.com/guide/capitalisation-retraite-fonctionnaires-independants-cadres): RAFP, PER, Madelin, Agirc-Arrco.
+- [Construire sa retraite par capitalisation : plan pas à pas](https://www.capitalretraite.com/guide/construire-sa-retraite-par-capitalisation-plan-pas-a-pas): étapes, enveloppes, erreurs fréquentes.
+
+
+## Les briques
+- [Panorama des 5 briques](https://www.capitalretraite.com/strategies)
+- [PER](https://www.capitalretraite.com/strategies/per)
+- [Assurance-vie](https://www.capitalretraite.com/strategies/assurance-vie-retraite)
+- [PEA](https://www.capitalretraite.com/strategies/pea-retraite)
+- [Immobilier](https://www.capitalretraite.com/strategies/immobilier-retraite)
+- [Décumulation](https://www.capitalretraite.com/strategies/decumulation)
+
+## Outils et accompagnement
+- [Simulateur retraite](https://www.capitalretraite.com/simulateur-retraite)
+- [Bilan retraite capitalisation](https://www.capitalretraite.com/bilan-retraite)
+- [Accompagnement](https://www.capitalretraite.com/accompagnement-retraite-capitalisation)
+- [Pour qui, pour qui pas](https://www.capitalretraite.com/pour-qui-retraite-capitalisation)
+- [Comment nous travaillons](https://www.capitalretraite.com/comment-nous-travaillons)
+
+## Bibliothèque
+- [Tous les guides](https://www.capitalretraite.com/guides)
+- [Plan du site](https://www.capitalretraite.com/sitemap.xml)
+
+- [Immobilier et retraite : le guide complet](https://www.capitalretraite.com/guide/immobilier-et-retraite-guide-complet): location directe, LMNP, SCPI, démembrement.
+
+## Mentions
+- Contenu à vocation pédagogique ; tout investissement comporte un risque de perte en capital.
+- [Mentions légales](https://www.capitalretraite.com/mentions-legales)
+- Éditeur : EXP Capital, SASU, RCS Versailles 987 986 247 ([mentions légales](https://www.capitalretraite.com/mentions-legales)).

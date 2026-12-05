@@ -1,3 +1,4 @@
+import { BriqueBandeau } from "../components/Parcours.jsx";
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import { RENDEMENTS, FRAIS_TYPES, FISCALITE, HYPOTHESES_MAJ, euros, pct } from "../components/hypotheses.js";
 import { SimulateurCapitalisation } from "../components/Simulateurs.jsx";
@@ -15,6 +16,7 @@ export default function StrategieAssuranceVie() {
           </p>
         </div>
       </section>
+      <BriqueBandeau id="av" />
 
       <section className="section">
         <div className="container prose">

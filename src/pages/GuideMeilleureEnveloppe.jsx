@@ -395,6 +395,7 @@ export default function GuideMeilleureEnveloppe() {
           </div>
           <h2 id="lire-aussi">Pour aller plus loin</h2>
           <ul>
+            <li><a href="/guide/retraite-par-capitalisation-en-france-quelles-enveloppes">Retraite par capitalisation en France : quelles enveloppes ?</a></li>
             <li><a href="/guide/preparer-sa-retraite-guide-complet">Préparer sa retraite : le guide complet</a></li>
             <li><a href="/guide/completer-sa-retraite-sans-per">Compléter sa retraite sans PER</a></li>
           </ul>

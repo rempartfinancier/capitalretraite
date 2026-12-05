@@ -71,6 +71,14 @@ export default function GuidePilierPreparerRetraite() {
             à quoi sert chaque étape, ce qui se passe quand on la saute, et où lire la suite. Vous
             pouvez le parcourir dans l'ordre ou aller directement à l'étape qui vous bloque.
           </p>
+          <p>
+            Pour comprendre la logique de fond (financer sa retraite par ses propres versements
+            plutôt que par ceux des actifs), voir notre guide{" "}
+            <a href="/guide/retraite-par-capitalisation-guide-complet">
+              retraite par capitalisation : le guide complet
+            </a>
+            .
+          </p>
 
           <div className="sommaire">
             <strong>Sommaire</strong>
