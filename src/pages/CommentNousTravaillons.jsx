@@ -146,7 +146,7 @@ export default function CommentNousTravaillons() {
           <p>
             Les contenus s'appuient sur les textes officiels et sur les publications des organismes
             de référence. Les hypothèses chiffrées utilisées par le site et par le simulateur sont
-            centralisées dans un fichier unique, datées et signalées comme étant à vérifier. Leur
+            centralisées dans un fichier unique, datées et présentées comme des ordres de grandeur. Leur
             dernière révision remonte à <strong>{HYPOTHESES_MAJ}</strong>. Elles servent à illustrer
             un raisonnement, jamais à promettre un résultat.
           </p>

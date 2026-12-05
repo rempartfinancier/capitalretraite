@@ -195,7 +195,7 @@ export default function GuideInvestir50000Retraite() {
             {pct(r2((reserve3 / capital) * 100))} à {pct(r2((reserve6 / capital) * 100))} des{" "}
             {euros(capital)}. Selon la stabilité de vos revenus et la présence d'un conjoint qui
             travaille, vous irez vers le bas ou le haut de cette fourchette. Cette somme reste sur
-            des supports disponibles et sans risque de perte en capital ; elle ne fait pas partie
+            des supports disponibles et sans exposition aux marchés financiers (livrets réglementés, par exemple, dans la limite de leurs plafonds) ; elle ne fait pas partie
             de l'investissement retraite. Si vous avez un crédit à taux élevé, le rembourser est
             une décision à comparer avant tout placement.
           </p>

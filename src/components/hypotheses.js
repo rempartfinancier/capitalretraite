@@ -22,42 +22,42 @@ export const RENDEMENTS = {
     moyen: 2.6,
     max: 4.0,
     periode: "2024",
-    source: "moyenne de marché France Assureurs / ACPR, rendement 2024 net de frais de gestion, avant prélèvements sociaux — À VÉRIFIER",
+    source: "moyenne de marché France Assureurs / ACPR, rendement 2024 net de frais de gestion, avant prélèvements sociaux", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   },
   fondsObligataires: {
     min: 2.0,
     moyen: 3.0,
     max: 4.5,
     periode: "2024-2025",
-    source: "rendements à l'échéance des fonds obligataires investment grade euro — ordre de grandeur, À VÉRIFIER",
+    source: "rendements à l'échéance des fonds obligataires investment grade euro — ordre de grandeur", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   },
   ucActionsLongTerme: {
     min: 5.0,
     moyen: 6.5,
     max: 8.0,
     periode: "moyennes annualisées sur 20-30 ans",
-    source: "performance historique long terme des indices actions mondiaux (type MSCI World, dividendes réinvestis, en euros, avant frais et fiscalité) — À VÉRIFIER ; fortes variations annuelles, années négatives incluses",
+    source: "performance historique long terme des indices actions mondiaux (type MSCI World, dividendes réinvestis, en euros, avant frais et fiscalité) ; fortes variations annuelles, années négatives incluses", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   },
   scpi: {
     min: 4.0,
     moyen: 4.7,
     max: 6.0,
     periode: "2024",
-    source: "taux de distribution moyen des SCPI publié par l'ASPIM/IEIF pour 2024 — À VÉRIFIER ; ni le revenu ni le capital ne sont garantis",
+    source: "taux de distribution moyen des SCPI publié par l'ASPIM/IEIF pour 2024 ; ni le revenu ni le capital ne sont garantis", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   },
   lmnp: {
     min: 3.0,
     moyen: 4.5,
     max: 6.0,
     periode: "2024-2025",
-    source: "rendement locatif brut constaté selon les villes (observatoires des loyers) — ordre de grandeur, À VÉRIFIER ; hors vacance, travaux et fiscalité",
+    source: "rendement locatif brut constaté selon les villes (observatoires des loyers) — ordre de grandeur ; hors vacance, travaux et fiscalité", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   },
   locatifDirect: {
     min: 2.5,
     moyen: 4.0,
     max: 6.5,
     periode: "2024-2025",
-    source: "rendement locatif brut nu selon les villes — ordre de grandeur, À VÉRIFIER ; hors vacance, travaux et fiscalité",
+    source: "rendement locatif brut nu selon les villes — ordre de grandeur ; hors vacance, travaux et fiscalité", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   },
   inflationLongTerme: {
     min: 1.5,
@@ -75,37 +75,37 @@ export const FRAIS_TYPES = {
     gestionAnnuelle: { min: 0.6, max: 1.0 },
     fraisSupports: { min: 1.5, max: 2.2 },
     arbitrage: { min: 0.5, max: 1.0 },
-    source: "grilles tarifaires publiques des grands réseaux bancaires — ordres de grandeur, À VÉRIFIER contrat par contrat",
+    source: "grilles tarifaires publiques des grands réseaux bancaires — ordres de grandeur", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   },
   contratInternet: {
     entree: { min: 0, max: 0 },
     gestionAnnuelle: { min: 0.5, max: 0.6 },
     fraisSupports: { min: 0.2, max: 0.4 },
     arbitrage: { min: 0, max: 0 },
-    source: "grilles tarifaires des contrats en ligne de référence (supports ETF) — À VÉRIFIER",
+    source: "grilles tarifaires des contrats en ligne de référence (supports ETF)", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   },
   gestionPiloteeSurcout: {
     min: 0.2,
     max: 1.0,
-    source: "surcoût annuel de mandat constaté, auquel s'ajoutent les frais des fonds sous-jacents — À VÉRIFIER",
+    source: "surcoût annuel de mandat constaté, auquel s'ajoutent les frais des fonds sous-jacents", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   },
   scpiEntree: {
     min: 8.0,
     max: 12.0,
-    source: "fourchette historique des frais de souscription des SCPI classiques — À VÉRIFIER ; certaines SCPI récentes affichent 0 % à l'entrée avec des frais de gestion plus élevés",
+    source: "fourchette historique des frais de souscription des SCPI classiques ; certaines SCPI récentes affichent 0 % à l'entrée avec des frais de gestion plus élevés", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   },
   etf: {
     fraisCourants: { min: 0.2, max: 0.4 },
-    source: "TER (frais courants) usuels des ETF actions UCITS de grande taille — À VÉRIFIER",
+    source: "TER (frais courants) usuels des ETF actions UCITS de grande taille", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   },
   fondsActionsClassiques: {
     fraisCourants: { min: 1.5, max: 2.2 },
-    source: "frais courants des fonds actions de gestion active distribués en France (données AMF/ESMA) — À VÉRIFIER",
+    source: "frais courants des fonds actions de gestion active distribués en France (données AMF/ESMA)", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   },
   immobilierLocatif: {
     fraisNotaireAncien: { min: 7.0, max: 8.0 },
     fraisGestionLocative: { min: 6.0, max: 8.0 },
-    source: "ordres de grandeur usuels du marché (frais de notaire dans l'ancien, frais d'une gestion locative déléguée en % des loyers) — À VÉRIFIER",
+    source: "ordres de grandeur usuels du marché (frais de notaire dans l'ancien, frais d'une gestion locative déléguée en % des loyers)", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   },
 };
 
@@ -116,15 +116,15 @@ export const ILLUSTRATIF = {
   tauxDynamique: 5.0, // « portefeuille dynamique » type dans les illustrations chiffrées (%/an)
   fraisSupportMaison: 2.0, // frais courants d'un fonds « maison » type (%/an)
   fraisSupportEtf: 0.3, // frais courants d'un ETF type (%/an)
-  fraisFondsEpargneSalariale: 3.0, // ordre de grandeur corpus des frais des fonds d'épargne salariale (%/an) — À VÉRIFIER
+  fraisFondsEpargneSalariale: 3.0, // ordre de grandeur corpus des frais des fonds d'épargne salariale (%/an) // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   pensionMensuelleIllustrative: 1800, // pension mensuelle type utilisée dans les exemples de calcul de surcote/décote (€) — purement pédagogique, sans lien avec un cas réel
-  source: "hypothèses d'illustration pédagogique, à réviser avec les autres — À VÉRIFIER",
+  source: "hypothèses d'illustration pédagogique, à réviser avec les autres", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Garanties en cas de défaillance d'un établissement ----
 export const GARANTIES = {
   fgapPlafondParAssureParAssureur: 70000, // FGAP, plafond par assuré et par assureur (€)
-  source: "Fonds de garantie des assurances de personnes (FGAP), Code des assurances art. L423-1 et R423-1 — plafond en vigueur en vérification — À VÉRIFIER",
+  source: "Fonds de garantie des assurances de personnes (FGAP), Code des assurances art. L423-1 et R423-1 — plafond en vigueur en vérification", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Transmission (donation et abattements successoraux) ----
@@ -133,7 +133,7 @@ export const TRANSMISSION = {
   renouvellementDonationAnnees: 15, // délai de renouvellement de l'abattement de donation (années)
   abattementSuccessionAvParBeneficiaire: 152500, // abattement assurance-vie, versements avant 70 ans, par bénéficiaire (€)
   abattementSuccessionAvApres70Collectif: 30500, // abattement assurance-vie, versements après 70 ans, pour l'ensemble des bénéficiaires (€)
-  source: "Code général des impôts, art. 779 (donations) et 990 I (assurance-vie) — barèmes en vigueur à la date de révision — À VÉRIFIER",
+  source: "Code général des impôts, art. 779 (donations) et 990 I (assurance-vie) — barèmes en vigueur à la date de révision", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Fiscalité (barèmes en vigueur à la date de révision) ----
@@ -151,7 +151,7 @@ export const FISCALITE = {
     cto: 18.6,
     assuranceVie: 17.2,
     immobilier: 17.2,
-    source: "LFSS 2026, art. 12 — hausse de 17,2 % à 18,6 % au 1er janvier 2026, à l'exclusion de l'assurance-vie et des revenus fonciers/immobiliers (maintenus à 17,2 %) — À VÉRIFIER",
+    source: "LFSS 2026, art. 12 — hausse de 17,2 % à 18,6 % au 1er janvier 2026, à l'exclusion de l'assurance-vie et des revenus fonciers/immobiliers (maintenus à 17,2 %)", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   },
   avTauxReduitApres8Ans: 7.5, // taux IR réduit sur gains, contrats > 8 ans, versements < 150 000 € (%)
   avAbattementAnnuelSeul: 4600, // abattement annuel sur gains après 8 ans, personne seule (€)
@@ -162,7 +162,7 @@ export const FISCALITE = {
   // (10 % de 8 fois le PASS de l'année précédente, plafond spécifique bas du barème
   // PER individuel) — À VÉRIFIER, ce plafond est révisé chaque année.
   perPlafondEnfantRattache: 4710,
-  source: "barèmes en vigueur à la date de révision des hypothèses — À VÉRIFIER avant publication",
+  source: "barèmes en vigueur à la date de révision des hypothèses", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Plafond de déduction des versements volontaires sur un PER (salariés) ----
@@ -351,7 +351,7 @@ export const ENVELOPPES_NOV2026 = {
   peaPlafondVersements: 150000, // plafond de versements du PEA classique (€)
   peaPmePlafondCumule: 225000, // plafond cumulé PEA + PEA-PME (€)
   peaAgeMinimumOuverture: 18, // majeur, un seul PEA par personne
-  peaFraisTransfertMax: { parLigne: 15, total: 150 }, // plafonds des frais de transfert de titres loi Pacte (€) — À VÉRIFIER
+  peaFraisTransfertMax: { parLigne: 15, total: 150 }, // plafonds des frais de transfert de titres loi Pacte (€) // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   // Assurance-vie : rente viagère à titre onéreux (CGI, art. 158, 6) — fraction imposable
   // de la rente selon l'âge du crédirentier à la date d'entrée en jouissance (%)
   avRenteFractionImposable: [
@@ -366,7 +366,7 @@ export const ENVELOPPES_NOV2026 = {
   ageDepartReference: 64, // âge de départ de la génération 1969 et suivantes (cf. RETRAITE_PROGRESSIVE_CUMUL)
   maj: "novembre 2026",
   source:
-    "Code monétaire et financier art. L. 221-30 et s. (PEA) ; CGI art. 158, 6 (rente viagère à titre onéreux) ; service-public.gouv.fr (fiches PEA, assurance-vie) — À VÉRIFIER avant publication",
+    "Code monétaire et financier art. L. 221-30 et s. (PEA) ; CGI art. 158, 6 (rente viagère à titre onéreux) ; service-public.gouv.fr (fiches PEA, assurance-vie)", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // Hypothèses purement illustratives des guides « combien épargner » et « capital retraite »
@@ -382,7 +382,7 @@ export const EPARGNE_RETRAITE_EXEMPLES = {
   regleRetraitAnnuel: 4, // règle dite des 4 % : retrait annuel initial en % du capital — ordre de grandeur, non garanti
   capitauxCiblesGrille: [100000, 200000, 300000, 500000], // capitaux de la grille « capital → complément mensuel » (€)
   maj: "novembre 2026",
-  source: "hypothèses d'illustration pédagogique (novembre 2026), à réviser avec les autres — À VÉRIFIER",
+  source: "hypothèses d'illustration pédagogique (novembre 2026), à réviser avec les autres", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Guide « PEA en ligne » : hypothèses de l'exemple de frais cumulés ----
@@ -392,10 +392,10 @@ export const PEA_LIGNE_NOV2026 = {
   versementMensuel: 300, // versement mensuel de l'exemple (€)
   dureeAnnees: 20, // durée de l'exemple (années)
   ordresParAn: 12, // un ordre d'achat par mois (versement programmé)
-  grilleHaute: { courtagePct: 0.5, droitsGardePct: 0.4 }, // proche des plafonds loi Pacte (% par ordre en ligne ; % annuel de la valeur du plan) — À VÉRIFIER
-  grilleBasse: { courtagePct: 0.1, droitsGardePct: 0 }, // grille fictive d'un acteur à tarif réduit — À VÉRIFIER
+  grilleHaute: { courtagePct: 0.5, droitsGardePct: 0.4 }, // proche des plafonds loi Pacte (% par ordre en ligne ; % annuel de la valeur du plan) // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
+  grilleBasse: { courtagePct: 0.1, droitsGardePct: 0 }, // grille fictive d'un acteur à tarif réduit // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   maj: "novembre 2026",
-  source: "plafonds de frais du décret d'application de la loi Pacte (PEA) et grilles publiques — hypothèses d'illustration, À VÉRIFIER avant publication",
+  source: "plafonds de frais du décret d'application de la loi Pacte (PEA) et grilles publiques — hypothèses d'illustration", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // Guide « capital retraite : objectif et construction » — paramètres de la trajectoire.
@@ -403,7 +403,7 @@ export const PEA_LIGNE_NOV2026 = {
 export const CAPITAL_RETRAITE_NOV2026 = {
   horizonsTrajectoireAnnees: [15, 25], // durées de constitution comparées dans l'ordre de grandeur de la trajectoire (années)
   maj: "novembre 2026",
-  source: "hypothèses d'illustration pédagogique (novembre 2026) — À VÉRIFIER",
+  source: "hypothèses d'illustration pédagogique (novembre 2026)", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Assurance-vie après 8 ans : exemple rente viagère à titre onéreux vs rachats (novembre 2026) ----
@@ -419,7 +419,7 @@ export const AV_8ANS_NOV2026 = {
   tmisExemple: [11, 30], // tranches marginales d'imposition illustrées (%) — doivent figurer dans FISCALITE.tmiOptions
   maj: "novembre 2026",
   source:
-    "CGI, art. 158, 6 (rente viagère à titre onéreux) ; BOFiP, BOI-RPPM-RCM-20-10-20-50 ; hypothèse de base des prélèvements sociaux sur la rente — À VÉRIFIER avant publication",
+    "CGI, art. 158, 6 (rente viagère à titre onéreux) ; BOFiP, BOI-RPPM-RCM-20-10-20-50 ; hypothèse de base des prélèvements sociaux sur la rente", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Guide « PER ou assurance-vie selon l'âge et la TMI » (novembre 2026) ----
@@ -429,7 +429,7 @@ export const PER_AV_AGE_TMI = {
   agesProfils: [35, 45, 55, 60], // âges d'ouverture des profils illustratifs (ans)
   gainsIllustratifsPct: 50, // gains supposés à la sortie, en % du versement : hypothèse de calcul, non un rendement attendu
   maj: "novembre 2026",
-  source: "hypothèses d'illustration pédagogique (novembre 2026) — À VÉRIFIER",
+  source: "hypothèses d'illustration pédagogique (novembre 2026)", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Enrichissement guides « assurance-vie retraite » et « PER ou assurance-vie » ----
@@ -461,7 +461,7 @@ export const ENRICH_AVPER_NOV2026 = {
   ],
   maj: "novembre 2026",
   source:
-    "hypothèses d'illustration pédagogique (novembre 2026) ; calculs réalisés à partir de FISCALITE, PER_PLAFOND, AV_RACHAT et EPARGNE_RETRAITE_EXEMPLES — À VÉRIFIER",
+    "hypothèses d'illustration pédagogique (novembre 2026) ; calculs réalisés à partir de FISCALITE, PER_PLAFOND, AV_RACHAT et EPARGNE_RETRAITE_EXEMPLES", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Enrichissement pages « combien épargner » et « PEA banque ou courtier » ----
@@ -470,7 +470,7 @@ export const ENRICH_EPPEA_EPARGNE = {
   revenuNetMensuelIllustratif: 3000, // revenu net mensuel type pour exprimer l'effort d'épargne en % du revenu (€) — purement pédagogique
   horizonFraisAnnees: 20, // horizon de l'illustration frais + inflation (années)
   maj: "novembre 2026",
-  source: "hypothèses d'illustration pédagogique (novembre 2026) — À VÉRIFIER",
+  source: "hypothèses d'illustration pédagogique (novembre 2026)", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 export const ENRICH_EPPEA_PEA = {
   // Plafonds légaux des frais d'un PEA (décret d'application de la loi Pacte) — À VÉRIFIER auprès de l'établissement
@@ -481,7 +481,7 @@ export const ENRICH_EPPEA_PEA = {
   versementsCumulesExemple: 120000, // versements cumulés d'un PEA type, doit rester < plafond de versements (€) — illustratif
   capitalExemple: 200000, // valeur du plan à la sortie dans l'exemple de fiscalité (€) — illustratif
   maj: "novembre 2026",
-  source: "décret d'application de la loi Pacte (frais PEA) ; CMF art. L. 221-30 et s. ; hypothèses d'illustration — À VÉRIFIER avant publication",
+  source: "décret d'application de la loi Pacte (frais PEA) ; CMF art. L. 221-30 et s. ; hypothèses d'illustration", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Immobilier pour la retraite : SCPI, LMNP, démembrement (cluster « immobilier ») ----
@@ -496,7 +496,7 @@ export const IMMO = {
   // Marché des SCPI (ASPIM / IEIF, communiqués du 10 février 2026 et du 5 août 2026)
   scpiMarche: {
     tauxDistribution2025: 4.91, // taux de distribution moyen pondéré 2025 (%)
-    tauxDistribution2024: 4.72, // déduit du communiqué 2025 (+0,19 point) (%) — À VÉRIFIER
+    tauxDistribution2024: 4.72, // déduit du communiqué 2025 (+0,19 point) (%) // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
     tauxDistributionStrategieMin: 4.2, // résidentiel (%), 2025
     tauxDistributionStrategieMax: 6.0, // diversifiée (%), 2025
     variationPrixPart2025: -3.45, // variation du prix de part moyen pondéré en 2025 (%)
@@ -509,23 +509,23 @@ export const IMMO = {
     partsEnAttenteS12026Md: 1.9, // au 30/06/2026 (milliards d'euros)
     partsEnAttenteS12026Pct: 2.2, // en % de la capitalisation
     variationPrixPartS12026: -2.4, // premier semestre 2026, prix de part moyen pondéré (%)
-    fraisSouscriptionAmfMin: 5, // fourchette citée par l'AMF (%) — À VÉRIFIER SCPI par SCPI
+    fraisSouscriptionAmfMin: 5, // fourchette citée par l'AMF (%) // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
     fraisSouscriptionAmfMax: 12,
     dicIndicateurRisqueEchelle: 7, // indicateur de risque de 1 à 7 du document d'informations clés
     source:
-      "ASPIM, communiqué du 4T 2025 (10 février 2026) et du 1S 2026 (5 août 2026) ; AMF, guide « Investir dans une SCPI » (2023) et « Comprendre le DIC » (2023) — À VÉRIFIER : documents AMF possiblement antérieurs à la version en vigueur",
+      "ASPIM, communiqué du 4T 2025 (10 février 2026) et du 1S 2026 (5 août 2026) ; AMF, guide « Investir dans une SCPI » (2023) et « Comprendre le DIC » (2023): documents AMF possiblement antérieurs à la version en vigueur", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   },
 
   // Fiscalité de la détention directe de parts de SCPI
   scpiFiscalite: {
-    microFoncierPlafond: 15000, // recettes brutes (€) — CGI art. 32 ; les SCPI relèvent en pratique du réel (2044) — À VÉRIFIER si bien en direct en plus
+    microFoncierPlafond: 15000, // recettes brutes (€) — CGI art. 32 ; les SCPI relèvent en pratique du réel (2044) si bien en direct en plus // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
     microFoncierAbattement: 30, // %
     deficitFoncierPlafondRevenuGlobal: 10700, // € par an, charges hors intérêts d'emprunt
     deficitFoncierReportAnnees: 10, // report sur les revenus fonciers
     csgDeductibleFoncier: 6.8, // % de CSG déductible l'année suivante
     csgRevenusPatrimoineCasGeneral: 10.6, // % (LFSS 2026) — produits de placement hors foncier et assurance-vie
     psProduitsPlacement: 18.6, // % : PS sur produits de placement (trésorerie de la SCPI, par exemple)
-    pfuTotal: 31.4, // 12,8 + 18,6 (%) — À VÉRIFIER pour la trésorerie de SCPI
+    pfuTotal: 31.4, // 12,8 + 18,6 (%) pour la trésorerie de SCPI // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
     pvIR: 19, // % impôt sur la plus-value immobilière des particuliers
     pvAnneesSansAbattement: 5, // aucun abattement avant la 6e année de détention
     pvSurtaxeTaux: "de 2 % à 6 %", // surtaxe progressive au-delà du seuil
@@ -541,10 +541,10 @@ export const IMMO = {
     ifiSeuilAssujettissement: 1300000, // patrimoine immobilier net taxable au 1er janvier (€)
     ifiSeuilBareme: 800000, // le barème commence à 0,50 % au-delà de ce montant (€)
     ifiTauxPremiereTranche: 0.5, // % entre 800 000 et 1 300 000 €
-    hcsfTauxEffortMax: 35, // % assurance comprise — À VÉRIFIER pour un crédit finançant des parts de SCPI
-    hcsfDureeMaxAnnees: 25, // À VÉRIFIER (texte de la recommandation non lu)
+    hcsfTauxEffortMax: 35, // % assurance comprise pour un crédit finançant des parts de SCPI // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
+    hcsfDureeMaxAnnees: 25, // (texte de la recommandation non lu) // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
     source:
-      "BOFiP BOI-RFPI-DECLA-10 (06/03/2025) et BOI-RFPI-BASE-30-20 (16/09/2025) ; service-public.gouv.fr, fiches F2329 (prélèvements sociaux 2026) et F10864 (plus-values immobilières, vérifiée le 15 avril 2026) ; impots.gouv.fr, brochure IR 2026 (nouveautés ; IFI pp. 337-340) ; LFSS 2026 (loi n° 2025-1403 du 30 décembre 2025) — article exact non lu, À VÉRIFIER ; HCSF : économie.gouv.fr/hcsf (sources secondaires pour le détail) — À VÉRIFIER",
+      "BOFiP BOI-RFPI-DECLA-10 (06/03/2025) et BOI-RFPI-BASE-30-20 (16/09/2025) ; service-public.gouv.fr, fiches F2329 (prélèvements sociaux 2026) et F10864 (plus-values immobilières, vérifiée le 15 avril 2026) ; impots.gouv.fr, brochure IR 2026 (nouveautés ; IFI pp. 337-340) ; LFSS 2026 (loi n° 2025-1403 du 30 décembre 2025) — article exact non lu; HCSF : économie.gouv.fr/hcsf (sources secondaires pour le détail)", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   },
 
   // LMNP, location meublée, résidences gérées
@@ -556,14 +556,14 @@ export const IMMO = {
     microBicTourismeNonClasseAbattement: 30, // %
     abattementMinimumMicroBic: 305, // €
     deficitReportAnnees: 10, // déficit LMNP imputable seulement sur les revenus meublés non professionnels
-    psMeuble: 18.6, // % prélèvements sociaux sur revenus de location meublée (CSG 10,6 %) — À VÉRIFIER article de loi
+    psMeuble: 18.6, // % prélèvements sociaux sur revenus de location meublée (CSG 10,6 %) article de loi // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
     dateReintegrationAmortissements: "15 ou 16 février 2025", // cessions à compter du lendemain de la promulgation — À VÉRIFIER le jour précis
     texteReintegration: "article 84 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025 (CGI, art. 150 VB, III)",
     censiBouvardFin: "31 décembre 2022", // dernière année d'acquisition ouvrant droit à la réduction
     notaireNeufMin: 2, // % du prix, ordre de grandeur notaires.fr
     notaireNeufMax: 3,
     tvaServicesHoteliersMin: 3, // services para-hôteliers requis pour la TVA à 10 % en meublé
-    plfAmortissementArticle: "article 7 du projet de loi de finances pour 2027 (projet n° 3210) : volet sur le plafonnement de l'amortissement supprimé par les députés fin octobre 2026 (legifiscal.fr, 31/10/2026), texte toujours en discussion et non adopté fin novembre 2026 — À VÉRIFIER sur assemblee-nationale.fr et senat.fr avant publication",
+    plfAmortissementArticle: "article 7 du projet de loi de finances pour 2027 (projet n° 3210) : volet sur le plafonnement de l'amortissement supprimé par les députés fin octobre 2026 (legifiscal.fr, 31/10/2026), texte toujours en discussion et non adopté fin novembre 2026 sur assemblee-nationale.fr et senat.fr avant publication", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
     source:
       "impots.gouv.fr, FAQ « régime des locations meublées » (mars 2026) et page « régimes d'imposition » ; BOFiP BOI-BIC-CHAMP-40-20 (19/08/2026) ; loi n° 2024-1039 du 19 novembre 2024 ; loi n° 2025-127 du 14 février 2025, art. 84 ; réponse ministérielle à la question écrite n° 10097 (JO du 24/03/2026) ; BOFiP BOI-IR-RICI-220 ; impots.gouv.fr « Je donne un bien en location, dois-je payer des prélèvements sociaux ? » ; seuil micro-BIC des revenus 2026 (83 600 €) : V3_REG_LOCATIFS.microBicLongueDureeRevenus2026, service-public F32744 (15/04/2026)",
   },
@@ -598,14 +598,14 @@ export const IMMO = {
       { jusqua: 1805677, taux: 40 },
       { jusqua: Infinity, taux: 45 },
     ],
-    delaiPresomptionFictiviteMois: 3, // art. 751 CGI — À VÉRIFIER dans le texte
+    delaiPresomptionFictiviteMois: 3, // art. 751 CGI dans le texte // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
     articleExtinctionUsufruit: "article 1133 du CGI",
     // Retraités : revenus du patrimoine et pensions
     csgPensionSeuilsRfr2026: { zero: 13048, reduit: 17057, median: 26472 }, // RFR 2024, 1 part (€) — fiche F2971
     csgPensionTauxMedian: 6.6, // %
     csgPensionTauxNormal: 8.3, // %
-    plusValueRetraiteRfr1Part: 12793, // € — À VÉRIFIER (F10864, valeur non lue directement)
-    plusValueRetraiteRfrDemiPart: 3428, // € — À VÉRIFIER
+    plusValueRetraiteRfr1Part: 12793, // € (F10864, valeur non lue directement) // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
+    plusValueRetraiteRfrDemiPart: 3428, // € // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
     lemoineMontantMax: 200000, // € par assuré, tous crédits cumulés
     lemoineAgeFinRemboursement: 60, // ans — pas de questionnaire de santé si le crédit s'achève avant cet âge
     // Dispositif Jeanbrun (location nue, amortissement) — LF 2026, art. 47
@@ -614,7 +614,7 @@ export const IMMO = {
     jeanbrunDateLimite: "31 décembre 2028",
     jeanbrunTauxNeufIntermediaire: 3.5, // %
     source:
-      "CGI art. 669 (Légifrance), 779, 784, 790 G, 968, 1133 ; BOFiP BOI-ENR-DMTG-10-40-10, BOI-PAT-IFI-20-20-30-10, BOI-RFPI-BASE-20-80 ; service-public.gouv.fr, fiches F14203, F14205, F36656, F2971, F2329, F10864, F2762 ; code des assurances art. L113-2-1 ; loi de finances pour 2026 (loi n° 2026-103 du 19 février 2026), art. 47 — seuil de travaux de la voie « ancien » non retenu (sources divergentes) ; plafond RFR de l'exonération de plus-value des retraités — À VÉRIFIER",
+      "CGI art. 669 (Légifrance), 779, 784, 790 G, 968, 1133 ; BOFiP BOI-ENR-DMTG-10-40-10, BOI-PAT-IFI-20-20-30-10, BOI-RFPI-BASE-20-80 ; service-public.gouv.fr, fiches F14203, F14205, F36656, F2971, F2329, F10864, F2762 ; code des assurances art. L113-2-1 ; loi de finances pour 2026 (loi n° 2026-103 du 19 février 2026), art. 47 — seuil de travaux de la voie « ancien » non retenu (sources divergentes) ; plafond RFR de l'exonération de plus-value des retraités", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   },
 };
 
@@ -677,13 +677,13 @@ export const DECUMULATION = {
     min: 4.0,
     defaut: 4.5,
     max: 5.5,
-    source: "ordre de grandeur des barèmes de conversion des assureurs à 65 ans (tables de mortalité réglementaires) — varie selon contrat, âge et options ; À VÉRIFIER",
+    source: "ordre de grandeur des barèmes de conversion des assureurs à 65 ans (tables de mortalité réglementaires) — varie selon contrat, âge et options", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   },
   rendementCapitalPendantRetraits: 3.0, // hypothèse par défaut, capital resté investi prudemment (%)
   esperanceVie65: {
     femmes: 23,
     hommes: 19,
-    source: "espérance de vie à 65 ans, INSEE, données 2023-2024 — À VÉRIFIER",
+    source: "espérance de vie à 65 ans, INSEE, données 2023-2024", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   },
 };
 
@@ -711,7 +711,7 @@ export const RENTE_VIAGERE = {
   capitalIllustratif: 100000, // capital converti dans l'exemple (€)
   maj: "novembre 2026",
   source:
-    "CGI art. 158, 6 ; BOFiP BOI-RSA-PENS-30-20 ; service-public.gouv.fr / justice.fr, « Impôt sur le revenu - Déclarer les rentes viagères » (mise à jour d'avril 2026) ; taux des prélèvements sociaux à confirmer (LFSS 2026, art. 12) — À VÉRIFIER",
+    "CGI art. 158, 6 ; BOFiP BOI-RSA-PENS-30-20 ; service-public.gouv.fr / justice.fr, « Impôt sur le revenu - Déclarer les rentes viagères » (mise à jour d'avril 2026) ; taux des prélèvements sociaux à confirmer (LFSS 2026, art. 12)", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // Retraits réguliers d'un capital : repères d'illustration (jamais des promesses).
@@ -733,7 +733,7 @@ export const RETRAIT_CAPITAL = {
   horizonsAnnees: [20, 25, 30], // durées de retraite testées
   maj: "novembre 2026",
   source:
-    "W. Bengen, « Determining Withdrawal Rates Using Historical Data », Journal of Financial Planning, 1994 ; Cooley, Hubbard et Walz, étude « Trinity », 1998 ; hypothèses d'illustration pédagogique — À VÉRIFIER",
+    "W. Bengen, « Determining Withdrawal Rates Using Historical Data », Journal of Financial Planning, 1994 ; Cooley, Hubbard et Walz, étude « Trinity », 1998 ; hypothèses d'illustration pédagogique", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // Capital à constituer pour compléter une pension (guide « retraite à 65 ans »).
@@ -744,7 +744,7 @@ export const CAPITAL_COMPLEMENT = {
   dureeRetraiteAnnees: 25, // horizon de planification de l'exemple (années)
   revenusCiblesGrille: [2000, 2500, 3000, 3500], // revenus visés testés (€/mois)
   maj: "novembre 2026",
-  source: "hypothèses d'illustration pédagogique (novembre 2026) — À VÉRIFIER",
+  source: "hypothèses d'illustration pédagogique (novembre 2026)", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // Rachats programmés d'assurance-vie.
@@ -754,7 +754,7 @@ export const RACHATS_PROGRAMMES = {
   primesNonRembourseesIllustratives: 180000, // primes non remboursées (€)
   frequencesCourantes: ["mensuelle", "trimestrielle", "semestrielle", "annuelle"],
   maj: "novembre 2026",
-  source: "hypothèses d'illustration pédagogique ; modalités variables selon les contrats (conditions générales) — À VÉRIFIER",
+  source: "hypothèses d'illustration pédagogique ; modalités variables selon les contrats (conditions générales)", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Mécanique du régime général : surcote, décote, rachat de trimestres ----
@@ -767,7 +767,7 @@ export const REGIME_GENERAL = {
   decotePlafondTrimestres: 20, // nombre maximal de trimestres de décote pris en compte
   ageTauxPleinAutomatique: 67, // âge d'annulation automatique de la décote, régime général
   rachatTrimestresPlafond: 12, // nombre maximal de trimestres rachetables (versement pour la retraite, ex « rachat Fillon »)
-  source: "Code de la sécurité sociale, régime général — service-public.fr / info-retraite.fr — À VÉRIFIER selon la génération et le régime d'affiliation",
+  source: "Code de la sécurité sociale, régime général — service-public.fr / info-retraite.fr", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Valeurs par défaut des simulateurs (modifiables à l'écran) ----
@@ -786,7 +786,7 @@ export const SIMU_DEFAUTS = {
 export const CONSEIL = {
   retrocessionAnnuelleTypique: { min: 0.5, max: 1.0 },
   honorairesBilanPatrimonial: { min: 500, max: 3000 },
-  source: "ordres de grandeur usuels constatés sur le marché du conseil en gestion de patrimoine en France — À VÉRIFIER",
+  source: "ordres de grandeur usuels constatés sur le marché du conseil en gestion de patrimoine en France", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // Format € sans décimales, style français.
@@ -803,18 +803,18 @@ export const pct = (n) => n.toLocaleString("fr-FR") + " %";
 // ---- Estimation de pension et âge de départ (vague 2 SEO, pages « estimer sa pension » et « âge de départ / trimestres ») ----
 // Bloc daté novembre 2026 — TOUTES les valeurs sont À VÉRIFIER avant publication.
 export const ESTIMATION_PENSION_NOV2026 = {
-  nombreMeilleuresAnnees: 25, // années de salaire retenues pour le salaire annuel moyen (régime général) — À VÉRIFIER
-  dureeReferenceTrimestres: 172, // durée d'assurance requise, générations nées à partir de 1966 (cohérent avec AGIRC_ARRCO_EXEMPLES.dureeCarriereAnnees) — À VÉRIFIER
-  trimestresMaxParAn: 4, // un an d'activité valide au plus 4 trimestres — À VÉRIFIER
-  heuresSmicParTrimestre: 150, // rémunération équivalente à 150 heures de Smic pour valider un trimestre — À VÉRIFIER
-  majorationEnfantTrimestres: { maternite: 4, education: 4 }, // majorations de durée d'assurance par enfant (selon la situation et le partage) — À VÉRIFIER
+  nombreMeilleuresAnnees: 25, // années de salaire retenues pour le salaire annuel moyen (régime général) // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
+  dureeReferenceTrimestres: 172, // durée d'assurance requise, générations nées à partir de 1966 (cohérent avec AGIRC_ARRCO_EXEMPLES.dureeCarriereAnnees) // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
+  trimestresMaxParAn: 4, // un an d'activité valide au plus 4 trimestres // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
+  heuresSmicParTrimestre: 150, // rémunération équivalente à 150 heures de Smic pour valider un trimestre // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
+  majorationEnfantTrimestres: { maternite: 4, education: 4 }, // majorations de durée d'assurance par enfant (selon la situation et le partage) // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   // Exemples purement illustratifs (composites pédagogiques) : salaire brut annuel constant, en euros de 2026
   exempleSalaireNonCadre: 30000,
   exempleSalaireCadre: 80000,
   exempleTrimestresCarriereIncomplete: 150, // carrière incomplète de l'exemple de proratisation
   maj: "novembre 2026",
   source:
-    "Code de la sécurité sociale (calcul de la pension de base, durée d'assurance) ; service-public.gouv.fr, fiche F14043 (âge légal) ; info-retraite.fr ; lassuranceretraite.fr — À VÉRIFIER avant publication ; exemples = hypothèses d'illustration pédagogique (novembre 2026)",
+    "Code de la sécurité sociale (calcul de la pension de base, durée d'assurance) ; service-public.gouv.fr, fiche F14043 (âge légal) ; info-retraite.fr ; lassuranceretraite.fr; exemples = hypothèses d'illustration pédagogique (novembre 2026)", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Guide « épargne retraite en couple et transmission » ----
@@ -828,7 +828,7 @@ export const COUPLE_TRANSMISSION = {
   gainsAnnuelsAvExemple: 12000, // gains annuels réalisés par rachats sur des contrats de plus de 8 ans (€)
   nombreEnfantsExemple: 2, // nombre d'enfants bénéficiaires dans l'exemple de clause et de donation
   maj: "novembre 2026",
-  source: "hypothèses d'illustration pédagogique (novembre 2026) ; CGI, art. 125-0 A, 779, 990 I et 796-0 bis pour les règles citées — À VÉRIFIER",
+  source: "hypothèses d'illustration pédagogique (novembre 2026) ; CGI, art. 125-0 A, 779, 990 I et 796-0 bis pour les règles citées", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Guide « retraite de cadre ou de fonctionnaire : comparaison » ----
@@ -846,7 +846,7 @@ export const CADRE_FONCTIONNAIRE = {
   partPrimesGrille: [0, 10, 20, 30], // parts de primes testées (% du traitement indiciaire)
   tauxRemplacementCible: 70, // taux de remplacement visé dans l'exemple d'écart (% de la rémunération totale) — repère d'illustration
   maj: "novembre 2026",
-  source: "code des pensions civiles et militaires de retraite ; service-public.gouv.fr ; hypothèses d'illustration pédagogique (novembre 2026) — À VÉRIFIER",
+  source: "code des pensions civiles et militaires de retraite ; service-public.gouv.fr ; hypothèses d'illustration pédagogique (novembre 2026)", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Guide « assurance-vie : fonds euros ou unités de compte à 55 ans » (vague 2) ----
@@ -858,7 +858,7 @@ export const AV55_FONDS_EUROS_UC = {
   ageActuel: 55, // âge du profil composite de l'article (ans)
   capitalIllustratif: 100000, // capital de l'illustration « fonds euros face à l'inflation » (€)
   maj: "novembre 2026",
-  source: "hypothèses d'illustration pédagogique (novembre 2026) — À VÉRIFIER",
+  source: "hypothèses d'illustration pédagogique (novembre 2026)", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Guide « compléter sa retraite sans PER » (vague 2) ----
@@ -869,7 +869,7 @@ export const COMPLETER_SANS_PER_NOV2026 = {
   gainRetireIllustratif: 20000, // part de gains comprise dans un retrait, pour comparer la fiscalité AV (> 8 ans) / PEA (> 5 ans) / CTO (€)
   trimestresSurcoteExemple: 4, // trimestres cotisés au-delà de l'âge légal et de la durée requise, exemple de report de départ
   maj: "novembre 2026",
-  source: "hypothèses d'illustration pédagogique (novembre 2026) ; taux lus dans FISCALITE — À VÉRIFIER",
+  source: "hypothèses d'illustration pédagogique (novembre 2026) ; taux lus dans FISCALITE", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Exemple illustratif « âge de départ et trimestres » (vague 2 SEO) — novembre 2026, À VÉRIFIER ----
@@ -879,7 +879,7 @@ export const AGE_DEPART_TRIMESTRES_EXEMPLE_NOV2026 = {
   trimestresAssimiles: 6, // périodes assimilées (chômage indemnisé, maladie…) de l'exemple
   nombreEnfants: 1, // pour l'application des majorations de durée d'assurance de ESTIMATION_PENSION_NOV2026
   maj: "novembre 2026",
-  source: "hypothèses d'illustration pédagogique (novembre 2026) — À VÉRIFIER ; règles : service-public.gouv.fr, lassuranceretraite.fr, info-retraite.fr",
+  source: "hypothèses d'illustration pédagogique (novembre 2026) ; règles : service-public.gouv.fr, lassuranceretraite.fr, info-retraite.fr", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Guide « Préparer sa retraite à 50 ans » (novembre 2026) ----
@@ -892,18 +892,18 @@ export const PREPARER_RETRAITE_50_ANS = {
   trimestresManquantsGrille: [4, 8, 12, 20], // trimestres manquants à l'âge légal, pour la grille de décote potentielle
   trimestresManquantsRachat: 8, // trimestres manquants de l'exemple de rattrapage
   maj: "novembre 2026",
-  source: "hypothèses d'illustration pédagogique (novembre 2026) ; CSS (décote, durée d'assurance) via REGIME_GENERAL — À VÉRIFIER",
+  source: "hypothèses d'illustration pédagogique (novembre 2026) ; CSS (décote, durée d'assurance) via REGIME_GENERAL", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 3 : guides d'action assurance-vie (ouvrir, transférer, clause, garantie) ----
 // Bloc daté novembre 2026 — TOUT est À VÉRIFIER (par Fabienne) avant publication.
 export const V3_AVA_OUVRIR = {
-  delaiRenonciationJours: 30, // délai de renonciation à un contrat d'assurance-vie (jours calendaires) — Code des assurances, art. L132-5-1 — À VÉRIFIER
-  versementInitialOrdreGrandeur: { min: 100, max: 1000 }, // versement initial minimum usuel des contrats grand public (€) — ordre de grandeur, À VÉRIFIER contrat par contrat
+  delaiRenonciationJours: 30, // délai de renonciation à un contrat d'assurance-vie (jours calendaires) — Code des assurances, art. L132-5-1 // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
+  versementInitialOrdreGrandeur: { min: 100, max: 1000 }, // versement initial minimum usuel des contrats grand public (€) — ordre de grandeur // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   versementExemple: 20000, // versement initial de l'exemple de comparaison de frais (€) — illustratif
   dureeExempleAnnees: 15, // durée de l'exemple de comparaison de frais (années) — illustratif
   maj: "novembre 2026",
-  source: "Code des assurances, art. L132-5-1 (renonciation) ; service-public.gouv.fr, fiche F15274 ; frais lus dans FRAIS_TYPES — À VÉRIFIER",
+  source: "Code des assurances, art. L132-5-1 (renonciation) ; service-public.gouv.fr, fiche F15274 ; frais lus dans FRAIS_TYPES", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 export const V3_AVA_TRANSFERT = {
@@ -912,25 +912,25 @@ export const V3_AVA_TRANSFERT = {
   ancienneteAvantAnnees: 6, // ancienneté du contrat dans le cas « avant 8 ans » (années) — illustratif
   ancienneteApresAnnees: 10, // ancienneté du contrat dans le cas « après 8 ans » (années) — illustratif
   maj: "novembre 2026",
-  source: "hypothèses d'illustration pédagogique ; CGI, art. 125-0 A (rachat, transfert Fourgous et transfert « Pacte ») ; taux lus dans FISCALITE — À VÉRIFIER",
+  source: "hypothèses d'illustration pédagogique ; CGI, art. 125-0 A (rachat, transfert Fourgous et transfert « Pacte ») ; taux lus dans FISCALITE", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 export const V3_AVA_CLAUSE = {
-  prelevement990ITaux1: 20, // prélèvement sur la part taxable des capitaux décès (primes avant 70 ans) jusqu'au seuil (%) — CGI art. 990 I — À VÉRIFIER
-  prelevement990ISeuil: 700000, // seuil de la part taxable par bénéficiaire au-delà duquel s'applique le second taux (€) — À VÉRIFIER
-  prelevement990ITaux2: 31.25, // taux au-delà du seuil (%) — À VÉRIFIER
+  prelevement990ITaux1: 20, // prélèvement sur la part taxable des capitaux décès (primes avant 70 ans) jusqu'au seuil (%) — CGI art. 990 I // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
+  prelevement990ISeuil: 700000, // seuil de la part taxable par bénéficiaire au-delà duquel s'applique le second taux (€) // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
+  prelevement990ITaux2: 31.25, // taux au-delà du seuil (%) // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   capitalExempleAvant70: 400000, // capital décès de l'exemple, primes versées avant 70 ans (€) — illustratif
   nombreBeneficiairesExemple: 2, // bénéficiaires à parts égales dans l'exemple — illustratif
   primesApres70Exemple: 80000, // primes versées après 70 ans dans l'exemple 757 B (€) — illustratif
   maj: "novembre 2026",
-  source: "CGI, art. 990 I (prélèvement, abattement de 152 500 € lu dans TRANSMISSION) et 757 B (primes après 70 ans, abattement de 30 500 € lu dans TRANSMISSION) ; art. 796-0 bis (exonération conjoint/partenaire de Pacs) — À VÉRIFIER",
+  source: "CGI, art. 990 I (prélèvement, abattement de 152 500 € lu dans TRANSMISSION) et 757 B (primes après 70 ans, abattement de 30 500 € lu dans TRANSMISSION) ; art. 796-0 bis (exonération conjoint/partenaire de Pacs)", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 export const V3_AVA_GARANTIE = {
   montantAPlacer: 100000, // somme de l'exemple « 100 000 € à placer » (€) — illustratif
   nombreAssureursExemple: 3, // nombre d'assureurs dans l'exemple de répartition — illustratif
   maj: "novembre 2026",
-  source: "FGAP (fgap.fr) ; Code des assurances, art. L423-1 et R423-1 ; plafond lu dans GARANTIES (70 000 € par assuré et par assureur, tous contrats confondus ; 90 000 € pour certaines rentes de prévoyance selon des sources secondaires, non chiffré dans la page) ; la garantie des dépôts bancaires de 100 000 € relève d'un autre mécanisme (Code monétaire et financier) — À VÉRIFIER",
+  source: "FGAP (fgap.fr) ; Code des assurances, art. L423-1 et R423-1 ; plafond lu dans GARANTIES (70 000 € par assuré et par assureur, tous contrats confondus ; 90 000 € pour certaines rentes de prévoyance selon des sources secondaires, non chiffré dans la page) ; la garantie des dépôts bancaires de 100 000 € relève d'un autre mécanisme (Code monétaire et financier)", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 3 « intention d'action » : guides PER (ouvrir, transférer, déclarer, liquider) ----
@@ -939,19 +939,19 @@ export const V3_AVA_GARANTIE = {
 export const V3_PER_OUVERTURE = {
   versementInitial: 5000, // versement initial de l'exemple (€)
   fraisEntreeHautePct: 3, // frais sur versement de l'exemple « grille haute », dans la fourchette FRAIS_TYPES.contratBancaireTraditionnel.entree (%)
-  renonciationJoursMin: 14, // PER compte-titres souscrit par démarchage (CMF L. 341-16) (jours calendaires) — À VÉRIFIER
-  renonciationJoursMax: 30, // PER assurantiel (Code des assurances, L. 132-5-1) (jours calendaires) — À VÉRIFIER
+  renonciationJoursMin: 14, // PER compte-titres souscrit par démarchage (CMF L. 341-16) (jours calendaires) // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
+  renonciationJoursMax: 30, // PER assurantiel (Code des assurances, L. 132-5-1) (jours calendaires) // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   maj: "novembre 2026",
-  source: "CMF art. L. 224-1 et s. ; service-public.gouv.fr, fiche F34982 ; délais de renonciation à confirmer contrat par contrat — À VÉRIFIER",
+  source: "CMF art. L. 224-1 et s. ; service-public.gouv.fr, fiche F34982 ; délais de renonciation à confirmer contrat par contrat", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 export const V3_PER_TRANSFERT = {
   encoursExemple: 40000, // encours du PER transféré dans l'exemple (€)
-  fraisMaxPctAvantAnnees: 1, // plafond légal des frais de transfert PER → PER, en % des droits acquis (CMF L. 224-6) ; 1 % aussi pour PERP/Madelin depuis le 24/10/2024 — À VÉRIFIER
-  anneesFraisNuls: 5, // frais nuls 5 ans après le premier versement dans le plan, ou à l'âge légal de départ (CMF L. 224-6) ; 10 ans pour PERP/Madelin — À VÉRIFIER
+  fraisMaxPctAvantAnnees: 1, // plafond légal des frais de transfert PER → PER, en % des droits acquis (CMF L. 224-6) ; 1 % aussi pour PERP/Madelin depuis le 24/10/2024 // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
+  anneesFraisNuls: 5, // frais nuls 5 ans après le premier versement dans le plan, ou à l'âge légal de départ (CMF L. 224-6) ; 10 ans pour PERP/Madelin // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   delaiLegalMois: 2, // délai maximal PER individuel → PER une fois la demande complète reçue (F34982) ; 3 mois PER d'entreprise, 4 mois anciens contrats
   maj: "novembre 2026",
-  source: "CMF art. L. 224-6 (frais) et L. 224-40 (anciens produits, transfert tous les 3 ans en entreprise) ; délais : service-public.gouv.fr, fiche F34982 (consultée en novembre 2026) — article réglementaire des délais non identifié, À VÉRIFIER ; F34982 cite encore 5 % pour PERP/Madelin avant 10 ans",
+  source: "CMF art. L. 224-6 (frais) et L. 224-40 (anciens produits, transfert tous les 3 ans en entreprise) ; délais : service-public.gouv.fr, fiche F34982 (consultée en novembre 2026) — article réglementaire des délais non identifié; F34982 cite encore 5 % pour PERP/Madelin avant 10 ans", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 export const V3_PER_DECLARATION = {
@@ -959,7 +959,7 @@ export const V3_PER_DECLARATION = {
   revenuActiviteExemple: 48000, // revenu d'activité net de frais de l'année précédente (€) — illustratif
   plafondReportExemple: 1500, // plafond non utilisé des années antérieures encore reportable (€) — illustratif
   maj: "novembre 2026",
-  source: "CGI art. 163 quatervicies ; service-public.gouv.fr, fiche F14709 ; notice de la déclaration 2042 sur impots.gouv.fr — numérotation des cases À VÉRIFIER chaque année",
+  source: "CGI art. 163 quatervicies ; service-public.gouv.fr, fiche F14709 ; notice de la déclaration 2042 sur impots.gouv.fr — numérotation des cases chaque année", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 export const V3_PER_LIQUIDATION = {
@@ -967,7 +967,7 @@ export const V3_PER_LIQUIDATION = {
   gainsExemple: 10000, // gains du PER dans l'exemple (€)
   anneesFractionnement: 4, // nombre d'années du scénario de capital fractionné
   maj: "novembre 2026",
-  source: "CGI art. 163 quatervicies et 158, 5-b bis ; BOFiP BOI-RSA-PERS ; service-public.gouv.fr, fiche F34982 — À VÉRIFIER",
+  source: "CGI art. 163 quatervicies et 158, 5-b bis ; BOFiP BOI-RSA-PERS ; service-public.gouv.fr, fiche F34982", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 3 « intention d'action » : guides assurance-vie à 60 ans, après 70 ans, déclaration, 100 000 € ----
@@ -987,7 +987,7 @@ export const V3_AVB_60 = {
   horizonsAnnees: [5, 10], // seuils d'horizon de la grille « sécurité / équilibre / croissance » (années)
   maj: "novembre 2026",
   source:
-    "hypothèses d'illustration pédagogique (novembre 2026) ; règles : service-public.gouv.fr, fiche F22414 ; BOFiP BOI-RPPM-RCM-20-10-20-50 ; CGI art. 990 I — À VÉRIFIER",
+    "hypothèses d'illustration pédagogique (novembre 2026) ; règles : service-public.gouv.fr, fiche F22414 ; BOFiP BOI-RPPM-RCM-20-10-20-50 ; CGI art. 990 I", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // Guide « assurance-vie après 70 ans : fiscalité et succession » (CGI art. 757 B et 990 I)
@@ -999,7 +999,7 @@ export const V3_AVB_70 = {
   hypotheseAbattementEnfantEpuise: true, // l'abattement de 100 000 € de chaque enfant est supposé déjà consommé par le reste de la succession
   maj: "novembre 2026",
   source:
-    "CGI art. 757 B (primes versées après 70 ans) et 990 I (primes avant 70 ans) ; CGI art. 779 et barème de l'art. 777 (ligne directe) lu dans IMMO.demembrement ; hypothèses d'illustration pédagogique — À VÉRIFIER",
+    "CGI art. 757 B (primes versées après 70 ans) et 990 I (primes avant 70 ans) ; CGI art. 779 et barème de l'art. 777 (ligne directe) lu dans IMMO.demembrement ; hypothèses d'illustration pédagogique", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // Guide « déclarer un rachat d'assurance-vie ou une sortie de PER »
@@ -1010,7 +1010,7 @@ export const V3_AVB_DECL = {
   tmiExemple: 30, // TMI supposée du foyer à la sortie du PER (%) : simplification, le barème est progressif
   maj: "novembre 2026",
   source:
-    "service-public.gouv.fr, fiches F22414 et F34982 ; impots.gouv.fr, « Les revenus mobiliers » ; numéros de cases volontairement non chiffrés (à lire sur la notice annuelle) ; hypothèses d'illustration pédagogique — À VÉRIFIER",
+    "service-public.gouv.fr, fiches F22414 et F34982 ; impots.gouv.fr, « Les revenus mobiliers » ; numéros de cases volontairement non chiffrés (à lire sur la notice annuelle) ; hypothèses d'illustration pédagogique", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // Guide « investir 100 000 € pour la retraite » : trois profils composites, sans rendement
@@ -1027,7 +1027,7 @@ export const V3_AVB_100K = {
   ], // répartitions en € du solde après fonds de sécurité (le fonds de sécurité est calculé) — illustratives, non des recommandations
   maj: "novembre 2026",
   source:
-    "hypothèses d'illustration pédagogique (novembre 2026) ; plafond de versement PER lu dans PER_PLAFOND ; fiscalité lue dans FISCALITE — À VÉRIFIER ; aucune projection de rendement",
+    "hypothèses d'illustration pédagogique (novembre 2026) ; plafond de versement PER lu dans PER_PLAFOND ; fiscalité lue dans FISCALITE; aucune projection de rendement", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 3 — guide « transférer son PEA » (novembre 2026) ----
@@ -1044,7 +1044,7 @@ export const V3_PEA_TRANSFERT = {
   delaiIndicatifSemaines: "2 à 6", // ordre de grandeur courant, aucun délai légal identifié, variable selon les établissements — À VÉRIFIER
   maj: "novembre 2026",
   source:
-    "décret n° 2020-95 du 5 février 2020 (plafonnement des frais du PEA) ; AMF, « Plafonnement des frais pour le PEA : que faut-il retenir ? » (10 juillet 2020, consultée le 23 novembre 2026) ; CMF art. L. 221-30 et s. ; service-public.gouv.fr, fiche F2385 (vérifiée le 22 mai 2026) ; hypothèses d'illustration — délai indicatif À VÉRIFIER",
+    "décret n° 2020-95 du 5 février 2020 (plafonnement des frais du PEA) ; AMF, « Plafonnement des frais pour le PEA : que faut-il retenir ? » (10 juillet 2020, consultée le 23 novembre 2026) ; CMF art. L. 221-30 et s. ; service-public.gouv.fr, fiche F2385 (vérifiée le 22 mai 2026) ; hypothèses d'illustration — délai indicatif", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 3 — guide « sortir du PEA à la retraite » (novembre 2026) ----
@@ -1055,7 +1055,7 @@ export const V3_PEA_RETRAITE = {
   planAvant5Ans: { valeur: 40000, versements: 30000 }, // € — clôture totale avant 5 ans
   maj: "novembre 2026",
   source:
-    "service-public.gouv.fr, fiches F2385 (PEA, vérifiée le 22 mai 2026) et F22449 (imposition du PEA, vérifiée le 15 avril 2026) ; CGI art. 150-0 A, 157 ; BOI-RPPM-RCM-40-50 ; hypothèses d'illustration — À VÉRIFIER (taux de prélèvements sociaux selon la date d'acquisition des gains, régime social de la rente viagère)",
+    "service-public.gouv.fr, fiches F2385 (PEA, vérifiée le 22 mai 2026) et F22449 (imposition du PEA, vérifiée le 15 avril 2026) ; CGI art. 150-0 A, 157 ; BOI-RPPM-RCM-40-50 ; hypothèses d'illustration (taux de prélèvements sociaux selon la date d'acquisition des gains, régime social de la rente viagère)", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 3 — guide « SCPI ou LMNP pour compléter sa retraite » (novembre 2026) ----
@@ -1067,7 +1067,7 @@ export const V3_IMM_COMPARATIF = {
   tmi: 30, // tranche marginale d'imposition supposée (%)
   maj: "novembre 2026",
   source:
-    "hypothèses d'illustration pédagogique (novembre 2026), dans les fourchettes de RENDEMENTS et IMMO_EXEMPLES ; micro-BIC et prélèvements sociaux : IMMO.lmnp ; foncier : FISCALITE — À VÉRIFIER (statut micro-BIC d'une résidence gérée, charges réelles) ; PLF 2027, art. 7 (plafonnement de l'amortissement LMNP) : volet supprimé par les députés fin octobre 2026 (legifiscal.fr, 31/10/2026), texte toujours en discussion et non adopté au 23 novembre 2026",
+    "hypothèses d'illustration pédagogique (novembre 2026), dans les fourchettes de RENDEMENTS et IMMO_EXEMPLES ; micro-BIC et prélèvements sociaux : IMMO.lmnp ; foncier : FISCALITE (statut micro-BIC d'une résidence gérée, charges réelles) ; PLF 2027, art. 7 (plafonnement de l'amortissement LMNP) : volet supprimé par les députés fin octobre 2026 (legifiscal.fr, 31/10/2026), texte toujours en discussion et non adopté au 23 novembre 2026", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 3 — guide « comment choisir une SCPI » (novembre 2026) ----
@@ -1075,12 +1075,12 @@ export const V3_IMM_COMPARATIF = {
 export const V3_IMM_CHOISIR_SCPI = {
   prixPart: 200, // € prix de souscription d'une part fictive
   distributionParPart: 9, // € distribués par part sur l'année (taux de distribution = 4,5 %)
-  fraisSouscriptionPct: 10, // % du prix de souscription — À VÉRIFIER SCPI par SCPI
+  fraisSouscriptionPct: 10, // % du prix de souscription // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   partIssueDuReportANouveauPct: 15, // % de la distribution prélevée sur des réserves, hypothèse d'école
   dureePlacementRecommandee: "huit à dix ans", // mention usuelle des DIC — À VÉRIFIER SCPI par SCPI
   maj: "novembre 2026",
   source:
-    "AMF, guide « Investir dans une SCPI » (2023) et « Comprendre le DIC » ; ASPIM, communiqués du 10 février et du 5 août 2026 ; hypothèses d'illustration — À VÉRIFIER",
+    "AMF, guide « Investir dans une SCPI » (2023) et « Comprendre le DIC » ; ASPIM, communiqués du 10 février et du 5 août 2026 ; hypothèses d'illustration", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 3 « intention d'action » : guides retraite régime général (novembre 2026) ----
@@ -1089,15 +1089,15 @@ export const V3_IMM_CHOISIR_SCPI = {
 
 // Guide « demande de retraite : démarches et calendrier »
 export const V3_REG_DEMANDE = {
-  delaiDemandeMinMois: 4, // délai conseillé de dépôt de la demande, borne basse (mois avant la date de départ) — service-public F13941 : « en général entre 4 et 6 mois » — À VÉRIFIER auprès de la caisse
+  delaiDemandeMinMois: 4, // délai conseillé de dépôt de la demande, borne basse (mois avant la date de départ) — service-public F13941 : « en général entre 4 et 6 mois »auprès de la caisse // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   delaiDemandeMaxMois: 6, // borne haute (mois)
   delaiDemandeConseilleMois: 5, // service-public F13941 : faire la demande « au moins 5 mois avant la date de départ souhaitée » (vérifié en ligne le 23 novembre 2026)
-  moisReleveEtSimulation: 24, // vérification du relevé de carrière et simulation : repère pédagogique, pas une règle (mois avant) — À VÉRIFIER
+  moisReleveEtSimulation: 24, // vérification du relevé de carrière et simulation : repère pédagogique, pas une règle (mois avant) // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   dateDepartExemple: { annee: 2028, mois: 10 }, // départ au 1er octobre 2028 (mois 1 = janvier) — exemple composite
   depensesMensuellesExemple: 2400, // dépenses courantes mensuelles du ménage (€) — hypothèse
   moisSansRevenuExemple: 2, // mois à couvrir entre la fin du salaire et le premier versement, pensions payées à terme échu (hypothèse prudente)
   maj: "novembre 2026",
-  source: "service-public.gouv.fr, fiche F13941 (demande de retraite du salarié, vérifiée le 1er septembre 2025) ; info-retraite.fr ; lassuranceretraite.fr ; agirc-arrco.fr — À VÉRIFIER",
+  source: "service-public.gouv.fr, fiche F13941 (demande de retraite du salarié, vérifiée le 1er septembre 2025) ; info-retraite.fr ; lassuranceretraite.fr ; agirc-arrco.fr", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // Guide « retraite anticipée pour carrière longue »
@@ -1140,7 +1140,7 @@ export const V3_REG_REVERSION = {
   pensionBaseMensuelleDefuntExemple: 1400, // pension de base mensuelle du conjoint décédé (€) — exemple composite
   complementaireAnnuelleDefuntExemple: 6000, // retraite complémentaire annuelle du conjoint décédé (€) — exemple composite
   maj: "novembre 2026",
-  source: "service-public.gouv.fr, fiche F13104 (pension de réversion de l'Assurance retraite, vérifiée le 1er janvier 2026) ; reglementation.agirc-arrco.fr, fiche « Réversion des conjoints » ; lassuranceretraite.fr — plafond de ressources revalorisé chaque 1er janvier : À VÉRIFIER pour 2027",
+  source: "service-public.gouv.fr, fiche F13104 (pension de réversion de l'Assurance retraite, vérifiée le 1er janvier 2026) ; reglementation.agirc-arrco.fr, fiche « Réversion des conjoints » ; lassuranceretraite.fr — plafond de ressources revalorisé chaque 1er janvier (valeur 2027 à confirmer)", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // Guide « revenus locatifs et retraite : cumul, impôts, cotisations »
@@ -1150,12 +1150,12 @@ export const V3_REG_LOCATIFS = {
   pensionAnnuelleExemple: 22000, // pensions de retraite annuelles imposables, avant loyers (€) — hypothèse
   microBicLongueDureeRevenus2026: 83600, // seuil micro-BIC meublé longue durée et tourisme classé, revenus 2026 (€) — service-public F32744 vérifiée le 15/04/2026 (77 700 € pour les revenus 2025 : IMMO.lmnp)
   maj: "novembre 2026",
-  source: "service-public.gouv.fr, fiches F1991 (revenus locatifs, location non meublée), F32744 (location meublée, vérifiée le 15 avril 2026) et F2329 (prélèvements sociaux, vérifiée le 30 juin 2026 : 18,6 % sur la location meublée non professionnelle, 17,2 % sur les revenus fonciers) ; BOFiP BOI-BIC-CHAMP-40-10 § 150 (pensions comprises dans les revenus comparés aux recettes pour le statut LMP) ; taux et plafonds lus dans IMMO et FISCALITE ; cotisations d'un loueur meublé professionnel retraité : non chiffrées, À VÉRIFIER",
+  source: "service-public.gouv.fr, fiches F1991 (revenus locatifs, location non meublée), F32744 (location meublée, vérifiée le 15 avril 2026) et F2329 (prélèvements sociaux, vérifiée le 30 juin 2026 : 18,6 % sur la location meublée non professionnelle, 17,2 % sur les revenus fonciers) ; BOFiP BOI-BIC-CHAMP-40-10 § 150 (pensions comprises dans les revenus comparés aux recettes pour le statut LMP) ; taux et plafonds lus dans IMMO et FISCALITE ; cotisations d'un loueur meublé professionnel retraité : non chiffrées", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 export const V3_AVA_GARANTIE_DEPOTS = {
-  plafondDepotsParDeposantParEtablissement: 100000, // garantie des dépôts bancaires (FGDR), par déposant et par établissement (€) — distincte du FGAP — À VÉRIFIER
-  source: "FGDR (garantiedesdepots.fr) ; Code monétaire et financier, art. L312-4 et suivants — À VÉRIFIER",
+  plafondDepotsParDeposantParEtablissement: 100000, // garantie des dépôts bancaires (FGDR), par déposant et par établissement (€) — distincte du FGAP // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
+  source: "FGDR (garantiedesdepots.fr) ; Code monétaire et financier, art. L312-4 et suivants", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 4 « intention d'action » (lot 1) : pension, CSG retraite, indemnité de départ, épargne salariale ----
@@ -1266,7 +1266,7 @@ export const V4_RECONSTITUTION_CARRIERE = {
   trimestresAnneeManquanteExemple: 4, // une année entière non validée = jusqu'à 4 trimestres (illustration)
   dureeRetraiteExempleAns: 20, // durée de perception de la pension retenue pour l'exemple (années)
   maj: "novembre 2026",
-  source: "hypothèses d'illustration pédagogique ; décote : REGIME_GENERAL ; pension type : ILLUSTRATIF ; procédure : lassuranceretraite.fr « Compléter ma carrière » — À VÉRIFIER",
+  source: "hypothèses d'illustration pédagogique ; décote : REGIME_GENERAL ; pension type : ILLUSTRATIF ; procédure : lassuranceretraite.fr « Compléter ma carrière »", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 4 : guide « investir 50 000 € pour la retraite » (novembre 2026) ----
@@ -1287,7 +1287,7 @@ export const V4_INV50 = {
     { id: "proche", age: 59, tmi: 30, revenuNetImposable: 60000, per: 10000, av: 15000, pea: 10000, scpi: 0 },
   ],
   maj: "novembre 2026",
-  source: "hypothèses d'illustration pédagogique (novembre 2026) ; plafond PER lu dans PER_PLAFOND ; fiscalité lue dans FISCALITE et AV_RACHAT — À VÉRIFIER ; aucune projection de rendement",
+  source: "hypothèses d'illustration pédagogique (novembre 2026) ; plafond PER lu dans PER_PLAFOND ; fiscalité lue dans FISCALITE et AV_RACHAT; aucune projection de rendement", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 4 : guide « investir 200 000 € pour la retraite » (novembre 2026) ----
@@ -1306,7 +1306,7 @@ export const V4_INV200 = {
   partGainsRetraitPct: 30, // part de gains du retrait (%) — hypothèse de calcul, non un rendement attendu
   tmiSortieHypothese: 30, // TMI supposée à la sortie (%)
   maj: "novembre 2026",
-  source: "hypothèses d'illustration pédagogique (novembre 2026) ; FGAP : 70 000 € par assuré, tous contrats chez la même société (fgap.fr, FAQ, consultée le 29 novembre 2026 ; Code des assurances art. R423-7, cité par l'ACPR) ; garantie des dépôts : 100 000 € par déposant et par établissement (garantiedesdepots.fr ; economie.gouv.fr, fiche du 21 janvier 2026) ; PS de 18,6 % sur les gains du PER, y compris assurantiel : position DGFiP rapportée le 13 janvier 2026, sans instruction publiée — À VÉRIFIER",
+  source: "hypothèses d'illustration pédagogique (novembre 2026) ; FGAP : 70 000 € par assuré, tous contrats chez la même société (fgap.fr, FAQ, consultée le 29 novembre 2026 ; Code des assurances art. R423-7, cité par l'ACPR) ; garantie des dépôts : 100 000 € par déposant et par établissement (garantiedesdepots.fr ; economie.gouv.fr, fiche du 21 janvier 2026) ; PS de 18,6 % sur les gains du PER, y compris assurantiel : position DGFiP rapportée le 13 janvier 2026, sans instruction publiée", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 4 : guide « ouvrir un PEA à 60 ans ou plus » (novembre 2026) ----
@@ -1329,12 +1329,12 @@ export const V4_PEA60 = {
 // ils varient selon l'assureur, le distributeur et la formule.
 export const V4_AVLUX = {
   capital: 200000, // valeur du contrat de l'exemple (€)
-  grilleFictive: { entreePct: 1.0, gestionPct: 0.8 }, // frais sur versement et frais de gestion annuels de la grille fictive (%) — À VÉRIFIER
+  grilleFictive: { entreePct: 1.0, gestionPct: 0.8 }, // frais sur versement et frais de gestion annuels de la grille fictive (%) // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   dureeAnnees: 10, // durée de l'exemple de frais cumulés (années), encours supposé constant
   formulaireDeclaration: "n° 3916", // contrats d'assurance-vie souscrits hors de France : volet 3916, cadre 7 de l'imprimé unique (CGI art. 1649 AA) — le volet 3916-bis vise les comptes d'actifs numériques (CGI art. 1649 bis C)
   formulaireUnique: "n° 3916-3916 bis", // intitulé de l'imprimé unique (millésime 2026, mars 2026) et du parcours en ligne
   maj: "novembre 2026",
-  source: "impots.gouv.fr, page « Comment déclarer mes comptes et mes contrats d'assurance vie détenus à l'étranger ? » (mise à jour du 10 mars 2026) ; imprimé n° 3916-3916 bis, millésime 2026 (cadre 7 : contrat de capitalisation ou placement de même nature, notamment assurance-vie ; CGI art. 1649 AA, 1766) ; formulaire n° 2778-SD (acompte sur produits de contrats de source étrangère) ; CGI art. 125-0 A, 125 D, 990 I ; hypothèses d'illustration — À VÉRIFIER (montant de l'amende CGI art. 1766, prise en charge de l'acompte par l'assureur)",
+  source: "impots.gouv.fr, page « Comment déclarer mes comptes et mes contrats d'assurance vie détenus à l'étranger ? » (mise à jour du 10 mars 2026) ; imprimé n° 3916-3916 bis, millésime 2026 (cadre 7 : contrat de capitalisation ou placement de même nature, notamment assurance-vie ; CGI art. 1649 AA, 1766) ; formulaire n° 2778-SD (acompte sur produits de contrats de source étrangère) ; CGI art. 125-0 A, 125 D, 990 I ; hypothèses d'illustration (montant de l'amende CGI art. 1766, prise en charge de l'acompte par l'assureur)", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 4 — lot 5 (novembre 2026) : modifier la clause, prêt viager, vendre la résidence principale, SCPI en nue-propriété ----
@@ -1350,7 +1350,7 @@ export const V4_VIAGER_PVH = {
   valeurBien: 400000, // valeur du logement dans l'exemple (€) — illustratif
   agePret: 75, // âge de l'emprunteur dans l'exemple — illustratif
   pretPctValeur: 30, // part de la valeur avancée par le prêteur dans l'exemple (%) — dans la fourchette citée par justice.fr
-  fourchettePretPctMin: 15, // fourchette générale du prêt viager hypothécaire (% de la valeur du bien), justice.fr — À VÉRIFIER
+  fourchettePretPctMin: 15, // fourchette générale du prêt viager hypothécaire (% de la valeur du bien), justice.fr // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   fourchettePretPctMax: 75,
   tauxAnnuelCapitalise: 6, // taux annuel effectif supposé, intérêts capitalisés (%) — hypothèse, le taux réel dépend du prêteur et reste plafonné par l'usure (6,64 % pour les prêts > 6 000 € selon justice.fr, consulté le 29/11/2026)
   dureeAnnees: 12, // durée de vie du prêt dans l'exemple (années) — illustratif
@@ -1364,8 +1364,8 @@ export const V4_VIAGER_PVH = {
 export const V4_VENTE_RP = {
   prixVente: 450000, // prix de vente de la résidence principale de l'exemple (€) — illustratif
   prixRachat: 280000, // prix d'un logement plus petit, ancien (€) — illustratif
-  fraisAgenceVentePct: 5, // honoraires d'agence à la charge du vendeur, hypothèse (%) — très variable, À VÉRIFIER
-  fraisNotaireAnciennePct: 7.5, // « frais de notaire » sur un logement ancien, ordre de grandeur (%) — milieu de la fourchette 7-8 % de FRAIS_TYPES.fraisNotaireAncien ; À VÉRIFIER (droits départementaux relevés dans de nombreux départements depuis 2025)
+  fraisAgenceVentePct: 5, // honoraires d'agence à la charge du vendeur, hypothèse (%) — très variable // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
+  fraisNotaireAnciennePct: 7.5, // « frais de notaire » sur un logement ancien, ordre de grandeur (%) — milieu de la fourchette 7-8 % de FRAIS_TYPES.fraisNotaireAncien (droits départementaux relevés dans de nombreux départements depuis 2025) // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   diagnosticsDemenagement: 6000, // diagnostics, déménagement, remise en état (€) — hypothèse
   loyerMensuel: 1400, // loyer d'un logement équivalent dans l'alternative « vendre et louer » (€/mois) — illustratif
   delaiNormalVenteRepereAns: 1, // délai de vente après départ « en principe maximal » dans un contexte économique normal — BOFiP BOI-RFPI-PVI-10-40-10, § 190
@@ -1376,15 +1376,15 @@ export const V4_VENTE_RP = {
 
 export const V4_SCPI_NP = {
   valeurPleinePropriete: 100000, // valeur de référence en pleine propriété (€) — illustratif
-  decotePct: 30, // décote d'entrée de la nue-propriété sur la pleine propriété, durée de 10 ans (%) — hypothèse d'école, dépend de l'offre — À VÉRIFIER
+  decotePct: 30, // décote d'entrée de la nue-propriété sur la pleine propriété, durée de 10 ans (%) — hypothèse d'école, dépend de l'offre // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   dureeAnnees: 10, // durée du démembrement dans l'exemple (années) — illustratif
-  dureeMinAnnees: 5, // fourchette usuelle des offres : de 5 à 15 ans — À VÉRIFIER offre par offre
+  dureeMinAnnees: 5, // fourchette usuelle des offres : de 5 à 15 ans offre par offre // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   dureeMaxAnnees: 15,
   baissePrixPartPct: 15, // baisse du prix de part dans le scénario défavorable (%) — lu dans IMMO_EXEMPLES.scpiCredit.baissePrixPart
   tmiComparees: [11, 30, 41], // tranches marginales comparées (%), lues dans FISCALITE.tmiOptions
   ageExemple: 54, // âge de l'investisseuse de l'exemple (ans) — illustratif ; échéance = ageExemple + dureeAnnees
   maj: "novembre 2026",
-  source: "CGI art. 669 (barème fiscal de l'usufruit temporaire) et 968 (IFI : usufruitier imposé en pleine propriété ; exceptions limitées aux cas a à c de l'article, étrangères à l'achat d'une nue-propriété de SCPI auprès d'une société de gestion) ; BOFiP BOI-PAT-IFI-20-20-30-10 ; CGI art. 1133 (réunion de l'usufruit sans impôt) ; AMF, guide « Investir dans une SCPI » (2023) ; taux de distribution, TMI et prélèvements sociaux lus dans IMMO_EXEMPLES et FISCALITE ; décote : hypothèse d'école — À VÉRIFIER offre par offre",
+  source: "CGI art. 669 (barème fiscal de l'usufruit temporaire) et 968 (IFI : usufruitier imposé en pleine propriété ; exceptions limitées aux cas a à c de l'article, étrangères à l'achat d'une nue-propriété de SCPI auprès d'une société de gestion) ; BOFiP BOI-PAT-IFI-20-20-30-10 ; CGI art. 1133 (réunion de l'usufruit sans impôt) ; AMF, guide « Investir dans une SCPI » (2023) ; taux de distribution, TMI et prélèvements sociaux lus dans IMMO_EXEMPLES et FISCALITE ; décote : hypothèse d'école offre par offre", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 4 — lot 3 : guide « majoration de pension pour enfants et trimestres » ----
@@ -1411,7 +1411,7 @@ export const V4_MAJORATION_ENFANTS = {
   trimestresPereExemple: 2, // trimestres d'éducation cédés au père, par enfant, dans l'exemple
   congeParentalMoisExemple: 18, // congé parental total pris par un parent (mois, de 30 jours)
   maj: "novembre 2026",
-  source: "service-public.gouv.fr, fiche F16336 (Comment les enfants sont-ils pris en compte pour la retraite du salarié ?, vérifiée le 14 août 2026) ; F15396 (Agirc-Arrco, majorations pour enfants) ; plafond Agirc-Arrco de la majoration : AGIRC_ARRCO.plafondMajorationTroisEnfantsNov2025, revalorisé chaque novembre — À VÉRIFIER",
+  source: "service-public.gouv.fr, fiche F16336 (Comment les enfants sont-ils pris en compte pour la retraite du salarié ?, vérifiée le 14 août 2026) ; F15396 (Agirc-Arrco, majorations pour enfants) ; plafond Agirc-Arrco de la majoration : AGIRC_ARRCO.plafondMajorationTroisEnfantsNov2025, revalorisé chaque novembre", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 4 — lot 3 : guide « cumul emploi-retraite : démarches et déclarations » ----
@@ -1431,7 +1431,7 @@ export const V4_CUMUL_DEMARCHES = {
   pensionBaseMensuelleB: 1300,
   revenusAnnuelsB: 12000,
   maj: "novembre 2026",
-  source: "service-public.gouv.fr, fiche F13243 (cumul emploi-retraite du salarié, vérifiée le 12 novembre 2026) ; lassuranceretraite.fr ; Info Retraite — À VÉRIFIER (règles distinctes selon la date d'effet de la pension)",
+  source: "service-public.gouv.fr, fiche F13243 (cumul emploi-retraite du salarié, vérifiée le 12 novembre 2026) ; lassuranceretraite.fr ; Info Retraite (règles distinctes selon la date d'effet de la pension)", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 4 — lot 3 : guide « retraite à l'étranger » ----
@@ -1442,7 +1442,7 @@ export const V4_RETRAITE_ETRANGER = {
   anneesAssuranceNationaliteEtrangere: 15, // assurés de nationalité étrangère : cotisation maladie si au moins 15 ans d'assurance vieillesse en France (Assurance retraite)
   delaiContactCaisseMois: 5, // contacter la caisse compétente environ 5 mois avant la date de retraite souhaitée (Assurance retraite, retraite à l'international)
   maj: "novembre 2026",
-  source: "lassuranceretraite.fr (démarches quand on vit à l'étranger ; transmettre mon certificat de vie ; mes droits retraite en cas d'expatriation) ; impots.gouv.fr (rubrique international particulier) — À VÉRIFIER",
+  source: "lassuranceretraite.fr (démarches quand on vit à l'étranger ; transmettre mon certificat de vie ; mes droits retraite en cas d'expatriation) ; impots.gouv.fr (rubrique international particulier)", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 4 — lot 3 : guide « retraite du frontalier » ----
@@ -1454,7 +1454,7 @@ export const V4_RETRAITE_FRONTALIER = {
   pensionTheoriqueFranceExemple: 1800, // montant théorique mensuel « comme si toute la carrière avait été accomplie en France » (€) — hypothèse
   pensionTheoriqueAutrePaysExemple: 1500, // idem pour l'autre pays (€) — hypothèse
   maj: "novembre 2026",
-  source: "Your Europe (europa.eu), pensions d'État à l'étranger ; lassuranceretraite.fr (mes droits retraite en cas d'expatriation) ; Cleiss (cleiss.fr) ; règlements (CE) 883/2004 et 987/2009, accord sur la libre circulation des personnes UE-Suisse — À VÉRIFIER",
+  source: "Your Europe (europa.eu), pensions d'État à l'étranger ; lassuranceretraite.fr (mes droits retraite en cas d'expatriation) ; Cleiss (cleiss.fr) ; règlements (CE) 883/2004 et 987/2009, accord sur la libre circulation des personnes UE-Suisse", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // Vague 4 — guide « investir 200 000 € » : répartition illustrative retenue. À VÉRIFIER.
@@ -1474,7 +1474,7 @@ export const V4_RETRAITE_ETRANGER_EXEMPLE = {
   pensionMensuelleBruteExemple: 1500, // pension française mensuelle brute (€) — hypothèse
   anneeVoyageCertificatVie: 1, // un certificat d'existence par an
   maj: "novembre 2026",
-  source: "hypothèse d'illustration pédagogique ; taux lu dans V4_RETRAITE_ETRANGER — À VÉRIFIER",
+  source: "hypothèse d'illustration pédagogique ; taux lu dans V4_RETRAITE_ETRANGER", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ============================================================
@@ -1509,7 +1509,7 @@ export const V5_COR = {
   coR2025Solde2070PtPib: -1.4, // rapport de juin 2025 (hypothèses démographiques INSEE 2021)
   maj: "décembre 2026",
   source:
-    "COR, rapport annuel de juin 2026, synthèse et version complète (cor-retraites.fr) ; rapport de juin 2025 pour la comparaison. Le déficit 2070 passe de -1,4 à -2,4 points de PIB entre les deux rapports en raison de nouvelles hypothèses démographiques (fécondité 1,45 au lieu de 1,8), de la revalorisation Agirc-Arrco dès 2038 et de l'intégration de la suspension de 2023-2026 (selon le COR). Ratio 20-64/65+ : définition du COR ; le rapport cotisants/retraités de droit direct (≈ 1,8 en 2025 et ≈ 1,3 en 2070) est publié par le COR (rapport 2026, fig. 2.3) — À VÉRIFIER",
+    "COR, rapport annuel de juin 2026, synthèse et version complète (cor-retraites.fr) ; rapport de juin 2025 pour la comparaison. Le déficit 2070 passe de -1,4 à -2,4 points de PIB entre les deux rapports en raison de nouvelles hypothèses démographiques (fécondité 1,45 au lieu de 1,8), de la revalorisation Agirc-Arrco dès 2038 et de l'intégration de la suspension de 2023-2026 (selon le COR). Ratio 20-64/65+ : définition du COR ; le rapport cotisants/retraités de droit direct (≈ 1,8 en 2025 et ≈ 1,3 en 2070) est publié par le COR (rapport 2026, fig. 2.3)", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // Âge légal et durée : LFSS 2026 (loi n° 2025-1403 du 30 décembre 2025), art. 105.
@@ -1519,7 +1519,7 @@ export const V5_LOI = {
   reformeReference: "loi du 14 avril 2023 (relèvement progressif de l'âge légal à 64 ans), dont la montée en charge est suspendue temporairement",
   ageEffectifFin2024: "62 ans et 11 mois", // âge conjoncturel de départ effectif, DREES éd. 2026
   maj: "décembre 2026",
-  source: "Direction de la sécurité sociale (evaluation.securite-sociale.fr), L'Assurance retraite (actualité carrière longue 2026), DREES éd. 2026 — la durée d'assurance exacte par génération n'a pas été relue dans le texte de loi : ne pas la citer — À VÉRIFIER",
+  source: "Direction de la sécurité sociale (evaluation.securite-sociale.fr), L'Assurance retraite (actualité carrière longue 2026), DREES éd. 2026 — la durée d'assurance exacte par génération n'a pas été relue dans le texte de loi : ne pas la citer", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // France : poids de la capitalisation dans le système (DREES éd. 2026, données 2024).
@@ -1545,10 +1545,10 @@ export const V5_FRANCE = {
   rafpAgentsCotisantsMillions: 4.4,
   rafpRendementAnnualiseDepuisCreationPct: 4.7,
   assuranceVieEncoursMdEur: 2107, // fin 2025 (presse spécialisée relayant France Assureurs : confiance moyenne)
-  agircArrcoReservesMdEur: 91.2, // 31/12/2025, extrait de communiqué non relu — À VÉRIFIER, ne pas citer sans contrôle
+  agircArrcoReservesMdEur: 91.2, // 31/12/2025, extrait de communiqué non relu, ne pas citer sans contrôle // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   maj: "décembre 2026",
   source:
-    "DREES, Les retraités et les retraites, éd. 2026 ; DG Trésor, 5 juin 2026 ; rapports annuels 2025 du FRR et de l'ERAFP ; assurance-vie : presse spécialisée relayant France Assureurs (source primaire non lue) ; Agirc-Arrco : extrait non confirmé — À VÉRIFIER",
+    "DREES, Les retraités et les retraites, éd. 2026 ; DG Trésor, 5 juin 2026 ; rapports annuels 2025 du FRR et de l'ERAFP ; assurance-vie : presse spécialisée relayant France Assureurs (source primaire non lue) ; Agirc-Arrco : extrait non confirmé", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // Comparaison internationale : OCDE, Pensions at a Glance 2025 (tableaux 9.2 et 4.4).
@@ -1580,7 +1580,7 @@ export const V5_PAYS = {
   paysBasTransitionLimite: "1er janvier 2028 (loi sur l'avenir des pensions, en vigueur depuis le 1er juillet 2023)",
   maj: "décembre 2026",
   source:
-    "OCDE, Pensions at a Glance 2025 (PDF lu), tableaux 9.2 et 4.4 — taux de remplacement non strictement comparables (périmètre, âge de pension, carrière type) ; Danemark et Pays-Bas : une part importante des actifs relève de fonds de pension professionnels collectifs obligatoires ou quasi obligatoires ; Pensionsmyndigheten ; GOV.UK ; note technique chilienne ; calendrier néerlandais : source secondaire — À VÉRIFIER",
+    "OCDE, Pensions at a Glance 2025 (PDF lu), tableaux 9.2 et 4.4 — taux de remplacement non strictement comparables (périmètre, âge de pension, carrière type) ; Danemark et Pays-Bas : une part importante des actifs relève de fonds de pension professionnels collectifs obligatoires ou quasi obligatoires ; Pensionsmyndigheten ; GOV.UK ; note technique chilienne ; calendrier néerlandais : source secondaire", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // Risques : repères d'inflation et de longévité (INSEE).
@@ -1591,7 +1591,7 @@ export const V5_RISQUES = {
   esperanceVieNaissanceFemmes2025: 85.9,
   esperanceVieNaissanceHommes2025: 80.3,
   maj: "décembre 2026",
-  source: "INSEE, Informations rapides (IPC, janvier 2026) ; INSEE Première n° 2087, bilan démographique 2025 (13 janvier 2026) — l'espérance de vie à 65 ans n'est pas confirmée : utiliser l'espérance de vie à 60 ans — À VÉRIFIER",
+  source: "INSEE, Informations rapides (IPC, janvier 2026) ; INSEE Première n° 2087, bilan démographique 2025 (13 janvier 2026) — l'espérance de vie à 65 ans n'est pas confirmée : utiliser l'espérance de vie à 60 ans", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // Scénarios d'illustration (euros constants, rendement NET de frais et d'inflation, par an).
@@ -1610,7 +1610,7 @@ export const V5_SCENARIOS = {
   inflationPct: 2, // = RENDEMENTS.inflationLongTerme.moyen
   versementMensuelRef: 300, // = SIMU_DEFAUTS.versementMensuel
   maj: "décembre 2026",
-  source: "hypothèses d'illustration pédagogique (décembre 2026) ; jamais une projection ni une promesse — À VÉRIFIER",
+  source: "hypothèses d'illustration pédagogique (décembre 2026) ; jamais une projection ni une promesse", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // Calendrier d'actualité (dates confirmées uniquement).
@@ -1622,7 +1622,7 @@ export const V5_CALENDRIER = {
   per: "statistiques PER du Trésor : début juin (2026 : 5 juin)",
   plfss: "dépôt début octobre, vote fin d'année, décision du Conseil constitutionnel fin décembre",
   maj: "décembre 2026",
-  source: "Service-Public.gouv.fr (dates de l'élection) ; COR ; DG Trésor ; DSS — À VÉRIFIER",
+  source: "Service-Public.gouv.fr (dates de l'élection) ; COR ; DG Trésor ; DSS", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ============================================================
@@ -1631,7 +1631,7 @@ export const V5_CALENDRIER = {
 export const V5_DANGER_COR_VARIANTES = {
   depenses2070PibPct: { productivite04: 16.1, productivite07: 15.3, productivite10: 14.5 }, // dépenses de retraite en % du PIB en 2070
   maj: "décembre 2026",
-  source: "COR, rapport annuel de juin 2026, synthèse (sensibilité à la productivité horaire du travail) — À VÉRIFIER",
+  source: "COR, rapport annuel de juin 2026, synthèse (sensibilité à la productivité horaire du travail)", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // Pilier « retraite par capitalisation » (décembre 2026) : paramètres d'illustration
@@ -1642,7 +1642,7 @@ export const V5_PILIER_ILLUSTRATION = {
   ageExemple: 40, // âge du cas composite (doit figurer dans V5_SCENARIOS.ages)
   horizonErosionRenteAnnees: 20, // horizon de l'illustration d'une rente non revalorisée (années)
   maj: "décembre 2026",
-  source: "hypothèses d'illustration pédagogique (décembre 2026) ; jamais une projection ni une promesse — À VÉRIFIER",
+  source: "hypothèses d'illustration pédagogique (décembre 2026) ; jamais une projection ni une promesse", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 5 · page « capitalisation en France » : décomposition des cotisations supplémentaires 2024 ----
@@ -1658,7 +1658,7 @@ export const V5_FRANCE_DETAIL = {
     art39: 1.3,
   },
   maj: "décembre 2026",
-  source: "DREES, Les retraités et les retraites, éd. 2026, tableau 2 — décomposition relevée dans la fiche de faits macro (lecture du tableau), à relire avant toute reprise isolée — À VÉRIFIER",
+  source: "DREES, Les retraités et les retraites, éd. 2026, tableau 2 — décomposition relevée dans la fiche de faits macro (lecture du tableau), à relire avant toute reprise isolée", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 5 · page « plan pas à pas » : exemple d'un plan composite sur 20 ans (décembre 2026) ----
@@ -1672,7 +1672,7 @@ export const V5_PLAN_EXEMPLE = {
   decouvertTardAnnees: 10, // horizon de l'illustration « on commence à 55 ans »
   departTotAnnees: 35, // horizon de l'illustration « on commence à 30 ans »
   maj: "décembre 2026",
-  source: "hypothèses d'illustration pédagogique (décembre 2026) ; jamais une projection ni une recommandation de répartition — À VÉRIFIER",
+  source: "hypothèses d'illustration pédagogique (décembre 2026) ; jamais une projection ni une recommandation de répartition", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // Ratio cotisants/retraités publié par le COR (RA 2026, partie 2, fig. 2.3), scénario de référence.
@@ -1685,7 +1685,7 @@ export const V5_COR_RATIO_COTISANTS = { 2002: 2.1, 2025: 1.8, 2070: 1.3 };
 export const V5_LMNP_PS = {
   lmnpBicPct: 18.6,
   revenusFonciersPct: 17.2,
-  source: "service-public.gouv.fr, fiche F2329 (prélèvements sociaux, vérifiée le 30 juin 2026) : 18,6 % sur la location meublée non professionnelle, 17,2 % sur les revenus fonciers — À VÉRIFIER",
+  source: "service-public.gouv.fr, fiche F2329 (prélèvements sociaux, vérifiée le 30 juin 2026) : 18,6 % sur la location meublée non professionnelle, 17,2 % sur les revenus fonciers", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   maj: "décembre 2026",
 };
 
@@ -1693,7 +1693,7 @@ export const V5_LMNP_PS = {
 // contrats existants maintenus, transfert vers un PER possible.
 export const V5_ANCIENS_PRODUITS = {
   finCommercialisation: "1er octobre 2020",
-  source: "service-public.gouv.fr (actualité « Épargne retraite : PERP, contrat Madelin, Perco... ne sont plus commercialisés depuis le 1er octobre 2020 ») ; loi PACTE du 22 mai 2019 — À VÉRIFIER",
+  source: "service-public.gouv.fr (actualité « Épargne retraite : PERP, contrat Madelin, Perco... ne sont plus commercialisés depuis le 1er octobre 2020 ») ; loi PACTE du 22 mai 2019", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   maj: "décembre 2026",
 };
 
@@ -1729,7 +1729,7 @@ export const V6_BIG5 = {
   renteCiblesGrille: [500, 1000, 1500, 2000], // rentes mensuelles complémentaires visées (€/mois), illustratif
   dureeRetraiteAnnees: 25, // durée de décaissement de l'exemple (années)
   source:
-    "hypothèses d'illustration pédagogique (décembre 2026) ; fourchettes de frais et de rendement lues dans FRAIS_TYPES, RENDEMENTS et SIMU_DEFAUTS — À VÉRIFIER ; aucune projection de rendement",
+    "hypothèses d'illustration pédagogique (décembre 2026) ; fourchettes de frais et de rendement lues dans FRAIS_TYPES, RENDEMENTS et SIMU_DEFAUTS; aucune projection de rendement", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 6 « Big 5 » — pages « avis » (décembre 2026) : PER, assurance-vie, fonds en euros / ETF monde / SCPI ----
@@ -1750,7 +1750,7 @@ export const V6_AVIS_PER = {
   tmiSortieHautePct: 30,
   maj: "décembre 2026",
   source:
-    "DG Trésor, « Le PER franchit le cap des 150 milliards d'euros d'encours », 5 juin 2026 (encours 150,4 Md€ au 31 décembre 2025 ; 12,9 millions de titulaires) ; exemple chiffré : hypothèses d'illustration pédagogique — À VÉRIFIER",
+    "DG Trésor, « Le PER franchit le cap des 150 milliards d'euros d'encours », 5 juin 2026 (encours 150,4 Md€ au 31 décembre 2025 ; 12,9 millions de titulaires) ; exemple chiffré : hypothèses d'illustration pédagogique", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 export const V6_AVIS_AV = {
@@ -1762,7 +1762,7 @@ export const V6_AVIS_AV = {
   rendementFondsEurosPct: 2.6, // lu dans RENDEMENTS.fondsEuros.moyen (net de frais de gestion du contrat)
   rendementUcPct: 6.0, // hypothèse d'école, entre RENDEMENTS.ucActionsLongTerme.min et .max, avant frais
   maj: "décembre 2026",
-  source: "hypothèses d'illustration pédagogique (décembre 2026) ; rendements lus dans RENDEMENTS, fiscalité lue dans FISCALITE et AV_RACHAT — À VÉRIFIER ; aucune projection",
+  source: "hypothèses d'illustration pédagogique (décembre 2026) ; rendements lus dans RENDEMENTS, fiscalité lue dans FISCALITE et AV_RACHAT; aucune projection", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 export const V6_AVIS_CLASSES = {
@@ -1771,7 +1771,7 @@ export const V6_AVIS_CLASSES = {
   repartition: { fondsEuros: 50, etfMonde: 30, scpi: 20 }, // répartition COMPOSITE NON RECOMMANDÉE, pour illustrer le calcul (%)
   fraisEtfPct: 0.3, // frais courants d'un ETF type (lu dans FRAIS_TYPES.etf.fraisCourants)
   maj: "décembre 2026",
-  source: "hypothèses d'illustration pédagogique (décembre 2026) ; rendements lus dans RENDEMENTS (fondsEuros, ucActionsLongTerme, scpi) et frais dans FRAIS_TYPES — ordres de grandeur, À VÉRIFIER ; non garanti",
+  source: "hypothèses d'illustration pédagogique (décembre 2026) ; rendements lus dans RENDEMENTS (fondsEuros, ucActionsLongTerme, scpi) et frais dans FRAIS_TYPES — ordres de grandeur; non garanti", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 6 Big 5 · lettre e : « meilleures façons de capitaliser selon son profil » — décembre 2026 ----
@@ -1790,7 +1790,7 @@ export const V6_MEILLEURES = {
     { id: "couple", libelle: "Couple de 52 ans avec résidence principale", age: 52, tmi: 30, ageDepart: 64, revenuNetImposable: 80000, versementMensuel: 700, capitalInitial: 60000, repartition: { per: 30, av: 40, pea: 30 } },
   ],
   partActionsProcheDepartPct: 40, // part du capital exposée aux marchés dans l'exemple de séquence défavorable du profil proche du départ (%)
-  source: "hypothèses d'illustration pédagogique (décembre 2026) ; frais lus dans V6_BIG5 et FRAIS_TYPES, rendements dans V6_BIG5 et RENDEMENTS, plafond PER dans PER_PLAFOND — À VÉRIFIER ; aucune projection de rendement",
+  source: "hypothèses d'illustration pédagogique (décembre 2026) ; frais lus dans V6_BIG5 et FRAIS_TYPES, rendements dans V6_BIG5 et RENDEMENTS, plafond PER dans PER_PLAFOND; aucune projection de rendement", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 6 Big 5 · lettre e : « grille de notation PER, assurance-vie, courtier PEA, SCPI » — décembre 2026 ----
@@ -1806,7 +1806,7 @@ export const V6_GRILLE = {
   // ordre des critères qualitatifs : étendue des supports, clarté documentaire, solidité de l'assureur, options de sortie, absence de pièges
   versementMensuel: 300, // = V6_BIG5.versementMensuel
   dureeAnnees: 20, // = V6_BIG5.dureeAnnees
-  source: "contrats fictifs construits dans les fourchettes de FRAIS_TYPES (grilles tarifaires publiques, ordres de grandeur) — hypothèses d'illustration pédagogique, À VÉRIFIER contrat par contrat",
+  source: "contrats fictifs construits dans les fourchettes de FRAIS_TYPES (grilles tarifaires publiques, ordres de grandeur) — hypothèses d'illustration pédagogique", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 6 Big 5 · « Combien coûte une retraite par capitalisation » (décembre 2026) ----
@@ -1820,7 +1820,7 @@ export const V6_COUT_CAPI = {
   gainsAbattementUnAn: true, // rachat total en une seule année : un seul abattement annuel de l'assurance-vie utilisé
   maj: "décembre 2026",
   source:
-    "milieux des fourchettes de FRAIS_TYPES et CONSEIL (ordres de grandeur, À VÉRIFIER contrat par contrat) ; fiscalité lue dans FISCALITE et AV_RACHAT ; hypothèses d'illustration pédagogique (décembre 2026), aucune projection de rendement — À VÉRIFIER",
+    "milieux des fourchettes de FRAIS_TYPES et CONSEIL (ordres de grandeur ; fiscalité lue dans FISCALITE et AV_RACHAT ; hypothèses d'illustration pédagogique (décembre 2026), aucune projection de rendement", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 6 Big 5 · « Frais de gestion : effet sur 20 ans » (décembre 2026) ----
@@ -1829,7 +1829,7 @@ export const V6_FRAIS20 = {
   capitalVendu: 60000, // capital concerné par la vente de l'exemple (€)
   retrocessionConseilPct: 0.75, // coût annuel d'un conseil rémunéré à l'encours (milieu de CONSEIL.retrocessionAnnuelleTypique, %)
   maj: "décembre 2026",
-  source: "hypothèses d'illustration pédagogique (décembre 2026) ; fourchettes de frais lues dans FRAIS_TYPES et CONSEIL — À VÉRIFIER ; aucune projection de rendement",
+  source: "hypothèses d'illustration pédagogique (décembre 2026) ; fourchettes de frais lues dans FRAIS_TYPES et CONSEIL; aucune projection de rendement", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 6 Big 5 · « Les 7 erreurs d'un plan de capitalisation » (décembre 2026) ----
@@ -1843,7 +1843,7 @@ export const V6_SEPT_ERREURS = {
   fiscaliteGainsRetrait: 40000, // gains d'un rachat d'assurance-vie, avant / après 8 ans (€)
   reserve: { besoinImprevu: 15000, baisseMarchePct: 20 }, // besoin de trésorerie imprévu pendant une baisse (€, %)
   maj: "décembre 2026",
-  source: "hypothèses d'illustration pédagogique (décembre 2026) ; taux et seuils fiscaux lus dans FISCALITE, AV_RACHAT et TRANSMISSION ; rendements lus dans RENDEMENTS et SIMU_DEFAUTS — À VÉRIFIER ; aucune projection de rendement",
+  source: "hypothèses d'illustration pédagogique (décembre 2026) ; taux et seuils fiscaux lus dans FISCALITE, AV_RACHAT et TRANSMISSION ; rendements lus dans RENDEMENTS et SIMU_DEFAUTS; aucune projection de rendement", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 6 Big 5 (lettre b) — « Inconvénients de la retraite par capitalisation » (décembre 2026) ----
@@ -1855,7 +1855,7 @@ export const V6_INCONVENIENTS = {
   revenuNetMensuelExemple: 3000, // revenu net mensuel d'un foyer composite, pour exprimer l'effort d'épargne (€)
   perAgeMinimumOuvertureFlexible: "âge légal de départ (sorties anticipées limitées aux cas prévus par la loi)", // formule sans chiffre
   source:
-    "hypothèses d'illustration pédagogique (décembre 2026) ; rendements et frais lus dans V6_BIG5, SIMU_DEFAUTS, DECUMULATION et FRAIS_TYPES — ordres de grandeur, À VÉRIFIER ; aucune projection de rendement",
+    "hypothèses d'illustration pédagogique (décembre 2026) ; rendements et frais lus dans V6_BIG5, SIMU_DEFAUTS, DECUMULATION et FRAIS_TYPES — ordres de grandeur; aucune projection de rendement", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 6 Big 5 (lettre b) — « Krach juste avant la retraite : que faire ? » (décembre 2026) ----
@@ -1871,7 +1871,7 @@ export const V6_KRACH = {
   retraitReduitPct: 20, // réduction temporaire des retraits dans l'exemple de retraits flexibles (%)
   anneesRetraitReduit: 3, // durée de cette réduction (années)
   source:
-    "hypothèses d'illustration pédagogique (décembre 2026) ; rendements lus dans V6_BIG5 et SIMU_DEFAUTS ; séquences et capital de retrait lus dans RETRAIT_CAPITAL ; aucune baisse présentée comme historique ni comme prévision — À VÉRIFIER",
+    "hypothèses d'illustration pédagogique (décembre 2026) ; rendements lus dans V6_BIG5 et SIMU_DEFAUTS ; séquences et capital de retrait lus dans RETRAIT_CAPITAL ; aucune baisse présentée comme historique ni comme prévision", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 6 Big 5 (lettre b) — « Capitaliser : immobilier ou bourse ? » (décembre 2026) ----
@@ -1904,7 +1904,7 @@ export const V6_IMMOBOURSE = {
   },
   tauxReinvestissementRevenus: 2.6, // % : revenus nets réinvestis en fonds en euros (RENDEMENTS.fondsEuros.moyen)
   source:
-    "hypothèses d'illustration pédagogique (décembre 2026), dans les fourchettes de RENDEMENTS, FRAIS_TYPES, IMMO et V3_IMM_COMPARATIF ; plus-values immobilières : abattements de IMMO.scpiFiscalite (service-public.gouv.fr, fiche F10864) ; prélèvements sociaux : FISCALITE ; aucune projection — À VÉRIFIER",
+    "hypothèses d'illustration pédagogique (décembre 2026), dans les fourchettes de RENDEMENTS, FRAIS_TYPES, IMMO et V3_IMM_COMPARATIF ; plus-values immobilières : abattements de IMMO.scpiFiscalite (service-public.gouv.fr, fiche F10864) ; prélèvements sociaux : FISCALITE ; aucune projection", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 6 Big 5 · lettre c · « matrice de décision PER / assurance-vie / PEA / SCPI » — décembre 2026 ----
@@ -1917,8 +1917,8 @@ export const V6_MATRICE = {
   tmiSortiePerHypothese: 11, // = SIMU_DEFAUTS.tmiRetraite
   gainsBaseSortie: 5000, // gains de la comparaison de fiscalité de sortie, identique pour chaque enveloppe (€)
   tmiComparaisonSortie: 30, // TMI de la comparaison de sortie (%), lue dans FISCALITE.tmiOptions
-  scpiFraisEntreePct: 10, // milieu de la fourchette FRAIS_TYPES.scpiEntree (8 à 12 %) — À VÉRIFIER
-  scpiDistributionPct: 4.7, // = RENDEMENTS.scpi.moyen, taux de distribution non garanti — À VÉRIFIER
+  scpiFraisEntreePct: 10, // milieu de la fourchette FRAIS_TYPES.scpiEntree (8 à 12 %) // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
+  scpiDistributionPct: 4.7, // = RENDEMENTS.scpi.moyen, taux de distribution non garanti // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   cas: [
     { id: "cadre", libelle: "Cadre du privé, 48 ans", age: 48, tmi: 41, revenuNetImposable: 95000, versements: { per: 350, av: 210, pea: 140 }, capitalInitial: { av: 0, scpi: 0 }, ageDepart: 64 },
     { id: "fonctionnaire", libelle: "Fonctionnaire, 52 ans", age: 52, tmi: 30, revenuNetImposable: 52000, versements: { per: 120, av: 160, pea: 120 }, capitalInitial: { av: 0, scpi: 0 }, ageDepart: 64 },
@@ -1927,15 +1927,15 @@ export const V6_MATRICE = {
   ],
   maj: "décembre 2026",
   source:
-    "hypothèses d'illustration pédagogique (décembre 2026) ; barèmes lus dans FISCALITE, AV_RACHAT, PER_PLAFOND ; frais lus dans FRAIS_TYPES ; taux SCPI : ordre de grandeur, À VÉRIFIER ; aucune projection de rendement ni recommandation d'allocation",
+    "hypothèses d'illustration pédagogique (décembre 2026) ; barèmes lus dans FISCALITE, AV_RACHAT, PER_PLAFOND ; frais lus dans FRAIS_TYPES ; taux SCPI : ordre de grandeur; aucune projection de rendement ni recommandation d'allocation", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
 // ---- Vague 6 Big 5 · lettre c · « capitalisation individuelle, collective, fonds de pension » — décembre 2026 ----
 // Bloc daté décembre 2026 — TOUT est À VÉRIFIER (par Fabienne).
 export const V6_COLLECTIF = {
   // Règles du PER d'entreprise collectif lues dans la fiche service-public.gouv.fr F34982 (consultée le 1er décembre 2026)
-  abondementMultipleMax: 3, // l'abondement ne peut dépasser 3 fois le versement du salarié — À VÉRIFIER
-  abondementPlafondAnnuel: 7690, // et ne peut dépasser ce montant annuel (€) — À VÉRIFIER (millésime à confirmer)
+  abondementMultipleMax: 3, // l'abondement ne peut dépasser 3 fois le versement du salarié // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
+  abondementPlafondAnnuel: 7690, // et ne peut dépasser ce montant annuel (€) (millésime à confirmer) // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   ancienneteMaxMois: 3, // ancienneté maximale exigible pour adhérer (mois)
   transfertEnPosteTousLesAns: 3, // transfert pendant la présence dans l'entreprise : une fois tous les 3 ans
   transfertObligatoireDelaiMois: 3, // PER obligatoire : transfert possible à la fin de l'obligation d'adhérer, délai max (mois)
@@ -1948,7 +1948,7 @@ export const V6_COLLECTIF = {
   tauxBrutPct: 4.0, // rendement brut d'école (= V6_BIG5.rendementBrutIllustratif)
   fraisIndividuelPct: 0.8, // frais annuels totaux du PER individuel de l'exemple (%)
   fraisCollectifBasPct: 0.8, // frais annuels du plan collectif, hypothèse basse (%)
-  fraisCollectifHautPct: 3.0, // frais annuels du plan collectif, hypothèse haute (= ILLUSTRATIF.fraisFondsEpargneSalariale) — ordre de grandeur, À VÉRIFIER
+  fraisCollectifHautPct: 3.0, // frais annuels du plan collectif, hypothèse haute (= ILLUSTRATIF.fraisFondsEpargneSalariale) — ordre de grandeur // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
   grilleVersementMensuel: 150, // versement mensuel de la grille d'abondement (€)
   grilleTauxAbondementPct: [0, 50, 100, 200], // taux d'abondement comparés (%)
   grilleDureeAnnees: 15,
@@ -1981,5 +1981,5 @@ export const V6_COLLECTIF = {
   },
   maj: "décembre 2026",
   source:
-    "service-public.gouv.fr, fiche F34982 (types de PER, abondement, sorties, transferts) ; ERAFP, rapport annuel 2025 ; OCDE, Pensions Outlook 2026 ; FRPS : ordonnance n° 2017-484 du 6 avril 2017 et Code des assurances, titre VIII (L381-1 s.), Légifrance non testable par robot — À VÉRIFIER ; exemples = hypothèses d'illustration pédagogique (décembre 2026), jamais des projections",
+    "service-public.gouv.fr, fiche F34982 (types de PER, abondement, sorties, transferts) ; ERAFP, rapport annuel 2025 ; OCDE, Pensions Outlook 2026 ; FRPS : ordonnance n° 2017-484 du 6 avril 2017 et Code des assurances, titre VIII (L381-1 s.), Légifrance non testable par robot; exemples = hypothèses d'illustration pédagogique (décembre 2026), jamais des projections", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };

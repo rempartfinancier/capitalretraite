@@ -123,7 +123,7 @@ export function ConfianceBloc() {
       </li>
       <li>
         <strong>Chiffres datés, hypothèses affichées.</strong> Les ordres de grandeur viennent d'une
-        source unique, datée et marquée « à vérifier » (dernière révision : {HYPOTHESES_MAJ}).
+        source unique et datée (dernière révision : {HYPOTHESES_MAJ}).
       </li>
       <li>
         <strong>Méthode exposée, rémunération précisée par écrit avant tout engagement.</strong>{" "}

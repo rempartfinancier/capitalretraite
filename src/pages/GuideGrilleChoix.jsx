@@ -83,7 +83,7 @@ const scpiE = FRAIS_TYPES.scpiEntree;
 const sc = RENDEMENTS.scpi;
 const pil = FRAIS_TYPES.gestionPiloteeSurcout;
 const tr = ENVELOPPES_NOV2026.peaFraisTransfertMax;
-const aOrdre = "ordre de grandeur, À VÉRIFIER";
+const aOrdre = "ordre de grandeur";
 
 export const FAQ = [
   {
@@ -184,7 +184,7 @@ export default function GuideGrilleChoix() {
             Chaque instrument est noté sur 100 points répartis entre des critères pondérés. Un critère
             vert rapporte la totalité de ses points, orange la moitié, rouge zéro. Les seuils sont
             exprimés par rapport aux fourchettes de frais et de rendement de nos hypothèses de {B.maj},
-            qui sont des ordres de grandeur, À VÉRIFIER contrat par contrat.
+            qui sont des ordres de grandeur, à confronter contrat par contrat.
           </Reponse>
           <Definition terme="Grille de notation">
             outil de comparaison qui attribue à chaque critère un poids sur 100, un lieu où trouver
@@ -244,7 +244,7 @@ export default function GuideGrilleChoix() {
               ["Frais courants des supports", poidsNum.supports, "DIC / DICI de chaque support", `plus de ${p1(seuils.supports.orange)} %`, `de ${p1(seuils.supports.vert)} à ${p1(seuils.supports.orange)} %`, `${p1(seuils.supports.vert)} % ou moins`],
               [critQualAv[0][0], critQualAv[0][1], "Liste des supports de la notice", "choix étroit, fonds maison", "choix moyen", "fonds euros, UC variées, ETF"],
               [critQualAv[1][0], critQualAv[1][1], "Notice, DIC, relevé annuel", "informations manquantes", "lisibles mais partielles", "complètes, chiffrées"],
-              [critQualAv[2][0], critQualAv[2][1], `Rapport de solvabilité ; garantie en cas de défaillance (${euros(GARANTIES.fgapPlafondParAssureParAssureur)} par assuré et par assureur, À VÉRIFIER)`, "non vérifiable", "difficile à lire", "assureur agréé, publication claire"],
+              [critQualAv[2][0], critQualAv[2][1], `Rapport de solvabilité ; garantie en cas de défaillance (${euros(GARANTIES.fgapPlafondParAssureParAssureur)} par assuré et par assureur)`, "non vérifiable", "difficile à lire", "assureur agréé, publication claire"],
               [critQualAv[3][0], critQualAv[3][1], "Conditions générales", "rachat limité ou lourd", "rente ou rachats programmés absents", "rachats, rente, clause bénéficiaire souple"],
               [critQualAv[4][0], critQualAv[4][1], "Notice, tarif de chaque option", "UC imposées, frais cachés", "options coûteuses", "aucune obligation"],
             ]}
@@ -272,7 +272,7 @@ export default function GuideGrilleChoix() {
               ["Frais courants des ETF ou fonds proposés", 15, "DIC / DICI", `plus de ${p1(actifs.min)} %`, `de ${p1(etf.max)} à ${p1(actifs.min)} %`, `${p1(etf.max)} % ou moins`],
               ["Univers d'investissement", 10, "Catalogue de l'établissement", "peu d'ETF éligibles au PEA", "choix moyen", "large choix d'ETF éligibles"],
               ["Versements programmés, fractionnement", 10, "Conditions de l'offre", "indisponible", "avec frais fixes", "sans frais pénalisants"],
-              ["Protection et solidité de l'établissement", 10, "Registres officiels, garantie des titres en vigueur — À VÉRIFIER", "non vérifiable", "difficile à lire", "agréé, garanties décrites"],
+              ["Protection et solidité de l'établissement", 10, "Registres officiels, garantie des titres en vigueur", "non vérifiable", "difficile à lire", "agréé, garanties décrites"],
               ["Clarté tarifaire et service", 10, "Site, conditions générales", "tarifs dispersés", "partiels", "page unique, complète"],
             ]}
           />
@@ -426,7 +426,7 @@ export default function GuideGrilleChoix() {
           <ul>
             <li><strong>Ce que la note mesure :</strong> le coût, la lisibilité, l'étendue et la souplesse d'une offre d'après ses documents officiels.</li>
             <li><strong>Ce qu'elle ne mesure pas :</strong> la performance future, la qualité du service rendu, la satisfaction des clients, l'adéquation à votre situation.</li>
-            <li><strong>Limites :</strong> les seuils sont des ordres de grandeur (À VÉRIFIER), la pondération est discutable, les contrats A et B sont fictifs, les frais réels varient selon le contrat, le support et la période. Les règles fiscales et les plafonds changent.</li>
+            <li><strong>Limites :</strong> les seuils sont des ordres de grandeur, la pondération est discutable, les contrats A et B sont fictifs, les frais réels varient selon le contrat, le support et la période. Les règles fiscales et les plafonds changent.</li>
             <li><strong>Date de l'analyse :</strong> {B.maj}. Aucun produit, société, courtier, assureur ou SCPI n'est nommé ; aucun avis de client n'est cité.</li>
           </ul>
 
@@ -469,7 +469,7 @@ export default function GuideGrilleChoix() {
             <p>
               Contenu pédagogique et général : il ne constitue ni un conseil personnalisé ni une
               recommandation d'investissement. Les contrats A et B sont fictifs. Les seuils (décembre 2026)
-              sont des ordres de grandeur « À VÉRIFIER ». Les rendements passés ne préjugent pas des
+              sont des ordres de grandeur indicatifs. Les rendements passés ne préjugent pas des
               rendements futurs ; tout placement comporte un risque de perte en capital, et la SCPI une
               liquidité limitée.
             </p>

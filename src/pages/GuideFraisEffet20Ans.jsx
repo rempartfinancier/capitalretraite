@@ -146,7 +146,7 @@ export default function GuideFraisEffet20Ans() {
             rendement (approximation additive), aucun frais d'entrée, aucune fiscalité.
           </p>
           <Tableau
-            legende={`Capital final à ${euros(V)} par mois, rendement brut ${pct(BRUT)} (${maj}, À VÉRIFIER)`}
+            legende={`Capital final à ${euros(V)} par mois, rendement brut ${pct(BRUT)} (${maj})`}
             colonnes={["Frais annuels totaux", ...HOR.map((h) => `${h} ans`)]}
             lignes={[
               ["Aucun frais (repère théorique)", ...HOR.map((h) => euros(sansFrais(h)))],
@@ -246,7 +246,7 @@ export default function GuideFraisEffet20Ans() {
             peut s'inverser. Les conditions de rémunération sont détaillées dans{" "}
             <a href="/guide/combien-coute-un-conseiller-en-gestion-de-patrimoine">combien coûte un conseiller en gestion de patrimoine</a>{" "}
             (rétrocessions de l'ordre de {pct(CONSEIL.retrocessionAnnuelleTypique.min)} à{" "}
-            {pct(CONSEIL.retrocessionAnnuelleTypique.max)}, À VÉRIFIER).
+            {pct(CONSEIL.retrocessionAnnuelleTypique.max)}).
           </p>
           <ol>
             <li>Listez ce que le conseil fait concrètement : bilan, allocation, rééquilibrage, suivi, transmission.</li>
@@ -275,7 +275,7 @@ export default function GuideFraisEffet20Ans() {
             <li>Relever les frais de gestion du contrat prélevés et les convertir en pourcentage de l'encours.</li>
             <li>Pour chaque support, relever les frais courants du document d'information clé et pondérer par son poids.</li>
             <li>Relever les frais d'arbitrage et de transaction de l'année.</li>
-            <li>Additionner : c'est votre taux de frais annuel réel (repère : de l'ordre de {pct(FRAIS_TYPES.contratInternet.gestionAnnuelle.min + FRAIS_TYPES.contratInternet.fraisSupports.min)} à {pct(FRAIS_TYPES.contratBancaireTraditionnel.gestionAnnuelle.max + FRAIS_TYPES.contratBancaireTraditionnel.fraisSupports.max)} dans nos hypothèses, À VÉRIFIER).</li>
+            <li>Additionner : c'est votre taux de frais annuel réel (repère : de l'ordre de {pct(FRAIS_TYPES.contratInternet.gestionAnnuelle.min + FRAIS_TYPES.contratInternet.fraisSupports.min)} à {pct(FRAIS_TYPES.contratBancaireTraditionnel.gestionAnnuelle.max + FRAIS_TYPES.contratBancaireTraditionnel.fraisSupports.max)} dans nos hypothèses).</li>
             <li>Comparer au tableau de ce guide pour mesurer l'impact sur votre horizon.</li>
             <li>Vérifier si des frais d'entrée ont été prélevés sur chaque versement.</li>
           </ol>

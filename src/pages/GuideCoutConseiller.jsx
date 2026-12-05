@@ -161,7 +161,7 @@ export default function GuideCoutConseiller() {
                   </td>
                   <td>
                     De l'ordre de {pct(CONSEIL.retrocessionAnnuelleTypique.min)} à{" "}
-                    {pct(CONSEIL.retrocessionAnnuelleTypique.max)} de l'encours par an — À VÉRIFIER
+                    {pct(CONSEIL.retrocessionAnnuelleTypique.max)} de l'encours par an
                   </td>
                   <td>Tentation de privilégier les produits les mieux rémunérés plutôt que les plus adaptés</td>
                   <td>Le détail des rétrocessions perçues sur le contrat proposé (visible dans le DIC)</td>
@@ -171,7 +171,7 @@ export default function GuideCoutConseiller() {
                   <td>Le conseil est facturé directement, au forfait ou au temps passé, indépendamment des produits souscrits</td>
                   <td>
                     De l'ordre de {euros(CONSEIL.honorairesBilanPatrimonial.min)} à{" "}
-                    {euros(CONSEIL.honorairesBilanPatrimonial.max)} pour un bilan patrimonial — À VÉRIFIER
+                    {euros(CONSEIL.honorairesBilanPatrimonial.max)} pour un bilan patrimonial
                   </td>
                   <td>Tentation d'allonger le temps facturé, ou à l'inverse de minimiser le suivi une fois le forfait encaissé</td>
                   <td>Le périmètre exact couvert par le forfait, et ce qui est facturé en plus</td>
@@ -179,7 +179,7 @@ export default function GuideCoutConseiller() {
                 <tr>
                   <td>Modèle mixte</td>
                   <td>Honoraires sur certaines missions (bilan, ingénierie) combinés à des rétrocessions sur les produits mis en place ensuite</td>
-                  <td>Combinaison des deux fourchettes ci-dessus, dans des proportions propres à chaque cabinet — À VÉRIFIER</td>
+                  <td>Combinaison des deux fourchettes ci-dessus, dans des proportions propres à chaque cabinet</td>
                   <td>Les deux conflits précédents peuvent coexister si la répartition n'est pas explicite</td>
                   <td>La part exacte d'honoraires et de rétrocessions sur votre dossier précis</td>
                 </tr>

@@ -199,7 +199,7 @@ export default function GuideImmobilierOuBourseCapitalisation() {
             lui-même un bien.
           </Definition>
           <Tableau
-            legende="Trois façons de capitaliser, comparées sur les mêmes critères (ordres de grandeur, À VÉRIFIER produit par produit)"
+            legende="Trois façons de capitaliser, comparées sur les mêmes critères (ordres de grandeur, à confronter produit par produit)"
             colonnes={["Critère", "Bourse (ETF via PEA ou assurance-vie)", "Immobilier locatif direct", "SCPI (pierre-papier)"]}
             lignes={[
               [
@@ -293,7 +293,7 @@ export default function GuideImmobilierOuBourseCapitalisation() {
             {an} ans. Ces chiffres dépendent des hypothèses ci-dessous : ils ne prédisent rien.
           </Reponse>
           <Tableau
-            legende="Hypothèses de l'exemple (décembre 2026, ordres de grandeur, À VÉRIFIER)"
+            legende="Hypothèses de l'exemple (décembre 2026, ordres de grandeur)"
             colonnes={["Option", "Hypothèses principales"]}
             lignes={[
               [
@@ -389,7 +389,7 @@ export default function GuideImmobilierOuBourseCapitalisation() {
             {FISCALITE.peaExonerationIRApres} ans.
           </Reponse>
           <Tableau
-            legende="Fiscalité comparée (taux lus dans nos paramètres de décembre 2026, À VÉRIFIER)"
+            legende="Fiscalité comparée (taux lus dans nos paramètres de décembre 2026)"
             colonnes={["Élément", "Bourse (PEA)", "Locatif direct ou SCPI en direct"]}
             lignes={[
               [
@@ -417,7 +417,7 @@ export default function GuideImmobilierOuBourseCapitalisation() {
           <p>
             Ces règles changent : les prélèvements sociaux du PEA, par exemple, sont passés à{" "}
             {pct(psPea)} en 2026 alors que ceux des revenus fonciers restent à {pct(psImmo)}, selon
-            nos paramètres (À VÉRIFIER). Le détail de la fiscalité, enveloppe par enveloppe, est
+            nos paramètres. Le détail de la fiscalité, enveloppe par enveloppe, est
             dans <a href="/guide/immobilier-locatif-ou-assurance-vie">immobilier locatif ou assurance-vie</a>{" "}
             et <a href="/guide/per-ou-immobilier-locatif">PER ou immobilier locatif</a>.
           </p>
@@ -434,7 +434,7 @@ export default function GuideImmobilierOuBourseCapitalisation() {
             Fin 2025, les parts en attente de retrait représentaient environ{" "}
             {pct(IMMO.scpiMarche.partsEnAttente2025Pct)} de la capitalisation, soit de l'ordre de{" "}
             {fmt(IMMO.scpiMarche.partsEnAttente2025Md)} milliards d'euros, selon les communiqués
-            de l'ASPIM (ordres de grandeur, À VÉRIFIER, consultés en {maj}). Un taux de
+            de l'ASPIM (ordres de grandeur, consultés en {maj}). Un taux de
             distribution est un revenu rapporté à un prix de part, pas une performance garantie. La
             SCPI reste une option sérieuse pour qui accepte les frais d'entrée, l'illiquidité
             relative et la variabilité du prix de part ; elle ne se juge pas sur un taux seul.{" "}

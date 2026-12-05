@@ -34,7 +34,7 @@ export const TAUX_REMPLACEMENT_PAR_STATUT: Record<StatutProfessionnel, number> =
   expatrie: 0.5,
 };
 export const TAUX_REMPLACEMENT_SOURCE =
-  "Ordre de grandeur pédagogique inspiré des publications annuelles du COR (Conseil d'Orientation des Retraites) sur le taux de remplacement net par catégorie — non garanti, dépend du régime, de la carrière et de la génération. À VÉRIFIER sur le dernier rapport COR.";
+  "Ordre de grandeur pédagogique inspiré des publications annuelles du COR (Conseil d'Orientation des Retraites) sur le taux de remplacement net par catégorie — non garanti, dépend du régime, de la carrière et de la génération. Source à confronter au dernier rapport du COR.";
 
 // ---- Objectif de niveau de vie visé à la retraite ----
 // Fourchette usuelle retenue en conseil patrimonial (maintenir un train
@@ -48,7 +48,7 @@ export const OBJECTIF_NIVEAU_VIE_RETRAITE = {
   max: 1.0,
   options: [0.7, 0.8, 0.9, 1.0],
   source:
-    "Fourchette usuelle de conseil patrimonial pour maintenir son niveau de vie à la retraite — hypothèse indicative, à ajuster selon la situation réelle (charges, fiscalité, statut du logement). À VÉRIFIER.",
+    "Fourchette usuelle de conseil patrimonial pour maintenir son niveau de vie à la retraite — hypothèse indicative, à ajuster selon la situation réelle (charges, fiscalité, statut du logement).", // À VÉRIFIER (marqueur interne)
 };
 
 // ---- Rendement annuel du portefeuille (hypothèse, pas une promesse) ----
@@ -57,7 +57,7 @@ export const RENDEMENT_PORTEFEUILLE = {
   moyen: 5,
   max: 8,
   source:
-    "Fourchette indicative d'un portefeuille diversifié selon le profil de risque (prudent à dynamique) — hypothèse de simulation, pas une performance promise. Les performances passées ne préjugent pas des performances futures. À VÉRIFIER.",
+    "Fourchette indicative d'un portefeuille diversifié selon le profil de risque (prudent à dynamique) — hypothèse de simulation, pas une performance promise. Les performances passées ne préjugent pas des performances futures.", // À VÉRIFIER (marqueur interne)
 };
 
 // Majoration du scénario « optimisé » présenté à titre de comparaison
@@ -93,7 +93,7 @@ export const INCREMENT_EPARGNE_WHATIF = 100;
 export const ESPERANCE_VIE_65 = {
   femmes: 23,
   hommes: 19,
-  source: "espérance de vie à 65 ans, INSEE, données 2023-2024 — À VÉRIFIER",
+  source: "espérance de vie à 65 ans, INSEE, données 2023-2024", // À VÉRIFIER (marqueur interne)
 };
 
 // Horizon de décumulation retenu par le moteur : moyenne femmes/hommes de

@@ -448,7 +448,7 @@ export default function GuideMeilleuresFacons() {
           <ul>
             <li><strong>Ce que la méthode mesure :</strong> l'effet de versements réguliers, d'un horizon et de frais sur un capital illustratif, et l'ordre des briques selon la TMI.</li>
             <li><strong>Ce qu'elle ne mesure pas :</strong> la performance réelle d'un contrat, la qualité d'un conseiller ou d'une plateforme, la satisfaction des clients, le risque propre à un fonds.</li>
-            <li><strong>Limites :</strong> le rendement est supposé constant (il ne l'est jamais), la fiscalité de sortie n'est pas déduite des capitaux illustratifs, le plafond du PER d'un salarié est calculé selon la règle de droit commun et doit être confirmé sur votre avis d'imposition, les règles fiscales peuvent changer. Les valeurs de frais et de rendement sont des ordres de grandeur (hypothèses de {B.maj}, À VÉRIFIER).</li>
+            <li><strong>Limites :</strong> le rendement est supposé constant (il ne l'est jamais), la fiscalité de sortie n'est pas déduite des capitaux illustratifs, le plafond du PER d'un salarié est calculé selon la règle de droit commun et doit être confirmé sur votre avis d'imposition, les règles fiscales peuvent changer. Les valeurs de frais et de rendement sont des ordres de grandeur (hypothèses de {B.maj}).</li>
             <li><strong>Aucun produit n'est nommé</strong> : les profils parlent d'enveloppes ; aucun avis de client n'est cité ou inventé.</li>
           </ul>
 
@@ -493,7 +493,7 @@ export default function GuideMeilleuresFacons() {
             <p>
               Contenu pédagogique et général, sans lien avec un cas réel, qui ne constitue ni un conseil
               personnalisé ni une recommandation d'investissement. Les hypothèses (décembre 2026) sont
-              des ordres de grandeur « À VÉRIFIER » ; les règles fiscales peuvent évoluer. Les rendements
+              des ordres de grandeur indicatifs ; les règles fiscales peuvent évoluer. Les rendements
               passés ne préjugent pas des rendements futurs : tout placement comporte un risque de perte
               en capital.
             </p>
