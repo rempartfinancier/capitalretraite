@@ -1983,3 +1983,71 @@ export const V6_COLLECTIF = {
   source:
     "service-public.gouv.fr, fiche F34982 (types de PER, abondement, sorties, transferts) ; ERAFP, rapport annuel 2025 ; OCDE, Pensions Outlook 2026 ; FRPS : ordonnance n° 2017-484 du 6 avril 2017 et Code des assurances, titre VIII (L381-1 s.), Légifrance non testable par robot — À VÉRIFIER ; exemples = hypothèses d'illustration pédagogique (décembre 2026), jamais des projections",
 };
+
+// ---- Vague 7 B « Protéger son épargne » (décembre 2026) ----
+// Sources : FGDR (garantiedesdepots.fr), FGAP (fgap.fr), AMF, Service-Public, INSEE, ACPR (analyse du
+// 30 juin 2026, lue hors curl : l'ACPR renvoie 403 aux robots). Consultation : 5 décembre 2026.
+// Les montants de garantie n'affichent pas de date d'entrée en vigueur sur les sites officiels :
+// toujours écrire « selon les sites du FGDR / du FGAP consultés en décembre 2026 ».
+export const V7_PROTEGER = {
+  maj: "5 décembre 2026",
+  // Garantie des dépôts (FGDR)
+  depotsPlafond: 100000, // par client et par établissement (€)
+  depotsDelaiJoursOuvrables: 7, // à compter de l'indisponibilité des dépôts
+  depotsTemporairesMois: 3, // dépôts reçus moins de 3 mois avant la défaillance (vente du logement, héritage…)
+  depotsTemporairesMax: 500000, // relèvement jusqu'à ce montant, par événement (€)
+  // Garantie des titres (FGDR)
+  titresPlafond: 70000, // par client et par établissement (€)
+  titresEspecesEntrepriseInvestissement: 70000, // espèces du compte-titres chez une entreprise d'investissement (€) ; chez une banque, elles comptent dans les 100 000 € des dépôts
+  titresDelaiMois: 2, // à compter de l'établissement de l'éligibilité et du montant
+  sgpPlafond: 20000, // sociétés de gestion de portefeuille, par client (€) — non utilisé dans les exemples
+  // Garantie des assurances de personnes (FGAP)
+  fgapPlafond: 70000, // par personne et par assureur défaillant, tous contrats confondus (€)
+  fgapPlafondRentes: 90000, // rentes d'incapacité/invalidité et certaines rentes de contrats décès (€)
+  fgapDelaiMois: 2, // versement au liquidateur après réception de sa demande
+  // Marchés et taux
+  fondsEurosRendement2025: 2.63, // rendement moyen des fonds en euros 2025, net de frais de gestion, avant impôts (%) — ACPR, 30 juin 2026
+  fondsEurosTauxServi2025FA: 2.6, // taux servi 2025 selon France Assureurs (%)
+  ucPartProvisions2025: 32, // part des UC dans les provisions mathématiques fin 2025 (%) — France Assureurs
+  inflation: { 2024: 2.0, 2025: 0.9, octobre2026: 3.4, novembre2026Provisoire: 2.9 }, // IPC, glissement annuel (%) ; moyenne annuelle pour 2024 et 2025
+  livretATaux: 1.7, // du 1er août 2026 au 31 janvier 2027 (%)
+  livretAPlafond: 22950, // €
+  lepTaux: 2.5, // % (inchangé depuis le 1er février 2026)
+  celTaux: 1.25, // %
+  // Fiscalité : valeurs reprises de FISCALITE (PS 18,6 % hors assurance-vie, 17,2 % assurance-vie) — voir FISCALITE.
+  // Exemples chiffrés (illustrations pédagogiques, aucun lien avec un cas réel)
+  exempleInflation: { capital: 100000, annees: 20, inflationsPct: [1, 2, 3], rendementsNominauxPct: [1.7, 2.63] },
+  exempleDiversification: { patrimoine: 250000, banqueUnique: 250000, deuxBanques: [125000, 125000], troisEtablissements: [100000, 100000, 50000] },
+  exempleRepartitions: [
+    { nom: "Prudent", liquidites: 30, fondsEuros: 50, ucDiversifiees: 15, autres: 5 },
+    { nom: "Équilibré", liquidites: 15, fondsEuros: 35, ucDiversifiees: 40, autres: 10 },
+    { nom: "Dynamique", liquidites: 10, fondsEuros: 20, ucDiversifiees: 55, autres: 15 },
+  ], // parts en % d'un patrimoine financier : scénarios d'illustration, pas une allocation recommandée
+  exempleSecurisation: { capital: 300000, baissePct: 30, partsActionsPct: [70, 50, 30], rendementReelEuros: 0.5, rendementReelActions: 4 }, // %
+  exempleBlocage: { encoursAv: 100000, rachatDemande: 20000 }, // €
+  // PLF 2027 art. 6 (statut au 5 décembre 2026 : volet recettes rejeté à l'Assemblée le 4 novembre 2026, vote solennel du Sénat prévu le 9 décembre 2026, rien d'adopté) — source presse spécialisée, À VÉRIFIER
+  plf2027Statut: "au 5 décembre 2026, le volet recettes du projet de loi de finances pour 2027 n'est pas adopté",
+  sources: {
+    fgdrDepots: { label: "FGDR — Comptes et livrets bancaires : quelles sont mes garanties ?", url: "https://www.garantiedesdepots.fr/fr/connaitre-mes-garanties/je-detiens-des-comptes-et-des-livrets-bancaires-quelles-sont-mes-garanties" },
+    fgdrTitres: { label: "FGDR — Je possède des titres : quelles sont mes garanties ?", url: "https://www.garantiedesdepots.fr/fr/connaitre-mes-garanties/je-possede-des-titres" },
+    fgdrProcedure: { label: "FGDR — La procédure d'indemnisation", url: "https://www.garantiedesdepots.fr/fr/connaitre-la-procedure-dindemnisation" },
+    fgdrTitresProcedure: { label: "FGDR — Procédure d'indemnisation des titres", url: "https://www.garantiedesdepots.fr/fr/connaitre-la-procedure-dindemnisation/je-possede-des-titres-procedure-dindemnisation" },
+    fgdrAccueil: { label: "Fonds de garantie des dépôts et de résolution (FGDR)", url: "https://www.garantiedesdepots.fr" },
+    fgapAccueil: { label: "Fonds de garantie des assurances de personnes (FGAP)", url: "https://www.fgap.fr/" },
+    fgapFaq: { label: "FGAP — Questions fréquentes", url: "https://www.fgap.fr/?page_id=69" },
+    amfTitres: { label: "AMF — Mes titres sont-ils protégés en cas de faillite de mon intermédiaire financier ?", url: "https://www.amf-france.org/fr/mes-titres-sont-ils-proteges-en-cas-de-faillite-de-mon-intermediaire-financier-0" },
+    amfEpargnants: { label: "AMF — Espace épargnants", url: "https://www.amf-france.org/fr/espace-epargnants" },
+    spAv: { label: "Service-Public.gouv.fr — Assurance-vie : fonctionnement, fiche F15274", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F15274" },
+    spAvRachat: { label: "Service-Public.gouv.fr — Assurance-vie : imposition des rachats, fiche F22414", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F22414" },
+    spLivretA: { label: "Service-Public.gouv.fr — Livret A : plafond et taux, fiche F2365", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365" },
+    spTauxRegl: { label: "Service-Public.gouv.fr — Taux des livrets réglementés au 1er août 2026", url: "https://www.service-public.gouv.fr/particuliers/actualites/A15818" },
+    inseeIpc2025: { label: "INSEE — Indice des prix à la consommation, décembre 2025", url: "https://www.insee.fr/fr/statistiques/8726461" },
+    inseeIpcOct2026: { label: "INSEE — Indice des prix à la consommation, octobre 2026", url: "https://www.insee.fr/fr/statistiques/9131332" },
+    inseeIpcNov2026: { label: "INSEE — Indice des prix à la consommation, novembre 2026 (résultat provisoire)", url: "https://www.insee.fr/fr/statistiques/9161375" },
+    inseeInflation: { label: "INSEE — L'essentiel sur l'inflation", url: "https://www.insee.fr/fr/statistiques/4268033" },
+    franceAssureurs: { label: "France Assureurs — Étude statistique de l'assurance-vie 2025", url: "https://www.franceassureurs.fr/nos-chiffres-cles/assurance-vie/etude-statistique-assurance-vie-2025/" },
+    impotsRevenusMobiliers: { label: "impots.gouv.fr — Les revenus mobiliers", url: "https://www.impots.gouv.fr/particulier/les-revenus-mobiliers" },
+    assembleePlf: { label: "Assemblée nationale — Dossier législatif du projet de loi de finances pour 2027", url: "https://www.assemblee-nationale.fr/dyn/17/dossiers/DLR5L17N52100" },
+    legifrance: { label: "Légifrance — Codes et textes (Code monétaire et financier, Code des assurances)", url: "https://www.legifrance.gouv.fr/" },
+  },
+};

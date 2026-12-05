@@ -156,6 +156,16 @@ import GuidePilierImmobilierRetraite from "./pages/GuidePilierImmobilierRetraite
 import Contact from "./pages/Contact.jsx";
 import MentionsLegales from "./pages/MentionsLegales.jsx";
 import Confidentialite from "./pages/Confidentialite.jsx";
+import GuideGarantieDepots from "./pages/GuideGarantieDepots.jsx";
+import GuideGarantieAssuranceVie from "./pages/GuideGarantieAssuranceVie.jsx";
+import GuideGarantieTitres from "./pages/GuideGarantieTitres.jsx";
+import GuideFondsEurosOuUc from "./pages/GuideFondsEurosOuUc.jsx";
+import GuideProtegerInflation from "./pages/GuideProtegerInflation.jsx";
+import GuideDiversifierEpargne from "./pages/GuideDiversifierEpargne.jsx";
+import GuideRisquesFiscauxReglementaires from "./pages/GuideRisquesFiscauxReglementaires.jsx";
+import GuideSecuriserCapitalRetraite from "./pages/GuideSecuriserCapitalRetraite.jsx";
+import GuideEpargneProtegeeChecklist from "./pages/GuideEpargneProtegeeChecklist.jsx";
+import ProtegerEpargne from "./pages/ProtegerEpargne.jsx";
 
 // Met à jour <title> et meta description lors des navigations client (SPA).
 // Au premier chargement, le HTML prerendu contient déjà les bonnes balises.
@@ -334,6 +344,16 @@ export default function App() {
           <Route path="/guide/sept-erreurs-plan-capitalisation-retraite" element={<GuideSeptErreursCapitalisation />} />
           <Route path="/guide/inconvenients-retraite-par-capitalisation" element={<GuideInconvenientsCapitalisation />} />
           <Route path="/guide/krach-avant-la-retraite-que-faire" element={<GuideKrachAvantRetraite />} />
+          <Route path="/guide/garantie-des-depots-100000-euros-fgdr-banque-faillite" element={<GuideGarantieDepots />} />
+          <Route path="/guide/garantie-assurance-vie-fgap-faillite-assureur" element={<GuideGarantieAssuranceVie />} />
+          <Route path="/guide/garantie-des-titres-pea-compte-titres-faillite-courtier" element={<GuideGarantieTitres />} />
+          <Route path="/guide/fonds-euros-ou-unites-de-compte-ou-est-le-risque" element={<GuideFondsEurosOuUc />} />
+          <Route path="/guide/proteger-son-epargne-de-l-inflation" element={<GuideProtegerInflation />} />
+          <Route path="/guide/diversifier-son-epargne-combien-de-contrats-quelle-repartition" element={<GuideDiversifierEpargne />} />
+          <Route path="/guide/risques-fiscaux-reglementaires-epargne-taxe-blocage-assurance-vie" element={<GuideRisquesFiscauxReglementaires />} />
+          <Route path="/guide/securiser-son-capital-avant-la-retraite-glissement-progressif" element={<GuideSecuriserCapitalRetraite />} />
+          <Route path="/guide/mon-epargne-est-elle-protegee-checklist" element={<GuideEpargneProtegeeChecklist />} />
+          <Route path="/proteger-son-epargne" element={<ProtegerEpargne />} />
           <Route path="/guide/per-assurance-vie-pea-scpi-capitaliser-matrice-de-decision" element={<GuideMatriceCapitalisation />} />
           <Route path="/guide/capitalisation-individuelle-collective-fonds-de-pension" element={<GuideCapitalisationIndivCollective />} />
           <Route path="/guide/capitaliser-immobilier-ou-bourse-retraite" element={<GuideImmobilierOuBourseCapitalisation />} />

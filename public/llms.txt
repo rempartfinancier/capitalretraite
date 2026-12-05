@@ -41,6 +41,18 @@
 
 - [Immobilier et retraite : le guide complet](https://www.capitalretraite.com/guide/immobilier-et-retraite-guide-complet): location directe, LMNP, SCPI, démembrement.
 
+## Protéger son épargne
+- [Hub : protéger son épargne (garanties, risques, inflation, impôts)](https://www.capitalretraite.com/proteger-son-epargne)
+- [Garantie des dépôts : 100 000 € par banque, et si elle fait faillite ?](https://www.capitalretraite.com/guide/garantie-des-depots-100000-euros-fgdr-banque-faillite)
+- [Assurance-vie : que se passe-t-il si l'assureur fait faillite ?](https://www.capitalretraite.com/guide/garantie-assurance-vie-fgap-faillite-assureur)
+- [Garantie des titres : PEA, compte-titres et faillite du courtier](https://www.capitalretraite.com/guide/garantie-des-titres-pea-compte-titres-faillite-courtier)
+- [Fonds en euros ou unités de compte : où est vraiment le risque ?](https://www.capitalretraite.com/guide/fonds-euros-ou-unites-de-compte-ou-est-le-risque)
+- [Protéger son épargne de l'inflation : ce qui joue sur le pouvoir d'achat](https://www.capitalretraite.com/guide/proteger-son-epargne-de-l-inflation)
+- [Diversifier son épargne : combien de contrats, quelle répartition ?](https://www.capitalretraite.com/guide/diversifier-son-epargne-combien-de-contrats-quelle-repartition)
+- [Nouvelle taxe, blocage de l'assurance-vie : ce qui peut changer, ce qui protège](https://www.capitalretraite.com/guide/risques-fiscaux-reglementaires-epargne-taxe-blocage-assurance-vie)
+- [Sécuriser son capital avant la retraite : le glissement progressif](https://www.capitalretraite.com/guide/securiser-son-capital-avant-la-retraite-glissement-progressif)
+- [Mon épargne est-elle protégée ? La check-list en 12 points](https://www.capitalretraite.com/guide/mon-epargne-est-elle-protegee-checklist)
+
 ## Mentions
 - Contenu à vocation pédagogique ; tout investissement comporte un risque de perte en capital.
 - [Mentions légales](https://www.capitalretraite.com/mentions-legales)

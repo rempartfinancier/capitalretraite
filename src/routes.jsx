@@ -11,6 +11,16 @@ import { FAQ as FAQ_RISQUES } from "./lib/capitalisation-faq/risques.js";
 import { FAQ as FAQ_FISCALITE } from "./lib/capitalisation-faq/fiscalite.js";
 import { FAQ as FAQ_STATUTS } from "./lib/capitalisation-faq/statuts.js";
 import { FAQ as FAQ_PLAN } from "./lib/capitalisation-faq/plan.js";
+import { FAQ as FAQ_P_HUB } from "./lib/proteger-faq/hub.js";
+import { FAQ as FAQ_P_DEPOTS } from "./lib/proteger-faq/depots.js";
+import { FAQ as FAQ_P_AV } from "./lib/proteger-faq/av.js";
+import { FAQ as FAQ_P_TITRES } from "./lib/proteger-faq/titres.js";
+import { FAQ as FAQ_P_FONDS_EUROS } from "./lib/proteger-faq/fonds-euros.js";
+import { FAQ as FAQ_P_INFLATION } from "./lib/proteger-faq/inflation.js";
+import { FAQ as FAQ_P_DIVERSIFIER } from "./lib/proteger-faq/diversifier.js";
+import { FAQ as FAQ_P_FISCAL } from "./lib/proteger-faq/fiscal.js";
+import { FAQ as FAQ_P_SECURISER } from "./lib/proteger-faq/securiser.js";
+import { FAQ as FAQ_P_CHECKLIST } from "./lib/proteger-faq/checklist.js";
 
 export const SITE_URL = "https://www.capitalretraite.com";
 
@@ -1662,6 +1672,152 @@ export const routesMeta = [
       ["Accueil", "/"],
       ["Guides", "/guides"],
       ["Grille de notation PER, assurance-vie, PEA, SCPI", "/guide/choisir-per-assurance-vie-courtier-pea-scpi-grille-de-notation"],
+    ],
+  },
+  {
+    path: "/proteger-son-epargne",
+    title: "Protéger son épargne : garanties, risques, inflation, impôts",
+    h1: "Protéger son épargne : garanties, risques et réflexes utiles",
+    description:
+      "Banque, assureur ou courtier défaillant, krach, inflation, nouvelle taxe : ce qui protège votre épargne, ses limites et les guides pour aller plus loin.",
+    datePublished: "2026-12-05",
+    dateModified: "2026-12-05",
+    faq: FAQ_P_HUB,
+    breadcrumb: [["Accueil", "/"], ["Protéger son épargne", "/proteger-son-epargne"]],
+  },
+  {
+    path: "/guide/garantie-des-depots-100000-euros-fgdr-banque-faillite",
+    title: "Garantie des dépôts : 100 000 € par banque, faillite",
+    h1: "Garantie des dépôts : 100 000 € par banque, et si elle fait faillite ?",
+    description:
+      "Garantie des dépôts (FGDR) : plafond de 100 000 € par banque, comptes couverts ou non, délai d'indemnisation, cas des comptes joints et de l'assurance-vie.",
+    datePublished: "2026-12-05",
+    dateModified: "2026-12-05",
+    faq: FAQ_P_DEPOTS,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Protéger son épargne", "/proteger-son-epargne"],
+      ["Garantie des dépôts : 100 000 € par banque", "/guide/garantie-des-depots-100000-euros-fgdr-banque-faillite"],
+    ],
+  },
+  {
+    path: "/guide/garantie-assurance-vie-fgap-faillite-assureur",
+    title: "Assurance-vie : faillite de l'assureur et garantie FGAP",
+    h1: "Assurance-vie : que se passe-t-il si l'assureur fait faillite ?",
+    description:
+      "Que devient une assurance-vie si l'assureur fait faillite ? Garantie FGAP, plafonds, actifs cantonnés, contrats luxembourgeois, ce qui reste exposé.",
+    datePublished: "2026-12-05",
+    dateModified: "2026-12-05",
+    faq: FAQ_P_AV,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Protéger son épargne", "/proteger-son-epargne"],
+      ["Assurance-vie : faillite de l'assureur, FGAP", "/guide/garantie-assurance-vie-fgap-faillite-assureur"],
+    ],
+  },
+  {
+    path: "/guide/garantie-des-titres-pea-compte-titres-faillite-courtier",
+    title: "Garantie des titres : PEA, compte-titres, faillite courtier",
+    h1: "Garantie des titres : PEA, compte-titres et faillite du courtier",
+    description:
+      "Faillite de la banque ou du courtier : garantie des titres du PEA et du compte-titres, plafonds, délais, ce qui n'est pas couvert (la baisse de valeur).",
+    datePublished: "2026-12-05",
+    dateModified: "2026-12-05",
+    faq: FAQ_P_TITRES,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Protéger son épargne", "/proteger-son-epargne"],
+      ["Garantie des titres : PEA et compte-titres", "/guide/garantie-des-titres-pea-compte-titres-faillite-courtier"],
+    ],
+  },
+  {
+    path: "/guide/fonds-euros-ou-unites-de-compte-ou-est-le-risque",
+    title: "Fonds en euros ou unités de compte : où est le risque ?",
+    h1: "Fonds en euros ou unités de compte : où est vraiment le risque ?",
+    description:
+      "Fonds en euros et unités de compte : qui garantit quoi, quels risques réels (assureur, perte en capital, rendement), exemple chiffré et limites.",
+    datePublished: "2026-12-05",
+    dateModified: "2026-12-05",
+    faq: FAQ_P_FONDS_EUROS,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Protéger son épargne", "/proteger-son-epargne"],
+      ["Fonds euros ou unités de compte : le risque", "/guide/fonds-euros-ou-unites-de-compte-ou-est-le-risque"],
+    ],
+  },
+  {
+    path: "/guide/proteger-son-epargne-de-l-inflation",
+    title: "Protéger son épargne de l'inflation : ce qui compte",
+    h1: "Protéger son épargne de l'inflation : ce qui joue sur le pouvoir d'achat",
+    description:
+      "Inflation et épargne : pouvoir d'achat, rendement réel, livrets, fonds euros, actions, immobilier, exemple chiffré sur 20 ans, sans promesse.",
+    datePublished: "2026-12-05",
+    dateModified: "2026-12-05",
+    faq: FAQ_P_INFLATION,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Protéger son épargne", "/proteger-son-epargne"],
+      ["Protéger son épargne de l'inflation", "/guide/proteger-son-epargne-de-l-inflation"],
+    ],
+  },
+  {
+    path: "/guide/diversifier-son-epargne-combien-de-contrats-quelle-repartition",
+    title: "Diversifier son épargne : combien de contrats, quelle part",
+    h1: "Diversifier son épargne : combien de contrats, quelle répartition ?",
+    description:
+      "Diversifier son épargne : établissements, plafonds de garantie, nombre de contrats, classes d'actifs et trois scénarios de répartition, sans conseil.",
+    datePublished: "2026-12-05",
+    dateModified: "2026-12-05",
+    faq: FAQ_P_DIVERSIFIER,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Protéger son épargne", "/proteger-son-epargne"],
+      ["Diversifier son épargne : contrats, répartition", "/guide/diversifier-son-epargne-combien-de-contrats-quelle-repartition"],
+    ],
+  },
+  {
+    path: "/guide/risques-fiscaux-reglementaires-epargne-taxe-blocage-assurance-vie",
+    title: "Nouvelle taxe, blocage assurance-vie : ce qui peut changer",
+    h1: "Nouvelle taxe, blocage de l'assurance-vie : ce qui peut changer, ce qui protège",
+    description:
+      "Nouvelle taxe sur l'épargne ? Blocage de l'assurance-vie (loi Sapin 2) ? Ce qui peut changer, ce qui protège (antériorité fiscale), exemples datés.",
+    datePublished: "2026-12-05",
+    dateModified: "2026-12-05",
+    faq: FAQ_P_FISCAL,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Protéger son épargne", "/proteger-son-epargne"],
+      ["Taxe, blocage de l'assurance-vie : ce qui change", "/guide/risques-fiscaux-reglementaires-epargne-taxe-blocage-assurance-vie"],
+    ],
+  },
+  {
+    path: "/guide/securiser-son-capital-avant-la-retraite-glissement-progressif",
+    title: "Sécuriser son capital avant la retraite : glissement",
+    h1: "Sécuriser son capital avant la retraite : le glissement progressif",
+    description:
+      "Sécuriser son capital avant la retraite : glissement progressif, séquence des rendements, exemple chiffré, réserve de retraits, limites et inflation.",
+    datePublished: "2026-12-05",
+    dateModified: "2026-12-05",
+    faq: FAQ_P_SECURISER,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Protéger son épargne", "/proteger-son-epargne"],
+      ["Sécuriser son capital avant la retraite", "/guide/securiser-son-capital-avant-la-retraite-glissement-progressif"],
+    ],
+  },
+  {
+    path: "/guide/mon-epargne-est-elle-protegee-checklist",
+    title: "Mon épargne est-elle protégée ? Check-list en 12 points",
+    h1: "Mon épargne est-elle protégée ? La check-list en 12 points",
+    description:
+      "Mon épargne est-elle protégée ? 12 points à vérifier : garanties par établissement, plafonds, délais, assureur, titres, liquidité, inflation, fiscalité.",
+    datePublished: "2026-12-05",
+    dateModified: "2026-12-05",
+    faq: FAQ_P_CHECKLIST,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Protéger son épargne", "/proteger-son-epargne"],
+      ["Mon épargne est-elle protégée ? Check-list", "/guide/mon-epargne-est-elle-protegee-checklist"],
     ],
   },
   {
