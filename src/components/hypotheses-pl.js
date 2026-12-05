@@ -164,7 +164,6 @@ export const PL_S04 = {
   majorationComplPct: 1.25, // % par trimestre après 65 ans (plafond 25 %)
   reversion: { complementairePct: 60, basePct: 54, mariageMinAns: 2 }, // %
   cumulPlafondPass: 1, // PASS : plafond des revenus d'activité si le taux plein n'est pas atteint partout
-  exemple: { annees: 35, revenu: 90000, base: 13735, complementaire: 53225 }, // exemple CAVEC : départ à 65 ans, € bruts / an
 };
 export const PL_S05 = {
   // Légifrance : décret n° 2025-1076 du 10 novembre 2025 (art. 12, 13 et 14, section des auxiliaires médicaux) ;
