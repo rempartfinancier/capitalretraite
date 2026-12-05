@@ -19,8 +19,82 @@
 // Convention de modification : n'éditer QUE son propre bloc. Les blocs sont volontairement
 // vides au départ ; ne pas les supprimer, ne pas les réordonner.
 
-export const IND_S01 = {};
-export const IND_S02 = {};
+export const IND_S01 = {
+  // Artisans (TNS) — barèmes 2026. Sources : service-public.gouv.fr (entreprendre), fiches F33841 (vérifiée le 13 mai 2026)
+  // et F23369 (vérifiée le 14 octobre 2026) ; Cnav, circulaires 2025-31 (22/12/2025), 2025-33 (23/12/2025) et 2026-07 (05/03/2026) ;
+  // INSEE, Insee Références « Emploi et revenus des indépendants » (éd. 2025, fiche 1.11) ; DREES, « Les retraités et les retraites » (éd. 2026).
+  // Consultées le 6 décembre 2026 (urssaf.fr inaccessible : barèmes lus sur service-public.gouv.fr, qui les reprend).
+  source: "service-public.gouv.fr (F33841, F23369) ; Cnav, circulaires 2025-31, 2025-33 et 2026-07 ; INSEE (2025) ; DREES (2026) — consultés le 6 décembre 2026",
+  annee: 2026,
+  tauxBase: 17.87, // % — retraite de base, jusqu'à 1 PASS (2026)
+  tauxBaseAuDela: 0.72, // % — retraite de base, au-delà de 1 PASS (2026)
+  cotisationMinimaleBase: 967, // € — cotisation minimale retraite de base (2026)
+  assietteMinimaleBase: 5409, // € — assiette minimale retraite de base (450 × SMIC horaire 12,02 €)
+  tauxRci1: 8.1, // % — retraite complémentaire RCI, tranche 1 (2026)
+  tauxRci2: 9.1, // % — RCI, tranche 2 (2026)
+  plafondRci1: 44286, // € — limite de la tranche 1 du RCI (2026)
+  plafondRci2: 192240, // € — limite de la tranche 2 du RCI (4 PASS 2026)
+  pass2026: 48060, // € — PASS 2026
+  tauxPleinPct: 50, // % — taux plein de la retraite de base
+  meilleuresAnnees: 25, // années retenues pour le revenu annuel moyen
+  smicHoraire2026: 12.02, // € brut au 1er janvier 2026 (décret 2025-1228)
+  heuresParTrimestre: 150, // heures de SMIC pour valider un trimestre
+  revenuTrimestre: 1803, // € de revenu cotisé pour 1 trimestre (2026)
+  revenuQuatreTrimestres: 7212, // € de revenu cotisé pour 4 trimestres (2026)
+  valeurServicePointRci: 1.347, // € — valeur de service du point RCI au 1er janvier 2026
+  valeurAchatPointRci: 21.726, // € — valeur d'achat du point RCI en 2026
+  ageTauxPleinAuto: 67, // ans — taux plein sans condition de durée
+  pensionMoyenneDroitDirect2024: 1752, // € brut/mois — tous retraités, tous régimes (DREES, fin 2024)
+  pensionMoyenneArtisansCommercants2020: 1230, // € brut/mois — anciens artisans et commerçants, droit direct, tous régimes (INSEE, fin 2020)
+  pensionMoyenneToutRetraites2020: 1540, // € brut/mois — ensemble des retraités fin 2020 (INSEE)
+  microServicesArtisanalTaux: 21.2, // % du chiffre d'affaires — prestations artisanales BIC (service-public F23369)
+  microVenteTaux: 12.3, // % du chiffre d'affaires — vente de marchandises
+  complementTnsPct: 15, // % — complément de déduction PER des TNS sur la fraction du bénéfice entre 1 et 8 PASS (BOFiP BOI-IR-BASE-20-50-20)
+  secondePensionPlafondPassPct: 5, // % du PASS — plafond de la seconde pension en cumul (Assurance retraite)
+  ages: [
+    ["1964", "62 ans et 9 mois", 170],
+    ["1965 (janvier à mars)", "62 ans et 9 mois", 170],
+    ["1965 (avril à décembre)", "63 ans", 171],
+    ["1966", "63 ans et 3 mois", 172],
+    ["1967", "63 ans et 6 mois", 172],
+    ["1968", "63 ans et 9 mois", 172],
+    ["1969 et après", "64 ans", 172],
+  ], // retraites à effet à partir du 1er septembre 2026 (Cnav, circulaire 2026-07, annexe 1 ; service-public.gouv.fr, A18825)
+};
+export const IND_S02 = {
+  // Sources (consultées le 6 décembre 2026) : service-public.gouv.fr, entreprendre.service-public.gouv.fr fiche F33841
+  // (« vérifié le 13 mai 2026 ») ; circulaires Cnav 2025-31 (22/12/2025), 2025-33 (23/12/2025), 2026-07 (05/03/2026) sur
+  // legislation.lassuranceretraite.fr ; DREES « Les retraités et les retraites » éd. 2026 ; INSEE fiche ERI2025-F11 ;
+  // CGI art. 154 bis ; BOFiP BOI-IR-BASE-20-50-20. PASS, âge légal, fermeture du Madelin : importés (hypotheses.js, PL_S11).
+  source: "Service-public (F33841), circulaires Cnav 2025-31, 2025-33 et 2026-07, DREES (éd. 2026), INSEE (fiche 1.11), CGI art. 154 bis, BOFiP BOI-IR-BASE-20-50-20",
+  annee: 2026,
+  tauxBaseJusquaPass: 17.87, // % — cotisation retraite de base, revenu jusqu'à 1 PASS (2026)
+  tauxBaseAuDela: 0.72, // % — cotisation retraite de base au-delà de 1 PASS (2026)
+  cotisationBaseMinimale: 967, // € — cotisation minimale de retraite de base (2026)
+  tauxRciTranche1: 8.1, // % — retraite complémentaire des indépendants (RCI), jusqu'à 44 286 €
+  tauxRciTranche2: 9.1, // % — RCI, de 44 286 € à 4 PASS
+  seuilRciTranche1: 44286, // € — plafond de la tranche 1 du RCI (circulaire Cnav 2025-31)
+  valeurServicePointRci: 1.347, // € — valeur de service du point RCI au 1er janvier 2026
+  valeurAchatPointRci: 21.726, // € — valeur d'achat (revenu de référence) du point RCI au 1er janvier 2026
+  tauxPleinBase: 50, // % — taux plein de la retraite de base
+  nbAnneesRam: 25, // années — meilleures années retenues pour le revenu annuel moyen
+  decoteSurcoteParTrimestre: 1.25, // % — décote et surcote par trimestre
+  ageTauxPleinAuto: 67, // ans — taux plein automatique
+  cotisationTrimestres: [[1, 322], [2, 644], [3, 967], [4, 1289]], // [trimestres validés, cotisation de base annuelle minimale en €] (2026)
+  abattementAssiette: 26, // % — abattement forfaitaire de la réforme de l'assiette sociale (cotisations 2025 et suivantes)
+  dureeAssurance: [
+    ["Génération 1964", 170],
+    ["Génération 1965 (janvier à mars)", 170],
+    ["Génération 1965 (avril à décembre)", 171],
+    ["Génération 1966 et suivantes", 172],
+  ], // trimestres — durée requise pour le taux plein, retraites prenant effet à compter du 1er septembre 2026 (Cnav 2026-07)
+  pensionMoyenneInseeArtisansCommercants: 1230, // € bruts par mois — INSEE, fin 2020, droit direct, tous régimes, anciens artisans-commerçants
+  pensionMoyenneInseeAnnee: 2020,
+  pensionMoyenneDreesTous: 1752, // € bruts par mois — DREES, fin 2024, droit direct, tous retraités résidant en France
+  // Exemple illustratif (hypothèses pédagogiques, pas une projection ni un cas réel)
+  exempleRevenu: 30000, // € — revenu annuel de référence, supposé constant et inférieur au PASS
+  exempleAnnees: 40, // années de cotisation au même revenu, valeurs du point supposées constantes
+};
 export const IND_S03 = {
   // Sources : entreprendre.service-public.gouv.fr, fiches F23369 (retraite du micro-entrepreneur, vérifiée le 14 octobre 2026),
   // F37353 (régime micro-social, vérifiée le 21 février 2026), F36611 (cumul retraité et micro-entrepreneur, vérifiée le
