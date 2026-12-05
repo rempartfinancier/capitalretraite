@@ -535,7 +535,20 @@ export const PL_S18 = {
 };
 export const PL_S19 = {};
 export const PL_S20 = {};
-export const PL_S21 = {};
+export const PL_S21 = {
+  // Valeurs reprises du bloc PL_S11 (service-public.gouv.fr, fiche F34982, vérifiée le 12 octobre 2026 ; consultée le 5 décembre 2026).
+  source: PL_S11.source,
+  dateFermetureMadelin: PL_S11.dateFermetureMadelin,
+  fraisTransfertMadelinMaxPct: PL_S11.fraisTransfertMadelinMaxPct, // %
+  anneesFraisTransfertMadelin: PL_S11.anneesFraisTransfertMadelin, // années
+  delaiTransfertMadelinMois: PL_S11.delaiTransfertMadelinMois, // mois
+};
 export const PL_S22 = {};
 export const PL_S23 = {};
-export const PL_S24 = {};
+export const PL_S24 = {
+  // Comparatif des enveloppes : aucun chiffre propre. Les valeurs (fiscalité, abattements, frais, SCPI, LMNP, transmission)
+  // sont lues dans hypotheses.js (FISCALITE, AV_RACHAT, TRANSMISSION, IMMO, PER_PLAFOND) et dans PL_S11 (fermeture du Madelin).
+  // Seule la date de relecture des sources officielles est propre à cette page.
+  source: "service-public.gouv.fr (fiches F34982, F22414, F2329) ; ASPIM, communiqués du 10 février et du 5 août 2026 ; AMF, guide « Investir dans une SCPI » ; impots.gouv.fr (consultés en décembre 2026)",
+  dateConsultation: "décembre 2026",
+};
