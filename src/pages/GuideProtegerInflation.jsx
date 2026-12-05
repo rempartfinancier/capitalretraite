@@ -91,7 +91,7 @@ export default function GuideProtegerInflation() {
               ["livrets", "Les livrets réglementés suivent-ils l'inflation ?"],
               ["fonds-euros", "Les fonds en euros battent-ils l'inflation ?"],
               ["actions-immo", "Actions et immobilier : quelle protection ?"],
-              ["tableau", "Tableau : mécanismes et limites"],
+              ["tableau", "Quels placements résistent à l'inflation, avec quelles limites ?"],
               ["crise", "Où mettre son argent en cas de crise ou de krach ?"],
               ["faq", "Questions fréquentes"],
               ["synthese", "Notre analyse, en synthèse"],
@@ -193,11 +193,11 @@ export default function GuideProtegerInflation() {
             un plafond de {euros(V.livretAPlafond)}, selon Service-Public.
           </Reponse>
           <p>
-            Le Livret A offre une disponibilité immédiate et un capital garanti par la banque et par l'État. Le taux
+            Le Livret A offre une disponibilité immédiate et un capital garanti par l'État et couvert par la garantie des dépôts. Le taux
             évolue au rythme des révisions. Le LEP est à {pct(V.lepTaux)} et le CEL à{" "}
             {pct(V.celTaux)} sur la même période, selon Service-Public. La limite est double : le plafond de dépôt,
-            et un taux qui peut rester sous l'inflation. Sur la garantie des dépôts bancaires, voir{" "}
-            <a href="/guide/garantie-des-depots-100000-euros-fgdr-banque-faillite">le guide dédié</a>.
+            et un taux qui peut rester sous l'inflation. Ce qui se passe si la banque fait défaut est détaillé dans le guide{" "}
+            <a href="/guide/garantie-des-depots-100000-euros-fgdr-banque-faillite">garantie des dépôts : 100 000 € par banque</a>.
           </p>
           {/* À VÉRIFIER : plafonds LDDS (12 000 €) et LEP (10 000 €) non confirmés en source primaire : non cités. */}
 
@@ -227,7 +227,13 @@ export default function GuideProtegerInflation() {
             <a href="/guide/avis-fonds-euros-etf-monde-scpi-retraite">fonds euros, ETF monde, SCPI</a>.
           </p>
 
-          <h2 id="tableau">Tableau : mécanismes et limites</h2>
+          <h2 id="tableau">Quels placements résistent à l'inflation, et avec quelles limites ?</h2>
+          <Reponse>
+            Aucune famille de placements ne protège à coup sûr le pouvoir d'achat. Les livrets ont un taux révisé selon
+            une règle liée à l'inflation, sans toujours la compenser, et restent plafonnés ; le fonds en euros garantit
+            des euros, pas des prix ; actions et immobilier peuvent suivre l'inflation à long terme, avec de fortes
+            variations et des risques propres.
+          </Reponse>
           <Tableau
             legende="Familles de placements face à l'inflation : mécanisme possible et limites (sans prédiction)"
             colonnes={["Placement", "Mécanisme possible", "Limites"]}
@@ -258,8 +264,8 @@ export default function GuideProtegerInflation() {
           <h2 id="crise">Où mettre son argent en cas de crise ou de krach ?</h2>
           <Reponse>
             Aucun support n'est sans risque en toutes circonstances. En cas de crise, les liquidités sur livrets restent
-            disponibles, avec la garantie de la banque ou de l'État dans leurs limites ; les fonds en euros sont
-            garantis par l'assureur ; les actions peuvent baisser. Le choix dépend de l'horizon et de la capacité à
+            disponibles, avec la garantie du FGDR ou de l'État dans leurs limites ; le capital des fonds en euros est
+            garanti par l'assureur ; les actions peuvent baisser. Le choix dépend de l'horizon et de la capacité à
             supporter une perte.
           </Reponse>
           <p>
@@ -273,8 +279,8 @@ export default function GuideProtegerInflation() {
           <p>
             Pour le cas particulier d'une baisse des marchés peu avant le départ en retraite, et ce que les règles
             permettent ou non de faire, lisez{" "}
-            <a href="/guide/krach-avant-la-retraite-que-faire">krach avant la retraite : que faire ?</a>. Selon votre
-            situation, aucun conseil général ne peut remplacer une analyse personnalisée.
+            <a href="/guide/krach-avant-la-retraite-que-faire">krach avant la retraite : que faire ?</a>. Cette page
+            reste générale : elle ne remplace pas une analyse de votre situation.
           </p>
 
           <ARetenir
@@ -294,7 +300,7 @@ export default function GuideProtegerInflation() {
             L'inflation agit lentement mais se cumule : sur {ANS} ans, un écart de quelques points par an change
             nettement le pouvoir d'achat final. Aucun support ne règle seul la question : les livrets et les fonds en
             euros offrent un capital garanti en euros, les actions et l'immobilier un potentiel de long terme avec des
-            risques propres. Mieux vaut connaître, pour chaque somme, son rôle, son horizon et ses limites.
+            risques propres. L'enjeu est de connaître, pour chaque somme, son rôle, son horizon et ses limites.
           </p>
           <p>
             Pour tester vos hypothèses, utilisez le <a href="/simulateur-retraite">simulateur de retraite</a> ou, si vous

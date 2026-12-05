@@ -2019,14 +2019,15 @@ export const V7_PROTEGER = {
   exempleInflation: { capital: 100000, annees: 20, inflationsPct: [1, 2, 3], rendementsNominauxPct: [1.7, 2.63] },
   exempleDiversification: { patrimoine: 250000, banqueUnique: 250000, deuxBanques: [125000, 125000], troisEtablissements: [100000, 100000, 50000] },
   exempleRepartitions: [
-    { nom: "Prudent", liquidites: 30, fondsEuros: 50, ucDiversifiees: 15, autres: 5 },
-    { nom: "Équilibré", liquidites: 15, fondsEuros: 35, ucDiversifiees: 40, autres: 10 },
-    { nom: "Dynamique", liquidites: 10, fondsEuros: 20, ucDiversifiees: 55, autres: 15 },
+    // Libellés neutres (exposition aux marchés) plutôt que « prudent / équilibré / dynamique », pour éviter toute lecture « profil d'investisseur ».
+    { nom: "Exposition faible", liquidites: 30, fondsEuros: 50, ucDiversifiees: 15, autres: 5 },
+    { nom: "Exposition intermédiaire", liquidites: 15, fondsEuros: 35, ucDiversifiees: 40, autres: 10 },
+    { nom: "Exposition élevée", liquidites: 10, fondsEuros: 20, ucDiversifiees: 55, autres: 15 },
   ], // parts en % d'un patrimoine financier : scénarios d'illustration, pas une allocation recommandée
   exempleSecurisation: { capital: 300000, baissePct: 30, partsActionsPct: [70, 50, 30], rendementReelEuros: 0.5, rendementReelActions: 4 }, // %
   exempleBlocage: { encoursAv: 100000, rachatDemande: 20000 }, // €
-  // PLF 2027 art. 6 (statut au 5 décembre 2026 : volet recettes rejeté à l'Assemblée le 4 novembre 2026, vote solennel du Sénat prévu le 9 décembre 2026, rien d'adopté) — source presse spécialisée, À VÉRIFIER
-  plf2027Statut: "au 5 décembre 2026, le volet recettes du projet de loi de finances pour 2027 n'est pas adopté",
+  // PLF 2027 art. 6 (statut au 5 décembre 2026 : volet recettes rejeté à l'Assemblée le 4 novembre 2026 ; selon la presse spécialisée, art. 6 amendé puis première partie adoptés par le Sénat les 25 et 29 novembre 2026 ; vote sur l'ensemble prévu le 9 décembre 2026 ; rien d'adopté définitivement) — source presse spécialisée, À VÉRIFIER
+  plf2027Statut: "au 5 décembre 2026, le volet recettes du projet de loi de finances pour 2027 n'est pas définitivement adopté",
   sources: {
     fgdrDepots: { label: "FGDR — Comptes et livrets bancaires : quelles sont mes garanties ?", url: "https://www.garantiedesdepots.fr/fr/connaitre-mes-garanties/je-detiens-des-comptes-et-des-livrets-bancaires-quelles-sont-mes-garanties" },
     fgdrTitres: { label: "FGDR — Je possède des titres : quelles sont mes garanties ?", url: "https://www.garantiedesdepots.fr/fr/connaitre-mes-garanties/je-possede-des-titres" },

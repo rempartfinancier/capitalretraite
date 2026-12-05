@@ -77,7 +77,7 @@ export default function GuideRisquesFiscauxReglementaires() {
               ["anteriorite", "L'antériorité fiscale protège-t-elle les anciens contrats ?"],
               ["protege", "Qu'est-ce qui protège l'épargnant des changements de règles ?"],
               ["reagir", "Comment réagir à une annonce de réforme ?"],
-              ["tableau", "Tableau : ce qui est en vigueur, ce qui est un projet"],
+              ["tableau", "Qu'est-ce qui est en vigueur, et qu'est-ce qui n'est qu'un projet ?"],
               ["pour-qui", "Pour qui ces sujets comptent le plus"],
               ["faq", "Questions fréquentes"],
               ["synthese", "Notre analyse, en synthèse"],
@@ -125,11 +125,11 @@ export default function GuideRisquesFiscauxReglementaires() {
 
           <h2 id="blocage">Peut-on bloquer l'assurance-vie ?</h2>
           <Reponse>
-            Oui, la loi le permet dans un cadre précis : l'article 21 de la loi Sapin 2 (2016) autorise le Haut Conseil de
+            Oui, la loi le permet dans un cadre précis : la loi Sapin 2 du 9 décembre 2016 autorise le Haut Conseil de
             stabilité financière à limiter temporairement certaines opérations, dont le paiement des rachats, en cas de menace
             grave pour la stabilité financière. À notre connaissance, aucune décision de ce type n'a été prise depuis 2016.
           </Reponse>
-          {/* À VÉRIFIER : « jamais utilisé » issu d'une source secondaire (8 nov. 2026), aucune source officielle HCSF/Banque de France ; numéro d'article (art. 21 loi Sapin 2 selon le brief ; art. 49 selon une source secondaire) à confirmer sur Légifrance. */}
+          {/* À VÉRIFIER : « jamais utilisé » issu d'une source secondaire (8 nov. 2026), aucune source officielle HCSF/Banque de France ; numéro d'article retiré du texte (art. 49 de la loi n° 2016-1691 selon plusieurs sources secondaires ; « art. 21 bis » était la numérotation du projet) ; à confirmer sur Légifrance avant de le citer. */}
           <Definition terme="HCSF">
             Haut Conseil de stabilité financière : instance présidée par le ministre de l'Économie, qui réunit notamment la
             Banque de France, l'ACPR et l'AMF. Il surveille les risques pour la stabilité financière.
@@ -189,7 +189,8 @@ export default function GuideRisquesFiscauxReglementaires() {
             Ce qu'il faut en retenir : une telle mesure affecte la <em>disponibilité</em> de l'argent, pas son existence.
             Pendant la période, la valeur des unités de compte continue d'évoluer, à la hausse ou à la baisse. Le risque est donc
             double pour qui aurait besoin d'une somme précise : une attente et, pour les unités de compte, une variation de valeur.
-            C'est une raison de garder, selon sa situation, une réserve disponible hors assurance-vie, comme le détaille la{" "}
+            C'est l'une des raisons pour lesquelles certains épargnants gardent, selon leur situation, une réserve disponible
+            hors assurance-vie, comme le détaille la{" "}
             <a href="/guide/mon-epargne-est-elle-protegee-checklist">check-list de l'épargne protégée</a>.
           </p>
 
@@ -255,11 +256,11 @@ export default function GuideRisquesFiscauxReglementaires() {
             <li>Faire le point à tête reposée, par exemple une fois par an.</li>
           </ul>
 
-          <h2 id="tableau">Tableau : ce qui est en vigueur, ce qui est un projet</h2>
+          <h2 id="tableau">Qu'est-ce qui est déjà en vigueur, et qu'est-ce qui n'est qu'un projet ?</h2>
           <Reponse>
-            En vigueur : les prélèvements sociaux à {pct(PS_AUTRES)} sur la plupart des revenus du capital et à {pct(PS_AV)}
+            En vigueur : les prélèvements sociaux à {pct(PS_AUTRES)} sur la plupart des revenus du capital et à {pct(PS_AV)}{" "}
             sur l'assurance-vie, et le dispositif de limitation temporaire de la loi Sapin 2. En projet : les mesures du
-            projet de loi de finances pour 2027, non adoptées à la date de rédaction.
+            projet de loi de finances pour 2027, non définitivement adoptées à la date de rédaction.
           </Reponse>
           <Tableau
             colonnes={["Sujet", "Statut au " + V7.maj, "Où vérifier"]}
@@ -274,7 +275,7 @@ export default function GuideRisquesFiscauxReglementaires() {
           <ARetenir
             points={[
               `En 2026, les prélèvements sociaux sont à ${pct(PS_AUTRES)} sur la plupart des revenus du capital ; ils restent à ${pct(PS_AV)} sur l'assurance-vie, selon les sources consultées.`,
-              `Le projet de loi de finances pour 2027 n'est pas adopté : ${V7.plf2027Statut}.`,
+              `${V7.plf2027Statut.charAt(0).toUpperCase() + V7.plf2027Statut.slice(1)}.`,
               "La loi Sapin 2 prévoit une limitation temporaire et encadrée des rachats, décidée par le HCSF ; à notre connaissance, jamais appliquée.",
               "Un tel blocage affecte la disponibilité de l'argent, pas son existence ; il diffère des limitations de retrait d'une SCPI.",
               "Aucun avantage fiscal n'est figé : suivre les textes plutôt que les rumeurs, et ne pas décider dans la panique.",
@@ -284,7 +285,7 @@ export default function GuideRisquesFiscauxReglementaires() {
           <h2 id="pour-qui">Pour qui ces sujets comptent-ils le plus ?</h2>
           <p>
             Le risque de règles pèse surtout sur ceux qui comptent sur un avantage précis ou sur une disponibilité immédiate de
-            l'épargne. Le bloc ci-dessous décrit des situations où il mérite attention, et d'autres où il est secondaire.
+            l'épargne ; pour d'autres profils, il reste un sujet de veille plutôt que d'action.
           </p>
           <PourQui
             pour={[
@@ -310,8 +311,8 @@ export default function GuideRisquesFiscauxReglementaires() {
             laisser passer le temps de la réflexion. Ces réflexes ne suppriment aucun risque : ils en limitent les effets.
           </p>
           <p>
-            Pour poursuivre, voir la fiscalité de la{" "}
-            <a href="/guide/retraite-par-capitalisation-guide-complet">retraite par capitalisation</a>, les{" "}
+            Pour poursuivre, voir le{" "}
+            <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet de la retraite par capitalisation</a>, les{" "}
             <a href="/guide/inconvenients-retraite-par-capitalisation">inconvénients de la capitalisation</a> et le guide sur{" "}
             <a href="/guide/assurance-vie-garantie-repartir-plusieurs-contrats">la répartition sur plusieurs contrats</a>. Vous pouvez
             aussi, si vous le souhaitez, en discuter lors du <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>.

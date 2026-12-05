@@ -103,7 +103,7 @@ export default function GuideDiversifierEpargne() {
           <Reponse>
             Selon les sites du FGDR et du FGAP consultés en décembre 2026 : {euros(PD)} par client et par établissement pour
             les dépôts, {euros(V.titresPlafond)} pour les titres, et {euros(PA)} par personne et par assureur pour
-            l'assurance-vie, tous contrats confondus. Ces plafonds sont distincts ; ils ne s'additionnent pas entre eux.
+            l'assurance-vie, tous contrats confondus. Ces plafonds sont distincts et se cumulent, chacun pour sa catégorie.
           </Reponse>
           <Tableau
             legende={`Plafonds de garantie (selon les sites du FGDR et du FGAP, consultés en décembre 2026)`}
@@ -193,9 +193,9 @@ export default function GuideDiversifierEpargne() {
 
           <h2 id="cas-ecole">Quels sont les trois cas d'école de répartition ?</h2>
           <Reponse>
-            Trois répartitions d'illustration, prudente, équilibrée et dynamique, montrent l'écart entre des profils sur{" "}
-            {euros(D.patrimoine)}. Ce sont des cas d'école pour comprendre les ordres de grandeur de chaque profil, jamais une allocation
-            recommandée : le bon équilibre dépend de chaque situation.
+            Trois répartitions d'illustration, à exposition faible, intermédiaire et élevée aux marchés, montrent l'écart de
+            risque sur {euros(D.patrimoine)}. Ce sont des cas d'école pour comprendre des ordres de grandeur, ni une allocation
+            recommandée ni un profil d'investisseur : la répartition adaptée dépend de chaque situation.
           </Reponse>
           <Tableau
             legende={`Trois répartitions d'illustration d'un patrimoine financier de ${euros(D.patrimoine)} (cas d'école, pas une recommandation)`}
@@ -220,6 +220,12 @@ export default function GuideDiversifierEpargne() {
           </p>
 
           <h2 id="erreurs">Quelles erreurs fréquentes éviter ?</h2>
+          <Reponse>
+            La plus répandue consiste à croire que plusieurs contrats chez un même assureur multiplient la garantie.
+            Suivent la confusion entre diversification et protection contre les baisses de marché, l'oubli des frais
+            cumulés et le manque de suivi : contrats délaissés, clauses bénéficiaires périmées, règles fiscales qui
+            évoluent.
+          </Reponse>
           <ul>
             <li>Croire que plusieurs contrats chez le même assureur multiplient la garantie.</li>
             <li>Confondre diversification et protection contre la perte de marché : les plafonds de garantie ne couvrent pas les baisses de valeur.</li>

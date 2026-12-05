@@ -47,7 +47,7 @@ export const FAQ = [
   },
   {
     q: "Que faire si les marchés baissent juste avant la retraite ?",
-    a: `Relire le plan prévu à l'avance, puiser dans la réserve plutôt que vendre à bas prix, réduire temporairement les retraits si le budget le permet. Reporter le départ de quelques mois ou reprendre une activité en cumul emploi-retraite peut aussi aider. Le détail chiffré est dans notre guide sur le krach juste avant la retraite.`,
+    a: `Il n'existe pas de réponse unique. Les approches couramment décrites consistent à relire le plan prévu à l'avance, à puiser dans une réserve plutôt qu'à vendre à bas prix, ou à réduire temporairement les retraits si le budget le permet. Reporter le départ ou recourir au cumul emploi-retraite sont d'autres options, sous conditions. Le détail chiffré est dans notre guide sur le krach juste avant la retraite.`,
   },
   {
     q: "Combien d'années de retraits faut-il mettre de côté ?",

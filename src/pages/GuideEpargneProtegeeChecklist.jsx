@@ -35,12 +35,6 @@ const scenarios = [
   ["Deux établissements", EX.deuxBanques],
   ["Trois établissements", EX.troisEtablissements],
 ];
-const lignesExemple = scenarios.map(([nom, soldes]) => [
-  nom,
-  soldes.map((x) => euros(x)).join(" + "),
-  euros(somme(soldes) - nonCouvert(soldes)),
-  euros(nonCouvert(soldes)),
-]);
 
 const lignesRecap = [
   [
@@ -88,7 +82,7 @@ export default function GuideEpargneProtegeeChecklist() {
           <span className="eyebrow">Guide · Protéger son épargne · Check-list</span>
           <h1>Mon épargne est-elle protégée ? La check-list en 12 points</h1>
           <p className="sub">
-            Publié le 5 décembre 2026 · mis à jour le 5 décembre 2026
+            Publié le {V.maj} · mis à jour le {V.maj}
           </p>
         </div>
       </section>
@@ -121,8 +115,8 @@ export default function GuideEpargneProtegeeChecklist() {
               ["tableau", "Que devient mon argent si ma banque, mon assureur ou mon courtier est défaillant ?"],
               ["limites", "Quels risques les garanties ne couvrent-elles pas ? (points 7 à 10)"],
               ["structure", "Clause bénéficiaire et concentration : que vérifier ? (points 11 et 12)"],
-              ["exemple", "Exemple chiffré : un même patrimoine réparti de trois façons"],
-              ["non-dit", "Ce que cette liste ne dit pas"],
+              ["exemple", "Quelle part de mes dépôts serait couverte selon leur répartition ?"],
+              ["non-dit", "Que ne dit pas cette check-list ?"],
               ["faq", "Questions fréquentes"],
               ["synthese", "Notre analyse, en synthèse"],
             ]}
@@ -140,11 +134,11 @@ export default function GuideEpargneProtegeeChecklist() {
           <p>
             Dressez la liste de vos comptes, contrats et portefeuilles avec, pour chacun, le nom de la banque,
             de l'assureur ou du courtier. Une banque ou un assureur dont le siège est dans un autre pays de
-            l'Union européenne relève en principe du système de garantie de son pays d'origine.{" "}
+            l'Union européenne relève en principe des protections prévues par son pays d'origine.{" "}
             {/* À VÉRIFIER : courtier étranger, garantie du pays du siège, contrat par contrat. */}
             Pour un courtier étranger, la garantie dépend aussi du pays du siège : elle se vérifie contrat par
-            contrat. Selon le FGAP, les assureurs dont le siège est dans un autre État de l'UE ne sont pas
-            couverts par ce fonds. Sur ce point, voir aussi{" "}
+            contrat. Côté assurance-vie, le FGAP écarte de son champ les compagnies établies dans un autre
+            État de l'UE. Sur ce point, voir aussi{" "}
             <a href="/guide/assurance-vie-luxembourgeoise">l'assurance-vie luxembourgeoise</a>.
           </p>
 
@@ -159,12 +153,13 @@ export default function GuideEpargneProtegeeChecklist() {
 
           <h3>3. Comptes joints et dépôts temporaires : lesquels s'appliquent ?</h3>
           <p>
-            Sur un compte joint, les dépôts sont répartis à parts égales entre cotitulaires, sauf clause
-            contraire, et la part de chacun s'ajoute à ses dépôts personnels. Les sommes reçues moins de{" "}
-            {V.depotsTemporairesMois} mois avant la défaillance (vente d'un logement, héritage, capital de
-            retraite, indemnité de rupture de contrat de travail) bénéficient d'un plafond relevé du montant de
-            l'opération, jusqu'à {euros(V.depotsTemporairesMax)} supplémentaires par événement. Ce relèvement est
-            limité dans le temps : il ne remplace pas une répartition réfléchie.
+            Vérifiez deux cas particuliers. Un compte joint est partagé à parts égales entre cotitulaires, sauf
+            clause contraire, et chaque part rejoint les dépôts personnels de son titulaire. Une somme exceptionnelle
+            arrivée depuis moins de {V.depotsTemporairesMois} mois (vente, succession, capital de départ en retraite) relève le
+            plafond, jusqu'à {euros(V.depotsTemporairesMax)} de plus par événement, mais pour un temps seulement. Les
+            règles détaillées sont dans le guide dépôts, sections{" "}
+            <a href="/guide/garantie-des-depots-100000-euros-fgdr-banque-faillite#joint">compte joint</a> et{" "}
+            <a href="/guide/garantie-des-depots-100000-euros-fgdr-banque-faillite#temporaires">dépôts temporaires</a>.
           </p>
 
           <h3>4. Les titres : à quel plafond, et que devient le compte espèces ?</h3>
@@ -196,8 +191,8 @@ export default function GuideEpargneProtegeeChecklist() {
           <h3>6. Quels délais d'indemnisation faut-il connaître ?</h3>
           <p>
             Selon les sites officiels consultés en décembre 2026 : {V.depotsDelaiJoursOuvrables} jours ouvrables
-            pour les dépôts, {V.titresDelaiMois} mois pour les titres, {V.fgapDelaiMois} mois pour le FGAP, qui
-            verse au liquidateur après réception de sa demande. Ce sont des délais maximaux annoncés. Ils supposent
+            pour les dépôts, {V.titresDelaiMois} mois pour les titres une fois le montant dû établi, {V.fgapDelaiMois} mois pour le FGAP, qui
+            verse au liquidateur après réception de sa demande. Ce sont des délais annoncés. Ils supposent
             que la procédure ait été déclenchée par les autorités, ce qui laisse une période d'indisponibilité à
             anticiper dans votre trésorerie.
           </p>
@@ -237,29 +232,28 @@ export default function GuideEpargneProtegeeChecklist() {
             Disponibilité et protection sont deux sujets distincts. Un PER est en principe bloqué jusqu'à la retraite,
             des parts de SCPI ne se revendent pas à volonté, et une assurance-vie peut voir ses rachats encadrés dans
             des circonstances exceptionnelles. {/* À VÉRIFIER : durée exacte du blocage prévu par la loi Sapin 2 (CMF L. 631-2-1), non confirmée en source primaire ; « aucune décision à ce jour » issu d'une source secondaire. */}
-            Une loi de 2016 permet en effet de limiter temporairement les rachats en cas de menace grave pour le
-            système financier, pour une durée limitée et renouvelable, avec recours possible devant le Conseil
-            d'État ; à notre connaissance, aucune décision de ce type n'a été prise depuis. Voir{" "}
-            <a href="/guide/risques-fiscaux-reglementaires-epargne-taxe-blocage-assurance-vie">ce qui peut changer, ce qui protège</a>.
+            Ce dernier cas renvoie à la loi Sapin 2 de 2016, jamais appliquée à notre connaissance : qui décide,
+            pour combien de temps et avec quels recours est expliqué dans{" "}
+            <a href="/guide/risques-fiscaux-reglementaires-epargne-taxe-blocage-assurance-vie">nouvelle taxe, blocage de l'assurance-vie : ce qui peut changer</a>.
           </p>
 
           <h3>9. Quel effet l'inflation a-t-elle sur le pouvoir d'achat ?</h3>
           <p>
-            Selon l'INSEE, l'inflation a été de {pct(V.inflation[2025])} en moyenne en 2025 (après {pct(V.inflation[2024])} en
-            2024), puis de {pct(V.inflation.octobre2026)} sur un an en octobre 2026 et de{" "}
-            {pct(V.inflation.novembre2026Provisoire)} sur un an en novembre 2026 (résultat provisoire). Le Livret A
-            rémunère {pct(V.livretATaux)} jusqu'au 31 janvier 2027, et le rendement moyen des fonds en euros 2025
-            est de {pct(V.fondsEurosRendement2025)} selon l'ACPR, net de frais de gestion et avant impôts : un
-            constat passé, pas un taux futur. Comparés à une inflation de {pct(V.inflation.novembre2026Provisoire)}, ces taux
-            laissent apparaître un rendement réel négatif sur un an pour le Livret A. Détails dans le guide{" "}
+            Comparez le rendement de chaque support à la hausse des prix. Les prix ont augmenté de{" "}
+            {pct(V.inflation.novembre2026Provisoire)} sur un an en novembre 2026 (estimation provisoire de l'INSEE),
+            après {pct(V.inflation.octobre2026)} en octobre, {pct(V.inflation[2025])} en moyenne en 2025 et{" "}
+            {pct(V.inflation[2024])} en 2024. Face à ce chiffre, le Livret A à {pct(V.livretATaux)} (jusqu'au 31
+            janvier 2027) affiche un rendement réel négatif sur un an ; les fonds en euros ont servi{" "}
+            {pct(V.fondsEurosRendement2025)} en moyenne en 2025 selon l'ACPR, net de frais de gestion et avant
+            impôts, ce qui ne dit rien des taux futurs. Détails dans le guide{" "}
             <a href="/guide/proteger-son-epargne-de-l-inflation">protéger son épargne de l'inflation</a>.
           </p>
 
           <h3>10. Quelle fiscalité s'applique, et peut-elle changer ?</h3>
           <p>
-            Les prélèvements sociaux sont de {pct(PS.assuranceVie)} sur les gains d'assurance-vie et de{" "}
-            {pct(PS.cto)} sur la plupart des autres revenus du capital. Les règles fiscales peuvent être modifiées
-            par une loi de finances, en principe pour l'avenir. Pour le projet de loi de finances pour 2027,{" "}
+            Notez, pour chaque enveloppe, le taux qui s'applique aujourd'hui : {pct(PS.assuranceVie)} de
+            prélèvements sociaux sur les gains d'assurance-vie, {pct(PS.cto)} sur la plupart des autres revenus du
+            capital. Une loi de finances peut modifier ces règles, en principe pour l'avenir. Pour la suite,{" "}
             {V.plf2027Statut} : nous ne présumons pas de son contenu final. Voir la{" "}
             <a href="/guide/fiscalite-retraite-par-capitalisation-per-assurance-vie-pea">fiscalité par enveloppe</a>
             {" "}et, pour le contexte, les{" "}
@@ -290,32 +284,33 @@ export default function GuideEpargneProtegeeChecklist() {
             <a href="/guide/diversifier-son-epargne-combien-de-contrats-quelle-repartition">
               diversifier son épargne : combien de contrats, quelle répartition
             </a>
-            . Le tableau suivant illustre l'effet sur les plafonds.
+            . La section suivante en donne l'ordre de grandeur.
           </p>
 
-          <h2 id="exemple">Exemple chiffré : un même patrimoine réparti de trois façons</h2>
+          <h2 id="exemple">Quelle part de mes dépôts serait couverte selon leur répartition ?</h2>
           <Reponse>
             Pour un patrimoine de {euros(EX.patrimoine)} placé uniquement en dépôts bancaires, la part couverte
             par le FGDR varie de {euros(somme(scenarios[0][1]) - nonCouvert(scenarios[0][1]))} à{" "}
             {euros(somme(scenarios[2][1]) - nonCouvert(scenarios[2][1]))} selon qu'il est réparti sur un, deux
             ou trois établissements, dépôts seuls, sans dépôt temporaire. Illustration du principe « un plafond par établissement », pas une recommandation.
           </Reponse>
-          <Tableau
-            colonnes={["Répartition", "Soldes par établissement", "Part couverte", "Part au-delà du plafond"]}
-            lignes={lignesExemple}
-            legende="Illustration fictive : dépôts seuls, comptes individuels, établissements distincts, aucun dépôt temporaire."
-          />
           <p>
-            Hypothèses : plafond de {euros(V.depotsPlafond)} par client et par établissement, appliqué à chaque
-            solde ; calcul : part couverte = somme des soldes, plafonnés chacun à {euros(V.depotsPlafond)} ; part
-            non couverte = patrimoine moins part couverte. Des établissements appartenant à un même groupe peuvent
-            ne former qu'une seule entité agréée : cela se vérifie. Ce calcul ne tient compte ni des frais, ni de la
-            fiscalité, ni de l'inflation, ni des dépôts temporaires, et ne dit pas quelle répartition convient.
+            Le calcul détaillé, avec ses hypothèses et la comparaison avec le plafond du FGAP, figure dans le guide{" "}
+            <a href="/guide/diversifier-son-epargne-combien-de-contrats-quelle-repartition#exemple">diversifier son
+            épargne : l'exemple chiffré par établissement</a> ; le guide{" "}
+            <a href="/guide/garantie-des-depots-100000-euros-fgdr-banque-faillite#exemple">garantie des dépôts</a> le
+            décline pour les seuls comptes et livrets. Des établissements d'un même groupe peuvent ne former qu'une
+            seule entité agréée : cela se vérifie.
           </p>
 
-          <h2 id="non-dit">Ce que cette liste ne dit pas</h2>
+          <h2 id="non-dit">Que ne dit pas cette check-list ?</h2>
+          <Reponse>
+            C'est un outil de repérage, pas un conseil : elle ne prédit aucune défaillance, ne choisit ni répartition
+            ni établissement à votre place et ne présume pas des lois à venir. Les montants cités restent à confirmer
+            sur les sites du FGDR et du FGAP et dans vos propres contrats.
+          </Reponse>
           <ul>
-            <li>Elle ne prédit aucune défaillance : ces événements sont rares et encadrés, sans qu'on puisse en exclure.</li>
+            <li>Elle ne prédit aucune défaillance : ces événements sont rares et encadrés, sans qu'on puisse les exclure.</li>
             <li>Elle ne tient pas compte de votre situation, de vos objectifs, ni de votre tolérance au risque.</li>
             <li>Elle ne dit pas quelle répartition ou quel établissement choisir : aucune recommandation de produit.</li>
             <li>Elle ne remplace ni les sites officiels du FGDR et du FGAP, ni votre contrat, ni un professionnel agréé.</li>

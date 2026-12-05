@@ -8,7 +8,7 @@ export const FAQ = [
   },
   {
     q: "Que se passe-t-il si mon assureur fait faillite ?",
-    a: `Pour l'assurance-vie, le FGAP intervient jusqu'à ${euros(V.fgapPlafond)} par personne et par assureur défaillant, tous contrats confondus, selon son site consulté en décembre 2026. Le calcul se fait sur la valeur de rachat. Une assurance-vie souscrite via une banque reste un contrat avec l'assureur : la faillite de la banque ne la modifie pas.`,
+    a: `Pour l'assurance-vie, le FGAP intervient jusqu'à ${euros(V.fgapPlafond)} par personne et par assureur défaillant, tous contrats confondus, selon son site consulté en décembre 2026. Le calcul se fait sur la valeur de rachat. Peu importe le guichet de souscription : c'est la santé de l'assureur, et non celle de la banque distributrice, qui compte.`,
   },
   {
     q: "Peut-on perdre de l'argent sur une assurance-vie ?",
@@ -17,7 +17,7 @@ export const FAQ = [
   {
     q: "L'État peut-il bloquer l'assurance-vie ?",
     // À VÉRIFIER : durée exacte du blocage (Légifrance, CMF L. 631-2-1) et « aucune décision à ce jour » (source secondaire).
-    a: "Une loi de 2016 permet, en cas de menace grave et caractérisée pour le système financier, de limiter temporairement les rachats. La mesure est décidée par une autorité encadrée, pour une durée limitée et renouvelable, avec un recours possible devant le Conseil d'État. À notre connaissance, aucune décision de ce type n'a été prise depuis cette loi.",
+    a: "Une loi de 2016 permet, en cas de menace grave et caractérisée pour le système financier, de limiter temporairement les rachats. La mesure relève du Haut Conseil de stabilité financière, pour une durée limitée et renouvelable, avec un recours possible devant le Conseil d'État. À notre connaissance, aucune décision de ce type n'a été prise depuis cette loi.",
   },
   {
     q: "Comment protéger son épargne de l'inflation ?",
@@ -25,14 +25,14 @@ export const FAQ = [
   },
   {
     q: "Une nouvelle taxe sur l'épargne est-elle prévue ?",
-    a: `Les règles fiscales peuvent changer par une loi de finances. Concernant le projet de loi de finances pour 2027, ${V.plf2027Statut}, et son contenu final reste inconnu. Les prélèvements sociaux sont déjà passés à ${pct(FISCALITE.prelevementsSociaux.cto)} sur la plupart des revenus du capital en 2026, l'assurance-vie restant à ${pct(FISCALITE.prelevementsSociaux.assuranceVie)}.`,
+    a: `Les règles fiscales peuvent changer par une loi de finances. Pour la suite, ${V.plf2027Statut}, et son contenu final reste inconnu. Les prélèvements sociaux sont déjà passés à ${pct(FISCALITE.prelevementsSociaux.cto)} sur la plupart des revenus du capital en 2026, l'assurance-vie restant à ${pct(FISCALITE.prelevementsSociaux.assuranceVie)}.`,
   },
   {
     q: "Comment sécuriser son épargne avant la retraite ?",
-    a: "Les approches courantes consistent à réduire progressivement la part exposée aux marchés à l'approche du départ, à garder une réserve de liquidités pour les premières années de retraits et à vérifier les plafonds de garantie par établissement. Rien n'élimine le risque : le bon dosage dépend de votre horizon, de vos besoins et de votre tolérance à la baisse.",
+    a: "Trois leviers reviennent souvent : alléger par étapes la part investie en actions quand le départ se rapproche, conserver de quoi financer les premières années de retraits sans vendre, et vérifier que chaque établissement reste sous son plafond de garantie. Aucun ne supprime le risque ; leur dosage dépend de votre horizon, de vos besoins et de votre tolérance à la baisse.",
   },
   {
     q: "Les garanties couvrent-elles une baisse des marchés ?",
-    a: "Non. Les fonds de garantie interviennent lorsqu'un établissement ne peut plus rembourser ses clients, pas lorsque la valeur d'un placement baisse. Un krach, une baisse des unités de compte ou des parts de SCPI relève du risque de marché, que l'épargnant porte seul. Seules des règles de contrat, comme un capital garanti sur un fonds en euros, s'y appliquent.",
+    a: "Non. Les fonds de garantie interviennent lorsqu'un établissement ne peut plus rembourser ses clients, pas lorsque la valeur d'un placement baisse. Un krach, une baisse des unités de compte ou des parts de SCPI relève du risque de marché, que l'épargnant porte seul. Seules des règles de contrat, comme la garantie du capital d'un fonds en euros par l'assureur, s'y appliquent.",
   },
 ];

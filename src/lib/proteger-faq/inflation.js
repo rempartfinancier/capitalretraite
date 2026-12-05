@@ -14,11 +14,11 @@ export const FAQ = [
   },
   {
     q: "Le Livret A suit-il l'inflation ?",
-    a: `Le taux du Livret A est révisé selon une règle de calcul qui tient compte de l'inflation, mais il ne la compense pas toujours. Il est de ${pct(V.livretATaux)} du 1er août 2026 au 31 janvier 2027, selon Service-Public, alors que l'inflation d'octobre 2026 était de ${pct(V.inflation.octobre2026)} sur un an. Le plafond est de ${euros(V.livretAPlafond)}.`,
+    a: `En partie seulement. Sa formule de révision intègre l'inflation, mais le taux obtenu peut rester en dessous : ${pct(V.livretATaux)} du 1er août 2026 au 31 janvier 2027 selon Service-Public, pour des prix en hausse de ${pct(V.inflation.octobre2026)} sur un an en octobre 2026. Les versements sont en outre limités à ${euros(V.livretAPlafond)}.`,
   },
   {
     q: "Où en est l'inflation en France en 2026 ?",
-    a: `Selon l'INSEE, l'inflation sur un an était de ${pct(V.inflation.octobre2026)} en octobre 2026 et, d'après le résultat provisoire, de ${pct(V.inflation.novembre2026Provisoire)} en novembre 2026, le résultat définitif étant attendu le 11 décembre 2026. La moyenne annuelle était de ${pct(V.inflation[2025])} en 2025 et de ${pct(V.inflation[2024])} en 2024. Ces chiffres passés ne disent rien de l'avenir.`,
+    a: `Après une année 2025 d'inflation faible (${pct(V.inflation[2025])} en moyenne, contre ${pct(V.inflation[2024])} en 2024), les prix ont accéléré. L'INSEE mesure une hausse des prix sur un an de ${pct(V.inflation.octobre2026)} en octobre 2026, puis de ${pct(V.inflation.novembre2026Provisoire)} en novembre selon son estimation provisoire, à confirmer le 11 décembre 2026. Ces relevés ne permettent pas de prévoir la suite.`,
   },
   {
     q: "Un fonds en euros bat-il l'inflation ?",
@@ -29,7 +29,7 @@ export const FAQ = [
     a: `À inflation constante, ${euros(capital)} ne conservent après ${annees} ans qu'un pouvoir d'achat d'environ ${euros(pouvoirAchat(V.exempleInflation.inflationsPct[1]))} d'aujourd'hui à ${pct(V.exempleInflation.inflationsPct[1])} par an, ${euros(pouvoirAchat(V.exempleInflation.inflationsPct[0]))} à ${pct(V.exempleInflation.inflationsPct[0])} et ${euros(pouvoirAchat(V.exempleInflation.inflationsPct[2]))} à ${pct(V.exempleInflation.inflationsPct[2])}. Illustration sans rendement du capital, pas une prévision.`,
   },
   {
-    q: "Où mettre son argent en cas de crise ou de krach ?",
-    a: "Aucun support n'est sans risque en toutes circonstances. Les livrets restent disponibles, avec la garantie de la banque et de l'État dans leurs limites, les fonds en euros sont garantis par l'assureur, tandis que les actions peuvent baisser. Le choix dépend de l'horizon et de la capacité à supporter une perte : aucune réponse générale n'existe.",
+    q: "Quel placement privilégier quand crise et inflation se combinent ?",
+    a: "Il n'existe pas de refuge universel. Une méthode simple consiste à séparer l'argent nécessaire à court terme, logé sur des supports disponibles et garantis dans leurs limites (livrets, fonds en euros), de celui qui peut attendre et supporter des baisses. Pour chaque somme, il reste à savoir qui garantit quoi et jusqu'où.",
   },
 ];

@@ -90,7 +90,7 @@ export default function GuideGarantieAssuranceVie() {
               ["actifs", "Les actifs de l'assureur sont-ils protégés ?"],
               ["uc", "Les unités de compte sont-elles garanties ?"],
               ["sure", "Mon assurance-vie est-elle sûre ?"],
-              ["tableau", "Tableau : ce qui est couvert, ce qui ne l'est pas"],
+              ["tableau", "Récapitulatif : qu'est-ce que le FGAP couvre, ou non ?"],
               ["pour-qui", "Pour qui ces mécanismes comptent le plus"],
               ["faq", "Questions fréquentes"],
               ["synthese", "Notre analyse, en synthèse"],
@@ -246,11 +246,9 @@ export default function GuideGarantieAssuranceVie() {
           </Reponse>
           <p>
             Il faut séparer deux risques. Le risque de l'assureur concerne sa capacité à payer. Le risque de marché
-            concerne la valeur des supports, qui peut baisser sans qu'aucun assureur soit en cause. Sur un fonds en euros, le
-            capital est garanti par l'assureur ; sur une unité de compte, seul le nombre de parts est conservé, et la
-            valeur de la part peut baisser, selon Service-Public. La part des unités de compte dans les provisions des
-            assureurs représentait {pct(V7.ucPartProvisions2025)} fin 2025, selon France Assureurs. Pour comparer les deux
-            supports, voir le guide{" "}
+            concerne la valeur des supports, qui peut baisser sans qu'aucun assureur soit en cause. La part des unités de
+            compte dans les provisions des assureurs représentait {pct(V7.ucPartProvisions2025)} fin 2025, selon France
+            Assureurs. Ce que garantit chaque support (capital, nombre de parts, euro-croissance) est comparé dans le guide{" "}
             <a href="/guide/fonds-euros-ou-unites-de-compte-ou-est-le-risque">fonds en euros ou unités de compte : où est le risque ?</a>
           </p>
 
@@ -270,7 +268,7 @@ export default function GuideGarantieAssuranceVie() {
             en fait un point parmi douze.
           </p>
 
-          <h2 id="tableau">Tableau : ce qui est couvert, ce qui ne l'est pas</h2>
+          <h2 id="tableau">Récapitulatif : qu'est-ce que le FGAP couvre, et qu'est-ce qu'il laisse de côté ?</h2>
           <Reponse>
             Le FGAP couvre la valeur de rachat d'un contrat d'assurance de personnes dans la limite du plafond, si l'assureur
             est agréé en France. Il ne couvre ni la baisse de valeur des unités de compte, ni les assureurs de siège européen hors

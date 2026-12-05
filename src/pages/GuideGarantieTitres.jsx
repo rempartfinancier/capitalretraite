@@ -61,13 +61,13 @@ export default function GuideGarantieTitres() {
           </EnBref>
 
           <p>
-            Dans un cas fictif, une épargnante a ouvert un PEA et un compte-titres auprès d'un courtier en ligne, pour
-            investir une partie de son capital retraite. Elle se demande ce qui arriverait si ce courtier disparaissait :
-            ses actions disparaîtraient-elles avec lui ? Ce guide explique la différence entre la propriété des titres et
-            la garantie, ce que couvrent les plafonds, et ce qui reste hors de toute garantie. Il s'inscrit dans l'espace{" "}
-            <a href="/proteger-son-epargne">protéger son épargne</a> et complète la réflexion sur les{" "}
-            <a href="/retraite-par-capitalisation">risques de la retraite par capitalisation</a> (voir le{" "}
-            <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet</a>).
+            Une épargnante (cas fictif) investit une partie de son capital retraite via un PEA et un compte-titres
+            ouverts chez un courtier en ligne. Une question l'inquiète : si ce courtier disparaissait, ses actions
+            partiraient-elles avec lui ? Ce guide distingue la propriété des titres et la garantie, précise ce que
+            couvrent les plafonds et ce qui reste hors de toute garantie. Il appartient à l'espace{" "}
+            <a href="/proteger-son-epargne">protéger son épargne</a> et s'articule avec le{" "}
+            <a href="/retraite-par-capitalisation">hub retraite par capitalisation</a> et son{" "}
+            <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet</a>.
           </p>
 
           <Sommaire
@@ -290,9 +290,10 @@ export default function GuideGarantieTitres() {
             ne remplace le jugement porté sur le risque de marché lui-même.
           </p>
           <p>
-            Pour situer vos placements en titres dans votre projet de retraite, vous pouvez utiliser notre{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> puis, si vous le souhaitez, en parler lors du{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>. Pour une vue d'ensemble de l'espace, voir la{" "}
+            Pour mesurer la place de votre PEA et de votre compte-titres dans votre future retraite, le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a> fournit un ordre de grandeur, et le{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet d'en discuter si vous le souhaitez.
+            Pour passer en revue l'ensemble de vos établissements, utilisez la{" "}
             <a href="/guide/mon-epargne-est-elle-protegee-checklist">check-list : mon épargne est-elle protégée ?</a>
           </p>
 

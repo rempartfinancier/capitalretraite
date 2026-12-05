@@ -21,11 +21,11 @@ export const CALC = { D, PD, PA, SCENARIOS };
 export const FAQ = [
   {
     q: "Combien de contrats d'assurance-vie peut-on avoir ?",
-    a: "À notre connaissance, aucune règle générale ne limite le nombre de contrats d'assurance-vie qu'une personne peut détenir. Les limites sont pratiques : chaque contrat a ses frais, ses supports et ses démarches, et la clause bénéficiaire est à suivre contrat par contrat. Multiplier les contrats n'améliore la garantie que s'ils sont chez des assureurs différents.",
+    a: "Autant qu'on le souhaite, à notre connaissance : aucune règle générale n'en fixe le nombre. Ce qui freine, ce sont les frais propres à chaque contrat, les démarches et les clauses bénéficiaires à tenir à jour une par une. Côté garantie, un contrat de plus n'apporte un plafond supplémentaire que s'il est ouvert chez un autre assureur.",
   },
   {
     q: "Plusieurs contrats chez le même assureur multiplient-ils la garantie ?",
-    a: `Non. Selon le site du FGAP consulté en décembre 2026, le plafond de ${euros(PA)} s'apprécie par personne et par assureur défaillant, tous contrats confondus. Deux contrats chez le même assureur partagent donc un seul plafond. Pour augmenter le montant couvert, il faut des contrats chez des assureurs distincts, avec les coûts et la complexité que cela suppose.`,
+    a: `Non. Selon le site du FGAP consulté en décembre 2026, le plafond de ${euros(PA)} s'apprécie par personne et par assureur défaillant, tous contrats confondus. Deux contrats chez le même assureur partagent donc un seul plafond. Seuls des contrats chez des assureurs distincts augmentent le montant couvert, avec les coûts et la complexité que cela suppose.`,
   },
   {
     q: "Faut-il ouvrir plusieurs comptes bancaires pour dépasser 100 000 € ?",
@@ -33,11 +33,11 @@ export const FAQ = [
   },
   {
     q: "Que veut dire diversifier son épargne ?",
-    a: "C'est répartir son épargne entre plusieurs établissements, plusieurs enveloppes (assurance-vie, PEA, PER, livrets), plusieurs classes d'actifs (liquidités, fonds en euros, actions, immobilier) et plusieurs marchés. Chaque niveau répond à un risque différent. Diversifier réduit la dépendance à un seul facteur, sans supprimer le risque de perte en capital.",
+    a: "C'est éviter qu'un seul événement touche toute son épargne, en jouant sur quatre leviers : le choix des établissements, celui des enveloppes (assurance-vie, PEA, PER, livrets), la combinaison de classes d'actifs (liquidités, fonds en euros, actions, immobilier) et la variété des marchés. Le risque de perte en capital ne disparaît pas pour autant.",
   },
   {
     q: "Quelle répartition entre fonds en euros et unités de compte ?",
-    a: `Il n'existe pas de répartition valable pour tous. Notre page présente trois cas d'école, prudent, équilibré et dynamique, uniquement pour illustrer l'écart entre des profils. Par exemple, ${pct(V7_PROTEGER.exempleRepartitions[0].fondsEuros)} en fonds en euros dans le cas prudent. Ce n'est pas une allocation recommandée : elle dépend de l'horizon, des besoins et de la tolérance à la baisse.`,
+    a: `Il n'existe pas de répartition valable pour tous. Notre page présente trois cas d'école, à exposition faible, intermédiaire et élevée aux marchés, uniquement pour illustrer l'écart de risque. Par exemple, ${pct(V7_PROTEGER.exempleRepartitions[0].fondsEuros)} en fonds en euros dans le cas à exposition faible. Ce n'est ni une allocation recommandée ni un profil d'investisseur : la répartition dépend de l'horizon, des besoins et de la tolérance à la baisse.`,
   },
   {
     q: "Deux banques du même groupe comptent-elles pour deux plafonds ?",

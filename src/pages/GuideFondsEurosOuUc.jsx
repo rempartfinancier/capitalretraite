@@ -108,7 +108,7 @@ export default function GuideFondsEurosOuUc() {
 
           <h2 id="assureur">Que se passe-t-il si l'assureur défaille ?</h2>
           <Reponse>
-            Le contrat est repris par un liquidateur, et le FGAP peut indemniser les assurés sur la base de la valeur
+            Une procédure est conduite sous le contrôle de l'ACPR, et le FGAP peut indemniser les assurés sur la base de la valeur
             de rachat, dans la limite de {euros(V.fgapPlafond)} par personne et par assureur défaillant, tous contrats
             confondus, selon son site consulté en décembre 2026. Ces défaillances sont rares et encadrées.
           </Reponse>
@@ -126,7 +126,7 @@ export default function GuideFondsEurosOuUc() {
           <h2 id="pouvoir-achat">Le fonds en euros protège-t-il le pouvoir d'achat ?</h2>
           <Reponse>
             Pas nécessairement. Le capital est garanti en euros, pas en pouvoir d'achat : si l'inflation dépasse le
-            rendement, ce que l'on peut acheter avec le capital diminue. En 2025, le rendement moyen de {pct(RDT)}
+            rendement, ce que l'on peut acheter avec le capital diminue. En 2025, le rendement moyen de {pct(RDT)}{" "}
             dépassait l'inflation moyenne de {pct(V.inflation[2025])} ; en novembre 2026, l'inflation sur un an est
             provisoirement de {pct(V.inflation.novembre2026Provisoire)}.
           </Reponse>
@@ -155,8 +155,8 @@ export default function GuideFondsEurosOuUc() {
 
           <h2 id="uc">Quel est le risque des unités de compte ?</h2>
           <Reponse>
-            Sur une unité de compte, l'assureur ne garantit que le nombre de parts, pas leur valeur : celle-ci suit
-            les marchés et peut baisser, d'où un risque de perte en capital. En contrepartie, le potentiel de
+            Avec une unité de compte, la garantie de l'assureur porte sur la quantité de parts détenues, non sur leur
+            prix : celui-ci suit les marchés et peut baisser, d'où un risque de perte en capital. En contrepartie, le potentiel de
             rendement est plus élevé à long terme, sans que rien ne soit garanti.
           </Reponse>
           <p>

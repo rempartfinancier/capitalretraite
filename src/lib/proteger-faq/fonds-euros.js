@@ -15,7 +15,7 @@ export const FAQ = [
   },
   {
     q: "Qu'est-ce que l'euro-croissance et son capital est-il garanti ?",
-    a: "L'euro-croissance est un support d'assurance-vie qui combine une garantie partielle du capital et une part investie sur les marchés. Selon Service-Public, le capital est garanti à 100 % ou à 80 % lorsque le support est détenu au moins huit ans, selon les conditions du contrat. Avant cette durée, la garantie peut différer : vérifiez le contrat.",
+    a: "C'est un support intermédiaire entre fonds en euros et unités de compte : une partie de l'épargne est exposée aux marchés, l'autre sert à assurer une garantie au terme. D'après Service-Public, ce terme est d'au moins huit ans et la garantie porte sur 100 % ou 80 % du capital selon le contrat. Une sortie anticipée peut ne pas en bénéficier.",
   },
   {
     q: "Quel a été le rendement moyen des fonds en euros en 2025 ?",
@@ -23,7 +23,7 @@ export const FAQ = [
   },
   {
     q: "Que se passe-t-il pour mon fonds en euros si l'assureur fait faillite ?",
-    a: `Le FGAP peut indemniser les assurés sur la base de la valeur de rachat, dans la limite de ${euros(V.fgapPlafond)} par personne et par assureur défaillant, tous contrats confondus, selon son site consulté en décembre 2026. Le versement au liquidateur intervient dans les ${V.fgapDelaiMois} mois suivant sa demande. Plusieurs assureurs ont chacun leur plafond.`,
+    a: `La garantie de l'assureur cède alors la place à celle du FGAP, qui prend pour base la valeur de rachat et plafonne l'indemnité à ${euros(V.fgapPlafond)} par personne et par assureur défaillant (site consulté en décembre 2026). Le fonds règle le liquidateur dans les ${V.fgapDelaiMois} mois suivant sa demande. Détenir des contrats chez deux assureurs donne deux plafonds.`,
   },
   {
     q: "Les frais réduisent-ils le rendement d'un fonds en euros ?",

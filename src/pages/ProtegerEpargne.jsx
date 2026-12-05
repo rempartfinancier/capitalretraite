@@ -68,7 +68,7 @@ const RISQUES = [
     id: "marches",
     titre: "Les marchés s'effondrent",
     texte: [
-      "Aucun fonds de garantie ne couvre une baisse de valeur : le risque de marché est porté par l'épargnant. Sur une assurance-vie, le fonds en euros garantit le capital, les unités de compte non.",
+      "Aucun fonds de garantie ne couvre une baisse de valeur : le risque de marché est porté par l'épargnant. Sur une assurance-vie, le capital du fonds en euros est garanti par l'assureur, dans la limite de sa solvabilité ; celui des unités de compte ne l'est pas.",
       `Le rendement moyen des fonds en euros 2025 est de ${pct(V.fondsEurosRendement2025)} selon l'ACPR, net de frais de gestion et avant impôts : un constat passé, pas un taux futur.`,
     ],
     liens: [G_FONDS, "/guide/krach-avant-la-retraite-que-faire", "/guide/risques-retraite-par-capitalisation-inflation-krach-longevite"],
@@ -86,7 +86,7 @@ const RISQUES = [
     id: "regles",
     titre: "Une nouvelle taxe ou un blocage de l'assurance-vie",
     texte: [
-      `Les règles fiscales peuvent changer par une loi de finances. Les prélèvements sociaux sont de ${pct(PS.assuranceVie)} sur les gains d'assurance-vie et de ${pct(PS.cto)} sur la plupart des autres revenus du capital. Pour le projet de loi de finances pour 2027, ${V.plf2027Statut}.`,
+      `Les règles fiscales peuvent changer par une loi de finances. Les prélèvements sociaux sont de ${pct(PS.assuranceVie)} sur les gains d'assurance-vie et de ${pct(PS.cto)} sur la plupart des autres revenus du capital. Pour la suite, ${V.plf2027Statut}.`,
       // À VÉRIFIER : durée exacte du blocage Sapin 2 (CMF L. 631-2-1) et absence de décision à ce jour (source secondaire du 8 nov. 2026).
       "Une loi de 2016 permet de limiter temporairement les rachats en cas de menace grave pour le système financier, pour une durée limitée et renouvelable, avec recours possible devant le Conseil d'État. À notre connaissance, aucune décision de ce type n'a été prise depuis.",
     ],
@@ -139,8 +139,8 @@ const ENVELOPPES = [
 
 const lignesGaranties = [
   ["Comptes, livrets", "FGDR", `${euros(V.depotsPlafond)} par client et par établissement`, `${V.depotsDelaiJoursOuvrables} jours ouvrables`, "Le solde au-delà du plafond ; l'assurance-vie"],
-  ["Titres (PEA, compte-titres)", "FGDR", `${euros(V.titresPlafond)} par client et par établissement`, `${V.titresDelaiMois} mois`, "Baisse de valeur des titres ; litiges de gestion"],
-  ["Espèces d'un compte-titres chez une entreprise d'investissement", "FGDR", euros(V.titresEspecesEntrepriseInvestissement), `${V.titresDelaiMois} mois`, "Au-delà du plafond"],
+  ["Titres (PEA, compte-titres)", "FGDR", `${euros(V.titresPlafond)} par client et par établissement`, `${V.titresDelaiMois} mois après l'établissement du montant dû`, "Baisse de valeur des titres ; litiges de gestion"],
+  ["Espèces d'un compte-titres chez une entreprise d'investissement", "FGDR", euros(V.titresEspecesEntrepriseInvestissement), `${V.titresDelaiMois} mois après l'établissement du montant dû`, "Au-delà du plafond"],
   ["Assurance-vie, contrat de capitalisation", "FGAP", `${euros(V.fgapPlafond)} par personne et par assureur`, `${V.fgapDelaiMois} mois (versement au liquidateur)`, "Risque de marché des UC ; assureur dont le siège est hors de France dans l'UE"],
 ];
 
@@ -196,9 +196,9 @@ export default function ProtegerEpargne() {
           <Sommaire
             items={[
               ["risques", "Par peur ou par risque : où chercher la réponse ?"],
-              ["enveloppes", "Par enveloppe : comptes, assurance-vie, PEA, PER, immobilier"],
-              ["garanties", "Tableau récapitulatif des garanties"],
-              ["retraite", "Relier protection et retraite par capitalisation"],
+              ["enveloppes", "Par enveloppe : qu'est-ce qui change entre comptes, assurance-vie, PEA, PER et immobilier ?"],
+              ["garanties", "Quels plafonds et quels délais pour chaque garantie ?"],
+              ["retraite", "Comment relier protection et retraite par capitalisation ?"],
               ["faq", "Questions fréquentes"],
             ]}
           />
@@ -227,7 +227,7 @@ export default function ProtegerEpargne() {
 
       <section className="section" id="enveloppes">
         <div className="container">
-          <h2>Par enveloppe : ce qui change selon le support</h2>
+          <h2>Par enveloppe : qu'est-ce qui change selon le support ?</h2>
           <div className="card-grid">
             {ENVELOPPES.map((e) => (
               <div key={e.id} className="card" id={`enveloppe-${e.id}`}>
@@ -246,7 +246,7 @@ export default function ProtegerEpargne() {
 
       <section className="section section-ivoire" id="garanties">
         <div className="container prose">
-          <h2>Tableau récapitulatif des garanties</h2>
+          <h2>Quels plafonds et quels délais pour chaque garantie ?</h2>
           <Tableau
             colonnes={["Placement", "Organisme", "Plafond", "Délai", "Ce qui n'est pas couvert"]}
             lignes={lignesGaranties}
@@ -255,7 +255,7 @@ export default function ProtegerEpargne() {
           <p>
             Le plafond de {euros(V.fgapPlafondRentes)} du FGAP ne concerne que certaines rentes d'incapacité,
             d'invalidité et de décès : il ne s'applique pas à l'assurance-vie en général. Les délais indiqués sont
-            des maximaux annoncés. Pour le détail établissement par établissement, voir la{" "}
+            ceux annoncés par les fonds, chacun avec son point de départ. Pour le détail établissement par établissement, voir la{" "}
             <Link to={G_CHECKLIST}>check-list en 12 points</Link>.
           </p>
         </div>
@@ -263,7 +263,7 @@ export default function ProtegerEpargne() {
 
       <section className="section" id="retraite">
         <div className="container prose">
-          <h2>Relier protection et retraite par capitalisation</h2>
+          <h2>Comment relier protection et retraite par capitalisation ?</h2>
           <p>
             Constituer un capital pour la retraite expose à des risques que les garanties ne couvrent pas :
             marchés, inflation, longévité, règles fiscales. La protection se pense donc avec la démarche

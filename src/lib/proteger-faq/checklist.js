@@ -12,15 +12,15 @@ export const FAQ = [
   },
   {
     q: "Mes titres (PEA, compte-titres) sont-ils protégés si mon courtier fait faillite ?",
-    a: `Vous restez propriétaire de vos titres, qui ne font pas partie du bilan de l'établissement, selon l'AMF. Si l'établissement ne peut plus les restituer, la garantie des titres du FGDR joue jusqu'à ${euros(V.titresPlafond)} par client et par établissement. La baisse de valeur des titres n'est pas couverte. Pour un courtier étranger, la garantie dépend du pays du siège.`,
+    a: `D'abord parce qu'ils restent à vous : l'AMF rappelle que les titres des clients sont distincts du bilan de l'intermédiaire. Ensuite, si ce dernier ne peut plus les rendre, le FGDR indemnise jusqu'à ${euros(V.titresPlafond)} par client et par établissement. Ni l'un ni l'autre ne compense une chute des cours, et un courtier étranger relève du système de son pays de siège.`,
   },
   {
     q: "L'assurance-vie est-elle protégée si l'assureur fait faillite ?",
-    a: `Le FGAP intervient, selon son site consulté en décembre 2026, jusqu'à ${euros(V.fgapPlafond)} par personne et par assureur défaillant, tous contrats confondus. L'indemnisation se calcule sur la valeur de rachat. Les assureurs dont le siège est dans un autre pays de l'Union européenne ne sont pas couverts par le FGAP.`,
+    a: `Oui, dans une limite : d'après le site du FGAP consulté en décembre 2026, chaque assuré peut récupérer jusqu'à ${euros(V.fgapPlafond)} auprès d'un même assureur défaillant, tous ses contrats additionnés, sur la base de leur valeur de rachat. Cette protection ne s'étend pas aux compagnies établies dans un autre État de l'Union européenne.`,
   },
   {
     q: "Quel est le délai pour être indemnisé ?",
-    a: `Selon les sites officiels consultés en décembre 2026 : ${V.depotsDelaiJoursOuvrables} jours ouvrables pour les dépôts à compter de leur indisponibilité, ${V.titresDelaiMois} mois pour les titres à compter de l'établissement de l'éligibilité et du montant, et ${V.fgapDelaiMois} mois pour le FGAP, qui verse au liquidateur après réception de sa demande. Ce sont des délais maximaux annoncés, pas des promesses de date.`,
+    a: `Il varie fortement selon le placement : quelques jours pour un compte bancaire (${V.depotsDelaiJoursOuvrables} jours ouvrables après l'indisponibilité), ${V.titresDelaiMois} mois pour des titres une fois le dossier établi, ${V.fgapDelaiMois} mois pour que le FGAP paie le liquidateur d'un assureur, qui règle ensuite les assurés. Ces durées, affichées par les sites officiels consultés en décembre 2026, sont des maximums annoncés.`,
   },
   {
     q: "Répartir son épargne entre plusieurs établissements change-t-il la garantie ?",

@@ -73,10 +73,10 @@ export default function GuideGarantieDepots() {
             courant, des livrets, un compte à terme. Il s'interroge sur ce qui se passerait si cette banque était un jour
             défaillante : tout est-il protégé, ou seulement une partie ? Ce guide décrit le mécanisme, ses limites et ses
             délais, sans dramatiser : la garantie des dépôts existe précisément pour encadrer cette situation. Il fait partie de
-            l'espace <a href="/proteger-son-epargne">protéger son épargne</a> et complète la réflexion sur les{" "}
-            <a href="/retraite-par-capitalisation">risques de la retraite par capitalisation</a>, dont la
-            défaillance d'un établissement fait partie (voir le{" "}
-            <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet</a>).
+            l'espace <a href="/proteger-son-epargne">protéger son épargne</a> et se rattache au{" "}
+            <a href="/retraite-par-capitalisation">hub retraite par capitalisation</a> : la défaillance d'un
+            établissement figure parmi les{" "}
+            <a href="/guide/risques-retraite-par-capitalisation-inflation-krach-longevite">risques de la retraite par capitalisation</a>.
           </p>
 
           <Sommaire
@@ -206,8 +206,8 @@ export default function GuideGarantieDepots() {
           </Reponse>
           <p>
             Dans l'intervalle, l'accès aux comptes peut être suspendu. Les besoins courants (loyer, charges, prélèvements)
-            sont à anticiper, ce qui plaide pour disposer, selon sa situation, d'une réserve accessible dans un second
-            établissement. L'indemnisation se fait dans les limites du plafond ; au-delà, le client devient créancier de la
+            sont à anticiper ; c'est pourquoi certains ménages conservent, selon leur situation, une réserve accessible dans
+            un second établissement. L'indemnisation se fait dans les limites du plafond ; au-delà, le client devient créancier de la
             banque dans la procédure de liquidation, pour un montant et un délai incertains. Les étapes sont détaillées sur la{" "}
             <a href={V.sources.fgdrProcedure.url} target="_blank" rel="noopener noreferrer">page procédure du FGDR</a>.
           </p>
@@ -215,8 +215,8 @@ export default function GuideGarantieDepots() {
           <h2 id="neobanques">Une banque en ligne ou une néobanque européenne est-elle couverte ?</h2>
           <Reponse>
             Pour la succursale d'une banque dont le siège est dans l'Espace économique européen, c'est en principe la
-            garantie du pays d'origine qui joue, avec un plafond harmonisé de {euros(PLAFOND)} dans l'Union. Une succursale
-            hors de l'EEE n'est pas couverte par le FGDR. Les fonds en monnaie électronique ne sont pas des dépôts.
+            garantie du pays d'origine qui joue, avec un plafond harmonisé de {euros(PLAFOND)} dans l'Union. Hors de l'EEE,
+            une succursale n'est couverte par le FGDR que si elle y adhère. Les fonds en monnaie électronique ne sont pas des dépôts.
           </Reponse>
           <p>
             Selon la fiche du FGDR sur les néobanques, le fonds n'agit alors qu'en relais pour les succursales d'établissements

@@ -68,8 +68,8 @@ export default function GuideSecuriserCapitalRetraite() {
             <a href="/guide/krach-avant-la-retraite-que-faire">krach juste avant la retraite : que faire</a>, et la question
             fonds en euros ou unités de compte est traitée dans{" "}
             <a href="/guide/assurance-vie-fonds-euros-ou-uc-a-55-ans">assurance-vie : fonds en euros ou UC à 55 ans</a>.
-            Il s'inscrit dans l'espace <a href="/proteger-son-epargne">protéger son épargne</a> et complète le{" "}
-            <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet de la retraite par capitalisation</a>.
+            Ce guide fait partie de l'espace <a href="/proteger-son-epargne">protéger son épargne</a> ; le cadre général
+            figure dans le <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet de la retraite par capitalisation</a>.
           </p>
 
           <Sommaire
@@ -122,10 +122,6 @@ export default function GuideSecuriserCapitalRetraite() {
             <a href="/guide/krach-avant-la-retraite-que-faire">krach juste avant la retraite</a> et dans l'analyse des{" "}
             <a href="/guide/risques-retraite-par-capitalisation-inflation-krach-longevite">risques de la retraite par capitalisation</a>.
           </p>
-          <Definition terme="Risque de séquence">
-            risque lié à l'ordre dans lequel les rendements surviennent : une baisse en début de retraits pèse davantage
-            qu'une baisse équivalente plus tard, car le capital entamé ne bénéficie pas du rebond.
-          </Definition>
 
           <h2 id="effet">Que change la part en actions face à une baisse ?</h2>
           <Reponse>
@@ -149,8 +145,8 @@ export default function GuideSecuriserCapitalRetraite() {
             <strong>Hypothèses affichées.</strong> Capital de {euros(E.capital)}, poche hors actions supposée stable
             (aucune baisse), baisse de {pct(E.baissePct)} appliquée une fois aux seules actions. Ce n'est ni une
             prévision ni un événement historique : une baisse plus forte, ou une baisse des supports « stables », reste
-            possible. Les fonds en euros garantissent le capital par l'assureur, dans les limites de sa solvabilité et
-            des plafonds de garantie ; les unités de compte n'offrent pas de garantie en capital.
+            possible. Sur un fonds en euros, la garantie du capital tient à la solvabilité de l'assureur et aux plafonds
+            de garantie ; une unité de compte n'en offre aucune.
           </p>
 
           <h2 id="prix">Combien coûte la prudence ?</h2>
@@ -196,17 +192,16 @@ export default function GuideSecuriserCapitalRetraite() {
 
           <h2 id="reserve">Une réserve de retraits aide-t-elle ?</h2>
           <Reponse>
-            Mettre de côté, sur un support stable, quelques années de retraits évite de vendre des actions pendant une
-            baisse. Pour {euros(RETRAIT)} de retraits par an, une réserve de {V6_KRACH.anneesReserveGrille[0]} à{" "}
-            {V6_KRACH.anneesReserveGrille[V6_KRACH.anneesReserveGrille.length - 1]} ans représente de{" "}
-            {euros(RESERVES[0].montant)} à {euros(RESERVES[RESERVES.length - 1].montant)}.
+            Elle peut aider, en complément du glissement : garder sur un support stable quelques années de retraits vise
+            à éviter de vendre des actions en pleine baisse. Pour {euros(RETRAIT)} retirés chaque année, prévoir{" "}
+            {V6_KRACH.anneesReserveGrille[0]} à {V6_KRACH.anneesReserveGrille[V6_KRACH.anneesReserveGrille.length - 1]} ans
+            de réserve revient à immobiliser de {euros(RESERVES[0].montant)} à{" "}
+            {euros(RESERVES[RESERVES.length - 1].montant)}.
           </Reponse>
-          <Tableau
-            legende={`Réserve de retraits pour ${euros(RETRAIT)} par an, sur un capital de ${euros(E.capital)}`}
-            colonnes={["Années de retraits couvertes", "Montant mis de côté", "Part du capital"]}
-            lignes={RESERVES.map((r) => [`${r.a} ans`, euros(r.montant), `${dec(r.part)} %`])}
-          />
           <p>
+            Le tableau détaillé (montant et part du capital selon le nombre d'années couvertes) et la combinaison avec des
+            retraits flexibles figurent dans le guide{" "}
+            <a href="/guide/krach-avant-la-retraite-que-faire">krach avant la retraite : réserve de liquidité et parades</a>.
             La réserve ne supprime pas le risque : elle gagne du temps. Plus elle est grande, plus la part du capital
             exposée au marché diminue, avec le coût d'opportunité vu plus haut. Une réserve peut être logée sur des
             supports différents (livrets, fonds en euros) dont les plafonds de garantie sont décrits dans nos guides sur
@@ -237,8 +232,8 @@ export default function GuideSecuriserCapitalRetraite() {
 
           <h2 id="marge">Reporter le départ ou cumuler emploi et retraite : une autre marge de manœuvre ?</h2>
           <Reponse>
-            Oui, à titre d'option. Reporter de quelques mois le départ laisse au capital le temps de se redresser et
-            réduit la durée des retraits. Le cumul emploi-retraite ou la retraite progressive permettent aussi de
+            Oui, à titre d'option. Reporter de quelques mois le départ peut laisser au capital le temps de se redresser,
+            sans certitude, et réduit la durée des retraits. Le cumul emploi-retraite ou la retraite progressive permettent aussi de
             retarder les retraits sur le capital, sous conditions et dans le respect des règles du régime.
           </Reponse>
           <p>
@@ -303,9 +298,9 @@ export default function GuideSecuriserCapitalRetraite() {
             départ de le rendre plus supportable. Aucun niveau n'est bon pour tous.
           </p>
           <p>
-            Pour situer ces questions dans votre cas, vous pouvez tester vos hypothèses dans notre{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a>, puis, si vous le souhaitez, en discuter lors du{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>. Pour compléter la démarche, voir aussi la{" "}
+            Pour chiffrer votre propre calendrier de sécurisation, le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a> donne un ordre de grandeur ; le{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet, si vous le souhaitez, d'en parler. Pour compléter la démarche, voir aussi la{" "}
             <a href="/guide/mon-epargne-est-elle-protegee-checklist">check-list sur la protection de l'épargne</a> et le{" "}
             <a href="/retraite-par-capitalisation">hub retraite par capitalisation</a>.
           </p>

@@ -2,20 +2,20 @@ import { V7_PROTEGER as V, euros } from "../../components/hypotheses.js";
 
 export const FAQ = [
   {
-    q: "Que se passe-t-il si ma banque fait faillite ?",
-    a: `Si la banque ne peut plus restituer les dépôts, le fonds de garantie des dépôts (FGDR) indemnise les clients, dans la limite de ${euros(V.depotsPlafond)} par client et par établissement. Les sommes au-delà du plafond ne sont pas couvertes par ce mécanisme et dépendent de la liquidation de la banque. Les défaillances bancaires restent rares et encadrées.`,
+    q: "Mon argent est-il perdu si ma banque fait faillite ?",
+    a: `Non, pas jusqu'au plafond : le fonds de garantie des dépôts (FGDR) rembourse chaque client à hauteur de ${euros(V.depotsPlafond)} par établissement. Ce qui dépasse n'est pas pris en charge par ce fonds ; son sort dépend de la liquidation de la banque. Ce type de défaillance reste rare et encadré.`,
   },
   {
     q: "Mes comptes sont-ils couverts à 100 000 € par compte ou par banque ?",
-    a: `Le plafond de ${euros(V.depotsPlafond)} s'applique par client et par établissement, tous comptes confondus : compte courant, livrets, comptes à terme, comptes espèces de PEA. Ouvrir plusieurs livrets dans la même banque n'ajoute donc pas de plafond. Un client ayant des comptes dans deux établissements différents dispose d'un plafond dans chacun, selon les sites consultés en décembre 2026.`,
+    a: `Par banque. Le FGDR additionne tous les dépôts d'un même client dans un même établissement (compte courant, livrets, comptes à terme, espèces d'un PEA) et applique une seule fois le plafond de ${euros(V.depotsPlafond)}. Multiplier les livrets au même guichet ne change rien ; détenir des comptes dans deux établissements distincts ouvre deux plafonds, selon les sites consultés en décembre 2026.`,
   },
   {
-    q: "Comment fonctionne la garantie des dépôts pour un compte joint ?",
-    a: `Selon le FGDR, le solde d'un compte joint est réparti à parts égales entre les cotitulaires, sauf clause contraire. La part de chacun s'ajoute à ses dépôts personnels dans la même banque, et le plafond de ${euros(V.depotsPlafond)} s'applique à chaque cotitulaire. Selon votre situation, la somme des dépôts de chacun peut donc dépasser ou non ce plafond.`,
+    q: "Un compte joint donne-t-il droit à deux plafonds de garantie ?",
+    a: `En pratique, oui : chaque cotitulaire dispose de son propre plafond de ${euros(V.depotsPlafond)}. Le FGDR attribue à chacun une part égale du solde, sauf clause contraire, puis l'ajoute à ses comptes personnels dans la même banque. Un cotitulaire qui détient déjà des livrets à son nom peut donc dépasser le plafond plus vite que l'autre.`,
   },
   {
-    q: "En combien de temps suis-je indemnisé si la banque est défaillante ?",
-    a: `Le FGDR indique un délai de ${V.depotsDelaiJoursOuvrables} jours ouvrables à compter de la date où les dépôts deviennent indisponibles. Ce délai est un objectif affiché par le fonds, pour les dépôts éligibles. Il suppose que le client soit identifié et que le montant à indemniser soit établi, ce qui peut varier selon les situations.`,
+    q: "Combien de temps faut-il attendre le remboursement du FGDR ?",
+    a: `Le fonds annonce ${V.depotsDelaiJoursOuvrables} jours ouvrables, comptés à partir du moment où les dépôts sont déclarés indisponibles. C'est un objectif affiché pour les dépôts éligibles : il suppose que le client soit identifié et que la somme due soit établie, ce qui n'est pas toujours immédiat.`,
   },
   {
     q: "L'assurance-vie souscrite dans ma banque est-elle perdue si la banque fait faillite ?",
@@ -26,11 +26,11 @@ export const FAQ = [
     a: `Le Livret A, le LDDS et le LEP sont garantis par l'État et couverts par la garantie des dépôts. En pratique, le FGDR indemnise dans la limite de ${euros(V.depotsPlafond)} par client et par établissement, tous dépôts confondus. Avec un plafond de Livret A de ${euros(V.livretAPlafond)}, ces livrets n'atteignent le plafond de garantie qu'avec d'autres dépôts dans la même banque.`,
   },
   {
-    q: "Une banque en ligne ou une néobanque européenne est-elle couverte ?",
-    a: `Pour la succursale d'une banque dont le siège est dans l'Espace économique européen, c'est en principe la garantie du pays d'origine qui s'applique, avec un plafond harmonisé de ${euros(V.depotsPlafond)} dans l'Union. Les fonds de monnaie électronique ne sont pas des dépôts. Le régime dépend du statut de l'établissement : consultez les conditions de votre banque.`,
+    q: "Mon compte dans une néobanque est-il garanti par le FGDR ?",
+    a: `Pas forcément par le FGDR. Si la néobanque opère en France via une succursale d'un établissement établi ailleurs dans l'Espace économique européen, c'est en principe le fonds de son pays d'origine qui indemnise, avec le même plafond harmonisé de ${euros(V.depotsPlafond)} dans l'Union. Un compte de monnaie électronique n'est pas un dépôt : les conditions générales indiquent le statut.`,
   },
   {
-    q: "Une somme reçue récemment, par exemple après une vente, est-elle mieux protégée ?",
-    a: `Oui, temporairement. Les sommes reçues moins de ${V.depotsTemporairesMois} mois avant la défaillance, comme le produit de la vente d'un logement, un héritage ou un capital de retraite, peuvent bénéficier d'un plafond relevé du montant de l'opération, jusqu'à ${euros(V.depotsTemporairesMax)} supplémentaires par événement, selon le FGDR consulté en décembre 2026.`,
+    q: "Le prix de vente d'un logement laissé sur un compte est-il couvert au-delà du plafond ?",
+    a: `Pendant un temps limité, oui. Selon le FGDR consulté en décembre 2026, une somme exceptionnelle (vente d'un logement, succession, capital de départ en retraite) arrivée moins de ${V.depotsTemporairesMois} mois avant la défaillance s'ajoute au plafond habituel, dans la limite de ${euros(V.depotsTemporairesMax)} de plus par événement. Passé ce délai, le plafond ordinaire s'applique de nouveau.`,
   },
 ];
