@@ -576,7 +576,15 @@ export const PL_S24 = {
   source: "service-public.gouv.fr (fiches F34982, F22414, F2329) ; ASPIM, communiqués du 10 février et du 5 août 2026 ; AMF, guide « Investir dans une SCPI » ; impots.gouv.fr (consultés en décembre 2026)",
   dateConsultation: "décembre 2026",
 };
-export const PL_S25 = {};
+export const PL_S25 = {
+  // Valeurs réglementaires (taux 8,7 %, assiette 0,5 à 3 PASS, invalidité-décès) reprises de PL_S05 (Légifrance : décret n° 2025-1076,
+  // arrêté du 14 novembre 2025). Ameli, « Zoom sur les orthophonistes libéraux » (données 2024, PDF du 15 décembre 2025), consultée le 6 décembre 2026 :
+  // aucun chiffre repris. Les valeurs de point CARPIMKO (complémentaire, ASV) n'ont pas pu être lues à la source : voir docs/a-verifier-pl-25.md.
+  annee: 2026,
+  source: "Décret n° 2025-1076 du 10 novembre 2025 et arrêté du 14 novembre 2025 (Légifrance) ; CARPIMKO ; Assurance maladie (ameli)",
+  exempleRevenu: 35000, // € — revenu net d'activité illustratif (hypothèse pédagogique, pas une moyenne de profession)
+  exempleRevenuBas: 20000, // € — second exemple illustratif
+};
 export const PL_S26 = {
   // Cipav, pages « Qui est assuré à la Cipav » (liste des professions et codes APE), « À quel âge prendre ma retraite ? »,
   // « Le cumul emploi-retraite » et actualité du 8 décembre 2026 « Cumul emploi-retraite : ce qu'il faut savoir en 2027 »,
@@ -589,7 +597,23 @@ export const PL_S26 = {
   cumulActuel: { passReference: 47100 }, // € — plafond de cumul partiel cité par la Cipav (PASS 2025)
   exempleMixte: { revenuLiberal: 25000 }, // € — revenu libéral annuel illustratif (hypothèse pédagogique)
 };
-export const PL_S27 = {};
+export const PL_S27 = {
+  // Cipav, page « Qui est assuré à la Cipav » (liste des professions et codes APE, lacipav.fr) ; CNAVPL, « Guide 2026 » (éd. mars 2026,
+  // cotisations de début d'activité) et « Recueil statistique 2025 » (publié en avril 2026, exercice 2024 : pension moyenne de base, âge de liquidation).
+  // Consultés le 6 décembre 2026. Barème de cotisation et valeurs du point : PL_S03.
+  annee: 2026,
+  source: "Cipav, « Qui est assuré à la Cipav » ; CNAVPL, Guide 2026 et Recueil statistique 2025 (cnavpl.fr)",
+  codeApe: { osteopathe: "8690E", chiropracteur: "8690E", ergotherapeute: "8690E", dieteticien: "8690F" }, // codes APE de la liste Cipav
+  debutActivite: { assiettePassPct: 19, anneesAssietteForfaitaire: 2 }, // % du PASS ; années (régime de base, début d'activité)
+  statCnavpl: {
+    exercice: 2024,
+    pensionBaseMoyenneCipavAn: 2072, // € par an — pension moyenne du régime de base, titulaires de droit direct Cipav
+    pensionnesCipav: 171265, // titulaires de droit direct
+    ageLiquidationPL: 66.02, // ans — âge moyen de liquidation 2025, Cipav libéraux
+    ageLiquidationME: 67.35, // ans — idem, micro-entrepreneurs Cipav
+  },
+  exempleRevenu: 30000, // € — revenu net d'activité illustratif (hypothèse pédagogique)
+};
 export const PL_S28 = {
   // Cnav, circulaire 2026-04 (rachats) et Cipav, fiche « Racheter des trimestres » : voir PL_S17 ; service-public.gouv.fr F17904 et
   // Assurance retraite (retraite progressive : âge 60 ans, 150 trimestres, pensions à effet du 1er septembre 2025) : voir PL_S15.
