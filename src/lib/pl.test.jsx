@@ -139,8 +139,7 @@ describe("liens et hub", () => {
     expect(render("/")).toContain('href="/professions-liberales"');
   });
 
-  it("deux pages témoins prouvent la chaîne tant que le plan n'est pas livré", () => {
-    expect(plEntries.some((e) => e.temoin && e.type === "guide")).toBe(true);
-    expect(plEntries.some((e) => e.temoin && e.type === "offre")).toBe(true);
+  it("les pages témoins ont été retirées : le plan est livré", () => {
+    expect(plEntries.some((e) => e.temoin)).toBe(false);
   });
 });
