@@ -358,7 +358,35 @@ export const PL_S09 = {
   dividendesSeuilCapitalPct: 10, // % du capital — part des dividendes soumise à cotisations pour un gérant TNS d'EURL à l'IS
   anneeEvenementCumul2027: 2027, // les règles du cumul emploi-retraite évoluent pour les nouveaux retraités au 1er janvier (CIPAV)
 };
-export const PL_S10 = {};
+export const PL_S10 = {
+  // CARCDSF (carcdsf.fr) : « Montant des cotisations » 2026, « Quels régimes composent ma retraite », « Cumul emploi-retraite »,
+  // « Rachats », « Réversion », « Chiffres clés » (au 31/12/2025), « Indemnités journalières » ; consultées le 5 décembre 2026.
+  annee: 2026,
+  source: "CARCDSF : pages officielles 2026 et chiffres clés au 31 décembre 2025 (carcdsf.fr), consultés en décembre 2026",
+  pass: 48060, // € — PASS 2026 (plafond de la tranche 1 du régime de base)
+  base: { tauxT1: 8.73, tauxT2: 1.87, plafondT2Pass: 5, cotisationMin: 573, valeurPoint: 0.6599 }, // % ; % ; PASS ; € ; € (point 2026)
+  complementaire: { forfait: 3210.6, taux: 11.35, valeurPoint: 31.82 }, // € ; % des revenus 2025 (de 0,65 à 5 PASS) ; €
+  pcv: {
+    forfaitCdCharge: 1663.6, forfaitCdAssMaladie: 3327.2, tauxCd: 0.725, // € ; € ; % des revenus 2025 (plafond 5 PASS), part équivalente prise en charge par l'Assurance maladie
+    dispenseCd: 11500, // € de revenus 2025 : dispense en dessous
+    sfTotal: 780, sfCharge: 260, sfAssMaladie: 520, // € par an
+    dispenseSf: 3120, // € de revenus 2024
+  },
+  invaliditeDeces: { cd: 1235, cdInvalidite: 394, cdIj: 841, sf: 384 }, // € par an
+  indemnitesJournalieres: { cd: 113.22, sf: 49.7 }, // € par jour, à partir du 91e jour d'arrêt
+  debut: { rblAn1: 968, rc: 3210.6 }, // € — régime de base 1re année ; complémentaire forfaitaire les deux premières années
+  affilies: {
+    date: "31 décembre 2025", cdActifs: 41200, sfActives: 9200, cdRetraites: 25300, sfRetraitees: 2400, sfCumul: 1900, // arrondis ; sages-femmes retraitées dont en cumul emploi-retraite
+    assietteMoyenneCd: 106635, assietteMoyenneSf: 37102, // € — assiette moyenne
+    ageMoyenLiquidationCd: 65.8, ageMoyenLiquidationSf: 64, // ans — retraites liquidées en 2025
+  },
+  majoration3EnfantsPct: 10, // % des points, complémentaire
+  minorationRcParTrimestrePct: 1.25, // % par trimestre manquant (complémentaire, départ anticipé)
+  surcoteRcParTrimestrePct: 1, ageSurcoteRc: 67, surcoteRcMaxPct: 20, // % ; ans ; %
+  reversion: { basePct: 54, baseAge: 55, complementairePct: 60, complementaireAge: 65 }, // % ; ans
+  cumul: { plafondPartiel2026: 48060, apres2027Plafond: 7000, apres2027Reduction: 50, apres2027AgeIntegral: 67 }, // € ; € ; % du dépassement ; ans
+  rachatMaxTrimestres: 12, rachatAgeMin: 20, rachatAgeMax: 67, // trimestres ; ans
+};
 export const PL_S11 = {
   // Source : service-public.gouv.fr, fiche F34982 « Plan d'épargne retraite (PER) », vérifiée le 12 octobre 2026 ;
   // impots.gouv.fr, page « Épargne retraite », modifiée le 7 avril 2026 (consultées le 5 décembre 2026).
@@ -371,7 +399,17 @@ export const PL_S11 = {
   delaiTransfertMadelinMois: 4, // mois — délai maximal de transfert d'un ancien produit vers un PER
   ageFinDeduction: 70, // âge à partir duquel les versements ne sont plus déductibles depuis le 1er janvier 2026
 };
-export const PL_S12 = {};
+export const PL_S12 = {
+  // Sources : service-public.gouv.fr, fiche F34982 « Plan d'épargne retraite (PER) » (vérifiée le 12 octobre 2026) ;
+  // BOFiP BOI-IR-BASE-20-50-20 (version en vigueur depuis le 10 août 2026) ; CGI art. 163 quatervicies et 154 bis.
+  // Plafonds en euros : lus dans hypotheses.js (PER_PLAFOND), jamais recopiés ici. Consultées le 5 décembre 2026.
+  source: "service-public.gouv.fr, fiche F34982 (vérifiée le 12 octobre 2026) ; BOFiP BOI-IR-BASE-20-50-20 (en vigueur depuis le 10 août 2026) ; CGI, art. 163 quatervicies",
+  exempleRevenuRetenu: 100000, // € — revenu d'activité retenu de l'année précédente (hypothèse pédagogique, pas une projection)
+  exempleVersement: 8000, // € — versement de l'exemple, inférieur au plafond
+  exempleTmi: 30, // % — TMI supposée à l'entrée (hypothèse de profil)
+  exempleTmiSortie: 11, // % — TMI supposée à la sortie (hypothèse de profil)
+  decoteRentePs: [["avant 50 ans", 70], ["de 50 à 59 ans", 50], ["de 60 à 69 ans", 40], ["à partir de 70 ans", 30]], // % de la rente soumis aux prélèvements sociaux selon l'âge au premier versement (service-public, F34982)
+};
 export const PL_S13 = {
   // CNAVPL, fiche « Cotiser pour sa retraite » (mise à jour 30/12/2025), pages « régime de base » et
   // « régimes complémentaires et prévoyance » (consultées en décembre 2026).
@@ -437,8 +475,46 @@ export const PL_S16 = {
   madelinFermetureDate: "1er octobre 2020",
   source: "Urssaf, notice déclaration de revenus des indépendants 2026 ; service-public.fr, fiches F38152 et F36240 (consultés en décembre 2026)",
 };
-export const PL_S17 = {};
-export const PL_S18 = {};
+export const PL_S17 = {
+  // Cnav, circulaire 2026-04 du 5 février 2026 « Versement pour la retraite et rachats de cotisations alignés — coût au 1er janvier 2026 »
+  // (legislation.lassuranceretraite.fr) ; Cipav, fiche pratique « Racheter des trimestres pour la retraite » (2024, lacipav.fr) ;
+  // service-public.gouv.fr fiche F32743 (vérifiée le 1er janvier 2026) ; BOFIP BOI-BNC-BASE-40-60-50-20. Consultés le 5 décembre 2026.
+  source: "Cnav, circulaire 2026-04 du 5 février 2026 ; Cipav, fiche « Racheter des trimestres pour la retraite » ; service-public.gouv.fr (F32743) ; BOFIP (consultés en décembre 2026)",
+  annee: 2026,
+  trimestresMax: 12, // trimestres, tous motifs confondus (études + années incomplètes), art. L. 351-14-1 CSS ; idem Cipav (fiche 2024)
+  ageMin: 20, // ans à la date de la demande
+  ageMaxExclu: 67, // ans : moins de 67 ans à la date de la demande
+  jeunesActifsTrimestresMax: 4, // trimestres à tarif abattu (à déduire des 12), Cipav
+  jeunesActifsDelaiAnnees: 10, // ans après la fin des études, ou au plus tard le 31 décembre de l'année des 40 ans (Cipav)
+  jeunesActifsAgeLimite: 40, // ans
+  devisReponseJours: 15, // jours pour répondre au devis de la Cipav
+  decoteParTrimestrePct: 1.25, // % par trimestre manquant (régime de base des libéraux : CARMF, CNBF, CAVP, CIPAV — cf. PL_S01, PL_S02, PL_S06)
+  // Barème de référence du versement pour la retraite (Cnav, demandes déposées en 2026, barème de l'arrêté du 21 octobre 2012, inchangé)
+  // Coût d'UN trimestre, revenu moyen annuel inférieur à 36 045 € (75 % du PASS 2026) — [âge, taux seul, taux + durée d'assurance]
+  seuilRevenuBas: 36045, // € (75 % du PASS 2026 de 48 060 €)
+  pass2026: 48060, // € — arrêté du 22 décembre 2025
+  bareme: [
+    [30, 1487, 2204],
+    [40, 2065, 3060],
+    [50, 2672, 3960],
+    [60, 3275, 4854],
+    [64, 3214, 4762],
+  ], // € par trimestre, 2026
+  // Exemple illustratif (hypothèses pédagogiques, pas une projection)
+  exemple: { age: 60, trimestres: 4, pensionBaseAnnuelle: 10000 }, // ans ; trimestres ; € de pension annuelle de base à taux plein (hypothèse)
+};
+export const PL_S18 = {
+  // Plus-values professionnelles de cession (BNC) — impots.gouv.fr, fiches « Je cesse mon activité, ai-je droit à une
+  // exonération en cas de plus-value professionnelle ? » (modifiée le 13/10/2026) et « Comment bénéficier de
+  // l'exonération des plus-values réservées aux petites entreprises ? » (modifiée le 27/10/2026) ; BOFiP
+  // BOI-BIC-PVMV-40-20-20 (départ en retraite) et BOI-BIC-PVMV-40-20-50 (art. 238 quindecies) ; Légifrance, CGI art. 151 septies.
+  // Consultés en décembre 2026.
+  dureeActiviteAns: 5, // ans d'activité professionnelle exigés (151 septies, 151 septies A, 238 quindecies)
+  septies: { totalRecettes: 90000, partielRecettes: 126000 }, // € HT — BNC : moyenne des recettes des 2 années civiles précédentes
+  quindecies: { totalPrix: 500000, partielPrix: 1000000 }, // € — valeur de l'activité transmise, immobilier exclu
+  retraite: { delaiMois: 24, droitsVotePlafondPct: 50, nonRemiseEnCauseAns: 3 }, // mois avant ou après la cession ; % ; ans de contrôle du cessionnaire
+  source: "impots.gouv.fr (fiches plus-values professionnelles, consultées en décembre 2026) ; BOFiP BOI-BIC-PVMV-40-20-20 et 40-20-50 ; Légifrance, CGI art. 151 septies, 151 septies A et 238 quindecies",
+};
 export const PL_S19 = {};
 export const PL_S20 = {};
 export const PL_S21 = {};
