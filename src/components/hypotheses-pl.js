@@ -602,7 +602,26 @@ export const PL_S28 = {
   progressiveAge: 60, // ans (pensions prenant effet depuis le 1er septembre 2025)
   progressiveTrimestres: 150, // trimestres tous régimes de base confondus
 };
-export const PL_S29 = {};
+export const PL_S29 = {
+  // Service-public.gouv.fr, actualité A18825 « Suspension de la réforme des retraites : qui est concerné ? » (27 février 2026) ;
+  // Assurance retraite, « Loi de financement de la Sécurité sociale adoptée : les principales mesures retraite » (mise à jour du 23 septembre 2026) ;
+  // CNAVPL (seuil du cumul 2027, voir PL_S15) ; MoneyVox/AFP du 3 juillet 2026 (Conférence Travail, Emploi, Retraites). Consultés en décembre 2026.
+  source: "Service-public.gouv.fr (A18825) ; Assurance retraite (23 septembre 2026) ; CNAVPL ; MoneyVox/AFP (3 juillet 2026) ; consultés en décembre 2026",
+  dateMaj: "6 décembre 2026",
+  loi: "loi n° 2025-1403 du 30 décembre 2025",
+  pass2026: 48060, // € — PASS 2026
+  seuilCumul2027: 7000, // € par an : seuil indiqué par la CNAVPL « pour 2027 », à fixer par décret
+  // [génération, âge légal, trimestres, avant la suspension] — retraites à effet du 1er septembre 2026
+  ages: [
+    ["1964", "62 ans 9 mois", "170", "63 ans, 171 trimestres"],
+    ["1965 (1er janvier au 31 mars)", "62 ans 9 mois", "170", "63 ans 3 mois, 172 trimestres"],
+    ["1965 (1er avril au 31 décembre)", "63 ans", "171", "63 ans 3 mois, 172 trimestres"],
+    ["1966", "63 ans 3 mois", "172", "63 ans 6 mois, 172 trimestres"],
+    ["1967", "63 ans 6 mois", "172", "63 ans 9 mois, 172 trimestres"],
+    ["1968", "63 ans 9 mois", "172", "64 ans, 172 trimestres"],
+    ["1969 et suivantes", "64 ans", "172", "64 ans, 172 trimestres"],
+  ],
+};
 export const PL_S30 = {
   // Simulateur pédagogique. Taux de remplacement : seule valeur sourcée disponible dans les blocs existants = cas type médecin du COR
   // (PL_S14.corMedecin, rapport de juin 2026, tableau 3.3). Pour toute autre caisse, aucune valeur n'est inventée : saisie libre.
