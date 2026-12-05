@@ -265,11 +265,103 @@ export const IND_S10 = {
     revenuAnneeIncomplete: 3000, // € — revenu cotisé d'une année d'activité faible (illustration de la validation des trimestres)
   },
 };
-export const IND_S11 = {};
-export const IND_S12 = {};
-export const IND_S13 = {};
-export const IND_S14 = {};
-export const IND_S15 = {};
+export const IND_S11 = {
+  // Sources (consultées le 6 décembre 2026) : impots.gouv.fr, fiches « Je cède mon entreprise individuelle pour partir à la
+  // retraite » (art. 151 septies A CGI), « Comment bénéficier de l'exonération des plus-values réservée aux petites entreprises »
+  // (art. 151 septies CGI) et « Dirigeant d'une société soumise à l'IS, je cède mes parts pour partir à la retraite »
+  // (art. 150-0 D ter CGI), toutes trois publiées le 25/07/2016 et modifiées le 27/10/2026 ; BOFiP BOI-BIC-PVMV-40-20-20 et
+  // BOI-RPPM-PVBMI-20-40-20. Valeurs 238 quindecies reprises de PL_S18 ; cumul 2027 reprise de RETRAITE_PROGRESSIVE_CUMUL.
+  source: "impots.gouv.fr (fiches plus-values professionnelles et cession de parts pour départ à la retraite, modifiées le 27 octobre 2026) ; BOFiP BOI-BIC-PVMV-40-20-20 et BOI-RPPM-PVBMI-20-40-20 ; Légifrance, CGI art. 151 septies, 151 septies A, 238 quindecies et 150-0 D ter",
+  dureeActiviteAns: 5, // ans d'activité exigés (151 septies, 151 septies A)
+  delaiRetraiteAns: 2, // ans avant ou après la cession pour cesser les fonctions et faire valoir ses droits à la retraite
+  detentionMaxCessionnairePct: 50, // % maximum des droits détenus dans l'entreprise cessionnaire par le cédant (151 septies A)
+  septiesMarchandises: { total: 250000, partiel: 350000 }, // € HT de recettes : vente de marchandises, fourniture du logement
+  septiesServices: { total: 90000, partiel: 126000 }, // € HT de recettes : autres activités non agricoles et BNC
+  abattementDirigeant: 500000, // € — abattement fixe sur le gain de cession de titres, dirigeant partant à la retraite (150-0 D ter)
+  abattementDirigeantMajore: 600000, // € — cas particuliers (jeunes agriculteurs, cessions échelonnées sur 3 ans), cessions depuis le 1er janvier 2025
+  anneesDirection: 5, // ans de fonctions de direction continues avant la cession (150-0 D ter)
+  detentionMinDirigeantPct: 25, // % minimum des droits de vote ou des bénéfices détenus de façon continue pendant 5 ans (150-0 D ter)
+  anneesDetentionTitres: 1, // an de détention des titres cédés au minimum (150-0 D ter)
+  pmeSalaries: 250, // salariés : plafond de la définition européenne de la PME (150-0 D ter)
+  anneeFinDispositifDirigeant: 2031, // dernière année de cession couverte par l'abattement (loi de finances pour 2025, art. 70)
+};
+export const IND_S12 = {
+  // Sources (consultées le 6 décembre 2026) : Assurance retraite, page « Cumuler emploi et retraite » et actualité du
+  // 30/11/2026 ; service-public.gouv.fr, actualité A18914 (mise à jour le 10/11/2026) et fiche F33800 non utilisée (salarié) ;
+  // LFSS pour 2026 (loi n° 2025-1403 du 30/12/2025, art. 102) ; décrets n° 2026-1016 et 2026-1017 (JO du 3/11/2026) ;
+  // fiche Sapiendo (25/06/2025) pour le plafond du cumul plafonné des artisans-commerçants (50 % du PASS) : source
+  // secondaire, signalée dans docs/a-verifier-ind-12.md. PASS 2026 : arrêté du 22/12/2025.
+  source: "Assurance retraite (pages cumul emploi-retraite, actualité du 30/11/2026) ; service-public.gouv.fr (A18914, 10/11/2026) ; LFSS 2026 (loi n° 2025-1403, art. 102) ; décrets 2026-1016 et 2026-1017 — consultés le 6 décembre 2026",
+  annee: 2026,
+  pass2026: 48060, // € — plafond annuel de la Sécurité sociale 2026
+  plafondPlafonnePctPass: 50, // % du PASS : plafond du cumul plafonné des artisans-commerçants (avant 2027) — source secondaire
+  plafondPlafonneZrrPctPass: 100, // % du PASS : plafond relevé (zone de revitalisation rurale, changement de régime) — source secondaire
+  secondePensionPctPass: 5, // % du PASS : plafond de la seconde pension de base (Assurance retraite)
+  seuil2027: 7000, // € par an : seuil de revenus entre l'âge légal et 67 ans (retraites à compter du 1er janvier 2027)
+  reductionPct: 50, // % du dépassement du seuil retranché de la pension
+  prelevementMaxFraction: "un tiers", // plafond mensuel de récupération, en fraction des retraites
+  age67: 67, // ans : âge du taux plein automatique, cumul intégral
+  delaiDeclarationMois: 1, // mois : information de la caisse après la reprise d'activité
+  dateReforme: "1er janvier 2027",
+};
+export const IND_S13 = {
+  // Salaire ou dividendes du dirigeant (effet sur les droits retraite). Sources consultées le 6 décembre 2026 :
+  // service-public.gouv.fr F38152 (vérifiée le 1er décembre 2026 : assiette TNS, dividendes au-delà de 10 % du capital, abattement 26 %) ;
+  // F33816 « Régime fiscal des rémunérations des dirigeants » (vérifiée le 21 février 2026 : PFU 31,4 %, option barème, abattement 40 %,
+  // salaire déductible, dividendes non déductibles) ; F36215 (SASU, vérifiée le 21 février 2026) ; F23575 (IS, vérifiée le 17 février 2026) ;
+  // justice.fr, fiche cotisations sociales de la SASU (mise à jour le 21 février 2026). Seuil de trimestre, taux et valeurs du point :
+  // importés (IND_S05, IND_S04, hypotheses.js). Les prélèvements sociaux de 18,6 % sont lus sur F33816 et F36215.
+  source: "Service-public (F38152, vérifiée le 1er décembre 2026 ; F33816 ; F36215 ; F23575), justice.fr (cotisations sociales de la SASU), Info Retraite, Agirc-Arrco — consultés le 6 décembre 2026",
+  annee: 2026,
+  pfuTotalPct: 31.4, // % — prélèvement forfaitaire unique depuis le 1er janvier 2026 (F33816, F36215)
+  pfuPsPct: 18.6, // % — dont prélèvements sociaux (F33816, F36215)
+  abattementBaremePct: 40, // % — abattement sur les dividendes en cas d'option pour le barème progressif (F33816)
+  isTauxNormalPct: 25, // % — taux normal de l'impôt sur les sociétés (F23575)
+  isTauxReduitPct: 15, // % — taux réduit PME, sur la part de bénéfice jusqu'à 42 500 € (F23575)
+  isPlafondReduit: 42500, // € — plafond du bénéfice au taux réduit (F23575)
+  exempleSalaireBrutAnnuel: 30000, // € brut/an — rémunération de l'exemple illustratif (hypothèse, pas un cas réel)
+  exempleAnnees: 40, // années de carrière supposées dans l'exemple (hypothèse)
+  exempleDividende: 10000, // € — dividende brut de l'exemple de fiscalité (hypothèse)
+};
+export const IND_S14 = {
+  // Protection du conjoint d'un indépendant — réversion et capital décès (valeurs 2026).
+  // Sources (consultées le 6 décembre 2026 ; secu-independants.fr et service-public.gouv.fr inaccessibles en lecture directe,
+  // valeurs relevées via les résultats des pages officielles et de leurs relais) : Assurance retraite, pages « Droits en cas de décès »
+  // et « Travailleurs indépendants : la retraite de réversion » (54 %, 55 ans, mariage, ressources) ; Info Retraite, fiche
+  // « Droits du conjoint en cas de décès » (plafonds de ressources 2026) ; Légifrance, art. L353-1 CSS (réversion) et arrêté du
+  // 1er avril 2026 (règlement du régime invalidité-décès des travailleurs indépendants, art. 33) ; Ameli, « Décès d'un proche »
+  // (capital décès 2026). PASS 2026 : importé de hypotheses.js.
+  source: "Assurance retraite, Info Retraite, Légifrance (CSS L353-1 ; arrêté du 1er avril 2026), Ameli — consultés le 6 décembre 2026",
+  annee: 2026,
+  tauxReversionBase: 54, // % de la retraite de base du défunt (Assurance retraite)
+  tauxReversionComplementaire: 60, // % de la retraite complémentaire (RCI) du défunt (Assurance retraite)
+  ageMinReversion: 55, // ans — âge minimal du conjoint survivant
+  plafondRessourcesSeul2026: 25001.6, // € / an — personne seule (Info Retraite ; 2 080 × SMIC horaire au 1er janvier)
+  plafondRessourcesCouple2026: 40002.56, // € / an — conjoint survivant en couple (Info Retraite)
+  capitalDecesActifPctPass: 20, // % du PASS — capital décès d'un indépendant en activité ou invalide (arrêté du 1er avril 2026, art. 33)
+  capitalDecesRetraitePctPass: 8, // % du PASS — capital décès d'un indépendant retraité (même arrêté)
+  capitalDecesRetraiteTrimestres: 80, // trimestres validés au régime des indépendants (Ameli, règle d'avril 2026)
+};
+export const IND_S15 = {
+  // Sources (consultées le 6 décembre 2026) : service-public.gouv.fr, fiche F22414 « Assurance-vie : fiscalité » (vérifiée le 15 avril 2026) ;
+  // fiche F34102 « Cotisations sociales de la location meublée » (vérifiée le 20 février 2026) ; fiche F32744 « Micro-BIC » (vérifiée le 15 avril 2026) ;
+  // fiche F2329 « Prélèvements sociaux » (vérifiée le 30 juin 2026, loi n° 2025-1403 du 30 décembre 2025, art. 12) ; AMF, pages « Investir en SCPI, est-ce pour vous ? »
+  // et « SCPI : un autre moyen d'investir dans l'immobilier ».
+  // Taux et abattements de l'assurance-vie après 8 ans, PFU, prélèvements sociaux : lus dans FISCALITE et V5_LMNP_PS (hypotheses.js). Aucun chiffre recopié ici.
+  source: "service-public.gouv.fr (F22414, F34102, F32744, F2329) ; AMF (pages SCPI) — consultés le 6 décembre 2026",
+  dateConsultation: "décembre 2026",
+  avDecesAbattementParBeneficiaire: 152500, // € — primes versées jusqu'à 70 ans, par bénéficiaire (F22414)
+  avDecesTauxIntermediaire: 20, // % — de 152 500 € à 700 000 € (F22414)
+  avDecesSeuilTauxMajore: 700000, // € — au-delà, part taxée à 31,25 % (F22414)
+  avDecesTauxMajore: 31.25, // % (F22414)
+  avDecesAbattementApres70Ans: 30500, // € — primes versées après 70 ans, partagé entre bénéficiaires et contrats (F22414)
+  lmpSeuilRecettes: 23000, // € — recettes annuelles au-delà desquelles on est loueur professionnel pour les cotisations sociales (F34102)
+  microBicNonClasseSeuil: 15000, // € — plafond micro-BIC, meublé de tourisme non classé, revenus 2025 et 2026 (F32744)
+  microBicNonClasseAbattementPct: 30, // % (F32744)
+  microBicLongueDureeSeuil2026: 83600, // € — plafond micro-BIC, location meublée longue durée, revenus 2026 (F32744)
+  microBicLongueDureeAbattementPct: 50, // % (F32744)
+  scpiDureeRecommandee: "8 à 15 ans, voire plus", // durée de détention usuelle indiquée par l'AMF (« Investir en SCPI, est-ce pour vous ? »)
+};
 export const IND_S16 = {};
 export const IND_S17 = {};
 export const IND_S18 = {};
