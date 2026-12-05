@@ -73,6 +73,7 @@ function Footer() {
               <li><Link to="/retraite-par-capitalisation">Retraite par capitalisation</Link></li>
               <li><Link to={PILIER}>Le guide complet</Link></li>
               <li><Link to="/guide/preparer-sa-retraite-guide-complet">Préparer sa retraite</Link></li>
+              <li><Link to="/proteger-son-epargne">Protéger son épargne</Link></li>
             </ul>
           </nav>
           <nav aria-label="Comparer">

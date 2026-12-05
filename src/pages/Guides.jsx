@@ -746,6 +746,62 @@ const categories = [
       },
     ],
   },
+  {
+    id: "proteger-epargne",
+    name: "Protéger son épargne",
+    items: [
+      {
+        to: "/proteger-son-epargne",
+        title: "Protéger son épargne : garanties, risques et réflexes utiles",
+        text: "Banque, assureur, courtier, krach, inflation, impôts : garanties, limites et guides pour protéger son épargne.",
+      },
+      {
+        to: "/guide/garantie-des-depots-100000-euros-fgdr-banque-faillite",
+        title: "Garantie des dépôts : 100 000 € par banque, et si elle fait faillite ?",
+        text: "Plafond de 100 000 € par client et par banque, comptes joints, délai, ce qui est couvert ou non : le point sur le FGDR.",
+      },
+      {
+        to: "/guide/garantie-assurance-vie-fgap-faillite-assureur",
+        title: "Assurance-vie : que se passe-t-il si l'assureur fait faillite ?",
+        text: "Si l'assureur fait faillite : qui paie, plafond FGAP par personne et par assureur, exemple chiffré, UC et contrats européens.",
+      },
+      {
+        to: "/guide/garantie-des-titres-pea-compte-titres-faillite-courtier",
+        title: "Garantie des titres : PEA, compte-titres et faillite du courtier",
+        text: "Titres hors bilan du courtier, garantie de 70 000 €, espèces, PEA et compte-titres : ce que couvre (et ne couvre pas) le FGDR.",
+      },
+      {
+        to: "/guide/fonds-euros-ou-unites-de-compte-ou-est-le-risque",
+        title: "Fonds en euros ou unités de compte : où est vraiment le risque ?",
+        text: "Qui garantit quoi sur fonds euros, UC et euro-croissance : risque assureur, perte en capital, pouvoir d'achat.",
+      },
+      {
+        to: "/guide/proteger-son-epargne-de-l-inflation",
+        title: "Protéger son épargne de l'inflation : ce qui joue sur le pouvoir d'achat",
+        text: "Rendement réel, 100 000 € sur 20 ans à 1, 2 et 3 % d'inflation : ce que livrets, fonds euros, actions et immobilier peuvent faire.",
+      },
+      {
+        to: "/guide/diversifier-son-epargne-combien-de-contrats-quelle-repartition",
+        title: "Diversifier son épargne : combien de contrats, quelle répartition ?",
+        text: "Plusieurs contrats, plusieurs établissements : plafonds de garantie, coûts, répartition et cas d'école chiffrés.",
+      },
+      {
+        to: "/guide/risques-fiscaux-reglementaires-epargne-taxe-blocage-assurance-vie",
+        title: "Nouvelle taxe, blocage de l'assurance-vie : ce qui peut changer, ce qui protège",
+        text: "Nouvelle taxe, blocage de l'assurance-vie (loi Sapin 2) : ce qui est en vigueur, ce qui est projet, ce qui protège.",
+      },
+      {
+        to: "/guide/securiser-son-capital-avant-la-retraite-glissement-progressif",
+        title: "Sécuriser son capital avant la retraite : le glissement progressif",
+        text: "Glissement progressif avant la retraite : effet d'une baisse selon la part en actions, coût de la prudence, inflation.",
+      },
+      {
+        to: "/guide/mon-epargne-est-elle-protegee-checklist",
+        title: "Mon épargne est-elle protégée ? La check-list en 12 points",
+        text: "12 points pour vérifier plafonds, délais et exclusions de vos garanties, banque par banque, assureur par assureur.",
+      },
+    ],
+  },
 ];
 
 const CATEGORY_IDS = categories.map((c) => c.id);
