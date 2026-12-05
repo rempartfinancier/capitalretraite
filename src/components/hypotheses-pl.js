@@ -533,7 +533,11 @@ export const PL_S18 = {
   retraite: { delaiMois: 24, droitsVotePlafondPct: 50, nonRemiseEnCauseAns: 3 }, // mois avant ou après la cession ; % ; ans de contrôle du cessionnaire
   source: "impots.gouv.fr (fiches plus-values professionnelles, consultées en décembre 2026) ; BOFiP BOI-BIC-PVMV-40-20-20 et 40-20-50 ; Légifrance, CGI art. 151 septies, 151 septies A et 238 quindecies",
 };
-export const PL_S19 = {};
+export const PL_S19 = {
+  // Guide « Assurance-vie, SCPI, LMNP » : aucune valeur propre ; tous les chiffres sont lus dans hypotheses.js
+  // (FISCALITE, AV_RACHAT, TRANSMISSION, IMMO). Consulté en décembre 2026.
+  source: "Chiffres lus dans hypotheses.js (service-public.gouv.fr F22414, BOFiP, CGI art. 990 I et 757 B, ASPIM, AMF, impots.gouv.fr), consultés en décembre 2026",
+};
 export const PL_S20 = {};
 export const PL_S21 = {
   // Valeurs reprises du bloc PL_S11 (service-public.gouv.fr, fiche F34982, vérifiée le 12 octobre 2026 ; consultée le 5 décembre 2026).
@@ -544,7 +548,27 @@ export const PL_S21 = {
   delaiTransfertMadelinMois: PL_S11.delaiTransfertMadelinMois, // mois
 };
 export const PL_S22 = {};
-export const PL_S23 = {};
+export const PL_S23 = {
+  // Comparatif des caisses : AUCUN chiffre propre. Tous les montants viennent des blocs PL_S01 à PL_S10 et PL_S13
+  // (chaque caisse, pages officielles consultées le 5 décembre 2026). Ce bloc ne porte que le périmètre des caisses
+  // (professions couvertes, sites officiels), lu sur les pages « qui est assuré » des caisses.
+  source: "Pages officielles de chaque caisse et de la CNAVPL, consultées en décembre 2026 ; chiffres issus des blocs PL_S01 à PL_S10 et PL_S13",
+  annee: 2026,
+  caisses: [
+    { sigle: "CARMF", slug: "medecins-retraite-carmf", professions: "Médecins libéraux", site: "https://www.carmf.fr", siteLabel: "carmf.fr" },
+    { sigle: "CNBF", slug: "avocats-retraite-cnbf", professions: "Avocats", site: "https://www.cnbf.fr", siteLabel: "cnbf.fr" },
+    { sigle: "Cipav", slug: "architectes-retraite-cipav", professions: "Architectes, psychologues, ostéopathes et autres professions de la liste Cipav", site: "https://www.lacipav.fr", siteLabel: "lacipav.fr" },
+    { sigle: "CAVEC", slug: "experts-comptables-retraite-cavec", professions: "Experts-comptables et commissaires aux comptes", site: "https://www.cavec.fr", siteLabel: "cavec.fr" },
+    { sigle: "CARPIMKO", slug: "infirmiers-kines-retraite-carpimko", professions: "Infirmiers, masseurs-kinésithérapeutes, pédicures-podologues, orthophonistes, orthoptistes", site: "https://www.carpimko.com", siteLabel: "carpimko.com" },
+    { sigle: "CAVP", slug: "pharmaciens-retraite-cavp", professions: "Pharmaciens libéraux", site: "https://www.cavp.fr", siteLabel: "cavp.fr" },
+    { sigle: "CARPV", slug: "veterinaires-retraite-carpv", professions: "Vétérinaires libéraux", site: "https://www.carpv.fr", siteLabel: "carpv.fr" },
+    { sigle: "CPRN", slug: "notaires-officiers-ministeriels-retraite", professions: "Notaires", site: "https://cprn.fr", siteLabel: "cprn.fr" },
+    { sigle: "CAVOM", slug: "notaires-officiers-ministeriels-retraite", professions: "Commissaires de justice, greffiers de tribunaux de commerce, commissaires-priseurs judiciaires", site: "https://www.cavom.net", siteLabel: "cavom.net" },
+    { sigle: "CARCDSF", slug: "dentistes-sages-femmes-retraite-carcdsf", professions: "Chirurgiens-dentistes et sages-femmes", site: "https://www.carcdsf.fr", siteLabel: "carcdsf.fr" },
+  ],
+  // Exemple illustratif (hypothèse pédagogique, pas une projection ni une moyenne)
+  exempleRevenu: 60000, // € de revenu net d'activité, cotisations 2026 hors ASV/PCV et invalidité-décès
+};
 export const PL_S24 = {
   // Comparatif des enveloppes : aucun chiffre propre. Les valeurs (fiscalité, abattements, frais, SCPI, LMNP, transmission)
   // sont lues dans hypotheses.js (FISCALITE, AV_RACHAT, TRANSMISSION, IMMO, PER_PLAFOND) et dans PL_S11 (fermeture du Madelin).
