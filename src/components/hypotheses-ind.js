@@ -362,7 +362,19 @@ export const IND_S15 = {
   microBicLongueDureeAbattementPct: 50, // % (F32744)
   scpiDureeRecommandee: "8 à 15 ans, voire plus", // durée de détention usuelle indiquée par l'AMF (« Investir en SCPI, est-ce pour vous ? »)
 };
-export const IND_S16 = {};
+export const IND_S16 = {
+  // Calendrier de préparation de la retraite d'un indépendant. Sources (consultées le 6 décembre 2026) :
+  // info-retraite.fr (glossaire : relevé de situation individuelle envoyé tous les 5 ans à partir de 35 ans ; estimation de la retraite
+  // sur le compte retraite à partir de 45 ans) ; lassuranceretraite.fr, pages « Demander ma retraite » et « Démarches retraite »
+  // (demande 5 mois avant la date de départ ; mise à jour de carrière via l'espace personnel). service-public.gouv.fr (fiche F2570)
+  // inaccessible (404) : voir docs/a-verifier-ind-16.md. Les autres valeurs sont importées des blocs IND_S07, IND_S10, IND_S11, IND_S12.
+  source: "info-retraite.fr (glossaire, services) ; Assurance retraite (« Demander ma retraite », « Démarches retraite ») — consultés le 6 décembre 2026",
+  dateConsultation: "6 décembre 2026",
+  ageDebutReleve: 35, // ans — début de l'envoi du relevé de situation individuelle (info-retraite.fr)
+  periodiciteReleveAns: 5, // ans — périodicité du relevé de situation individuelle
+  ageEstimationEnLigne: 45, // ans — estimation de la future retraite accessible sur le compte retraite (info-retraite.fr)
+  delaiDemandeMois: 5, // mois avant la date de départ souhaitée pour demander la retraite (Assurance retraite)
+};
 export const IND_S17 = {
   // Réformes et actualités touchant la retraite des indépendants. Sources (consultées le 6 décembre 2026) :
   // entreprendre.service-public.gouv.fr, actualité A18879 (20/04/2026) ; Cnav, circulaire 2026-12 du 7/04/2026 (micro-entrepreneurs) ;
@@ -451,9 +463,26 @@ export const IND_S18 = {
   dureeRequise: 172, // trimestres, générations 1966 et suivantes
 };
 export const IND_S19 = {};
-export const IND_S20 = {};
+export const IND_S20 = {
+  // Page d'offre : aucun chiffre propre. Fermeture du Madelin, frais et délai de transfert : bloc PL_S11 de hypotheses-pl.js
+  // (service-public.gouv.fr, fiche F34982, vérifiée le 12 octobre 2026).
+  source: "service-public.gouv.fr, fiche F34982 ; ORIAS (consultés en décembre 2026)",
+  dateConsultation: "décembre 2026",
+};
 export const IND_S21 = {};
-export const IND_S22 = {};
+export const IND_S22 = {
+  // Comparatif des statuts : AUCUN chiffre propre. Tous les montants viennent des blocs IND_S01 à IND_S18 (barèmes 2026, consultés
+  // le 6 décembre 2026) et de AGIRC_ARRCO (hypotheses.js). Ce bloc ne porte que le périmètre des statuts comparés (libellés, régime
+  // d'affiliation, assiette), formulé d'après les fiches Service-public F33841, F23369, F38152 et F2302 déjà citées par ces blocs.
+  source: "Blocs IND_S01 à IND_S18 (Service-public F33841, F23369, F38152, F2302 ; Cnav ; Info Retraite ; Agirc-Arrco) — consultés le 6 décembre 2026",
+  annee: 2026,
+  statuts: [
+    { id: "artisan", libelle: "Artisan ou commerçant en entreprise individuelle (TNS)", regime: "Sécurité sociale des indépendants : base (régime général) et RCI", assiette: "Revenu professionnel de l'activité, après abattement forfaitaire de 26 %", slug: "artisans-retraite-ssi", slugBis: "commercants-retraite-ssi" },
+    { id: "micro", libelle: "Micro-entrepreneur (TNS)", regime: "Même régime que les artisans et commerçants (base et RCI), hors Cipav pour certaines professions libérales", assiette: "Pourcentage du chiffre d'affaires encaissé (micro-social)", slug: "micro-entrepreneurs-retraite" },
+    { id: "gerant", libelle: "Gérant majoritaire de SARL ou associé unique gérant d'EURL (TNS)", regime: "Sécurité sociale des indépendants : base et RCI", assiette: "Rémunération et fraction des dividendes dépassant 10 % du capital social détenu", slug: "gerant-majoritaire-retraite-tns" },
+    { id: "assimile", libelle: "Président de SAS ou de SASU rémunéré (assimilé salarié)", regime: "Régime général (base) et Agirc-Arrco (complémentaire), comme un salarié", assiette: "Rémunération brute versée ; les dividendes ne comptent pas", slug: "dirigeant-assimile-salarie-retraite" },
+  ],
+};
 export const IND_S23 = {
   // Comparatif PER / Madelin existant / assurance-vie / SCPI pour un indépendant. Aucun chiffre nouveau : tout est importé.
   // Sources (consultées le 6 décembre 2026) : service-public.gouv.fr, fiches F34982 (PER), F22414 (assurance-vie), F2329 (prélèvements sociaux) ;
