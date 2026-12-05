@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { getMeta } from "../routes.jsx";
 import { SITE_MAJ, PILIER } from "./Parcours.jsx";
+import { plNav } from "../lib/pl-registry.js";
 
 const HUB_URL = "https://rempartfinancier.fr";
 
@@ -31,6 +32,19 @@ function Header() {
         </button>
         <nav id="main-nav" className={`main-nav${open ? " open" : ""}`} onClick={() => setOpen(false)}>
           <Link to="/retraite-par-capitalisation">Capitalisation</Link>
+          <div className="nav-dropdown">
+            <Link to="/professions-liberales" className="nav-dropdown-toggle">
+              Professions libérales
+            </Link>
+            <div className="nav-submenu">
+              <Link to="/professions-liberales">Toutes les professions libérales</Link>
+              {plNav.map((e) => (
+                <Link key={e.slug} to={e.meta.path}>
+                  {e.label}
+                </Link>
+              ))}
+            </div>
+          </div>
           <Link to="/strategies">Stratégies</Link>
           <Link to="/simulateur-retraite">Simulateur</Link>
           <Link to="/guides">Guides</Link>

@@ -707,3 +707,28 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .pour-qui ul { margin: 0 0 0 1.1rem; }
 .prose caption { text-align: left; font-size: 0.88rem; color: var(--gris-texte); padding-bottom: 0.4rem; }
 @media (max-width: 640px) { .pour-qui { grid-template-columns: 1fr; } }
+
+/* ---------- Menu déroulant « Professions libérales » ---------- */
+.nav-dropdown { position: relative; }
+.nav-submenu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: -0.75rem;
+  min-width: 290px;
+  background: var(--blanc);
+  border: 1px solid var(--gris-filet);
+  border-radius: var(--radius);
+  padding: 0.4rem 0.9rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  z-index: 20;
+}
+.nav-submenu a { display: block; padding: 0.5rem 0; border-bottom: 1px solid var(--ivoire); white-space: normal; }
+.nav-submenu a:last-child { border-bottom: 0; }
+.nav-dropdown:hover .nav-submenu,
+.nav-dropdown:focus-within .nav-submenu { display: block; }
+@media (max-width: 1100px) {
+  .nav-dropdown { width: 100%; }
+  .nav-submenu { display: block; position: static; box-shadow: none; border: 0; min-width: 0; padding: 0 0 0 1rem; }
+  .nav-submenu a { font-size: 0.9rem; }
+}
