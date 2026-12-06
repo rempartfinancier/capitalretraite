@@ -64,15 +64,18 @@ export default function GuideActualitesReformes() {
             Les micro-entrepreneurs ne sont pas concernés par la réforme de l'assiette : leurs cotisations restent calculées sur le chiffre d'affaires déclaré. Leurs droits à la retraite à compter du 1er janvier 2026 sont fixés par la circulaire Cnav 2026-12 du 7 avril 2026, mise à jour pour tenir compte du nouveau taux d'exonération de l'Acre.
           </Reponse>
           <p>
-            Cette circulaire, datée du 7 avril 2026, précise comment le chiffre d'affaires se traduit en trimestres et en points, et adapte les taux de cotisations des micro-entrepreneurs bénéficiaires de l'Acre au {C.decretAcre}. Pour la pension attendue selon le statut, voir <LienInd slug="pension-moyenne-taux-remplacement-independants" /> et <LienInd slug="comparatif-statuts-retraite-independants" />.
+            Cette circulaire, datée du 7 avril 2026, précise comment le chiffre d'affaires se traduit en trimestres et en points, et adapte les taux de cotisations des micro-entrepreneurs bénéficiaires de l'Acre au {C.decretAcre}. Le détail des trimestres et des points attribués se lit dans la circulaire elle-même, que nous ne reprenons pas ici. Pour la pension attendue selon le statut, voir <LienInd slug="pension-moyenne-taux-remplacement-independants" /> et <LienInd slug="comparatif-statuts-retraite-independants" />.
           </p>
 
           <h2 id="lfss">Que prévoit la LFSS 2026 pour l'âge de départ ?</h2>
           <Reponse>
             La LFSS 2026 ({C.loiLfss}) suspend le calendrier de la réforme de 2023 : l'âge légal est de {C.ageLegalNes1969} ans pour les assurés nés à partir du 1er janvier 1969, et non plus de 1968, pour les pensions à compter du {C.dateEffetAgeLegal}. Il est le même pour les salariés.
           </Reponse>
+          <p>
+            Ces informations sont issues de synthèses publiées ; seul le texte de la loi n° 2025-1403 du 30 décembre 2025, consultable sur Légifrance, fait foi. Les âges des générations 1966 à 1968 du tableau ci-dessous sont à confirmer sur la fiche Service-public F14043 ou auprès de votre caisse avant toute décision de départ.
+          </p>
           <Tableau
-            legende="Âge légal selon la génération, avant et après la LFSS 2026 (Bpifrance Création, synthèse de la LFSS 2026, janvier 2026)"
+            legende="Âge légal selon la génération, avant et après la LFSS 2026 (Bpifrance Création, synthèse de la LFSS 2026, janvier 2026) ; à rapprocher de la fiche Service-public F14043 et du texte de la loi sur Légifrance"
             colonnes={["Génération", "Âge légal avant la LFSS 2026", "Âge légal après la LFSS 2026"]}
             lignes={C.agesLegaux}
           />
@@ -85,7 +88,7 @@ export default function GuideActualitesReformes() {
             Pour les assurés dont la première pension de base est perçue à compter du {CUMUL.dateReforme}, la LFSS 2026 refond le cumul : avant l'âge légal, la pension est réduite à hauteur des revenus ; entre l'âge légal et 67 ans, de {CUMUL.reductionPct} % du dépassement d'un seuil ; à partir de 67 ans, le cumul est total.
           </Reponse>
           <p>
-            Le seuil est fixé par décret ; il est de {euros(CUMUL.seuil2027)} par an de revenus d'activité (décrets du 3 novembre 2026, lus dans notre guide dédié). Certains revenus de remplacement, comme les indemnités journalières, entrent désormais en compte (Bpifrance Création, synthèse de la LFSS 2026). Jusqu'à cette date, les règles actuelles (cumul intégral ou plafonné) continuent de s'appliquer ; en cas de dépassement du plafond, la complémentaire est suspendue pour la même durée que la base (Assurance retraite, 2 novembre 2026). Le détail figure dans <LienInd slug="cumul-emploi-retraite-independant" />, et dans notre guide général <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">cumul emploi-retraite : comment ça marche</Link>.
+            Le seuil est fixé par décret ; il est de {euros(CUMUL.seuil2027)} par an de revenus d'activité (décrets du 3 novembre 2026, repris dans notre guide dédié ; le texte officiel prévaut en cas d'écart). Certains revenus de remplacement, comme les indemnités journalières, entrent désormais en compte (Bpifrance Création, synthèse de la LFSS 2026). Jusqu'à cette date, les règles actuelles (cumul intégral ou plafonné) continuent de s'appliquer ; en cas de dépassement du plafond, la complémentaire est suspendue pour la même durée que la base (Assurance retraite, 2 novembre 2026). Le détail figure dans <LienInd slug="cumul-emploi-retraite-independant" />, et dans notre guide général <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">cumul emploi-retraite : comment ça marche</Link>.
           </p>
 
           <h2 id="acre">Que devient l'Acre depuis 2026 ?</h2>
@@ -109,7 +112,7 @@ export default function GuideActualitesReformes() {
             Les changements dépendent du statut, de la génération et du revenu : aucune règle ne vaut pour tous. Les repères utiles sont le relevé de carrière, l'estimation officielle de la pension et un calendrier de préparation. Selon la situation, un échange avec un professionnel permet de mesurer l'écart entre la pension attendue et le revenu visé.
           </Reponse>
           <p>
-            Voir aussi : <LienInd slug="calendrier-preparation-retraite-independant" /> pour les échéances, et <Link to="/guide/verifier-releve-de-carriere-retraite">vérifier son relevé de carrière</Link>.
+            En pratique : consultez votre relevé de carrière sur info-retraite.fr, repérez les années ou trimestres manquants, puis comparez la pension estimée au revenu que vous souhaitez percevoir. Les mesures ci-dessus modifient surtout l'âge de départ, le cumul et le coût des cotisations ; leur effet sur votre pension n'est pas chiffré ici, faute de donnée officielle. Les hypothèses retenues sont affichées dans notre <Link to="/simulateur-retraite">simulateur retraite</Link>, et un <Link to="/bilan-retraite">bilan retraite</Link> permet d'examiner votre situation. Voir aussi : <LienInd slug="calendrier-preparation-retraite-independant" /> pour les échéances, et <Link to="/guide/verifier-releve-de-carriere-retraite">vérifier son relevé de carrière</Link>.
           </p>
 
           <ARetenir

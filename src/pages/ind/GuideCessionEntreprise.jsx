@@ -56,7 +56,7 @@ export default function GuideCessionEntreprise() {
             Pour une entreprise individuelle, la plus-value de cession est une plus-value professionnelle, imposée à l'impôt sur le revenu, auquel s'ajoutent les prélèvements sociaux. Le régime dépend notamment de la durée de détention des éléments cédés. Plusieurs exonérations, totales ou partielles, existent sous conditions : leur applicabilité se vérifie avec un expert-comptable avant la cession.
           </Reponse>
           <p>
-            Le traitement diffère selon la forme de l'entreprise : une entreprise individuelle ou une société de personnes à l'impôt sur le revenu vend des éléments d'actif (fonds de commerce, matériel) ; le dirigeant d'une société à l'impôt sur les sociétés vend ses parts ou actions, avec un régime distinct. Les conditions de chaque dispositif sont publiées par la direction générale des finances publiques (impots.gouv.fr, BOFiP) et peuvent évoluer : seule la version en vigueur à la date de la cession compte.
+            Le traitement diffère selon la forme de l'entreprise : une entreprise individuelle ou une société de personnes à l'impôt sur le revenu vend des éléments d'actif (fonds de commerce, matériel) ; le dirigeant d'une société à l'impôt sur les sociétés vend ses parts ou actions, avec un régime distinct. Les conditions de chaque dispositif sont publiées par la direction générale des finances publiques (impots.gouv.fr, BOFiP) et peuvent évoluer : seule la version en vigueur à la date de la cession compte. Les taux d'impôt sur le revenu et de prélèvements sociaux applicables à la plus-value ne sont pas chiffrés ici : ils évoluent avec les lois de finances et se vérifient à la date de la cession. L'acheteur d'un fonds de commerce acquitte par ailleurs des droits d'enregistrement, dont le barème n'est pas détaillé ici ; le vendeur a aussi des obligations déclaratives, à faire préciser par son expert-comptable.
           </p>
 
           <h2 id="petites">Quand la plus-value est-elle exonérée selon la taille de l'entreprise ?</h2>
@@ -72,7 +72,7 @@ export default function GuideCessionEntreprise() {
             legende="Source : impots.gouv.fr, fiche « exonération des plus-values réservée aux petites entreprises » (modifiée le 27 octobre 2026), CGI art. 151 septies."
           />
           <p>
-            Les recettes retenues sont la moyenne des recettes hors taxes des exercices clos pendant les deux années civiles précédant la clôture de l'exercice de la cession. Les entreprises soumises à l'impôt sur les sociétés sont exclues. Un autre dispositif (CGI, art. 238 quindecies) peut s'appliquer selon la valeur de l'activité transmise : exonération totale jusqu'à {euros(q.totalPrix)}, partielle jusqu'à {euros(q.partielPrix)}, hors immobilier (voir <Link to="/professions-liberales/transmission-cabinet-patientele-retraite">la cession d'un cabinet libéral</Link> pour le détail de ses conditions).
+            Les recettes retenues sont la moyenne des recettes hors taxes des exercices clos pendant les deux années civiles précédant la clôture de l'exercice de la cession. Les entreprises soumises à l'impôt sur les sociétés sont exclues. Un autre dispositif (CGI, art. 238 quindecies) peut s'appliquer selon la valeur de l'activité transmise : exonération totale jusqu'à {euros(q.totalPrix)}, partielle jusqu'à {euros(q.partielPrix)}, hors immobilier (valeurs reprises de notre guide sur la cession d'un cabinet libéral, à confirmer sur la fiche officielle à la date de l'opération ; voir <Link to="/professions-liberales/transmission-cabinet-patientele-retraite">la cession d'un cabinet libéral</Link> pour le détail de ses conditions).
           </p>
 
           <h2 id="retraite">Quelle exonération pour un départ à la retraite ?</h2>
@@ -80,7 +80,7 @@ export default function GuideCessionEntreprise() {
             Selon impots.gouv.fr, l'article 151 septies A du CGI exonère les plus-values d'une entreprise individuelle cédée à l'occasion du départ à la retraite, si l'activité a été exercée au moins {C.dureeActiviteAns} ans, si le cédant cesse toute fonction et fait valoir ses droits à la retraite dans les {C.delaiRetraiteAns} ans avant ou après la cession. Les prélèvements sociaux restent dus.
           </Reponse>
           <p>
-            Autres conditions publiées : l'entreprise cédée doit être une petite ou moyenne entreprise, et le cédant ne doit pas détenir plus de {C.detentionMaxCessionnairePct} % des droits de l'entreprise qui reprend. L'exonération porte sur les plus-values à court ou long terme, à l'exclusion des plus-values immobilières. Elle suppose de faire réellement valoir ses droits à la retraite : l'âge légal et la durée d'assurance déterminent la date de départ, voir <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">l'âge de départ, les trimestres et la durée d'assurance</Link>.
+            Autres conditions publiées : l'entreprise cédée doit être une petite ou moyenne entreprise (les critères de taille se lisent au BOFiP, non reproduits ici), et le cédant ne doit pas détenir plus de {C.detentionMaxCessionnairePct} % des droits de l'entreprise qui reprend. L'exonération porte sur les plus-values à court ou long terme, à l'exclusion des plus-values immobilières. Elle suppose de faire réellement valoir ses droits à la retraite : l'âge légal et la durée d'assurance déterminent la date de départ, voir <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">l'âge de départ, les trimestres et la durée d'assurance</Link>.
           </p>
 
           <h2 id="parts">Et si l'on vend les parts de sa société ?</h2>
@@ -115,7 +115,7 @@ export default function GuideCessionEntreprise() {
             Tôt, car plusieurs dispositifs imposent des durées et des fenêtres de dates : {C.dureeActiviteAns} ans d'activité, et {C.delaiRetraiteAns} ans avant ou après la cession pour le départ à la retraite. Un calendrier sert à repérer ces échéances, pas à garantir un prix ni un acquéreur. Il se construit avec un expert-comptable et un avocat, selon la situation.
           </Reponse>
           <Tableau
-            colonnes={["Étape", "Point à vérifier"]}
+            colonnes={["Étape", "Point de contrôle"]}
             lignes={[
               ["Plusieurs années avant", "relevé de carrière, trimestres manquants, âge de départ possible ; première évaluation par un professionnel"],
               ["Un à deux ans avant", "préparation de l'entreprise (comptes à jour, documents, contrats) ; recherche d'un repreneur ; choix entre vente d'actifs et vente de parts"],

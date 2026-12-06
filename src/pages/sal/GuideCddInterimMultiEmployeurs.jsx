@@ -82,13 +82,13 @@ export default function GuideCddInterimMultiEmployeurs() {
           <h2 id="multi">Que se passe-t-il avec plusieurs employeurs la même année ?</h2>
           <Reponse>{r3}</Reponse>
           <p>
-            Dans l'exemple de deux employeurs ({C.deuxEmployeursExemple.map((x) => euros(x)).join(" et ")}), le total de {euros(d)} valide {trimestres(d)} trimestres, alors qu'aucun des deux salaires pris isolément n'y suffirait. Pour les salariés dont les rémunérations cumulées dépassent le plafond de la sécurité sociale ({euros(AA.pass2026)} en 2026), les règles de plafonnement des cotisations et des points se vérifient auprès de l'Agirc-Arrco.
+            Dans l'exemple de deux employeurs ({C.deuxEmployeursExemple.map((x) => euros(x)).join(" et ")}), le total de {euros(d)} valide {trimestres(d)} trimestres, alors qu'aucun des deux salaires pris isolément n'y suffirait. Pour les salariés dont les rémunérations cumulées dépassent le plafond de la sécurité sociale ({euros(AA.pass2026)} en 2026), les règles de plafonnement des cotisations, de régularisation et de calcul des points se vérifient auprès de l'Agirc-Arrco, sans que cette page en donne le détail.
           </p>
 
           <h2 id="chomage">Les périodes de chômage entre deux contrats comptent-elles ?</h2>
           <Reponse>{r4}</Reponse>
           <p>
-            Exemple illustratif : {C.joursChomageExemple} jours de chômage indemnisé dans l'année valident {trimChomage} trimestre{trimChomage > 1 ? "s" : ""} ({C.joursChomageExemple} jours ÷ {C.joursChomageParTrimestre} jours, arrondi à l'unité inférieure). Ces périodes s'ajoutent aux trimestres cotisés dans la limite de {EP.trimestresMaxParAn} par année civile. Elles se distinguent des trimestres cotisés pour certains dispositifs, comme la carrière longue : voir <LienSal slug="carriere-longue-age-depart-salaries" />.
+            Exemple illustratif : {C.joursChomageExemple} jours de chômage indemnisé dans l'année valident {trimChomage} trimestre{trimChomage > 1 ? "s" : ""} ({C.joursChomageExemple} jours ÷ {C.joursChomageParTrimestre} jours, arrondi à l'unité inférieure). Le chômage non indemnisé peut aussi être pris en compte, mais seulement pour certaines périodes et selon la durée et la situation de l'assuré : l'Assurance retraite en précise les conditions, qui ne sont pas chiffrées ici. Ces périodes s'ajoutent aux trimestres cotisés dans la limite de {EP.trimestresMaxParAn} par année civile. Elles se distinguent des trimestres cotisés pour certains dispositifs, comme la carrière longue : voir <LienSal slug="carriere-longue-age-depart-salaries" />.
           </p>
 
           <h2 id="releve">Comment vérifier que tous les contrats ont été pris en compte ?</h2>

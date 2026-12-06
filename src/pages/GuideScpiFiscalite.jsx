@@ -153,7 +153,10 @@ export default function GuideScpiFiscalite() {
             entre détention directe, assurance-vie et PER dans{" "}
             <a href="/guide/scpi-assurance-vie-ou-per">SCPI en direct, en assurance-vie ou en PER</a>.
             Les règles décrites sont celles publiées au {IMMO.maj} ; la fiscalité personnelle varie
-            d'un foyer à l'autre.
+            d'un foyer à l'autre. Pour situer la SCPI parmi les autres briques d'une{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>, voir aussi nos
+            espaces dédiés aux <a href="/professions-liberales">professions libérales</a>, aux{" "}
+            <a href="/independants">indépendants</a> et aux <a href="/salaries">salariés</a>.
           </p>
 
           <div className="sommaire">
@@ -605,9 +608,10 @@ export default function GuideScpiFiscalite() {
           </p>
           <h3>Une moins-value est-elle déductible ?</h3>
           <p>
-            Les règles d'imputation d'une moins-value immobilière des particuliers sont restrictives
-            et ne sont pas détaillées ici : à vérifier sur la fiche F10864 de Service-Public ou
-            auprès d'un conseiller.
+            En règle générale, non : une moins-value immobilière des particuliers ne s'impute pas
+            sur le revenu global ni sur d'autres plus-values immobilières, elle n'ouvre donc
+            normalement pas d'économie d'impôt. Les cas particuliers se confirment sur la fiche
+            F10864 de Service-Public ou auprès d'un conseiller.
           </p>
           <h3>La SCPI en assurance-vie ou en PER change-t-elle ces règles ?</h3>
           <p>

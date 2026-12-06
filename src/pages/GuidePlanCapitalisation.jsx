@@ -422,9 +422,9 @@ export default function GuidePlanCapitalisation() {
           <h2 id="couple">Comment capitaliser en couple ou en famille ?</h2>
           <Reponse>
             À deux, chacun a son propre plafond de déduction (mutualisable entre conjoints mariés ou pacsés),
-            et l'on peut organiser la protection du conjoint via la clause bénéficiaire et la réversion. Pour un
-            couple marié ou pacsé, une seule tranche d'imposition s'applique au foyer, quel que soit le conjoint qui verse.
-            L'équilibre entre conjoints se discute : l'argent d'un PER est personnel.
+            et la protection du conjoint s'organise via la clause bénéficiaire et la réversion. Un
+            couple marié ou pacsé relève d'une seule tranche d'imposition, quel que soit le conjoint
+            qui verse.
           </Reponse>
           <p>
             Pour un couple marié ou pacsé, l'économie d'impôt dépend de la tranche d'imposition du foyer, quel
@@ -450,10 +450,10 @@ export default function GuidePlanCapitalisation() {
 
           <h2 id="tard-tot">Que faire quand on commence tard (50-55 ans) ou tôt (30 ans) ?</h2>
           <Reponse>
-            Commencer tard demande plus d'effort et réduit la marge d'erreur ; commencer tôt rend l'effort mensuel
-            plus faible ; en contrepartie, une part plus importante du capital final dépend des rendements, qui ne
-            sont pas garantis. Dans les deux cas, on ne rattrape pas le temps par
-            la prise de risque : on ajuste le versement, l'âge de départ ou le complément visé.
+            Commencer tard demande plus d'effort et réduit la marge d'erreur ; commencer tôt allège l'effort
+            mensuel, mais une plus grande part du capital final dépend de rendements non garantis. Dans les
+            deux cas, on ne rattrape pas le temps par la prise de risque : on ajuste le versement, l'âge de
+            départ ou le complément visé.
           </Reponse>
           <p>
             Pour {euros(REF)} versés par mois, la part des versements dans le capital final illustre le rôle
@@ -491,9 +491,9 @@ export default function GuidePlanCapitalisation() {
           <h2 id="exemple">À quoi ressemble un plan composite sur 20 ans, avec frais et fiscalité ?</h2>
           <Reponse>
             Voici un plan à trois enveloppes financières de {euros(TOTAL_MENSUEL)} par mois sur {N} ans, avec frais et
-            fiscalité de sortie résumés en une ligne chacune. La SCPI, dont les frais d'entrée et la fiscalité
-            annuelle diffèrent, est traitée à part. Le résultat varie sensiblement selon
-            le scénario : c'est la raison d'être de ces fourchettes. Exemple illustratif, sans lien avec un cas réel.
+            fiscalité de sortie résumés en une ligne chacune. La SCPI, aux frais d'entrée et à la fiscalité
+            annuelle différents, est traitée à part. Le résultat varie sensiblement selon le scénario.
+            Exemple illustratif, sans lien avec un cas réel.
           </Reponse>
           <p>
             Hypothèses affichées : épargne de {AGE_DEBUT} à {AGE_DEP} ans, versements constants en euros

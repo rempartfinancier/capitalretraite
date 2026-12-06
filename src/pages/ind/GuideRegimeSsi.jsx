@@ -60,10 +60,10 @@ export default function GuideRegimeSsi() {
             Le RSI, né en 2006 de la fusion de deux régimes d'artisans et de commerçants, a été remplacé par l'intégration au régime général. « SSI » (Sécurité sociale des indépendants) désigne l'ancien dispositif et reste cité dans certaines fiches officielles. Aujourd'hui, retenez deux acteurs : l'Urssaf pour les cotisations, l'Assurance retraite pour les pensions.
           </Reponse>
           <p>
-            Historiquement, les commerçants et les artisans avaient chacun un régime complémentaire (NRCO et RCO), réunis en un seul régime, le RCI, au 1er janvier {C.anneeCreationRci}. Les professions libérales réglementées ont leurs propres caisses (voir notre <Link to="/professions-liberales">espace professions libérales</Link>). Les dirigeants assimilés salariés (président de SASU ou de SAS) et les conjoints collaborateurs relèvent de règles spécifiques traitées dans d'autres pages.
+            Historiquement, les commerçants et les artisans avaient chacun un régime complémentaire (NRCO et RCO), réunis en un seul régime, le RCI, au 1er janvier {C.anneeCreationRci}. Les professions libérales réglementées ont leurs propres caisses (voir notre <Link to="/professions-liberales">espace professions libérales</Link>). Les dirigeants assimilés salariés (président de SASU ou de SAS) et les conjoints collaborateurs relèvent de règles spécifiques traitées dans d'autres pages, comme la <LienInd slug="protection-conjoint-independant" /> pour le décès.
           </p>
           <p>
-            Pour une approche par statut : <LienInd slug="artisans-retraite-ssi" />, <LienInd slug="commercants-retraite-ssi" /> et <LienInd slug="micro-entrepreneurs-retraite" />.
+            L'ensemble des sujets propres aux professionnels non salariés est regroupé dans le hub <Link to="/independants">retraite des indépendants</Link>. Pour une approche par statut : <LienInd slug="artisans-retraite-ssi" />, <LienInd slug="commercants-retraite-ssi" /> et <LienInd slug="micro-entrepreneurs-retraite" />.
           </p>
 
           <h2 id="base">Comment se calcule la pension de base ?</h2>
@@ -82,7 +82,7 @@ export default function GuideRegimeSsi() {
             Le régime complémentaire des indépendants (RCI) fonctionne en points : chaque cotisation en acquiert. La pension complémentaire est égale au nombre de points multiplié par la valeur de service du point, fixée à {eur3(C.valeurServicePointRci2026)} € par point et par an au 1er janvier 2026. Cette valeur est révisée en principe chaque année.
           </Reponse>
           <p>
-            La complémentaire est versée en totalité si la retraite de base est à taux plein ; elle est réduite par des coefficients d'abattement si la base est à taux minoré. La valeur citée est celle de la fiche Service-public F33535 (circulaire Cnav 2025/31 du 22 décembre 2025) : elle change d'une année à l'autre, selon la nature et la date d'acquisition des points.
+            La complémentaire est versée en totalité si la retraite de base est à taux plein ; elle est réduite par des coefficients d'abattement si la base est à taux minoré. La valeur citée est celle de la fiche Service-public F33535 (circulaire Cnav 2025/31 du 22 décembre 2025) : elle change d'une année à l'autre, selon la nature et la date d'acquisition des points. Cette page ne reprend ni la valeur d'achat du point, ni le minimum de pension, ni les seuils des tranches de cotisation : ils sont indiqués par l'Assurance retraite et l'Urssaf et sont révisés chaque année (la fiche F33535 et la fiche F23890 de Service-public donnent d'ailleurs des seuils de tranche différents selon leur date, d'où cette prudence).
           </p>
 
           <h2 id="age">À quel âge partir et avec combien de trimestres ?</h2>
@@ -119,7 +119,7 @@ export default function GuideRegimeSsi() {
             La pension d'un indépendant dépend de son revenu professionnel passé et de ses cotisations, avec un plafond lié au plafond de la Sécurité sociale pour la base. Selon la situation, elle peut représenter une part limitée du dernier revenu. Une épargne complémentaire éventuelle comporte ses propres risques, frais et conditions de sortie, à examiner au cas par cas.
           </Reponse>
           <p>
-            Selon la situation, certains indépendants complètent leur retraite par un PER ou d'autres enveloppes ; chaque solution a ses contreparties (blocage, fiscalité de sortie, frais, risque de perte en capital selon les supports). Voir notre comparatif <LienInd slug="comparatif-statuts-retraite-independants" /> et le <Link to="/simulateur-retraite">simulateur retraite</Link> pour un ordre de grandeur illustratif.
+            Un ordre de grandeur utile : selon l'INSEE, la pension moyenne de droit direct des anciens artisans et commerçants était d'environ 1 230 € brut par mois fin 2020, contre environ 1 540 € pour l'ensemble des retraités (données anciennes, à actualiser ; voir la page sur la pension moyenne). Ce niveau explique que beaucoup d'indépendants s'interrogent sur un complément. Selon la situation, certains indépendants complètent leur retraite par un PER ou d'autres enveloppes ; chaque solution a ses contreparties (blocage, fiscalité de sortie, frais, risque de perte en capital selon les supports). Voir notre comparatif <LienInd slug="comparatif-statuts-retraite-independants" /> et le <Link to="/simulateur-retraite">simulateur retraite</Link> pour un ordre de grandeur illustratif.
           </p>
 
           <ARetenir

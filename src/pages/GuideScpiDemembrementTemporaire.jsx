@@ -84,7 +84,7 @@ export default function GuideScpiDemembrementTemporaire() {
           <div className="resume-executif">
             <p>
               <strong>L'essentiel :</strong> acheter des parts de SCPI en nue-propriété pour une
-              durée de {N.dureeMinAnnees} à {N.dureeMaxAnnees} ans (durées usuelles, à vérifier offre par offre)
+              durée de {N.dureeMinAnnees} à {N.dureeMaxAnnees} ans (durées usuelles, variables selon l'offre)
               permet de payer moins cher qu'en pleine propriété, sans toucher de revenus ni être
               imposé dessus pendant le démembrement. La pleine propriété se reconstitue à l'échéance.
               Dans l'exemple de cette page, une décote supposée de {N.decotePct} % revient à{" "}
@@ -158,7 +158,7 @@ export default function GuideScpiDemembrementTemporaire() {
             Attention à ne pas la lire comme un rendement. Elle ne devient un gain que si, à
             l'échéance, les parts valent au moins autant qu'à l'entrée : si le prix baisse, la décote
             peut être entièrement absorbée. Et les frais de souscription (de {M.fraisSouscriptionAmfMin} %
-            à {M.fraisSouscriptionAmfMax} % du prix selon l'AMF, à vérifier SCPI par SCPI) viennent
+            à {M.fraisSouscriptionAmfMax} % du prix selon l'AMF, variables d'une SCPI à l'autre) viennent
             réduire l'avantage : lisez dans la note d'information comment ils s'articulent avec la
             décote affichée. La valeur fiscale d'un usufruit temporaire (barème de l'article 669 du CGI)
             n'est pas le prix de marché : ne confondez pas les deux.
@@ -510,6 +510,14 @@ export default function GuideScpiDemembrementTemporaire() {
             Parfois, mais le marché secondaire est étroit et la vente peut prendre du temps ou se
             faire à un prix inférieur. Il vaut mieux ne souscrire que si l'on peut attendre le terme.
           </p>
+          <h3>Le démembrement de SCPI convient-il pour préparer sa retraite ?</h3>
+          <p>
+            Il peut servir à reconstituer un patrimoine générateur de revenus à une date choisie,
+            mais il bloque le capital et ne verse aucun revenu avant l'échéance. Il se place en
+            complément d'une épargne plus liquide : voir la page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>. Aucun résultat
+            n'est garanti.
+          </p>
           <h3>Où trouver des SCPI en démembrement ?</h3>
           <p>
             Auprès des sociétés de gestion et d'intermédiaires. Pour comparer les véhicules, vous pouvez
@@ -533,7 +541,9 @@ export default function GuideScpiDemembrementTemporaire() {
             Notre <a href="/simulateur-retraite">simulateur de retraite</a> donne un premier ordre de
             grandeur de pension ; le{" "}
             <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à situer ce type
-            de placement dans l'ensemble de votre patrimoine.
+            de placement dans l'ensemble de votre patrimoine. Selon votre statut, voir aussi les
+            espaces <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a>.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>

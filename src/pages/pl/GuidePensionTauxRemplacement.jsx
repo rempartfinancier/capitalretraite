@@ -3,7 +3,7 @@ import { AuthorBox, CtaBanner, RiskNotice } from "../../components/Layout.jsx";
 import { ARetenir, Definition, EnBref, FaqSection, Reponse, Sommaire, Sources, Tableau } from "../../components/Contenu.jsx";
 import { EncadreConformitePL, EnTetePL, LiensPL, LienPL } from "../../components/PL.jsx";
 import { euros } from "../../components/hypotheses.js";
-import { PL_S14 as C } from "../../components/hypotheses-pl.js";
+import { PL_S13, PL_S14 as C } from "../../components/hypotheses-pl.js";
 import meta from "./GuidePensionTauxRemplacement.meta.js";
 
 const pc = (n) => `${String(n).replace(".", ",")} %`;
@@ -14,7 +14,9 @@ const age = (n) => {
 };
 
 export default function GuidePensionTauxRemplacement() {
-  const { drees2023: d, cor2024: c, corMedecin: m, corCadre: k, cnavpl: n, carmfRetraiteMoyenne: carmf, exemple: x } = C;
+  const { drees2023: d, cor2024: c, corMedecin: m, corCadre: k, carmfRetraiteMoyenne: carmf, exemple: x } = C;
+  // Régime de base 2026 : mêmes paramètres que la page « cotisations » (CNAVPL), pour rester cohérent.
+  const n = { tranche1Taux: PL_S13.tauxT1, tranche2Taux: PL_S13.tauxT2, pointsTranche1: PL_S13.pointsMaxT1, pointsTranche2: PL_S13.pointsMaxT2 };
   const ecartBas = Math.round((x.revenuNetMensuel * (x.objectifMaintienPct - x.trBasPct)) / 100);
   const ecartHaut = Math.round((x.revenuNetMensuel * (x.objectifMaintienPct - x.trHautPct)) / 100);
   const pensionBas = Math.round((x.revenuNetMensuel * x.trBasPct) / 100);
@@ -69,7 +71,7 @@ export default function GuidePensionTauxRemplacement() {
             legende={`Pension brute mensuelle moyenne de droit direct, y compris majoration pour trois enfants ou plus, avant prélèvements sociaux et impôts. Les montants DREES sont arrondis à la dizaine d'euros. Sources : DREES, Les retraités et les retraites, édition 2025, fiche 05, tableau 4 ; COR, rapport annuel de juin 2026, tableau 3.2.`}
           />
           <p>
-            Deux limites. D'abord, la catégorie « professions libérales » regroupe des caisses très différentes (médecins, avocats, auxiliaires médicaux, architectes, consultants…), et le COR relève que les pensions moyennes des assurés de la CARPIMKO et de la CIPAV sont inférieures à celles des autres caisses, du fait de revenus moyens plus faibles ou de durées d'affiliation plus courtes. Ensuite, l'écart entre femmes et hommes est important : {euros(c.liberauxFemmes)} contre {euros(c.liberauxHommes)} par mois fin {c.annee}. À titre d'exemple, la CARMF publie une retraite moyenne annuelle versée de {euros(carmf.total)} avant prélèvements sociaux et impôts (régime de base, complémentaire et ASV réunis, base janvier 2026), à ne pas extrapoler à d'autres professions.
+            Deux limites. D'abord, la catégorie « professions libérales » regroupe des caisses très différentes (médecins, avocats, auxiliaires médicaux, architectes, consultants…), et le COR relève que les pensions moyennes des assurés de la CARPIMKO et de la CIPAV sont inférieures à celles des autres caisses, du fait de revenus moyens plus faibles ou de durées d'affiliation plus courtes. Ensuite, l'écart entre femmes et hommes est important : {euros(c.liberauxFemmes)} contre {euros(c.liberauxHommes)} par mois fin {c.annee}. À titre d'exemple, la CARMF publie une retraite moyenne annuelle versée de {euros(carmf.total)} avant prélèvements sociaux et impôts (régime de base, complémentaire et ASV réunis, base janvier 2026), à ne pas extrapoler à d'autres professions : ce chiffre est un ordre de grandeur tiré du mémento de la caisse, non une estimation de votre pension. Pour les autres caisses (CIPAV, CARPIMKO, CNBF, CAVEC, CAVP, CARCDSF…), nous ne publions pas de montant moyen faute de source officielle comparable consultée : leurs rapports annuels et statistiques, sur leurs sites officiels, donnent les montants à jour.
           </p>
 
           <h2 id="taux">Qu'est-ce que le taux de remplacement ?</h2>
@@ -77,7 +79,7 @@ export default function GuidePensionTauxRemplacement() {
             Le taux de remplacement compare la première pension au dernier revenu d'activité. Un libéral peut percevoir une pension élevée en euros et avoir pourtant perdu une part importante de son revenu : tout dépend du rapport entre les deux. Il se calcule en net, sur la base de cas types ou d'une estimation individuelle, et varie selon l'âge de départ.
           </Reponse>
           <p>
-            Il est en règle générale d'autant plus élevé que les revenus d'activité sont faibles, et il augmente quand on reporte son départ après l'âge d'ouverture des droits (COR, juin 2026). Les cotisations des libéraux sont plafonnées dans le régime de base : la tranche 1 (jusqu'à un plafond de la Sécurité sociale) est cotisée à {pc(n.tranche1Taux)} et la tranche 2 (de 0 à 5 plafonds) à {pc(n.tranche2Taux)}, et le nombre de points ne dépend pas du taux mais du maximum acquérable dans la tranche : {n.pointsTranche1} points pour une tranche 1 pleine, {n.pointsTranche2} pour une tranche 2 pleine (COR, fiche CNAVPL). Les points étant plafonnés par tranche, la part du revenu couverte par le régime de base diminue quand le revenu augmente : les compléments de la caisse prennent le relais, selon des règles propres à chacune.
+            Il est en règle générale d'autant plus élevé que les revenus d'activité sont faibles, et il augmente quand on reporte son départ après l'âge d'ouverture des droits (COR, juin 2026). Les cotisations des libéraux sont plafonnées dans le régime de base : la tranche 1 (jusqu'à un plafond de la Sécurité sociale) est cotisée à {pc(n.tranche1Taux)} et la tranche 2 (jusqu'à 5 plafonds) à {pc(n.tranche2Taux)} en 2026, avec au maximum {n.pointsTranche1} points en tranche 1 et {n.pointsTranche2} en tranche 2 par an (CNAVPL ; les fiches du COR citent des paramètres un peu plus anciens). Les points étant plafonnés par tranche, la part du revenu couverte par le régime de base diminue quand le revenu augmente : les compléments de la caisse prennent le relais, selon des règles propres à chacune.
           </p>
           <p>
             Pour le détail du fonctionnement des cotisations, voir <LienPL slug="cotisations-retraite-liberaux-regimes" />.
@@ -98,7 +100,7 @@ export default function GuidePensionTauxRemplacement() {
             legende="Pensions de base et complémentaires, scénario de référence du COR (juin 2026), hors situation individuelle. Source : COR, rapport annuel de juin 2026, tableau 3.3."
           />
           <p>
-            Deux enseignements prudents. Le taux du médecin progresse fortement quand le départ est repoussé, parce que la pension est alors calculée sur une carrière complète sans décote. Et les cas types de salariés non-cadres ou de revenus plus faibles ont des taux plus élevés que ceux du cadre ou du médecin, ce qui illustre la règle générale rappelée plus haut. Ce cas type ne vaut que pour une carrière complète, des hypothèses de revenus et des règles de cotisation données : un avocat, un infirmier, un architecte ou un consultant relèvent de caisses aux règles différentes. Pour ces profils, voir le <LienPL slug="comparatif-caisses-retraite-liberaux" />.
+            Deux enseignements prudents. Le taux du médecin progresse fortement quand le départ est repoussé, parce que la pension est alors calculée sur une carrière complète sans décote. Et le taux de remplacement n'est pas une valeur unique : il varie avec l'âge de départ, le niveau de revenu et la caisse. Le COR ne publie pas, dans les documents consultés, de taux pour les libéraux autres que le médecin ; aucun taux n'est donc avancé ici pour d'autres professions. Ce cas type ne vaut que pour une carrière complète, des hypothèses de revenus et des règles de cotisation données : un avocat, un infirmier, un architecte ou un consultant relèvent de caisses aux règles différentes. Pour ces profils, voir le <LienPL slug="comparatif-caisses-retraite-liberaux" />.
           </p>
 
           <h2 id="estimer">Comment estimer sa pension de libéral ?</h2>
@@ -133,7 +135,7 @@ export default function GuidePensionTauxRemplacement() {
             L'écart à combler est la différence entre le revenu net mensuel que l'on souhaite avoir à la retraite et la pension nette estimée. Il se calcule en trois temps : fixer son objectif de maintien du niveau de vie, estimer sa pension nette, puis soustraire. L'objectif est un choix personnel et non une norme réglementaire.
           </Reponse>
           <p>
-            Exemple purement illustratif, fondé sur des hypothèses pédagogiques et non sur une projection : un revenu d'activité net de {euros(x.revenuNetMensuel)} par mois en fin de carrière, un objectif de maintien de {x.objectifMaintienPct} % de ce revenu, et deux taux de remplacement pris comme points de comparaison, {pc(x.trBasPct)} et {pc(x.trHautPct)}, qui sont des ordres de grandeur proches du cas type de médecin du COR, sans en être une transposition.
+            Exemple purement illustratif (hypothèses de la rédaction, décembre 2026), fondé sur des hypothèses pédagogiques et non sur une projection : un revenu d'activité net de {euros(x.revenuNetMensuel)} par mois en fin de carrière, un objectif de maintien de {x.objectifMaintienPct} % de ce revenu, et deux taux de remplacement pris comme points de comparaison, {pc(x.trBasPct)} et {pc(x.trHautPct)}, qui sont des ordres de grandeur proches du cas type de médecin du COR, sans en être une transposition.
           </p>
           <Tableau
             colonnes={["Hypothèse", `Taux de remplacement ${pc(x.trBasPct)}`, `Taux de remplacement ${pc(x.trHautPct)}`]}

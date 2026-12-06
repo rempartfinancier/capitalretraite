@@ -355,9 +355,10 @@ export default function GuidePeaEnLigne() {
             Notre analyse : le PEA est surtout précieux pour la souplesse qu'il procure à la
             retraite. Les retraits ne sont pas imposés comme un revenu et ne gonflent donc pas
             mécaniquement la tranche d'imposition sur les gains, ce qui donne une marge de manœuvre
-            quand on combine plusieurs sources de revenus. Les gains exonérés restent toutefois
-            pris en compte dans le revenu fiscal de référence, qui sert notamment à fixer le taux
-            de CSG sur les pensions. En contrepartie, il est exposé aux
+            quand on combine plusieurs sources de revenus. Les règles précises de prise en compte des
+            retraits dans le revenu fiscal de référence (qui conditionne certains taux, comme la
+            CSG sur les pensions) sont à vérifier auprès de l'administration fiscale. En
+            contrepartie, le PEA est exposé aux
             actions du premier au dernier euro, sans compartiment sécurisé : un plan investi en
             actions peut perdre une part importante de sa valeur sur une période de marché
             difficile, au pire moment si l'on doit retirer. Les rendements de long terme des
@@ -389,8 +390,10 @@ export default function GuidePeaEnLigne() {
             La seconde voie est la conversion en <strong>rente viagère</strong>, possible après{" "}
             {FISCALITE.peaExonerationIRApres} ans : le capital converti sert à financer une rente
             versée à vie (les conditions, notamment le sort du plan, dépendent de l'établissement
-            et sont à vérifier). Cette rente est exonérée d'impôt sur le revenu, mais une
-            fraction de son montant reste, à notre connaissance, soumise aux prélèvements sociaux. Elle assure un revenu
+            et sont à vérifier). Cette rente est exonérée d'impôt sur le revenu ; une
+            fraction de son montant reste soumise aux prélèvements sociaux, selon un barème qui
+            dépend de l'âge du bénéficiaire à la première échéance (à confirmer auprès de
+            l'établissement). Elle assure un revenu
             garanti tant que vous vivez, au prix de la disponibilité du capital, de sa
             transmissibilité, et d'un taux de conversion qui dépend de l'âge et des tables de
             mortalité de l'assureur. C'est en pratique une option peu utilisée : la rente
@@ -441,7 +444,13 @@ export default function GuidePeaEnLigne() {
             dépend de votre tranche d'imposition, de votre horizon et de votre tolérance au risque.
             Nous ne pouvons pas répondre pour vous dans un article général, mais notre{" "}
             <a href="/bilan-retraite">bilan retraite gratuit</a> sert précisément à poser ce
-            cadre.
+            cadre. Pour replacer ces enveloppes dans une démarche d'ensemble, consultez notre
+            présentation de la <a href="/retraite-par-capitalisation">retraite par
+            capitalisation</a> et testez vos hypothèses avec le{" "}
+            <a href="/simulateur-retraite">simulateur retraite</a> (estimation indicative). Les
+            arbitrages diffèrent selon que vous êtes <a href="/salaries">salarié</a>,{" "}
+            <a href="/independants">indépendant</a> ou{" "}
+            <a href="/professions-liberales">profession libérale</a>.
           </p>
 
           <h2 id="faq">Questions fréquentes</h2>

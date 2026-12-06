@@ -7,6 +7,7 @@ import {
   IMMO,
   PER_PLAFOND,
   V3_AVB_100K,
+  DECUMULATION,
   euros,
   pct,
 } from "../components/hypotheses.js";
@@ -465,12 +466,11 @@ export default function GuideInvestir100000Retraite() {
             <a href="/guide/immobilier-et-retraite-guide-complet">
               le guide complet immobilier et retraite
             </a>
-            . Le lien vers un site partenaire du réseau, scpirentable.fr, est proposé à titre
-            d'information :{" "}
+            . À titre d'information, le site partenaire du réseau{" "}
             <a href="https://scpirentable.fr" target="_blank" rel="noopener">
-              lien vers un site partenaire du réseau
-            </a>
-            .
+              scpirentable.fr
+            </a>{" "}
+            propose une analyse dédiée aux SCPI.
           </p>
 
           <h2 id="documents">Documents, délais et frais</h2>
@@ -606,7 +606,13 @@ export default function GuideInvestir100000Retraite() {
           <h3>Combien de rente peut-on espérer de 100 000 euros ?</h3>
           <p>
             Aucune promesse ne peut être faite : cela dépend des rendements futurs, de la durée et
-            du mode de sortie (rente ou retraits). Pour des ordres de grandeur, voir{" "}
+            du mode de sortie (rente ou retraits). À titre d'illustration seulement, avec les
+            taux de conversion en rente à 65 ans de l'ordre de {pct(DECUMULATION.tauxConversionRente65.min)} à{" "}
+            {pct(DECUMULATION.tauxConversionRente65.max)} retenus sur ce site (hypothèse,{" "}
+            {maj}), {euros(capital)} convertis donneraient environ{" "}
+            {euros((capital * DECUMULATION.tauxConversionRente65.min) / 100)} à{" "}
+            {euros((capital * DECUMULATION.tauxConversionRente65.max) / 100)} par an avant impôt,
+            sans option, à vie et sans capital récupérable. Pour d'autres ordres de grandeur, voir{" "}
             <a href="/guide/combien-retirer-par-mois-capital-retraite">
               combien retirer par mois d'un capital
             </a>
@@ -686,6 +692,14 @@ export default function GuideInvestir100000Retraite() {
               ne préjugent pas des performances futures.
             </p>
           </div>
+          <p>
+            Pour situer ces choix dans une démarche globale, consultez la page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>, puis estimez
+            votre besoin avec le <a href="/simulateur-retraite">simulateur retraite</a>. Selon votre
+            statut, les règles et plafonds diffèrent : voir nos espaces{" "}
+            <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a>.
+          </p>
           <AuthorBox />
           <RiskNotice />
         </div>

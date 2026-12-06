@@ -671,6 +671,14 @@ export default function GuideRetraiteProgressiveOuCumul() {
             complétée par l'employeur. Une seule demande vaut pour toutes les caisses.
           </p>
 
+          <h3>Quel guide suivre pour la démarche pas à pas ?</h3>
+          <p>
+            Notre guide{" "}
+            <a href="/guide/retraite-progressive-demarche-delais-employeur">retraite progressive :
+            la démarche, l'accord de l'employeur et les délais</a>{" "}
+            détaille les courriers, le calendrier et les pièces à réunir.
+          </p>
+
           <h2 id="synthese">Notre analyse, en synthèse</h2>
           <p>
             Retraite progressive et cumul emploi-retraite ne répondent pas à la même question.
@@ -698,7 +706,14 @@ export default function GuideRetraiteProgressiveOuCumul() {
             Si vous souhaitez replacer cette transition dans une vue d'ensemble (pensions,
             épargne déjà constituée, revenu visé pendant et après la période à temps partiel),
             le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à poser ce
-            cadre général, relevé de carrière en main.
+            cadre général, relevé de carrière en main. Pour comprendre comment un capital déjà
+            constitué peut compléter une baisse de revenu, voir{" "}
+            <a href="/retraite-par-capitalisation">la retraite par capitalisation</a> ; selon
+            votre statut, des contenus dédiés existent dans{" "}
+            <a href="/salaries">l'espace salariés</a>,{" "}
+            <a href="/independants">l'espace indépendants</a> et{" "}
+            <a href="/professions-liberales">l'espace professions libérales</a>. Tout placement
+            comporte un risque de perte en capital.
           </p>
 
           <h2 id="sources">Sources officielles</h2>

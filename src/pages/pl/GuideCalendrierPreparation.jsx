@@ -42,6 +42,9 @@ export default function GuideCalendrierPreparation() {
           <p>
             Les âges et durées d'assurance requis dépendent de la génération : le calendrier légal a été modifié par la loi de financement de la Sécurité sociale pour 2026 (voir <LienPL slug="actualites-reformes-retraite-liberaux" />), et les caisses appliquent ensuite leurs propres règles complémentaires. Pour situer ces caisses, voir le <LienPL slug="comparatif-caisses-retraite-liberaux" />.
           </p>
+          <p>
+            Précision de méthode : les repères de 20, 10 et 5 ans sont des conventions d'organisation proposées par l'éditeur, non des échéances réglementaires. Aucune règle n'impose de s'y tenir, et chacun peut décaler une étape selon sa carrière, sa caisse et son âge réel. Les valeurs de rachat et de retraite progressive citées plus bas reprennent les règles en vigueur à la date de consultation (décembre 2026) ; elles sont susceptibles d'évoluer et se confirment auprès des organismes. L'ensemble des professions couvertes figure dans le <Link to="/professions-liberales">hub des professions libérales</Link>.
+          </p>
 
           <h2 id="vingt-ans">Que faire à 20 ans du départ ?</h2>
           <Reponse>
@@ -84,7 +87,7 @@ export default function GuideCalendrierPreparation() {
             L'année du départ, on dépose sa demande de retraite auprès de chaque caisse concernée ou via Info Retraite, plusieurs mois avant la date souhaitée, avec les pièces demandées. On informe ses clients ou patients, on règle les formalités d'arrêt d'activité et on vérifie le premier versement de chaque régime.
           </Reponse>
           <p>
-            Les délais de dépôt et les pièces à fournir varient selon les caisses : ils se vérifient directement auprès de chacune. Chaque régime liquide sa pension séparément ; un oubli de caisse retarde le versement correspondant.
+            Nous ne chiffrons volontairement pas de délai de dépôt : il varie selon les caisses et selon les régimes, et doit être confirmé directement auprès de chacune (en pratique, la demande se prépare plusieurs mois à l'avance, d'autant que les pièces à réunir sont nombreuses). Chaque régime liquide sa pension séparément ; un oubli de caisse retarde le versement correspondant. Il est prudent de dresser la liste de tous les régimes ayant enregistré des droits, y compris ceux d'anciens emplois salariés ou d'une ancienne profession, en s'appuyant sur le relevé de carrière inter-régimes. Pour les professionnels qui poursuivent une activité, la question du cumul se pose avant le dépôt, car elle conditionne les revenus de l'année suivante : voir le guide sur le <LienPL slug="cumul-emploi-retraite-liberal" />.
           </p>
 
           <h2 id="professions">Le calendrier est-il le même pour toutes les professions ?</h2>
@@ -102,7 +105,7 @@ export default function GuideCalendrierPreparation() {
             legende="Repères d'organisation, non un calendrier réglementaire. Les échéances légales (âge, durée d'assurance) dépendent de la génération."
           />
           <p>
-            Pour un point personnalisé sur les caisses de rattachement, les contrats existants et l'écart de retraite estimé, un <Link to="/bilan-retraite">bilan retraite</Link> permet d'objectiver la situation avant de décider. Le niveau de plafond de la Sécurité sociale, qui sert de référence à plusieurs règles, est de {euros(C.pass2026)} en 2026.
+            Pour un point personnalisé sur les caisses de rattachement, les contrats existants et l'écart de retraite estimé, un <Link to="/bilan-retraite">bilan retraite</Link> permet d'objectiver la situation avant de décider. Le niveau de plafond de la Sécurité sociale, qui sert de référence à plusieurs règles, est de {euros(C.pass2026)} en 2026. Les liens de sources ci-dessous renvoient aux pages d'accueil des organismes : les règles précises se lisent dans les rubriques consacrées à chaque sujet, à consulter à la date de votre démarche.
           </p>
 
           <ARetenir

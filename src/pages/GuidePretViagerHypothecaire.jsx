@@ -339,7 +339,7 @@ export default function GuidePretViagerHypothecaire() {
             la rente d'un viager relève du régime des rentes viagères à titre onéreux : pour un
             vendeur de {P.agePret} ans, la fraction imposable est de {tranche.partImposable} % (par
             exemple {euros(fractionImposable)} imposables pour une rente de {euros(renteAnnuelleExemple)}{" "}
-            par an), plus prélèvements sociaux, selon les règles en vigueur à vérifier. Détails dans{" "}
+            par an), plus prélèvements sociaux, selon les règles en vigueur à la date de la vente. Détails dans{" "}
             <a href="/guide/fiscalite-rente-viagere-titre-onereux">fiscalité de la rente viagère à titre onéreux</a>.
             L'exonération de plus-value suppose que le logement soit votre résidence principale au
             jour de la vente ; elle reste applicable si vous ne cédez que la nue-propriété en
@@ -518,7 +518,15 @@ export default function GuidePretViagerHypothecaire() {
             Notre <a href="/simulateur-retraite">simulateur de retraite</a> donne un premier ordre de
             grandeur de pension ; le{" "}
             <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à poser le cadre
-            général avant d'engager le bien qui constitue souvent l'essentiel du patrimoine.
+            général avant d'engager le bien qui constitue souvent l'essentiel du patrimoine. Selon
+            votre statut, les espaces <a href="/salaries">salariés</a>,{" "}
+            <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a> détaillent les
+            régimes de retraite concernés, et la page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> rappelle
+            comment une épargne constituée en amont (assurance-vie, PER) peut éviter de recourir
+            au logement, sans garantie de résultat : ces supports comportent un risque de perte
+            en capital pour les unités de compte.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>

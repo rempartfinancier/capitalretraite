@@ -61,7 +61,8 @@ export default function GuideSurcoteDecote() {
               de réduction maximale). La surcote fait l'inverse : elle augmente la pension de{" "}
               {pct(REGIME_GENERAL.surcoteParTrimestre)} par trimestre travaillé au-delà du taux
               plein et de l'âge légal, sans plafond. Entre les deux, l'écart peut représenter
-              plusieurs centaines d'euros par mois, sur toute la durée de la retraite — un enjeu
+              plusieurs centaines d'euros par mois dans l'exemple illustratif de cette page, sur
+              toute la durée de la retraite — un enjeu
               qui se joue des années avant la liquidation, pas le jour du départ.
             </p>
           </div>
@@ -113,12 +114,13 @@ export default function GuideSurcoteDecote() {
             {pct(REGIME_GENERAL.decoteParTrimestre)}.
           </p>
           <p>
-            Ce taux de {pct(REGIME_GENERAL.decoteParTrimestre)} par trimestre n'est pas plafonné
-            dans son principe mais dans son application : le nombre de trimestres manquants pris
-            en compte pour le calcul de la décote est plafonné à{" "}
+            La décote est plafonnée : le nombre de trimestres manquants pris
+            en compte pour son calcul ne peut pas dépasser{" "}
             {REGIME_GENERAL.decotePlafondTrimestres} trimestres, soit une décote maximale de{" "}
             {pct(decoteMaximalePct)} de la pension de base — même si l'écart réel avec la durée
-            requise est supérieur à {REGIME_GENERAL.decotePlafondTrimestres} trimestres.
+            requise est supérieur à {REGIME_GENERAL.decotePlafondTrimestres} trimestres. Les
+            paramètres affichés sont ceux retenus par ce site ; ils se confirment sur votre
+            relevé de situation individuelle.
           </p>
           <p>
             Deux nombres de trimestres manquants sont en réalité comparés, et c'est le plus
@@ -368,9 +370,9 @@ export default function GuideSurcoteDecote() {
           </p>
           <h3>Un trimestre « manquant » racheté efface-t-il totalement la décote correspondante ?</h3>
           <p>
-            En principe oui : un trimestre racheté et validé compte comme un trimestre cotisé
-            dans le calcul de la durée d'assurance, ce qui réduit d'autant le nombre de trimestres
-            manquants retenus pour la décote. Le coût de ce rachat doit néanmoins être comparé au
+            En principe oui, selon l'option choisie lors du rachat : un trimestre racheté au
+            titre du taux compte dans le calcul de la durée d'assurance, ce qui réduit d'autant
+            le nombre de trimestres manquants retenus pour la décote. Le coût de ce rachat doit néanmoins être comparé au
             gain de pension obtenu — voir notre guide dédié sur{" "}
             <a href="/guide/combien-coute-rachat-trimestres-retraite">le coût du rachat de trimestres</a>.
           </p>
@@ -426,6 +428,16 @@ export default function GuideSurcoteDecote() {
             une fois le taux plein atteint, ou la question plus large de{" "}
             <a href="/guide/combien-faut-il-epargner-pour-la-retraite">combien épargner pour la retraite</a>{" "}
             en complément d'une pension qui, elle, dépend de ces règles de calcul.
+          </p>
+          <p>
+            Pour mesurer l'effet de ces coefficients sur votre taux de remplacement, le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a> donne un premier ordre de
+            grandeur. Compléter la pension de base par une{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> est l'une des
+            options étudiées dans nos espaces <a href="/salaries">salariés</a>,{" "}
+            <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a> : tout placement comporte
+            un risque de perte en capital et aucun rendement n'est garanti.
           </p>
           <div className="note">
             <p>

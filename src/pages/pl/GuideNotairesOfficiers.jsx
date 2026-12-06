@@ -45,7 +45,7 @@ export default function GuideNotairesOfficiers() {
             Un notaire titulaire relève de la CPRN, la Caisse de prévoyance et de retraite des notaires. Les commissaires de justice, anciens huissiers, les commissaires-priseurs, les greffiers de tribunaux de commerce, les administrateurs et mandataires judiciaires relèvent de la CAVOM. Les clercs et employés de notaire, eux, sont salariés et dépendent de la CRPCEN.
           </Reponse>
           <p>
-            Contrairement à la plupart des libéraux, un notaire n'a pas à jongler entre plusieurs caisses : la CPRN gère les trois étages. Pour situer ces régimes parmi les autres caisses, voir le <LienPL slug="comparatif-caisses-retraite-liberaux" />. La CRPCEN est un régime de salariés (clercs et employés des offices) : elle ne concerne pas le titulaire de l'office, et ses règles ne sont pas détaillées ici.
+            Contrairement à la plupart des libéraux, un notaire n'a pas à jongler entre plusieurs caisses : la CPRN gère les trois étages. Pour situer ces régimes parmi les autres caisses, voir le <LienPL slug="comparatif-caisses-retraite-liberaux" />. La CRPCEN est un régime de salariés (clercs et employés des offices) : elle ne concerne pas le titulaire de l'office, et ses règles, qui ne sont pas détaillées ici, se consultent auprès de la caisse elle-même.
           </p>
           <Tableau
             legende="Qui cotise où (sources : CPRN et CAVOM, 2026)"
@@ -73,7 +73,7 @@ export default function GuideNotairesOfficiers() {
             </li>
           </ul>
           <p>
-            Exemple purement illustratif, hypothèse affichée : pour des produits de base moyens de {euros(C.exempleProduits)}, la cotisation de la section C serait de {euros(cotisationC)} par an. Ce chiffre ne dit rien du montant de la pension, qui dépend du prix d'acquisition et de la valeur de service du point publiés chaque année par la CPRN, et du taux de liquidation.
+            Exemple purement illustratif, hypothèse affichée : pour des produits de base moyens de {euros(C.exempleProduits)}, la cotisation de la section C serait de {euros(cotisationC)} par an. Ce chiffre ne dit rien du montant de la pension, qui dépend du prix d'acquisition et de la valeur de service du point publiés chaque année par la CPRN, et du taux de liquidation. Les taux et plafonds de tranches de la base, comme les valeurs d'achat et de service des points des sections B et C, ne sont pas reproduits ici : ils se lisent dans les documents tarifaires annuels et sur l'espace affilié de la CPRN, qui font foi. Aucune pension moyenne de notaire n'est avancée ici, faute de donnée officielle consultée.
           </p>
 
           <h2 id="cavom">Comment fonctionne la retraite d'un officier ministériel à la CAVOM ?</h2>
@@ -91,7 +91,7 @@ export default function GuideNotairesOfficiers() {
             ]}
           />
           <p>
-            La pension complémentaire est égale au nombre de points multiplié par la valeur de service du point, puis par un taux de liquidation ; une majoration de 10 % s'applique à partir de trois enfants. Pour le panorama général des étages (base, complémentaire, prévoyance), voir <LienPL slug="cotisations-retraite-liberaux-regimes" />.
+            La pension complémentaire est égale au nombre de points multiplié par la valeur de service du point, puis par un taux de liquidation ; une majoration de 10 % s'applique à partir de trois enfants. Les valeurs de la CAVOM (taux de base de 8,73 % à compter du deuxième appel 2026, valeur de service de 3,3745 euros) sont celles relevées en décembre 2026 ; elles sont susceptibles d'être revalorisées et se confirment dans les tableaux récapitulatifs 2026 publiés par la caisse. Pour le panorama général des étages (base, complémentaire, prévoyance), voir <LienPL slug="cotisations-retraite-liberaux-regimes" />.
           </p>
 
           <h2 id="depart">À quel âge et dans quelles conditions partir ?</h2>
@@ -110,7 +110,7 @@ export default function GuideNotairesOfficiers() {
             </li>
           </ul>
           <p>
-            La cessation d'un office suppose en pratique une démission ou une cession soumise à nomination du successeur : l'âge de départ à la retraite et la date de vente doivent donc être pensés ensemble, avec la caisse et la chancellerie. En cas de décès du titulaire, la CPRN prévoit une réversion de {C.cprn.reversion.basePct} % des droits de base (dès {C.cprn.reversion.ageBase} ans) et de {C.cprn.reversion.complementairePct} % des droits complémentaires (dès {C.cprn.reversion.ageComplementaire} ans), sous conditions de ressources et de durée de mariage pour la base.
+            Pour la CPRN, les âges de la base reprennent le calendrier commun des régimes de libéraux et doivent être confirmés auprès de la caisse. La cessation d'un office suppose en pratique une démission ou une cession soumise à nomination du successeur : l'âge de départ à la retraite et la date de vente doivent donc être pensés ensemble, avec la caisse et la chancellerie. Des règles de limite d'âge d'exercice existent pour certains offices : leur âge et leurs modalités se vérifient auprès de l'instance professionnelle ou du ministère de la Justice, et non dans ce guide. En cas de décès du titulaire, la CPRN prévoit une réversion de {C.cprn.reversion.basePct} % des droits de base (dès {C.cprn.reversion.ageBase} ans) et de {C.cprn.reversion.complementairePct} % des droits complémentaires (dès {C.cprn.reversion.ageComplementaire} ans), sous conditions de ressources et de durée de mariage pour la base.
           </p>
 
           <h2 id="prevoyance">Que couvre l'invalidité-décès ?</h2>
@@ -126,7 +126,7 @@ export default function GuideNotairesOfficiers() {
             La cession de l'office peut procurer un capital au moment du départ, mais rien ne le garantit : son montant dépend de l'office, du marché, de l'agrément du successeur et de la fiscalité des plus-values professionnelles. Ce capital ne remplace pas une pension : il doit être placé, avec ses risques, et ses effets chiffrés relèvent d'un avis fiscal.
           </Reponse>
           <p>
-            Le produit de cession arrive en une fois, souvent proche de la date de départ, ce qui concentre le risque de calendrier et de réinvestissement. Avant de compter dessus, il convient d'examiner l'impôt dû sur la plus-value, le sort du compte courant d'associé et des murs éventuels, et l'effet d'un remploi sur la prévoyance. Le détail de la transmission est traité dans <LienPL slug="transmission-cabinet-patientele-retraite" />, et l'exercice en société (SCP, SELARL, SELAS) dans <LienPL slug="societe-exercice-selarl-sasu-retraite" />.
+            Le produit de cession arrive en une fois, souvent proche de la date de départ, ce qui concentre le risque de calendrier et de réinvestissement. Avant de compter dessus, il convient d'examiner l'impôt dû sur la plus-value, le sort du compte courant d'associé et des murs éventuels, et l'effet d'un remploi sur la prévoyance. La fiscalité de la plus-value de cession d'un office dépend du régime applicable (durée de détention, forme d'exercice, éventuelles exonérations) ; elle est volontairement décrite ici de façon générique et se valide avec un expert-comptable ou un fiscaliste avant toute décision. Le détail de la transmission est traité dans <LienPL slug="transmission-cabinet-patientele-retraite" />, et l'exercice en société (SCP, SELARL, SELAS) dans <LienPL slug="societe-exercice-selarl-sasu-retraite" />.
           </p>
 
           <h2 id="epargne">Quelles pistes d'épargne étudier en complément ?</h2>

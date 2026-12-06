@@ -401,7 +401,7 @@ export default function GuideInconvenientsCapitalisation() {
             moment ni à prix garanti. Une épargne de précaution séparée est donc un préalable,
             pas une option. Ensuite, l'instabilité des règles : selon nos hypothèses de {maj},
             les prélèvements sociaux sur les gains du PER, du PEA et du compte-titres sont passés
-            à {pct(psPer)} en 2026, tandis que l'assurance-vie reste à {pct(psAv)}. Le traitement du PER assurantiel reste à confirmer par l'administration.
+            à {pct(psPer)} en 2026, tandis que l'assurance-vie reste à {pct(psAv)}. Les modalités d'application à chaque type de PER (assurantiel ou compte-titres) sont à vérifier auprès de votre gestionnaire.
             Un avantage fiscal annoncé à l'entrée ne dit rien de la fiscalité de la sortie dans
             vingt ans. Pour arbitrer, voir{" "}
             <a href="/guide/faut-il-ouvrir-un-per">faut-il ouvrir un PER ?</a>.
@@ -565,8 +565,7 @@ export default function GuideInconvenientsCapitalisation() {
             Pour confronter ces limites à votre situation, le{" "}
             <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> pose le cadre avant
             de décider, et le <a href="/simulateur-retraite">simulateur de retraite</a> permet de
-            tester d'autres hypothèses que les nôtres.
-          </p>
+            tester d'autres hypothèses que les nôtres. Les contraintes diffèrent selon le statut : voir les espaces <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et <a href="/professions-liberales">professions libérales</a>. </p>
 
           <LiensConnexes
             liens={[

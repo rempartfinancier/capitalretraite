@@ -20,7 +20,9 @@ export default function GuidePerMadelinLiberaux() {
             Le contrat Madelin n'est plus commercialisé depuis le {C.dateFermetureMadelin} : un libéral qui souhaite
             aujourd'hui épargner pour sa retraite passe par le plan d'épargne retraite (PER). Reste la situation des contrats
             Madelin déjà ouverts, à conserver ou à transférer selon leurs frais, leurs garanties et leur ancienneté. Sources officielles consultées
-            en décembre 2026.
+            en décembre 2026. Information générale, qui ne constitue pas un conseil personnalisé : voir notre{" "}
+            <Link to="/bilan-retraite">bilan retraite</Link> et l'ensemble de l'espace{" "}
+            <Link to="/professions-liberales">professions libérales</Link>.
           </EnBref>
           <Sommaire
             items={[
@@ -68,7 +70,7 @@ export default function GuidePerMadelinLiberaux() {
             colonnes={["Critère", "PER individuel", "Contrat Madelin existant"]}
             lignes={[
               ["Souscription", "Possible", `Fermée depuis le ${C.dateFermetureMadelin}`],
-              ["Sortie à la retraite", "Capital, rente viagère ou mixte", "Selon le contrat ; historiquement conçu pour une sortie en rente"],
+              ["Sortie à la retraite", "Capital, rente viagère ou mixte", "Selon le contrat ; conçu à l'origine pour une sortie en rente viagère (modalités exactes, dont toute option de capital, dans les conditions générales)"],
               ["Supports d'investissement", "Choix variable selon le contrat (fonds en euros, unités de compte, gestion pilotée…)", "Selon l'assureur et l'époque de souscription"],
               ["Déduction des versements", "Oui par principe, option de non-déduction possible", "Déductible du bénéfice professionnel dans les limites du plafond"],
               ["Déblocage avant la retraite", "Cas légaux listés (résidence principale, invalidité…)", "Selon le contrat"],
@@ -90,10 +92,13 @@ export default function GuidePerMadelinLiberaux() {
           <p>
             Pour les versements de 2026, la fiche officielle de service-public.gouv.fr (vérifiée le 12 octobre 2026) indique, pour la règle
             générale, un plafond égal à 10 % des revenus d'activité nets de 2025, compris entre {euros(C.plafondPerMinSalaries2026)} et{" "}
-            {euros(C.plafondPerMaxSalaries2026)}. Les travailleurs non salariés ont des règles particulières, qui tiennent compte de leurs
-            cotisations Madelin et de la déduction supplémentaire visée par le régime Madelin : un calcul sur avis d'imposition ou avec un
-            professionnel reste nécessaire. Les plafonds inutilisés des années précédentes sont reportables (jusqu'à 3 ans pour 2024 et 2025,
-            5 ans à partir de 2026). Le détail de la mécanique fiscale fait l'objet de notre page{" "}
+            {euros(C.plafondPerMaxSalaries2026)}. Les travailleurs non salariés relèvent d'une règle propre : leur plafond se calcule sur le bénéfice professionnel, avec une
+            composante supplémentaire sur la fraction du bénéfice comprise entre 1 et 8 fois le plafond de la sécurité sociale, et il est
+            diminué des cotisations Madelin déduites. Le détail chiffré figure dans la notice annuelle de la déclaration de revenus
+            et dans le BOFiP (BOI-IR-BASE-20-50-20) ; il n'est pas reproduit ici afin d'éviter toute approximation. Le montant applicable à votre
+            situation se lit sur votre avis d'impôt, ou se calcule avec un professionnel. Les plafonds inutilisés des années précédentes sont reportables (jusqu'à 3 ans pour 2024 et 2025,
+            5 ans à partir de 2026 selon service-public.gouv.fr ; la page impots.gouv.fr consultée évoquait encore trois années, le texte
+            à jour de l'article 163 quatervicies du CGI faisant foi). Le détail de la mécanique fiscale fait l'objet de notre page{" "}
             <LienPL slug="deduction-fiscale-retraite-liberaux" />.
           </p>
           <p>
@@ -106,19 +111,26 @@ export default function GuidePerMadelinLiberaux() {
           <h2 id="conserver-transferer">Faut-il conserver ou transférer son contrat Madelin ?</h2>
           <Reponse>
             Il n'existe pas de réponse unique. Transférer un Madelin vers un PER peut élargir les options de sortie et d'investissement, mais
-            peut coûter jusqu'à {C.fraisTransfertMadelinMaxPct} % de l'épargne si le contrat a moins de {C.anneesFraisTransfertMadelin} ans,
-            et faire perdre des garanties anciennes. La décision se prend après comparaison des frais, des garanties et de l'ancienneté.
+            peut entraîner des frais (la fiche officielle cite jusqu'à {C.fraisTransfertMadelinMaxPct} % de l'épargne pour un contrat de
+            moins de {C.anneesFraisTransfertMadelin} ans) et faire perdre des garanties anciennes. Comparez frais, garanties et ancienneté.
           </Reponse>
           <p>
             Points à regarder avant de décider : frais de gestion annuels et frais sur versement du contrat actuel et du PER visé ; frais de
-            transfert facturables (la fiche officielle cite une limite de {C.fraisTransfertMadelinMaxPct} % de l'épargne accumulée pour un
-            produit détenu moins de {C.anneesFraisTransfertMadelin} ans) ; garanties spécifiques de l'ancien contrat (taux garanti, rente, garanties
+            transfert facturables (la fiche officielle consultée cite une limite de {C.fraisTransfertMadelinMaxPct} % de l'épargne accumulée pour un
+            produit détenu moins de {C.anneesFraisTransfertMadelin} ans ; ce plafond légal a pu être abaissé depuis pour certains transferts :
+            demandez à l'assureur le montant exact, par écrit, avant toute décision) ; garanties spécifiques de l'ancien contrat (taux garanti, rente, garanties
             complémentaires) ; options de sortie souhaitées ; délai de transfert, au maximum {C.delaiTransfertMadelinMois} mois. Pour la
             démarche en pratique, voir <Link to="/guide/transferer-son-per-frais-demarche">transférer son PER : frais et démarche</Link>.
           </p>
           <p>
             Si vous détenez un ou plusieurs contrats anciens, une revue d'ensemble de leurs clauses est la première étape :{" "}
             <LienPL slug="offre-audit-contrats-madelin-per-liberaux" /> en décrit la méthode.
+          </p>
+
+          <p>
+            Pour un Madelin que vous conservez, la possibilité de poursuivre les versements dépend des conditions du contrat : renseignez-vous
+            auprès de l'assureur. Les cotisations Madelin déduites réduisent d'autant la marge disponible pour un PER : l'arbitrage se lit sur
+            le plafond global, non sur chaque contrat isolément.
           </p>
 
           <h2 id="sortie">Capital ou rente : comment sort-on d'un PER ?</h2>

@@ -52,7 +52,7 @@ export default function GuideDirigeantAssimileSalarie() {
             Un président rémunéré de SAS ou de SASU est assimilé salarié : il relève du régime général en application de l'article L. 311-3 du code de la sécurité sociale, reçoit un bulletin de salaire et bénéficie de la même protection sociale que les salariés, hors assurance chômage. Il n'est pas un travailleur indépendant au sens du régime SSI.
           </Reponse>
           <p>
-            Il ne bénéficie pas pour autant du droit du travail (licenciement notamment), sauf s'il cumule son mandat avec un véritable contrat de travail (Agirc-Arrco, fiche « Le mandataire social »). Le gérant majoritaire de SARL ou d'EURL relève en revanche du régime des indépendants : voir <LienInd slug="gerant-majoritaire-retraite-tns" /> et le <LienInd slug="comparatif-statuts-retraite-independants" />. Cette page décrit les droits attachés au statut ; elle ne recommande pas de statut, qui dépend de l'ensemble de la situation.
+            Il ne bénéficie pas pour autant du droit du travail (licenciement notamment), sauf s'il cumule son mandat avec un véritable contrat de travail (Agirc-Arrco, fiche « Le mandataire social », datée de janvier 2019 : à recouper avec une source plus récente). Le gérant majoritaire de SARL ou d'EURL relève en revanche du régime des indépendants : voir <LienInd slug="gerant-majoritaire-retraite-tns" /> et le <LienInd slug="comparatif-statuts-retraite-independants" />. Cette page décrit les droits attachés au statut ; elle ne recommande pas de statut, qui dépend de l'ensemble de la situation.
           </p>
 
           <h2 id="regimes">À quels régimes de retraite cotise-t-il ?</h2>
@@ -70,7 +70,7 @@ export default function GuideDirigeantAssimileSalarie() {
             legende="Source : Service-public, fiche F2302 (vérifiée le 1er janvier 2026) ; Agirc-Arrco (paramètres 2026). Part salariale seule, hors contributions d'équilibre. Consultées en décembre 2026."
           />
           <p>
-            La part patronale est supportée par la société : elle pèse sur le coût de la rémunération, mais elle ne figure pas dans ce tableau. Les cotisations de la retraite complémentaire convertissent la rémunération en points, détaillés dans notre guide sur la <Link to="/guide/retraite-complementaire-agirc-arrco-cadres-calcul">retraite complémentaire Agirc-Arrco</Link>.
+            Le taux de la part patronale n'est pas repris ici faute de source officielle relue ; il se lit sur urssaf.fr. La part patronale est supportée par la société : elle pèse sur le coût de la rémunération, mais elle ne figure pas dans ce tableau. Les cotisations de la retraite complémentaire convertissent la rémunération en points, détaillés dans notre guide sur la <Link to="/guide/retraite-complementaire-agirc-arrco-cadres-calcul">retraite complémentaire Agirc-Arrco</Link>.
           </p>
 
           <h2 id="trimestres">Comment un président de SASU valide-t-il ses trimestres ?</h2>
@@ -78,7 +78,7 @@ export default function GuideDirigeantAssimileSalarie() {
             Les trimestres se valident sur la rémunération soumise à cotisations, pas sur le statut. Selon Info Retraite, il faut avoir perçu au moins 1 803 € en 2026 pour valider un trimestre, dans la limite de quatre par an, soit 7 212 € pour une année complète. Ce seuil est revalorisé chaque année.
           </Reponse>
           <p>
-            Le seuil de {euros(C.revenuTrimestre)} est celui de 2026 ; quatre trimestres représentent {euros(C.revenuTrimestre * C.maxTrimestresAn)} (calcul à partir du seuil publié). D'autres pages du web avancent des montants différents, souvent d'années antérieures : seule la valeur de l'année en cours sur un site officiel fait foi. Le relevé de carrière sur <a href="https://www.info-retraite.fr" rel="noopener noreferrer">info-retraite.fr</a> montre les trimestres réellement validés.
+            Le seuil de {euros(C.revenuTrimestre)} est celui de 2026 ; quatre trimestres représentent {euros(C.revenuTrimestre * C.maxTrimestresAn)} (calcul à partir du seuil publié). Ce seuil correspond à 150 heures de Smic ; la règle de calcul détaillée se confirme auprès de l'Assurance retraite. D'autres pages du web avancent des montants différents, souvent d'années antérieures : seule la valeur de l'année en cours sur un site officiel fait foi. Le relevé de carrière sur <a href="https://www.info-retraite.fr" rel="noopener noreferrer">info-retraite.fr</a> montre les trimestres réellement validés.
           </p>
 
           <h2 id="sans-salaire">Que se passe-t-il sans salaire ou avec des dividendes ?</h2>
@@ -112,7 +112,7 @@ export default function GuideDirigeantAssimileSalarie() {
 
           <h2 id="chomage">Un président de SASU a-t-il droit au chômage ?</h2>
           <Reponse>
-            En principe non pour un président associé unique ou majoritaire : France Travail le range parmi les cas d'exclusion à la couverture. Un dirigeant peut être couvert s'il justifie d'un contrat de travail réel, caractérisé par des tâches techniques, un salaire et un lien de subordination. Une étude de situation (rescrit) est possible.
+            En principe non pour un président associé unique ou majoritaire : France Travail cite les présidents associés uniques ou majoritaires d'une SAS parmi les cas d'exclusion, sans nommer la SASU. Un dirigeant peut être couvert avec un contrat de travail réel (tâches techniques, salaire, subordination). Une étude de situation (rescrit) est possible.
           </Reponse>
           <p>
             Cette absence de couverture n'est pas une question de retraite, mais elle pèse sur la protection globale : en cas de perte d'activité, il n'y a pas d'allocation de principe, donc potentiellement pas de revenu ni de cotisation de retraite. Si la participation à l'assurance chômage n'est pas reconnue, France Travail indique que d'autres systèmes d'assurance privée existent ; leurs conditions, leur coût et leurs exclusions sont à examiner avec soin.
@@ -123,7 +123,7 @@ export default function GuideDirigeantAssimileSalarie() {
             Un président peut utiliser un plan d'épargne retraite, l'assurance-vie ou l'immobilier. Les versements sur un PER individuel sont déductibles dans la limite de 10 % des revenus d'activité, ou d'un plancher de 10 % du PASS. Contreparties : blocage jusqu'à la retraite sauf cas prévus, imposition à la sortie, risque de perte en capital en unités de compte.
           </Reponse>
           <p>
-            Le plafond de déduction se calcule sur les revenus d'activité nets de l'année précédente, retenus dans la limite de {PER_PLAFOND.multiplePassMaximum} PASS, avec un plancher de {pct(PER_PLAFOND.tauxPlancherPass)} du PASS (soit {euros(plancherPer)} pour les versements de 2026, sur la base du PASS 2025 de {euros(PER_PLAFOND.pass2025)}) ; le détail figure dans notre guide du <Link to="/guide/plafond-per-versement-avant-31-decembre-2026">plafond PER</Link>. Seule une rémunération salariale compte comme revenu d'activité : des dividendes n'augmentent pas ce plafond. Le Madelin, réservé aux non-salariés, n'est plus commercialisé depuis le 1er octobre 2020 : voir <LienInd slug="per-madelin-tns-independants" /> pour le cadre des travailleurs non salariés. Les valeurs des placements fluctuent et les performances passées ne préjugent pas des performances futures ; l'adaptation à chaque situation suppose un examen personnalisé.
+            Le plafond de déduction se calcule sur les revenus d'activité nets de l'année précédente, retenus dans la limite de {PER_PLAFOND.multiplePassMaximum} PASS, avec un plancher de {pct(PER_PLAFOND.tauxPlancherPass)} du PASS (soit {euros(plancherPer)} pour les versements de 2026, sur la base du PASS 2025 de {euros(PER_PLAFOND.pass2025)}) ; le détail figure dans notre guide du <Link to="/guide/plafond-per-versement-avant-31-decembre-2026">plafond PER</Link>. Seule une rémunération salariale compte comme revenu d'activité : des dividendes n'augmentent pas ce plafond. Des versements effectués par la société sur un PER d'entreprise relèvent d'autres règles (fiscales et sociales) qui ne sont pas détaillées ici : un expert-comptable ou un conseiller peut les examiner. Le Madelin, réservé aux non-salariés, n'est plus commercialisé depuis le 1er octobre 2020 : voir <LienInd slug="per-madelin-tns-independants" /> pour le cadre des travailleurs non salariés. Les valeurs des placements fluctuent et les performances passées ne préjugent pas des performances futures ; l'adaptation à chaque situation suppose un examen personnalisé.
           </p>
 
           <h2 id="autres">Cession, conjoint, comparaison des statuts</h2>
@@ -165,6 +165,7 @@ export default function GuideDirigeantAssimileSalarie() {
               "protection-conjoint-independant",
             ]}
             autres={[
+              ["/independants", "Retraite des indépendants"],
               ["/simulateur-retraite", "Simulateur retraite"],
               ["/bilan-retraite", "Bilan retraite"],
               ["/guide/retraite-complementaire-agirc-arrco-cadres-calcul", "Retraite complémentaire Agirc-Arrco"],

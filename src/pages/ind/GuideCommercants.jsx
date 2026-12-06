@@ -4,7 +4,7 @@ import { ARetenir, Definition, EnBref, FaqSection, Reponse, Sommaire, Sources, T
 import { EncadreConformiteInd, EnTeteInd, LiensInd, LienInd } from "../../components/Ind.jsx";
 import { euros, pct, PER_PLAFOND, RETRAITE_PROGRESSIVE_CUMUL } from "../../components/hypotheses.js";
 import { PL_S11 } from "../../components/hypotheses-pl.js";
-import { IND_S02 as C } from "../../components/hypotheses-ind.js";
+import { IND_S01, IND_S02 as C } from "../../components/hypotheses-ind.js";
 import meta from "./GuideCommercants.meta.js";
 
 const nb = (n) => n.toLocaleString("fr-FR");
@@ -62,6 +62,9 @@ export default function GuideCommercants() {
           <Reponse>
             Selon Service-public, un commerçant cotise 17,87 % de son revenu jusqu'à un plafond de la Sécurité sociale pour la retraite de base, et 0,72 % au-delà. La retraite complémentaire représente 8,1 % jusqu'à 44 286 € puis 9,1 % jusqu'à quatre plafonds. Les taux sont révisés régulièrement : vérifiez le barème de l'année.
           </Reponse>
+          <p>
+            Ces taux sont ceux de Service-public ; recoupez-les sur la page Urssaf des taux et barèmes, car d'anciens taux (par exemple 17,75 %) circulent encore sur des sites tiers.
+          </p>
           <Tableau
             colonnes={["Cotisation (2026)", "Taux", "Assiette"]}
             lignes={[
@@ -81,6 +84,9 @@ export default function GuideCommercants() {
           <Reponse>
             Un commerçant valide un trimestre quand sa cotisation de retraite de base atteint un seuil annuel : en 2026, 322 € pour un trimestre, 644 € pour deux, 967 € pour trois et 1 289 € pour quatre, selon la circulaire Cnav 2025-33. Un faible revenu peut donc ne valider qu'une partie des quatre trimestres de l'année.
           </Reponse>
+          <p>
+            Ces seuils de cotisation correspondent au seuil de revenu de {euros(IND_S01.revenuTrimestre)} par trimestre cotisé (150 heures de Smic) présenté dans le <LienInd slug="comparatif-statuts-retraite-independants" />. La cotisation minimale de base ({euros(C.cotisationBaseMinimale)}) valide trois trimestres, même si le revenu est très faible.
+          </p>
           <Tableau
             colonnes={["Trimestres validés", "Cotisation de base annuelle minimale (2026)"]}
             lignes={C.cotisationTrimestres.map(([t, m]) => [String(t), euros(m)])}
@@ -95,7 +101,7 @@ export default function GuideCommercants() {
             La pension de base égale le revenu annuel moyen des 25 meilleures années, plafonné au plafond de la Sécurité sociale, multiplié par le taux de pension (50 % au taux plein) et par le rapport entre trimestres validés et durée requise. Une décote ou surcote de 1,25 % par trimestre peut s'appliquer.
           </Reponse>
           <p>
-            Exemple illustratif, hypothèses affichées : un revenu annuel moyen de {euros(C.exempleRevenu)} sur les meilleures années et une durée d'assurance complète donnent, au taux plein de {pct(C.tauxPleinBase)}, une pension de base d'environ {euros(baseExemple)} par an avant prélèvements sociaux. Ce n'est ni une projection ni un cas réel : seuls le simulateur officiel de l'Assurance retraite et votre relevé de carrière donnent votre montant. Le <LienInd slug="pension-moyenne-taux-remplacement-independants" /> compare ces ordres de grandeur.
+            Exemple illustratif (estimation à décembre 2026, hypothèses affichées) : un revenu annuel moyen de {euros(C.exempleRevenu)} sur les meilleures années et une durée d'assurance complète donnent, au taux plein de {pct(C.tauxPleinBase)}, une pension de base d'environ {euros(baseExemple)} par an avant prélèvements sociaux. Ce n'est ni une projection ni un cas réel : seuls le simulateur officiel de l'Assurance retraite et votre relevé de carrière donnent votre montant. Le <LienInd slug="pension-moyenne-taux-remplacement-independants" /> compare ces ordres de grandeur.
           </p>
 
           <h2 id="complementaire">Comment fonctionne la retraite complémentaire (RCI) ?</h2>

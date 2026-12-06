@@ -36,7 +36,7 @@ export default function GuideActualitesReformes() {
           </Definition>
 
           <p>
-            <strong>Dernière mise à jour de cette page : {C.dateMaj}.</strong> Elle distingue ce qui est voté et publié de ce qui n'est qu'annoncé. Aucune information non confirmée par une source officielle n'y est présentée comme acquise.
+            Cette page distingue ce qui est voté et publié de ce qui n'est qu'annoncé. Aucune information non confirmée par une source officielle n'y est présentée comme acquise, et elle est mise à jour à chaque nouveau décret ou texte (date en tête de page). Elle ne traite que des règles nationales ; pour les caisses de professions libérales, voir le <Link to="/professions-liberales">hub des professions libérales</Link>.
           </p>
 
           <h2 id="acquis">Qu'est-ce qui a changé pour la retraite des libéraux ?</h2>
@@ -55,7 +55,7 @@ export default function GuideActualitesReformes() {
             legende={`Situation au ${C.dateMaj}. Seuls les textes votés et publiés sont qualifiés de « voté » ou « en vigueur ».`}
           />
           <p>
-            La réforme de 2023 visait à porter l'âge légal à 64 ans et la durée d'assurance à 172 trimestres. Pour situer l'effet sur le niveau de pension d'un libéral, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />.
+            La réforme de 2023 (loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023) visait à porter l'âge légal à 64 ans et la durée d'assurance à 172 trimestres. La loi du 30 décembre 2025 a été publiée au Journal officiel à la suite de son adoption ; la date de publication et l'URL exacte du texte sont à lire sur Légifrance, que nous citons ici sans lien direct. Pour situer l'effet sur le niveau de pension d'un libéral, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />.
           </p>
 
           <h2 id="ages">Quel âge de départ selon la génération ?</h2>
@@ -84,7 +84,7 @@ export default function GuideActualitesReformes() {
             Une Conférence Travail, Emploi, Retraites a conclu ses travaux le 3 juillet 2026, après sept mois de débats. Ses garants devaient remettre un document final au Premier ministre à la rentrée, sans prescription ferme. À la date de mise à jour, aucune nouvelle loi sur les retraites n'était votée à la suite de cette conférence.
           </Reponse>
           <p>
-            Selon MoneyVox (AFP), le 3 juillet 2026, des pistes comme la pénibilité, une retraite à la carte ou un étage de capitalisation obligatoire ont été évoquées par des participants, sans consensus : ce sont des propositions, pas des mesures. Le contenu du document final n'a pas été vérifié pour cette page. La suspension de la réforme de 2023 court jusqu'en 2028 : les règles applicables ensuite dépendront de textes qui n'existent pas encore. Les décrets d'application du cumul 2027 sont à consulter sur Légifrance.
+            Selon MoneyVox (AFP), le 3 juillet 2026, des pistes comme la pénibilité, une retraite à la carte ou un étage de capitalisation obligatoire ont été évoquées par des participants, sans consensus : ce sont des propositions, pas des mesures. Le contenu du document final n'a pas été vérifié pour cette page. La suspension de la réforme de 2023 court, selon Service-public.gouv.fr, « jusqu'en 2028 », sans que la date de fin exacte soit précisée dans les sources consultées : les règles applicables ensuite dépendront de textes qui n'existent pas encore. Les décrets d'application du cumul 2027 sont à consulter sur Légifrance. Les caisses de professions libérales (Cipav, CARMF, CARPIMKO) n'avaient pas, dans les sources consultées, publié de communiqué sur l'ensemble de ces évolutions 2026-2027, à l'exception de la Cipav sur le cumul : leurs positions sont à vérifier sur leurs sites. Aucun taux de cotisation 2026 relayé par un site non officiel n'est repris ici.
           </p>
 
           <h2 id="caisses">Ces règles valent-elles pour toutes les caisses ?</h2>

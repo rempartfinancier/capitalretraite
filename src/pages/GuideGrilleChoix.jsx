@@ -451,6 +451,14 @@ export default function GuideGrilleChoix() {
             l'enveloppe, la grille décide de l'offre. Pour assembler les enveloppes, voir la{" "}
             <a href="/guide/meilleures-facons-de-capitaliser-pour-sa-retraite-selon-son-profil">page par profil</a>.
           </p>
+          <p>
+            Une fois deux ou trois offres notées, le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a> permet de situer l'effort d'épargne
+            à prévoir, et le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> d'en discuter
+            si vous le souhaitez, sans engagement. Selon votre statut, les contraintes diffèrent : voir
+            les espaces <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a>.
+          </p>
 
           <LiensConnexes
             liens={[

@@ -68,7 +68,7 @@ export default function GuideDeblocageAnticipePer() {
               retrait, en plus de l'imposition des gains. Deux points sont systématiquement mal
               compris : les versements obligatoires d'un PER d'entreprise ne sont jamais
               débloquables pour un achat immobilier, et un déblocage pour résidence principale mal
-              calendé peut faire bondir votre tranche marginale l'année du retrait.
+              calé peut faire bondir votre tranche marginale l'année du retrait.
             </p>
           </div>
 
@@ -375,12 +375,28 @@ export default function GuideDeblocageAnticipePer() {
             point n'étant pas uniforme d'un établissement à l'autre, il doit être confirmé par écrit
             par votre gestionnaire avant d'être intégré à un plan de financement.
           </p>
+          <h3>Un concubin peut-il débloquer le PER au décès de son partenaire ?</h3>
+          <p>
+            Non. Le cas « décès » vise uniquement le conjoint marié ou le partenaire de Pacs du
+            titulaire. Un concubin, même après de longues années de vie commune, n'ouvre pas ce
+            droit de déblocage, quelle que soit la situation du foyer.
+          </p>
           <h3>Les sommes débloquées pour un accident de la vie sont-elles totalement exonérées ?</h3>
           <p>
             Le capital correspondant aux versements échappe à l'impôt sur le revenu. Les gains, eux,
             échappent à l'impôt sur le revenu mais restent soumis aux prélèvements sociaux, au taux
             applicable au PER en vigueur l'année du retrait. « Exonéré » ne signifie donc pas
             « sans aucun prélèvement ».
+          </p>
+
+          <p>
+            Pour replacer le PER dans l'ensemble des solutions de{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>, ou estimer
+            l'effet d'un versement sur votre future pension, vous pouvez utiliser notre{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a>. Les professions libérales,
+            les indépendants et les salariés disposent chacun d'un espace dédié :{" "}
+            <a href="/professions-liberales">professions libérales</a>,{" "}
+            <a href="/independants">indépendants</a>, <a href="/salaries">salariés</a>.
           </p>
 
           <h2 id="synthese">Notre analyse, en synthèse</h2>

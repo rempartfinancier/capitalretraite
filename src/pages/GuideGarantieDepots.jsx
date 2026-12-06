@@ -146,7 +146,7 @@ export default function GuideGarantieDepots() {
             colonnes={["Type de placement", "Garantie des dépôts (FGDR)", "Régime applicable"]}
             lignes={[
               ["Compte courant, compte à vue", "Couvert", "Plafond par client et par établissement"],
-              ["Livret A, LDDS, LEP, livret jeune", "Couvert (garantis aussi par l'État)", "Plafond par client et par établissement"],
+              ["Livret A, LDDS, LEP, livret jeune", "Couvert", "Plafond par client et par établissement, tous livrets d'une même banque confondus"],
               ["Compte à terme, CEL, PEL, PEP bancaire", "Couvert", "Plafond par client et par établissement"],
               ["Compte espèces d'un PEA ou d'un PER en banque", "Couvert", "Dépôts : même plafond que les autres comptes"],
               ["Titres d'un PEA ou d'un compte-titres", "Non couvert par ce régime", "Garantie des titres, voir le guide dédié"],

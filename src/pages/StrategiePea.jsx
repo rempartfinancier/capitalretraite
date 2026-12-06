@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { BriqueBandeau } from "../components/Parcours.jsx";
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import { SimulateurCapitalisation } from "../components/Simulateurs.jsx";
@@ -138,7 +139,7 @@ export default function StrategiePea() {
             via ce mécanisme, et conserver une part investie sur un indice européen large —
             d'autant que la cote européenne compte ses propres leaders mondiaux. Pour approfondir
             l'arbitrage entre ETF et gestion active au-delà du seul cadre du PEA, notre guide{" "}
-            <a href="/guide/etf-ou-fonds-actifs">ETF ou fonds de gestion active</a> détaille le
+            <Link to="/guide/etf-ou-fonds-actifs">ETF ou fonds de gestion active</Link> détaille le
             débat sans caricature.
           </p>
           <p>
@@ -217,7 +218,7 @@ export default function StrategiePea() {
           <div className="note">
             Le contenant compte autant que le contenu : à supports identiques, le même PEA peut
             coûter plusieurs fois plus cher selon l'établissement où il est ouvert. Notre guide
-            détaillé <a href="/guide/pea-banque-ou-courtier">PEA : banque ou courtier ?</a> passe
+            détaillé <Link to="/guide/pea-banque-ou-courtier">PEA : banque ou courtier ?</Link> passe
             ces écarts en revue, poste par poste.
           </div>
 
@@ -258,12 +259,12 @@ export default function StrategiePea() {
             générer des revenus de retraite, le terrain où son régime fiscal est le plus efficace.
             Une piste de réflexion fréquente consiste d'ailleurs à puiser d'abord dans le PEA une
             fois à la retraite, et à préserver plus longtemps les enveloppes mieux traitées à la
-            transmission, comme l'<a href="/strategies/assurance-vie-retraite">assurance-vie</a> ;
+            transmission, comme l'<Link to="/strategies/assurance-vie-retraite">assurance-vie</Link> ;
             l'ordre pertinent dépend toutefois de chaque situation patrimoniale et se détermine au
             cas par cas. Notre guide{" "}
-            <a href="/guide/pea-ou-assurance-vie">PEA ou assurance-vie</a> détaille ce duel
+            <Link to="/guide/pea-ou-assurance-vie">PEA ou assurance-vie</Link> détaille ce duel
             consommer/transmettre, et{" "}
-            <a href="/guide/pea-ou-per-pour-la-retraite">PEA ou PER</a> le prolonge côté
+            <Link to="/guide/pea-ou-per-pour-la-retraite">PEA ou PER</Link> le prolonge côté
             transmission pure face à l'abattement successoral du PER.
           </p>
 
@@ -289,7 +290,7 @@ export default function StrategiePea() {
 
           <h2>Les limites — et elles sont réelles</h2>
           <p>
-            Notre guide <a href="/guide/inconvenients-du-pea">les inconvénients du PEA</a> reprend
+            Notre guide <Link to="/guide/inconvenients-du-pea">les inconvénients du PEA</Link> reprend
             chacun des points ci-dessous en détail, sans les minimiser.
           </p>
           <ul>

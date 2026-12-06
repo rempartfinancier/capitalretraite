@@ -50,7 +50,10 @@ const decote = (manquants) => Math.min(manquants, G.decotePlafondTrimestres) * G
 // ---- Plafond PER avec reports (profil B de PER_PLAFOND_EXEMPLES) ----
 const B = PER_PLAFOND_EXEMPLES.profilB;
 const plafondAnnee = Math.max(
-  (Math.min(B.salaireNetImposable2025, PER_PLAFOND.multiplePassMaximum * PER_PLAFOND.pass2025) *
+  (Math.min(
+    B.salaireNetImposable2025 * (1 - PER_PLAFOND.tauxAbattementFraisProfessionnels / 100),
+    PER_PLAFOND.multiplePassMaximum * PER_PLAFOND.pass2025,
+  ) *
     PER_PLAFOND.tauxRevenusActivite) / 100,
   (PER_PLAFOND.pass2025 * PER_PLAFOND.tauxPlancherPass) / 100,
 );
@@ -239,8 +242,9 @@ export default function GuidePreparerRetraite50Ans() {
             revenus d'activité de l'année précédente (avec plancher et maximum), et les plafonds
             non utilisés des années précédentes peuvent être reportés ({PER_PLAFOND.reportAnneesPlafondsJusqua2025} ans pour
             ceux de 2023 à 2025, {PER_PLAFOND.reportAnneesPlafondsDepuis2026} ans à partir de 2026). Illustration pour un salarié aux
-            revenus nets imposables de {euros(B.salaireNetImposable2025)}, avec des plafonds non
-            utilisés sur trois ans :
+            salaire net imposable de {euros(B.salaireNetImposable2025)} (plafond calculé après
+            l'abattement forfaitaire de {PER_PLAFOND.tauxAbattementFraisProfessionnels} % pour frais professionnels), avec des
+            plafonds non utilisés sur trois ans (hypothèses d'illustration) :
           </p>
           <div className="table-scroll">
             <table>
@@ -403,6 +407,14 @@ export default function GuidePreparerRetraite50Ans() {
             La première démarche est de dresser l'inventaire des enveloppes, de leurs frais et de
             leur niveau de risque : voir <a href="/guide/meilleure-enveloppe-retraite">la comparaison des enveloppes</a>.
           </p>
+          <h3>Un indépendant ou un professionnel libéral de 50 ans est-il dans la même situation ?</h3>
+          <p>
+            Pas tout à fait : les régimes obligatoires, les règles de rachat de trimestres et le
+            calcul du plafond PER diffèrent. Les pages{" "}
+            <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a> en détaillent les
+            spécificités ; les exemples de ce guide visent un salarié.
+          </p>
           <h3>Un bilan patrimonial est-il utile à 50 ans ?</h3>
           <p>
             Il permet de regrouper trimestres, épargne, immobilier et fiscalité dans un même
@@ -420,7 +432,12 @@ export default function GuidePreparerRetraite50Ans() {
           <p>
             Aucune solution n'est universelle, et les rendements passés ne préjugent pas des
             rendements futurs. Pour un premier ordre de grandeur, utilisez notre{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a>.
+            <a href="/simulateur-retraite">simulateur de retraite</a> ; la page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> explique
+            comment ces scénarios sont construits, et les espaces{" "}
+            <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a> détaillent les
+            particularités de chaque statut (régimes obligatoires, plafonds de déduction).
           </p>
 
           <h2 id="aller-plus-loin">Pour aller plus loin</h2>

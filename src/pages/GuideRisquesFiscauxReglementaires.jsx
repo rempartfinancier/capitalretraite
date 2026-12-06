@@ -39,7 +39,9 @@ export default function GuideRisquesFiscauxReglementaires() {
           <span className="eyebrow">Guide · Protéger son épargne · Fiscalité et règles</span>
           <h1>Nouvelle taxe, blocage de l'assurance-vie : ce qui peut changer, ce qui protège</h1>
           <p className="sub">
-            Publié le {V7.maj} · mis à jour le {V7.maj}
+            Prélèvements sociaux 2026, projet de loi de finances 2027, limitation temporaire des
+            rachats d'assurance-vie (loi Sapin 2) : ce qui est en vigueur, ce qui n'est qu'un
+            projet. Mis à jour le {V7.maj}.
           </p>
         </div>
       </section>
@@ -154,7 +156,7 @@ export default function GuideRisquesFiscauxReglementaires() {
               ["Qui décide", "Le HCSF, sur proposition du gouverneur de la Banque de France, après avis de l'ACPR"],
               ["Condition", "Menace grave et caractérisée pour un ensemble ou un sous-ensemble significatif d'organismes d'assurance, ou pour la stabilité du système financier"],
               ["Mesures possibles", "Limiter ou suspendre certaines opérations : versements, arbitrages, avances, paiement des valeurs de rachat (pour tout ou partie du portefeuille), distribution de dividendes"],
-              ["Durée", "Durée limitée, renouvelable tant que les conditions sont réunies, sans durée chiffrée dans cette page"],
+              ["Durée", "Durée limitée et renouvelable tant que les conditions sont réunies ; la durée exacte figure dans le texte de loi (Légifrance)"],
               ["Garde-fous", "Décision publiée, recours possible devant le Conseil d'État, obligation de tenir compte des intérêts des assurés"],
             ]}
           />
@@ -220,7 +222,7 @@ export default function GuideRisquesFiscauxReglementaires() {
             l'ancienneté. Elles figurent sur{" "}
             <a href={V7.sources.spAvRachat.url} target="_blank" rel="noopener noreferrer">Service-Public</a>, sur les
             documents du contrat et auprès de l'assureur. Avant de changer ou de clôturer un contrat ancien, il est utile de
-            vérifier si ces règles s'y appliquent : le guide{" "}
+            s'assurer que ces règles s'y appliquent : le guide{" "}
             <a href="/guide/assurance-vie-apres-8-ans-fiscalite-et-rente">assurance-vie après 8 ans : fiscalité et rente</a> et
             celui sur <a href="/guide/rachat-partiel-assurance-vie-imposition">l'imposition d'un rachat partiel</a> détaillent la
             mécanique.
@@ -315,7 +317,10 @@ export default function GuideRisquesFiscauxReglementaires() {
             <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet de la retraite par capitalisation</a>, les{" "}
             <a href="/guide/inconvenients-retraite-par-capitalisation">inconvénients de la capitalisation</a> et le guide sur{" "}
             <a href="/guide/assurance-vie-garantie-repartir-plusieurs-contrats">la répartition sur plusieurs contrats</a>. Vous pouvez
-            aussi, si vous le souhaitez, en discuter lors du <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>.
+            aussi, si vous le souhaitez, en discuter lors du <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>,
+            ou tester vos hypothèses dans le <a href="/simulateur-retraite">simulateur de retraite</a>. Selon votre statut, voir
+            les espaces <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a>.
           </p>
 
           <LiensConnexes

@@ -2,6 +2,7 @@ import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import {
   RENDEMENTS,
   FISCALITE,
+  TRANSMISSION,
   HYPOTHESES_MAJ,
   euros,
   pct,
@@ -66,7 +67,12 @@ export default function GuideFautIlOuvrirPer() {
             a à proposer, et l'argument de la déduction fiscale se vend facilement en entretien.
             Notre analyse préfère commencer par l'autre bout : les situations où ouvrir un PER
             serait, très concrètement, une mauvaise décision. Elles sont plus nombreuses qu'on ne
-            le pense.
+            le pense. Si vous cherchez à savoir quel montant épargner pour votre retraite, la
+            page <a href="/retraite-par-capitalisation">retraite par capitalisation</a> situe le
+            PER parmi les autres enveloppes, et le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a> permet de tester vos
+            hypothèses. Aucune enveloppe ne garantit un rendement : le capital investi sur des
+            supports en unités de compte peut baisser.
           </p>
           <div className="sommaire">
             <strong>Sommaire</strong>
@@ -241,12 +247,13 @@ export default function GuideFautIlOuvrirPer() {
             Si le titulaire décède avant d'avoir liquidé son PER, les sommes déduites à l'entrée
             ne sont jamais réintégrées au revenu imposable — le report d'imposition devient
             définitivement acquis, y compris pour des versements effectués après 70 ans. Les
-            capitaux transmis bénéficient en outre d'un abattement de 152 500 € par bénéficiaire
+            capitaux transmis bénéficient en outre d'un abattement de {euros(TRANSMISSION.abattementSuccessionAvParBeneficiaire)} par bénéficiaire
             si le décès survient avant les 70 ans du titulaire (règles en vigueur en{" "}
             {HYPOTHESES_MAJ}) — et c'est bien l'âge au moment du décès qui compte, pas la date des
             versements, contrairement à une confusion fréquente avec l'assurance-vie. Passé 70
-            ans, l'abattement retombe à 30 500 € pour l'ensemble des bénéficiaires. Dans les deux
-            cas, les gains transmis échappent aux prélèvements sociaux, alors qu'ils s'appliquent
+            ans, l'abattement retombe à {euros(TRANSMISSION.abattementSuccessionAvApres70Collectif)} pour l'ensemble des bénéficiaires. Selon la
+            nature du contrat et des sommes transmises, les gains peuvent échapper aux
+            prélèvements sociaux, alors qu'ils s'appliquent
             au taux de {pct(FISCALITE.prelevementsSociaux.per)} sur une sortie classique du
             vivant du titulaire (barème {HYPOTHESES_MAJ}).
           </p>
@@ -277,8 +284,9 @@ export default function GuideFautIlOuvrirPer() {
             Un enfant majeur rattaché au foyer fiscal peut ouvrir son propre PER : chaque
             versement réduit alors le revenu imposable global du foyer, dans la limite du plafond
             de déduction propre à l'enfant — de l'ordre de{" "}
-            {euros(FISCALITE.perPlafondEnfantRattache)} en {HYPOTHESES_MAJ} (montant à
-            vérifier avant toute décision, les plafonds étant révisés chaque année). Ce levier
+            {euros(FISCALITE.perPlafondEnfantRattache)} en {HYPOTHESES_MAJ} (ordre de
+            grandeur à confirmer sur le site de l'administration fiscale, les plafonds étant
+            révisés chaque année). Ce levier
             suppose deux précautions : que les versements soient clairement identifiés — présent
             d'usage ou don déclaré — et que la sortie future soit anticipée, puisqu'un déblocage
             pour l'achat de la résidence principale de l'enfant sera réintégré à son revenu à lui,
@@ -348,14 +356,17 @@ export default function GuideFautIlOuvrirPer() {
               Cette analyse est générale et ne constitue pas un conseil en investissement
               personnalisé : chaque situation doit faire l'objet d'une étude individuelle. Les
               montants, abattements et taux cités sont les barèmes en vigueur en{" "}
-              {HYPOTHESES_MAJ}, susceptibles d'évoluer à chaque loi de finances, et certains
-              restent à vérifier avant publication ; les rendements mentionnés sont des constats
+              {HYPOTHESES_MAJ}, susceptibles d'évoluer à chaque loi de finances, ; les rendements mentionnés sont des constats
               passés datés, et les performances passées ne préjugent pas des performances
               futures.
             </p>
           </div>
           <h2 id="lire-aussi">Pour aller plus loin</h2>
           <ul>
+            <li><a href="/guide/plafond-per-versement-avant-31-decembre-2026">Plafond PER et versement avant le 31 décembre 2026</a></li>
+            <li><a href="/guide/combien-coute-un-per">Combien coûte un PER ?</a></li>
+            <li><a href="/salaries">Espace salariés</a>, <a href="/independants">espace indépendants</a> et <a href="/professions-liberales">espace professions libérales</a> : les règles propres à chaque statut</li>
+            <li><a href="/bilan-retraite">Bilan retraite de 15 minutes</a></li>
             <li><a href="/guide/completer-sa-retraite-sans-per">Compléter sa retraite sans PER</a></li>
           </ul>
 

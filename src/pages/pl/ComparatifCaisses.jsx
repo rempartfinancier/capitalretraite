@@ -102,6 +102,9 @@ export default function ComparatifCaisses() {
             legende={`Régime de base en ${S13.annee} : chaque caisse publie ses propres seuils et minima ; leur présentation diffère d'une caisse à l'autre (sources : CNAVPL et pages officielles des caisses).`}
           />
           <p>
+            Les cotisations minimales et forfaits du tableau ne sont pas strictement comparables : chaque caisse publie ses propres seuils d'assiette et sa propre présentation, si bien que des écarts de quelques dizaines d'euros peuvent s'expliquer par des définitions différentes plutôt que par une règle plus favorable. Le montant exact à payer figure sur l'appel de cotisation de la caisse. De même, le nombre maximal de points acquis dans le régime de base n'est pas affiché pour toutes les caisses : seul le plafond de la CPRN est cité ici, les autres se lisent sur leurs pages officielles.
+          </p>
+          <p>
             Les droits du régime de base s'expriment en points et en trimestres validés : en {S13.annee}, un trimestre est validé à partir de {euros(S04.base.revenuTrimestre)} de revenu net d'activité (selon la CAVEC et la CARPV). Le mécanisme de calcul est expliqué dans <LienPL slug="cotisations-retraite-liberaux-regimes" />, et les possibilités de rachat dans <LienPL slug="rachat-trimestres-points-liberaux" />.
           </p>
 
@@ -180,7 +183,7 @@ export default function ComparatifCaisses() {
               ["CNBF", `De ${euros(S02.forfaitInvaliditeDeces.an1a4)} à ${euros(S02.forfaitInvaliditeDeces.an5etPlus)} par an selon l'ancienneté`, `Indemnité de ${euros(S02.indemniteJournaliere)} par jour à partir du 91e jour d'arrêt ; capital décès de ${euros(S02.capitalDeces)}`],
               ["Cipav", `${pc(S03.prevoyance.tauxRegimeReel)} du revenu (régime réel)`, "Prévoyance en points, voir le guide"],
               ["CAVEC", `De ${euros(S04.prevoyance.classe1)} à ${euros(S04.prevoyance.classe4)} par an selon la classe`, `Capital décès de ${euros(S04.prevoyance.capitalDeces1)} à ${euros(S04.prevoyance.capitalDeces4)} ; ${euros(S04.prevoyance.ijJour)} par jour d'indemnité`],
-              ["CARPIMKO", `${euros(S05.invaliditeDeces2025)} par an (montant fixé pour ${2025})`, "Voir le guide"],
+              ["CARPIMKO", `${euros(S05.invaliditeDeces2025)} par an (montant fixé pour ${2025} ; se reporter à l'appel de la caisse pour 2026)`, "Voir le guide"],
               ["CAVP", `${euros(S06.invaliditeDeces.cotisation)} par an`, "Voir le guide"],
               ["CARPV", `De ${euros(S07.rid.minimum)} à ${euros(S07.rid.maximum)} par an selon la classe`, `Capital décès de ${euros(S07.rid.capitalDeces.minimum)} à ${euros(S07.rid.capitalDeces.maximum)}`],
               ["CPRN", `${euros(S08.cprn.invaliditeDeces.cotisation)} par an`, `Capital décès de ${euros(S08.cprn.invaliditeDeces.capitalDeces)} ; rente annuelle brute de ${euros(S08.cprn.invaliditeDeces.rente)} jusqu'à 62 ans`],
@@ -200,7 +203,7 @@ export default function ComparatifCaisses() {
           <Tableau
             colonnes={["Caisse", "Âge de taux plein et ajustements propres à la caisse"]}
             lignes={[
-              ["CARMF", `Complémentaire : majoration de ${pc(S01.reportComplementairePct)} par année de report, de 62 à 65 ans`],
+              ["CARMF", `Complémentaire : majoration de ${pc(S01.reportComplementairePct)} par année de report, de 62 à 65 ans (à confirmer sur le guide de la caisse, qui reste la référence)`],
               ["CNBF", `Base : décote et surcote de ${pc(S02.decoteParTrimestrePct)} par trimestre (décote limitée à ${S02.decoteMaxTrimestresBase} trimestres)`],
               ["Cipav", `Taux plein (base) à ${S03.liquidation.ageTauxPleinSansDuree} ans ; majoration de ${pc(S03.liquidation.majorationReportComplPct)} par année pleine de report au-delà (${S03.liquidation.anneesAffiliationReport} ans d'affiliation)`],
               ["CAVEC", `Complémentaire : taux plein à ${S04.complAgeTauxPlein} ans ; minoration de ${S04.complMinoration[0][1]} % à ${S04.complMinoration[0][0]} ans à ${S04.complMinoration[4][1]} % à ${S04.complMinoration[4][0]} ans ; majoration de ${pc(S04.majorationComplPct)} par trimestre après ${S04.complAgeTauxPlein} ans`],
@@ -214,7 +217,7 @@ export default function ComparatifCaisses() {
             legende="Règles de départ et ajustements publiés par les caisses (pages officielles, 2026). La CNBF indique ici ses règles de base, régime propre."
           />
           <p>
-            Ces règles pouvant évoluer, chaque caisse reste la référence. Pour la mécanique de décote et de surcote, voir le <Link to="/guide/surcote-decote-retraite">guide sur la surcote et la décote</Link> ; pour travailler après la liquidation, <LienPL slug="cumul-emploi-retraite-liberal" />.
+            Ces règles pouvant évoluer, chaque caisse reste la référence ; les règles de complémentaire de la CARPIMKO et de la CNBF ne sont pas détaillées dans le tableau, d'où les renvois vers leurs guides. Pour situer l'ensemble de l'espace, voir la page <Link to="/professions-liberales">Retraite des professions libérales</Link>. Pour la mécanique de décote et de surcote, voir le <Link to="/guide/surcote-decote-retraite">guide sur la surcote et la décote</Link> ; pour travailler après la liquidation, <LienPL slug="cumul-emploi-retraite-liberal" />.
           </p>
 
           <h2 id="choix">Peut-on choisir ou changer de caisse ?</h2>
@@ -241,7 +244,7 @@ export default function ComparatifCaisses() {
             legende={`Hypothèse pédagogique : revenu net d'activité de ${euros(rev)}, barèmes 2026, hors régime de base, ASV et invalidité-décès. Ce n'est ni une projection ni une moyenne ; les assiettes réelles (année N-1 ou N-2, plafonds) peuvent différer.`}
           />
           <p>
-            Ces cotisations obligatoires sont en général déductibles du revenu imposable, ce qui réduit leur coût net : voir <LienPL slug="deduction-fiscale-retraite-liberaux" />. Au-delà des régimes obligatoires, l'épargne individuelle (PER notamment) obéit à ses propres contreparties : blocage, fiscalité de sortie, frais et risque de perte en capital selon les supports (<LienPL slug="per-madelin-liberaux" />).
+            Ces cotisations obligatoires sont en général déductibles du revenu imposable, ce qui réduit leur coût net : voir <LienPL slug="deduction-fiscale-retraite-liberaux" />. Pour estimer votre cas, le <Link to="/simulateur-retraite">simulateur retraite</Link> et le <Link to="/bilan-retraite">bilan retraite</Link> offrent un ordre de grandeur pédagogique. Au-delà des régimes obligatoires, l'épargne individuelle (PER notamment) obéit à ses propres contreparties : blocage, fiscalité de sortie, frais et risque de perte en capital selon les supports (<LienPL slug="per-madelin-liberaux" />).
           </p>
 
           <ARetenir

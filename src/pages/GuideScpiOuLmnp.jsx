@@ -236,7 +236,7 @@ export default function GuideScpiOuLmnp() {
             tenant ou un crédit : l'exemple de référence de ce site retient{" "}
             {euros(IMMO_EXEMPLES.lmnpGere.prixAcquisitionHT)} hors taxes pour un lot neuf en résidence
             gérée, avec {L.notaireNeufMin} à {L.notaireNeufMax} % de frais de notaire dans le neuf
-            (ordre de grandeur, à vérifier).
+            (ordre de grandeur indicatif, à confirmer auprès du notaire pour un programme donné).
           </p>
           <p>
             Le financement par crédit change la nature du risque dans les deux cas : l'effort mensuel
@@ -551,8 +551,13 @@ export default function GuideScpiOuLmnp() {
             Si la SCPI vous semble la piste la plus adaptée, la suite logique est la méthode pour la
             choisir : <a href="/guide/comment-choisir-une-scpi-checklist">notre check-list avant de souscrire</a>.
             Pour replacer l'immobilier dans votre trajectoire, le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à poser le
-            cadre.
+            <a href="/simulateur-retraite">simulateur de retraite</a> donne un premier ordre de
+            grandeur, et le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert
+            à poser le cadre. L'immobilier n'est qu'une brique d'une{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> : professions
+            libérales, indépendants et salariés trouvent leurs repères dans les espaces{" "}
+            <a href="/professions-liberales">professions libérales</a>,{" "}
+            <a href="/independants">indépendants</a> et <a href="/salaries">salariés</a>.
           </p>
 
           <h2 id="aller-plus-loin">Pour aller plus loin</h2>

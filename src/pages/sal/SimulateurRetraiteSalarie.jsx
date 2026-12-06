@@ -180,6 +180,7 @@ export default function SimulateurRetraiteSalarie() {
           <ul>
             <li>Paramètres {C.annee} : taux plein de {P.tauxPleinPct} %, durée requise de {P.dureeRequise} trimestres, salaire annuel moyen calculé sur les {P.nombreMeilleuresAnnees} meilleures années et plafonné au PASS ({euros(A.pass2026)}), un trimestre validé par tranche de {euros(P.revenuTrimestre)} de salaire annuel ({P.heuresSmicParTrimestre} heures de Smic à {String(P.smicHoraire).replace(".", ",")} €), dans la limite de {P.trimestresMaxAn} par an.</li>
             <li>Agirc-Arrco : valeur d'achat du point de {String(A.valeurAchatPoint2026).replace(".", ",")} € ({C.annee}), valeur de service de {String(A.valeurServicePoint).replace(".", ",")} € (depuis le 1er novembre 2026), taux de calcul des points de {String(A.tauxCalculPointsT1).replace(".", ",")} % en tranche 1 et de {A.tauxCalculPointsT2} % en tranche 2.</li>
+            <li>Âge de départ : valeur de saisie modifiable, qui n'est pas présentée comme l'âge légal de votre génération ; le calendrier de la réforme de 2023 ayant été suspendu par la loi de financement de la sécurité sociale pour 2026, l'âge applicable se vérifie sur Service-public (fiche F14043). Le Smic horaire retenu est celui du 1er janvier 2026, à reconfirmer sur Service-public.</li>
             <li>Salaire constant, en euros d'aujourd'hui, pendant le nombre d'années indiqué ; liquidation supposée au taux plein, sans décote, surcote ni coefficient de solidarité.</li>
             <li>Taux de remplacement : estimé ou saisi, avec une marge de ± {C.margeTauxPts} points ; rendement choisi par vous, variation de ± {C.ecartRendementPts} point, rendement réel déduit de l'inflation saisie.</li>
             <li>Versements mensuels constants en euros d'aujourd'hui, jusqu'à l'âge de départ ; capital épuisé à la fin de la durée de retraite indiquée.</li>
@@ -207,7 +208,7 @@ export default function SimulateurRetraiteSalarie() {
           />
           <LiensSal
             slugs={["regime-general-agirc-arrco-salaries", "pension-moyenne-taux-remplacement-salaries", "per-individuel-salarie", "comparatif-per-assurance-vie-immobilier-salaries", "calendrier-preparation-retraite-salarie", "offre-bilan-retraite-salaries"]}
-            autres={[["/simulateur-retraite", "Simulateur retraite"], ["/guide/estimer-sa-pension-retraite-taux-de-remplacement", "Estimer sa pension"]]}
+            autres={[["/salaries", "Espace salariés"], ["/bilan-retraite", "Bilan retraite"], ["/simulateur-retraite", "Simulateur retraite"], ["/guide/estimer-sa-pension-retraite-taux-de-remplacement", "Estimer sa pension"]]}
           />
           <RiskNotice />
           <AuthorBox />

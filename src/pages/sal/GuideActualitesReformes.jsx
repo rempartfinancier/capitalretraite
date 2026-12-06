@@ -88,7 +88,7 @@ export default function GuideActualitesReformes() {
 
           <h2 id="epargne">Qu'est-ce qui a changé pour l'épargne retraite et l'épargne salariale ?</h2>
           <Reponse>
-            Le plan d'épargne retraite (PER) est commercialisé depuis le {FR.perDateCommercialisation}. Il a remplacé notamment le PERCO et le Madelin pour les nouvelles souscriptions. La loi du {C.partageValeur.date} a, par ailleurs, élargi les dispositifs de partage de la valeur. Plafonds et fiscalité sont réactualisés chaque année.
+            Le plan d'épargne retraite (PER) est commercialisé depuis le {FR.perDateCommercialisation}. Il a remplacé notamment le PERCO et le Madelin pour les nouvelles souscriptions. La loi du {C.partageValeur.date} a, par ailleurs, élargi les dispositifs de partage de la valeur (détail sur Légifrance). Plafonds et fiscalité sont réactualisés chaque année.
           </Reponse>
           <p>
             Pour un salarié, le PER collectif d'entreprise peut recevoir l'abondement de l'employeur et les sommes de l'épargne salariale ; le PER individuel est ouvert à titre personnel. Les plafonds de déduction, l'abondement et la fiscalité de sortie dépendent de l'année : consulter les barèmes de l'année sur Service-public et le BOFiP avant toute décision. Chaque solution comporte des contreparties : blocage jusqu'à la retraite sauf cas de déblocage anticipé, fiscalité à la sortie, frais, et risque de perte en capital selon les supports.

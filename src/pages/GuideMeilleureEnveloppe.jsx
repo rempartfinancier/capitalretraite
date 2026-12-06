@@ -69,14 +69,18 @@ export default function GuideMeilleureEnveloppe() {
 
           <h2 id="question">Pourquoi la question est-elle mal posée ?</h2>
           <p>
-            Un capital retraite peut servir trois desseins qui n'ont presque rien en commun. Le
-            consommer : transformer l'épargne accumulée en revenus que vous dépenserez vous-même.
-            Garder la main : financer un projet à dix ans sans savoir encore lequel — retraite,
-            travaux, coup de pouce aux enfants. Le transmettre : faire en sorte qu'il arrive à
-            vos proches dans les meilleures conditions fiscales. Chaque enveloppe excelle sur
-            l'un de ces terrains et paie cette spécialisation sur les autres. D'où la règle qui
-            structure tout cet article : on choisit d'abord l'objectif, ensuite l'enveloppe —
-            jamais l'inverse.
+            Non, car un capital retraite peut servir trois desseins presque sans rapport : le
+            consommer, garder la main sur un projet ou le transmettre. Chaque enveloppe excelle
+            sur l'un et paie cette spécialisation sur les autres. On choisit donc l'objectif
+            d'abord, l'enveloppe ensuite.
+          </p>
+          <p>
+            Consommer, c'est transformer l'épargne en revenus que vous dépenserez vous-même.
+            Garder la main, c'est financer un projet à dix ans sans savoir encore lequel :
+            retraite, travaux, coup de pouce aux enfants. Transmettre, c'est faire arriver le
+            capital à vos proches dans les meilleures conditions fiscales. Pour situer ces
+            choix dans l'ensemble de la <a href="/retraite-par-capitalisation">retraite par
+            capitalisation</a>, notre page dédiée en présente le cadre général.
           </p>
 
           <h2 id="pea">Pour consommer un capital à la retraite : le PEA</h2>
@@ -367,6 +371,13 @@ export default function GuideMeilleureEnveloppe() {
             versement, mais la part excédentaire n'est alors plus déductible du revenu imposable.
           </p>
 
+          <h3>Quels sont les risques communs à toutes ces enveloppes ?</h3>
+          <p>
+            Aucune enveloppe ne garantit de rendement. Les supports en unités de compte, actions
+            ou immobilier peuvent perdre de la valeur, y compris en capital. La fiscalité et les
+            plafonds peuvent aussi changer par la loi, ce qui modifie le calcul initial.
+          </p>
+
           <h2 id="synthese">Notre analyse, en synthèse</h2>
           <p>
             Il n'existe pas d'enveloppe miracle ; il existe des enveloppes bien ou mal affectées
@@ -394,6 +405,14 @@ export default function GuideMeilleureEnveloppe() {
             </p>
           </div>
           <h2 id="lire-aussi">Pour aller plus loin</h2>
+          <p>
+            Selon votre statut, des pages spécifiques existent : l'<a href="/salaries">espace
+            salariés</a>, l'<a href="/independants">espace indépendants</a> et l'
+            <a href="/professions-liberales">espace professions libérales</a>. Pour estimer
+            l'écart à combler entre vos revenus d'activité et votre future pension, le{" "}
+            <a href="/simulateur-retraite">simulateur retraite</a> propose un ordre de grandeur
+            fondé sur des hypothèses explicites.
+          </p>
           <ul>
             <li><a href="/guide/retraite-par-capitalisation-en-france-quelles-enveloppes">Retraite par capitalisation en France : quelles enveloppes ?</a></li>
             <li><a href="/guide/preparer-sa-retraite-guide-complet">Préparer sa retraite : le guide complet</a></li>

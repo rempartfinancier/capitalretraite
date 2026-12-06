@@ -115,7 +115,7 @@ export default function GuideCadreDirigeant() {
             ]}
           />
           <p>
-            Le mécanisme de l'article 83 est détaillé dans <LienSal slug="article-83-per-obligatoire-salarie" />. Les droits acquis lors d'un départ de l'entreprise ou d'un changement de poste doivent être demandés par écrit à l'organisme gestionnaire.
+            La fermeture des régimes article 39 aux nouveaux adhérents et le gel des droits résultent de l'ordonnance n° 2019-697 du 3 juillet 2019 (voir les sources) ; les droits de chaque bénéficiaire se lisent dans le règlement du régime. Le mécanisme de l'article 83 est détaillé dans <LienSal slug="article-83-per-obligatoire-salarie" />. Les droits acquis lors d'un départ de l'entreprise ou d'un changement de poste doivent être demandés par écrit à l'organisme gestionnaire.
           </p>
 
           <h2 id="perso">Quelle épargne personnelle comparer ?</h2>
@@ -140,7 +140,7 @@ export default function GuideCadreDirigeant() {
             Pour un cadre dirigeant, la tranche marginale d'imposition est souvent élevée, ce qui augmente l'effet d'une déduction à l'entrée. À l'inverse, les revenus très élevés peuvent être soumis à la contribution exceptionnelle sur les hauts revenus. Les versements PER sont déductibles dans la limite d'un plafond, imposés à la sortie.
           </Reponse>
           <p>
-            Le plafond de déduction est de {pct(P.tauxRevenusActivite)} des revenus d'activité de l'année précédente, retenus dans la limite de {P.multiplePassMaximum} fois le PASS, soit au maximum {euros(plafondDeduction)} pour les versements de 2026 (PASS 2025 de {euros(P.pass2025)}). Un plafond plancher existe pour les faibles revenus, et les plafonds non utilisés sont reportables. La contribution exceptionnelle sur les hauts revenus est prévue par l'article 223 sexies du Code général des impôts ; son application dépend du revenu fiscal de référence et de la composition du foyer. Voir <LienSal slug="deduction-fiscale-retraite-salaries" /> et le <Link to="/guide/plafond-per-versement-avant-31-decembre-2026">plafond PER et la date limite de versement</Link>.
+            Le plafond de déduction est de {pct(P.tauxRevenusActivite)} des revenus d'activité de l'année précédente, retenus dans la limite de {P.multiplePassMaximum} fois le PASS, soit au maximum {euros(plafondDeduction)} pour les versements de 2026 (PASS 2025 de {euros(P.pass2025)}). Un plafond plancher existe pour les faibles revenus, et les plafonds non utilisés sont reportables. La contribution exceptionnelle sur les hauts revenus est prévue par l'article 223 sexies du Code général des impôts ; son application dépend du revenu fiscal de référence et de la composition du foyer, et ses seuils se lisent chaque année sur impots.gouv.fr. Une part des cotisations vieillesse est prélevée sur la totalité du salaire, y compris au-delà des plafonds, sans ouvrir de droits supplémentaires : le détail figure sur le bulletin de paie. Les règles d'imposition minimale des très hauts revenus évoluent : se référer aux textes en vigueur. Voir <LienSal slug="deduction-fiscale-retraite-salaries" /> et le <Link to="/guide/plafond-per-versement-avant-31-decembre-2026">plafond PER et la date limite de versement</Link>.
           </p>
 
           <h2 id="avant">Que vérifier avant de décider ?</h2>

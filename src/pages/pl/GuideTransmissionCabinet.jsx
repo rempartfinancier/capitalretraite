@@ -42,7 +42,7 @@ export default function GuideTransmissionCabinet() {
             La valeur d'un cabinet n'est pas un chiffre connu d'avance : elle résulte d'une évaluation puis d'une négociation avec un repreneur. Selon l'activité, elle repose sur les recettes, la rentabilité, la localisation, le matériel et la fidélité de la clientèle. Sans repreneur, elle peut être très faible, voire nulle.
           </Reponse>
           <p>
-            Les méthodes d'évaluation varient selon la profession : référence à un pourcentage des recettes ou des honoraires, ou à un multiple du bénéfice. Aucun barème unique ne s'applique et ce guide ne donne volontairement aucune valeur type : seul un professionnel de l'évaluation peut en proposer une pour une situation donnée. Le fonds est aussi plus facile à transmettre lorsque l'activité ne repose pas sur la seule personne du cédant, ce qui se prépare des années avant.
+            Les méthodes d'évaluation varient selon la profession : référence à un pourcentage des recettes ou des honoraires, ou à un multiple du bénéfice. Aucun barème unique ne s'applique, aucune source officielle ne fournit de fourchette par profession, et ce guide ne donne volontairement aucune valeur type : seul un professionnel de l'évaluation peut en proposer une pour une situation donnée. Le fonds est aussi plus facile à transmettre lorsque l'activité ne repose pas sur la seule personne du cédant, ce qui se prépare des années avant.
           </p>
           <p>
             Pour les professions réglementées, le contrat doit respecter la déontologie de la profession et, selon le cas, l'Ordre ou l'organisme de tutelle peut en connaître. Les situations d'un pharmacien (<LienPL slug="pharmaciens-retraite-cavp" />) ou d'un vétérinaire (<LienPL slug="veterinaires-retraite-carpv" />) comportent des particularités propres.
@@ -62,7 +62,7 @@ export default function GuideTransmissionCabinet() {
             legende="Principaux dispositifs d'exonération des plus-values professionnelles d'un libéral (impots.gouv.fr, fiches modifiées en octobre 2026 ; BOFiP ; Légifrance)."
           />
           <p>
-            Selon l'administration fiscale, ces dispositifs sont cumulables lorsque le cédant remplit les conditions de chacun, avec des exceptions : l'article 238 quindecies est exclusif de l'article 151 septies. Les plus-values portant sur l'immobilier sont exclues de plusieurs de ces régimes. Les prélèvements sociaux ne suivent pas toujours l'exonération d'impôt sur le revenu. Les règles précises, les taux applicables et le calcul sur une situation réelle relèvent d'un expert-comptable ou de l'administration fiscale ; elles peuvent changer à chaque loi de finances.
+            Selon l'administration fiscale, ces dispositifs peuvent se cumuler lorsque le cédant remplit les conditions de chacun, avec des exceptions : l'article 238 quindecies serait exclusif de l'article 151 septies. Cette articulation se reconfirme dans le BOFiP en vigueur ou auprès d'un expert-comptable avant toute décision. Les plus-values portant sur l'immobilier sont exclues de plusieurs de ces régimes. Les prélèvements sociaux ne suivent pas toujours l'exonération d'impôt sur le revenu. Le guide ne chiffre volontairement ni le taux d'imposition des plus-values à long terme, ni celui des prélèvements sociaux, ni les cotisations sociales éventuelles sur la plus-value, ni la durée séparant plus-value à court et à long terme : ces paramètres se lisent sur impots.gouv.fr à la date de la cession. Les règles précises, les taux applicables et le calcul sur une situation réelle relèvent d'un expert-comptable ou de l'administration fiscale ; elles peuvent changer à chaque loi de finances.
           </p>
           <p>
             Si l'activité est exercée en société à l'impôt sur les sociétés, la logique est différente : la cession des titres relève d'autres règles. Voir <LienPL slug="societe-exercice-selarl-sasu-retraite" />.
@@ -117,7 +117,7 @@ export default function GuideTransmissionCabinet() {
             Rarement à elle seule. Le prix est incertain, versé en une fois, et la fiscalité peut en réduire le montant disponible, alors qu'une retraite est un revenu régulier sur de longues années. Selon la situation, le produit de la cession complète la pension des caisses ; il ne garantit pas un revenu de remplacement.
           </Reponse>
           <p>
-            Pour situer l'écart entre pension et revenu d'activité, voir <Link to="/simulateur-retraite">le simulateur retraite</Link> et les repères de <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />. Il reste utile de construire une épargne retraite pendant l'activité, plutôt que de compter sur une vente future.
+            Pour retrouver l'ensemble des repères de l'espace, consultez le <Link to="/professions-liberales">hub des professions libérales</Link> ; pour situer l'écart entre pension et revenu d'activité, voir <Link to="/simulateur-retraite">le simulateur retraite</Link> et les repères de <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />. Il reste utile de construire une épargne retraite pendant l'activité, plutôt que de compter sur une vente future.
           </p>
 
           <ARetenir

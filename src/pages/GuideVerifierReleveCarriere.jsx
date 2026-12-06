@@ -40,7 +40,7 @@ export default function GuideVerifierReleveCarriere() {
             <p>
               <strong>L'essentiel :</strong> votre relevé de carrière recense les trimestres et les
               rémunérations retenus par chacun de vos régimes de retraite. Il est constitué à
-              partir des déclarations de vos employeurs successifs, sur quarante ans — donc il peut
+              partir des déclarations de vos employeurs successifs, parfois sur plus de quarante ans — donc il peut
               comporter des oublis, et c'est à vous de les repérer. Un trimestre manquant à tort
               se répare sur justificatifs, gratuitement, tant que les pièces existent encore. Le
               même trimestre découvert le jour de la liquidation ne se répare parfois plus, ou se
@@ -53,9 +53,9 @@ export default function GuideVerifierReleveCarriere() {
             Dans presque toutes les décisions de préparation retraite — faut-il racheter des
             trimestres, partir à 63 ou à 65 ans, viser la surcote, prolonger en cumul
             emploi-retraite — le point de départ est le même : le nombre de trimestres réellement
-            enregistrés à votre nom. Ce chiffre ne se devine pas, il se lit. Et l'expérience du
-            terrain est constante : une part non négligeable des relevés comporte au moins une
-            anomalie, presque toujours sur les mêmes périodes — les débuts de carrière, les
+            enregistrés à votre nom. Ce chiffre ne se devine pas, il se lit. Et notre
+            lecture de dossiers est constante (observation qualitative, sans statistique officielle
+            à citer) : de nombreux relevés comportent au moins une anomalie, presque toujours sur les mêmes périodes — les débuts de carrière, les
             changements de statut, les employeurs disparus. Notre analyse : la vérification du
             relevé de carrière est l'action de préparation retraite au meilleur rapport
             effort/enjeu qui existe, et c'est aussi la plus repoussée.
@@ -321,7 +321,7 @@ export default function GuideVerifierReleveCarriere() {
             </li>
             <li>
               <strong>Contrôlez en priorité les cinq premières années</strong> de votre vie active :
-              statistiquement, c'est là que se trouvent les anomalies.
+              en pratique, c'est là que se concentrent les anomalies.
             </li>
             <li>
               <strong>Vérifiez chaque période non travaillée</strong> (chômage, maladie, maternité,
@@ -395,6 +395,16 @@ export default function GuideVerifierReleveCarriere() {
             contrôle — contrairement au rendement d'un placement. Une heure aujourd'hui, des
             justificatifs encore accessibles, et la certitude de ne pas racheter au prix fort un
             droit que vous possédez déjà.
+          </p>
+          <p>
+            Une fois le relevé fiabilisé, la suite logique est de mesurer l'écart avec le niveau
+            de vie visé : la page sur la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> présente les
+            principes d'un complément par l'épargne, avec leurs risques (aucun rendement n'est
+            garanti). Le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet
+            d'y voir clair, et chaque statut dispose de son espace :{" "}
+            <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a>,{" "}
+            <a href="/professions-liberales">professions libérales</a>.
           </p>
 
           <div className="note">

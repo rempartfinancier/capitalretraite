@@ -54,10 +54,10 @@ export default function GuideConjointCollaborateur() {
 
           <h2 id="conditions">Qui peut être conjoint collaborateur ?</h2>
           <Reponse>
-            Le statut concerne le conjoint, le partenaire de PACS ou le concubin d'un chef d'entreprise artisanale, commerciale ou libérale, qui travaille régulièrement dans l'entreprise sans être rémunéré. Pour une société, il est réservé au conjoint du gérant associé unique ou du gérant associé majoritaire d'une SARL ou d'une SELARL (Code de commerce, art. L121-4).
+            Le statut concerne le conjoint, le partenaire de PACS ou le concubin d'un chef d'entreprise artisanale, commerciale ou libérale, qui travaille régulièrement dans l'entreprise sans être rémunéré (concubins : à confirmer auprès de l'Urssaf). Pour une société, il est réservé au conjoint du gérant associé unique ou majoritaire d'une SARL ou d'une SELARL (Code de commerce, art. L121-4).
           </Reponse>
           <p>
-            Le conjoint d'un gérant minoritaire ou d'un dirigeant de SAS ne peut donc pas choisir ce statut : il relève du salariat ou de l'association. Pour un commerçant, voir <LienInd slug="commercants-retraite-ssi" /> ; pour un artisan, <LienInd slug="artisans-retraite-ssi" />. Le conjoint d'un micro-entrepreneur a ses propres règles, décrites par Service-public (fiche F33429).
+            Le conjoint d'un gérant minoritaire ou d'un dirigeant de SAS ne peut donc pas choisir ce statut : il relève du salariat ou de l'association. Pour un commerçant, voir <LienInd slug="commercants-retraite-ssi" /> ; pour un artisan, <LienInd slug="artisans-retraite-ssi" />. Le conjoint d'un micro-entrepreneur a ses propres règles, décrites par Service-public (fiche F33429). Sans déclaration régulière du statut, aucun droit propre n'est acquis : la formalité se fait auprès du centre de formalités des entreprises et doit être vérifiée avec l'expert-comptable.
           </p>
 
           <h2 id="duree">Le statut est-il limité dans le temps ?</h2>
@@ -91,7 +91,7 @@ export default function GuideConjointCollaborateur() {
             legende="Source : Urssaf, page « Conjoint collaborateur » (cinq options pour les artisans et commerçants ; assiette forfaitaire à défaut de choix). Consultée en décembre 2026."
           />
           <p>
-            Une assiette plus élevée augmente les cotisations et, en contrepartie, les droits acquis. Dans l'option avec partage, les droits du chef d'entreprise sont réduits à due proportion : l'option se pèse à l'échelle du couple. Les cotisations du conjoint collaborateur sont déductibles du revenu imposable du foyer, sauf en micro-entreprise (Urssaf). Les taux et montants évoluent chaque année et la réforme de l'assiette sociale applicable depuis avril 2026 peut modifier le calcul : le barème de l'année est à lire sur urssaf.fr.
+            Une assiette plus élevée augmente les cotisations et, en contrepartie, les droits acquis. Dans l'option avec partage, les droits du chef d'entreprise sont réduits à due proportion : l'option se pèse à l'échelle du couple. Les cotisations du conjoint collaborateur sont déductibles du revenu imposable du foyer, sauf en micro-entreprise (Urssaf). Les taux et montants évoluent chaque année et la réforme de l'assiette sociale applicable depuis avril 2026 peut modifier le calcul : le barème de l'année est à lire sur urssaf.fr. Les dates limites pour modifier l'option d'assiette varient selon les sources secondaires : elles se confirment auprès de l'Urssaf avant toute démarche.
           </p>
 
           <h2 id="droits">Quels droits à la retraite cela ouvre-t-il ?</h2>
@@ -110,7 +110,7 @@ export default function GuideConjointCollaborateur() {
             Le rachat de trimestres dit « Madelin », réservé aux assurés des indépendants, ne concerne pas les conjoints collaborateurs : l'Assurance retraite le précise sur sa page consacrée au rachat. D'autres rachats existent, par exemple pour des années d'études, avec leurs propres règles et un coût élevé. La situation se vérifie auprès de l'Assurance retraite.
           </Reponse>
           <p>
-            Le principe du rachat, son coût et ses limites sont détaillés dans <LienInd slug="rachat-trimestres-independants" />. Un rachat n'est jamais automatique ni garanti : son intérêt dépend de l'âge, de la durée d'assurance déjà acquise et du taux de pension.
+            Le principe du rachat, son coût et ses limites sont détaillés dans <LienInd slug="rachat-trimestres-independants" />. Un rachat spécifique aux conjoints collaborateurs a existé par le passé ; son ouverture actuelle n'est pas confirmée ici et se vérifie auprès de l'Assurance retraite. Un rachat n'est jamais automatique ni garanti : son intérêt dépend de l'âge, de la durée d'assurance déjà acquise et du taux de pension.
           </p>
 
           <h2 id="comparaison">Collaborateur, salarié ou associé : quelles différences ?</h2>
@@ -143,7 +143,7 @@ export default function GuideConjointCollaborateur() {
             Le conjoint peut compléter ses droits par une épargne personnelle, par exemple un plan d'épargne retraite, une assurance-vie ou de l'immobilier. Chaque solution a ses contreparties : blocage et fiscalité de sortie pour le PER, risque de perte en capital pour les unités de compte, frais et fiscalité pour les autres. Le choix dépend de la situation.
           </Reponse>
           <p>
-            Les plafonds de déduction d'un versement sur un PER sont calculés pour chaque membre du foyer et peuvent être mutualisés entre conjoints soumis à imposition commune (CGI, art. 163 quatervicies) ; le détail figure dans <LienInd slug="per-madelin-tns-independants" />. Voir aussi notre guide <Link to="/guide/per-vs-assurance-vie-retraite">PER ou assurance-vie</Link>. Les performances passées ne préjugent pas des performances futures ; l'adaptation à chaque situation demande un examen personnalisé.
+            Les plafonds de déduction d'un versement sur un PER sont calculés pour chaque membre du foyer et, selon l'article 163 quatervicies du CGI, peuvent être mutualisés entre conjoints soumis à imposition commune ; les conditions exactes se confirment sur l'avis d'impôt ou auprès de l'administration fiscale, et le détail figure dans <LienInd slug="per-madelin-tns-independants" />. Voir aussi notre guide <Link to="/guide/per-vs-assurance-vie-retraite">PER ou assurance-vie</Link>. Les performances passées ne préjugent pas des performances futures ; l'adaptation à chaque situation demande un examen personnalisé.
           </p>
 
           <ARetenir
@@ -177,6 +177,7 @@ export default function GuideConjointCollaborateur() {
               "artisans-retraite-ssi",
             ]}
             autres={[
+              ["/independants", "Retraite des indépendants"],
               ["/simulateur-retraite", "Simulateur retraite"],
               ["/bilan-retraite", "Bilan retraite"],
               ["/guide/estimer-sa-pension-retraite-taux-de-remplacement", "Estimer sa pension"],

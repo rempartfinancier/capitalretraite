@@ -335,8 +335,8 @@ export default function GuideTransfererAssuranceVie() {
             Beaucoup de contrats ne prélèvent pas de frais de sortie sur un rachat, mais ce
             n'est pas universel : certains contrats prévoient des frais de transfert ou de
             clôture, notamment pour un transfert Fourgous ou Pacte. Ces frais sont fixés par la
-            notice du contrat, aucun texte ne les plafonnant pour l'assurance-vie. Demandez-les par
-            écrit avant de lancer la demande.
+            notice du contrat et peuvent varier fortement d'un assureur à l'autre : vérifiez dans
+            la notice s'ils sont encadrés. Demandez-les par écrit avant de lancer la demande.
           </p>
           <p>
             Côté délais, le règlement d'un rachat prend en général quelques jours à quelques
@@ -478,7 +478,9 @@ export default function GuideTransfererAssuranceVie() {
             <a href="/guide/assurance-vie-luxembourgeoise">notre présentation neutre</a> et le
             site partenaire du réseau{" "}
             <a href="https://assurancevie.lu" target="_blank" rel="noopener noreferrer">assurancevie.lu</a>.
-            Le{" "}
+            Pour situer l'assurance-vie parmi les autres enveloppes, consultez notre page sur la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> et testez
+            votre situation avec le <a href="/simulateur-retraite">simulateur retraite</a>. Le{" "}
             <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet de replacer
             cette décision dans l'ensemble de votre stratégie.
           </p>

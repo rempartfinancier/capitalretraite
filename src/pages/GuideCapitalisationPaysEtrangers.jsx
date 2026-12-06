@@ -447,6 +447,9 @@ export default function GuideCapitalisationPaysEtrangers() {
             sources={pickSources("ocdePag2025", "ocdeOutlook2026", "pensionsmyndigheten", "govukAutoEnrolment", "chiliReforme", "nbim2025", "drees2026")}
           />
 
+          <p>
+            Pour prolonger cette lecture : les espaces dédiés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+          </p>
           <AuthorBox />
           <RiskNotice />
         </div>

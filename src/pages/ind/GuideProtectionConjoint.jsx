@@ -61,7 +61,7 @@ export default function GuideProtectionConjoint() {
             Pour la retraite de base, le conjoint survivant doit avoir été marié avec le défunt, avoir au moins 55 ans et disposer de ressources sous un plafond. En 2026, il est de 25 001,60 € par an pour une personne seule et de 40 002,56 € pour un couple. Le PACS et le concubinage n'ouvrent aucun droit.
           </Reponse>
           <p>
-            Si la réversion ajoutée aux ressources du survivant dépasse le plafond, elle est réduite du montant du dépassement (Info Retraite). Pour la retraite de base, plafonds {C.annee} : {euros(C.plafondRessourcesSeul2026)} pour une personne seule, {euros(C.plafondRessourcesCouple2026)} pour un couple. Les conditions exactes (dont celles liées à une nouvelle union) se confirment auprès de chaque caisse au moment de la demande.
+            Si la réversion ajoutée aux ressources du survivant dépasse le plafond, elle est réduite du montant du dépassement (Info Retraite). Pour la retraite de base, plafonds {C.annee} : {euros(C.plafondRessourcesSeul2026)} pour une personne seule, {euros(C.plafondRessourcesCouple2026)} pour un couple. Ces plafonds sont ceux publiés par Info Retraite pour la réversion de base ; leur application à la retraite de base d'un indépendant se confirme auprès de l'Assurance retraite. Les autres conditions (durée minimale de mariage éventuelle, situation après une nouvelle union) ne sont pas détaillées ici : elles figurent sur la fiche de l'Assurance retraite et se confirment auprès de chaque caisse au moment de la demande.
           </p>
           <p>
             Plusieurs propositions de loi, dont la n° 1790 enregistrée en septembre 2025, visent à étendre la réversion aux partenaires de PACS, et le Conseil d'orientation des retraites a rendu un rapport sur le sujet en novembre 2025. À la date de consultation, aucune de ces mesures n'était en vigueur : le droit applicable est celui décrit ici. Un couple non marié ne bénéficie donc d'aucune réversion, ce qui renforce l'intérêt des protections décrites plus bas.
@@ -88,7 +88,7 @@ export default function GuideProtectionConjoint() {
             legende={`Sources : arrêté du 1er avril 2026 portant approbation du règlement du régime invalidité-décès des travailleurs indépendants (Légifrance), art. 33 ; Ameli, « Décès d'un proche ». PASS 2026 : ${euros(pass)}. Consultées en décembre 2026.`}
           />
           <p>
-            Ces montants sont recalculés chaque année avec le PASS. Les bénéficiaires et les pièces à fournir sont fixés par le règlement du régime ; la demande se fait via le service en ligne de l'Assurance maladie. Pour un dirigeant assimilé salarié, le capital décès relève du régime général, avec ses propres règles : à vérifier auprès de la caisse d'assurance maladie.
+            Ces montants sont recalculés chaque année avec le PASS. Les bénéficiaires, leur ordre de priorité et les pièces à fournir sont fixés par le règlement du régime, que cette page ne reproduit pas ; la demande se fait via le service en ligne de l'Assurance maladie. Pour un dirigeant assimilé salarié, le capital décès relève du régime général, avec ses propres règles : à vérifier auprès de la caisse d'assurance maladie.
           </p>
 
           <h2 id="prevoyance">La prévoyance obligatoire suffit-elle ?</h2>
@@ -118,13 +118,13 @@ export default function GuideProtectionConjoint() {
 
           <h2 id="assurance-vie">Assurance-vie et régime matrimonial : quel rôle ?</h2>
           <Reponse>
-            L'assurance-vie permet de désigner un bénéficiaire et de transmettre un capital hors succession, avec une fiscalité propre. Le conjoint survivant est exonéré de droits de succession (CGI, art. 796-0 bis). Le régime matrimonial et les avantages entre époux relèvent d'un notaire ou d'un avocat, qui examinent la situation du couple.
+            L'assurance-vie permet de désigner un bénéficiaire et de transmettre un capital hors succession, avec une fiscalité propre. Le conjoint survivant marié est en principe exonéré de droits de succession (CGI, art. 796-0 bis, à relire sur Légifrance). Le régime matrimonial et les avantages entre époux relèvent d'un notaire ou d'un avocat, qui examinent la situation du couple.
           </Reponse>
           <p>
             L'assurance-vie n'est pas une garantie de rendement : les supports en unités de compte comportent un risque de perte en capital, et les contrats ont des frais. Sa clause bénéficiaire se rédige avec précision et se relit après un mariage, un divorce ou une naissance. Le rôle de l'assurance-vie, de la SCPI et du LMNP dans un complément de retraite est détaillé dans <LienInd slug="assurance-vie-scpi-lmnp-independants" />, et la stratégie dans notre page <Link to="/strategies/assurance-vie-retraite">assurance-vie et retraite</Link>.
           </p>
           <p>
-            Le régime matrimonial (communauté, séparation de biens, avantages entre époux comme la donation au dernier vivant) détermine le partage du patrimoine à la dissolution du mariage, y compris les parts de l'entreprise. Cette question est juridique : cette page ne la tranche pas. Pour un état des lieux global de la protection du foyer, un <Link to="/bilan-retraite">bilan retraite</Link> permet de situer l'ensemble ; voir aussi <LienInd slug="offre-bilan-retraite-independants" />.
+            Le régime matrimonial (communauté, séparation de biens, avantages entre époux comme la donation au dernier vivant) détermine le partage du patrimoine à la dissolution du mariage, y compris les parts de l'entreprise. Cette question est juridique : cette page ne la tranche pas. Pour l'ensemble des sujets propres aux professionnels non salariés, le hub <Link to="/independants">retraite des indépendants</Link> les rassemble. Pour un état des lieux global de la protection du foyer, un <Link to="/bilan-retraite">bilan retraite</Link> permet de situer l'ensemble ; voir aussi <LienInd slug="offre-bilan-retraite-independants" />.
           </p>
 
           <ARetenir

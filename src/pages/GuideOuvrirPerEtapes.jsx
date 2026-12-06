@@ -494,6 +494,13 @@ export default function GuideOuvrirPerEtapes() {
             <a href="/guide/deblocage-anticipe-per">notre guide sur le déblocage anticipé</a>.
           </p>
 
+          <h3>Quels sont les risques d'un PER ?</h3>
+          <p>
+            L'épargne est bloquée jusqu'à la retraite, hors cas prévus par la loi. Les unités de
+            compte peuvent perdre de la valeur, y compris en capital. Les sommes déduites sont
+            imposées à la sortie selon le barème de l'époque, qui peut être moins favorable.
+          </p>
+
           <h2 id="synthese">Notre analyse, en synthèse</h2>
           <p>
             Ouvrir un PER est administrativement simple et, justement pour cela, souvent fait
@@ -523,7 +530,14 @@ export default function GuideOuvrirPerEtapes() {
             <li><a href="/guide/per-bancaire-frais-gestion-horizon">PER bancaire : frais, gestion, horizon</a></li>
             <li><a href="/guide/quel-est-le-meilleur-per">Comment choisir son PER</a></li>
             <li><a href="/guide/preparer-sa-retraite-guide-complet">Préparer sa retraite : le guide complet</a></li>
+            <li><a href="/retraite-par-capitalisation">Retraite par capitalisation : le cadre général</a></li>
           </ul>
+          <p>
+            Les règles du PER varient selon le statut : consultez l'
+            <a href="/salaries">espace salariés</a>, l'<a href="/independants">espace
+            indépendants</a> ou l'<a href="/professions-liberales">espace professions
+            libérales</a>.
+          </p>
 
           <h2 id="sources">Sources officielles</h2>
           <p>Sources consultées en novembre 2026 :</p>

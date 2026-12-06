@@ -83,7 +83,7 @@ export default function GuideMicroEntrepreneurs() {
             ]}
           />
           <p>
-            Le versement forfaitaire ne comprend pas la contribution à la formation professionnelle. Pour un chiffre d'affaires nul, aucune cotisation n'est due : c'est aussi la raison pour laquelle aucun droit n'est acquis sur la période. Les taux peuvent être réduits la première année dans le cadre de l'aide à la création ou à la reprise d'entreprise (Acre), dont les conditions et le montant ont été réformés par la loi de financement de la sécurité sociale pour 2026 : les droits retraite acquis sont alors calculés différemment, à vérifier sur la fiche officielle.
+            Le versement forfaitaire ne comprend pas la contribution à la formation professionnelle. Pour un chiffre d'affaires nul, aucune cotisation n'est due : c'est aussi la raison pour laquelle aucun droit n'est acquis sur la période. Les taux peuvent être réduits la première année dans le cadre de l'aide à la création ou à la reprise d'entreprise (Acre), dont les conditions et le montant ont été réformés par la loi de financement de la sécurité sociale pour 2026 : les droits retraite acquis sont alors calculés différemment, à vérifier sur la fiche officielle (F11677 sur Service-public), le taux et le montant d'exonération 2026 n'étant pas repris ici.
           </p>
 
           <h2 id="trimestres">Comment sont validés les trimestres ?</h2>
@@ -91,7 +91,7 @@ export default function GuideMicroEntrepreneurs() {
             Le trimestre ne se calcule pas sur le chiffre d'affaires brut. Selon Service-public, la part des cotisations affectée à la retraite de base est ramenée à un revenu cotisé ({fr(C.tauxCotisationRetraiteBase, 2)} %), puis divisé par {C.heuresSmicTrimestre} Smic horaires, soit {euros(C.revenuTrimestre)} en {C.annee}. Le résultat est arrondi à l'entier inférieur, dans la limite de {C.trimestresMaxAn} par an.
           </Reponse>
           <p>
-            Le Smic horaire de référence est de {fr(C.smicHoraire, 2)} € au 1er janvier {C.annee}. Pour la vente, les prestations de services BIC et la location de meublé, la part du forfait affectée à la retraite de base est de {fr(C.repartitionBase, 2)} % ; elle est différente pour d'autres catégories (meublé de tourisme classé, libéraux), pour lesquelles il faut se reporter à la fiche officielle. À partir de ces paramètres, voici l'ordre de grandeur du chiffre d'affaires annuel nécessaire (calcul indicatif, en supposant un chiffre d'affaires déclaré régulièrement et des cotisations payées) :
+            Le Smic horaire de référence est de {fr(C.smicHoraire, 2)} € au 1er janvier {C.annee}. Pour la vente, les prestations de services BIC et la location de meublé, la part du forfait affectée à la retraite de base est de {fr(C.repartitionBase, 2)} % ; elle est différente pour d'autres catégories (meublé de tourisme classé, libéraux), pour lesquelles il faut se reporter à la fiche officielle. Le tableau ci-dessous est calculé par nos soins à partir de ces paramètres : Service-public ne le publie pas pour ces catégories. Pour les libéraux non réglementés, le taux de répartition n'a pas été repris, donc aucun seuil n'est affiché. À partir de ces paramètres, voici l'ordre de grandeur du chiffre d'affaires annuel nécessaire (calcul indicatif, en supposant un chiffre d'affaires déclaré régulièrement et des cotisations payées) :
           </p>
           <Tableau
             legende={`Chiffre d'affaires annuel indicatif pour valider des trimestres en ${C.annee} (calcul à partir des paramètres officiels)`}
@@ -125,7 +125,7 @@ export default function GuideMicroEntrepreneurs() {
             Ce repère est à manier avec précaution : l'Insee et la Drees mesurent une pension totale brute de droit direct, tous régimes confondus, pour les retraités présents fin {C.anneePension}, soit {euros(C.pensionMoyenneNonSalaries)} en moyenne pour l'ensemble des non-salariés ; les micro-entrepreneurs y sont inclus mais ne sont pas isolés, et ces retraités ont cotisé avant la généralisation du micro-social. Les générations actuelles ne peuvent pas s'y comparer directement. Pour la méthode d'estimation, voir <LienInd slug="pension-moyenne-taux-remplacement-independants" /> et <Link to="/guide/estimer-sa-pension-retraite-taux-de-remplacement">estimer sa pension et le taux de remplacement</Link>.
           </p>
           <p>
-            Côté durée : pour les générations nées à partir de 1966, {C.trimestresTauxPlein1966} trimestres sont requis pour le taux plein, et le taux plein est automatique à {C.ageTauxPleinAutomatique} ans quel que soit le nombre de trimestres ; l'âge légal est de {C.ageLegal1969} ans à partir de la génération 1969 (Service-public). Valider peu de trimestres expose à une décote en cas de départ avant {C.ageTauxPleinAutomatique} ans. Voir <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">l'âge de départ et la durée d'assurance</Link>.
+            Côté durée : pour les générations nées à partir de 1966, {C.trimestresTauxPlein1966} trimestres sont requis pour le taux plein, et le taux plein est automatique à {C.ageTauxPleinAutomatique} ans quel que soit le nombre de trimestres ; l'âge légal est de {C.ageLegal1969} ans à partir de la génération 1969 (Service-public). Les âges sont ceux de Service-public (F14043) : la génération 1968 relève de 63 ans et 9 mois. Valider peu de trimestres expose à une décote en cas de départ avant {C.ageTauxPleinAutomatique} ans. Voir <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">l'âge de départ et la durée d'assurance</Link>.
           </p>
 
           <h2 id="liberal">Et un micro-entrepreneur libéral ou à la Cipav ?</h2>
@@ -133,7 +133,7 @@ export default function GuideMicroEntrepreneurs() {
             Cela dépend de l'activité. Un libéral non réglementé (consultant, formateur, développeur) relève de l'Assurance retraite et cotise à {fr(C.tauxBncNonReglemente)} % du chiffre d'affaires en {C.annee}. Un libéral réglementé affilié à la Cipav (architecte, psychologue, ostéopathe…) cotise à {fr(C.tauxBncCipav)} % et acquiert ses droits selon les règles propres de cette caisse.
           </Reponse>
           <p>
-            Les règles de la Cipav, ses points et son calcul de trimestres sont détaillés dans l'espace Professions libérales : voir <LienPL slug="consultants-freelances-retraite-cipav" />. La première vérification est l'affiliation indiquée sur l'attestation d'inscription.
+            Pour un micro-entrepreneur à la Cipav, seul le taux de cotisation est repris ici ; le calcul des droits se lit auprès de la caisse. Les règles de la Cipav, ses points et son calcul de trimestres sont détaillés dans l'espace Professions libérales : voir <LienPL slug="consultants-freelances-retraite-cipav" />. La première vérification est l'affiliation indiquée sur l'attestation d'inscription.
           </p>
 
           <h2 id="rachat">Peut-on racheter des trimestres ?</h2>
@@ -141,7 +141,7 @@ export default function GuideMicroEntrepreneurs() {
             L'Assurance retraite propose aux assurés relevant ou ayant relevé du régime des travailleurs indépendants un rachat dit « Madelin », portant sur les {C.rachatAnnees} dernières années dont les cotisations sont définitivement régularisées. Il suppose notamment d'être à jour de ses cotisations et de racheter tous les trimestres manquants d'une année. Le coût dépend des revenus et de l'âge.
           </Reponse>
           <p>
-            Les trimestres rachetés sont des trimestres cotisés ; le service en ligne de simulation est gratuit et la demande se fait auprès de la caisse régionale. L'éligibilité d'un micro-entrepreneur et le coût réel se confirment auprès de la caisse. Le détail du dispositif est dans <LienInd slug="rachat-trimestres-independants" /> et le coût pour les assurés en général dans <Link to="/guide/combien-coute-rachat-trimestres-retraite">notre guide sur le rachat de trimestres</Link>.
+            Les trimestres rachetés sont des trimestres cotisés ; le service en ligne de simulation est gratuit et la demande se fait auprès de la caisse régionale. La page de l'Assurance retraite ne cite pas explicitement les micro-entrepreneurs : leur éligibilité et le coût réel se confirment auprès de la caisse. Le détail du dispositif est dans <LienInd slug="rachat-trimestres-independants" /> et le coût pour les assurés en général dans <Link to="/guide/combien-coute-rachat-trimestres-retraite">notre guide sur le rachat de trimestres</Link>.
           </p>
 
           <h2 id="cumul">Peut-on rester en micro après la retraite ?</h2>
@@ -202,6 +202,7 @@ export default function GuideMicroEntrepreneurs() {
               "simulateur-retraite-independant",
             ]}
             autres={[
+              ["/independants", "Retraite des indépendants"],
               ["/simulateur-retraite", "Simulateur retraite"],
               ["/bilan-retraite", "Bilan retraite"],
               ["/guide/estimer-sa-pension-retraite-taux-de-remplacement", "Estimer sa pension"],

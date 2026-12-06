@@ -318,10 +318,10 @@ export default function GuidePerBancaire() {
           <p>
             Le cas le plus trompeur est celui de l'épargne salariale. Un PERCO paraît gratuit —
             les frais de tenue de compte sont souvent pris en charge par l'employeur — mais le coût
-            se loge dans les fonds : sur les plans que nous auditons, les frais courants des fonds
-            proposés atteignent fréquemment l'ordre de{" "}
-            {pct(ILLUSTRATIF.fraisFondsEpargneSalariale)} par an (constat de terrain, à vérifier
-            dans le DIC de vos propres supports), pour une gamme limitée à quelques choix.
+            se loge dans les fonds : les frais courants des fonds proposés peuvent atteindre
+            l'ordre de {pct(ILLUSTRATIF.fraisFondsEpargneSalariale)} par an (estimation à{" "}
+            {HYPOTHESES_MAJ}, très variable d'un plan à l'autre ; à vérifier dans le DIC de vos
+            propres supports), pour une gamme limitée à quelques choix.
             Simulation illustrative, à hypothèses explicites : 5 000 € versés chaque année pendant
             20 ans atteindraient environ{" "}
             {euros(valeurFuture(ILLU.versementAnnuel, ILLU.dureeAnnees, ILLU.tauxNetBas))} avec un
@@ -341,8 +341,9 @@ export default function GuidePerBancaire() {
           </p>
           <div className="note">
             <p>
-              À savoir : un PERCO/PER collectif peut être transféré vers un PER individuel tous les
-              trois ans, même lorsque vous êtes toujours en poste. Les frais de transfert sont
+              À savoir : un PERCO/PER collectif peut, selon les conditions prévues par le plan et la
+              réglementation, être transféré vers un PER individuel, y compris lorsque vous êtes
+              toujours en poste. Les frais de transfert sont
               plafonnés à 1 % de l'encours si le plan a moins de cinq ans, et nuls au-delà (règles
               en vigueur en juillet 2026 — à vérifier avant toute opération). Une piste de
               réflexion fréquente en audit : ne verser sur le plan collectif que le montant qui
@@ -567,6 +568,12 @@ export default function GuidePerBancaire() {
             « pour l'impôt » ne regarde jamais, et ce qu'un audit de quinze minutes suffit déjà à
             éclairer. Notre <a href="/bilan-retraite">bilan retraite gratuit</a> reprend avec vous
             la famille de votre plan, ses frais réels et son mode de gestion, sans engagement.
+            Pour situer le PER dans une démarche d'ensemble, voyez notre présentation de la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> et le{" "}
+            <a href="/simulateur-retraite">simulateur retraite</a> (estimation indicative) ; les
+            enjeux diffèrent pour les <a href="/salaries">salariés</a>, les{" "}
+            <a href="/independants">indépendants</a> et les{" "}
+            <a href="/professions-liberales">professions libérales</a>.
           </p>
           <p>
             <strong>Prochaine lecture priorisée :</strong> pour aller plus loin, notre guide{" "}

@@ -130,7 +130,7 @@ export default function GuideCarriereHacheeTempsPartiel() {
           <h2 id="interruptions">Que deviennent les périodes d'interruption de carrière ?</h2>
           <Reponse>{r3}</Reponse>
           <p>
-            L'exemple C reprend la carrière de l'exemple A avec {C.anneesInterruptionExemple} années sans cotisation ni période assimilée, soit {trimManquants} trimestres manquants. Hypothèse : départ avant {RG.ageTauxPleinAutomatique} ans, sans autre trimestre ni majoration.
+            L'exemple C reprend la carrière de l'exemple A avec {C.anneesInterruptionExemple} années sans cotisation ni période assimilée, soit {trimManquants} trimestres manquants. Hypothèse : départ avant {RG.ageTauxPleinAutomatique} ans, sans autre trimestre ni majoration. Dans ce cas, la décote porte sur le plus petit des deux nombres suivants : trimestres manquants pour la durée requise, ou trimestres manquants pour atteindre l'âge du taux plein automatique. L'exemple suppose les {trimManquants} trimestres manquants comme valeur retenue ; la situation réelle se vérifie sur le relevé de carrière.
           </p>
           <Tableau
             colonnes={["Carrière illustrée", "Trimestres validés", "Taux appliqué", "Pension de base brute", "Complémentaire brute", "Total brut annuel"]}
@@ -161,7 +161,7 @@ export default function GuideCarriereHacheeTempsPartiel() {
             </li>
           </ul>
           <p>
-            Pour les règles propres au régime général et à l'Agirc-Arrco, voir <LienSal slug="regime-general-agirc-arrco-salaries" />. Les périodes passées dans plusieurs régimes ne se cumulent pas toujours de manière intuitive : le relevé de carrière tous régimes permet de les visualiser.
+            Pour les règles propres au régime général et à l'Agirc-Arrco, voir <LienSal slug="regime-general-agirc-arrco-salaries" />. Les périodes passées dans plusieurs régimes ne se cumulent pas toujours de manière intuitive : le relevé de carrière tous régimes permet de les visualiser. Les périodes assimilées (chômage indemnisé, maladie, maternité, invalidité) obéissent à des conditions précises, détaillées sur lassuranceretraite.fr. Les exemples ci-dessus n'appliquent aucune minoration de la complémentaire Agirc-Arrco : un départ anticipé peut en entraîner une, selon les coefficients en vigueur.
           </p>
 
           <h2 id="leviers">Quels leviers pour une carrière incomplète ?</h2>
@@ -171,7 +171,7 @@ export default function GuideCarriereHacheeTempsPartiel() {
               <strong>Rachat de trimestres :</strong> pour les années d'études ou incomplètes, à partir de {RT.ageMinEtudesEtIncompletes} ans, avant {RT.ageMaxRachat} ans, dans la limite de {RT.trimestresMaxParAnneeCivile} trimestres par année civile. Le coût dépend de l'âge et du revenu. Voir <LienSal slug="rachat-trimestres-annees-etudes-salaries" /> et <Link to="/guide/combien-coute-rachat-trimestres-retraite">le coût d'un rachat</Link>.
             </li>
             <li>
-              <strong>Surcotisation à temps plein :</strong> le salarié à temps partiel peut, avec l'accord de l'employeur, cotiser sur la base d'un temps plein. Les droits acquis augmentent, au prix d'un surcoût qui incombe en général en partie ou en totalité au salarié.
+              <strong>Surcotisation à temps plein :</strong> le salarié à temps partiel peut, avec l'accord de l'employeur, cotiser sur la base d'un temps plein. Les droits acquis augmentent, au prix d'un surcoût qui incombe en général en partie ou en totalité au salarié ; la prise en charge exacte et les conditions se vérifient auprès de l'employeur et de l'Assurance retraite.
             </li>
             <li>
               <strong>Épargne individuelle :</strong> un PER ou une assurance-vie peuvent compléter les pensions ; ils comportent des risques de perte en capital, des frais, une fiscalité de sortie et, pour le PER, un blocage jusqu'à la retraite sauf cas de déblocage anticipé. Voir <LienSal slug="per-individuel-salarie" />.

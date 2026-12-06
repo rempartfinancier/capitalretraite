@@ -1382,6 +1382,13 @@ const baseRoutesMeta = [
     breadcrumb: [["Accueil", "/"], ["Comment nous travaillons", "/comment-nous-travaillons"]],
   },
   {
+    path: "/notre-histoire",
+    title: "Notre histoire : des professions libérales à tous les actifs",
+    description:
+      "Cabinet de gestion de patrimoine depuis 2021, d'abord au service des professions libérales, aujourd'hui de tous les actifs qui préparent leur retraite.",
+    breadcrumb: [["Accueil", "/"], ["Notre histoire", "/notre-histoire"]],
+  },
+  {
     path: "/pour-qui-retraite-capitalisation",
     title: "Retraite par capitalisation : pour qui, pour qui pas ?",
     description:

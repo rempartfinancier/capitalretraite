@@ -92,7 +92,7 @@ export default function GuideFondsEurosOuUc() {
           <Reponse>
             C'est l'assureur qui garantit le capital d'un fonds en euros, selon les conditions de son contrat.
             L'État ne garantit pas ce capital. Cette garantie repose donc sur la solidité de l'assureur ; si celui-ci
-            défaille, un fonds de garantie professionnel (FGAP) indemnise dans une limite par personne et par
+            défaille, le Fonds de garantie des assurances de personnes (FGAP) indemnise dans une limite par personne et par
             assureur.
           </Reponse>
           <p>
@@ -274,7 +274,10 @@ export default function GuideFondsEurosOuUc() {
             <a href="/simulateur-retraite">simulateur de retraite</a>, puis, si vous le souhaitez, un{" "}
             <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>. La page{" "}
             <a href="/retraite-par-capitalisation">retraite par capitalisation</a> replace ces supports dans l'ensemble
-            des enveloppes.
+            des enveloppes, et les espaces <a href="/salaries">salariés</a>,{" "}
+            <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a> en détaillent les usages
+            selon le statut.
           </p>
 
           <LiensConnexes

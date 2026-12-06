@@ -69,7 +69,7 @@ export default function GuideArticle83PerObligatoire() {
             À la retraite, l'épargne est convertie en rente viagère : c'est la règle pour les droits issus de cotisations obligatoires. Une sortie en capital n'est pas possible en principe, sauf cas de déblocage anticipé et rente de très faible montant. Le montant de la rente dépend de l'épargne, de l'âge et des conditions de conversion du contrat.
           </Reponse>
           <p>
-            La rente est versée à vie ; une réversion au conjoint est possible si le contrat la prévoit, avec une rente initiale plus faible. Sur le plan fiscal, la rente issue de cotisations obligatoires est imposée comme une pension selon les règles propres à sa nature, et soumise à des prélèvements sociaux ; le détail dépend de l'origine des cotisations et du contrat. Les règles de sortie du PER individuel, qui diffèrent, sont décrites dans <Link to="/guide/fiscalite-sortie-per">fiscalité de sortie du PER</Link>.
+            Pour une rente de très faible montant, une sortie en capital est parfois permise par la réglementation : le seuil applicable se demande à l'assureur et se vérifie sur Légifrance. La rente est versée à vie ; une réversion au conjoint est possible si le contrat la prévoit, avec une rente initiale plus faible. Sur le plan fiscal, la rente issue de cotisations obligatoires est imposée comme une pension selon les règles propres à sa nature, et soumise à des prélèvements sociaux ; le détail dépend de l'origine des cotisations et du contrat. Les règles de sortie du PER individuel, qui diffèrent, sont décrites dans <Link to="/guide/fiscalite-sortie-per">fiscalité de sortie du PER</Link>.
           </p>
 
           <h2 id="deblocage">Dans quels cas peut-on débloquer l'épargne avant la retraite ?</h2>
@@ -103,7 +103,7 @@ export default function GuideArticle83PerObligatoire() {
             legende="Éléments de comparaison, à adapter au contrat et au plan concernés (code monétaire et financier, art. L. 224-1 et s. ; consulté en décembre 2026)"
           />
           <p>
-            Les frais de transfert d'un PER vers un autre PER sont plafonnés par la loi à {V3_PER_TRANSFERT.fraisMaxPctAvantAnnees} % des droits avant {V3_PER_TRANSFERT.anneesFraisNuls} ans d'ancienneté et nuls ensuite, mais d'autres règles peuvent s'appliquer aux anciens contrats : vérifier le contrat. Un transfert est une opération à documenter ; une étude des conditions de votre contrat peut être menée dans le cadre d'un <LienSal slug="offre-audit-contrats-salaries" />.
+            Les frais de transfert d'un PER vers un autre PER sont plafonnés par la loi à {V3_PER_TRANSFERT.fraisMaxPctAvantAnnees} % des droits avant {V3_PER_TRANSFERT.anneesFraisNuls} ans d'ancienneté et nuls ensuite, mais d'autres règles peuvent s'appliquer aux anciens contrats non transformés : vérifier le contrat. Les conditions de transfert depuis le compartiment des cotisations obligatoires (code monétaire et financier, art. L. 224-40 et suivants) dépendent du contrat et de la situation du salarié, notamment après son départ. Un transfert est une opération à documenter ; une étude des conditions de votre contrat peut être menée dans le cadre d'un <LienSal slug="offre-audit-contrats-salaries" />.
           </p>
 
           <h2 id="verifier">Que vérifier dans son contrat ?</h2>

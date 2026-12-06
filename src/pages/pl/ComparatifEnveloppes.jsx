@@ -90,14 +90,14 @@ export default function ComparatifEnveloppes() {
                 "Selon le contrat ; historiquement conçu pour une sortie en rente imposée selon les règles des pensions",
                 `Gains avant ${AV_RACHAT.dureeTauxReduitAnnees} ans : ${pct(pfuAv)} (prélèvement forfaitaire et prélèvements sociaux de ${pct(ps.assuranceVie)}) ; après ${AV_RACHAT.dureeTauxReduitAnnees} ans, taux d'IR réduit à ${pct(FISCALITE.avTauxReduitApres8Ans)} jusqu'à ${euros(AV_RACHAT.seuilPrimesTauxReduit)} de primes, avec un abattement annuel sur les gains de ${euros(FISCALITE.avAbattementAnnuelSeul)} (personne seule) ou ${euros(FISCALITE.avAbattementAnnuelCouple)} (couple)`,
                 `Plus-value immobilière des particuliers : ${pct(IMMO.scpiFiscalite.pvIR)} d'impôt avec abattements pour durée de détention, exonération d'impôt après ${IMMO.scpiFiscalite.pvExonerationIRAnnees} ans`,
-                "Plus-value des particuliers ; réintégration des amortissements dans le calcul de la plus-value pour les cessions depuis février 2025 (loi de finances pour 2025, art. 84)",
+                "Plus-value des particuliers ; réintégration des amortissements dans le calcul de la plus-value pour les cessions depuis février 2025 (loi de finances pour 2025, art. 84) ; la date précise d'application se vérifie sur le texte officiel",
               ],
             ]}
           />
           <p>
             Pour un PER, la déduction est un report d'imposition plus qu'un gain acquis : elle dépend de la tranche marginale d'imposition au moment du
             versement puis de celle de la sortie. Le calcul du plafond d'un indépendant est détaillé dans{" "}
-            <LienPL slug="deduction-fiscale-retraite-liberaux" />. Fiscalité, taux et conditions pouvant évoluer, vérifiez-les à la date de votre opération.
+            <LienPL slug="deduction-fiscale-retraite-liberaux" />. Les taux de prélèvements sociaux cités ({pct(ps.per)} pour le PER, {pct(ps.assuranceVie)} pour l'assurance-vie, {pct(ps.immobilier)} pour l'immobilier) sont ceux retenus à la date de cette page ; ils ont été modifiés ces dernières années, et la fiche F2329 de service-public.gouv.fr donne le taux en vigueur. Fiscalité, taux et conditions pouvant évoluer, vérifiez-les à la date de votre opération.
           </p>
 
           <h2 id="liquidite-risque">Que comparer côté disponibilité, risque et frais ?</h2>
@@ -137,7 +137,7 @@ export default function ComparatifEnveloppes() {
             ]}
           />
           <p>
-            Les performances passées ne préjugent pas des performances futures. Les chiffres du secteur des SCPI sont des moyennes : ils ne disent rien de
+            Les frais de souscription indiqués sont la fourchette citée par l'AMF ; ils varient d'une SCPI à l'autre et d'autres sources citent des fourchettes voisines : seul le document d'informations clés de la SCPI concernée fait foi. Pour l'assurance-vie, le rachat partiel ou total est possible à tout moment en principe (fiche F22414 de service-public.gouv.fr), la fiscalité portant sur la part de gains. Les performances passées ne préjugent pas des performances futures. Les chiffres du secteur des SCPI sont des moyennes : ils ne disent rien de
             la SCPI que vous détiendriez. La SCPI et l'assurance-vie ou le PER peuvent aussi se combiner : une SCPI peut être logée dans un
             contrat, ce qui change la fiscalité et la disponibilité (voir <LienPL slug="assurance-vie-scpi-lmnp-liberaux" />).
           </p>

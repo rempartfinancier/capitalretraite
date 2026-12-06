@@ -1,5 +1,5 @@
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
-import { FRAIS_TYPES, FISCALITE, HYPOTHESES_MAJ, pct } from "../components/hypotheses.js";
+import { FRAIS_TYPES, FISCALITE, HYPOTHESES_MAJ, TRANSMISSION, euros, pct } from "../components/hypotheses.js";
 
 export default function GuideMeilleurPer() {
   return (
@@ -27,7 +27,9 @@ export default function GuideMeilleurPer() {
             le PER (plan d'épargne retraite) engage votre épargne pour des années, et personne n'a envie
             de choisir au hasard. Voici ce que la plupart des classements en ligne ne vous diront pas — à
             commencer par la façon dont ils sont fabriqués. Et voici, à la place d'un nom de contrat, la
-            grille qui permet de juger n'importe lequel par vous-même.
+            grille qui permet de juger n'importe lequel par vous-même. Pour situer le PER parmi les
+            autres solutions, voir aussi notre page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>.
           </p>
 
           <div className="sommaire">
@@ -117,7 +119,7 @@ export default function GuideMeilleurPer() {
                   <td>Auprès de qui le contrat est ouvert (assureur ou établissement bancaire)</td>
                   <td>
                     Conditionne tout le régime successoral : un PER assurantiel ouvre droit, en cas de
-                    décès avant 70 ans, à un abattement de 152 500 € par bénéficiaire désigné (barème
+                    décès avant 70 ans, à un abattement de {euros(TRANSMISSION.abattementSuccessionAvParBeneficiaire)} par bénéficiaire désigné (barème
                     en vigueur en {HYPOTHESES_MAJ}), le même principe qu'en assurance-vie ; un PER
                     bancaire fonctionne comme un compte-titres, sans abattement propre à l'enveloppe.
                   </td>
@@ -212,16 +214,27 @@ export default function GuideMeilleurPer() {
               Un dernier repère utile, valable pour tout type d'enveloppe et pas seulement le PER : les
               prélèvements sociaux (CSG, CRDS et contributions annexes appliqués aux revenus du capital)
               s'élèvent à {pct(FISCALITE.prelevementsSociaux.per)} sur les gains d'un PER depuis la LFSS
-              2026 (barème en vigueur en {HYPOTHESES_MAJ}). Ce taux s'applique quel que soit le contrat
+              2026 (barème en vigueur en {HYPOTHESES_MAJ}). Ce taux s'applique, pour une sortie en capital, quel que soit le contrat
               choisi : il ne fait donc partie d'aucun critère de comparaison entre PER, mais il doit
               entrer dans tout calcul de rendement net.
             </p>
           </div>
 
+          <p>
+            Un dernier garde-fou : quel que soit le contrat, un PER reste une épargne bloquée
+            jusqu'à la retraite (hors cas de déblocage anticipé prévus par la loi), et les supports en
+            unités de compte exposent à une perte en capital. Une économie d'impôt à l'entrée n'est
+            jamais un rendement garanti : les versements déduits sont imposés à la sortie. Pour chiffrer
+            votre propre cas, le <a href="/simulateur-retraite">simulateur retraite</a> donne un premier
+            ordre de grandeur, et les espaces dédiés aux{" "}
+            <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux{" "}
+            <a href="/professions-liberales">professions libérales</a> détaillent les plafonds propres
+            à chaque statut.
+          </p>
+
           <h2 id="position">4. Notre position assumée</h2>
           <p>
-            Nous ne publions pas de palmarès « meilleur PER ». Non par manque d'avis — nous analysons des
-            contrats de PER chaque semaine — mais parce qu'un classement générique répondrait à une
+            Nous ne publions pas de palmarès « meilleur PER ». Non par manque d'avis sur les contrats, mais parce qu'un classement générique répondrait à une
             question que vous ne posez pas tout à fait : la vôtre porte sur le contrat qui convient à
             votre TMI, à votre horizon et à votre objectif de transmission ou de consommation, pas sur un
             score moyen valable pour tout le monde et personne en particulier.
@@ -253,7 +266,8 @@ export default function GuideMeilleurPer() {
           <h3>Peut-on changer de PER en cours de route si le contrat déçoit ?</h3>
           <p>
             Oui, un transfert vers un autre PER reste possible à tout moment, moyennant des frais de
-            transfert encadrés qui diminuent avec l'ancienneté du contrat. Ce transfert conserve
+            transfert encadrés par la loi (plafonnés à 1 % de l'épargne transférée avant cinq ans de
+            détention, nuls ensuite, règles à confirmer dans les conditions de votre contrat). Ce transfert conserve
             l'antériorité fiscale acquise ; il ne fait en revanche pas disparaître les frais de gestion
             déjà supportés jusque-là.
           </p>

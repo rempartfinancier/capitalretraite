@@ -4,8 +4,17 @@ import { TableRenteVsRetraits } from "../components/Simulateurs.jsx";
 import {
   DECUMULATION,
   HYPOTHESES_MAJ,
+  RENTE_VIAGERE,
+  euros,
   pct,
 } from "../components/hypotheses.js";
+
+const capitalExemple = RENTE_VIAGERE.capitalIllustratif;
+const renteExemple = (capitalExemple * DECUMULATION.tauxConversionRente65.defaut) / 100;
+const inflation = RENTE_VIAGERE.tauxInflationIllustratif;
+const horizonInflation = RENTE_VIAGERE.horizonsErosion[1];
+// Pouvoir d'achat résiduel d'une rente nominale constante après N ans d'inflation
+const pouvoirAchatResiduel = 100 / Math.pow(1 + inflation / 100, horizonInflation);
 
 export default function GuideRenteOuRetraitsProgrammes() {
   return (
@@ -69,9 +78,9 @@ export default function GuideRenteOuRetraitsProgrammes() {
             assureurs, fondés sur les tables de mortalité réglementaires — les statistiques de
             durée de vie utilisées pour calculer les rentes ; hypothèses révisées en{" "}
             {HYPOTHESES_MAJ}, à vérifier contrat par contrat, car le taux varie aussi selon
-            l'âge et les options choisies). Pour fixer les idées, un capital de 100 000 €
+            l'âge et les options choisies). Pour fixer les idées, un capital de {euros(capitalExemple)}
             converti au taux médian de {pct(DECUMULATION.tauxConversionRente65.defaut)}{" "}
-            produirait une rente théorique d'environ 4 500 € par an, avant fiscalité — un
+            produirait une rente théorique d'environ {euros(renteExemple)} par an, avant fiscalité — un
             exemple purement illustratif, non une projection.
           </p>
           <p>
@@ -94,6 +103,16 @@ export default function GuideRenteOuRetraitsProgrammes() {
             dépassera largement. Une fois la rente mise en place, cette question cesse de se
             poser : le revenu continue, quel que soit l'âge atteint, tant que l'assureur reste
             solvable.
+          </p>
+          <p>
+            Deux limites méritent d'être connues avant de s'engager. D'abord, une rente à montant
+            constant perd du pouvoir d'achat : avec une inflation de {inflation} % par an
+            (hypothèse illustrative, cible de la BCE, {RENTE_VIAGERE.maj}), elle ne représente plus
+            qu'environ {Math.round(pouvoirAchatResiduel)} % de sa valeur d'achat initiale après{" "}
+            {horizonInflation} ans ; certains contrats proposent une revalorisation, au prix d'un
+            taux de départ plus faible. Ensuite, la rente est fiscalisée : selon son origine, elle
+            relève du régime des rentes viagères à titre onéreux (fraction imposable fixée selon
+            l'âge au premier versement) ou de celui des pensions.
           </p>
           <p>
             L'inconvénient est à la mesure de cet avantage : le capital est aliéné, c'est-à-dire
@@ -256,12 +275,14 @@ export default function GuideRenteOuRetraitsProgrammes() {
             marge de manœuvre pour les dépenses variables ou les projets de transmission.
           </p>
           <p>
-            Notre analyse : cette combinaison reste une option théorique parmi d'autres, pas une
-            recommandation par défaut. Nous ne disposons pas, à ce jour, d'éléments suffisants
-            pour affirmer qu'elle constitue une pratique répandue ni pour en documenter la
-            fréquence réelle dans les stratégies de décaissement. Elle mérite d'être posée sur la
-            table au moment d'un bilan retraite, au même titre que les deux logiques prises
-            séparément — ni plus, ni moins.
+            Une manière courante de raisonner consiste à comparer le socle de dépenses incompressibles
+            (logement, santé, alimentation) aux pensions obligatoires déjà prévues : si un écart
+            subsiste, la rente peut le couvrir en partie, le reste du capital restant disponible
+            pour les dépenses variables et la transmission. Il s'agit d'une grille de lecture, non
+            d'une recommandation : la part à convertir dépend de la situation de chacun, de l'âge
+            au moment de la conversion et du taux proposé. Elle mérite d'être étudiée lors d'un
+            bilan retraite, au même titre que les deux logiques prises séparément. La conversion
+            partielle se décide en outre à une date donnée ; elle ne se révise pas ensuite.
           </p>
 
           <h2 id="faq">Questions fréquentes</h2>
@@ -341,7 +362,14 @@ export default function GuideRenteOuRetraitsProgrammes() {
             <a href="/bilan-retraite">bilan retraite gratuit</a> : positionner ensemble vos deux
             curseurs personnels — tolérance au risque de longévité et besoin de transmission — sur
             vos propres chiffres, votre propre âge et la composition réelle de votre patrimoine,
-            plutôt que sur les moyennes générales de cet article.
+            plutôt que sur les moyennes générales de cet article. Pour situer le besoin de
+            revenu à compléter, le <a href="/simulateur-retraite">simulateur de retraite</a>{" "}
+            donne un premier ordre de grandeur, et la page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> replace la
+            constitution du capital dans une stratégie d'ensemble (sans garantie de résultat, avec
+            un risque de perte en capital). Les spécificités selon le statut sont détaillées dans
+            les espaces <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a>{" "}
+            et <a href="/professions-liberales">professions libérales</a>.
           </p>
           <div className="note">
             <p>

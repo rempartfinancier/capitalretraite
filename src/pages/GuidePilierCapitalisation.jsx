@@ -184,11 +184,10 @@ export default function GuidePilierCapitalisation() {
           {/* ------------------------------------------------------------ */}
           <h2 id="definition">Qu'est-ce que la retraite par capitalisation ?</h2>
           <Reponse>
-            Dans un système par capitalisation, ce que vous versez pendant votre carrière, seul ou
-            avec votre employeur, est placé sur un compte à votre nom ou dans un fonds collectif.
-            Votre retraite dépend ensuite de trois choses : les sommes versées, leur rendement net
-            de frais et la durée de placement, et non des cotisations des actifs du moment. Le
-            capital est servi en rente viagère, en une fois ou par retraits programmés.
+            Dans un système par capitalisation, vos versements, seuls ou avec votre employeur, sont
+            placés sur un compte à votre nom ou dans un fonds collectif. Votre retraite dépend des
+            sommes versées, de leur rendement net de frais et de la durée, et non des cotisations
+            des actifs du moment. Le capital est servi en rente, en une fois ou par retraits.
           </Reponse>
           <Definition terme="Retraite par capitalisation">
             organisation où chaque personne finance sa pension avec ses propres versements,
@@ -343,7 +342,7 @@ export default function GuidePilierCapitalisation() {
           {/* ------------------------------------------------------------ */}
           <h2 id="france">La retraite par capitalisation existe-t-elle en France ?</h2>
           <Reponse>
-            Oui, mais comme complément. Selon la DREES, les régimes obligatoires fonctionnent par répartition, à
+            Oui, mais comme complément. Les régimes obligatoires fonctionnent par répartition, à
             de rares exceptions près, dont le RAFP des fonctionnaires. Selon la DREES (édition 2026, données 2024), la
             retraite supplémentaire par capitalisation représente environ{" "}
             {pct(V5_FRANCE.partCotisationsSupplementairesPct)} des cotisations retraite et{" "}
@@ -361,8 +360,10 @@ export default function GuidePilierCapitalisation() {
             par mois fin 2024 pour les retraités résidant en France, tous régimes confondus.
           </p>
           <p>
-            L'écart entre cotisations et prestations s'explique : la capitalisation française est
-            jeune. Le PER n'est commercialisé que depuis le {V5_FRANCE.perDateCommercialisation}.
+            L'écart entre cotisations et prestations s'explique en partie par la jeunesse de la
+            capitalisation française : les épargnants cotisent encore, et les prestations n'ont
+            pas atteint leur régime de croisière. Le PER n'est commercialisé que depuis le{" "}
+            {V5_FRANCE.perDateCommercialisation}.
           </p>
 
           <h3>Les principaux acteurs de la capitalisation en France</h3>

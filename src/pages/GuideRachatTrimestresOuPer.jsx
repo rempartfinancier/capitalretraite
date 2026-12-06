@@ -190,7 +190,7 @@ export default function GuideRachatTrimestresOuPer() {
                 </tr>
                 <tr>
                   <td>Réversibilité</td>
-                  <td>Pas de retour en arrière ; effet sur la pension de réversion à vérifier</td>
+                  <td>Pas de retour en arrière ; effet éventuel sur la pension de réversion à confirmer auprès de la caisse</td>
                   <td>Supports arbitrables jusqu'à la sortie</td>
                 </tr>
                 <tr>
@@ -476,7 +476,12 @@ export default function GuideRachatTrimestresOuPer() {
             <a href="/simulateur-retraite">simulateur de retraite</a> et lisez notre{" "}
             <a href="/guide/preparer-sa-retraite-guide-complet">guide complet pour préparer sa retraite</a>.
             Un <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet de comparer
-            les deux pistes cas par cas.
+            les deux pistes cas par cas. Le choix varie selon le statut : voir les espaces{" "}
+            <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a>, ainsi que la page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> pour situer le PER
+            parmi les autres supports. Le PER comme les unités de compte comportent un risque de perte
+            en capital, et les règles de rachat de trimestres peuvent évoluer.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>

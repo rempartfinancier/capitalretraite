@@ -92,7 +92,8 @@ export default function GuideRisquesCapitalisation() {
           <span className="eyebrow">Guide · Retraite par capitalisation · Risques</span>
           <h1>Risques de la retraite par capitalisation : inflation, krach, longévité</h1>
           <p className="sub">
-            Publié le {V5_MAJ} · mis à jour le {V5_MAJ}
+            Risques de la retraite par capitalisation : marché, inflation, longévité, frais, règles
+            fiscales, blocage et défaillance. Mis à jour le {V5_MAJ}.
           </p>
         </div>
       </section>
@@ -245,8 +246,8 @@ export default function GuideRisquesCapitalisation() {
           <Reponse>
             C'est le risque de longévité : épuiser le capital avant la fin de sa vie. Selon l'INSEE,
             l'espérance de vie à 60 ans était en 2025 de {dec(V5_RISQUES.esperanceVie60Hommes2025)} ans pour les
-            hommes et de {dec(V5_RISQUES.esperanceVie60Femmes2025)} ans pour les femmes (données provisoires) : ce
-            sont des moyennes d'espérance de vie du moment : une part importante des retraités vit plus longtemps.
+            hommes et de {dec(V5_RISQUES.esperanceVie60Femmes2025)} ans pour les femmes (données provisoires) : il
+            s'agit de moyennes du moment : une part importante des retraités vit plus longtemps.
           </Reponse>
           <p>
             Prévoir {DUREE} ans de retraite, jusqu'à {AGE_DEP + DUREE} ans, est un choix de planification, pas une
@@ -292,7 +293,7 @@ export default function GuideRisquesCapitalisation() {
           />
           <p>
             L'écart entre frais faibles et frais élevés est de {euros(fraisFaibles.capital - fraisEleves.capital)} sur{" "}
-            {euros(totalVerse)} versés. À titre de repère, nos hypothèses (ordres de grandeur, à vérifier contrat par
+            {euros(totalVerse)} versés. À titre de repère, nos hypothèses (ordres de grandeur, à confirmer contrat par
             contrat) situent les frais courants d'un ETF actions entre {pct(FRAIS_TYPES.etf.fraisCourants.min)} et{" "}
             {pct(FRAIS_TYPES.etf.fraisCourants.max)} par an, ceux de fonds actions de gestion active entre{" "}
             {pct(FRAIS_TYPES.fondsActionsClassiques.fraisCourants.min)} et {pct(FRAIS_TYPES.fondsActionsClassiques.fraisCourants.max)},
@@ -358,8 +359,9 @@ export default function GuideRisquesCapitalisation() {
           <Reponse>
             Des mécanismes de garantie existent mais ne couvrent pas tout. Pour les contrats d'assurance de
             personnes, le fonds de garantie (FGAP) intervient dans la limite de{" "}
-            {euros(GARANTIES.fgapPlafondParAssureParAssureur)} par assuré et par assureur pour l'assurance-vie (plafond spécifique plus élevé pour certaines rentes), selon le FGAP. Il ne
-            protège pas contre les pertes de valeur des supports de marché.
+            {euros(GARANTIES.fgapPlafondParAssureParAssureur)} par assuré et par assureur pour
+            l'assurance-vie, selon le FGAP. Il ne protège pas contre les pertes de valeur des
+            supports de marché.
           </Reponse>
           <p>
             <strong>Mécanisme.</strong> Le risque de défaillance de l'établissement est faible mais réel ; celui d'une
@@ -479,6 +481,10 @@ export default function GuideRisquesCapitalisation() {
             d'en connaître le prix et de garder de la marge.
           </p>
           <p>
+            Selon votre statut, ces risques ne se posent pas de la même façon : voir les espaces{" "}
+            <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a>, ainsi que la page de
+            référence sur <a href="/retraite-par-capitalisation">la retraite par capitalisation</a>.
             Pour situer ces risques dans votre situation, vous pouvez estimer votre effort d'épargne dans notre{" "}
             <a href="/simulateur-retraite">simulateur de retraite</a>, puis, si vous le souhaitez, en discuter lors du{" "}
             <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>. Pour la suite du parcours, voir{" "}

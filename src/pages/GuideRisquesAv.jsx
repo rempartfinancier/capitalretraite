@@ -15,6 +15,11 @@ export default function GuideRisquesAv() {
         <div className="container">
           <span className="eyebrow">Les problèmes de l'assurance-vie</span>
           <h1>Les risques réels de l'assurance-vie, expliqués sans tabou</h1>
+          <p className="sub">
+            Défaillance de l'assureur, loi Sapin 2, unités de compte, délais de rachat, inflation :
+            ce que chaque risque signifie, sa fréquence et comment s'en prémunir. Chiffres en
+            vigueur en {HYPOTHESES_MAJ}.
+          </p>
         </div>
       </section>
       <section className="section">
@@ -77,7 +82,7 @@ export default function GuideRisquesAv() {
             En cas de défaillance d'un assureur, un dispositif légal existe : le FGAP (Fonds de
             garantie des assurances de personnes), qui protège les épargnants jusqu'à un plafond
             de {euros(GARANTIES.fgapPlafondParAssureParAssureur)} par assuré et par assureur
-            (plafond à vérifier avant publication, barème en vigueur en {HYPOTHESES_MAJ}). C'est
+            (plafond en vigueur en {HYPOTHESES_MAJ}, révisable). C'est
             un filet de sécurité réel, mais un filet tout
             de même : il ne couvre pas l'intégralité d'un patrimoine important logé chez un seul
             assureur, d'où l'intérêt, au-delà de certains montants, de répartir ses contrats.
@@ -257,21 +262,16 @@ export default function GuideRisquesAv() {
           <h2 id="faq">Questions fréquentes</h2>
           <h3>Et si mon assureur fait faillite, je perds tout ?</h3>
           <p>
-            Non, dans l'immense majorité des cas. Le FGAP (Fonds de garantie des assurances de
-            personnes) protège chaque assuré jusqu'à{" "}
-            {euros(GARANTIES.fgapPlafondParAssureParAssureur)} par assureur en cas de défaillance
-            avérée. Ce plafond est un filet de sécurité réel, mais il ne couvre pas l'intégralité
-            d'un patrimoine important logé chez un seul assureur : c'est précisément la raison de
-            répartir ses contrats au-delà d'un certain montant plutôt que de tout concentrer chez
-            un unique assureur, même solide.
+            Pas nécessairement. Le FGAP (Fonds de garantie des assurances de personnes) protège
+            chaque assuré jusqu'à {euros(GARANTIES.fgapPlafondParAssureParAssureur)} par assureur
+            en cas de défaillance. Ce filet est réel mais plafonné : au-delà d'un certain montant,
+            répartir ses contrats entre plusieurs assureurs limite l'exposition.
           </p>
           <h3>L'État peut-il bloquer mon argent du jour au lendemain ?</h3>
           <p>
-            Un blocage n'est pas exclu par la loi, mais il n'a rien d'arbitraire ni d'immédiat.
-            Seul le Haut Conseil de stabilité financière peut activer ce pouvoir, et seulement en
-            cas de crise grave et avérée du système financier — pas sur simple décision politique
-            ni du jour au lendemain sans justification. Ce pouvoir existe depuis 2016 et n'a, à ce
-            jour, jamais été mis en œuvre à l'échelle du marché.
+            Pas sans cadre légal. Seul le Haut Conseil de stabilité financière peut activer ce
+            pouvoir, et seulement en cas de crise grave et avérée du système financier. Il existe
+            depuis 2016 et n'a, à ce jour, jamais été mis en œuvre à l'échelle du marché.
           </p>
           <h3>Le FGAP me protège-t-il complètement, quelle que soit la somme ?</h3>
           <p>
@@ -290,28 +290,31 @@ export default function GuideRisquesAv() {
           </p>
           <h3>Puis-je perdre de l'argent même sur un fonds en euros, réputé sans risque ?</h3>
           <p>
-            Pas en capital nominal : le fonds en euros garantit que le solde affiché ne baisse
-            jamais. Mais le pouvoir d'achat de ce capital peut s'éroder si le rendement net reste
-            durablement inférieur à l'inflation, sans qu'aucune ligne du relevé ne le signale
-            explicitement — un risque réel, mais silencieux, différent d'une perte en capital
-            visible sur les unités de compte.
+            Pas en capital nominal : le fonds en euros garantit le capital, hors défaillance de
+            l'assureur. Mais le pouvoir d'achat peut s'éroder si le rendement net reste durablement
+            inférieur à l'inflation, sans aucune ligne du relevé pour le signaler : un risque
+            silencieux, distinct de la perte en capital visible sur les unités de compte.
           </p>
           <h3>Si je dois récupérer mon argent en urgence, combien de temps cela prend-il vraiment ?</h3>
           <p>
-            En pratique, le plus souvent de quelques jours à quelques semaines pour un virement
-            effectif sur le compte bancaire, selon l'assureur et les supports concernés. Le délai
-            légal maximal est de deux mois. Ce n'est jamais instantané : l'assurance-vie n'est pas
-            conçue pour une dépense à régler dans l'heure, ce qui justifie de garder une épargne de
-            précaution disponible ailleurs.
+            En pratique, le plus souvent de quelques jours à quelques semaines, selon l'assureur et
+            les supports concernés ; le délai légal maximal est de deux mois. Ce n'est jamais
+            instantané : une épargne de précaution disponible ailleurs reste utile.
           </p>
           <h3>Les unités de compte peuvent-elles me faire perdre tout mon capital ?</h3>
           <p>
-            Une perte totale est théoriquement possible mais extrêmement improbable pour un
-            portefeuille diversifié sur des supports usuels (actions, obligations, immobilier) :
-            la baisse porte alors sur la valeur des supports, pas sur une disparition brutale de
-            la somme investie. Le risque réel est une baisse temporaire ou durable de la valeur du
-            contrat, d'autant plus significative que la part d'UC est élevée et l'horizon de
-            placement court.
+            Oui, la perte en capital est possible, et une perte totale n'est pas exclue sur un
+            support concentré. Sur un portefeuille diversifié, le risque courant est une baisse
+            temporaire ou durable de la valeur du contrat, d'autant plus marquée que la part d'UC
+            est élevée et l'horizon court. Rien n'est garanti.
+          </p>
+          <h3>Ces risques changent-ils quelque chose pour préparer sa retraite ?</h3>
+          <p>
+            Oui : ils plaident pour répartir l'épargne entre enveloppes et assureurs, et pour
+            doser les unités de compte selon l'horizon. Voir la page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>, puis testez
+            plusieurs hypothèses dans le <a href="/simulateur-retraite">simulateur de retraite</a>{" "}
+            (illustrations, non prévisions).
           </p>
           <h3>Est-ce que je dois éviter l'assurance-vie à cause de ces risques ?</h3>
           <p>
@@ -346,7 +349,8 @@ export default function GuideRisquesAv() {
               Cette analyse est générale et ne constitue pas un conseil en investissement
               personnalisé : chaque situation doit faire l'objet d'une étude individuelle. Les
               montants, plafonds et taux cités (dont le plafond du FGAP) sont ceux en vigueur en{" "}
-              {HYPOTHESES_MAJ}, à vérifier avant toute décision ; les rendements mentionnés sont
+              {HYPOTHESES_MAJ} et peuvent évoluer : confirmez-les auprès des sources officielles
+              avant toute décision ; les rendements mentionnés sont
               des constats passés datés et sourcés, et les performances passées ne préjugent pas
               des performances futures. Les prélèvements sociaux applicables à l'assurance-vie
               restent fixés à {pct(FISCALITE.prelevementsSociaux.assuranceVie)}, un taux que la
@@ -372,6 +376,10 @@ export default function GuideRisquesAv() {
           </div>
           <h2 id="lire-aussi">Pour aller plus loin</h2>
           <ul>
+            <li><a href="/retraite-par-capitalisation">La retraite par capitalisation</a></li>
+            <li><a href="/simulateur-retraite">Simulateur de retraite</a></li>
+            <li><a href="/bilan-retraite">Bilan retraite gratuit de 15 minutes</a></li>
+            <li><a href="/salaries">Espace salariés</a> · <a href="/independants">espace indépendants</a> · <a href="/professions-liberales">espace professions libérales</a></li>
             <li><a href="/guide/assurance-vie-fonds-euros-ou-uc-a-55-ans">Assurance-vie à 55 ans : fonds euros ou UC ?</a></li>
           </ul>
 

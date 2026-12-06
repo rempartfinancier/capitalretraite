@@ -356,9 +356,10 @@ export default function GuideDemembrementRetraite() {
               <strong>La présomption de fictivité.</strong> L'article 751 du CGI prévoit que, dans
               certaines conditions, une donation de nue-propriété consentie peu de temps avant le
               décès peut être regardée comme fictive, ce qui fait réintégrer le bien dans la
-              succession. Selon les sources consultées, le délai en cause serait de{" "}
-              {D.delaiPresomptionFictiviteMois} mois avant le décès ; les conditions exactes sont à
-              faire confirmer par le notaire avant toute donation tardive ou en cas de maladie.
+              succession. Le délai retenu ici à titre indicatif est de{" "}
+              {D.delaiPresomptionFictiviteMois} mois avant le décès ; les conditions exactes
+              (état de santé, nature du bien, durée écoulée) sont à faire confirmer par le notaire
+              avant toute donation tardive ou en cas de maladie.
             </li>
             <li>
               <strong>Le besoin de revenus futur.</strong> Se dessaisir d'une part de sa
@@ -626,6 +627,15 @@ export default function GuideDemembrementRetraite() {
             seul but serait d'éluder l'impôt peut être remis en cause par l'administration.
           </p>
 
+          <h3>Le démembrement permet-il de compléter sa retraite ?</h3>
+          <p>
+            Pas de façon durable. L'usufruit temporaire procure un revenu qui s'arrête à date
+            fixe, et la nue-propriété ne verse rien avant l'échéance. Pour un complément viager, on
+            étudie plutôt les enveloppes de{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> (PER,
+            assurance-vie), dont le capital reste exposé aux marchés et n'est pas garanti.
+          </p>
+
           <h2 id="synthese">Notre analyse, en synthèse</h2>
           <p>
             Le démembrement est un outil de transmission avant d'être un outil de revenu. Pour un
@@ -649,6 +659,8 @@ export default function GuideDemembrementRetraite() {
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
           <ul>
+            <li><a href="/retraite-par-capitalisation">Retraite par capitalisation : les enveloppes comparées</a></li>
+            <li>Espaces dédiés : <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a>, <a href="/professions-liberales">professions libérales</a></li>
             <li><a href="/guide/immobilier-et-retraite-guide-complet">Immobilier et retraite : le guide complet</a></li>
             <li><a href="/guide/epargne-retraite-en-couple-et-transmission">Épargne retraite en couple et transmission</a></li>
           </ul>

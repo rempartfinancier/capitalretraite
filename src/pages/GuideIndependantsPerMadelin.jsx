@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
-import { RENDEMENTS, FRAIS_TYPES, pct } from "../components/hypotheses.js";
+import { RENDEMENTS, FRAIS_TYPES, HYPOTHESES_MAJ, PER_PLAFOND, euros, pct } from "../components/hypotheses.js";
 
 export default function GuideIndependantsPerMadelin() {
   return (
@@ -48,8 +48,8 @@ export default function GuideIndependantsPerMadelin() {
             Le contrat Madelin (du nom de la loi de 1994 qui l'a créé) est un produit d'épargne
             retraite réservé aux travailleurs non-salariés (TNS), permettant de déduire les
             cotisations du revenu professionnel imposable en contrepartie d'une épargne bloquée
-            jusqu'à la retraite. Le PER individuel (créé par la loi PACTE de 2019, entré en vigueur
-            en 2019-2020) reprend le même principe de déduction fiscale à l'entrée, mais avec des
+            jusqu'à la retraite. Le PER individuel (créé par la loi PACTE de 2019, applicable
+            depuis octobre 2019) reprend le même principe de déduction fiscale à l'entrée, mais avec des
             règles de sortie et de transfert plus souples. Cet article détaille ce qui distingue
             réellement les deux enveloppes, ce qu'il advient d'un Madelin ancien, et comment
             raisonner le plafond de déduction propre aux indépendants — sans magie ni promesse de
@@ -130,8 +130,8 @@ export default function GuideIndependantsPerMadelin() {
           </p>
           <p>
             Un point mérite d'être clarifié, car il inquiète souvent à tort : depuis la loi PACTE,
-            plus aucun nouveau contrat Madelin n'est commercialisé — l'offre s'est reportée sur le
-            PER individuel. Mais les contrats Madelin ouverts avant cette bascule restent
+            plus aucun nouveau contrat Madelin n'est commercialisé depuis le 1er octobre 2020 — l'offre
+            s'est reportée sur le PER individuel. Mais les contrats Madelin ouverts avant cette bascule restent
             pleinement valables. Rien n'oblige leur titulaire à les liquider ni à les transférer :
             un Madelin ancien peut continuer à recevoir des versements et à produire ses effets
             jusqu'à la retraite, exactement selon les conditions prévues au contrat d'origine.
@@ -292,7 +292,7 @@ export default function GuideIndependantsPerMadelin() {
             le plafond de déduction fiscale d'un indépendant ne se limite pas au plafond dit
             « salarié », plus étroit. Un travailleur non salarié bénéficie d'un plafond de
             déduction spécifique, calculé selon un mécanisme propre à son statut — nous décrivons
-            ce mécanisme ici sans en donner le montant en euros, ce chiffre étant révisé chaque
+            ce mécanisme ici, avec un ordre de grandeur daté, le montant exact étant révisé chaque
             année et devant être vérifié au moment de la décision.
           </p>
           <p>
@@ -314,11 +314,21 @@ export default function GuideIndependantsPerMadelin() {
             dépend aussi de l'éventuelle déduction déjà utilisée au titre d'un contrat d'entreprise
             si l'indépendant cumule plusieurs statuts dans l'année.
           </p>
+          <p>
+            Ordre de grandeur (estimation en {HYPOTHESES_MAJ}, à confirmer) : le plafond applicable
+            aux travailleurs non salariés correspond en général à 10 % du bénéfice imposable
+            (retenu dans la limite de 8 PASS), auxquels s'ajoutent 15 % de la part du bénéfice
+            comprise entre 1 et 8 PASS. Avec le PASS 2025 de {euros(PER_PLAFOND.pass2025)}, base des
+            versements de 2026, le maximum théorique serait donc d'environ{" "}
+            {euros(Math.round(PER_PLAFOND.pass2025 * 1.85))}, et le plancher de{" "}
+            {euros(Math.round((PER_PLAFOND.pass2025 * PER_PLAFOND.tauxPlancherPass) / 100))}. Un
+            indépendant dont le bénéfice est inférieur à 1 PASS reste sur la seule quotité de 10 %.
+            Cette estimation ne remplace pas le calcul figurant sur votre avis d'impôt.
+          </p>
           <div className="note">
             <p>
-              Nous ne donnons volontairement aucun montant précis en euros pour ce plafond : il est
-              recalculé chaque année en fonction du PASS et évolue avec la réglementation. Pour le
-              chiffre exact applicable à l'année en cours, consultez{" "}
+              Le plafond est recalculé chaque année en fonction du PASS et évolue avec la
+              réglementation. Pour le chiffre exact applicable à l'année en cours, consultez{" "}
               <a href="https://www.urssaf.fr" target="_blank" rel="noopener noreferrer">urssaf.fr</a>{" "}
               ou{" "}
               <a href="https://www.service-public.fr" target="_blank" rel="noopener noreferrer">service-public.fr</a>,
@@ -327,12 +337,14 @@ export default function GuideIndependantsPerMadelin() {
             </p>
           </div>
           <p>
-            Un point utile à connaître : le plafond de déduction Madelin/PER-TNS non utilisé une
-            année ne se reporte pas automatiquement sur les années suivantes de la même manière que
-            le plafond PER d'un salarié, dont les reliquats des trois années précédentes restent
-            mobilisables. C'est une raison supplémentaire, pour un indépendant à revenu variable,
-            de raisonner le montant du versement chaque année plutôt que de reconduire mécaniquement
-            le même chiffre.
+            Un point utile à connaître : sur un PER, la part de plafond non utilisée une année peut
+            se reporter sur les années suivantes (trois ans pour les plafonds de 2023 à 2025, cinq
+            ans à partir de celui de 2026, selon la réglementation en vigueur en {HYPOTHESES_MAJ}).
+            Pour un indépendant à revenu variable, c'est un levier précieux : verser davantage une
+            bonne année en mobilisant les plafonds laissés inutilisés. Les règles de report
+            des anciens contrats Madelin diffèrent ; elles se vérifient sur votre avis d'impôt et
+            avec votre expert-comptable. Dans tous les cas, mieux vaut raisonner le montant du
+            versement chaque année plutôt que reconduire mécaniquement le même chiffre.
           </p>
 
           <h2 id="gerant-majoritaire">Le cas du gérant majoritaire assimilé TNS</h2>
@@ -351,8 +363,8 @@ export default function GuideIndependantsPerMadelin() {
           <h2 id="faq">Questions fréquentes</h2>
           <h3>Puis-je encore ouvrir un contrat Madelin aujourd'hui ?</h3>
           <p>
-            Non : depuis la bascule liée à la loi PACTE, plus aucun nouveau contrat Madelin n'est
-            commercialisé. Un indépendant qui souhaite ouvrir une épargne retraite déductible pour
+            Non : depuis le 1er octobre 2020, date d'application de la loi PACTE, plus aucun nouveau
+            contrat Madelin n'est commercialisé. Un indépendant qui souhaite ouvrir une épargne retraite déductible pour
             la première fois se tourne nécessairement vers un PER individuel.
           </p>
           <h3>Mon contrat Madelin va-t-il disparaître ou devenir obligatoire à transférer ?</h3>
@@ -447,6 +459,15 @@ export default function GuideIndependantsPerMadelin() {
               garanti l'est par l'assureur, hors faillite de celui-ci.
             </p>
           </div>
+          <p>
+            Pour chiffrer l'effort d'épargne nécessaire, vous pouvez utiliser le{" "}
+            <a href="/simulateur-retraite">simulateur retraite</a> ; le cadre général est présenté
+            dans notre page sur la <a href="/retraite-par-capitalisation">retraite par
+            capitalisation</a> et dans l'espace <a href="/independants">indépendants</a>, ainsi que
+            dans l'espace <a href="/professions-liberales">professions libérales</a> pour les
+            professions réglementées. Les salariés trouveront l'équivalent dans l'espace{" "}
+            <a href="/salaries">salariés</a>.
+          </p>
           <AuthorBox />
           <RiskNotice />
         </div>

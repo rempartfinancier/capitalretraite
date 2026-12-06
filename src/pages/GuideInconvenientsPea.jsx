@@ -56,16 +56,19 @@ export default function GuideInconvenientsPea() {
             Un PEA ouvert tôt et alimenté jusqu'au plafond peut donc valoir, des années plus tard,
             largement plus que 150 000 € grâce à la performance des supports détenus, qui reste par
             nature non garantie. Les épargnants qui souhaitent aller plus loin peuvent ouvrir en
-            complément un PEA-PME, dédié aux petites et moyennes entreprises, qui dispose de son
-            propre plafond distinct.
+            complément un PEA-PME, dédié aux petites et moyennes entreprises ; ses versements
+            s'ajoutent à ceux du PEA classique, dans la limite d'un total cumulé de 225 000 € par
+            personne pour les deux plans (règle en vigueur en {HYPOTHESES_MAJ}).
           </p>
 
           <h2 id="cinq-ans">Avant 5 ans, un retrait clôture le plan</h2>
           <p>
             Deuxième contrainte : effectuer un retrait avant les {FISCALITE.peaExonerationIRApres}{" "}
             ans du plan entraîne, sauf exceptions légales (licenciement, invalidité ou mise à la
-            retraite anticipée du titulaire, notamment), la clôture pure et simple du PEA et la
-            perte de l'avantage fiscal attaché à l'ancienneté. La parade est connue et simple à
+            retraite anticipée du titulaire, notamment), la clôture pure et simple du PEA ; les gains
+            retirés sont alors imposés comme ceux d'un compte-titres ordinaire (prélèvement forfaitaire
+            unique de {FISCALITE.pfuIR} % au titre de l'impôt sur le revenu, hors prélèvements sociaux), et
+            l'avantage fiscal attaché à l'ancienneté est perdu. La parade est connue et simple à
             mettre en œuvre : « prendre date » le plus tôt possible, c'est-à-dire ouvrir le plan dès
             que la situation le permet, même avec un versement modeste, pour faire courir ce délai
             de {FISCALITE.peaExonerationIRApres} ans pendant qu'on a le temps devant soi. Une fois ce
@@ -87,7 +90,7 @@ export default function GuideInconvenientsPea() {
             histoire, des replis de grande ampleur — pouvant représenter plusieurs dizaines de
             pourcents de la valeur du portefeuille — avant de se redresser sur la durée. Ce n'est pas
             une prédiction, mais un ordre de grandeur qu'il ne faut jamais perdre de vue en y logeant
-            son épargne : les rendements moyens de long terme évoqués plus haut pour les supports
+            son épargne : les rendements moyens de long terme observés pour les supports
             actions ({pct(RENDEMENTS.ucActionsLongTerme.min)} à {pct(RENDEMENTS.ucActionsLongTerme.max)}{" "}
             par an sur {RENDEMENTS.ucActionsLongTerme.periode}) s'obtiennent en acceptant de traverser
             ce type d'épisode sans céder à la panique. Un PEA détenu sur un horizon court, ou destiné
@@ -178,11 +181,11 @@ export default function GuideInconvenientsPea() {
                 <tr>
                   <td>Plafond de versements strict</td>
                   <td>150 000 € par personne, au-delà impossible de continuer à verser sur ce PEA</td>
-                  <td>Ouvrir un PEA-PME en complément, ou un second PEA au nom du conjoint</td>
+                  <td>Ouvrir un PEA-PME en complément (plafond cumulé de 225 000 €), ou un PEA au nom du conjoint</td>
                 </tr>
                 <tr>
                   <td>Clôture en cas de retrait avant {FISCALITE.peaExonerationIRApres} ans</td>
-                  <td>Perte de l'avantage fiscal attaché à l'ancienneté, sauf exceptions légales</td>
+                  <td>Clôture du plan et gains imposés au régime du compte-titres, sauf exceptions légales</td>
                   <td>« Prendre date » tôt : ouvrir le plan dès que possible, même avec un petit versement</td>
                 </tr>
                 <tr>
@@ -223,8 +226,8 @@ export default function GuideInconvenientsPea() {
             Oui, pour l'essentiel : même contrainte de durée de {FISCALITE.peaExonerationIRApres}{" "}
             ans avant retrait sans clôture, même sort au décès, même exposition aux seules actions
             (ici des petites et moyennes entreprises européennes, par nature plus volatiles que les
-            grandes capitalisations). Son plafond de versements est distinct de celui du PEA
-            classique, ce qui permet de les cumuler, mais il n'échappe à aucune des autres limites
+            grandes capitalisations). Ses versements peuvent s'ajouter à ceux du PEA classique,
+            dans la limite d'un plafond cumulé de 225 000 € pour les deux plans, mais il n'échappe à aucune des autres limites
             décrites dans cet article.
           </p>
           <h3>Que deviennent les titres d'un PEA après la clôture au décès ?</h3>
@@ -280,6 +283,16 @@ export default function GuideInconvenientsPea() {
             mécanique, et le comparatif{" "}
             <a href="/guide/meilleure-enveloppe-retraite">quelle est la meilleure enveloppe pour la
             retraite ?</a> replace le PEA dans l'ensemble des solutions disponibles.
+          </p>
+          <p>
+            Pour situer le PEA dans l'ensemble d'une démarche de{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>, vous pouvez
+            estimer l'écart entre votre future pension et vos besoins avec le{" "}
+            <a href="/simulateur-retraite">simulateur retraite</a>, puis faire le point sur votre
+            situation avec le <a href="/bilan-retraite">bilan retraite</a>. Selon votre statut,
+            consultez aussi nos espaces <a href="/salaries">salariés</a>,{" "}
+            <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a>.
           </p>
           <div className="note">
             <p>

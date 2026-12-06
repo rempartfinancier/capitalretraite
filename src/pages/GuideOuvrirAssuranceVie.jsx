@@ -547,6 +547,15 @@ export default function GuideOuvrirAssuranceVie() {
             <a href="/guide/assurance-vie-a-60-ans-ou-a-la-retraite">l'assurance-vie à 60 ans ou à la retraite</a>.
           </p>
 
+          <h3>Quelle est la fiscalité d'une assurance-vie ouverte pour la retraite ?</h3>
+          <p>
+            Les gains ne sont imposés qu'en cas de rachat. Après {duree} ans, un abattement annuel
+            de {euros(abattementSeul)} (personne seule) ou {euros(abattementCouple)} (couple)
+            s'applique sur la part de gains, hors prélèvements sociaux de{" "}
+            {pct(FISCALITE.prelevementsSociaux.assuranceVie)} (barème {V3_AVA_OUVRIR.maj}, susceptible
+            d'évoluer).
+          </p>
+
           <h2 id="synthese">Notre analyse, en synthèse</h2>
           <p>
             Ouvrir une assurance-vie est simple ; bien l'ouvrir demande de poser trois décisions
@@ -574,7 +583,15 @@ export default function GuideOuvrirAssuranceVie() {
             <li><a href="/guide/transferer-assurance-vie-sans-perdre-anteriorite">Transférer son assurance-vie sans perdre l'antériorité</a></li>
             <li><a href="/guide/clause-beneficiaire-assurance-vie-comment-la-rediger">Clause bénéficiaire : comment la rédiger</a></li>
             <li><a href="/guide/assurance-vie-garantie-repartir-plusieurs-contrats">Garantie et répartition entre contrats</a></li>
+            <li><a href="/retraite-par-capitalisation">Retraite par capitalisation : le cadre général</a></li>
+            <li><a href="/bilan-retraite">Bilan retraite gratuit de 15 minutes</a></li>
           </ul>
+          <p>
+            Selon votre statut, les espaces <a href="/salaries">salariés</a>,{" "}
+            <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a> situent l'assurance-vie dans
+            votre préparation de retraite.
+          </p>
 
           <h2 id="sources">Sources officielles</h2>
           <p>Sources consultées en novembre 2026 :</p>

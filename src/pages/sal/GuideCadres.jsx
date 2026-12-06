@@ -94,7 +94,7 @@ export default function GuideCadres() {
 
           <h2 id="tranche-c">Que sont devenus les points de tranche C ?</h2>
           <Reponse>
-            Les points acquis avant 2016 sur l'ancienne tranche C ne sont pas supprimés : ils figurent sur le relevé de points. Ils obéissent toutefois à des règles propres, notamment pour l'âge de liquidation. Selon la date de naissance, il convient de consulter la réglementation officielle de l'Agirc-Arrco avant de demander sa retraite.
+            Les points acquis avant 2016 sur l'ancienne tranche C ne sont pas supprimés : ils figurent sur le relevé de points. Ils obéissent toutefois à des règles propres, notamment pour l'âge de liquidation. Âge de liquidation, coefficients et générations concernées se lisent sur reglementation.agirc-arrco.fr, selon la date de naissance, avant de demander sa retraite.
           </Reponse>
           <p>
             Depuis la fusion du 1er janvier 2019, le régime ne compte plus que deux tranches pour les nouveaux points. Certains sites affirment que la tranche C « n'existe plus » : c'est vrai pour les cotisations actuelles, pas pour les points déjà acquis.
@@ -110,7 +110,7 @@ export default function GuideCadres() {
             lignes={C.salairesIllustration.map(ligne)}
           />
           <p>
-            Ces montants ne sont pas une projection : la pension réelle dépend du salaire moyen des meilleures années, des trimestres validés, de l'âge de départ, des revalorisations futures et des prélèvements sociaux. Le <Link to="/simulateur-retraite">simulateur de retraite</Link> permet d'ajuster ces hypothèses ; voir aussi <LienSal slug="pension-moyenne-taux-remplacement-salaries" />.
+            Ces montants reposent sur une retraite de base à {pct(A.tauxPleinRetraiteDeBase)} du salaire plafonné, sur un salaire constant (et non sur les meilleures années) et sur les points d'une seule année multipliés par {C.dureeCarriereAnnees} ans. Ils ne sont pas une projection : la pension réelle dépend du salaire moyen des meilleures années, des trimestres validés, de l'âge de départ, des revalorisations futures et des prélèvements sociaux. Le <Link to="/simulateur-retraite">simulateur de retraite</Link> permet d'ajuster ces hypothèses ; voir aussi <LienSal slug="pension-moyenne-taux-remplacement-salaries" />.
           </p>
 
           <h2 id="epargne">Quelles pistes d'épargne comparer pour un cadre ?</h2>

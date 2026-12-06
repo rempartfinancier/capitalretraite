@@ -483,6 +483,14 @@ export default function GuideEpargneMensuelleSelonAge() {
             {euros(complements[1])} fait baisser l'effort dans la même proportion que l'objectif.
           </p>
 
+          <h3>Est-il trop tard pour commencer à épargner à 50 ans ?</h3>
+          <p>
+            Non, mais l'effort mensuel est nettement plus élevé qu'à 30 ans (voir le tableau ci-dessus).
+            Les leviers sont l'effort, l'objectif de complément et l'âge de départ. Dans tous les
+            cas, les rendements restent des hypothèses et le capital investi en unités de compte
+            peut baisser.
+          </p>
+
           <h3>Ce calcul tient-il compte de mes pensions de retraite ?</h3>
           <p>
             Non. Il dimensionne uniquement le complément, qui s'ajoute à vos pensions de base et
@@ -512,7 +520,7 @@ export default function GuideEpargneMensuelleSelonAge() {
           <h2 id="synthese">Notre analyse, en synthèse</h2>
           <p>
             Deux lectures s'imposent. La première : l'épargne mensuelle nécessaire est très
-            sensible à l'âge de départ de l'effort, bien plus qu'au rendement que l'on espère. Dans
+            sensible à l'âge auquel on commence à épargner, bien plus qu'au rendement que l'on espère. Dans
             nos hypothèses, l'écart entre {ages[0]} et {ages[2]} ans va de {f1(rapportBas)} à{" "}
             {f1(rapportHaut)} fois selon le rendement, quand le complément visé joue seulement
             proportionnellement. La seconde : un tableau n'est pas un plan. Il chiffre un ordre de
@@ -531,6 +539,8 @@ export default function GuideEpargneMensuelleSelonAge() {
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
           <ul>
+            <li><a href="/retraite-par-capitalisation">Retraite par capitalisation : principes et enveloppes</a></li>
+            <li>Espaces dédiés : <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a>, <a href="/professions-liberales">professions libérales</a></li>
             <li><a href="/guide/preparer-sa-retraite-a-40-ans">Préparer sa retraite à 40 ans</a></li>
             <li><a href="/guide/preparer-sa-retraite-a-50-ans">Préparer sa retraite à 50 ans</a></li>
             <li><a href="/guide/preparer-sa-retraite-guide-complet">Préparer sa retraite : le guide complet</a></li>

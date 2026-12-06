@@ -432,9 +432,9 @@ export default function GuideRetraiteAnticipeeCarriereLongue() {
           <p>
             Pour les assurés nés à partir de {C.generationBaremeComplet}, à {agesAnticipes.join(", ")}{" "}
             ans selon que l'activité a débuté avant {seuils.join(", ")} ans. Pour un début avant{" "}
-            {seuils[2]} ans, les générations 1964 à 1970 peuvent partir entre 60 ans et 6 mois et
-            61 ans et 9 mois selon l'année de naissance (circulaire Cnav du 4 septembre 2026). À
-            confirmer sur le service officiel « Obtenir mon âge de départ à la retraite ».
+            {seuils[2]} ans, les générations 1964 à 1970 partent à un âge compris, à titre indicatif, entre
+            60 ans et 6 mois et 61 ans et 9 mois selon l'année de naissance (barème du tableau
+            ci-dessus, circulaire Cnav du 4 septembre 2026). À confirmer sur le service officiel « Obtenir mon âge de départ à la retraite ».
           </p>
 
           <h3>Combien de trimestres faut-il pour la retraite anticipée carrière longue ?</h3>
@@ -471,9 +471,11 @@ export default function GuideRetraiteAnticipeeCarriereLongue() {
 
           <h3>La retraite de carrière longue est-elle au taux plein ?</h3>
           <p>
-            Le dispositif permet de partir avant l'âge légal ; l'effet sur le taux de la retraite de
-            base est à lire sur votre notification et sur la fiche F13845. La retraite complémentaire a ses propres
-            coefficients : lisez la notification de l'Agirc-Arrco.
+            Le départ anticipé est possible avant l'âge légal, mais le taux plein dépend de la
+            durée d'assurance et de l'âge atteint : si la durée requise n'est pas atteinte, une décote
+            peut s'appliquer (voir <a href="/guide/surcote-decote-retraite">surcote et décote</a>). Le
+            résultat exact figure sur votre notification et sur la fiche F13845. La retraite
+            complémentaire a ses propres coefficients : lisez la notification de l'Agirc-Arrco.
           </p>
 
           <h3>Faut-il continuer à épargner si l'on part en carrière longue ?</h3>
@@ -494,7 +496,13 @@ export default function GuideRetraiteAnticipeeCarriereLongue() {
             mesure simple, comme celle de l'exemple, aide à calibrer l'effort. Pour replacer cette
             décision dans une stratégie d'ensemble, voir{" "}
             <a href="/guide/preparer-sa-retraite-guide-complet">notre guide complet pour préparer sa retraite</a>{" "}
-            et notre page sur <a href="/strategies/per">le PER</a>.
+            et notre page sur <a href="/strategies/per">le PER</a>. La{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> offre un cadre
+            plus large pour financer ces années, sans garantie de résultat et avec un risque de perte
+            en capital. Selon votre statut, consultez aussi l'espace{" "}
+            <a href="/salaries">salariés</a>, l'espace <a href="/independants">indépendants</a> ou
+            l'espace <a href="/professions-liberales">professions libérales</a> : les règles de
+            départ anticipé des régimes non salariés diffèrent de celles décrites ici.
           </p>
           <p>
             Si vous voulez savoir ce qu'un départ anticipé change pour votre épargne, le{" "}

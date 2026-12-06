@@ -50,7 +50,7 @@ export default function OffreBilanRetraiteLiberaux() {
       <section className="section">
         <div className="container prose">
           <EnBref>
-            ce bilan retraite en cinq étapes s'adresse aux professionnels libéraux qui veulent situer leurs droits auprès de leur caisse et chiffrer un objectif de revenu. Il présente des pistes d'épargne avec leurs risques et leurs frais. Il ne garantit ni rendement ni résultat, et ne remplace pas un conseil fiscal ou juridique.
+            Ce bilan retraite en cinq étapes s'adresse aux professionnels libéraux qui veulent situer leurs droits auprès de leur caisse et chiffrer un objectif de revenu. Il présente des pistes d'épargne avec leurs risques et leurs frais. Il ne garantit ni rendement ni résultat, et ne remplace pas un conseil fiscal ou juridique.
           </EnBref>
           <Sommaire
             items={[
@@ -66,7 +66,7 @@ export default function OffreBilanRetraiteLiberaux() {
           />
 
           <Definition terme="Bilan retraite d'un professionnel libéral">
-            démarche écrite qui recense les droits à pension acquis auprès des caisses, chiffre un objectif de revenu à la retraite et présente les pistes d'épargne complémentaire possibles, avec leurs contreparties.
+            Démarche écrite qui recense les droits à pension acquis auprès des caisses, chiffre un objectif de revenu à la retraite et présente les pistes d'épargne complémentaire possibles, avec leurs contreparties.
           </Definition>
 
           <h2 id="pour-qui">À qui s'adresse ce bilan retraite ?</h2>
@@ -74,7 +74,7 @@ export default function OffreBilanRetraiteLiberaux() {
             Il s'adresse aux professionnels libéraux affiliés à une caisse, qu'ils soient médecins, avocats, auxiliaires médicaux, architectes ou experts-comptables, et qui s'interrogent sur l'écart entre leurs revenus d'activité et leur future pension. Il suppose une épargne régulière possible, un horizon de plusieurs années et l'acceptation que la valeur d'une épargne investie fluctue.
           </Reponse>
           <p>
-            Chaque profession relève de caisses distinctes, aux règles propres. Avant de venir, vous pouvez situer les ordres de grandeur avec notre page sur la <LienPL slug="pension-moyenne-taux-remplacement-liberaux">pension moyenne et le taux de remplacement des libéraux</LienPL>, puis comprendre les <LienPL slug="cotisations-retraite-liberaux-regimes">cotisations et régimes de retraite des libéraux</LienPL> et comparer les <LienPL slug="comparatif-caisses-retraite-liberaux">caisses de retraite</LienPL>.
+            Chaque profession relève de caisses distinctes, aux règles propres. Avant de venir, vous pouvez situer les ordres de grandeur avec notre page sur la <LienPL slug="pension-moyenne-taux-remplacement-liberaux">pension moyenne et le taux de remplacement des libéraux</LienPL>, puis comprendre les <LienPL slug="cotisations-retraite-liberaux-regimes">cotisations et régimes de retraite des libéraux</LienPL> et comparer les <LienPL slug="comparatif-caisses-retraite-liberaux">caisses de retraite</LienPL>. Le <Link to="/professions-liberales">hub des professions libérales</Link> regroupe les guides par caisse, et le <Link to="/simulateur-retraite">simulateur retraite</Link> donne un premier repère chiffré.
           </p>
 
           <h2 id="etapes">Quelles sont les cinq étapes ?</h2>
@@ -132,13 +132,13 @@ export default function OffreBilanRetraiteLiberaux() {
             Les modalités de rémunération sont décrites par écrit avant tout engagement. Ce site est édité par EXP Capital, cabinet de conseil en gestion de patrimoine (CIF), dont l'accompagnement peut être rémunéré par des honoraires et/ou des commissions selon la mission : c'est un conflit d'intérêts potentiel que nous signalons.
           </Reponse>
           <p>
-            Pour comprendre les différents modes de rémunération et leurs risques, voyez <Link to="/comment-nous-travaillons">notre méthode et notre cadre réglementaire</Link> et le guide{" "}
+            La durée de la mission, le nombre de rendez-vous, la fréquence du suivi et les conditions de fin de mission ne sont pas fixés sur cette page : ils sont convenus par écrit avant tout engagement, et vous restez libre de ne pas donner suite. Le premier échange de 15 minutes a pour seul objet de situer votre besoin ; ses conditions vous sont confirmées au moment de la prise de rendez-vous. Pour comprendre les différents modes de rémunération et leurs risques, voyez <Link to="/comment-nous-travaillons">notre méthode et notre cadre réglementaire</Link> et le guide{" "}
             <Link to="/guide/combien-coute-un-conseiller-en-gestion-de-patrimoine">Combien coûte un conseiller en gestion de patrimoine ?</Link>
           </p>
 
           <h2 id="risques">Quels risques garder en tête ?</h2>
           <Reponse>
-            Toute épargne investie en vue de la retraite comporte des risques : perte partielle ou totale du capital selon les supports, érosion du pouvoir d'achat par l'inflation, longévité supérieure à celle prévue, indisponibilité de certaines enveloppes, frais cumulés et évolution des règles fiscales. Le bilan les expose, il ne les supprime pas.
+            Toute épargne retraite comporte des risques : perte de capital selon les supports, inflation, longévité, indisponibilité, frais, évolution des règles fiscales. Le bilan les expose sans les supprimer. Les statuts réglementaires d'EXP Capital peuvent être vérifiés sur le registre de l'ORIAS, et les règles des caisses sur le site de la CNAVPL ou de chaque caisse.
           </Reponse>
 
           <ARetenir

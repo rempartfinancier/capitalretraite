@@ -24,7 +24,7 @@ export default {
     },
     {
       q: "Combien coûte le transfert d'un Madelin vers un PER ?",
-      a: "Selon la fiche officielle service-public.gouv.fr sur le PER (vérifiée le 12 octobre 2026), les frais de transfert peuvent atteindre 5 % de l'épargne accumulée si le produit a été détenu moins de 10 ans. Le transfert doit se faire dans un délai maximal de 4 mois. Les conditions exactes figurent dans le contrat.",
+      a: "Selon la fiche officielle service-public.gouv.fr sur le PER (vérifiée le 12 octobre 2026), les frais de transfert peuvent atteindre 5 % de l'épargne accumulée si le produit a été détenu moins de 10 ans, ce plafond ayant pu être abaissé depuis pour certains transferts : demandez le montant exact à l'assureur, par écrit. Le transfert doit se faire dans un délai maximal de 4 mois.",
     },
     {
       q: "Les versements sur un PER sont-ils déductibles pour un libéral ?",

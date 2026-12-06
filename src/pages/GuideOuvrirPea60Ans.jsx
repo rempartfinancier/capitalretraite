@@ -474,6 +474,14 @@ export default function GuideOuvrirPea60Ans() {
             : tout dépend des marchés et de la durée.
           </p>
 
+          <h3>Quels sont les risques d'un PEA ouvert à 60 ans ou plus ?</h3>
+          <p>
+            Le PEA est investi en actions : sa valeur peut baisser, y compris sous le montant versé.
+            Un retrait avant {delai} ans clôture en principe le plan. Les frais de garde et de
+            courtage réduisent l'avantage fiscal, et le plan est clôturé au décès, sans abattement
+            successoral propre à l'enveloppe.
+          </p>
+
           <h2 id="synthese">Notre analyse, en synthèse</h2>
           <p>
             Passé 60 ans, un PEA ne se juge pas à l'âge mais à l'horizon, aux frais et à votre
@@ -498,7 +506,14 @@ export default function GuideOuvrirPea60Ans() {
             <li><a href="/guide/inconvenients-du-pea">Les inconvénients du PEA</a></li>
             <li><a href="/guide/pea-ou-per-pour-la-retraite">PEA ou PER pour la retraite</a></li>
             <li><a href="/guide/preparer-sa-retraite-guide-complet">Préparer sa retraite : le guide complet</a></li>
+            <li><a href="/retraite-par-capitalisation">Retraite par capitalisation : le cadre général</a></li>
           </ul>
+          <p>
+            Selon votre statut, les espaces <a href="/salaries">salariés</a>,{" "}
+            <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a> situent le PEA dans une
+            préparation de retraite.
+          </p>
 
           <h2 id="sources">Sources officielles</h2>
           <p>Sources consultées en novembre 2026 :</p>

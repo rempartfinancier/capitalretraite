@@ -157,7 +157,7 @@ export default function GuideKrachAvantRetraite() {
             une baisse des marchés pèse d'autant plus que le capital est élevé : dans notre exemple
             de {euros(vers)} par mois pendant {an} ans, une baisse hypothétique de {g35.d} % la
             dernière année coûte {euros(g35.cas[2].perte)} sur {euros(capSans)}, contre{" "}
-            {euros(g35.cas[0].perte)} si elle survient après un an. Quatre parades existent, aucune
+            {euros(g35.cas[0].perte)} si elle survient après un an. Sept parades courantes existent, aucune
             ne garantit le résultat.
           </EnBref>
 
@@ -483,7 +483,10 @@ export default function GuideKrachAvantRetraite() {
             hypothèses, le{" "}
             <a href="/guide/capital-retraite-objectif-et-construction">guide sur l'objectif et la construction du capital retraite</a>{" "}
             en donne la méthode, et le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>{" "}
-            pose le cadre avant de décider.
+            pose le cadre avant de décider. Les règles de départ et de cumul varient selon le statut :
+            voir nos espaces <a href="/salaries">salariés</a>,{" "}
+            <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a>.
           </p>
 
           <LiensConnexes

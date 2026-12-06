@@ -12,6 +12,7 @@ const capitalIllustratif = 60000; // capital de versements déduits, purement il
 const impotUneFois = (capitalIllustratif * tmiHaute) / 100;
 const impotFractionne = (capitalIllustratif * tmiBasse) / 100;
 const ecartIllustratif = impotUneFois - impotFractionne;
+const PS_PER = FISCALITE.prelevementsSociaux.per;
 
 export default function GuideFiscaliteSortiePer() {
   return (
@@ -34,14 +35,24 @@ export default function GuideFiscaliteSortiePer() {
               <strong>L'essentiel :</strong> si vous avez déduit vos versements PER à l'entrée, la
               sortie en capital est imposée en deux blocs — les versements au barème progressif de
               l'impôt sur le revenu, les gains au prélèvement forfaitaire unique — tandis que la
-              rente est imposée selon le régime des rentes viagères à titre gratuit, avec
-              abattement et prélèvements sociaux sur une fraction dépendant de l'âge. Un retrait en
-              capital massif en une seule année peut faire grimper votre revenu imposable dans une
-              tranche supérieure du barème ; fractionner ce même retrait sur plusieurs années lisse
-              cet effet, souvent pour un gain net de plusieurs milliers d'euros, sans aucun produit
-              financier supplémentaire.
+              rente suit le régime des pensions, après abattement. Un retrait en capital massif en
+              une seule année peut faire grimper votre revenu imposable dans une tranche
+              supérieure du barème ; fractionner ce même retrait sur plusieurs années peut lisser
+              cet effet, dans une mesure qui dépend de vos autres revenus. Les règles citées sont
+              celles connues en {HYPOTHESES_MAJ}, susceptibles d'évoluer.
             </p>
           </div>
+
+          <p>
+            Le plan d'épargne retraite (PER) permet de sortir à la retraite en capital, en rente
+            ou en combinant les deux, mais l'impôt dû à la sortie dépend de l'origine des
+            versements (volontaires déduits ou non, épargne salariale, cotisations obligatoires) et
+            du mode de sortie choisi. Ce guide détaille ces cas, chiffre un exemple de
+            fractionnement et rappelle les limites du raisonnement. Il complète notre page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> et nos guides{" "}
+            <a href="/guide/faut-il-ouvrir-un-per">faut-il ouvrir un PER</a> et{" "}
+            <a href="/guide/deblocage-anticipe-per">déblocage anticipé du PER</a>.
+          </p>
 
           <h2>Comment est imposée la sortie en capital d'un PER ?</h2>
           <p>
@@ -91,14 +102,23 @@ export default function GuideFiscaliteSortiePer() {
             </li>
             <li>
               <strong>La part correspondant aux gains</strong> : soumise au prélèvement forfaitaire
-              unique (impôt + prélèvements sociaux).
+              unique : {pct(FISCALITE.pfuIR)} d'impôt, auxquels s'ajoutent {pct(PS_PER)} de
+              prélèvements sociaux (barèmes {HYPOTHESES_MAJ}). Une option pour le barème
+              progressif existe pour les revenus du capital, à comparer au cas par cas.
             </li>
           </ul>
           <p>
+            Les versements que vous avez choisi de ne pas déduire à l'entrée ressortent sans impôt
+            sur le revenu ; seuls les gains sont taxés. Pour l'épargne salariale et les
+            cotisations obligatoires logées dans le plan, les règles diffèrent (compartiments
+            distincts, sortie en rente parfois imposée) : elles sont décrites dans la fiche
+            officielle citée plus haut.
+          </p>
+          <p>
             Conséquence directe : un retrait massif en une seule année gonfle votre revenu
-            imposable et peut vous faire changer de tranche — l'avantage fiscal capté à 41 % peut
-            alors être partiellement repris à 41 %… voire davantage si le retrait vous fait
-            franchir un seuil.
+            imposable et peut vous faire changer de tranche — l'avantage fiscal obtenu à l'entrée est
+            alors repris au taux de la tranche atteinte, qui peut être supérieur à celui de la
+            tranche où vous aviez déduit.
           </p>
 
           <h2>Sortir en une fois ou fractionner : quelle différence sur l'impôt ?</h2>
@@ -106,7 +126,8 @@ export default function GuideFiscaliteSortiePer() {
             La parade est connue : fractionner la sortie en capital sur plusieurs années, pour que
             chaque tranche de retrait reste dans une zone de barème raisonnable. Étaler un même
             capital sur cinq ou huit exercices fiscaux, plutôt qu'un seul, change matériellement le
-            résultat net — sans aucun produit supplémentaire, juste du calendrier.
+            résultat net, sans produit supplémentaire : seul le calendrier change. En contrepartie, la
+            part non retirée reste investie, donc exposée aux fluctuations des supports choisis.
           </p>
           <div className="note">
             Avertissement : l'exemple ci-dessous est purement illustratif. Il ne décrit ni votre
@@ -130,20 +151,30 @@ export default function GuideFiscaliteSortiePer() {
             <strong>{euros(impotUneFois)}</strong>. Le même capital, fractionné sur plusieurs
             années de façon à rester dans une tranche à {pct(tmiBasse)}, générerait un impôt total
             de l'ordre de <strong>{euros(impotFractionne)}</strong> — un écart illustratif de{" "}
-            <strong>{euros(ecartIllustratif)}</strong>. Ce n'est pas une promesse de gain : c'est
-            une démonstration de mécanisme. Le résultat réel dépend de vos autres revenus l'année du
+            <strong>{euros(ecartIllustratif)}</strong>. Ces deux chiffres sont volontairement des
+            bornes extrêmes : l'impôt réel se calcule tranche par tranche, et seule la part du
+            revenu située au-delà de chaque seuil est taxée au taux supérieur. L'écart réel sera
+            donc plus faible. Ce n'est ni une prévision ni une promesse de gain : c'est une
+            démonstration de mécanisme. Le résultat réel dépend de vos autres revenus l'année du
             retrait, du nombre d'années sur lesquelles vous fractionnez, et de l'évolution du
             barème — à faire vérifier au cas par cas plutôt qu'à extrapoler tel quel.
           </p>
 
           <h2>Capital ou rente : quel régime fiscal pour la sortie en rente du PER ?</h2>
           <p>
-            La rente issue d'un PER à versements déduits est imposée selon le régime des rentes
-            viagères à titre gratuit : elle entre au barème de l'impôt sur le revenu après un
-            abattement, et supporte des prélèvements sociaux sur une fraction dépendant de l'âge.
+            La rente issue d'un PER à versements déduits est imposée selon le régime des pensions :
+            elle entre au barème de l'impôt sur le revenu après l'abattement de 10 % applicable
+            aux pensions, et supporte des prélèvements sociaux. Si les versements n'ont pas été
+            déduits, la rente relève du régime des rentes viagères à titre onéreux, avec une
+            fraction imposable fixée selon l'âge (voir notre guide sur la{" "}
+            <a href="/guide/fiscalite-rente-viagere-titre-onereux">fiscalité de la rente viagère à titre onéreux</a>).
             La rente échange donc de la fiscalité et du capital transmissible contre une sécurité :
             un revenu garanti à vie. Ce n'est ni mieux ni moins bien que le capital — c'est un
-            autre contrat avec l'avenir.
+            autre contrat avec l'avenir. Le montant de la rente dépend du taux de conversion
+            de l'assureur au moment de la liquidation, voir{" "}
+            <a href="/guide/rente-viagere-calcul-montant-taux-de-conversion">le calcul d'une rente viagère</a>{" "}
+            et{" "}
+            <a href="/guide/rente-viagere-ou-retraits-programmes">rente ou retraits programmés</a>.
           </p>
 
           <h2>Quand sortir son PER pour payer le moins d'impôt possible ?</h2>
@@ -171,8 +202,8 @@ export default function GuideFiscaliteSortiePer() {
           <h2 id="faq">Questions fréquentes</h2>
           <h3>Le PER est-il vraiment intéressant si on est imposé à la sortie ?</h3>
           <p>
-            Oui dans la plupart des cas, car l'intérêt du PER ne repose pas sur une exonération à
-            la sortie mais sur un décalage dans le temps : vous déduisez au moment où votre tranche
+            Cela peut l'être, mais pas dans tous les cas : l'intérêt du PER ne repose pas sur une
+            exonération à la sortie mais sur un décalage dans le temps : vous déduisez au moment où votre tranche
             d'imposition est généralement la plus haute (en activité) et vous êtes imposé au moment
             où elle est souvent plus basse (à la retraite). L'écart entre ces deux tranches, plus
             que l'imposition elle-même, détermine le gain net de l'opération — à vérifier au cas
@@ -192,7 +223,8 @@ export default function GuideFiscaliteSortiePer() {
             solde transmissible, la rente offre un revenu garanti à vie mais fige le choix une fois
             liquidée. La bonne réponse dépend de votre espérance de vie estimée, de vos autres
             sources de revenus à la retraite, et de votre tolérance à ne plus disposer du capital.
-            Un mix des deux est également possible sur la plupart des contrats.
+            Un mix des deux est également possible sur la plupart des contrats ; certaines sommes
+            (cotisations obligatoires de l'employeur, par exemple) ne sortent qu'en rente.
           </p>
           <h3>Peut-on changer d'avis après avoir choisi la sortie en rente ?</h3>
           <p>
@@ -214,7 +246,8 @@ export default function GuideFiscaliteSortiePer() {
             Non : la part correspondant aux versements déduits est imposée au seul barème
             progressif de l'impôt sur le revenu, sans prélèvements sociaux. Ce sont les gains
             (plus-values et intérêts accumulés) qui supportent à la fois l'impôt et les
-            prélèvements sociaux, dans le cadre du prélèvement forfaitaire unique.
+            prélèvements sociaux ({pct(PS_PER)} en {HYPOTHESES_MAJ}), dans le cadre du
+            prélèvement forfaitaire unique.
           </p>
           <h3>Que se passe-t-il si je sors mon PER l'année où je pars aussi en retraite ?</h3>
           <p>
@@ -229,14 +262,27 @@ export default function GuideFiscaliteSortiePer() {
           <p>
             La fiscalité de sortie du PER ne se subit pas, elle se pilote. Entre une sortie
             improvisée et une sortie planifiée — fractionnée, coordonnée avec vos autres
-            enveloppes, calée sur vos années de faible revenu — l'écart se chiffre souvent en
-            milliers d'euros. Et ce pilotage se décide idéalement plusieurs années avant le départ.
+            enveloppes, calée sur vos années de faible revenu — l'écart peut être significatif, sans qu'on puisse le chiffrer
+            sans connaître l'ensemble de vos revenus. Ce pilotage se décide idéalement plusieurs années avant le départ.
+          </p>
+
+          <p>
+            Pour comparer ces sorties avec celles de l'assurance-vie, voir{" "}
+            <a href="/guide/per-vs-assurance-vie-retraite">PER ou assurance-vie</a>, la{" "}
+            <a href="/guide/fiscalite-retraite-par-capitalisation-per-assurance-vie-pea">fiscalité par enveloppe</a>{" "}
+            et <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a>. Le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a> permet de tester vos
+            hypothèses. Les règles propres à chaque statut sont reprises dans les espaces{" "}
+            <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a>. Les supports d'un PER
+            investis en unités de compte comportent un risque de perte en capital.
           </p>
 
           <div className="note">
             Piste de réflexion : avant tout retrait, faites tourner le calcul sur au moins trois
             scénarios (tout en capital une année, fractionné, mixte capital-rente). C'est un
-            exercice que nous menons systématiquement en rendez-vous.
+            exercice peut être mené lors d'un <a href="/bilan-retraite">bilan retraite</a> de 15
+            minutes. Cette analyse est générale et ne constitue pas un conseil personnalisé.
           </div>
 
           <AuthorBox />

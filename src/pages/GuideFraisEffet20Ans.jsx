@@ -209,9 +209,8 @@ export default function GuideFraisEffet20Ans() {
 
           <h2 id="rendement">L'effet change-t-il selon le rendement brut ?</h2>
           <Reponse>
-            Oui. À rendement brut faible, un point de frais retire une part plus grande du
-            résultat ; à rendement élevé, la part est un peu plus faible mais l'écart en euros est
-            plus grand. Dans nos calculs, un point de frais retire {fmt(pointDeFrais(N, V6_BIG5.rendementsGrille[0]))} %
+            Oui. La part du capital retirée par un point de frais varie avec le rendement
+            brut supposé, de même que l'écart en euros. Dans nos calculs, un point de frais retire {fmt(pointDeFrais(N, V6_BIG5.rendementsGrille[0]))} %
             à {pct(V6_BIG5.rendementsGrille[0])} brut et {fmt(pointDeFrais(N, V6_BIG5.rendementsGrille[2]))} % à{" "}
             {pct(V6_BIG5.rendementsGrille[2])} brut, sur {N} ans.
           </Reponse>
@@ -239,9 +238,9 @@ export default function GuideFraisEffet20Ans() {
           <p>
             Un repère de lecture : un capital de {euros(capVendu)} vendu après une baisse de{" "}
             {baisse} % cristallise une perte de {euros(perteCristallisee)}. Le coût du conseil
-            représente donc {fmt(nbErreurs)} fois cette perte. Autrement dit, un conseil qui vous
-            évite une seule vente de ce type sur la période n'est pas le seul critère, mais compense
-            une partie de son coût. À l'inverse, si vous n'êtes pas tenté de vendre, si vous
+            représente donc {fmt(nbErreurs)} fois cette perte. Cette comparaison est un ordre de grandeur, pas une
+            preuve : le coût d'un conseil ne se justifie pas par la seule perte évitée, et rien
+            n'assure qu'un conseil évite une vente de ce type. À l'inverse, si vous n'êtes pas tenté de vendre, si vous
             utilisez peu le service ou si les frais s'ajoutent à des supports déjà chers, le calcul
             peut s'inverser. Les conditions de rémunération sont détaillées dans{" "}
             <a href="/guide/combien-coute-un-conseiller-en-gestion-de-patrimoine">combien coûte un conseiller en gestion de patrimoine</a>{" "}
@@ -331,6 +330,9 @@ export default function GuideFraisEffet20Ans() {
             mais de savoir ce que l'on paie et pourquoi. Pour une analyse de votre situation, un{" "}
             <a href="/bilan-retraite">bilan retraite</a> compare vos frais réels ; vous pouvez
             d'abord tester vos hypothèses dans le <a href="/simulateur-retraite">simulateur retraite</a>.
+            Les frais se négocient et se comparent différemment selon le statut : voir les espaces{" "}
+            <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a>.
           </p>
 
           <LiensConnexes

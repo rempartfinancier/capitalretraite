@@ -250,7 +250,21 @@ export default function GuidePeaOuAv() {
             main. Pour resituer ce duel dans le paysage complet des enveloppes retraite, notre
             guide{" "}
             <a href="/guide/meilleure-enveloppe-retraite">quelle est la meilleure enveloppe pour
-            préparer sa retraite ?</a> élargit la focale au PER et au compte-titres.
+            préparer sa retraite ?</a> élargit la focale au PER et au compte-titres. Pour
+            situer ces enveloppes dans une logique d'ensemble, voyez aussi notre présentation de
+            la <a href="/retraite-par-capitalisation">retraite par capitalisation</a> ; pour
+            mesurer l'écart à combler entre vos pensions futures et vos besoins, le{" "}
+            <a href="/simulateur-retraite">simulateur retraite</a> fournit une première
+            estimation indicative, sans engagement.
+          </p>
+          <p>
+            Selon votre statut, les arbitrages diffèrent : les{" "}
+            <a href="/salaries">salariés</a>, les <a href="/independants">indépendants</a> et les{" "}
+            <a href="/professions-liberales">professions libérales</a> n'ont ni les mêmes
+            régimes obligatoires, ni les mêmes marges de manœuvre fiscales, et cela pèse sur
+            l'ordre dans lequel remplir chaque enveloppe. Rappelons enfin qu'aucune de ces
+            enveloppes ne garantit un rendement : les actions, qu'elles soient logées dans un PEA
+            ou dans des unités de compte, comportent un risque de perte en capital.
           </p>
           <h2 id="faq">Questions fréquentes</h2>
           <h3>Peut-on avoir un PEA et une assurance-vie en même temps ?</h3>
@@ -275,7 +289,8 @@ export default function GuidePeaOuAv() {
           <h3>Que se passe-t-il si je retire de l'argent du PEA avant les cinq ans ?</h3>
           <p>
             Un retrait avant ce délai entraîne en principe la clôture du plan, sauf exceptions
-            légales limitées, et fait perdre l'avantage fiscal attaché à l'antériorité du plan.
+            légales limitées (par exemple certains cas de création ou reprise d'entreprise ou de
+            licenciement), et fait perdre l'avantage fiscal attaché à l'antériorité du plan.
             L'assurance-vie n'impose aucune contrainte de ce type : un rachat partiel ne clôture
             jamais le contrat.
           </p>

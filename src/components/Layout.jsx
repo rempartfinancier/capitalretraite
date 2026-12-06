@@ -141,6 +141,7 @@ function Footer() {
               <li><Link to="/accompagnement-retraite-capitalisation">Accompagnement</Link></li>
               <li><Link to="/pour-qui-retraite-capitalisation">Pour qui, pour qui pas</Link></li>
               <li><Link to="/comment-nous-travaillons">Comment nous travaillons</Link></li>
+              <li><Link to="/notre-histoire">Notre histoire</Link></li>
             </ul>
           </nav>
         </div>

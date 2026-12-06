@@ -294,8 +294,11 @@ export default function GuideSecuriserCapitalRetraite() {
           <p>
             Sécuriser son capital avant la retraite revient à arbitrer entre deux risques : subir une baisse au mauvais
             moment, ou renoncer à une partie du rendement attendu et rester exposé à l'inflation. Le glissement progressif
-            permet d'étaler cet arbitrage dans le temps, la réserve de retraits et la flexibilité du calendrier de
-            départ de le rendre plus supportable. Aucun niveau n'est bon pour tous.
+            permet d'étaler cet arbitrage dans le temps ; la réserve de retraits et la flexibilité du calendrier de
+            départ peuvent le rendre plus supportable. Aucun niveau n'est bon pour tous, et aucune
+            répartition ne met à l'abri d'une perte en capital. Les situations varient selon le statut :
+            voir les espaces <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a>.
           </p>
           <p>
             Pour chiffrer votre propre calendrier de sécurisation, le{" "}

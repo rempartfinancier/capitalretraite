@@ -50,7 +50,7 @@ export default function OffrePreparationCessionEntreprise() {
       <section className="section">
         <div className="container prose">
           <EnBref>
-            cet accompagnement aide un indépendant à préparer financièrement la cession de son entreprise et son départ à la retraite : calendrier, patrimoine, droits à pension, usage d'un éventuel produit de cession, cumul. EXP Capital n'est pas conseil en cession d'entreprise : il n'évalue pas l'entreprise, ne promet aucun prix ni rendement, et ne remplace ni un conseil juridique ni un conseil fiscal.
+            Cet accompagnement aide un indépendant à préparer financièrement la cession de son entreprise et son départ à la retraite : calendrier, patrimoine, droits à pension, usage d'un éventuel produit de cession, cumul. EXP Capital n'est pas conseil en cession d'entreprise : il n'évalue pas l'entreprise, ne promet aucun prix ni rendement, et ne remplace ni un conseil juridique ni un conseil fiscal.
           </EnBref>
           <Sommaire
             items={[
@@ -73,10 +73,10 @@ export default function OffrePreparationCessionEntreprise() {
 
           <h2 id="pour-qui">À qui s'adresse cet accompagnement ?</h2>
           <Reponse>
-            Il s'adresse aux indépendants qui envisagent de céder leur entreprise, leur fonds de commerce ou leurs parts de société dans les années à venir : artisans, commerçants, gérants majoritaires, dirigeants assimilés salariés. Il suppose un horizon de plusieurs années et l'acceptation que le produit de cession et la valeur de l'épargne restent incertains.
+            Il s'adresse aux indépendants qui envisagent de céder leur entreprise, leur fonds de commerce ou leurs parts de société dans les années à venir : artisans, commerçants, gérants majoritaires, dirigeants assimilés salariés. Il suppose un horizon indicatif de plusieurs années avant la cession et l'acceptation que le produit de cession et la valeur de l'épargne restent incertains.
           </Reponse>
           <p>
-            Avant tout rendez-vous, le guide sur <LienInd slug="cession-entreprise-fonds-de-commerce-retraite">la cession de son entreprise ou de son fonds de commerce pour sa retraite</LienInd> décrit les mécanismes généraux. Pour un dirigeant de société, l'effet de la rémunération sur les droits est abordé dans le guide <LienInd slug="salaire-dividendes-retraite-dirigeant">salaire ou dividendes</LienInd>. Les professions libérales réglementées disposent de leur propre offre :{" "}
+            Avant tout rendez-vous, le guide sur <LienInd slug="cession-entreprise-fonds-de-commerce-retraite">la cession de son entreprise ou de son fonds de commerce pour sa retraite</LienInd> décrit les mécanismes généraux. Pour un dirigeant de société, l'effet de la rémunération sur les droits est abordé dans le guide <LienInd slug="salaire-dividendes-retraite-dirigeant">salaire ou dividendes</LienInd>. Le hub <Link to="/independants">retraite des indépendants</Link> regroupe les guides par statut. Les règles de plus-value de cession sont détaillées dans le guide sur la cession, non reprises ici. Les professions libérales réglementées disposent de leur propre offre :{" "}
             <Link to="/professions-liberales/offre-preparation-cession-cabinet">préparer la cession de son cabinet</Link>.
           </p>
 
@@ -148,7 +148,7 @@ export default function OffrePreparationCessionEntreprise() {
             Les modalités de rémunération sont décrites par écrit avant tout engagement. Ce site est édité par EXP Capital, cabinet de conseil en gestion de patrimoine (CIF), dont l'accompagnement peut être rémunéré par des honoraires et/ou des commissions selon la mission : c'est un conflit d'intérêts potentiel que nous signalons.
           </Reponse>
           <p>
-            Pour comprendre les modes de rémunération et leurs risques, voyez <Link to="/comment-nous-travaillons">notre méthode et notre cadre réglementaire</Link> et le guide{" "}
+            Aucun tarif n'est publié sur cette page : il est communiqué par écrit avant tout engagement. Pour comprendre les modes de rémunération et leurs risques, voyez <Link to="/comment-nous-travaillons">notre méthode et notre cadre réglementaire</Link> et le guide{" "}
             <Link to="/guide/combien-coute-un-conseiller-en-gestion-de-patrimoine">Combien coûte un conseiller en gestion de patrimoine ?</Link>
           </p>
 

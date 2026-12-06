@@ -179,9 +179,9 @@ export default function StrategiePer() {
             arbitrages, pour qui accepte de s'en occuper — ou de se faire accompagner. Aucun mode
             de gestion n'est bon ou mauvais dans l'absolu ; c'est son adéquation à votre
             situation, appréciée au cas par cas, qui tranche. Notre guide{" "}
-            <a href="/guide/gestion-pilotee-ou-gestion-libre">
+            <Link to="/guide/gestion-pilotee-ou-gestion-libre">
               gestion pilotée ou gestion libre
-            </a>{" "}
+            </Link>{" "}
             détaille cet arbitrage au-delà du seul PER.
           </p>
 
@@ -195,7 +195,7 @@ export default function StrategiePer() {
             sortie en capital : la part des versements est réintégrée au barème de l'impôt sur le
             revenu, les gains sont soumis au prélèvement forfaitaire (un impôt à taux fixe). Le
             détail figure dans notre guide sur{" "}
-            <a href="/guide/fiscalite-sortie-per">la fiscalité de sortie du PER</a>. Faites varier
+            <Link to="/guide/fiscalite-sortie-per">la fiscalité de sortie du PER</Link>. Faites varier
             le rendement et les frais selon le support envisagé, ainsi que vos TMI actuelle et
             anticipée : c'est l'écart entre ces paramètres qui fait ou défait l'intérêt d'un PER.
           </p>
@@ -281,12 +281,12 @@ export default function StrategiePer() {
             là, et pas seulement dans la plaquette commerciale, qu'il faut aller les lire. Frais
             réels, qualité des supports, grille à horizon : votre PER actuel est-il au niveau ?
             Nous y consacrons une analyse détaillée :{" "}
-            <a href="/guide/per-bancaire-frais-gestion-horizon">
+            <Link to="/guide/per-bancaire-frais-gestion-horizon">
               PER bancaire, frais et gestion à horizon
-            </a>. Pour la grille de frais complète poste par poste, voir{" "}
-            <a href="/guide/combien-coute-un-per">combien coûte un PER</a> ; et pour savoir
+            </Link>. Pour la grille de frais complète poste par poste, voir{" "}
+            <Link to="/guide/combien-coute-un-per">combien coûte un PER</Link> ; et pour savoir
             comment juger n'importe quel contrat sans se fier à un classement affilié,{" "}
-            <a href="/guide/quel-est-le-meilleur-per">quel est le meilleur PER</a>.
+            <Link to="/guide/quel-est-le-meilleur-per">quel est le meilleur PER</Link>.
           </p>
 
           <h2>L'avantage fiscal à l'entrée</h2>
@@ -300,9 +300,9 @@ export default function StrategiePer() {
             seul un critère de décision : notre analyse est que l'enveloppe se juge sur la
             stratégie patrimoniale d'ensemble, au cas par cas. Pour le calcul de ce plafond, sa
             lecture sur l'avis d'impôt et la date limite d'un versement de fin d'année, voir{" "}
-            <a href="/guide/plafond-per-versement-avant-31-decembre-2026">
+            <Link to="/guide/plafond-per-versement-avant-31-decembre-2026">
               notre guide sur le plafond du PER en 2026
-            </a>
+            </Link>
             .
           </p>
 
@@ -316,7 +316,7 @@ export default function StrategiePer() {
           <p>
             Le choix n'est pas anodin : il détermine la fiscalité applicable et la souplesse dont
             vous disposerez. Nous y consacrons un guide entier :{" "}
-            <a href="/guide/fiscalite-sortie-per">la fiscalité de sortie du PER</a>.
+            <Link to="/guide/fiscalite-sortie-per">la fiscalité de sortie du PER</Link>.
           </p>
 
           <h2>La fiscalité à la sortie : la contrepartie de la déduction</h2>
@@ -344,16 +344,16 @@ export default function StrategiePer() {
             objectifs de transmission — et s'apprécie au cas par cas. Réduire le PER à un
             placement de défiscalisation, c'est d'ailleurs passer à côté de ce qui, dans notre
             analyse, en fait un outil réellement singulier. Notre guide{" "}
-            <a href="/guide/faut-il-ouvrir-un-per">faut-il ouvrir un PER ?</a> détaille les cas où
+            <Link to="/guide/faut-il-ouvrir-un-per">faut-il ouvrir un PER ?</Link> détaille les cas où
             la réponse est non, et{" "}
-            <a href="/guide/meilleure-enveloppe-retraite">
+            <Link to="/guide/meilleure-enveloppe-retraite">
               quelle est la meilleure enveloppe pour préparer sa retraite
-            </a>{" "}
+            </Link>{" "}
             replace ce choix face au PEA et à l'assurance-vie. Les travailleurs indépendants
             trouveront dans{" "}
-            <a href="/guide/retraite-independants-per-ou-madelin">
+            <Link to="/guide/retraite-independants-per-ou-madelin">
               PER ou Madelin pour les indépendants
-            </a>{" "}
+            </Link>{" "}
             les spécificités propres à leur statut.
           </p>
 
@@ -408,7 +408,7 @@ export default function StrategiePer() {
           <p>
             Reste la question du calendrier — faut-il ouvrir tôt, et le PER garde-t-il un intérêt
             à quelques années de la retraite ? Nous y répondons dans un guide dédié :{" "}
-            <a href="/guide/a-quel-age-commencer-per">à quel âge commencer un PER</a>.
+            <Link to="/guide/a-quel-age-commencer-per">à quel âge commencer un PER</Link>.
           </p>
 
           <h2>Les pièges à connaître</h2>
@@ -436,7 +436,7 @@ export default function StrategiePer() {
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
           <ul>
-            <li><a href="/guide/completer-sa-retraite-sans-per">Compléter sa retraite sans PER</a></li>
+            <li><Link to="/guide/completer-sa-retraite-sans-per">Compléter sa retraite sans PER</Link></li>
           </ul>
 
           <AuthorBox />

@@ -172,7 +172,9 @@ export default function GuideDonationOuAssuranceVie() {
             sans lien de dépendance directe, aux abattements de droit commun applicables en matière
             de succession. Au-delà de ce seuil, une taxation forfaitaire s'applique sur la fraction
             excédentaire, à un taux qui reste, dans la plupart des configurations familiales,
-            nettement plus favorable que le barème progressif des droits de succession.
+            nettement plus favorable que le barème progressif des droits de succession (20 % jusqu'à un
+            seuil de 700 000 € de capital taxable par bénéficiaire, 31,25 % au-delà, selon les
+            taux en vigueur à la date de révision de cette page, à confirmer avant toute décision).
           </p>
           <p>
             Pour les sommes versées après les 70 ans du souscripteur, le régime change : l'abattement
@@ -199,8 +201,9 @@ export default function GuideDonationOuAssuranceVie() {
           <p>
             Cette réversibilité a un prix : contrairement à la donation, l'assurance-vie n'offre
             aucune garantie au bénéficiaire pressenti. Un enfant que l'on pense favoriser dans la
-            clause bénéficiaire peut, légalement, en être retiré du jour au lendemain sans recours
-            possible de sa part de son vivant. C'est un outil de transmission qui reste, jusqu'au bout,
+            clause bénéficiaire peut, en principe, en être retiré du jour au lendemain sans recours
+            possible de sa part de son vivant, sauf si le bénéficiaire a formellement accepté le
+            bénéfice du contrat, auquel cas son accord devient nécessaire pour modifier la clause. C'est un outil de transmission qui reste, jusqu'au bout,
             entièrement entre les mains du souscripteur — ce qui en fait à la fois sa souplesse et sa
             limite pour qui cherche une garantie ferme donnée à un proche.
           </p>
@@ -361,8 +364,9 @@ export default function GuideDonationOuAssuranceVie() {
           <h3>Faut-il l'accord de mes enfants pour ouvrir une assurance-vie à leur profit ?</h3>
           <p>
             Non. Vous pouvez désigner un enfant comme bénéficiaire d'une assurance-vie, et modifier
-            cette désignation par la suite, sans avoir à l'en informer ni à recueillir son accord. Le
-            bénéficiaire n'acquiert un droit sur le capital qu'au moment du décès du souscripteur.
+            cette désignation par la suite, sans avoir à l'en informer ni à recueillir son accord. En principe,
+            le bénéficiaire n'acquiert un droit sur le capital qu'au décès du souscripteur, sauf
+            acceptation formelle du bénéfice du contrat de son vivant.
           </p>
           <h3>Une donation faite il y a plus de {TRANSMISSION.renouvellementDonationAnnees} ans compte-t-elle encore lors de la succession ?</h3>
           <p>
@@ -397,21 +401,17 @@ export default function GuideDonationOuAssuranceVie() {
           </p>
           <h3>Donner de son vivant est-il toujours plus avantageux fiscalement qu'attendre la succession ?</h3>
           <p>
-            C'est souvent le cas, notamment parce que la donation permet de profiter plusieurs fois de
-            l'abattement grâce à son renouvellement tous les {TRANSMISSION.renouvellementDonationAnnees}{" "}
-            ans, ce qu'une succession unique ne permet pas. Mais l'avantage fiscal ne doit jamais
-            primer sur la sécurité financière du donateur : donner de son vivant n'a de sens que si la
-            somme donnée n'est pas nécessaire à son propre train de vie ou à ses projets futurs.
+            Souvent, car l'abattement se renouvelle tous les {TRANSMISSION.renouvellementDonationAnnees}{" "}
+            ans, ce qu'une succession unique ne permet pas. Mais l'avantage fiscal ne doit pas
+            primer sur la sécurité financière du donateur : la somme donnée ne doit pas être
+            nécessaire à son train de vie futur.
           </p>
           <h3>L'assurance-vie permet-elle d'avantager un enfant par rapport à un autre ?</h3>
           <p>
-            Sur le plan fiscal et contractuel, oui : la clause bénéficiaire peut répartir le capital de
-            façon inégale entre plusieurs enfants. Sur le plan civil, en revanche, des règles
-            protectrices existent en matière de succession (la réserve héréditaire, qui garantit à
-            chaque enfant une part minimale du patrimoine du défunt) et peuvent, dans certaines
-            configurations, être invoquées si les sommes versées apparaissent manifestement excessives
-            au regard du patrimoine du souscripteur. Ce point de vigilance justifie, une fois encore,
-            un avis notarial avant toute stratégie de répartition inégale.
+            Oui, la clause peut répartir le capital de façon inégale. Mais si les primes versées
+            paraissent manifestement excessives au regard du patrimoine, les règles de réserve
+            héréditaire (part minimale garantie à chaque enfant) peuvent être invoquées : un avis
+            notarial est utile avant toute répartition inégale.
           </p>
 
           <h2 id="synthese">Notre analyse, en synthèse</h2>
@@ -452,11 +452,16 @@ export default function GuideDonationOuAssuranceVie() {
               paramètres propres à chaque situation familiale et patrimoniale : ils doivent
               impérativement être validés avec un notaire avant toute mise en œuvre. Les montants et
               abattements cités sont les barèmes en vigueur en {HYPOTHESES_MAJ}, susceptibles d'évoluer
-              à chaque loi de finances.
+              à chaque loi de finances. Les supports en unités de compte d'une assurance-vie
+              présentent un risque de perte en capital, et les performances passées ne préjugent
+              pas des performances futures.
             </p>
           </div>
           <h2 id="lire-aussi">Pour aller plus loin</h2>
           <ul>
+            <li><a href="/retraite-par-capitalisation">Retraite par capitalisation : le cadre d'ensemble</a></li>
+            <li><a href="/simulateur-retraite">Simulateur de retraite</a> pour estimer vos besoins avant de donner</li>
+            <li>Espaces dédiés : <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a>, <a href="/professions-liberales">professions libérales</a></li>
             <li><a href="/guide/epargne-retraite-en-couple-et-transmission">Épargne retraite en couple et transmission</a></li>
           </ul>
 

@@ -430,6 +430,13 @@ export default function GuidePreparerRetraite40Ans() {
             la législation actuelle, sous réserve de réformes. Le départ à taux plein dépend aussi
             de la durée d'assurance : voir <a href="/guide/surcote-decote-retraite">la surcote et la décote</a>.
           </p>
+          <h3>Quel rendement faut-il espérer pour que le plan fonctionne ?</h3>
+          <p>
+            Aucun rendement n'est garanti, et le tableau de l'étape 3 montre justement l'écart
+            entre {pct1(rendements[0])} et {pct1(rendements[rendements.length - 1])} par an (hypothèses
+            d'illustration, nettes de frais). Un plan prudent se construit sur le versement et la durée plutôt que sur un
+            rendement supposé élevé, qui suppose d'accepter un risque de perte en capital.
+          </p>
           <h3>Que faire si je ne peux pas épargner beaucoup ?</h3>
           <p>
             Mieux vaut un petit versement régulier que rien, puis l'augmenter avec les revenus.
@@ -448,7 +455,12 @@ export default function GuidePreparerRetraite40Ans() {
           </p>
           <p>
             Pour un premier ordre de grandeur, utilisez notre{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> ; pour poser le cadre avec un
+            <a href="/simulateur-retraite">simulateur de retraite</a> et la page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> ; selon votre
+            statut, les espaces <a href="/salaries">salariés</a>,{" "}
+            <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a> apportent les règles
+            propres à chacun. Pour poser le cadre avec un
             regard extérieur, le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>
             permet de partir de votre relevé de carrière.
           </p>

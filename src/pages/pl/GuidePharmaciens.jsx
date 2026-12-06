@@ -45,7 +45,7 @@ export default function GuidePharmaciens() {
             Un pharmacien titulaire cotise à la CAVP à trois étages : un régime de base calculé en points, un régime complémentaire composé d'une part par répartition et d'une part par capitalisation, et un régime invalidité-décès forfaitaire. Les biologistes conventionnés relèvent en plus d'un régime de prestations complémentaires de vieillesse.
           </Reponse>
           <p>
-            Ces régimes sont obligatoires et alimentés par les cotisations sur le revenu d'activité non salarié, transmis à la CAVP par l'administration fiscale. Pour un pharmacien exerçant en société d'exercice libéral (SEL), la rémunération liée à l'activité libérale doit être déclarée dans les rubriques fiscales de bénéfices non commerciaux. Pour comparer ce schéma aux autres caisses, voir <LienPL slug="comparatif-caisses-retraite-liberaux" />.
+            Le régime PCV des biologistes, propre à leur exercice, n'est pas détaillé ici. Ces régimes sont obligatoires et alimentés par les cotisations sur le revenu d'activité non salarié, transmis à la CAVP par l'administration fiscale. Pour un pharmacien exerçant en société d'exercice libéral (SEL), la rémunération liée à l'activité libérale doit être déclarée dans les rubriques fiscales de bénéfices non commerciaux. Pour comparer ce schéma aux autres caisses, voir <LienPL slug="comparatif-caisses-retraite-liberaux" />.
           </p>
 
           <h2 id="cotisations">Combien cotise un pharmacien libéral en 2026 ?</h2>
@@ -75,7 +75,7 @@ export default function GuidePharmaciens() {
             Pour une carrière entière de {rc.annuitesCarriereEntiere.toString().replace(".", ",")} annuités et une retraite à taux plein à 67 ans, la CAVP indique une allocation de {euros(rc.pensionCarriereEntiere)} par an pour la part complémentaire par répartition, majorée de {pc(rc.majoration3Enfants)} pour trois enfants élevés. Ce chiffre ne couvre ni la base, ni la capitalisation, dont le montant varie avec les cotisations versées. La CAVP publie un simulateur sur son site pour estimer ses droits.
           </p>
           <p>
-            Pour situer cette pension par rapport au dernier revenu, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />. Pour la réversion, le choix pour la capitalisation est définitif et se fait à la liquidation, à un taux de 50 à 100 % ; au-delà de 50 %, un versement complémentaire est demandé.
+            La CAVP ne fournit pas ici de montant de pension moyen : le niveau réel dépend du nombre d'années cotisées, de la classe de cotisation et du revenu, et se vérifie sur le relevé de compte de la caisse ou son simulateur (la caisse publie aussi des chiffres clés actualisés). Pour situer cette pension par rapport au dernier revenu, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />. Pour la réversion, le choix pour la capitalisation est définitif et se fait à la liquidation, à un taux de 50 à 100 % ; au-delà de 50 %, un versement complémentaire est demandé.
           </p>
 
           <h2 id="age">À quel âge partir à la retraite ?</h2>
@@ -83,7 +83,7 @@ export default function GuidePharmaciens() {
             Le taux plein est automatique à 67 ans pour le complémentaire par répartition. Avant, l'âge légal dépend de la génération, et la loi de financement de la Sécurité sociale pour 2026 suspend jusqu'en janvier 2028 son relèvement. Une minoration de 1,25 % par trimestre manquant s'applique dans la base, avec des départs anticipés possibles.
           </Reponse>
           <p>
-            Selon la CAVP, une surcote de {pc(C.surcoteParTrimestrePct)} par trimestre supplémentaire s'applique à partir de l'âge légal augmenté d'un trimestre, dans la limite de quatre trimestres par an. Des départs anticipés existent pour carrière longue (dès 58 ans selon l'âge de début d'activité), inaptitude (dès 62 ans) ou handicap (dès 55 ans), et la retraite progressive est possible dès {C.retraiteProgressiveAge} ans sous conditions. Il est aussi possible de racheter jusqu'à {rachat.trimestresBaseMax} trimestres de base et jusqu'à {rachat.anneesCapitalisationMax} années de cotisations en capitalisation, sous conditions et à un coût fixé par la caisse.
+            L'âge légal exact dépend de l'année de naissance : le calendrier de relèvement prévu par la réforme de 2023 est suspendu jusqu'en janvier 2028 par la LFSS pour 2026, et la caisse indique à chaque affilié l'âge applicable à sa génération. Selon la CAVP, une surcote de {pc(C.surcoteParTrimestrePct)} par trimestre supplémentaire s'applique à partir de l'âge légal augmenté d'un trimestre, dans la limite de quatre trimestres par an. Des départs anticipés existent pour carrière longue (dès 58 ans selon l'âge de début d'activité), inaptitude (dès 62 ans) ou handicap (dès 55 ans), et la retraite progressive est possible dès {C.retraiteProgressiveAge} ans sous conditions. Il est aussi possible de racheter jusqu'à {rachat.trimestresBaseMax} trimestres de base et jusqu'à {rachat.anneesCapitalisationMax} années de cotisations en capitalisation, sous conditions et à un coût fixé par la caisse.
           </p>
 
           <h2 id="cumul">Peut-on cumuler retraite et activité ?</h2>
@@ -91,7 +91,7 @@ export default function GuidePharmaciens() {
             Oui. Le cumul intégral suppose d'avoir liquidé toutes ses retraites obligatoires au taux plein et ouvre droit à une seconde pension. Sinon, le cumul est plafonné : les pensions CAVP sont réduites si le revenu libéral dépasse 48 060 euros nets par an. Les règles changent pour les retraites liquidées dès 2027.
           </Reponse>
           <p>
-            En cumul intégral en 2026, la seconde pension de base est plafonnée à {euros(cumul.secondePensionBaseMax)} et celle du complémentaire par répartition est minorée de {cumul.coefSecondeComplementairePct} %. La CAVP recommande d'attendre la cessation de toutes les activités avant de liquider les secondes pensions. Pour les règles générales, voir <LienPL slug="cumul-emploi-retraite-liberal" /> et notre <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">guide du cumul emploi-retraite</Link>.
+            En cumul intégral en 2026, la seconde pension de base est plafonnée à {euros(cumul.secondePensionBaseMax)} et celle du complémentaire par répartition est minorée de {cumul.coefSecondeComplementairePct} %. La CAVP recommande d'attendre la cessation de toutes les activités avant de liquider les secondes pensions. Pour les pensions liquidées à compter du 1er janvier 2027, la caisse a publié une notice distincte (« CER – Pensions liquidées à compter du 1er janvier 2027 ») : ses règles, que cette page ne détaille pas, se consultent directement sur cavp.fr avant toute demande de liquidation. Pour les règles générales, voir <LienPL slug="cumul-emploi-retraite-liberal" /> et notre <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">guide du cumul emploi-retraite</Link>.
           </p>
 
           <h2 id="officine">La cession de l'officine peut-elle financer la retraite ?</h2>
@@ -99,7 +99,7 @@ export default function GuidePharmaciens() {
             Elle peut en constituer une part importante, mais rien ne l'assure : le prix dépend de l'officine et du marché, la plus-value est imposable sauf exonération, et le calendrier compte. La CAVP rappelle que la date de départ à la retraite fait courir un délai de 24 mois pour certaines exonérations.
           </Reponse>
           <p>
-            Pour un titulaire, la cession combine un produit à placer, une fiscalité de plus-value à étudier avec l'expert-comptable et, en SEL, un schéma rémunération-dividendes qui influe sur les droits à retraite : voir <LienPL slug="transmission-cabinet-patientele-retraite" /> et <LienPL slug="societe-exercice-selarl-sasu-retraite" />. Les exonérations de plus-value ont des conditions précises (durée d'activité, calendrier, taille) : elles se vérifient avant toute décision, jamais par hypothèse.
+            Pour un titulaire, la cession combine un produit à placer, une fiscalité de plus-value à étudier avec l'expert-comptable et, en SEL, un schéma rémunération-dividendes qui influe sur les droits à retraite : voir <LienPL slug="transmission-cabinet-patientele-retraite" /> et <LienPL slug="societe-exercice-selarl-sasu-retraite" />. Le CGI prévoit des régimes d'exonération ou d'allègement de plus-value professionnelle, notamment liés au départ à la retraite ou à la transmission de l'activité ; leurs conditions (durée d'activité, calendrier, taille de l'entreprise, nature des biens cédés) sont précises et ne sont pas détaillées ici. Elles se vérifient avec un expert-comptable ou un fiscaliste avant toute décision, jamais par hypothèse, et aucun montant d'exonération ne doit être présumé.
           </p>
 
           <h2 id="epargne">Quelles pistes d'épargne pour compléter la CAVP ?</h2>

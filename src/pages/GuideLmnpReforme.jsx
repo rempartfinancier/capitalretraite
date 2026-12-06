@@ -184,7 +184,7 @@ export default function GuideLmnpReforme() {
             Techniquement, le prix d'acquisition retenu pour calculer la plus-value est diminué
             des amortissements déduits. Le prix d'acquisition « corrigé » est plus bas, donc la
             plus-value est plus haute, donc l'impôt aussi. Selon les sources consultées, la mesure
-            s'applique aux cessions réalisées à compter de la mi-février 2025 (la date exacte, {L.dateReintegrationAmortissements}, est à confirmer sur le texte). Selon la
+            s'applique aux cessions réalisées à compter de la mi-février 2025 (le jour exact dépend du décompte de la promulgation : {L.dateReintegrationAmortissements}). Selon la
             réponse ministérielle du 24 mars 2026, elle s'applique quelle que soit la date de mise
             en location du bien : un logement acheté et loué avant 2025 est concerné.
           </p>
@@ -474,7 +474,10 @@ export default function GuideLmnpReforme() {
             <a href="/guide/cinq-erreurs-investissement-locatif-retraite">
               les cinq erreurs de l'investissement locatif
             </a>
-            .
+            . Pour comparer le meublé aux autres enveloppes de la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> (assurance-vie,
+            PER, SCPI), gardez en tête que l'immobilier direct ne garantit ni les loyers ni le
+            capital : un bien peut se revendre moins cher qu'à l'achat.
           </p>
 
           <h2 id="sources">Sources officielles</h2>

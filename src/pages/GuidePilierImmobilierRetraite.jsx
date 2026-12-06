@@ -1,9 +1,17 @@
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
-import { RETRAITE_PROGRESSIVE_CUMUL } from "../components/hypotheses.js";
+import {
+  RETRAITE_PROGRESSIVE_CUMUL,
+  RENDEMENTS,
+  FRAIS_TYPES,
+  FISCALITE,
+  HYPOTHESES_MAJ,
+  pct,
+} from "../components/hypotheses.js";
 
 const R = RETRAITE_PROGRESSIVE_CUMUL;
 
-// Aucun chiffre de cette page n'est en dur : les repères chiffrés sont dans les guides liés.
+// Les repères chiffrés viennent de hypotheses.js (datés) ; le détail est dans les guides liés.
+const IM = FRAIS_TYPES.immobilierLocatif;
 const sources = [
   {
     label: "Service-Public.gouv.fr — Logement : rubrique des fiches pratiques",
@@ -51,6 +59,15 @@ export default function GuidePilierImmobilierRetraite() {
               l'utiliser à la retraite. Chaque rubrique est résumée en quelques lignes et renvoie
               vers l'article qui la traite à fond. Il ne s'agit pas d'un conseil personnalisé.
             </p>
+            <p>
+              <strong>Ordres de grandeur ({HYPOTHESES_MAJ}) :</strong> les rendements locatifs
+              bruts constatés se situent, selon les villes, autour de {pct(RENDEMENTS.locatifDirect.min)} à{" "}
+              {pct(RENDEMENTS.locatifDirect.max)} en location nue et de {pct(RENDEMENTS.lmnp.min)} à{" "}
+              {pct(RENDEMENTS.lmnp.max)} en meublé ; le taux de distribution moyen des SCPI publié
+              pour {RENDEMENTS.scpi.periode} était d'environ {pct(RENDEMENTS.scpi.moyen)}. Ce sont
+              des chiffres bruts et passés (estimations de marché), avant vacance, travaux, frais
+              et fiscalité, et non des promesses de rendement.
+            </p>
           </div>
 
           <p>
@@ -88,6 +105,20 @@ export default function GuidePilierImmobilierRetraite() {
             l'illiquidité et du temps de gestion. Avant de choisir un véhicule, il faut décider si
             l'immobilier mérite une place dans le patrimoine, et comment le comparer aux autres
             enveloppes.
+          </p>
+          <p>
+            Le premier réflexe utile est de raisonner en revenu net et non en loyer affiché : à
+            l'achat, les frais de notaire dans l'ancien représentent de l'ordre de {pct(IM.fraisNotaireAncien.min)} à{" "}
+            {pct(IM.fraisNotaireAncien.max)} du prix (estimation, {HYPOTHESES_MAJ}), une gestion
+            locative déléguée de {pct(IM.fraisGestionLocative.min)} à {pct(IM.fraisGestionLocative.max)}{" "}
+            des loyers, sans compter la taxe foncière, les charges non récupérables, la vacance et
+            les travaux. Pour un indépendant ou un professionnel libéral, dont la pension de base
+            est souvent plus faible que celle d'un salarié, l'immobilier est fréquemment envisagé
+            comme complément : voir nos pages{" "}
+            <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a>. Pour la place de
+            l'immobilier parmi les autres supports, voir la page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>.
           </p>
           <ul>
             <li><a href="/strategies/immobilier-retraite">Stratégie immobilier-retraite : le flux plutôt que la pierre</a></li>
@@ -189,7 +220,11 @@ export default function GuidePilierImmobilierRetraite() {
             plus-values de cession, impôt sur la fortune immobilière : la fiscalité immobilière
             se superpose à l'impôt sur le revenu, aux prélèvements sociaux et parfois à l'impôt
             sur la fortune immobilière. Les règles dépendent du véhicule, de la durée de
-            détention et du statut du bien. Elles évoluent : à vérifier avant toute décision.
+            détention et du statut du bien. Elles évoluent régulièrement (plafonds, régimes, taux de prélèvements sociaux) : faites
+            vérifier la règle applicable à votre situation auprès de l'administration fiscale ou
+            d'un professionnel avant toute décision. À titre de repère, les revenus fonciers et
+            immobiliers supportent des prélèvements sociaux de {pct(FISCALITE.prelevementsSociaux.immobilier)} ({HYPOTHESES_MAJ}), taux
+            distinct de celui des revenus de placements financiers.
           </p>
           <ul>
             <li><a href="/guide/scpi-fiscalite-revenus-plus-values">Fiscalité des SCPI</a></li>
@@ -205,6 +240,13 @@ export default function GuidePilierImmobilierRetraite() {
             concentration sur un seul actif ou une seule ville aggrave le risque. Les parts de
             SCPI sont moins liquides qu'un placement financier coté, et leur valeur peut baisser.
             Les performances passées ne préjugent pas des performances futures.
+          </p>
+          <p>
+            Côté SCPI, les frais de souscription des SCPI classiques se situent historiquement
+            entre {pct(FRAIS_TYPES.scpiEntree.min)} et {pct(FRAIS_TYPES.scpiEntree.max)} du prix de
+            la part (certaines SCPI récentes affichent 0 % à l'entrée avec des frais de gestion plus
+            élevés) : il faut donc compter plusieurs années de détention avant que ces frais soient
+            amortis, et la revente peut se faire sous le prix de souscription.
           </p>
           <ul>
             <li><a href="/guide/cinq-erreurs-investissement-locatif-retraite">Les 5 erreurs les plus coûteuses de l'investissement locatif</a></li>
@@ -273,6 +315,19 @@ export default function GuidePilierImmobilierRetraite() {
             combinent souvent. Notre comparaison{" "}
             <a href="/guide/immobilier-locatif-ou-assurance-vie">immobilier locatif ou assurance-vie</a>{" "}
             en détaille les critères.
+          </p>
+          <h3>Quel rendement attendre d'un investissement locatif pour la retraite ?</h3>
+          <p>
+            Aucun rendement n'est garanti. À titre d'ordre de grandeur ({HYPOTHESES_MAJ}), les
+            rendements bruts constatés vont d'environ {pct(RENDEMENTS.locatifDirect.min)} à{" "}
+            {pct(RENDEMENTS.lmnp.max)} selon la ville et le statut ; le rendement net, après
+            vacance, travaux, charges et fiscalité, est sensiblement plus bas.
+          </p>
+          <h3>Faut-il rembourser son crédit avant de partir à la retraite ?</h3>
+          <p>
+            Cela dépend du taux, de la baisse de revenus attendue et du reste du patrimoine. Une
+            mensualité maintenue avec une pension plus faible réduit la marge de manœuvre ; le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a> aide à estimer cet écart.
           </p>
           <h3>Que faire du bien locatif à la retraite ?</h3>
           <p>

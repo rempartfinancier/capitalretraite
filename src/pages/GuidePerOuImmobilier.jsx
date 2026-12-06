@@ -290,7 +290,17 @@ export default function GuidePerOuImmobilier() {
             <a href="/guide/meilleure-enveloppe-retraite">
               quelle est la meilleure enveloppe pour préparer sa retraite ?
             </a>{" "}
-            replace ce duel dans une vue d'ensemble par objectif.
+            replace ce duel dans une vue d'ensemble par objectif. Pour situer le PER dans une
+            logique de <a href="/retraite-par-capitalisation">retraite par capitalisation</a>,
+            vous pouvez estimer votre besoin avec le{" "}
+            <a href="/simulateur-retraite">simulateur retraite</a> (estimation indicative) ou
+            demander un <a href="/bilan-retraite">bilan retraite</a>. Les enjeux diffèrent selon
+            que l'on est <a href="/salaries">salarié</a>,{" "}
+            <a href="/independants">indépendant</a> ou{" "}
+            <a href="/professions-liberales">profession libérale</a>. Rappelons que ni le PER ni
+            l'immobilier locatif ne garantissent de rendement : l'immobilier expose à la vacance
+            locative, aux impayés, aux travaux et à la variation des prix, et le capital investi en
+            unités de compte peut fluctuer à la baisse.
           </p>
           <div className="note">
             <p>

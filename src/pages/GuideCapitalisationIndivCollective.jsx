@@ -484,6 +484,9 @@ export default function GuideCapitalisationIndivCollective() {
             </p>
           </div>
 
+          <p>
+            Pour prolonger cette lecture : les espaces dédiés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+          </p>
           <AuthorBox />
           <RiskNotice />
           <CtaBanner title="Faire le point sur votre épargne retraite, sans engagement" />

@@ -564,9 +564,10 @@ export default function GuideScpiCreditOuComptant() {
           </p>
           <h3>Peut-on emprunter pour une SCPI à plus de 60 ans ?</h3>
           <p>
-            Cela dépend de chaque banque : revenus, patrimoine, assurance emprunteur, durée. Nous
-            n'avons pas de règle générale à donner ; l'âge pèse surtout via l'assurance et la durée
-            raisonnable du prêt.
+            Il n'existe pas d'âge limite légal, mais chaque banque apprécie les revenus (dont la
+            baisse attendue à la retraite), le patrimoine, l'assurance emprunteur et la durée du
+            prêt. L'âge pèse surtout via le coût de l'assurance et le risque de rembourser sur une
+            pension : l'accord n'est jamais acquis.
           </p>
           <h3>Qu'est-ce que la loi Lemoine change pour un emprunteur proche de la retraite ?</h3>
           <p>
@@ -579,6 +580,14 @@ export default function GuideScpiCreditOuComptant() {
             Il n'y a pas de réponse générale. Le comptant évite l'effort mensuel et le risque de
             revente forcée, mais mobilise l'épargne. Le crédit conserve l'épargne, mais engage
             pendant {E.dureeAnnees} ans sur un revenu qui n'est pas garanti.
+          </p>
+          <h3>Cette stratégie peut-elle compléter une retraite par capitalisation ?</h3>
+          <p>
+            Elle ajoute un risque de levier à une épargne qui en comporte déjà. La retraite par
+            capitalisation se construit plutôt sur plusieurs enveloppes, sans dette : voir{" "}
+            <a href="/retraite-par-capitalisation">la page dédiée</a>. Selon votre statut, les
+            espaces <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a> détaillent les options.
           </p>
           <h3>Où comparer les SCPI avant de souscrire ?</h3>
           <p>

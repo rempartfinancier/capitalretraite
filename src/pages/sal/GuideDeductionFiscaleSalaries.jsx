@@ -70,7 +70,7 @@ export default function GuideDeductionFiscaleSalaries() {
             Les cotisations versées par l'employeur et le salarié sur un PER obligatoire d'entreprise (ancien article 83) et l'abondement de l'employeur sur un PER collectif viennent en diminution du plafond. Il reste alors moins de marge pour les versements volontaires personnels, d'où l'intérêt de lire le plafond affiché sur son avis d'impôt.
           </Reponse>
           <p>
-            Le plafond est un plafond « global » : il est partagé entre les versements volontaires, les cotisations obligatoires d'un régime d'entreprise et l'abondement. Le calcul exact des sommes retenues relève de la réglementation fiscale ; la présentation ci-dessous est simplifiée et illustrative.
+            Le plafond est un plafond « global » : il est partagé entre les versements volontaires, les cotisations obligatoires d'un régime d'entreprise et l'abondement. Le calcul exact des sommes retenues relève de la réglementation fiscale ; la présentation ci-dessous est simplifiée et illustrative, et le BOFiP précise les montants retenus (cotisations obligatoires, part salariale, abondement) ainsi que l'ordre d'imputation.
           </p>
           <Tableau
             legende="Exemple illustratif simplifié (mêmes hypothèses de revenu que ci-dessus ; montants fictifs)"
