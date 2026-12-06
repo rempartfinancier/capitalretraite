@@ -11,6 +11,15 @@ import { FAQ as FAQ_RISQUES } from "./lib/capitalisation-faq/risques.js";
 import { FAQ as FAQ_FISCALITE } from "./lib/capitalisation-faq/fiscalite.js";
 import { FAQ as FAQ_STATUTS } from "./lib/capitalisation-faq/statuts.js";
 import { FAQ as FAQ_PLAN } from "./lib/capitalisation-faq/plan.js";
+import { FAQ as FAQ_V_POURQUOI } from "./lib/vital-faq/pourquoi.js";
+import { FAQ as FAQ_V_RATIO } from "./lib/vital-faq/ratio.js";
+import { FAQ as FAQ_V_REMPLACEMENT } from "./lib/vital-faq/remplacement.js";
+import { FAQ as FAQ_V_REFORMES } from "./lib/vital-faq/reformes.js";
+import { FAQ as FAQ_V_INCERTITUDE } from "./lib/vital-faq/incertitude.js";
+import { FAQ as FAQ_V_INFLATION } from "./lib/vital-faq/inflation.js";
+import { FAQ as FAQ_V_LONGEVITE } from "./lib/vital-faq/longevite.js";
+import { FAQ as FAQ_V_COMPLEMENTARITE } from "./lib/vital-faq/complementarite.js";
+import { FAQ as FAQ_V_AGE } from "./lib/vital-faq/age.js";
 import { FAQ as FAQ_P_HUB } from "./lib/proteger-faq/hub.js";
 import { FAQ as FAQ_P_DEPOTS } from "./lib/proteger-faq/depots.js";
 import { FAQ as FAQ_P_AV } from "./lib/proteger-faq/av.js";
@@ -1476,6 +1485,141 @@ const baseRoutesMeta = [
       ["Accueil", "/"],
       ["Guides", "/guides"],
       ["Combien capitaliser pour sa retraite : trois scénarios", "/guide/combien-capitaliser-pour-sa-retraite-selon-age-et-revenu"],
+    ],
+  },
+  {
+    path: "/guide/pourquoi-la-retraite-par-capitalisation-est-devenue-vitale",
+    title: "Pourquoi la retraite par capitalisation est devenue vitale",
+    h1: "Pourquoi la retraite par capitalisation est-elle devenue vitale ?",
+    description:
+      "Vieillissement, ratio cotisants/retraités, taux de remplacement, réformes, inflation, longévité : les raisons de compléter sa pension, chiffrées et sourcées.",
+    datePublished: "2026-12-06",
+    dateModified: "2026-12-06",
+    faq: FAQ_V_POURQUOI,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Pourquoi la retraite par capitalisation est devenue vitale", "/guide/pourquoi-la-retraite-par-capitalisation-est-devenue-vitale"],
+    ],
+  },
+  {
+    path: "/guide/ratio-cotisants-retraites-vieillissement-ce-que-cela-change",
+    title: "Ratio cotisants/retraités : ce que le vieillissement change",
+    h1: "Ratio cotisants/retraités : ce que le vieillissement change pour votre retraite",
+    description:
+      "De 3,6 actifs pour un senior en 2009 à 1,6 en 2070 selon le COR : ce que ce ratio mesure, ce qu'il ne dit pas, et ce que cela change pour épargner.",
+    datePublished: "2026-12-06",
+    dateModified: "2026-12-06",
+    faq: FAQ_V_RATIO,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Ratio cotisants/retraités : ce que le vieillissement change", "/guide/ratio-cotisants-retraites-vieillissement-ce-que-cela-change"],
+    ],
+  },
+  {
+    path: "/guide/taux-de-remplacement-retraite-en-baisse-quel-revenu",
+    title: "Taux de remplacement en baisse : quel revenu à la retraite ?",
+    h1: "Taux de remplacement en baisse : quel revenu garder à la retraite ?",
+    description:
+      "Pension moyenne rapportée au revenu d'activité : 54,6 % en 2025, 45,3 % en 2070 selon le COR. Comment lire ce taux et chiffrer l'écart à combler.",
+    datePublished: "2026-12-06",
+    dateModified: "2026-12-06",
+    faq: FAQ_V_REMPLACEMENT,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Taux de remplacement en baisse : quel revenu à la retraite ?", "/guide/taux-de-remplacement-retraite-en-baisse-quel-revenu"],
+    ],
+  },
+  {
+    path: "/guide/reformes-des-retraites-depuis-1993-ce-qui-a-change",
+    title: "Réformes des retraites depuis 1993 : ce qui a changé",
+    h1: "Réformes des retraites depuis 1993 : ce qui a changé pour votre pension",
+    description:
+      "1993, 2003, 2010, 2014, 2023, suspension de 2026 : la chronologie des réformes, ce qu'elles ont changé et pourquoi les règles peuvent encore évoluer.",
+    datePublished: "2026-12-06",
+    dateModified: "2026-12-06",
+    faq: FAQ_V_REFORMES,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Réformes des retraites depuis 1993 : ce qui a changé", "/guide/reformes-des-retraites-depuis-1993-ce-qui-a-change"],
+    ],
+  },
+  {
+    path: "/guide/droits-a-la-retraite-futurs-incertitude-que-verifier",
+    title: "Droits à la retraite futurs : incertitudes et vérifications",
+    h1: "Vos droits à la retraite futurs sont-ils certains ? Ce qui est connu, ce qui ne l'est pas",
+    description:
+      "Âge, durée, indexation, fiscalité : ce qui est acquis et ce qui peut changer dans vos droits futurs, et les vérifications à faire sur info-retraite.fr.",
+    datePublished: "2026-12-06",
+    dateModified: "2026-12-06",
+    faq: FAQ_V_INCERTITUDE,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Droits à la retraite futurs : incertitudes et vérifications", "/guide/droits-a-la-retraite-futurs-incertitude-que-verifier"],
+    ],
+  },
+  {
+    path: "/guide/inflation-et-retraite-pension-capital-pouvoir-d-achat",
+    title: "Inflation et retraite : pension, capital et pouvoir d'achat",
+    h1: "Inflation et retraite : que devient le pouvoir d'achat de la pension et du capital ?",
+    description:
+      "Revalorisation des pensions, érosion d'un capital ou d'une rente : à 2 % d'inflation, 1 000 € perdent environ 40 % de pouvoir d'achat en 25 ans. Parades.",
+    datePublished: "2026-12-06",
+    dateModified: "2026-12-06",
+    faq: FAQ_V_INFLATION,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Inflation et retraite : pension, capital et pouvoir d'achat", "/guide/inflation-et-retraite-pension-capital-pouvoir-d-achat"],
+    ],
+  },
+  {
+    path: "/guide/esperance-de-vie-retraite-longue-comment-la-financer",
+    title: "Espérance de vie et retraite : financer 25 à 30 ans de pension",
+    h1: "Espérance de vie et retraite : comment financer 25 à 30 ans sans pension complète ?",
+    description:
+      "À 60 ans, 23,9 ans à vivre pour un homme et 27,9 ans pour une femme (INSEE 2025) : ce que cela implique pour financer sa retraite, calculs à l'appui.",
+    datePublished: "2026-12-06",
+    dateModified: "2026-12-06",
+    faq: FAQ_V_LONGEVITE,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Espérance de vie et retraite : financer 25 à 30 ans de pension", "/guide/esperance-de-vie-retraite-longue-comment-la-financer"],
+    ],
+  },
+  {
+    path: "/guide/repartition-et-capitalisation-complementaires-quelle-part",
+    title: "Répartition et capitalisation : complémentaires, quelle part ?",
+    h1: "Répartition et capitalisation : deux piliers complémentaires, quelle part pour chacun ?",
+    description:
+      "Répartition et capitalisation ne s'opposent pas : risques différents, rôles complémentaires, exemples de répartition des sources de revenu à la retraite.",
+    datePublished: "2026-12-06",
+    dateModified: "2026-12-06",
+    faq: FAQ_V_COMPLEMENTARITE,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Répartition et capitalisation : complémentaires, quelle part ?", "/guide/repartition-et-capitalisation-complementaires-quelle-part"],
+    ],
+  },
+  {
+    path: "/guide/retraite-par-capitalisation-que-faire-selon-son-age",
+    title: "Retraite par capitalisation : que faire à 30, 40, 50, 60 ans",
+    h1: "Retraite par capitalisation : par où commencer à 30, 40, 50 ou 60 ans ?",
+    description:
+      "Selon l'âge, l'horizon, l'effort mensuel et les enveloppes changent. Repères chiffrés à 30, 40, 50, 55 et 60 ans, sans conseil personnalisé, et plan d'action.",
+    datePublished: "2026-12-06",
+    dateModified: "2026-12-06",
+    faq: FAQ_V_AGE,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Retraite par capitalisation : que faire à 30, 40, 50, 60 ans", "/guide/retraite-par-capitalisation-que-faire-selon-son-age"],
     ],
   },
   {

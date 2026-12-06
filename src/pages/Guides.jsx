@@ -751,6 +751,57 @@ const categories = [
     ],
   },
   {
+    id: "capitalisation-vitale",
+    name: "Pourquoi capitaliser : une retraite par capitalisation devenue vitale",
+    items: [
+      {
+        to: "/guide/pourquoi-la-retraite-par-capitalisation-est-devenue-vitale",
+        title: "Pourquoi la retraite par capitalisation est devenue vitale",
+        text: "Les six raisons chiffrées de compléter sa pension : vieillissement, ratio, taux de remplacement, réformes, inflation, longévité.",
+      },
+      {
+        to: "/guide/ratio-cotisants-retraites-vieillissement-ce-que-cela-change",
+        title: "Ratio cotisants/retraités : ce que le vieillissement change",
+        text: "Le ratio actifs/seniors passe de 3,6 à 1,6 d'ici 2070 selon le COR : ce qu'il mesure, ce qu'il ne dit pas.",
+      },
+      {
+        to: "/guide/taux-de-remplacement-retraite-en-baisse-quel-revenu",
+        title: "Taux de remplacement en baisse : quel revenu à la retraite ?",
+        text: "La pension moyenne passe de 54,6 % à 45,3 % du revenu d'activité d'ici 2070 (COR) : lire le taux et chiffrer l'écart.",
+      },
+      {
+        to: "/guide/reformes-des-retraites-depuis-1993-ce-qui-a-change",
+        title: "Réformes des retraites depuis 1993 : ce qui a changé",
+        text: "Chronologie 1993-2026 des réformes, ce qu'elles ont changé, et pourquoi le cadre peut encore évoluer.",
+      },
+      {
+        to: "/guide/droits-a-la-retraite-futurs-incertitude-que-verifier",
+        title: "Droits à la retraite futurs : incertitudes et vérifications",
+        text: "Ce qui est acquis, ce qui peut changer dans vos droits futurs, et les vérifications à faire dès aujourd'hui.",
+      },
+      {
+        to: "/guide/inflation-et-retraite-pension-capital-pouvoir-d-achat",
+        title: "Inflation et retraite : pension, capital et pouvoir d'achat",
+        text: "À 2 % d'inflation, 1 000 € perdent environ 40 % de leur pouvoir d'achat en 25 ans : pensions, capital, parades.",
+      },
+      {
+        to: "/guide/esperance-de-vie-retraite-longue-comment-la-financer",
+        title: "Espérance de vie et retraite : financer 25 à 30 ans de pension",
+        text: "23,9 ans (hommes) et 27,9 ans (femmes) à vivre à 60 ans : ce que la longévité implique pour financer sa retraite.",
+      },
+      {
+        to: "/guide/repartition-et-capitalisation-complementaires-quelle-part",
+        title: "Répartition et capitalisation : complémentaires, quelle part ?",
+        text: "Deux piliers aux risques différents : leurs rôles complémentaires et des exemples de répartition des revenus.",
+      },
+      {
+        to: "/guide/retraite-par-capitalisation-que-faire-selon-son-age",
+        title: "Retraite par capitalisation : que faire à 30, 40, 50, 60 ans",
+        text: "À 30, 40, 50, 55 ou 60 ans : horizon, effort mensuel, enveloppes et check-list, avec exemples chiffrés.",
+      },
+    ],
+  },
+  {
     id: "proteger-epargne",
     name: "Protéger son épargne",
     items: [

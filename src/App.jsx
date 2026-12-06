@@ -171,6 +171,15 @@ import GuideDiversifierEpargne from "./pages/GuideDiversifierEpargne.jsx";
 import GuideRisquesFiscauxReglementaires from "./pages/GuideRisquesFiscauxReglementaires.jsx";
 import GuideSecuriserCapitalRetraite from "./pages/GuideSecuriserCapitalRetraite.jsx";
 import GuideEpargneProtegeeChecklist from "./pages/GuideEpargneProtegeeChecklist.jsx";
+import GuideVitalPourquoi from "./pages/GuideVitalPourquoi.jsx";
+import GuideVitalRatio from "./pages/GuideVitalRatio.jsx";
+import GuideVitalRemplacement from "./pages/GuideVitalRemplacement.jsx";
+import GuideVitalReformes from "./pages/GuideVitalReformes.jsx";
+import GuideVitalIncertitude from "./pages/GuideVitalIncertitude.jsx";
+import GuideVitalInflation from "./pages/GuideVitalInflation.jsx";
+import GuideVitalLongevite from "./pages/GuideVitalLongevite.jsx";
+import GuideVitalComplementarite from "./pages/GuideVitalComplementarite.jsx";
+import GuideVitalAge from "./pages/GuideVitalAge.jsx";
 import ProtegerEpargne from "./pages/ProtegerEpargne.jsx";
 
 // Met à jour <title> et meta description lors des navigations client (SPA).
@@ -359,6 +368,15 @@ export default function App() {
           <Route path="/guide/risques-fiscaux-reglementaires-epargne-taxe-blocage-assurance-vie" element={<GuideRisquesFiscauxReglementaires />} />
           <Route path="/guide/securiser-son-capital-avant-la-retraite-glissement-progressif" element={<GuideSecuriserCapitalRetraite />} />
           <Route path="/guide/mon-epargne-est-elle-protegee-checklist" element={<GuideEpargneProtegeeChecklist />} />
+          <Route path="/guide/pourquoi-la-retraite-par-capitalisation-est-devenue-vitale" element={<GuideVitalPourquoi />} />
+          <Route path="/guide/ratio-cotisants-retraites-vieillissement-ce-que-cela-change" element={<GuideVitalRatio />} />
+          <Route path="/guide/taux-de-remplacement-retraite-en-baisse-quel-revenu" element={<GuideVitalRemplacement />} />
+          <Route path="/guide/reformes-des-retraites-depuis-1993-ce-qui-a-change" element={<GuideVitalReformes />} />
+          <Route path="/guide/droits-a-la-retraite-futurs-incertitude-que-verifier" element={<GuideVitalIncertitude />} />
+          <Route path="/guide/inflation-et-retraite-pension-capital-pouvoir-d-achat" element={<GuideVitalInflation />} />
+          <Route path="/guide/esperance-de-vie-retraite-longue-comment-la-financer" element={<GuideVitalLongevite />} />
+          <Route path="/guide/repartition-et-capitalisation-complementaires-quelle-part" element={<GuideVitalComplementarite />} />
+          <Route path="/guide/retraite-par-capitalisation-que-faire-selon-son-age" element={<GuideVitalAge />} />
           <Route path="/proteger-son-epargne" element={<ProtegerEpargne />} />
           <Route path="/guide/per-assurance-vie-pea-scpi-capitaliser-matrice-de-decision" element={<GuideMatriceCapitalisation />} />
           <Route path="/guide/capitalisation-individuelle-collective-fonds-de-pension" element={<GuideCapitalisationIndivCollective />} />
