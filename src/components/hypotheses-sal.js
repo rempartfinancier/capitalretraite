@@ -36,11 +36,70 @@ export const SAL_S02 = {
   source:
     "Hypothèses d'illustration pédagogique (décembre 2026). Paramètres : AGIRC_ARRCO et REGIME_GENERAL de hypotheses.js (Agirc-Arrco, circulaire 2025-16-SG-DRJ et communiqué du 14 octobre 2026 ; Code de la sécurité sociale ; Assurance retraite)",
 };
-export const SAL_S03 = {};
-export const SAL_S04 = {};
-export const SAL_S05 = {};
-export const SAL_S06 = {};
-export const SAL_S07 = {};
+export const SAL_S03 = {
+  // Exemples purement illustratifs (composites pédagogiques, sans lien avec un cas réel) :
+  // salaires bruts constants en euros de 2026, paramètres de 2026 figés sur toute la carrière.
+  smicHoraire2026: 12.02, // € brut au 1er janvier 2026 (décret n° 2025-1228) — cohérent avec hypotheses-ind.js
+  heuresAnnuellesTempsPlein: 1820, // heures par an à temps plein (35 h × 52 semaines ; 151,67 h × 12 mois)
+  quotitesTableau: [80, 50, 30, 20], // quotités de temps de travail illustrées (% d'un temps complet), rémunérées au Smic horaire
+  salaireTempsPleinExemple: 30000, // € brut annuel à temps complet de l'exemple (inférieur au PASS)
+  quotiteExemple: 50, // % d'un temps complet pendant la période de temps partiel de l'exemple
+  anneesCarriereExemple: 43, // années de carrière de l'exemple (172 trimestres)
+  anneesTempsPartielExemple: 10, // dont années à temps partiel dans l'exemple B
+  anneesInterruptionExemple: 3, // années sans aucun trimestre validé dans l'exemple C (12 trimestres manquants)
+  maj: "décembre 2026",
+  source:
+    "Hypothèses d'illustration pédagogique (décembre 2026). Paramètres : AGIRC_ARRCO, REGIME_GENERAL et ESTIMATION_PENSION_NOV2026 de hypotheses.js (Agirc-Arrco, circulaire 2025-16-SG-DRJ ; Code de la sécurité sociale ; Assurance retraite) ; Smic horaire : décret n° 2025-1228 ; validation d'un trimestre : 150 heures de Smic (lassuranceretraite.fr, consulté en décembre 2026)",
+};
+export const SAL_S04 = {
+  // Session 4 — salarié proche de la retraite. Repère de calendrier du plan : « moins de cinq ans du départ ».
+  horizonAnnees: 5, // années avant le départ envisagé (cadrage éditorial du guide, pas une règle légale)
+  maj: "décembre 2026",
+  source:
+    "service-public.gouv.fr, fiches F14043, F32743, F12842, F31622 ; lassuranceretraite.fr ; info-retraite.fr (consultés en décembre 2026) ; paramètres lus dans hypotheses.js",
+};
+export const SAL_S05 = {
+  // Session 5 — CDD, intérim, multi-employeurs. Règles : Assurance retraite (lassuranceretraite.fr, « chômage et retraite »),
+  // Unedic (trimestres et points de retraite), service-public.gouv.fr (fiche F2885, plan d'épargne entreprise),
+  // Légifrance (code du travail, art. L. 3332-4) — consultés en décembre 2026.
+  smicHoraire2026: 12.02, // € brut de l'heure, Smic au 1er janvier 2026 (base de calcul du seuil de validation d'un trimestre)
+  joursChomageParTrimestre: 50, // jours de chômage indemnisé pour valider un trimestre
+  ancienneteMaxMoisPee: 3, // ancienneté maximale exigible pour accéder au PEE ouvert à tous les salariés (mois)
+  // Exemples purement illustratifs (composites pédagogiques, sans lien avec un cas réel) : salaires bruts soumis à cotisations.
+  missionsAnneeExemple: [3200, 2800, 3000], // € bruts de trois CDD ou missions dans l'année
+  contratCourtExemple: [1500, 1200], // € bruts de deux contrats très courts dans l'année
+  deuxEmployeursExemple: [6000, 4500], // € bruts versés la même année par deux employeurs simultanés
+  joursChomageExemple: 120, // jours de chômage indemnisé de l'exemple
+  maj: "décembre 2026",
+  source:
+    "Assurance retraite (lassuranceretraite.fr) ; Unedic ; service-public.gouv.fr (F2885) ; code du travail (art. L. 3332-4) ; Smic au 1er janvier 2026 ; exemples = hypothèses d'illustration pédagogique (décembre 2026)",
+};
+export const SAL_S06 = {
+  // Session 6 — cadre dirigeant. Exemples purement illustratifs (composites pédagogiques, sans lien avec un cas réel) :
+  // salaire brut annuel constant en euros de 2026, paramètres de 2026 figés sur toute la carrière, sans revalorisation.
+  anneeReference: 2026, // année des paramètres Agirc-Arrco et du PASS (lus dans AGIRC_ARRCO de hypotheses.js)
+  salairesIllustration: [100000, 200000, 400000], // € bruts annuels comparés (le dernier dépasse 8 PASS)
+  dureeCarriereAnnees: 43, // années de cotisation de l'exemple (172 trimestres)
+  articleCadreDirigeant: "L3111-2", // Code du travail, définition du cadre dirigeant
+  dateFermetureArticle39: "3 juillet 2019", // ordonnance n° 2019-697 : fermeture des régimes à prestations définies aux nouveaux adhérents
+  dateLimiteArticle83: "1er octobre 2020", // contrats article 83 souscrits avant cette date (PER obligatoire ensuite)
+  maj: "décembre 2026",
+  source:
+    "Code du travail art. L3111-2 ; Code de la sécurité sociale art. L137-11 ; ordonnance n° 2019-697 du 3 juillet 2019 ; Agirc-Arrco, circulaire 2025-16-SG-DRJ ; service-public.gouv.fr, fiches F15396 et F21552 (consultées en décembre 2026) ; exemples = hypothèses d'illustration pédagogique",
+};
+export const SAL_S07 = {
+  // Session 7 — article 83 / PER obligatoire. Exemple purement illustratif (composite pédagogique,
+  // sans lien avec un cas réel ; aucun rendement supposé : simple somme des cotisations).
+  cotisationSalarieAnnuelle: 600, // € par an, part salariale prélevée sur le bulletin de paie (hypothèse)
+  cotisationEmployeurAnnuelle: 1200, // € par an, part patronale (hypothèse)
+  dureeAnnees: 20, // années de cotisation de l'exemple (hypothèse)
+  encoursExemple: 40000, // € d'encours pour l'illustration des frais (hypothèse)
+  fraisGestionAnnuelsPct: 0.8, // % d'encours par an : hypothèse d'illustration, non une référence de marché
+  anneeFermetureNouveauxContrats: 2020, // 1er octobre 2020 : fin de commercialisation des nouveaux contrats article 83
+  maj: "décembre 2026",
+  source:
+    "Service-public.gouv.fr, fiche F36526 ; code monétaire et financier, art. L. 224-1 et s. (PER) ; CGI, art. 83 ; loi n° 2019-486 du 22 mai 2019 (PACTE) et ordonnance n° 2019-766 du 24 juillet 2019 ; DREES, fiche 28 du panorama « Les retraités et les retraites » (consultés en décembre 2026)",
+};
 export const SAL_S08 = {
   // Sources : Service-public.gouv.fr (fiches F14043, F15396, F21552), Assurance retraite (lassuranceretraite.fr),
   // Agirc-Arrco (agirc-arrco.fr), Code de la sécurité sociale (art. L351-1, R351-29). Consultées en décembre 2026.
