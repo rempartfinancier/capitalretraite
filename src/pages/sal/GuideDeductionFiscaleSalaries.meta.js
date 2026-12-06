@@ -3,7 +3,7 @@ export default {
   type: "guide",
   title: "Déduction fiscale PER salarié : plafond, report, case 6NS",
   description:
-    "Déduction fiscale PER d'un salarié : calcul du plafond (10 % des revenus, plancher, maximum), report, couple, abondement qui le consomme, case 6NS et effet du TMI.",
+    "Déduction fiscale PER d'un salarié : calcul du plafond (10 % des revenus, plancher, maximum), report, couple, abondement qui le consomme, case 6NS et TMI.",
   h1: "Déduire ses versements retraite quand on est salarié",
   label: "Déduction fiscale du salarié",
   resume:
