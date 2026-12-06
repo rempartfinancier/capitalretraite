@@ -11,7 +11,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, "..");
 const dist = path.join(root, "dist");
 
-const { render, routesMeta, SITE_URL, plPublies } = await import(
+const { render, routesMeta, SITE_URL, plPublies, indPublies } = await import(
   path.join(root, "dist-server", "entry-server.js")
 );
 
@@ -101,6 +101,12 @@ function faqJsonLd(items) {
   };
 }
 
+// Espaces éditoriaux alimentés automatiquement (registres src/lib/<xx>-registry.js).
+const ESPACES = [
+  { hub: "/professions-liberales", titre: "Professions libérales", publies: plPublies },
+  { hub: "/independants", titre: "Indépendants", publies: indPublies },
+];
+
 function extraJsonLd(meta, canonical) {
   const out = [];
   if (meta.jsonLd === "hub") out.push(faqJsonLd(FAQ_HUB));
@@ -166,7 +172,7 @@ for (const meta of routesMeta) {
   const connues = new Set([...sm.matchAll(/<loc>https:\/\/www\.capitalretraite\.com([^<]*)<\/loc>/g)].map((m) => m[1].replace(/\/$/, "") || "/"));
   const ajouts = routesMeta
     .filter((m) => !m.temoin && !connues.has(m.path))
-    .map((m) => `  <url><loc>${SITE_URL}${m.path}</loc><priority>${m.path === "/professions-liberales" ? "0.9" : "0.7"}</priority></url>`);
+    .map((m) => `  <url><loc>${SITE_URL}${m.path}</loc><priority>${ESPACES.some((x) => x.hub === m.path) ? "0.9" : "0.7"}</priority></url>`);
   if (ajouts.length) {
     sm = sm.replace("</urlset>", ajouts.join("\n") + "\n</urlset>");
     fs.writeFileSync(smPath, sm);
@@ -176,17 +182,19 @@ for (const meta of routesMeta) {
   const llmsPath = path.join(dist, "llms.txt");
   if (fs.existsSync(llmsPath)) {
     let llms = fs.readFileSync(llmsPath, "utf-8");
-    const hub = routesMeta.find((m) => m.path === "/professions-liberales");
-    const lignes = [
-      `- [${hub.h1 || hub.title}](${SITE_URL}${hub.path}): ${hub.description}`,
-      ...plPublies.map((e) => `- [${e.label}](${SITE_URL}${e.meta.path}): ${e.resume}`),
-    ];
-    // public/llms.txt contient déjà la section (placée en dernier) : on n'ajoute que les URL absentes.
-    if (llms.includes("## Professions libérales")) {
-      const manquantes = lignes.filter((l) => !llms.includes(l.match(/\((https:[^)]+)\)/)[1] + ")"));
-      if (manquantes.length) llms = llms.replace(/\s*$/, "") + "\n" + manquantes.join("\n") + "\n";
-    } else {
-      llms = llms.replace(/\s*$/, "") + "\n\n## Professions libérales\n" + lignes.join("\n") + "\n";
+    for (const esp of ESPACES) {
+      const hub = routesMeta.find((m) => m.path === esp.hub);
+      const lignes = [
+        `- [${hub.h1 || hub.title}](${SITE_URL}${hub.path}): ${hub.description}`,
+        ...esp.publies.map((e) => `- [${e.label}](${SITE_URL}${e.meta.path}): ${e.resume}`),
+      ];
+      // La section peut exister dans public/llms.txt : on n'ajoute alors que les URL absentes.
+      if (llms.includes(`## ${esp.titre}`)) {
+        const manquantes = lignes.filter((l) => !llms.includes(l.match(/\((https:[^)]+)\)/)[1] + ")"));
+        if (manquantes.length) llms = llms.replace(/\s*$/, "") + "\n" + manquantes.join("\n") + "\n";
+      } else {
+        llms = llms.replace(/\s*$/, "") + `\n\n## ${esp.titre}\n` + lignes.join("\n") + "\n";
+      }
     }
     fs.writeFileSync(llmsPath, llms);
   }

@@ -24,6 +24,8 @@ import { FAQ as FAQ_P_CHECKLIST } from "./lib/proteger-faq/checklist.js";
 
 import { plRoutesMeta } from "./lib/pl-registry.js";
 import { FAQ_PL_HUB } from "./lib/pl-hub-faq.js";
+import { indRoutesMeta } from "./lib/ind-registry.js";
+import { FAQ_IND_HUB } from "./lib/ind-hub-faq.js";
 
 export const SITE_URL = "https://www.capitalretraite.com";
 
@@ -1855,11 +1857,23 @@ const baseRoutesMeta = [
     faq: FAQ_PL_HUB,
     breadcrumb: [["Accueil", "/"], ["Professions libérales", "/professions-liberales"]],
   },
+  {
+    path: "/independants",
+    title: "Retraite des indépendants : régimes, PER, épargne",
+    h1: "Retraite des indépendants : régimes, PER, Madelin et épargne",
+    description:
+      "Artisans, commerçants, micro-entrepreneurs, gérants majoritaires, dirigeants assimilés salariés : régimes de retraite, PER, cession d'entreprise et guides par statut.",
+    datePublished: "2026-12-06",
+    dateModified: "2026-12-06",
+    faq: FAQ_IND_HUB,
+    breadcrumb: [["Accueil", "/"], ["Indépendants", "/independants"]],
+  },
 ];
 
 // Pages de l'espace « Professions libérales » : lues automatiquement dans src/pages/pl/
 // (voir src/lib/pl-registry.js). Ne rien ajouter ici pour un nouveau contenu.
-export const routesMeta = [...baseRoutesMeta, ...plRoutesMeta];
+// Idem pour l'espace « Indépendants » (src/pages/ind/, src/lib/ind-registry.js).
+export const routesMeta = [...baseRoutesMeta, ...plRoutesMeta, ...indRoutesMeta];
 
 export function getMeta(pathname) {
   return routesMeta.find((r) => r.path === pathname) || routesMeta[0];

@@ -4,6 +4,8 @@ import { getMeta } from "./routes.jsx";
 import Layout from "./components/Layout.jsx";
 import ProfessionsLiberales from "./pages/ProfessionsLiberales.jsx";
 import { plEntries } from "./lib/pl-registry.js";
+import Independants from "./pages/Independants.jsx";
+import { indEntries } from "./lib/ind-registry.js";
 
 import Home from "./pages/Home.jsx";
 import RetraiteCapitalisation from "./pages/RetraiteCapitalisation.jsx";
@@ -366,6 +368,10 @@ export default function App() {
           <Route path="/guide/choisir-per-assurance-vie-courtier-pea-scpi-grille-de-notation" element={<GuideGrilleChoix />} />
           <Route path="/professions-liberales" element={<ProfessionsLiberales />} />
           {plEntries.map(({ meta, Component }) => (
+            <Route key={meta.path} path={meta.path} element={<Component />} />
+          ))}
+          <Route path="/independants" element={<Independants />} />
+          {indEntries.map(({ meta, Component }) => (
             <Route key={meta.path} path={meta.path} element={<Component />} />
           ))}
           <Route path="*" element={<Home />} />
