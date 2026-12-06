@@ -5,7 +5,7 @@ export default {
   type: "guide",
   title: "Rachat de trimestres et d'années d'études : salariés",
   description:
-    "Racheter ses années d'études ou années incomplètes en tant que salarié : conditions, barème selon l'âge, options, déduction fiscale et intérêt selon la situation.",
+    "Racheter ses années d'études ou années incomplètes en tant que salarié : conditions, barème selon l'âge, options, déduction fiscale et intérêt.",
   h1: "Rachat de trimestres et d'années d'études : le point pour un salarié",
   label: "Rachat de trimestres et d'années d'études",
   resume:
