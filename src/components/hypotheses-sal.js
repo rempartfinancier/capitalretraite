@@ -218,11 +218,61 @@ export const SAL_S15 = {
   source:
     "service-public.gouv.fr (fiches F22414 assurance-vie, F32744 location meublée, F2329 prélèvements sociaux, consultées en décembre 2026) ; BOFiP (BOI-RPPM-RCM-20-10-20-50 ; BOI-BIC-CHAMP-40-20) ; AMF, guide « Investir dans une SCPI » ; ASPIM (communiqués 2026) ; hypothèses d'illustration pédagogique",
 };
-export const SAL_S16 = {};
-export const SAL_S17 = {};
-export const SAL_S18 = {};
-export const SAL_S19 = {};
-export const SAL_S20 = {};
+export const SAL_S16 = {
+  // Session 16 — calendrier de préparation de la retraite du salarié. Exemple purement illustratif (arithmétique simple,
+  // sans rendement, sans projection, sans lien avec un cas réel). Les règles (rachat, plafond PER, âge légal, décote)
+  // sont lues dans hypotheses.js (V4_RACHAT_TRIMESTRES, PER_PLAFOND, REGIME_GENERAL, V5_LOI) et ne sont pas recopiées ici.
+  maj: "décembre 2026",
+  versementMensuelExemple: 200, // € versés chaque mois dans l'exemple (hypothèse)
+  horizonsAnnees: [25, 15, 10, 5], // années restantes avant le départ comparées (correspondant à environ 40, 50, 55 et 60 ans pour un départ vers 65 ans)
+  agesRepere: [40, 45, 50, 55, 58, 60], // âges repères du calendrier
+  source:
+    "service-public.gouv.fr (F32743 rachat, F34982 et F14709 PER, F14043 âge légal) ; info-retraite.fr ; lassuranceretraite.fr ; agirc-arrco.fr ; exemple = hypothèse d'illustration pédagogique (consultés en décembre 2026)",
+};
+export const SAL_S17 = {
+  // Session 17 — réformes et actualités. Faits datés ; aucune prévision. Âge légal, gel, valeur du point Agirc-Arrco,
+  // chiffres du COR et date du PER sont lus dans hypotheses.js (V5_LOI, AGIRC_ARRCO, V5_COR, V5_FRANCE) et non recopiés.
+  loi2023: { date: "14 avril 2023", objet: "relèvement progressif de l'âge légal à 64 ans" }, // Légifrance, consulté en décembre 2026
+  lfss2026: { numero: "2025-1403", date: "30 décembre 2025", article: 105 }, // Légifrance, consulté en décembre 2026
+  partageValeur: { numero: "2023-1107", date: "29 novembre 2023" }, // loi sur le partage de la valeur au sein de l'entreprise, Légifrance
+  agircArrcoRevalorisationDecidee: "14 octobre 2026", // réunion des partenaires sociaux, agirc-arrco.fr
+  corRapportPublication: "11 juin 2026", // COR, rapport annuel (cor-retraites.fr)
+  maj: "décembre 2026",
+  source:
+    "Légifrance (loi du 14 avril 2023 ; loi n° 2025-1403 du 30 décembre 2025, art. 105 ; loi n° 2023-1107 du 29 novembre 2023) ; service-public.gouv.fr (fiche F14043) ; agirc-arrco.fr ; cor-retraites.fr (rapport annuel de juin 2026) ; consultés en décembre 2026",
+};
+export const SAL_S18 = {
+  // Session 18 — pension moyenne et taux de remplacement du salarié du privé. Sources (consultées en décembre 2026) :
+  // DREES, « Les retraités et les retraites » (éd. 2026), fiches 5 et 6 (pension brute mensuelle de droit direct, fin 2024) ;
+  // COR, rapport annuel de juin 2026, tableau 3.3 (cas types, génération 1964, scénario de référence, taux de remplacement NET).
+  // Valeurs reprises du bloc IND_S18 (hypotheses-ind.js), même source primaire.
+  maj: "décembre 2026",
+  anneeDonnees: 2024, // fin 2024 : année de référence des pensions DREES
+  pensionTousRetraites: 1750, // € brut/mois — tous retraités de droit direct, tous régimes (DREES, fin 2024)
+  pensionRegimeGeneral: 1610, // € brut/mois — retraités du régime général à titre principal
+  pensionRegimeGeneralFemmes: 1200, // € brut/mois
+  pensionRegimeGeneralHommes: 2120, // € brut/mois
+  pensionRegimeGeneralCarriereComplete: 2020, // € brut/mois — carrière complète, régime général à titre principal
+  pensionTousCarriereComplete: 2100, // € brut/mois — tous retraités à carrière complète
+  corGeneration: 1964, // génération du cas type COR
+  corAgeLegal: "62 ans et 9 mois", // âge d'ouverture des droits du cas type (62,75 ans)
+  corNonCadre: 75.2, // % — cas type n° 2, non-cadre du privé, départ à l'âge d'ouverture des droits
+  corCadre: 51.9, // % — cas type n° 1, cadre du privé, départ à l'âge d'ouverture des droits
+  source:
+    "DREES, Les retraités et les retraites (éd. 2026) ; COR, rapport annuel de juin 2026 (tableau 3.3) ; INSEE ; Service-public (consultés en décembre 2026)",
+};
+export const SAL_S19 = {
+  // Session 19 — page d'offre : aucun tarif ni délai (voir docs/offre-a-completer.md).
+  maj: "décembre 2026",
+  premierEchangeMinutes: 15, // durée du premier échange sans engagement, reprise de la page d'offre indépendants
+  source: "Info-retraite, Assurance retraite, Agirc-Arrco (consultés en décembre 2026) ; ORIAS",
+};
+export const SAL_S20 = {
+  // Session 20 — page d'offre : audit de contrats retraite. Aucun chiffre, tarif ni délai publié (voir docs/offre-a-completer.md).
+  maj: "décembre 2026",
+  dateConsultation: "décembre 2026",
+  source: "service-public.gouv.fr, fiche F34982 ; Légifrance, Code monétaire et financier, art. L. 224-6 ; ORIAS (consultés en décembre 2026)",
+};
 export const SAL_S21 = {};
 export const SAL_S22 = {};
 export const SAL_S23 = {};
