@@ -2052,3 +2052,105 @@ export const V7_PROTEGER = {
     legifrance: { label: "Légifrance — Codes et textes (Code monétaire et financier, Code des assurances)", url: "https://www.legifrance.gouv.fr/" },
   },
 };
+
+// ============================================================
+// V8 « pourquoi la capitalisation est vitale » (6 décembre 2026) : repères législatifs de l'historique des réformes.
+// Faits de droit stables ; la durée d'assurance exacte par génération n'est volontairement pas chiffrée (cf. V5_LOI).
+// ============================================================
+export const V8_REFORMES = {
+  maj: "6 décembre 2026",
+  jalons: [
+    { annee: 1993, nom: "réforme dite Balladur (régime général du privé)", contenu: "durée d'assurance requise portée progressivement de 37,5 à 40 ans, salaire de référence calculé sur les 25 meilleures années au lieu de 10, revalorisation des pensions indexée sur les prix" },
+    { annee: 2003, nom: "loi dite Fillon", contenu: "alignement de la durée d'assurance des fonctionnaires sur celle du privé (40 ans), principe d'un allongement lié à l'espérance de vie, création de la retraite anticipée pour carrières longues" },
+    { annee: 2010, nom: "loi du 9 novembre 2010", contenu: "âge légal d'ouverture des droits relevé de 60 à 62 ans, âge d'annulation automatique de la décote relevé de 65 à 67 ans" },
+    { annee: 2014, nom: "loi du 20 janvier 2014", contenu: "allongement progressif de la durée d'assurance requise, jusqu'à 43 ans pour les générations les plus récentes" },
+    { annee: 2023, nom: "loi du 14 avril 2023", contenu: "âge légal relevé progressivement de 62 à 64 ans, accélération de l'allongement de la durée d'assurance" },
+    { annee: 2026, nom: "loi n° 2025-1403 du 30 décembre 2025 de financement de la sécurité sociale pour 2026, art. 105", contenu: "suspension temporaire de la montée en charge du relèvement de l'âge légal et de la durée d'assurance" },
+  ],
+  source: "Code de la sécurité sociale ; Service-Public.gouv.fr (fiche F14043) ; L'Assurance retraite ; Direction de la sécurité sociale (LFSS 2026). Repères législatifs : les durées et âges exacts par génération se vérifient sur info-retraite.fr.",
+};
+
+// ---- Série « vital » · page taux de remplacement : cas types composites (6 décembre 2026) ----
+// Revenus d'activité mensuels illustratifs (composites, sans lien avec un cas réel). La cible de 70 %
+// reprend le taux de remplacement net OCDE de la France (V5_PAYS) comme simple repère d'illustration,
+// non comme objectif recommandé. Horizons d'épargne en années.
+export const V8_REMPLACEMENT_CAS = {
+  revenusMensuelsEur: [2000, 3000, 4500],
+  cibleRemplacementPct: 70,
+  horizonsEpargneAnnees: [10, 20, 30],
+  maj: "6 décembre 2026",
+  source: "hypothèses d'illustration pédagogique (6 décembre 2026) ; ratio pension moyenne / revenu d'activité moyen : COR, rapport annuel de juin 2026 ; repère de 70 % : OCDE, Pensions at a Glance 2025",
+};
+
+// ============================================================
+// V8 « réformes » (6 décembre 2026) : âges légaux repères, coût de la suspension 2026-2027, paramètres d'illustration.
+// ============================================================
+export const V8_REFORMES_REPERES = {
+  ageLegal: { avant2010: 60, apres2010: 62, cibleLoi2023: 64 }, // âge légal d'ouverture des droits, en années
+  coutSuspensionMdEur: { 2026: 0.3, 2027: 1.9 }, // coût annoncé de l'article 105 de la LFSS 2026, en Md€ (Direction de la sécurité sociale)
+  exempleDecalageAnnees: 2, // illustration : un départ décalé de 2 ans (écart entre 62 et 64 ans)
+  exempleHorizonEpargneAnnees: 20, // illustration : horizon d'épargne avant le départ
+  maj: "6 décembre 2026",
+  source: "Direction de la sécurité sociale (evaluation.securite-sociale.fr, suspension de la réforme, LFSS 2026) ; Service-Public.gouv.fr (âge légal de départ) ; paramètres d'illustration pédagogique, jamais une projection",
+};
+
+// ============================================================
+// V8 « longévité » (6 décembre 2026) : paramètres d'illustration de la page espérance de vie et retraite longue.
+// Durées de retraite financées et rentes visées : hypothèses pédagogiques, pas des prévisions de durée de vie.
+// ============================================================
+export const V8_LONGEVITE_DUREES = {
+  dureesAnnees: [20, 25, 30, 35], // durées de retraite financées comparées (années)
+  renteMensuelleCibleEur: 1000, // revenu mensuel visé, en euros constants
+  rendementsReelsPct: [0, 2, 4], // = V5_SCENARIOS (défavorable, médian, favorable)
+  horizonsErosionRenteAnnees: [10, 20, 30], // horizons d'érosion d'une rente non indexée
+  maj: "6 décembre 2026",
+  source: "hypothèses d'illustration pédagogique (6 décembre 2026) ; espérance de vie : INSEE, bilan démographique 2025 (données provisoires) ; âge de départ : COR, rapport de juin 2026 ; jamais une projection ni une promesse",
+};
+
+// ============================================================
+// V8 « incertitude des droits futurs » (6 décembre 2026) : paramètres d'illustration (hypothèses, pas des prévisions).
+// ============================================================
+export const V8_INCERTITUDE_ILLUSTRATION = {
+  ecartsPensionPct: [5, 10, 15], // écart hypothétique entre la pension attendue et la pension versée (% de la pension moyenne)
+  horizonEpargneAnnees: 20, // durée d'épargne du cas composite (années)
+  sousIndexationPtParAn: 1, // revalorisation hypothétique inférieure de 1 point à l'inflation, chaque année
+  anneesSousIndexation: 20, // durée de cette sous-revalorisation (années)
+  maj: "6 décembre 2026",
+  source: "hypothèses d'illustration pédagogique (6 décembre 2026), jamais une projection ni une promesse ; pension moyenne brute : DREES, Les retraités et les retraites, éd. 2026 (V5_FRANCE) ; rendements réels : V5_SCENARIOS",
+};
+
+// ============================================================
+// V8 « complémentarité répartition / capitalisation » (6 décembre 2026) : paramètres d'illustration d'un mix de revenus.
+// Hypothèses pédagogiques, jamais une projection ni une promesse. L'objectif de 70 % reprend le taux de remplacement net
+// de la France (OCDE, Pensions at a Glance 2025, carrière complète au salaire moyen) comme repère, pas comme norme.
+// ============================================================
+export const V8_COMPLEMENTARITE_MIX = {
+  revenuNetMensuelEur: 3000, // revenu d'activité net mensuel du cas composite (euros constants)
+  objectifPartRevenuPct: 70, // part du revenu d'activité que le ménage souhaite retrouver à la retraite
+  partsCapitalisationPct: [5, 15, 30], // parts du revenu visé tirées de la capitalisation, dans trois mix illustratifs
+  dureeEpargneAnnees: 25, // horizon d'épargne du cas composite (années)
+  maj: "6 décembre 2026",
+  source: "hypothèses d'illustration pédagogique (6 décembre 2026) ; objectif de 70 % repris de l'OCDE (Pensions at a Glance 2025) à titre de repère ; la pension moyenne rapportée au revenu d'activité moyen (COR, juin 2026) est appliquée au cas composite par simplification",
+};
+
+// ============================================================
+// V8 « ratio cotisants/retraités » (6 décembre 2026) : hypothèses démographiques du scénario de référence du COR.
+// ============================================================
+export const V8_RATIO_HYPOTHESES = {
+  fecondite: 1.45, // enfant par femme, atteinte dès 2028 (scénario de référence)
+  soldeMigratoireAnnuel: 150000, // personnes par an
+  anneeFecondite: 2028,
+  maj: "6 décembre 2026",
+  source: "COR, rapport annuel de juin 2026 (publié le 11 juin 2026), synthèse, hypothèses du scénario de référence",
+};
+
+// ============================================================
+// V8 « inflation et retraite » (6 décembre 2026) : revalorisation des pensions et trajectoire réelle (COR, rapport de juin 2026).
+// ============================================================
+export const V8_INFLATION_INDEXATION = {
+  revalorisationBase1erJanvier2026Pct: 0.9, // revalorisation des pensions de base au 1er janvier 2026 (%)
+  pensionMoyenneReelAnnuelPct: 0.2, // évolution annuelle de la pension moyenne en euros constants, scénario de référence du COR (%)
+  revenuActiviteReelAnnuelPct: 0.7, // évolution annuelle du revenu d'activité moyen en euros constants, même scénario (%)
+  maj: "6 décembre 2026",
+  source: "COR, rapport annuel de juin 2026 (synthèse et version complète, cor-retraites.fr) : revalorisation du 1er janvier 2026 ; projection de référence (pension moyenne +0,2 %/an en réel, revenu d'activité +0,7 %/an)",
+};
