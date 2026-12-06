@@ -492,4 +492,39 @@ export const IND_S23 = {
   source: "service-public.gouv.fr (F34982, F22414, F2329) ; impots.gouv.fr ; BOFiP BOI-IR-BASE-20-50-20 ; ASPIM (2026) ; AMF — consultés le 6 décembre 2026",
   dateConsultation: "décembre 2026",
 };
-export const IND_S24 = {};
+export const IND_S24 = {
+  // Simulateur pédagogique « écart de retraite d'un indépendant ». Aucun chiffre nouveau : tout est lu dans les blocs sourcés existants.
+  // Aucun taux de remplacement officiel n'existe pour les indépendants non libéraux (COR juin 2026, voir IND_S18) : le taux est donc ESTIMÉ
+  // par les formules des régimes (revenu constant sur la carrière, euros constants) à partir des paramètres 2026 ci-dessous, ou saisi par l'utilisateur.
+  // Sources (consultées le 6 décembre 2026) : service-public.gouv.fr F33841, F23369, F38152 ; Cnav circulaires 2025-31 et 2026-07 ;
+  // Agirc-Arrco (AGIRC_ARRCO, hypotheses.js) ; INSEE et DREES (repères de pension, IND_S18). Marge du taux et écart de rendement : PL_S30 (hypothèses pédagogiques).
+  source: "service-public.gouv.fr (F33841, F23369, F38152) ; Cnav (circulaires 2025-31, 2026-07) ; Agirc-Arrco (circulaire 2025-16) ; INSEE, DREES — consultés le 6 décembre 2026",
+  dateConsultation: "décembre 2026",
+  annee: 2026,
+  // Paramètres du moteur d'estimation (ind-simulateur.js)
+  parametres: {
+    trimestresMaxAn: IND_S05.maxTrimestresAn, // trimestres validables par an
+    revenuTrimestre: IND_S01.revenuTrimestre, // € de revenu cotisé pour valider un trimestre (2026)
+    plafondRam: IND_S18.plafondRam, // € — revenu annuel moyen plafonné au PASS 2026
+    tauxPleinPct: IND_S18.tauxPlein, // % du revenu annuel moyen
+    dureeRequise: IND_S18.dureeRequise, // trimestres, générations 1966 et suivantes
+    plafondRci1: IND_S01.plafondRci1, // € — tranche 1 du RCI
+    plafondRci2: IND_S01.plafondRci2, // € — 4 PASS
+    tauxRci1: IND_S01.tauxRci1, // % — RCI tranche 1
+    tauxRci2: IND_S01.tauxRci2, // % — RCI tranche 2
+    valeurAchatPointRci: IND_S01.valeurAchatPointRci, // € — valeur d'achat du point RCI 2026
+    valeurServicePointRci: IND_S01.valeurServicePointRci, // € par point et par an, au 1er janvier 2026
+    tauxMicroVente: IND_S03.tauxVente, // % du chiffre d'affaires — vente de marchandises (micro-social 2026)
+    tauxMicroServices: IND_S03.tauxServicesBic, // % — prestations de services BIC (micro-social 2026)
+    repartitionBasePct: IND_S03.repartitionBase, // % du forfait affecté à la retraite de base
+    repartitionComplPct: IND_S03.repartitionComplementaire, // % du forfait affecté à la retraite complémentaire
+    tauxCotisationBasePct: IND_S03.tauxCotisationRetraiteBase, // % — taux de base servant au calcul des droits
+  },
+  // Valeurs d'exemple pédagogiques (modifiables à l'écran, ni prévisions ni recommandations)
+  defauts: {
+    revenuAnnuel: IND_S18.exempleRevenuAnnuel, // € — même exemple que la page sur la pension moyenne
+    annees: IND_S18.exempleTrimestres / 4, // années de carrière à ce niveau de revenu (172 trimestres)
+    age: 45, // ans
+    ageDepart: IND_S03.ageLegal1969, // ans — âge légal des générations nées à compter de 1969
+  },
+};
