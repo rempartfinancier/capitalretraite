@@ -43,7 +43,7 @@ export default function Independants() {
             Notre cœur de métier historique reste l'accompagnement des{" "}
             <Link to="/professions-liberales">professions libérales</Link>. Après les libéraux,
             notre accompagnement s'étend aux autres travailleurs indépendants : artisans,
-            commerçants, micro-entrepreneurs et dirigeants de société. Ils partagent avec les
+            commerçants, micro-entrepreneurs et dirigeants de société, puis aux <Link to="/salaries">salariés</Link>. Ils partagent avec les
             libéraux des revenus variables, l'absence d'employeur pour cotiser à leur place et,
             souvent, une entreprise dont la cession entre dans la réflexion de fin de carrière.
           </p>

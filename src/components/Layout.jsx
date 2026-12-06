@@ -4,6 +4,7 @@ import { getMeta } from "../routes.jsx";
 import { SITE_MAJ, PILIER } from "./Parcours.jsx";
 import { plNav } from "../lib/pl-registry.js";
 import { indNav } from "../lib/ind-registry.js";
+import { salNav } from "../lib/sal-registry.js";
 
 const HUB_URL = "https://rempartfinancier.fr";
 
@@ -53,6 +54,19 @@ function Header() {
             <div className="nav-submenu">
               <Link to="/independants">Tous les indépendants</Link>
               {indNav.map((e) => (
+                <Link key={e.slug} to={e.meta.path}>
+                  {e.label}
+                </Link>
+              ))}
+            </div>
+          </div>
+          <div className="nav-dropdown">
+            <Link to="/salaries" className="nav-dropdown-toggle">
+              Salariés
+            </Link>
+            <div className="nav-submenu">
+              <Link to="/salaries">Tous les salariés</Link>
+              {salNav.map((e) => (
                 <Link key={e.slug} to={e.meta.path}>
                   {e.label}
                 </Link>
@@ -121,6 +135,7 @@ function Footer() {
             <ul>
               <li><Link to="/professions-liberales">Professions libérales</Link></li>
               <li><Link to="/independants">Indépendants</Link></li>
+              <li><Link to="/salaries">Salariés</Link></li>
               <li><Link to="/simulateur-retraite">Simulateur retraite</Link></li>
               <li><Link to="/bilan-retraite">Bilan retraite</Link></li>
               <li><Link to="/accompagnement-retraite-capitalisation">Accompagnement</Link></li>

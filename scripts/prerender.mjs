@@ -11,7 +11,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, "..");
 const dist = path.join(root, "dist");
 
-const { render, routesMeta, SITE_URL, plPublies, indPublies } = await import(
+const { render, routesMeta, SITE_URL, plPublies, indPublies, salPublies } = await import(
   path.join(root, "dist-server", "entry-server.js")
 );
 
@@ -105,6 +105,7 @@ function faqJsonLd(items) {
 const ESPACES = [
   { hub: "/professions-liberales", titre: "Professions libérales", publies: plPublies },
   { hub: "/independants", titre: "Indépendants", publies: indPublies },
+  { hub: "/salaries", titre: "Salariés", publies: salPublies },
 ];
 
 function extraJsonLd(meta, canonical) {

@@ -6,6 +6,8 @@ import ProfessionsLiberales from "./pages/ProfessionsLiberales.jsx";
 import { plEntries } from "./lib/pl-registry.js";
 import Independants from "./pages/Independants.jsx";
 import { indEntries } from "./lib/ind-registry.js";
+import Salaries from "./pages/Salaries.jsx";
+import { salEntries } from "./lib/sal-registry.js";
 
 import Home from "./pages/Home.jsx";
 import RetraiteCapitalisation from "./pages/RetraiteCapitalisation.jsx";
@@ -372,6 +374,10 @@ export default function App() {
           ))}
           <Route path="/independants" element={<Independants />} />
           {indEntries.map(({ meta, Component }) => (
+            <Route key={meta.path} path={meta.path} element={<Component />} />
+          ))}
+          <Route path="/salaries" element={<Salaries />} />
+          {salEntries.map(({ meta, Component }) => (
             <Route key={meta.path} path={meta.path} element={<Component />} />
           ))}
           <Route path="*" element={<Home />} />

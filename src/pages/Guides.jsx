@@ -4,6 +4,7 @@ import { CtaBanner } from "../components/Layout.jsx";
 import BlocLiberaux from "../components/BlocLiberaux.jsx";
 import { plPublies } from "../lib/pl-registry.js";
 import { indPublies } from "../lib/ind-registry.js";
+import { salPublies } from "../lib/sal-registry.js";
 
 // Chaque guide n'apparaît qu'une fois, classé dans sa catégorie la plus utile
 // pour un visiteur qui découvre le site. Nouveau guide → ajouter une ligne ici.
@@ -818,6 +819,12 @@ const itemsInd = indPublies
   .filter((e) => e.type !== "offre")
   .map((e) => ({ to: e.meta.path, title: e.label, text: e.resume }));
 if (itemsInd.length) categories.push({ id: "independants", name: "Indépendants", items: itemsInd });
+
+// Catégorie « Salariés » : générée depuis src/pages/sal/ (aucune ligne à ajouter ici).
+const itemsSal = salPublies
+  .filter((e) => e.type !== "offre")
+  .map((e) => ({ to: e.meta.path, title: e.label, text: e.resume }));
+if (itemsSal.length) categories.push({ id: "salaries", name: "Salariés", items: itemsSal });
 
 const CATEGORY_IDS = categories.map((c) => c.id);
 
