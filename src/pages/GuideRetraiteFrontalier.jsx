@@ -439,6 +439,13 @@ export default function GuideRetraiteFrontalier() {
             prévoyez les délais propres à chaque pays.
           </p>
 
+          <h3>Que devient mon deuxième pilier suisse (LPP) à la retraite ?</h3>
+          <p>
+            Il ne relève pas de la pension de base et suit ses propres règles : rente ou capital
+            selon le règlement de la caisse de pension, avec une fiscalité qui dépend de la
+            résidence. Demandez les conditions à votre institution de prévoyance avant de décider.
+          </p>
+
           <h2 id="synthese">Notre analyse, en synthèse</h2>
           <p>
             Une carrière en France et dans un pays voisin se traite en une démarche, mais avec
@@ -451,7 +458,11 @@ export default function GuideRetraiteFrontalier() {
             <a href="/simulateur-retraite">simulateur de retraite</a> et notre{" "}
             <a href="/guide/preparer-sa-retraite-guide-complet">guide complet pour préparer sa retraite</a>{" "}
             posent les bases. Le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>{" "}
-            permet d'articuler ces pensions avec votre épargne.
+            permet d'articuler ces pensions avec votre épargne. Si un capital doit compléter ces
+            pensions, voir <a href="/retraite-par-capitalisation">la retraite par
+            capitalisation</a> ; selon votre statut, des repères figurent aussi dans{" "}
+            <a href="/salaries">l'espace salariés</a>, <a href="/independants">l'espace
+            indépendants</a> ou <a href="/professions-liberales">l'espace professions libérales</a>.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>

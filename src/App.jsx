@@ -13,6 +13,7 @@ import Home from "./pages/Home.jsx";
 import RetraiteCapitalisation from "./pages/RetraiteCapitalisation.jsx";
 import AccompagnementCapitalisation from "./pages/AccompagnementCapitalisation.jsx";
 import CommentNousTravaillons from "./pages/CommentNousTravaillons.jsx";
+import NotreHistoire from "./pages/NotreHistoire.jsx";
 import PourQuiCapitalisation from "./pages/PourQuiCapitalisation.jsx";
 import BilanRetraite from "./pages/BilanRetraite.jsx";
 import LeadMagnetAuditAssuranceVie from "./pages/LeadMagnetAuditAssuranceVie.jsx";
@@ -344,6 +345,7 @@ export default function App() {
           <Route path="/retraite-par-capitalisation" element={<RetraiteCapitalisation />} />
           <Route path="/accompagnement-retraite-capitalisation" element={<AccompagnementCapitalisation />} />
           <Route path="/comment-nous-travaillons" element={<CommentNousTravaillons />} />
+          <Route path="/notre-histoire" element={<NotreHistoire />} />
           <Route path="/pour-qui-retraite-capitalisation" element={<PourQuiCapitalisation />} />
           <Route path="/guide/combien-coute-une-retraite-par-capitalisation" element={<GuideCoutCapitalisation />} />
           <Route path="/guide/frais-de-gestion-effet-sur-20-ans-epargne-retraite" element={<GuideFraisEffet20Ans />} />

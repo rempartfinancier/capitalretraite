@@ -41,7 +41,7 @@ export default function GuideCalendrierPreparation() {
 
           <h2 id="quand">Quand commencer à préparer sa retraite d'indépendant ?</h2>
           <Reponse>
-            Le plus tôt possible pour vérifier, et vers 45 ans pour décider. Le relevé de situation individuelle est envoyé tous les {C.periodiciteReleveAns} ans à partir de {C.ageDebutReleve} ans, et le compte retraite permet d'estimer sa future pension dès {C.ageEstimationEnLigne} ans (info-retraite.fr). À cet âge, il reste assez d'années pour agir sur la carrière comme sur l'épargne.
+            Le plus tôt possible pour vérifier, et vers 45 ans pour décider. Le relevé de situation individuelle est envoyé tous les {C.periodiciteReleveAns} ans à partir de {C.ageDebutReleve} ans, et le compte retraite permet d'estimer sa future pension dès {C.ageEstimationEnLigne} ans (info-retraite.fr, âges à confirmer). À 45 ans, il reste assez d'années pour agir.
           </Reponse>
           <p>
             Pour un indépendant, plusieurs raisons plaident pour un calendrier explicite. Les revenus varient d'une année sur l'autre, ce qui rend le nombre de trimestres et la pension moins prévisibles. Le régime de base est calculé sur les {IND_S07.meilleuresAnnees} meilleures années, et la retraite complémentaire fonctionne par points : voir <LienInd slug="regime-ssi-base-complementaire-independants" />. Enfin, un artisan, un commerçant, un micro-entrepreneur, un gérant majoritaire ou un président de SASU n'ont pas les mêmes droits : le calendrier ci-dessous est un cadre commun, à adapter à son statut.
@@ -102,6 +102,9 @@ export default function GuideCalendrierPreparation() {
           <Reponse>
             La retraite n'est pas versée automatiquement : il faut la demander {C.delaiDemandeMois} mois avant la date de départ souhaitée, en ligne, pour tous les régimes de base et complémentaires. Elle prend effet au plus tôt le premier jour du mois qui suit la réception de la demande. Âge légal et durée requise dépendent de la génération.
           </Reponse>
+          <p>
+            Le délai de {C.delaiDemandeMois} mois est celui qu'indique l'Assurance retraite pour sa propre page de demande ; il peut différer selon le régime ou la situation, et se confirme au moment de la démarche.
+          </p>
           <Tableau
             legende="Âge légal de départ selon la génération, pensions prenant effet à partir du 1er septembre 2026 (Cnav, circulaire 2026-07)"
             colonnes={["Génération", "Âge légal", "Durée d'assurance requise (trimestres)"]}
@@ -116,7 +119,7 @@ export default function GuideCalendrierPreparation() {
             Le taux plein est acquis automatiquement à {IND_S07.ageTauxPleinAuto} ans. Avant, il faut la durée requise ({IND_S07.dureeRequise} trimestres pour les générations nées à partir de 1966), sinon une décote de {fr(IND_S07.decotePctParTrimestre, 2)} % par trimestre manquant s'applique, dans la limite de {IND_S07.decoteMaxTrimestres} trimestres. Un cumul avec une activité reste possible, sous conditions.
           </Reponse>
           <p>
-            Pour les retraites prenant effet à compter du {IND_S12.dateReforme}, entre l'âge légal et {IND_S12.age67} ans, la pension est réduite de {IND_S12.reductionPct} % du dépassement d'un seuil annuel de {euros(IND_S12.seuil2027)} de revenus d'activité et de remplacement (Assurance retraite et Service-public, décembre 2026). Le choix de continuer à travailler change donc le calendrier : voir <LienInd slug="cumul-emploi-retraite-independant" />. Les réformes en cours et leurs dates sont suivies dans <LienInd slug="actualites-reformes-retraite-independants" />.
+            Pour les retraites prenant effet à compter du {IND_S12.dateReforme}, entre l'âge légal et {IND_S12.age67} ans, la pension est réduite de {IND_S12.reductionPct} % du dépassement d'un seuil annuel de {euros(IND_S12.seuil2027)} de revenus d'activité et de remplacement (Assurance retraite et Service-public, décembre 2026, sous réserve des textes réglementaires d'application). Le choix de continuer à travailler change donc le calendrier : voir <LienInd slug="cumul-emploi-retraite-independant" />. Les réformes en cours et leurs dates sont suivies dans <LienInd slug="actualites-reformes-retraite-independants" />.
           </p>
           <p>
             Le départ lui-même ne clôt pas la préparation : l'ordre de retrait de l'épargne, la fiscalité de sortie et la protection du conjoint se préparent avant la liquidation. Pour la protection du conjoint, voir <LienInd slug="protection-conjoint-independant" />.
@@ -161,8 +164,8 @@ export default function GuideCalendrierPreparation() {
               { label: "Assurance retraite — Les démarches pour la retraite", url: "https://www.lassuranceretraite.fr/portail-info/home/actif/age-depart/demarches-retraite.html" },
               { label: "Service-public — Âge légal de départ à la retraite (fiche F14043)", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F14043" },
               { label: "Service-public — Retraite des artisans et commerçants (fiche F33841)", url: "https://entreprendre.service-public.gouv.fr/vosdroits/F33841" },
-              { label: "Cnav — circulaire 2026-07 (âge légal et durée requise)", url: "https://www.legislation.lassuranceretraite.fr/" },
-              { label: "impots.gouv.fr — Cession d'entreprise individuelle pour départ à la retraite", url: "https://www.impots.gouv.fr/" },
+              { label: "Cnav — circulaire 2026-07 (âge légal et durée requise ; recherche à effectuer sur le site de la législation)", url: "https://www.legislation.lassuranceretraite.fr/" },
+              { label: "impots.gouv.fr — fiches sur la cession d'entreprise individuelle pour départ à la retraite (recherche sur le site)", url: "https://www.impots.gouv.fr/" },
             ]}
             consultees="décembre 2026"
           />

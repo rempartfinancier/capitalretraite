@@ -98,7 +98,7 @@ export const FAQ = [
   },
   {
     q: "Combien coûte, en effort mensuel, le fait de commencer tard ?",
-    a: `Non, mais l'effort doit être plus élevé. Pour atteindre le capital qu'un plan de ${N + retard} ans aurait constitué à ${euros(V)} par mois, il faudrait verser environ ${euros(versTard)} par mois pendant ${N} ans dans nos hypothèses, soit ${fmt(versTard / V)} fois plus. Commencer tard reste préférable à ne pas commencer.`,
+    a: `Nettement plus. Pour atteindre le capital qu'un plan de ${N + retard} ans aurait constitué à ${euros(V)} par mois, il faudrait verser environ ${euros(versTard)} par mois pendant ${N} ans dans nos hypothèses, soit ${fmt(versTard / V)} fois plus. Commencer tard reste préférable à ne pas commencer.`,
   },
   {
     q: "Peut-on tout placer sur un fonds en euros pour la retraite ?",
@@ -345,6 +345,9 @@ export default function GuideSeptErreursCapitalisation() {
           </ol>
           <p>
             Pour tester vos hypothèses, utilisez notre <a href="/simulateur-retraite">simulateur retraite</a>.
+            Selon votre statut, les enveloppes et plafonds diffèrent : voir les espaces{" "}
+            <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a>.
           </p>
 
           <PourQui

@@ -53,6 +53,25 @@ const lignesExemple = ["defavorable", "median", "favorable"].map((k) => {
   ];
 });
 
+// Bornes de l'effort mensuel entre scénarios (valeurs issues du calcul ci-dessus)
+const versementsBruts = ["defavorable", "median", "favorable"].map((k) => {
+  const s = V5_SCENARIOS[k];
+  return versementPourCapital(
+    capitalPourRente(COMPLEMENT, s.rendementReelPct, DUREE),
+    s.rendementReelPct,
+    ANNEES_EPARGNE,
+  );
+});
+const versementMin = Math.min(...versementsBruts);
+const versementMax = Math.max(...versementsBruts);
+const rapportEffort = versementMax / versementMin;
+const ecartNiveauVie =
+  COR.niveauDeVieRelatifRetraitesPct[2023] - COR.niveauDeVieRelatifRetraitesPct[2070];
+const ecartProductivite =
+  COR.soldeProjete2070Variantes.productivite07 - COR.soldeProjete2070Variantes.productivite04;
+const ecartProductivitePoints =
+  COR.scenariosProductivite[1] - COR.scenariosProductivite[0];
+
 const SOMMAIRE = [
   ["reponse", "La répartition est-elle en danger ?"],
   ["cor", "Que dit le COR dans son rapport de juin 2026 ?"],
@@ -274,8 +293,8 @@ export default function GuideRepartitionEnDanger() {
           />
           <p>
             Le COR le précise dans ses rapports : ses chiffres sont des projections conditionnelles
-            à des hypothèses, non des prévisions. Un écart de 0,3 point de productivité annuelle déplace le
-            solde 2070 d'environ 0,7 point de PIB (de {n1(COR.soldeProjetePtPib[2070])} à{" "}
+            à des hypothèses, non des prévisions. Un écart de {n1(ecartProductivitePoints)} point de productivité annuelle déplace le
+            solde 2070 d'environ {n1(Math.abs(ecartProductivite))} point de PIB (de {n1(COR.soldeProjetePtPib[2070])} à{" "}
             {n1(COR.soldeProjete2070Variantes.productivite04)} ou {n1(COR.soldeProjete2070Variantes.productivite10)}), selon le COR.
           </p>
 
@@ -318,7 +337,7 @@ export default function GuideRepartitionEnDanger() {
             pensions progresseraient moins vite que les salaires, et le niveau de vie relatif des
             retraités baisserait, de {n1(COR.niveauDeVieRelatifRetraitesPct[2023])} % en 2023 à{" "}
             {n1(COR.niveauDeVieRelatifRetraitesPct[2070])} % en 2070 dans le scénario de référence
-            (environ 10 points). Cela ne signifie pas une baisse du montant nominal
+            (environ {Math.round(ecartNiveauVie)} points). Cela ne signifie pas une baisse du montant nominal
             des pensions, mais une évolution du niveau relatif.
           </p>
           <p>
@@ -377,7 +396,9 @@ export default function GuideRepartitionEnDanger() {
               {euros(COMPLEMENT)} par mois en euros constants (pouvoir d'achat d'aujourd'hui) ;
               versé de {AGE_DEPART} ans pendant {DUREE} ans ; épargne débutée à {AGE_DEBUT} ans, versements
               mensuels constants pendant {ANNEES_EPARGNE} ans ; rendement réel net de frais et
-              d'inflation constant, de 0 %, 2 % ou 4 % selon le scénario ; avant fiscalité. Ces scénarios
+              d'inflation constant, de {n1(V5_SCENARIOS.defavorable.rendementReelPct)} %,{" "}
+              {n1(V5_SCENARIOS.median.rendementReelPct)} % ou {n1(V5_SCENARIOS.favorable.rendementReelPct)} %
+              selon le scénario ; avant fiscalité. Ces scénarios
               ne sont ni des prévisions ni des promesses.
             </p>
           </div>
@@ -388,7 +409,8 @@ export default function GuideRepartitionEnDanger() {
           />
           <p>
             L'écart entre scénarios est le risque propre à la capitalisation : l'effort à fournir
-            varie de 75 € à 200 € par mois, soit près de trois fois plus. Il illustre pourquoi il
+            varie de {euros(versementMin)} à {euros(versementMax)} par mois, soit environ{" "}
+            {n1(rapportEffort)} fois plus. Il illustre pourquoi il
             peut être utile de tester l'effort dans plusieurs scénarios, y compris défavorable, et de
             le réviser régulièrement. Pour d'autres
             âges et revenus, voir{" "}
@@ -455,8 +477,9 @@ export default function GuideRepartitionEnDanger() {
             écrit à l'avance, puisque les règles peuvent changer par plusieurs leviers. Pour un
             futur retraité, la posture utile n'est ni l'alarme ni l'indifférence : connaître ses
             droits, estimer l'écart avec son revenu actuel, puis décider, selon sa situation, d'une
-            épargne complémentaire proportionnée et diversifiée. Un échange avec un conseiller peut
-            aider à structurer cette démarche.
+            épargne complémentaire proportionnée et diversifiée. Cette épargne, investie, comporte un risque de perte
+            en capital et aucun rendement n'est garanti. Un échange avec un conseiller peut aider à
+            structurer cette démarche.
           </p>
 
           <LiensConnexes
@@ -467,6 +490,10 @@ export default function GuideRepartitionEnDanger() {
               ["/guide/estimer-sa-pension-retraite-taux-de-remplacement", "Estimer sa pension et son taux de remplacement"],
               ["/guide/age-de-depart-retraite-trimestres-duree-assurance", "Âge de départ, trimestres, durée d'assurance"],
               ["/simulateur-retraite", "Simulateur de retraite"],
+              ["/retraite-par-capitalisation", "Retraite par capitalisation"],
+              ["/salaries", "Espace salariés"],
+              ["/independants", "Espace indépendants"],
+              ["/professions-liberales", "Espace professions libérales"],
             ]}
           />
 

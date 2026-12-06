@@ -538,6 +538,14 @@ export default function GuideDemandeRetraiteDemarches() {
             entre deux dates.
           </p>
 
+          <h3>Que se passe-t-il si ma demande est déposée trop tard ?</h3>
+          <p>
+            Le départ n'est pas refusé, mais le premier versement peut être décalé le temps que
+            les caisses instruisent le dossier. Les pensions ne sont en principe pas perdues, mais
+            une trésorerie de transition évite de devoir racheter une assurance-vie ou débloquer
+            un PER dans de mauvaises conditions.
+          </p>
+
           <h2 id="synthese">Notre analyse, en synthèse</h2>
           <p>
             La demande de retraite est une formalité simple, mais elle s'inscrit dans un calendrier
@@ -561,6 +569,8 @@ export default function GuideDemandeRetraiteDemarches() {
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
           <ul>
+            <li><a href="/retraite-par-capitalisation">Retraite par capitalisation : compléter sa pension</a></li>
+            <li>Espaces dédiés : <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a>, <a href="/professions-liberales">professions libérales</a></li>
             <li><a href="/guide/verifier-releve-de-carriere-retraite">Relevé de carrière : comment le vérifier et le corriger</a></li>
             <li><a href="/guide/age-de-depart-retraite-trimestres-duree-assurance">Âge de départ, trimestres et durée d'assurance</a></li>
             <li><a href="/guide/liquider-son-per-a-la-retraite-demarche">Liquider son PER à la retraite : la démarche</a></li>

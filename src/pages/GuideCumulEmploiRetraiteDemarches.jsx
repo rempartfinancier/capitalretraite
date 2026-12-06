@@ -486,6 +486,9 @@ export default function GuideCumulEmploiRetraiteDemarches() {
               performances futures.
             </p>
           </div>
+          <p>
+            Pour prolonger cette lecture : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a> et l'<a href="/salaries">espace salariés</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+          </p>
           <AuthorBox />
           <RiskNotice />
         </div>

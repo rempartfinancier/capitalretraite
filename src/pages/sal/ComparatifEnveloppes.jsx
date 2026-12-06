@@ -102,7 +102,7 @@ export default function ComparatifEnveloppes() {
 
           <h2 id="sortie">Quelle fiscalité à la sortie pour chaque enveloppe ?</h2>
           <Reponse>
-            À la sortie, le PER taxe le capital déduit au barème de l'impôt sur le revenu et les gains au prélèvement forfaitaire. L'assurance-vie allège la taxation des gains après {AV_RACHAT.dureeTauxReduitAnnees} ans. Le PEA exonère d'impôt sur le revenu les gains après {FISCALITE.peaExonerationIRApres} ans, hors prélèvements sociaux. SCPI et LMNP relèvent du régime des plus-values immobilières.
+            À la sortie, le PER taxe le capital déduit au barème de l'impôt sur le revenu et les gains au prélèvement forfaitaire. L'assurance-vie allège la taxation des gains après {AV_RACHAT.dureeTauxReduitAnnees} ans. Le PEA exonère d'impôt les gains après {FISCALITE.peaExonerationIRApres} ans, hors prélèvements sociaux. SCPI et LMNP relèvent des plus-values immobilières.
           </Reponse>
           <Tableau
             legende={`Sortie — règles générales lues en ${C.dateConsultation} ; les prélèvements sociaux varient selon l'enveloppe`}
@@ -130,12 +130,12 @@ export default function ComparatifEnveloppes() {
               ],
               [
                 "Épargne salariale",
-                "PEE : gains exonérés d'impôt sur le revenu après le délai de blocage, hors prélèvements sociaux. PER collectif : règles du PER, avec un régime propre aux sommes issues de la participation et de l'intéressement",
+                "PEE : gains exonérés d'impôt sur le revenu après le délai de blocage, hors prélèvements sociaux. PER collectif : règles du PER, avec un régime propre aux sommes issues de la participation et de l'intéressement (détail sur la fiche Service-public F34982)",
               ],
             ]}
           />
           <p>
-            Fiscalité, taux et conditions peuvent évoluer : vérifiez-les à la date de votre opération. L'exonération du PEA ne concerne que l'impôt sur le revenu, et la sortie d'un PER varie selon l'origine des versements (voir <LienSal slug="per-individuel-salarie" />).
+            Fiscalité, taux et conditions peuvent évoluer : vérifiez-les à la date de votre opération. Les taux de prélèvements sociaux (assurance-vie et revenus fonciers d'une part, PER et PEA d'autre part) sont ceux relevés en décembre 2026 ; ils se contrôlent sur la fiche Service-public F2329. Pour le PEA, le plafond de versements et la clôture en cas de retrait avant cinq ans comportent des exceptions légales, à lire sur la fiche Service-public consacrée au PEA. Pour le LMNP, la date d'application de la réintégration des amortissements et d'éventuels amendements ultérieurs se confirment sur le BOFiP. L'exonération du PEA ne concerne que l'impôt sur le revenu, et la sortie d'un PER varie selon l'origine des versements (voir <LienSal slug="per-individuel-salarie" />).
           </p>
 
           <h2 id="liquidite">Que comparer côté disponibilité, risques et frais ?</h2>

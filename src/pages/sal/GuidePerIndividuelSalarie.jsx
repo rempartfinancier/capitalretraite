@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../../components/Layout.jsx";
 import { ARetenir, Definition, EnBref, FaqSection, Reponse, Sommaire, Sources, Tableau } from "../../components/Contenu.jsx";
 import { EncadreConformiteSal, EnTeteSal, LiensSal, LienSal } from "../../components/Sal.jsx";
-import { FRAIS_TYPES, PER_PLAFOND, PER_PLAFOND_EXEMPLES, V3_PER_TRANSFERT, euros } from "../../components/hypotheses.js";
+import { FISCALITE, FRAIS_TYPES, PER_PLAFOND, PER_PLAFOND_EXEMPLES, V3_PER_TRANSFERT, euros } from "../../components/hypotheses.js";
 import { SAL_S09 as C } from "../../components/hypotheses-sal.js";
 import meta from "./GuidePerIndividuelSalarie.meta.js";
 
@@ -83,7 +83,7 @@ export default function GuidePerIndividuelSalarie() {
 
           <h2 id="gestion">Gestion libre ou pilotée : que choisir ?</h2>
           <Reponse>
-            En gestion libre, le titulaire choisit lui-même les supports et en suit l'allocation. En gestion pilotée, le gestionnaire répartit l'épargne selon un profil et réduit progressivement la part des supports risqués à l'approche de la retraite. La gestion pilotée est le mode proposé par défaut à celui qui ne choisit pas.
+            En gestion libre, le titulaire choisit lui-même les supports et en suit l'allocation. En gestion pilotée, le gestionnaire répartit l'épargne selon un profil et réduit progressivement la part des supports risqués à l'approche de la retraite. Elle est le mode par défaut (Code monétaire et financier, art. L. 224-3 et suivants).
           </Reponse>
           <p>
             Aucun des deux modes ne garantit le capital sur les supports en unités de compte ou en fonds : la valeur peut baisser. La gestion pilotée délègue l'allocation, avec un coût de mandat en plus des frais des supports ; la gestion libre suppose du temps et une connaissance des supports. Le profil, l'horizon, la tolérance à la perte et la situation d'ensemble du foyer déterminent le choix, qui peut évoluer. Pour comparer des offres, voir <Link to="/guide/quel-est-le-meilleur-per">quel est le meilleur PER</Link>.
@@ -102,7 +102,7 @@ export default function GuidePerIndividuelSalarie() {
             ]}
           />
           <p>
-            Ces fourchettes sont des ordres de grandeur observés sur des grilles publiques : chaque contrat a ses conditions. Le surcoût d'un mandat de gestion pilotée est de {FRAIS_TYPES.gestionPiloteeSurcout.min} % à {FRAIS_TYPES.gestionPiloteeSurcout.max} % par an dans les offres observées, auquel s'ajoutent les frais des fonds sous-jacents. Un écart annuel de quelques dixièmes de point, répété sur la durée de détention, peut peser sensiblement sur le capital final.
+            Ces fourchettes sont des estimations (ordres de grandeur relevés sur des grilles publiques en 2026) : chaque contrat a ses conditions, et seules la notice et le document d'informations clés du contrat font foi. Le surcoût d'un mandat de gestion pilotée est de {FRAIS_TYPES.gestionPiloteeSurcout.min} % à {FRAIS_TYPES.gestionPiloteeSurcout.max} % par an dans les offres observées, auquel s'ajoutent les frais des fonds sous-jacents. Un écart annuel de quelques dixièmes de point, répété sur la durée de détention, peut peser sensiblement sur le capital final.
           </p>
 
           <h2 id="deblocage">Dans quels cas débloquer son PER avant la retraite ?</h2>
@@ -110,7 +110,7 @@ export default function GuidePerIndividuelSalarie() {
             Cinq situations ouvrent un déblocage : décès du conjoint ou du partenaire de Pacs, invalidité, surendettement, expiration des droits à l'assurance chômage et cessation d'activité non salariée après liquidation judiciaire. L'achat de la résidence principale permet aussi de sortir les droits issus de versements volontaires, sous conditions.
           </Reponse>
           <p>
-            Le déblocage se fait en capital. Le traitement fiscal dépend de l'origine des sommes (versements déduits ou non, gains) : le rachat pour l'achat de la résidence principale suit des règles distinctes de celles des cinq autres cas. Un justificatif est demandé par le gestionnaire. En dehors de ces cas, les sommes restent bloquées jusqu'à la retraite : c'est la contrepartie de l'avantage fiscal.
+            Le déblocage se fait en capital. Le traitement fiscal dépend de l'origine des sommes (versements déduits ou non, gains) : le rachat pour l'achat de la résidence principale suit des règles distinctes de celles des cinq autres cas. Un justificatif est demandé par le gestionnaire. Pour l'achat de la résidence principale, les conditions précises (nature des droits concernés, justificatifs) sont à vérifier dans la fiche Service-public F34982 avant toute demande. En dehors de ces cas, les sommes restent bloquées jusqu'à la retraite : c'est la contrepartie de l'avantage fiscal.
           </p>
 
           <h2 id="sortie">Sortie en capital ou en rente : que prévoit le PER ?</h2>
@@ -118,7 +118,11 @@ export default function GuidePerIndividuelSalarie() {
             À la retraite, les droits issus de versements volontaires peuvent être récupérés en capital, en une fois ou de façon fractionnée, en rente viagère ou en combinant les deux. Une partie des sommes issues de certains versements obligatoires d'entreprise doit en revanche sortir en rente. La fiscalité varie selon le choix et selon la déduction faite à l'entrée.
           </Reponse>
           <p>
-            Le capital sur versements déduits est imposé au barème de l'impôt sur le revenu, et les gains à la flat tax ({"12,8 %"} d'impôt, auxquels s'ajoutent les prélèvements sociaux) ; si les versements n'ont pas été déduits, seuls les gains sont imposés. La rente suit le régime des rentes viagères à titre gratuit ou onéreux selon l'origine des droits. Le détail est dans <Link to="/guide/fiscalite-sortie-per">fiscalité de sortie du PER</Link>. Pour situer cette épargne parmi les revenus de la retraite d'un cadre, voir <LienSal slug="cadres-retraite-agirc-arrco-epargne" />.
+            Le capital sur versements déduits est imposé au barème de l'impôt sur le revenu, et les gains au prélèvement forfaitaire ({FISCALITE.pfuIR.toLocaleString("fr-FR")} % d'impôt, auxquels s'ajoutent les prélèvements sociaux, de {FISCALITE.prelevementsSociaux.per.toLocaleString("fr-FR")} % selon la loi de financement de la sécurité sociale pour 2026, taux à reconfirmer sur service-public.gouv.fr) ; si les versements n'ont pas été déduits, seuls les gains sont imposés. La rente issue de versements déduits est en principe imposée comme une pension ; celle issue de versements non déduits suit le régime des rentes viagères à titre onéreux, avec une fraction imposable selon l'âge au premier versement (à confirmer sur la fiche officielle avant tout choix). Le détail est dans <Link to="/guide/fiscalite-sortie-per">fiscalité de sortie du PER</Link>. Pour situer cette épargne parmi les revenus de la retraite d'un cadre, voir <LienSal slug="cadres-retraite-agirc-arrco-epargne" />.
+          </p>
+
+          <p>
+            En cas de décès du titulaire avant la sortie, le sort des sommes dépend de la forme du plan : un PER assurantiel transmet l'épargne aux bénéficiaires désignés dans la clause du contrat, avec un régime fiscal propre aux contrats d'assurance ; un PER en compte-titres entre dans la succession. Les règles applicables sont à lire dans la notice du contrat et sur service-public.gouv.fr.
           </p>
 
           <h2 id="transfert">Peut-on transférer son PER individuel ?</h2>
@@ -126,7 +130,7 @@ export default function GuidePerIndividuelSalarie() {
             Oui, vers un autre PER individuel ou un PER d'entreprise, sans perdre les avantages du plan. Les frais de transfert sont plafonnés à {V3_PER_TRANSFERT.fraisMaxPctAvantAnnees} % des droits avant {V3_PER_TRANSFERT.anneesFraisNuls} ans de détention, puis nuls. Le gestionnaire d'origine dispose d'un délai légal de {V3_PER_TRANSFERT.delaiLegalMois} mois pour effectuer le transfert.
           </Reponse>
           <p>
-            Le salarié qui change d'employeur peut garder son plan individuel : il n'est pas lié au contrat de travail. Un transfert vers le plan d'entreprise peut en revanche changer les possibilités d'abondement ou de sortie : voir <LienSal slug="comparatif-per-individuel-collectif-article-83" />.
+            Les frais de transfert et le délai indiqués sont les valeurs retenues par le site pour décembre 2026 (Code monétaire et financier, art. L. 224-6) ; la notice du contrat de départ précise les conditions applicables. Le salarié qui change d'employeur peut garder son plan individuel : il n'est pas lié au contrat de travail. Un transfert vers le plan d'entreprise peut en revanche changer les possibilités d'abondement ou de sortie : voir <LienSal slug="comparatif-per-individuel-collectif-article-83" />.
           </p>
 
           <h2 id="situer">PER individuel, collectif ou article 83 : comment s'y retrouver ?</h2>
@@ -154,7 +158,7 @@ export default function GuidePerIndividuelSalarie() {
               { label: "Service-public — Déduction des versements sur un PER, fiche F14709", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F14709" },
               { label: "Légifrance — Code général des impôts, art. 163 quatervicies", url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041468452" },
               { label: "Légifrance — Code monétaire et financier, art. L. 224-1 et suivants", url: "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072026/LEGISCTA000038601646/" },
-              { label: "Légifrance — arrêté du 22 décembre 2025 (plafond de la sécurité sociale 2026)", url: "https://www.legifrance.gouv.fr/" },
+              { label: "Légifrance — arrêté fixant le plafond de la sécurité sociale 2026 (à rechercher par intitulé)", url: "https://www.legifrance.gouv.fr/" },
             ]}
             consultees="décembre 2026"
           />
@@ -168,6 +172,8 @@ export default function GuidePerIndividuelSalarie() {
               "cadres-retraite-agirc-arrco-epargne",
             ]}
             autres={[
+              ["/salaries", "Espace salariés"],
+              ["/bilan-retraite", "Bilan retraite"],
               ["/simulateur-retraite", "Simulateur retraite"],
               ["/guide/faut-il-ouvrir-un-per", "Faut-il ouvrir un PER ?"],
               ["/guide/quel-est-le-meilleur-per", "Quel est le meilleur PER ?"],

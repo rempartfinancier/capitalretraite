@@ -125,9 +125,9 @@ export default function StrategieDecumulation() {
           </p>
           <p>
             Deux options viennent moduler le contrat. La <strong>réversion</strong>, déjà évoquée, se paramètre ici : vous désignez le bénéficiaire — le conjoint le plus souvent — et la part de la rente qui lui sera reversée après votre décès. Les <strong>annuités garanties</strong> : l'assureur s'engage à verser la rente pendant un nombre minimal d'années, à vos bénéficiaires si vous décédez avant ce terme. Ces protections ont un coût implicite : à capital égal, elles abaissent le taux de conversion de départ. Quant à la fiscalité de la rente, elle dépend entièrement de son origine (PER, assurance-vie, PEA, capital personnel) — les régimes sont récapitulés plus bas dans la fiscalité comparative des sorties. Notre guide{" "}
-            <a href="/guide/inconvenients-rente-viagere">
+            <Link to="/guide/inconvenients-rente-viagere">
               les inconvénients de la rente viagère
-            </a>{" "}
+            </Link>{" "}
             détaille les limites de ce choix irréversible, souvent minimisées ailleurs.
           </p>
           <div className="note">
@@ -162,13 +162,13 @@ export default function StrategieDecumulation() {
             {euros(retraitMensuelRegle4)} par mois. C'est un repère de discussion, pas une garantie :
             construit sur des données américaines passées, il ne se transpose pas tel quel à la
             France ni à l'avenir. Notre guide{" "}
-            <a href="/guide/combien-retirer-par-mois-capital-retraite">
+            <Link to="/guide/combien-retirer-par-mois-capital-retraite">
               combien retirer par mois d'un capital retraite
-            </a>{" "}
+            </Link>{" "}
             en détaille les limites et teste plusieurs taux. À titre de comparaison, la même somme
             de {euros(RENTE_VIAGERE.capitalIllustratif)} convertie en rente à 65 ans donnerait environ{" "}
             {euros(renteAnnuelleDefaut)} par an au taux médian (voir{" "}
-            <a href="/guide/rente-viagere-calcul-montant-taux-de-conversion">le calcul du montant d'une rente</a>
+            <Link to="/guide/rente-viagere-calcul-montant-taux-de-conversion">le calcul du montant d'une rente</Link>
             ), avec un capital définitivement cédé.
           </p>
           <TableRenteVsRetraits />
@@ -176,9 +176,9 @@ export default function StrategieDecumulation() {
           <h3>Rente, retraits programmés ou une combinaison des deux ?</h3>
           <p>
             Les deux logiques ne s'excluent pas : convertir une fraction du capital en rente pour sécuriser un socle de revenus, et piloter le reste en retraits programmés, est une combinaison possible, dont la pertinence s'évalue au cas par cas. Notre guide{" "}
-            <a href="/guide/rente-viagere-ou-retraits-programmes">
+            <Link to="/guide/rente-viagere-ou-retraits-programmes">
               rente viagère ou retraits programmés : comment choisir
-            </a>{" "}
+            </Link>{" "}
             reprend ce comparatif chiffré en détail. Le tableau suivant résume l'arbitrage.
           </p>
           <table>
@@ -239,9 +239,9 @@ export default function StrategieDecumulation() {
             se fractionner sur plusieurs années pour lisser l'impôt. Sortir de la mauvaise
             enveloppe en premier, ou tout sortir la même année, peut coûter plusieurs points de
             fiscalité — de manière parfaitement évitable. Notre guide{" "}
-            <a href="/guide/a-quel-age-recuperer-son-capital-retraite">
+            <Link to="/guide/a-quel-age-recuperer-son-capital-retraite">
               à quel âge récupérer son capital retraite
-            </a>{" "}
+            </Link>{" "}
             dresse le calendrier enveloppe par enveloppe.
           </p>
 
@@ -256,26 +256,26 @@ export default function StrategieDecumulation() {
           <h2 id="ordre">L'ordre de décaissement : par quelle enveloppe commencer ?</h2>
           <p>
             C'est la question la plus structurante de la décumulation — et la moins souvent posée. À patrimoine identique, l'ordre dans lequel on puise dans ses enveloppes peut sensiblement alourdir ou alléger la facture fiscale d'une retraite entière, et changer ce qui restera aux héritiers. Un ordre revient fréquemment dans nos analyses ; il est indicatif, jamais universel, et se vérifie au cas par cas. Notre guide{" "}
-            <a href="/guide/ordre-de-decaissement-retraite">
+            <Link to="/guide/ordre-de-decaissement-retraite">
               l'ordre de décaissement : l'erreur qui coûte cher
-            </a>{" "}
+            </Link>{" "}
             reprend ce raisonnement avec un scénario chiffré complet.
           </p>
           <h3>1. Le PEA d'abord : une enveloppe à consommer de son vivant</h3>
           <p>
-            Le PEA ne survit pas à son titulaire : au décès, il est clôturé d'office, les prélèvements sociaux (prélevés au taux applicable au PEA, {pct(FISCALITE.prelevementsSociaux.pea)} depuis la LFSS 2026, en vigueur en {HYPOTHESES_MAJ}) sont dus sur l'ensemble des plus-values, et les titres entrent dans la succession sans abattement propre à l'enveloppe. Un plan patiemment rempli pendant vingt ans ne transmet donc aucun avantage. Notre analyse : autant le consommer soi-même, en premier, pour financer les premières années de retraite — d'autant que ses retraits sont exonérés d'impôt sur le revenu après {FISCALITE.peaExonerationIRApres} ans. Nous détaillons cette mécanique dans notre page <a href="/strategies/pea-retraite">PEA et retraite</a>.
+            Le PEA ne survit pas à son titulaire : au décès, il est clôturé d'office, les prélèvements sociaux (prélevés au taux applicable au PEA, {pct(FISCALITE.prelevementsSociaux.pea)} depuis la LFSS 2026, en vigueur en {HYPOTHESES_MAJ}) sont dus sur l'ensemble des plus-values, et les titres entrent dans la succession sans abattement propre à l'enveloppe. Un plan patiemment rempli pendant vingt ans ne transmet donc aucun avantage. Notre analyse : autant le consommer soi-même, en premier, pour financer les premières années de retraite — d'autant que ses retraits sont exonérés d'impôt sur le revenu après {FISCALITE.peaExonerationIRApres} ans. Nous détaillons cette mécanique dans notre page <Link to="/strategies/pea-retraite">PEA et retraite</Link>.
           </p>
           <h3>2. L'assurance-vie ensuite : utiliser l'abattement annuel, chaque année</h3>
           <p>
             Après 8 ans, les gains compris dans vos rachats bénéficient chaque année d'un abattement de {euros(FISCALITE.avAbattementAnnuelSeul)} pour une personne seule et {euros(FISCALITE.avAbattementAnnuelCouple)} pour un couple soumis à imposition commune (barème en vigueur en {HYPOTHESES_MAJ}). Ce droit se renouvelle chaque année civile : étaler ses rachats sur dix ans, c'est utiliser l'abattement dix fois, là où un rachat unique ne le mobilise qu'une seule fois.
           </p>
           <p>
-            Illustration : un couple retire 15 000 € par an d'un contrat de plus de 8 ans, dont 9 000 € de gains — le reste correspond aux versements, qui ne sont jamais imposés au rachat. Ces 9 000 € de gains tiennent sous l'abattement de {euros(FISCALITE.avAbattementAnnuelCouple)} : zéro impôt sur le revenu ; seuls les prélèvements sociaux restent dus sur les gains (pour la part qui n'a pas déjà été prélevée chaque année, comme c'est le cas des intérêts du fonds en euros), au taux de {pct(FISCALITE.prelevementsSociaux.assuranceVie)} propre à l'assurance-vie (non concerné par la hausse LFSS 2026), soit au plus {euros((9000 * FISCALITE.prelevementsSociaux.assuranceVie) / 100)} dans cet exemple. Répétée chaque année, l'opération produit un revenu régulier très faiblement fiscalisé. Notre page <a href="/strategies/assurance-vie-retraite">assurance-vie et retraite</a> approfondit cette stratégie de rachats étalés.
+            Illustration : un couple retire 15 000 € par an d'un contrat de plus de 8 ans, dont 9 000 € de gains — le reste correspond aux versements, qui ne sont jamais imposés au rachat. Ces 9 000 € de gains tiennent sous l'abattement de {euros(FISCALITE.avAbattementAnnuelCouple)} : zéro impôt sur le revenu ; seuls les prélèvements sociaux restent dus sur les gains (pour la part qui n'a pas déjà été prélevée chaque année, comme c'est le cas des intérêts du fonds en euros), au taux de {pct(FISCALITE.prelevementsSociaux.assuranceVie)} propre à l'assurance-vie (non concerné par la hausse LFSS 2026), soit au plus {euros((9000 * FISCALITE.prelevementsSociaux.assuranceVie) / 100)} dans cet exemple. Répétée chaque année, l'opération produit un revenu régulier très faiblement fiscalisé. Notre page <Link to="/strategies/assurance-vie-retraite">assurance-vie et retraite</Link> approfondit cette stratégie de rachats étalés.
           </p>
           <h3>3. Le PER en dernier : une fiscalité qui n'expire pas, une transmission qui reste avantageuse</h3>
           {/* À VÉRIFIER : assiette exacte du régime après 70 ans pour le PER assurantiel (Service-Public F34982 : « épargne et gains » soumis après abattement de 30 500 €) vs art. 757 B classique (primes seules). */}
           <p>
-            La fiscalité de sortie du PER ne s'éteint jamais : la part correspondant aux versements déduits reste imposée au barème de l'impôt sur le revenu, que vous sortiez à 65, 75 ou 85 ans — attendre ne coûte donc rien fiscalement. Sortir une somme importante en une seule année peut au contraire faire grimper la TMI et annuler une partie du bénéfice du report d'imposition (la déduction obtenue à l'entrée n'est pas un cadeau, mais un impôt différé). Au décès, en revanche, un PER assurantiel — souscrit auprès d'un assureur, par opposition au PER bancaire, simple compte-titres — se transmet avec des abattements successoraux comparables à ceux de l'assurance-vie, sans que la déduction d'entrée soit reprise. Attention toutefois : pour le PER, c'est l'âge au décès qui compte, et non l'âge des versements. Avant 70 ans, chaque bénéficiaire profite d'un abattement de {euros(TRANSMISSION.abattementSuccessionAvParBeneficiaire)} ; après 70 ans, les sommes sont soumises aux droits de succession après un abattement global de {euros(TRANSMISSION.abattementSuccessionAvApres70Collectif)}, partagé entre les bénéficiaires (fiche F34982 de Service-Public). Un PER gardé « pour la fin » sera souvent transmis après 70 ans, sous ce second régime, moins favorable. Notre analyse : le PER se garde volontiers pour la fin — il continue de faire travailler le capital, et c'est au décès qu'il déploie ses atouts successoraux, pleinement avant 70 ans, de façon plus limitée au-delà. Le détail figure dans nos pages <a href="/strategies/per">PER</a> et <a href="/guide/fiscalite-sortie-per">fiscalité de sortie du PER</a>.
+            La fiscalité de sortie du PER ne s'éteint jamais : la part correspondant aux versements déduits reste imposée au barème de l'impôt sur le revenu, que vous sortiez à 65, 75 ou 85 ans — attendre ne coûte donc rien fiscalement. Sortir une somme importante en une seule année peut au contraire faire grimper la TMI et annuler une partie du bénéfice du report d'imposition (la déduction obtenue à l'entrée n'est pas un cadeau, mais un impôt différé). Au décès, en revanche, un PER assurantiel — souscrit auprès d'un assureur, par opposition au PER bancaire, simple compte-titres — se transmet avec des abattements successoraux comparables à ceux de l'assurance-vie, sans que la déduction d'entrée soit reprise. Attention toutefois : pour le PER, c'est l'âge au décès qui compte, et non l'âge des versements. Avant 70 ans, chaque bénéficiaire profite d'un abattement de {euros(TRANSMISSION.abattementSuccessionAvParBeneficiaire)} ; après 70 ans, les sommes sont soumises aux droits de succession après un abattement global de {euros(TRANSMISSION.abattementSuccessionAvApres70Collectif)}, partagé entre les bénéficiaires (fiche F34982 de Service-Public). Un PER gardé « pour la fin » sera souvent transmis après 70 ans, sous ce second régime, moins favorable. Notre analyse : le PER se garde volontiers pour la fin — il continue de faire travailler le capital, et c'est au décès qu'il déploie ses atouts successoraux, pleinement avant 70 ans, de façon plus limitée au-delà. Le détail figure dans nos pages <Link to="/strategies/per">PER</Link> et <Link to="/guide/fiscalite-sortie-per">fiscalité de sortie du PER</Link>.
           </p>
           <div className="note">
             Cet ordre — PEA, puis assurance-vie, puis PER — est un ordre indicatif, fréquent dans nos analyses, jamais une règle. Une année de revenus exceptionnellement bas, un projet ponctuel, une succession à préparer ou une TMI durablement faible peuvent l'inverser en tout ou partie. Il n'existe pas de bon ordre dans l'absolu, seulement un ordre adapté à une situation : c'est précisément l'objet d'un calcul au cas par cas.
@@ -304,11 +304,11 @@ export default function StrategieDecumulation() {
           <p>
             La décumulation ne commence d'ailleurs pas toujours à l'arrêt complet d'activité :
             notre guide{" "}
-            <a href="/guide/cumul-emploi-retraite-comment-ca-marche">
+            <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">
               cumul emploi-retraite
-            </a>{" "}
+            </Link>{" "}
             explique comment continuer à travailler tout en percevant sa pension, et{" "}
-            <a href="/guide/surcote-decote-retraite">surcote ou décote</a> détaille l'impact du
+            <Link to="/guide/surcote-decote-retraite">surcote ou décote</Link> détaille l'impact du
             moment exact de départ sur le montant de la pension elle-même — un paramètre à
             anticiper avant même de raisonner sur les enveloppes.
           </p>
@@ -316,9 +316,9 @@ export default function StrategieDecumulation() {
           <h2 id="etapes">Par où commencer ? Cinq étapes</h2>
           <ol>
             <li><strong>Chiffrer le besoin de revenu</strong> : dépenses courantes et projets, net d'impôt.</li>
-            <li><strong>Lister les revenus déjà acquis</strong> : pensions de base et complémentaires (relevé de carrière et estimation des caisses), éventuels loyers ; notre <a href="/simulateur-retraite">simulateur de retraite</a> donne un premier ordre de grandeur.</li>
-            <li><strong>Mesurer l'écart</strong> à couvrir par l'épargne, puis estimer le capital correspondant (voir <a href="/guide/capital-necessaire-completer-pension-retraite-65-ans">le capital nécessaire pour compléter sa pension</a>).</li>
-            <li><strong>Choisir la ou les voies</strong> : rente pour un socle, retraits ou <a href="/guide/rachats-programmes-assurance-vie-retraite">rachats programmés</a> pour le reste.</li>
+            <li><strong>Lister les revenus déjà acquis</strong> : pensions de base et complémentaires (relevé de carrière et estimation des caisses), éventuels loyers ; notre <Link to="/simulateur-retraite">simulateur de retraite</Link> donne un premier ordre de grandeur.</li>
+            <li><strong>Mesurer l'écart</strong> à couvrir par l'épargne, puis estimer le capital correspondant (voir <Link to="/guide/capital-necessaire-completer-pension-retraite-65-ans">le capital nécessaire pour compléter sa pension</Link>).</li>
+            <li><strong>Choisir la ou les voies</strong> : rente pour un socle, retraits ou <Link to="/guide/rachats-programmes-assurance-vie-retraite">rachats programmés</Link> pour le reste.</li>
             <li><strong>Fixer l'ordre de sortie et le calendrier fiscal</strong>, puis le revoir chaque année.</li>
           </ol>
 
@@ -339,42 +339,42 @@ export default function StrategieDecumulation() {
           <p>
             Cela dépend des enveloppes (disponibilité immédiate pour l'assurance-vie, conditions de
             sortie propres au PER et au PEA) et du besoin de revenu. Voir notre guide{" "}
-            <a href="/guide/a-quel-age-recuperer-son-capital-retraite">à quel âge récupérer son capital retraite</a>.
+            <Link to="/guide/a-quel-age-recuperer-son-capital-retraite">à quel âge récupérer son capital retraite</Link>.
           </p>
           <h3>Rente viagère ou retraits : lequel choisir ?</h3>
           <p>
             Aucune réponse générale : la rente sécurise un revenu à vie au prix d'un capital
             aliéné, les retraits conservent le capital mais laissent le risque de longévité. Voir{" "}
-            <a href="/guide/rente-viagere-ou-retraits-programmes">le comparatif chiffré</a> et{" "}
-            <a href="/guide/inconvenients-rente-viagere">les inconvénients de la rente viagère</a>.
+            <Link to="/guide/rente-viagere-ou-retraits-programmes">le comparatif chiffré</Link> et{" "}
+            <Link to="/guide/inconvenients-rente-viagere">les inconvénients de la rente viagère</Link>.
           </p>
           <h3>Comment décaisser une assurance-vie à la retraite ?</h3>
           <p>
             Par rachats, ponctuels ou programmés. Seule la part de gains comprise dans chaque
-            rachat est imposée ; voir <a href="/guide/rachat-partiel-assurance-vie-imposition">l'imposition d'un rachat partiel</a>{" "}
-            et <a href="/guide/rachats-programmes-assurance-vie-retraite">la mise en place de rachats programmés</a>.
+            rachat est imposée ; voir <Link to="/guide/rachat-partiel-assurance-vie-imposition">l'imposition d'un rachat partiel</Link>{" "}
+            et <Link to="/guide/rachats-programmes-assurance-vie-retraite">la mise en place de rachats programmés</Link>.
           </p>
           <h3>Quelle fiscalité sur une rente viagère ?</h3>
           <p>
             Elle dépend de l'origine : pour une rente à titre onéreux, seule une fraction est
             imposée selon l'âge au premier versement. Détail dans{" "}
-            <a href="/guide/fiscalite-rente-viagere-titre-onereux">notre guide sur la fiscalité de la rente viagère</a>.
+            <Link to="/guide/fiscalite-rente-viagere-titre-onereux">notre guide sur la fiscalité de la rente viagère</Link>.
           </p>
           <h3>Quel est le meilleur ordre pour puiser dans PEA, assurance-vie et PER ?</h3>
           <p>
             Un ordre fréquent dans nos analyses est PEA, puis assurance-vie, puis PER, mais il
-            s'inverse selon les situations ; voir <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a>.
+            s'inverse selon les situations ; voir <Link to="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</Link>.
           </p>
 
           <h2 id="approfondir">Pour aller plus loin</h2>
           <ul>
-            <li><a href="/guide/combien-retirer-par-mois-capital-retraite">Combien retirer par mois d'un capital retraite ?</a></li>
-            <li><a href="/guide/capital-necessaire-completer-pension-retraite-65-ans">Retraite à 65 ans : quel capital pour compléter sa pension ?</a></li>
-            <li><a href="/guide/rente-viagere-calcul-montant-taux-de-conversion">Rente viagère : comment calcule-t-on le montant ?</a></li>
-            <li><a href="/guide/fiscalite-rente-viagere-titre-onereux">Fiscalité de la rente viagère à titre onéreux</a></li>
-            <li><a href="/guide/rachats-programmes-assurance-vie-retraite">Rachats programmés d'assurance-vie</a></li>
-            <li><a href="/guide/a-quel-age-recuperer-son-capital-retraite">À quel âge récupérer son capital retraite ?</a></li>
-            <li><a href="/guide/retraite-progressive-ou-cumul-emploi-retraite">Retraite progressive ou cumul emploi-retraite</a></li>
+            <li><Link to="/guide/combien-retirer-par-mois-capital-retraite">Combien retirer par mois d'un capital retraite ?</Link></li>
+            <li><Link to="/guide/capital-necessaire-completer-pension-retraite-65-ans">Retraite à 65 ans : quel capital pour compléter sa pension ?</Link></li>
+            <li><Link to="/guide/rente-viagere-calcul-montant-taux-de-conversion">Rente viagère : comment calcule-t-on le montant ?</Link></li>
+            <li><Link to="/guide/fiscalite-rente-viagere-titre-onereux">Fiscalité de la rente viagère à titre onéreux</Link></li>
+            <li><Link to="/guide/rachats-programmes-assurance-vie-retraite">Rachats programmés d'assurance-vie</Link></li>
+            <li><Link to="/guide/a-quel-age-recuperer-son-capital-retraite">À quel âge récupérer son capital retraite ?</Link></li>
+            <li><Link to="/guide/retraite-progressive-ou-cumul-emploi-retraite">Retraite progressive ou cumul emploi-retraite</Link></li>
           </ul>
 
           <div className="note">
@@ -387,7 +387,7 @@ export default function StrategieDecumulation() {
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
           <ul>
-            <li><a href="/guide/preparer-sa-retraite-guide-complet">Préparer sa retraite : le guide complet</a></li>
+            <li><Link to="/guide/preparer-sa-retraite-guide-complet">Préparer sa retraite : le guide complet</Link></li>
           </ul>
 
           <AuthorBox />

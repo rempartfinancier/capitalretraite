@@ -65,7 +65,7 @@ export default function GuideAssuranceVieScpiLmnp() {
             ]}
           />
           <p>
-            Seule la part de gains d'un rachat est imposée. Les règles précises (primes avant ou après le 27 septembre 2017, option pour le prélèvement forfaitaire, acompte) sont détaillées dans notre guide sur le <Link to="/guide/rachat-partiel-assurance-vie-imposition">rachat partiel d'une assurance-vie</Link>.
+            Seule la part de gains d'un rachat est imposée. Ces taux, abattements et prélèvements sociaux sont ceux en vigueur à la date de consultation (décembre 2026) : ils peuvent être modifiés par une loi de finances ou de financement de la Sécurité sociale et se reconfirment sur service-public.gouv.fr avant tout rachat. Les règles précises (primes avant ou après le 27 septembre 2017, option pour le prélèvement forfaitaire, acompte) sont détaillées dans notre guide sur le <Link to="/guide/rachat-partiel-assurance-vie-imposition">rachat partiel d'une assurance-vie</Link>.
           </p>
 
           <h2 id="scpi">Quel rôle pour les SCPI ?</h2>
@@ -84,7 +84,7 @@ export default function GuideAssuranceVieScpiLmnp() {
             Le LMNP consiste à louer un logement meublé en nom propre pour en tirer un revenu, avec un régime fiscal propre aux locations meublées. Il suppose de gérer ou de déléguer le bien, et expose à la vacance, aux travaux et à une variation du prix de revente. Le loyer n'est pas garanti.
           </Reponse>
           <p>
-            Le loueur est professionnel (LMP) lorsque ses recettes annuelles dépassent {euros(L.seuilRecettesLmp)} et excèdent les autres revenus d'activité du foyer ; tant que l'une de ces deux conditions n'est pas remplie, il reste non professionnel (LMNP). Pour un libéral dont l'activité génère déjà des revenus élevés, la position par rapport à ces seuils est à vérifier chaque année.
+            Le loueur est professionnel (LMP) lorsque ses recettes annuelles dépassent {euros(L.seuilRecettesLmp)} et excèdent les autres revenus d'activité du foyer ; tant que l'une de ces deux conditions n'est pas remplie, il reste non professionnel (LMNP). Pour un libéral dont l'activité génère déjà des revenus élevés, la position par rapport à ces seuils est à vérifier chaque année, avec l'administration fiscale ou un expert-comptable.
           </p>
           <p>
             Depuis la loi de finances pour 2025 (article 84), les amortissements déduits sont réintégrés dans le calcul de la plus-value lors de la revente des biens loués meublés non professionnels, ce qui modifie l'intérêt fiscal de l'amortissement. Voir <Link to="/guide/lmnp-reforme-amortissement-plus-value">la réforme de l'amortissement LMNP</Link>, <Link to="/guide/lmnp-risques">les risques du LMNP</Link> et <Link to="/guide/scpi-ou-lmnp-pour-completer-sa-retraite">SCPI ou LMNP pour compléter sa retraite</Link>.
@@ -114,7 +114,7 @@ export default function GuideAssuranceVieScpiLmnp() {
             Selon la situation, on distingue l'épargne déductible mais bloquée, le PER, et l'épargne disponible, l'assurance-vie. La société d'exercice ajoute une question : placer ou non des liquidités dans la structure. Elle change la rémunération, la fiscalité et la sortie du dirigeant, et se traite avec l'expert-comptable.
           </Reponse>
           <p>
-            Pour un libéral proche de la cession ou du départ, le produit de la cession pose une question de remploi : voir <LienPL slug="transmission-cabinet-patientele-retraite" />. Les choix de rémunération et de dividendes de la structure sont abordés dans <LienPL slug="societe-exercice-selarl-sasu-retraite" />. Un <LienPL slug="offre-bilan-retraite-professions-liberales" /> permet de situer l'ensemble avant toute décision.
+            Pour un libéral proche de la cession ou du départ, le produit de la cession pose une question de remploi : voir <LienPL slug="transmission-cabinet-patientele-retraite" />. Les choix de rémunération et de dividendes de la structure sont abordés dans <LienPL slug="societe-exercice-selarl-sasu-retraite" />. Un <LienPL slug="offre-bilan-retraite-professions-liberales" /> permet de situer l'ensemble avant toute décision ; le <Link to="/bilan-retraite">bilan retraite</Link> et le <Link to="/simulateur-retraite">simulateur retraite</Link> offrent un premier repère, et le <Link to="/professions-liberales">hub des professions libérales</Link> regroupe les guides par caisse.
           </p>
 
           <ARetenir

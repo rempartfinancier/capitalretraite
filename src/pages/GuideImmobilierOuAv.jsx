@@ -1,8 +1,9 @@
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import {
   RENDEMENTS,
-  FISCALITE,
+    FISCALITE,
   HYPOTHESES_MAJ,
+  TRANSMISSION,
   euros,
   pct,
 } from "../components/hypotheses.js";
@@ -34,8 +35,7 @@ export default function GuideImmobilierOuAv() {
               une disponibilité totale et une grande souplesse de versement. Le rendement affiché
               d'un bien locatif (brut, avant charges et fiscalité) et celui d'un fonds euros (net
               de frais de gestion) ne se comparent d'ailleurs pas directement — voir le tableau
-              plus bas. Dans la plupart des patrimoines que nous accompagnons, les deux
-              coexistent plutôt qu'ils ne s'excluent.
+              plus bas. Dans de nombreuses situations patrimoniales, les deux coexistent plutôt qu'ils ne s'excluent.
             </p>
           </div>
 
@@ -75,7 +75,7 @@ export default function GuideImmobilierOuAv() {
             propriétaire d'un actif qui peut en valoir plusieurs centaines de milliers. Aucune
             autre enveloppe patrimoniale courante ne permet cela : ni l'assurance-vie, ni le
             PEA, ni le PER n'autorisent d'investir avec l'argent d'une banque de cette manière.
-            C'est l'atout structurel de l'immobilier pendant la vie active, et lui seul.
+            C'est l'atout structurel de l'immobilier pendant la vie active. Il a un revers : le levier amplifie aussi les pertes, et les mensualités restent dues même si le bien est vacant ou si sa valeur baisse.
           </p>
           <p>
             Un point souvent minimisé mérite d'être développé, tant il change la nature du
@@ -141,8 +141,7 @@ export default function GuideImmobilierOuAv() {
           </p>
           <p>
             Deux familles de supports cohabitent dans un contrat. Le fonds en euros, dont le
-            capital est garanti par l'assureur — une garantie réelle, mais valable hors faillite
-            de celui-ci — et qui offre un rendement borné, de l'ordre de {pct(RENDEMENTS.fondsEuros.min)}{" "}
+            capital est garanti par l'assureur — une garantie qui repose sur la solidité de l'assureur et, en cas de défaillance, sur le plafond du fonds de garantie des assurances de personnes (voir notre guide sur la <a href="/guide/garantie-assurance-vie-fgap-faillite-assureur">garantie en cas de faillite de l'assureur</a>) — et qui offre un rendement borné, de l'ordre de {pct(RENDEMENTS.fondsEuros.min)}{" "}
             à {pct(RENDEMENTS.fondsEuros.max)} selon les contrats ({pct(RENDEMENTS.fondsEuros.moyen)}{" "}
             en moyenne en {RENDEMENTS.fondsEuros.periode}, avant prélèvements sociaux —{" "}
             {RENDEMENTS.fondsEuros.source}). Et les unités de compte (UC), des supports non
@@ -161,7 +160,7 @@ export default function GuideImmobilierOuAv() {
             qu'elle a porté celui du PER, du PEA et du compte-titres à{" "}
             {pct(FISCALITE.prelevementsSociaux.per)}. Au décès, les capitaux issus des versements
             effectués avant 70 ans sont transmis à chaque bénéficiaire désigné avec un abattement
-            de 152 500 €, hors droits de succession classiques.
+            de {euros(TRANSMISSION.abattementSuccessionAvParBeneficiaire)}, hors droits de succession classiques (CGI, art. 990 I) ; au-delà, un prélèvement spécifique s'applique, et le régime est moins favorable pour les versements effectués après 70 ans.
           </p>
           <p>
             La contrepartie de cette polyvalence est simple à formuler : sans effet de levier, la
@@ -232,7 +231,7 @@ export default function GuideImmobilierOuAv() {
                 <tr>
                   <td>Transmission</td>
                   <td>Succession classique ; anticipation possible par société civile ou démembrement</td>
-                  <td>Abattement de 152 500 € par bénéficiaire (versements avant 70 ans)</td>
+                  <td>Abattement de {euros(TRANSMISSION.abattementSuccessionAvParBeneficiaire)} par bénéficiaire (versements avant 70 ans)</td>
                 </tr>
               </tbody>
             </table>
@@ -304,8 +303,7 @@ export default function GuideImmobilierOuAv() {
           </p>
           <h3>Faut-il choisir entre immobilier locatif et assurance-vie, ou les deux ?</h3>
           <p>
-            Dans la majorité des patrimoines que nous accompagnons, les deux coexistent plutôt
-            qu'ils ne s'excluent, à des moments différents d'une même stratégie retraite : le
+            Dans de nombreux cas, les deux coexistent plutôt qu'ils ne s'excluent, à des moments différents d'une même stratégie retraite : le
             levier immobilier pendant la vie active, la polyvalence et la liquidité de
             l'assurance-vie en complément ou à l'approche de la retraite.
           </p>
@@ -319,8 +317,7 @@ export default function GuideImmobilierOuAv() {
 
           <h2 id="conclusion">Notre analyse, en synthèse</h2>
           <p>
-            Il existe peu de situations où le choix se pose vraiment en des termes exclusifs. La
-            plupart des patrimoines que nous accompagnons combinent les deux : l'immobilier
+            Il existe peu de situations où le choix se pose vraiment en des termes exclusifs. De nombreux patrimoines combinent les deux : l'immobilier
             pendant les années où le crédit est accessible et où le levier a le temps de jouer,
             l'assurance-vie pour la polyvalence, la disponibilité et une transmission organisée
             en parallèle — à des moments différents d'une même vie patrimoniale, plutôt qu'en
@@ -334,7 +331,7 @@ export default function GuideImmobilierOuAv() {
             <a href="/guide/meilleure-enveloppe-retraite">
               quelle est la meilleure enveloppe pour préparer sa retraite ?
             </a>{" "}
-            l'aborde par objectif plutôt que par produit. Et c'est précisément ce qu'un{" "}
+            l'aborde par objectif plutôt que par produit ; la page <a href="/retraite-par-capitalisation">retraite par capitalisation</a> présente le cadre général, et le <a href="/simulateur-retraite">simulateur de retraite</a> donne un ordre de grandeur du capital à constituer. Et c'est précisément ce qu'un{" "}
             <a href="/bilan-retraite">bilan retraite gratuit</a> permet de poser, chiffres en
             main.
           </p>

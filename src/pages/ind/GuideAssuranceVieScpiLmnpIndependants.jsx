@@ -114,7 +114,7 @@ export default function GuideAssuranceVieScpiLmnpIndependants() {
             L'AMF indique une durée de détention usuelle de {C.scpiDureeRecommandee} et rappelle de ne pas y placer une somme dont on pourrait avoir besoin
             à court terme. Les revenus distribués relèvent en principe des revenus fonciers, imposés au barème avec des prélèvements sociaux de{" "}
             {pct(FISCALITE.prelevementsSociaux.immobilier)} (service-public.gouv.fr, fiche F2329, vérifiée le 30 juin 2026) ; la fiscalité varie selon le
-            mode de détention (en direct, en assurance-vie, à crédit, en nue-propriété) et selon la localisation des immeubles. Le document d'informations
+            mode de détention (en direct, en assurance-vie, à crédit, en nue-propriété) et selon la localisation des immeubles. Les frais d'entrée varient d'une société à l'autre et ne sont pas chiffrés ici : le document d'informations
             clés de chaque SCPI précise ses frais, sa durée recommandée et ses risques. Pour le détail produit, voir nos guides{" "}
             <Link to="/guide/scpi-preparer-sa-retraite">SCPI et retraite</Link> et{" "}
             <Link to="/guide/scpi-ou-lmnp-pour-completer-sa-retraite">SCPI ou LMNP</Link>.
@@ -131,12 +131,12 @@ export default function GuideAssuranceVieScpiLmnpIndependants() {
             durée (plafond de {euros(C.microBicLongueDureeSeuil2026)} de recettes pour les revenus 2026), {pct(C.microBicNonClasseAbattementPct)} pour un
             meublé de tourisme non classé (plafond de {euros(C.microBicNonClasseSeuil)}), selon service-public.gouv.fr, fiche F32744 (vérifiée le 15 avril
             2026). Au-delà de ces plafonds, le régime réel s'applique. Les prélèvements sociaux sur les revenus de location meublée non professionnelle
-            sont de {pct(V5_LMNP_PS.lmnpBicPct)}.
+            sont de {pct(V5_LMNP_PS.lmnpBicPct)} ; ce taux, repris des tables de l'espace, se confirme sur la fiche F2329 à la date de l'opération. La caisse de rattachement d'un loueur devenu professionnel est précisée par la fiche F34102, que nous ne détaillons pas ici.
           </p>
           <p>
             À la revente, les amortissements déduits au régime réel sont réintégrés dans le calcul de la plus-value pour les cessions postérieures au 15
             février 2025 (loi de finances pour 2025) : l'avantage tiré de l'amortissement pendant la détention peut ainsi se retrouver imposé à la
-            sortie. Les règles sont techniques et évoluent : un expert-comptable ou un notaire les vérifie avant tout achat ou toute cession.
+            sortie. Les exceptions (par exemple certaines résidences gérées, ou les amortissements antérieurs à 2025) et les modalités de calcul ne sont pas détaillées ici : elles se lisent au BOFiP. Les règles sont techniques et évoluent : un expert-comptable ou un notaire les vérifie avant tout achat ou toute cession.
           </p>
 
           <h2 id="independant">Qu'est-ce qui change pour un indépendant par rapport à un salarié ?</h2>

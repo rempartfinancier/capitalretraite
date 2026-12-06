@@ -150,7 +150,10 @@ export default function GuideImmobilierALaRetraite() {
             </a>{" "}
             et <a href="/strategies/immobilier-retraite">immobilier et retraite</a>). Le dispositif
             Jeanbrun, créé par la loi de finances pour 2026, vise l'achat d'un logement à louer
-            nu, pas la gestion d'un patrimoine déjà constitué ; il n'est pas traité ici.
+            nu, pas la gestion d'un patrimoine déjà constitué ; il n'est pas traité ici. Pour situer
+            l'immobilier parmi les autres supports d'une retraite financée par l'épargne (PER,
+            assurance-vie, PEA, SCPI), voir la présentation de la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>.
           </p>
 
           <div className="sommaire">
@@ -381,7 +384,7 @@ export default function GuideImmobilierALaRetraite() {
               conditions de ressources (revenu fiscal de référence inférieur à un plafond, qui
               s'élève à {euros(D.plusValueRetraiteRfr1Part)} pour une part et croît de {euros(D.plusValueRetraiteRfrDemiPart)} par demi-part
               supplémentaire selon nos sources, montants à confirmer sur la fiche F10864) et de
-              non-assujettissement à l'IFI. D'autres conditions peuvent s'ajouter. Elle ne profite donc
+              non-assujettissement à l'IFI. D'autres conditions peuvent s'ajouter. Cette exonération ne profite donc
               qu'à une minorité de ménages ; ne comptez pas dessus sans vérification
               auprès de l'administration fiscale ou d'un notaire.
             </p>

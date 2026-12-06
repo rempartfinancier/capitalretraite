@@ -8,8 +8,9 @@ export default function GuideAgeCommencerPer() {
           <span className="eyebrow">Guide — réponse franche</span>
           <h1>À quel âge ouvrir un PER ? Le plus tôt possible — mais pas n'importe comment</h1>
           <p className="sub">
-            Et non, ce n'est pas « trop tard » à 50 ans. C'est même souvent l'âge où le PER devient
-            le plus rentable. Explications.
+            Ce n'est pas nécessairement « trop tard » à 50 ans : la déduction fiscale y est souvent
+            plus sensible qu'en début de carrière, mais le capital reste bloqué et non garanti.
+            Repères, conditions et limites.
           </p>
         </div>
       </section>
@@ -237,6 +238,9 @@ export default function GuideAgeCommencerPer() {
             liquidation, pas seulement au moment d'y arriver.
           </p>
 
+          <p>
+            Pour prolonger cette lecture : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a>, le <a href="/simulateur-retraite">simulateur de retraite</a> pour chiffrer un ordre de grandeur selon vos propres hypothèses, le <a href="/bilan-retraite">bilan retraite</a> pour faire le point sur votre situation et les espaces dédiés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+          </p>
           <AuthorBox />
           <RiskNotice />
         </div>

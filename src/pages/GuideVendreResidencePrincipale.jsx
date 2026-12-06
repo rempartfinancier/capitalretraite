@@ -368,14 +368,15 @@ export default function GuideVendreResidencePrincipale() {
             <li>
               <strong>Assurance-vie</strong> : souple, avec rachats programmés et un cadre de
               transmission (abattement de {euros(abatt990)} par bénéficiaire pour les primes versées
-              avant 70 ans, selon le régime à vérifier). Les gains sont soumis à {pctFr(psAv)} de prélèvements
+              avant 70 ans, hors clause particulière ; régime fiscal de l'article 990 I du CGI). Les gains sont soumis à {pctFr(psAv)} de prélèvements
               sociaux, plus l'impôt selon l'ancienneté. Voir{" "}
               <a href="/guide/assurance-vie-a-60-ans-ou-a-la-retraite">assurance-vie à 60 ans ou à la retraite</a>{" "}
               et <a href="/guide/rachats-programmes-assurance-vie-retraite">les rachats programmés</a>.
             </li>
             <li>
               <strong>Compte de dépôt et livrets</strong> pour une réserve de précaution, avec le
-              plafond de garantie des dépôts à garder en tête.
+              plafond de garantie des dépôts à garder en tête (100 000 € par déposant et par
+              établissement, en l'état de la réglementation européenne et française).
             </li>
             <li>
               <strong>PEA ou compte-titres</strong> pour la part investie sur les marchés, avec risque
@@ -567,7 +568,13 @@ export default function GuideVendreResidencePrincipale() {
             Pour replacer cette décision dans votre budget et votre patrimoine, le{" "}
             <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à poser le
             cadre général ; la <a href="/strategies/immobilier-retraite">page stratégie immobilier</a>{" "}
-            en donne la vue d'ensemble.
+            en donne la vue d'ensemble. La page sur la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> replace le
+            capital libéré dans une logique de revenus complémentaires, et les espaces{" "}
+            <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a> détaillent les besoins
+            propres à chaque statut. Tout capital placé reste exposé à un risque de perte, selon
+            les supports choisis.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>

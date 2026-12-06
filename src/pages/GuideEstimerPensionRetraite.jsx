@@ -349,7 +349,12 @@ export default function GuideEstimerPensionRetraite() {
             détaille la procédure de rectification. Pour une première projection chiffrée avant
             de rassembler ces documents, notre{" "}
             <a href="/simulateur-retraite">simulateur de retraite</a> propose un ordre de
-            grandeur à partir d'hypothèses affichées et modifiables.
+            grandeur à partir d'hypothèses affichées et modifiables. Si l'écart entre pension
+            estimée et revenu souhaité est important, la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> décrit les
+            enveloppes qui permettent de le combler, avec leurs risques. Les salariés trouveront
+            des repères complémentaires dans l'<a href="/salaries">espace salariés</a>, les
+            indépendants dans l'<a href="/independants">espace indépendants</a>.
           </p>
 
           <h2 id="faq">Questions fréquentes</h2>

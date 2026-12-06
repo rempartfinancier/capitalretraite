@@ -596,7 +596,12 @@ export default function GuidePeaBanqueCourtier() {
             <a href="/guide/meilleure-enveloppe-retraite">la meilleure enveloppe retraite</a> ; pour
             chiffrer l'objectif, le <a href="/simulateur-retraite">simulateur de retraite</a> ou un{" "}
             <a href="/bilan-retraite">bilan retraite</a>. Le détail stratégique est dans{" "}
-            <a href="/strategies/pea-retraite">PEA et retraite</a>.
+            <a href="/strategies/pea-retraite">PEA et retraite</a>. Pour replacer le PEA dans une
+            démarche complète, consultez notre présentation de la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> ; les arbitrages
+            varient selon que vous êtes <a href="/salaries">salarié</a>,{" "}
+            <a href="/independants">indépendant</a> ou{" "}
+            <a href="/professions-liberales">profession libérale</a>.
           </p>
 
           <h2 id="checklist">La check-list d'audit de votre PEA</h2>

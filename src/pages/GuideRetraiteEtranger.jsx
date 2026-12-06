@@ -76,7 +76,8 @@ export default function GuideRetraiteEtranger() {
               <strong>L'essentiel :</strong> une retraite française peut être versée à l'étranger,
               sur un compte français ou étranger, à condition de signaler son départ à sa caisse
               et de justifier son existence chaque année. Si le domicile fiscal est hors de France,
-              la CSG, la CRDS et la Casa ne sont pas prélevées sur la pension ; une cotisation
+              la CSG, la CRDS et la Casa (contribution additionnelle de solidarité pour
+              l'autonomie) ne sont pas prélevées sur la pension ; une cotisation
               d'assurance maladie peut en revanche l'être dans certains cas. La fiscalité des
               pensions et de l'épargne dépend de la résidence et de la convention fiscale : ce
               guide donne la méthode, pas un calcul personnalisé.
@@ -412,6 +413,14 @@ export default function GuideRetraiteEtranger() {
             convention : faites-la vérifier avant tout rachat important.
           </p>
 
+          <h3>Que se passe-t-il si je reviens vivre en France ?</h3>
+          <p>
+            Il faut prévenir la caisse de son retour et de sa nouvelle adresse. La CSG, la CRDS et
+            la Casa redeviennent en principe applicables si le domicile fiscal est de nouveau en
+            France, et les prestations sous condition de résidence peuvent faire l'objet d'une
+            nouvelle demande. Le détail se confirme auprès de chaque caisse.
+          </p>
+
           <h2 id="synthese">Notre analyse, en synthèse</h2>
           <p>
             Partir à la retraite à l'étranger est surtout une question de préparation
@@ -426,7 +435,12 @@ export default function GuideRetraiteEtranger() {
             <a href="/guide/preparer-sa-retraite-guide-complet">guide complet pour préparer sa retraite</a>{" "}
             posent les bases. Le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>{" "}
             permet de préparer les questions à poser à l'administration fiscale et à un
-            professionnel du pays visé.
+            professionnel du pays visé. Pour comprendre comment un capital constitué peut compléter
+            une pension versée à l'étranger, voir{" "}
+            <a href="/retraite-par-capitalisation">la retraite par capitalisation</a> ; les
+            professions libérales et les indépendants trouveront des repères propres à leur statut
+            dans <a href="/professions-liberales">leur espace</a> et{" "}
+            <a href="/independants">celui des indépendants</a>.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>

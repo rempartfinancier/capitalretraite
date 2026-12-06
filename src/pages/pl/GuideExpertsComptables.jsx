@@ -58,7 +58,7 @@ export default function GuideExpertsComptables() {
             La retraite d'un expert-comptable ou d'un commissaire aux comptes est gérée par la CAVEC. Elle verse la retraite complémentaire propre à la profession, en points, et la prévoyance invalidité-décès. Pour le régime de base, qui relève de la CNAVPL commune aux libéraux, elle assure la gestion des affiliés de la profession.
           </Reponse>
           <p>
-            L'architecture reste celle des professions libérales réglementées : un régime de base calculé selon des règles communes, puis un régime complémentaire propre à la caisse. La CAVEC compte environ 22 000 cotisants et plus de 11 000 retraités, selon les chiffres clés de son site. Pour situer la CAVEC parmi les autres caisses, voir le <LienPL slug="comparatif-caisses-retraite-liberaux" />.
+            L'architecture reste celle des professions libérales réglementées : un régime de base calculé selon des règles communes, puis un régime complémentaire propre à la caisse. La CAVEC compte environ 22 000 cotisants et plus de 11 000 retraités, selon les chiffres clés de son site (non datés : ordre de grandeur à vérifier auprès de la caisse). Aucune pension moyenne versée par la CAVEC n'a été retrouvée dans ses publications consultées. Pour situer la CAVEC parmi les autres caisses, voir le <LienPL slug="comparatif-caisses-retraite-liberaux" />.
           </p>
 
           <h2 id="base">Comment fonctionne le régime de base ?</h2>
@@ -106,7 +106,7 @@ export default function GuideExpertsComptables() {
             Pour le régime de base, l'âge légal progresse de 62 à {C.ageLegalNes1969} ans selon l'année de naissance ({C.ageLegalNes1969} ans à partir de la génération 1969, avec {C.trimestresNes1969} trimestres pour le taux plein). Le taux plein est automatique à {C.ageTauxPleinAuto} ans. La complémentaire est à taux plein à {C.complAgeTauxPlein} ans, avec une minoration en cas de départ plus tôt.
           </Reponse>
           <p>
-            Pour la base, la décote est de {fr(C.decotePct)} % par trimestre manquant et la surcote de {fr(C.surcotePct)} % par trimestre supplémentaire. Pour la complémentaire, la CAVEC indique une minoration de {C.complMinoration.map(([age, m]) => `${m} % à ${age} ans`).join(", ")}, et une majoration de {fr(C.majorationComplPct)} % par trimestre après {C.complAgeTauxPlein} ans, plafonnée à 25 %. La retraite complémentaire n'est pas versée automatiquement : la demande est à faire plusieurs mois avant la date souhaitée. Des départs anticipés existent (carrière longue, inaptitude, handicap), sous conditions propres à chaque régime. Pour les mécanismes généraux, voir notre guide sur <Link to="/guide/surcote-decote-retraite">la surcote et la décote</Link> et celui sur <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">l'âge de départ et la durée d'assurance</Link>. Pour estimer le niveau de pension, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />.
+            Pour la base, la décote est de {fr(C.decotePct)} % par trimestre manquant et la surcote de {fr(C.surcotePct)} % par trimestre supplémentaire. Pour la complémentaire, la CAVEC indique une minoration de {C.complMinoration.map(([age, m]) => `${m} % à ${age} ans`).join(", ")}, et une majoration de {fr(C.majorationComplPct)} % par trimestre après {C.complAgeTauxPlein} ans, plafonnée à 25 %. La retraite complémentaire n'est pas versée automatiquement : la demande est à faire plusieurs mois avant la date souhaitée. Le barème d'âge légal est repris ici de façon synthétique (62 à 64 ans) d'après une page de la CAVEC non datée : le tableau par génération se vérifie auprès de la caisse. Des départs anticipés existent (carrière longue, inaptitude, handicap), sous conditions propres à chaque régime. Pour les mécanismes généraux, voir notre guide sur <Link to="/guide/surcote-decote-retraite">la surcote et la décote</Link> et celui sur <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">l'âge de départ et la durée d'assurance</Link>. Pour estimer le niveau de pension, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />.
           </p>
 
           <h2 id="prevoyance">Que couvre la prévoyance invalidité-décès ?</h2>
@@ -114,7 +114,7 @@ export default function GuideExpertsComptables() {
             La CAVEC propose une prévoyance en quatre classes, selon le revenu : en cas de décès, un capital (de {euros(C.prevoyance.capitalDeces1)} à {euros(C.prevoyance.capitalDeces4)} selon la classe) ; en cas d'invalidité, une rente et des indemnités journalières de {euros(C.prevoyance.ijJour)} par jour, du premier au {C.prevoyance.ijJoursMax}e jour d'arrêt.
           </Reponse>
           <p>
-            La cotisation annuelle va de {euros(C.prevoyance.classe1)} à {euros(C.prevoyance.classe4)} selon la classe. Les indemnités sont limitées dans la durée, avec un relais par le régime de base au-delà, selon la CAVEC. Ces garanties ne remplacent pas nécessairement une prévoyance individuelle ajustée au niveau de revenu et de charges, qui est un sujet distinct de la retraite.
+            La cotisation annuelle va de {euros(C.prevoyance.classe1)} à {euros(C.prevoyance.classe4)} selon la classe. Les indemnités sont limitées dans la durée, avec un relais par le régime de base au-delà, selon la CAVEC. La page de la CAVEC consultée affiche encore des montants 2025 pour certains éléments de la prévoyance, et indique des cotisations inchangées en 2026 : les montants de capitaux et d'indemnités cités ici proviennent de son actualité du 12 janvier 2026 et sont à confirmer auprès de la caisse. Ces garanties ne remplacent pas nécessairement une prévoyance individuelle ajustée au niveau de revenu et de charges, qui est un sujet distinct de la retraite.
           </p>
 
           <h2 id="cumul">Peut-on cumuler retraite et activité ?</h2>
@@ -122,7 +122,7 @@ export default function GuideExpertsComptables() {
             Oui, sous conditions. Selon la CAVEC, l'expert-comptable doit rester inscrit à l'Ordre. Si toutes ses retraites sont liquidées à taux plein, le cumul est sans plafond de revenus ; sinon, les revenus d'activité sont limités à un PASS ({euros(C.pass)} en {C.annee}). Les cotisations restent dues tant que l'inscription est maintenue.
           </Reponse>
           <p>
-            Depuis le 1er juillet 2025, la CAVEC indique qu'un cumul peut ouvrir de nouveaux droits en complémentaire, dans la limite des points d'une classe D ({nb(classeD[4])} points) ; les droits supplémentaires en base sont également plafonnés. Après la seconde liquidation, plus aucun nouveau droit n'est acquis. Ce dispositif est en évolution : à confirmer auprès de la CAVEC avant toute décision. Voir aussi <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">notre guide du cumul emploi-retraite</Link>.
+            Depuis le 1er juillet 2025, la CAVEC indique qu'un cumul peut ouvrir de nouveaux droits en complémentaire, dans la limite des points d'une classe D ({nb(classeD[4])} points) ; les droits supplémentaires en base sont également plafonnés. Après la seconde liquidation, plus aucun nouveau droit n'est acquis. Ce dispositif est en évolution : la réforme du cumul prévue par la loi de financement de la sécurité sociale pour 2026 (plafonds) peut modifier ces règles, et la CAVEC n'avait pas publié sa fiche mise à jour lors de la rédaction. À confirmer auprès de la CAVEC avant toute décision. Voir aussi <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">notre guide du cumul emploi-retraite</Link>.
           </p>
 
           <h2 id="reversion">Que devient la retraite en cas de décès ?</h2>
@@ -130,7 +130,7 @@ export default function GuideExpertsComptables() {
             Un conjoint marié peut, sous conditions, percevoir une pension de réversion : {C.reversion.complementairePct} % de la pension complémentaire pour les points acquis depuis 2009, et {C.reversion.basePct} % de la pension de base sous condition de ressources, selon la CAVEC. Un mariage d'au moins {C.reversion.mariageMinAns} ans est en principe exigé, et le remariage met fin au droit.
           </Reponse>
           <p>
-            Le PACS et le concubinage n'ouvrent pas droit à la réversion. La CAVEC propose aussi une cotisation facultative du conjoint, qui permet une réversion à 100 % pour les années concernées. Les conditions d'âge et de ressources sont à confirmer auprès de la caisse selon la situation.
+            Le PACS et le concubinage n'ouvrent pas droit à la réversion. La CAVEC propose aussi une cotisation facultative du conjoint, qui permet une réversion à 100 % pour les années concernées. L'âge d'ouverture du droit à la réversion de base (les guides de la CAVEC consultés ne donnent pas la même indication) et le plafond de ressources ne sont pas indiqués ici : ils sont à vérifier dans le guide de la réversion de la CAVEC, selon la situation.
           </p>
 
           <h2 id="societe">Société d'expertise comptable : quel effet sur la retraite ?</h2>
@@ -138,7 +138,7 @@ export default function GuideExpertsComptables() {
             Exercer en société d'expertise comptable ne supprime pas l'affiliation à la CAVEC, mais peut changer l'assiette des cotisations et donc des droits. La répartition entre rémunération et dividendes, et le statut de l'associé, modifient la base de cotisation. Ce point est à examiner avec la caisse et son expert-comptable.
           </Reponse>
           <p>
-            La CAVEC a indiqué qu'une nouvelle assiette s'applique en {C.annee} pour les associés gérants majoritaires, fondée sur la rémunération et complétée par les dividendes, selon son actualité du 6 mai {C.annee}. Le détail dépend de la forme de la société et du statut social. Les mécanismes généraux (SELARL, SASU, EURL) sont traités dans <LienPL slug="societe-exercice-selarl-sasu-retraite" />.
+            La CAVEC a indiqué qu'une nouvelle assiette s'applique en {C.annee} pour les associés gérants majoritaires, fondée sur la rémunération et complétée par les dividendes, selon son actualité du 6 mai {C.annee}. Cette assiette est présentée ici de façon générale : sa formulation exacte est à lire dans l'actualité de la CAVEC. Le détail dépend de la forme de la société et du statut social. La valorisation d'un droit de présentation à la cession et les spécificités des commissaires aux comptes ne sont pas détaillées, faute de source de la CAVEC. Les mécanismes généraux (SELARL, SASU, EURL) sont traités dans <LienPL slug="societe-exercice-selarl-sasu-retraite" />.
           </p>
 
           <h2 id="epargne">Quelles pistes d'épargne étudier en complément ?</h2>

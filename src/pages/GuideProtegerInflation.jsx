@@ -306,7 +306,12 @@ export default function GuideProtegerInflation() {
             Pour tester vos hypothèses, utilisez le <a href="/simulateur-retraite">simulateur de retraite</a> ou, si vous
             le souhaitez, le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>. Pour replacer ces
             notions dans l'ensemble, voir la page <a href="/retraite-par-capitalisation">retraite par capitalisation</a>{" "}
-            et le <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet</a>.
+            et le <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet</a>. L'effet de
+            l'inflation sur le niveau de vie à la retraite dépend aussi du statut : voir les espaces{" "}
+            <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a>. Les pensions de base sont en principe
+            revalorisées chaque année selon des règles fixées par la loi, sans garantie de suivre exactement l'évolution
+            des prix ; les hypothèses chiffrées du site sont datées de {V.maj} et à réviser régulièrement.
           </p>
 
           <LiensConnexes

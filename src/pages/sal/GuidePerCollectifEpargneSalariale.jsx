@@ -71,7 +71,7 @@ export default function GuidePerCollectifEpargneSalariale() {
             Quatre sources peuvent alimenter un PEE ou un PER collectif : la participation, l'intéressement, les versements volontaires du salarié et l'abondement de l'employeur. La participation et l'intéressement sont versés par l'entreprise selon un accord ; les sommes placées sur le plan bénéficient d'un régime fiscal favorable, hors prélèvements sociaux.
           </Reponse>
           <ul>
-            <li><strong>Participation</strong> : redistribution d'une part des bénéfices, obligatoire à partir d'un seuil d'effectif (50 salariés). Plafond individuel : {C.plafondIndividuelParticipationPctPass} % du PASS, soit {euros(plafondIndiv)} en 2026.</li>
+            <li><strong>Participation</strong> : redistribution d'une part des bénéfices, obligatoire à partir d'un seuil d'effectif (50 salariés, selon le code du travail ; à confirmer sur Service-public). Plafond individuel : {C.plafondIndividuelParticipationPctPass} % du PASS, soit {euros(plafondIndiv)} en 2026.</li>
             <li><strong>Intéressement</strong> : prime facultative liée aux résultats ou à la performance, instituée par accord. Plafond individuel : {C.plafondIndividuelInteressementPctPass} % du PASS ; enveloppe globale limitée à {C.plafondGlobalInteressementPctSalaires} % des salaires bruts.</li>
             <li><strong>Versements volontaires</strong> : vous choisissez le montant, dans la limite de {C.versementVolontairePctRemuneration} % de votre rémunération annuelle brute sur un PEE. Sur un PER collectif, ils peuvent être déductibles du revenu imposable dans le plafond d'épargne retraite.</li>
             <li><strong>Abondement</strong> : contribution facultative de l'employeur, détaillée ci-dessous.</li>
@@ -93,7 +93,7 @@ export default function GuidePerCollectifEpargneSalariale() {
 
           <h2 id="jours">Peut-on verser des jours de repos sur un PER collectif ?</h2>
           <Reponse>
-            Oui, si l'accord d'entreprise le prévoit : les jours de repos non pris, par exemple dans un compte épargne-temps, peuvent être convertis en versement sur le PER collectif, dans les limites fixées par le code du travail. Il faut vérifier auprès du service RH que le dispositif existe et connaître ses plafonds.
+            Oui, si l'accord d'entreprise le prévoit : les jours de repos non pris, par exemple dans un compte épargne-temps, peuvent être convertis en versement sur le PER collectif, dans les limites fixées par le code du travail. Le service RH confirme si le dispositif existe et quels plafonds s'appliquent ; aucun montant n'est cité ici.
           </Reponse>
           <p>
             Le PER collectif est l'un des rares plans pouvant recevoir ces droits. La conversion se fait selon la valeur du jour, selon l'accord. Cette possibilité vient s'ajouter aux autres sources d'alimentation et n'est pas ouverte dans tous les établissements.

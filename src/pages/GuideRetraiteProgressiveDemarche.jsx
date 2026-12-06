@@ -461,6 +461,15 @@ export default function GuideRetraiteProgressiveDemarche() {
             temps partiel ; elle ne peut pas être inférieure au montant provisoire initial.
           </p>
 
+          <h3>Un indépendant ou une profession libérale peut-il y prétendre ?</h3>
+          <p>
+            Le dispositif existe aussi pour des non-salariés, avec des modalités propres à leur
+            régime et sans lettre à un employeur. Les conditions se vérifient auprès de la caisse
+            concernée ; des repères figurent dans{" "}
+            <a href="/independants">l'espace indépendants</a> et{" "}
+            <a href="/professions-liberales">l'espace professions libérales</a>.
+          </p>
+
           <h2 id="synthese">Notre analyse, en synthèse</h2>
           <p>
             La retraite progressive repose sur une chronologie simple mais stricte : relevé vérifié,
@@ -475,7 +484,10 @@ export default function GuideRetraiteProgressiveDemarche() {
             <a href="/guide/preparer-sa-retraite-guide-complet">guide complet pour préparer sa retraite</a>{" "}
             replace cette étape dans une stratégie d'ensemble. Si vous souhaitez caler le calendrier
             avec votre épargne, le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>{" "}
-            pose le cadre, cas par cas.
+            pose le cadre, cas par cas. Pour comprendre comment un capital peut compléter la baisse de
+            revenu, voir <a href="/retraite-par-capitalisation">la retraite par capitalisation</a>
+            et, pour les salariés, <a href="/salaries">l'espace salariés</a>. Tout retrait sur un
+            placement comporte un risque de perte en capital.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>

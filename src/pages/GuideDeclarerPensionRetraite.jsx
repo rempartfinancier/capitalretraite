@@ -454,6 +454,14 @@ export default function GuideDeclarerPensionRetraite() {
             conservant ce justificatif. C'est fréquent pour les pensions étrangères.
           </p>
 
+          <h3>Que faire si le montant pré-rempli ne correspond pas à mon attestation ?</h3>
+          <p>
+            Corrigez la ligne en ligne en vous appuyant sur l'attestation de la caisse, et
+            conservez les deux documents. En cas de doute sur l'origine de l'écart, contactez la
+            caisse concernée avant de valider, puis signalez l'erreur à l'administration fiscale
+            si elle persiste.
+          </p>
+
           <h2 id="synthese">Notre analyse, en synthèse</h2>
           <p>
             La déclaration de pension est rarement difficile, mais elle est piégeuse par omission :
@@ -474,6 +482,8 @@ export default function GuideDeclarerPensionRetraite() {
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
           <ul>
+            <li><a href="/retraite-par-capitalisation">Retraite par capitalisation : compléter sa pension</a></li>
+            <li><a href="/salaries">Espace salariés</a> · <a href="/independants">Espace indépendants</a> · <a href="/professions-liberales">Espace professions libérales</a></li>
             <li><a href="/guide/csg-retraite-taux-selon-revenu-fiscal">CSG sur les pensions : quel taux selon le revenu fiscal ?</a></li>
             <li><a href="/guide/demande-de-retraite-demarches-calendrier">Demande de retraite : démarches et calendrier</a></li>
             <li><a href="/guide/pension-de-reversion-conditions-demarche">Pension de réversion : conditions et démarche</a></li>

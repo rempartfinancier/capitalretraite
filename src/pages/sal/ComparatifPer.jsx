@@ -103,7 +103,7 @@ export default function ComparatifPer() {
             {euros(abondementMax)} pour 2026.
           </p>
           <p>
-            Exemple illustratif, aux hypothèses affichées (composite sans lien avec un cas réel, aucun rendement supposé) : un versement volontaire déductible de{" "}
+            Le plafond disponible peut être réduit par l'abondement et par les cotisations obligatoires de l'employeur ; le calcul exact figure sur l'avis d'impôt et dans le BOFiP (BOI-IR-BASE-20-50-10). Le régime de déduction des cotisations obligatoires d'un article 83 dépend du contrat et se lit sur le bulletin de paie et la notice. Exemple illustratif, aux hypothèses affichées (composite sans lien avec un cas réel, aucun rendement supposé) : un versement volontaire déductible de{" "}
             {euros(C.versementExemple)}, pour un contribuable à la tranche marginale de {C.tmiExemplePct} %, réduit l'impôt de l'année de {euros(economie)}. Cette somme n'est pas
             définitivement gagnée : les sommes déduites sont imposées à la sortie. Le détail du calcul figure dans <LienSal slug="deduction-fiscale-retraite-salaries" />.
           </p>
@@ -124,7 +124,7 @@ export default function ComparatifPer() {
             ]}
           />
           <p>
-            Ces règles sont détaillées dans <Link to="/guide/fiscalite-sortie-per">fiscalité de sortie du PER</Link>. Elles peuvent évoluer ; vérifiez-les à la date
+            Ces règles sont détaillées dans <Link to="/guide/fiscalite-sortie-per">fiscalité de sortie du PER</Link>. Le régime des sommes issues de la participation et de l'intéressement se vérifie sur la fiche Service-public F34982. Elles peuvent évoluer ; vérifiez-les à la date
             de votre opération.
           </p>
 
@@ -162,7 +162,7 @@ export default function ComparatifPer() {
             ]}
           />
           <p>
-            Les frais se comparent contrat par contrat et réduisent le résultat sur la durée. Pour étudier ceux d'un contrat détenu, voir{" "}
+            Le transfert depuis le compartiment des cotisations obligatoires dépend de la loi (code monétaire et financier, art. L. 224-40 et suivants) et du contrat, notamment après le départ de l'entreprise : demandez les conditions à l'assureur. Le plafond d'abondement est calculé sur le PASS de l'année du versement. Les frais se comparent contrat par contrat et réduisent le résultat sur la durée. Pour étudier ceux d'un contrat détenu, voir{" "}
             <LienSal slug="offre-audit-contrats-salaries" />. Pour situer le PER face à l'assurance-vie ou à l'immobilier, voir{" "}
             <LienSal slug="comparatif-per-assurance-vie-immobilier-salaries" /> et le guide <Link to="/guide/faut-il-ouvrir-un-per">faut-il ouvrir un PER ?</Link>.
           </p>

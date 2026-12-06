@@ -137,9 +137,7 @@ export default function GuideGestionPiloteeOuLibre() {
             loi PACTE, la gestion pilotée à horizon est le mode de gestion appliqué par défaut à
             tout PER (plan d'épargne retraite), sauf si l'épargnant demande explicitement à
             basculer en gestion libre. Concrètement, à l'ouverture d'un PER, si vous ne cochez
-            aucune case particulière, votre épargne est automatiquement gérée selon un profil «
-            équilibré » (ou parfois « prudent horizon retraite ») qui se désensibilise avec le
-            temps.
+            aucune case particulière, votre épargne est automatiquement gérée selon un profil « horizon retraite », dont le nom et les paliers varient d'un gestionnaire à l'autre et qui se désensibilise avec le temps.
           </p>
           <p>
             Le mécanisme de sécurisation progressive fonctionne par paliers, généralement définis
@@ -212,8 +210,7 @@ export default function GuideGestionPiloteeOuLibre() {
             frais courants de chaque fonds sous-jacent (ceux que le gérant sélectionne pour
             construire l'allocation du profil). Ce surcoût se situe, en ordre de grandeur, entre{" "}
             {pct(FRAIS_TYPES.gestionPiloteeSurcout.min)} et {pct(FRAIS_TYPES.gestionPiloteeSurcout.max)}{" "}
-            par an de l'encours géré.
-          </p>
+            par an de l'encours géré (ordre de grandeur de marché, estimation révisée en {HYPOTHESES_MAJ}). </p>
           <p>
             Pour donner une échelle concrète, prenons deux configurations typiques, en milieu de
             fourchette et hypothèses illustratives à taux constants. Sur un contrat internet en
@@ -272,8 +269,7 @@ export default function GuideGestionPiloteeOuLibre() {
           <p>
             Notre analyse : ce surcoût n'est pas condamnable en soi. Il se justifie pleinement pour
             un épargnant qui, livré à lui-même, laisserait son épargne dormir en fonds en euros
-            pendant vingt ans faute de temps ou d'appétence pour la gestion financière — la
-            recherche montre que l'inertie coûte souvent bien plus cher qu'un mandat de gestion. Il
+            pendant vingt ans faute de temps ou d'appétence pour la gestion financière — une épargne laissée sans arbitrage pendant des décennies peut, selon les marchés, coûter davantage qu'un mandat. Il
             se justifie beaucoup moins pour un épargnant déjà à l'aise avec les grandes catégories
             de supports et disposé à consacrer quelques dizaines de minutes par an à son allocation.
           </p>
@@ -295,8 +291,7 @@ export default function GuideGestionPiloteeOuLibre() {
             (une dépense imprévue, le début de la retraite, un projet), la gestion pilotée ne vous
             permet pas de choisir de puiser d'abord dans la poche sécurisée et de laisser la poche
             actions se reconstituer. Ce choix, pourtant élémentaire en gestion libre — vendre en
-            priorité ce qui n'a pas baissé — est structurellement impossible dans un mandat qui
-            traite le profil comme un tout indivisible.
+            priorité ce qui n'a pas baissé — est en général impossible dans un mandat qui traite le profil comme un tout indivisible (exemple illustratif ; les modalités exactes dépendent de chaque contrat).
           </p>
           <p>
             Ce point est particulièrement sensible pendant la phase de décumulation (le moment où
@@ -430,7 +425,7 @@ export default function GuideGestionPiloteeOuLibre() {
           <h2 id="faq">Questions fréquentes</h2>
           <h3>Peut-on changer de mode de gestion en cours de contrat ?</h3>
           <p>
-            Oui, dans l'immense majorité des cas. Passer de la gestion libre à la gestion pilotée
+            Oui, en général, sous réserve des conditions de votre contrat. Passer de la gestion libre à la gestion pilotée
             suppose de signer un mandat de gestion ; passer de la gestion pilotée à la gestion
             libre suppose généralement une simple demande de résiliation du mandat, sans frais de
             sortie particuliers la plupart du temps. Vérifiez toutefois les conditions générales de
@@ -446,8 +441,7 @@ export default function GuideGestionPiloteeOuLibre() {
           <h3>Sur un PER, dois-je obligatoirement accepter la gestion pilotée à horizon ?</h3>
           <p>
             Non. C'est le mode appliqué par défaut depuis la loi PACTE si vous ne faites aucune
-            démarche particulière, mais vous pouvez demander à tout moment le passage en gestion
-            libre auprès du gestionnaire de votre PER, sans justification à fournir.
+            démarche particulière, mais vous pouvez demander le passage en gestion libre auprès du gestionnaire de votre PER ; les modalités pratiques (délai, formulaire, éventuels frais d'arbitrage) figurent dans votre contrat.
           </p>
           <h3>Une gestion pilotée à horizon convient-elle à tous les profils de PER ?</h3>
           <p>
@@ -500,8 +494,16 @@ export default function GuideGestionPiloteeOuLibre() {
             partent de réglages par défaut opposés, et beaucoup d'épargnants n'ont jamais vérifié
             lequel s'applique à leurs contrats. Un PER ouvert sans démarche particulière est, par
             défaut, en gestion pilotée à horizon ; une assurance-vie classique est, par défaut, en
-            gestion libre. Vérifier ce point sur chacun de vos contrats est un préalable simple à
-            toute décision plus fine.
+            gestion libre. Vérifier ce point sur chacun de vos contrats est un préalable simple à toute décision plus fine. Gestion libre comme gestion pilotée comportent un risque de perte en capital sur les unités de compte : aucune ne garantit le capital investi. </p>
+          <p>
+            Pour replacer ce choix dans une démarche d'ensemble, voir la présentation de la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>, la page{" "}
+            <a href="/strategies/decumulation">décumulation</a> pour la phase de retraits, et le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a> pour situer un ordre de grandeur
+            de capital. Les salariés trouveront des repères dans l'espace{" "}
+            <a href="/salaries">salariés</a>, les indépendants dans l'espace{" "}
+            <a href="/independants">indépendants</a> et les professions libérales dans l'espace{" "}
+            <a href="/professions-liberales">professions libérales</a>.
           </p>
           <p>
             Une fois ce diagnostic posé, la vraie question devient stratégique : faut-il rester

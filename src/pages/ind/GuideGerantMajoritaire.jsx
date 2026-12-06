@@ -91,7 +91,7 @@ export default function GuideGerantMajoritaire() {
             Seule la fraction des dividendes qui dépasse {C.seuilDividendesPct} % du capital social détenu par le dirigeant entre dans l'assiette des cotisations, et ouvre donc des droits. La part sous ce seuil n'est pas soumise à ces cotisations et ne génère pas de trimestres ni de points. Le choix entre rémunération et dividendes est détaillé dans un guide dédié.
           </Reponse>
           <p>
-            Exemple illustratif : pour un capital social détenu de {euros(CAPITAL)}, le seuil est de {euros(seuilDiv)}. Pour {euros(DIVIDENDES)} de dividendes versés, {euros(fractionSoumise)} entreraient dans l'assiette des cotisations, et {euros(seuilDiv)} en seraient exclus. Le calcul exact (autres sommes éventuellement prises en compte) est à faire confirmer par l'expert-comptable. Les dividendes supportent par ailleurs leur propre fiscalité. Pour comparer les effets des deux modes de rémunération, voir <LienInd slug="salaire-dividendes-retraite-dirigeant" />.
+            Exemple illustratif : pour un capital social détenu de {euros(CAPITAL)}, le seuil est de {euros(seuilDiv)}. Pour {euros(DIVIDENDES)} de dividendes versés, {euros(fractionSoumise)} entreraient dans l'assiette des cotisations, et {euros(seuilDiv)} en seraient exclus. Service-public ne cite que le capital social détenu ; d'autres sources évoquent aussi les primes d'émission et les comptes courants d'associés. Le calcul exact (sommes réellement prises en compte) est à faire confirmer auprès de l'Urssaf ou de l'expert-comptable. Les dividendes supportent par ailleurs leur propre fiscalité. Pour comparer les effets des deux modes de rémunération, voir <LienInd slug="salaire-dividendes-retraite-dirigeant" />.
           </p>
 
           <h2 id="droits">Quels droits à la retraite la cotisation du gérant majoritaire ouvre-t-elle ?</h2>
@@ -99,7 +99,7 @@ export default function GuideGerantMajoritaire() {
             Les cotisations de retraite de base valident des trimestres, jusqu'à quatre par an ; la cotisation minimale de {euros(C.cotisationMinimaleBase)} permet d'en acquérir {C.trimestresCotisationMinimale}. La pension de base applique le taux plein de {C.tauxPleinPct} % au revenu moyen des {C.meilleuresAnnees} meilleures années, proratisé selon la durée d'assurance. La retraite complémentaire est calculée en points.
           </Reponse>
           <p>
-            Le RCI est calculé en points, multipliés par la valeur de service du point : {dec(C.valeurServicePointRci, 3)} € au 1er janvier 2026 (Service-public, F33841). Sans rémunération, le gérant majoritaire reste redevable de cotisations minimales, qui ouvrent peu de droits. Pour situer le niveau de pension, voir <LienInd slug="pension-moyenne-taux-remplacement-independants" />, et notre <Link to="/simulateur-retraite">simulateur de retraite</Link> pour une estimation indicative.
+            Le RCI est calculé en points, multipliés par la valeur de service du point : {dec(C.valeurServicePointRci, 3)} € au 1er janvier 2026 (Service-public, F33841). Sans rémunération, le gérant majoritaire reste redevable de cotisations minimales, qui ouvrent peu de droits ; le détail de ces minimums se confirme auprès de l'Urssaf. Pour situer le niveau de pension, voir <LienInd slug="pension-moyenne-taux-remplacement-independants" />, et notre <Link to="/simulateur-retraite">simulateur de retraite</Link> pour une estimation indicative.
           </p>
 
           <h2 id="age">À quel âge un gérant majoritaire peut-il partir à la retraite ?</h2>
@@ -107,7 +107,7 @@ export default function GuideGerantMajoritaire() {
             L'âge légal est de 64 ans pour les personnes nées à partir du 1er janvier 1969, avec une transition progressive pour les générations précédentes. Le taux plein est automatique à {C.ageTauxPleinAuto} ans. Pour les générations nées à partir de 1966, la durée d'assurance requise pour le taux plein est de {C.dureeReferenceTrimestres} trimestres (Service-public, F33841).
           </Reponse>
           <p>
-            Une décote s'applique pour chaque trimestre manquant, dans la limite de 20 trimestres. Les règles de rachat de trimestres, de cumul emploi-retraite et de réforme sont traitées dans les guides de l'espace.
+            Une décote s'applique pour chaque trimestre manquant, dans la limite de 20 trimestres. Les règles de rachat de trimestres, de cumul emploi-retraite et de réforme sont traitées dans <LienInd slug="rachat-trimestres-independants" /> et <LienInd slug="cumul-emploi-retraite-independant" />. La couverture chômage d'un gérant majoritaire n'est pas traitée dans cette page : elle relève d'une étude de situation distincte.
           </p>
 
           <h2 id="epargne">Comment un gérant majoritaire peut-il compléter sa retraite ?</h2>
@@ -162,6 +162,7 @@ export default function GuideGerantMajoritaire() {
               "comparatif-statuts-retraite-independants",
             ]}
             autres={[
+              ["/independants", "Retraite des indépendants"],
               ["/simulateur-retraite", "Simulateur retraite"],
               ["/bilan-retraite", "Bilan retraite"],
               ["/guide/retraite-independants-per-ou-madelin", "PER ou Madelin pour les indépendants"],

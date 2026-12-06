@@ -120,7 +120,7 @@ export default function GuideRevenusLocatifsRetraite() {
               imposable : ils peuvent faire monter la tranche marginale, et le revenu fiscal de
               référence dont dépendent plusieurs taux et aides. Le cas du loueur meublé
               professionnel, ou du meublé de tourisme au-delà de {euros(seuilLmp)} de recettes, est
-              à part et se vérifie.
+              à part et relève d'un régime social distinct.
             </p>
           </div>
 
@@ -204,7 +204,7 @@ export default function GuideRevenusLocatifsRetraite() {
                 <tr>
                   <td>Loueur meublé professionnel (LMP)</td>
                   <td>Cotisations sociales d'indépendant (Urssaf) au lieu des prélèvements sociaux du patrimoine</td>
-                  <td>Comprises dans les cotisations ; effet sur la pension à vérifier auprès de votre caisse</td>
+                  <td>Comprises dans les cotisations ; l'effet sur les droits à pension dépend de la caisse concernée et se confirme auprès d'elle</td>
                 </tr>
               </tbody>
             </table>
@@ -392,10 +392,11 @@ export default function GuideRevenusLocatifsRetraite() {
           </p>
           <div className="note">
             <p>
-              À vérifier : le régime de cotisations applicable à un retraité loueur meublé
-              professionnel, et son effet sur la pension, ne sont pas détaillés ici. Avant d'envisager une activité de loueur
-              meublé professionnel pendant la retraite, demandez confirmation à l'administration
-              fiscale et à votre caisse de retraite, et consultez un professionnel.
+              Point hors du champ de ce guide : le régime de cotisations applicable à un retraité
+              loueur meublé professionnel, et son effet sur la pension, dépendent de la situation de
+              chacun et ne sont pas détaillés ici. Avant d'envisager ce statut pendant la retraite,
+              demandez une confirmation écrite à l'administration fiscale et à votre caisse de
+              retraite, puis faites-vous accompagner par un professionnel.
             </p>
           </div>
           <p>
@@ -512,7 +513,7 @@ export default function GuideRevenusLocatifsRetraite() {
           <h3>Paie-t-on des cotisations retraite sur les revenus locatifs ?</h3>
           <p>
             Non pour un particulier : les loyers supportent des prélèvements sociaux, mais pas de
-            cotisation retraite. Le cas du loueur meublé professionnel est à vérifier.
+            cotisation retraite. Le cas du loueur meublé professionnel est particulier : il relève des cotisations d'indépendant et doit être confirmé auprès de l'Urssaf.
           </p>
 
           <h3>Les loyers font-ils baisser la pension de retraite ?</h3>
@@ -526,6 +527,15 @@ export default function GuideRevenusLocatifsRetraite() {
           <p>
             Les revenus fonciers, oui d'après nos sources de novembre 2026. Les revenus de location
             meublée non professionnelle supportent {pct(psMeuble)} depuis la LFSS 2026.
+          </p>
+
+          <h3>Les loyers peuvent-ils compléter une épargne retraite en capital ?</h3>
+          <p>
+            Ils constituent un revenu régulier mais non garanti (vacance, impayés, travaux). Ils se
+            combinent avec d'autres sources, comme l'épargne investie en capitalisation : voir{" "}
+            <a href="/retraite-par-capitalisation">la retraite par capitalisation</a> et le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a>, dont les résultats restent
+            des illustrations et non des prévisions.
           </p>
 
           <h3>Faut-il déclarer ses loyers à la retraite ?</h3>
@@ -550,8 +560,8 @@ export default function GuideRevenusLocatifsRetraite() {
           <h3>Que devient le statut en cas de loueur meublé professionnel à la retraite ?</h3>
           <p>
             Il peut entraîner des cotisations sociales spécifiques et des interactions avec le
-            statut de retraité. Ce point est à vérifier auprès de l'administration et d'un
-            professionnel.
+            statut de retraité. Ce point dépend de chaque situation : il se confirme auprès de
+            l'administration fiscale, de la caisse de retraite et d'un professionnel.
           </p>
 
           <h2 id="synthese">Notre analyse, en synthèse</h2>
@@ -578,6 +588,9 @@ export default function GuideRevenusLocatifsRetraite() {
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
           <ul>
+            <li><a href="/retraite-par-capitalisation">La retraite par capitalisation</a></li>
+            <li><a href="/simulateur-retraite">Simulateur de retraite</a></li>
+            <li><a href="/salaries">Espace salariés</a> · <a href="/independants">espace indépendants</a> · <a href="/professions-liberales">espace professions libérales</a></li>
             <li><a href="/guide/immobilier-a-la-retraite-revenus-transmission">Immobilier à la retraite : revenus et transmission</a></li>
             <li><a href="/guide/cumul-emploi-retraite-comment-ca-marche">Cumul emploi-retraite : comment ça marche</a></li>
             <li><a href="/guide/lmnp-ou-locatif-nu">LMNP ou location nue ?</a></li>
@@ -602,8 +615,7 @@ export default function GuideRevenusLocatifsRetraite() {
               Cette analyse est générale et ne constitue pas un conseil personnalisé : votre
               situation fiscale et sociale relève de l'administration et de vos conseils. Les taux,
               plafonds et abattements cités sont ceux retenus en novembre 2026 et peuvent évoluer ;
-              les cotisations du loueur meublé professionnel retraité sont signalées comme à
-              vérifier. Le cas chiffré est une illustration pédagogique. Un
+              les cotisations du loueur meublé professionnel retraité ne sont pas détaillées. Le cas chiffré est une illustration pédagogique. Un
               investissement immobilier ou en SCPI présente un risque de perte en capital, une
               liquidité limitée et des revenus non garantis ; les performances passées ne préjugent
               pas des performances futures.

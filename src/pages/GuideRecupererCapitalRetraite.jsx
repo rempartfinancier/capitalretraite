@@ -64,7 +64,7 @@ export default function GuideRecupererCapitalRetraite() {
 
           <p>
             Prenons une situation illustrative et composite, qui ne correspond à aucun cas réel :
-            Sylvie, 61 ans, a constitué au fil des années un PER, une assurance-vie et un PEA. Il
+            Sylvie, 61 ans, a constitué au fil des années un PER, une assurance-vie et un PEA. Elle
             envisage de cesser son activité dans quelques années et se demande de quoi il pourra
             disposer, quand, et à quelles conditions. Sa question est celle de beaucoup de futurs
             retraités : le capital existe, mais chaque enveloppe a sa propre porte de sortie.
@@ -267,7 +267,7 @@ export default function GuideRecupererCapitalRetraite() {
             pour l'autre). Le PER n'est en principe disponible qu'à la liquidation de la retraite ou à
             l'âge légal de départ, hors cas de déblocage anticipé.
           </p>
-          <h3>Peut-on retirer son assurance-vie avant 8 ans ?</h3>
+          <h3>Peut-on retirer son assurance-vie avant {dureeAv} ans ?</h3>
           <p>
             Oui, à tout moment. Ce qui change avant {dureeAv} ans, c'est la fiscalité de la part de
             gains : le taux réduit et l'abattement annuel ne s'appliquent qu'à partir de cette
@@ -317,6 +317,15 @@ export default function GuideRecupererCapitalRetraite() {
             le revenu à compléter, et le{" "}
             <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à construire ce
             calendrier avec vos relevés en main.
+          </p>
+          <p>
+            Pour replacer ces enveloppes dans une stratégie d'ensemble, voir la page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> : l'épargne
+            investie n'est jamais garantie, et sa valeur au moment de la sortie peut être inférieure
+            aux sommes versées. Selon votre statut, les espaces{" "}
+            <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a> détaillent les dispositifs
+            propres à chacun (épargne salariale, contrats dédiés, caisses spécifiques).
           </p>
 
           <h2 id="sources">Sources officielles</h2>

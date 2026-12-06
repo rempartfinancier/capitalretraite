@@ -511,6 +511,14 @@ export default function GuideDebloquerPeePerco() {
             laisser en place, avec d'éventuels frais de tenue de compte à votre charge.
           </p>
 
+          <h3>Peut-on garder son PEE après avoir quitté l'entreprise ?</h3>
+          <p>
+            Oui, le plan reste ouvert chez le teneur de compte, sans nouveau versement possible.
+            Les frais de tenue de compte peuvent alors être facturés au salarié selon le règlement,
+            et les supports en unités de compte restent exposés aux marchés, avec un risque de
+            perte en capital.
+          </p>
+
           <h3>Combien de temps pour récupérer son épargne salariale ?</h3>
           <p>
             Le délai dépend du teneur de compte ; il se compte en général en jours ou en semaines à
@@ -537,6 +545,8 @@ export default function GuideDebloquerPeePerco() {
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
           <ul>
+            <li><a href="/retraite-par-capitalisation">Retraite par capitalisation : le cadre d'ensemble</a></li>
+            <li><a href="/salaries">Espace salariés : épargne salariale et retraite</a></li>
             <li><a href="/guide/transferer-son-per-frais-demarche">Transférer son PER : frais, délais et démarche</a></li>
             <li><a href="/guide/liquider-son-per-a-la-retraite-demarche">Liquider son PER à la retraite</a></li>
             <li><a href="/guide/fiscalite-sortie-per">Fiscalité de sortie du PER</a></li>

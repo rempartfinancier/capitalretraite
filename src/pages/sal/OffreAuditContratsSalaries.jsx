@@ -132,7 +132,7 @@ export default function OffreAuditContratsSalaries() {
             L'abondement est lié au plan d'entreprise : un transfert vers un PER individuel peut en priver les versements futurs, alors que l'épargne déjà constituée suit le transfert. L'audit identifie ce point avant toute décision, à partir du règlement du plan, pour que vous puissiez arbitrer en connaissance de cause.
           </Reponse>
           <p>
-            Les frais de transfert d'un PER sont encadrés par la loi (Code monétaire et financier, art. L. 224-6) et les délais figurent dans <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34982" rel="noopener">la fiche Service-public sur le PER</a>. Pour la démarche, voyez notre guide <Link to="/guide/transferer-son-per-frais-demarche">transférer son PER : frais et démarche</Link> et, pour la sortie d'un PEE ou d'un PER collectif, <Link to="/guide/debloquer-pee-perco-depart-retraite">débloquer son PEE et son PERCO à la retraite</Link>.
+            Les frais de transfert d'un PER sont encadrés par la loi (Code monétaire et financier, art. L. 224-6) et les délais figurent dans <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34982" rel="noopener">la fiche Service-public sur le PER</a>. Les montants de frais de transfert et leur durée d'application ne sont pas rappelés ici : ils figurent dans la notice de chaque contrat et dans les textes en vigueur. Pour un contrat article 83, l'épargne acquise est en principe conservée sur le contrat lorsque le salarié quitte l'entreprise, sous réserve du règlement du contrat et de la fiche Service-public F36526. Pour la démarche, voyez notre guide <Link to="/guide/transferer-son-per-frais-demarche">transférer son PER : frais et démarche</Link> et, pour la sortie d'un PEE ou d'un PER collectif, <Link to="/guide/debloquer-pee-perco-depart-retraite">débloquer son PEE et son PERCO à la retraite</Link>.
           </p>
 
           <h2 id="livrables">Que recevez-vous à l'issue de l'audit ?</h2>
@@ -187,7 +187,8 @@ export default function OffreAuditContratsSalaries() {
           <Sources
             sources={[
               { label: "Service-public.gouv.fr — Plan d'épargne retraite (PER), fiche F34982", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F34982" },
-              { label: "Légifrance — Code monétaire et financier, art. L. 224-6 (transfert d'un PER)", url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038496126" },
+              { label: "Légifrance — Code monétaire et financier, art. L. 224-6 (transfert d'un PER ; à rechercher dans le code)", url: "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072026" },
+              { label: "Service-public.gouv.fr — épargne retraite obligatoire de l'entreprise, fiche F36526", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F36526" },
               { label: "ORIAS — registre des intermédiaires en assurance, banque et finance", url: "https://www.orias.fr" },
             ]}
             consultees={C.dateConsultation}
@@ -202,6 +203,7 @@ export default function OffreAuditContratsSalaries() {
               "deduction-fiscale-retraite-salaries",
             ]}
             autres={[
+              ["/salaries", "Espace salariés"],
               ["/simulateur-retraite", "Simulateur retraite"],
               ["/bilan-retraite", "Bilan retraite"],
               ["/accompagnement-retraite-capitalisation", "L'accompagnement retraite par capitalisation"],

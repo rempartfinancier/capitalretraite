@@ -64,7 +64,7 @@ export default function GuideDentistesSagesFemmes() {
             ]}
           />
           <p>
-            Les PCV ne sont pas dues en dessous d'un revenu de {euros(pcv.dispenseCd)} (revenus 2025) pour les chirurgiens-dentistes et de {euros(pcv.dispenseSf)} (revenus 2024) pour les sages-femmes. En début d'activité, la cotisation de base de la première année est de {euros(debut.rblAn1)}, et le forfait complémentaire s'applique pendant deux ans. Les indemnités journalières d'invalidité temporaire, versées à partir du 91e jour d'arrêt, sont de {euros(ij.cd)} par jour pour les chirurgiens-dentistes et de {euros(ij.sf)} pour les sages-femmes en 2026.
+            Les montants de cette page sont ceux relevés sur le site de la CARCDSF en décembre 2026 ; certains tableaux de la caisse contiennent des coquilles ou des valeurs différentes d'un document à l'autre, et les montants critiques se recoupent avec l'appel de cotisations officiel avant tout calcul. Les PCV ne sont pas dues en dessous d'un revenu de {euros(pcv.dispenseCd)} (revenus 2025) pour les chirurgiens-dentistes et de {euros(pcv.dispenseSf)} (revenus 2024) pour les sages-femmes. En début d'activité, la cotisation de base de la première année est de {euros(debut.rblAn1)}, et le forfait complémentaire s'applique pendant deux ans. Les indemnités journalières d'invalidité temporaire, versées à partir du 91e jour d'arrêt, sont de {euros(ij.cd)} par jour pour les chirurgiens-dentistes et de {euros(ij.sf)} pour les sages-femmes en 2026.
           </p>
           <p>
             Les cotisations obligatoires sont déductibles du bénéfice imposable (article 154 bis du CGI) : voir <LienPL slug="deduction-fiscale-retraite-liberaux" /> et <LienPL slug="cotisations-retraite-liberaux-regimes" /> pour la logique commune aux caisses.
@@ -75,7 +75,7 @@ export default function GuideDentistesSagesFemmes() {
             Chaque régime fonctionne en points : la cotisation de l'année convertie en points est cumulée, puis multipliée à la liquidation par la valeur du point. En 2026, le point de base vaut {String(b.valeurPoint).replace(".", ",")} euro et celui du complémentaire {String(rc.valeurPoint).replace(".", ",")} euros. Les PCV ont des valeurs de point variables selon la date d'acquisition.
           </Reponse>
           <p>
-            Au-delà du taux plein, la CARCDSF applique une surcote de {C.surcoteRcParTrimestrePct} % par trimestre après {C.ageSurcoteRc} ans pour le complémentaire (limitée à {C.surcoteRcMaxPct} %), et une minoration de {pc(C.minorationRcParTrimestrePct)} par trimestre manquant en cas de départ anticipé. Les points du complémentaire et des PCV sont majorés de {C.majoration3EnfantsPct} % à partir de trois enfants ; pour les PCV, la caisse limite cette majoration aux chirurgiens-dentistes. Pour situer la pension par rapport au dernier revenu, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />.
+            Au-delà du taux plein, la CARCDSF applique une surcote de {C.surcoteRcParTrimestrePct} % par trimestre après {C.ageSurcoteRc} ans pour le complémentaire (limitée à {C.surcoteRcMaxPct} %), et une minoration de {pc(C.minorationRcParTrimestrePct)} par trimestre manquant en cas de départ anticipé. Les points du complémentaire et des PCV sont majorés de {C.majoration3EnfantsPct} % à partir de trois enfants ; pour les PCV, la caisse limite cette majoration aux chirurgiens-dentistes. Les valeurs de point des PCV, qui varient selon la date d'acquisition et la profession, ne sont pas reprises ici : elles se lisent dans les tableaux de la caisse. La CARCDSF ne publie pas, dans les pages consultées, de pension moyenne exploitable ici ; ni le détail de la rente d'invalidité, du coût d'un rachat, de la retraite progressive ou des capitaux décès. Pour situer la pension par rapport au dernier revenu, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />.
           </p>
 
           <h2 id="age">À quel âge partir et avec quelle réversion ?</h2>
@@ -83,7 +83,7 @@ export default function GuideDentistesSagesFemmes() {
             L'âge d'ouverture des droits dépend de la génération : un départ anticipé est possible dès 60 ans pour le complémentaire, avec une minoration de 1,25 % par trimestre manquant, et une carrière longue peut avancer le départ dans la base. Au décès, le conjoint peut recevoir 54 % de la base et 60 % du complémentaire et des PCV.
           </Reponse>
           <p>
-            La réversion de la base se demande dès {rev.baseAge} ans sous conditions de ressources ; celle du complémentaire et des PCV, à partir de {rev.complementaireAge} ans, sans condition de ressources. Une durée de mariage minimale de deux ans est exigée, et le remariage met fin au droit. Il est aussi possible de racheter jusqu'à {C.rachatMaxTrimestres} trimestres entre {C.rachatAgeMin} et {C.rachatAgeMax} ans ; ce rachat est déductible. La caisse fixe le coût au cas par cas : voir <LienPL slug="rachat-trimestres-points-liberaux" /> pour les principes généraux.
+            La réversion de la base se demande dès {rev.baseAge} ans sous conditions de ressources ; celle du complémentaire et des PCV, à partir de {rev.complementaireAge} ans, sans condition de ressources. L'âge légal exact et l'âge du taux plein général dépendent de la génération et ne sont pas détaillés ici : la caisse les indique à chaque affilié. Une durée de mariage minimale de deux ans est exigée, et le remariage met fin au droit. Il est aussi possible de racheter jusqu'à {C.rachatMaxTrimestres} trimestres entre {C.rachatAgeMin} et {C.rachatAgeMax} ans ; ce rachat est déductible. La caisse fixe le coût au cas par cas : voir <LienPL slug="rachat-trimestres-points-liberaux" /> pour les principes généraux.
           </p>
 
           <h2 id="cumul">Peut-on cumuler retraite et activité ?</h2>
@@ -91,7 +91,7 @@ export default function GuideDentistesSagesFemmes() {
             Oui. Pour une pension liquidée avant le 1er janvier 2027, le cumul est intégral si toutes les retraites sont liquidées et la base au taux plein, sinon plafonné à {euros(cumul.plafondPartiel2026)} de revenus en 2026. Pour les pensions prenant effet ensuite, le cumul intégral n'est ouvert qu'à partir de {cumul.apres2027AgeIntegral} ans, avec un plafond avant.
           </Reponse>
           <p>
-            Selon la CARCDSF, pour les pensions prenant effet à compter du 1er janvier 2027, le plafond avant {cumul.apres2027AgeIntegral} ans est de {euros(cumul.apres2027Plafond)}, avec une réduction de {cumul.apres2027Reduction} % du dépassement. Au {af.date}, la caisse recensait {nb(af.sfCumul)} sages-femmes retraitées en cumul emploi-retraite sur {nb(af.sfRetraitees)}. Les règles se vérifient auprès de la caisse avant de liquider : voir <LienPL slug="cumul-emploi-retraite-liberal" /> et notre <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">guide du cumul emploi-retraite</Link>.
+            Selon la CARCDSF, pour les pensions prenant effet à compter du 1er janvier 2027, le plafond avant {cumul.apres2027AgeIntegral} ans est de {euros(cumul.apres2027Plafond)}, avec une réduction de {cumul.apres2027Reduction} % du dépassement. Au {af.date}, la caisse recensait {nb(af.sfCumul)} sages-femmes retraitées en cumul emploi-retraite sur {nb(af.sfRetraitees)}. Ces règles 2027, issues de la page cumul de la caisse (LFSS 2026), sont à confirmer auprès d'elle avant de liquider : voir <LienPL slug="cumul-emploi-retraite-liberal" /> et notre <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">guide du cumul emploi-retraite</Link>.
           </p>
 
           <h2 id="cabinet">La cession du cabinet peut-elle financer la retraite ?</h2>
@@ -99,7 +99,7 @@ export default function GuideDentistesSagesFemmes() {
             Elle peut en constituer une part, mais rien ne l'assure : le prix dépend du cabinet, de la patientèle et du marché, et la plus-value est imposable sauf exonération. Le produit s'ajoute à la pension sans la remplacer ; le calendrier de cession et de départ compte, et il se prépare avec l'expert-comptable.
           </Reponse>
           <p>
-            La CARCDSF ne chiffre pas les conséquences d'une cession sur les droits ; les conditions d'exonération de plus-value se vérifient auprès du conseil habituel avant toute décision. Pour les enjeux de prix, de patientèle et de fiscalité, voir <LienPL slug="transmission-cabinet-patientele-retraite" />.
+            La CARCDSF ne traite pas la cession de cabinet et ne chiffre pas ses conséquences sur les droits ; aucune exonération de plus-value n'est donc chiffrée ici, et l'expert-comptable est l'interlocuteur pour la vérifier ; les conditions d'exonération de plus-value se vérifient auprès du conseil habituel avant toute décision. Pour les enjeux de prix, de patientèle et de fiscalité, voir <LienPL slug="transmission-cabinet-patientele-retraite" />.
           </p>
 
           <h2 id="epargne">Quelles pistes d'épargne pour compléter la CARCDSF ?</h2>

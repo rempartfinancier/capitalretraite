@@ -109,13 +109,16 @@ export default function OffreAuditContratsLiberaux() {
           <Reponse>
             L'audit se déroule en quatre temps : collecte des pièces de chaque contrat, examen selon la check-list, mise en regard avec votre situation, puis restitution écrite. La durée et le calendrier dépendent du nombre de contrats et de la disponibilité des documents ; ils sont précisés par écrit avant tout engagement.
           </Reponse>
+          <p>
+            Concrètement, prévoyez de réunir les conditions générales et particulières de chaque contrat, les derniers relevés annuels, le détail des frais et des supports, les avenants éventuels et, pour un Madelin, l'historique des versements. Un contrat dont les pièces manquent peut être examiné partiellement : la restitution écrite l'indique alors clairement. Le premier échange de 15 minutes proposé en bas de page sert à cadrer la démarche ; il ne vaut pas engagement, et les conditions financières de l'audit sont communiquées par écrit avant toute décision de votre part.
+          </p>
 
           <h2 id="madelin">Que faire d'un contrat Madelin existant ?</h2>
           <Reponse>
             Le Madelin n'est plus commercialisé depuis le {C.dateFermetureMadelin}, mais un contrat déjà ouvert peut être conservé ou transféré vers un PER. Les frais, les garanties et l'ancienneté orientent la réflexion : conserver et transférer ont chacun des contreparties, et aucun des deux n'est systématiquement préférable.
           </Reponse>
           <p>
-            Un transfert est encadré : les frais de transfert ne peuvent excéder {C.fraisTransfertMadelinMaxPct} % de l'épargne accumulée pour un contrat détenu depuis moins de {C.anneesFraisTransfertMadelin} ans, et le délai de transfert est de {C.delaiTransfertMadelinMois} mois au maximum. Source : {C.source}. Le détail est exposé dans notre guide sur le <LienPL slug="per-madelin-liberaux">PER et le Madelin des libéraux</LienPL> ; une version générale existe aussi pour les indépendants : <Link to="/guide/retraite-independants-per-ou-madelin">PER ou Madelin pour les indépendants</Link>.
+            Un transfert est encadré : les frais de transfert ne peuvent excéder {C.fraisTransfertMadelinMaxPct} % de l'épargne accumulée pour un contrat détenu depuis moins de {C.anneesFraisTransfertMadelin} ans, et le délai de transfert est de {C.delaiTransfertMadelinMois} mois au maximum. Source : {C.source}. Ces règles peuvent évoluer : le texte officiel en vigueur à la date de l'opération fait foi. Le détail est exposé dans notre guide sur le <LienPL slug="per-madelin-liberaux">PER et le Madelin des libéraux</LienPL> ; une version générale existe aussi pour les indépendants : <Link to="/guide/retraite-independants-per-ou-madelin">PER ou Madelin pour les indépendants</Link>.
           </p>
 
           <h2 id="livrables">Que recevez-vous à l'issue de l'audit ?</h2>
@@ -156,6 +159,9 @@ export default function OffreAuditContratsLiberaux() {
           <Reponse>
             Modifier ou transférer un contrat comporte des risques : frais de transfert, perte d'ancienneté fiscale ou de garanties anciennes, perte en capital sur les supports en unités de compte, blocage de l'épargne jusqu'à la retraite et évolution des règles fiscales. L'audit les expose pour éclairer la décision, il ne les supprime pas.
           </Reponse>
+          <p>
+            Ces risques ne sont pas théoriques : un transfert exécuté est en pratique difficile à défaire, et des garanties anciennes (taux de rente, clauses particulières) ne se retrouvent pas toujours dans un contrat récent. C'est pourquoi l'audit liste ce qui serait perdu ou gagné avant toute décision, sans présumer qu'un changement est souhaitable. Pour situer ces contrats dans l'ensemble de la retraite d'un libéral, la page <Link to="/professions-liberales">Retraite des professions libérales</Link> donne accès aux guides par caisse et aux comparatifs, et le <Link to="/simulateur-retraite">simulateur retraite</Link> fournit un premier ordre de grandeur pédagogique.
+          </p>
 
           <ARetenir
             points={[

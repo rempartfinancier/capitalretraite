@@ -64,7 +64,7 @@ export default function GuideDeductionFiscaleIndependants() {
             et par statut dans <LienInd slug="artisans-retraite-ssi" /> ou <LienInd slug="gerant-majoritaire-retraite-tns" />. Le contrat Madelin n'est
             plus commercialisé depuis le {PL.dateFermetureMadelin} ; la comparaison avec le PER figure dans <LienInd slug="per-madelin-tns-independants" />.
             Les cotisations d'épargne retraite déjà déduites du bénéfice entrent dans le calcul du plafond disponible : elles viennent en diminution
-            du plafond, selon le BOFiP.
+            du plafond, selon le BOFiP. Les contrats Madelin déjà souscrits suivent des conditions d'avantage fiscal propres, à lire sur impots.gouv.fr et dans la notice du contrat ; elles ne sont pas détaillées ici.
           </p>
 
           <h2 id="plafond">Comment se calcule le plafond de déduction du PER d'un travailleur non salarié ?</h2>
@@ -175,7 +175,7 @@ export default function GuideDeductionFiscaleIndependants() {
             président de SASU : les revenus retenus pour le plafond se vérifient à l'article 163 quatervicies du CGI, et le choix entre rémunération et
             dividendes modifie à la fois l'assiette, les cotisations et les droits à retraite, comme l'expose{" "}
             <LienInd slug="salaire-dividendes-retraite-dirigeant" />. Pour un professionnel libéral, voir{" "}
-            <a href="/professions-liberales/deduction-fiscale-retraite-liberaux">la déduction fiscale des versements retraite d'un libéral</a>. La
+            <a href="/professions-liberales/deduction-fiscale-retraite-liberaux">la déduction fiscale des versements retraite d'un libéral</a>. Pour un micro-entrepreneur, l'assiette retenue pour le plafond se vérifie sur l'avis d'impôt : elle n'est pas détaillée ici. Les dividendes d'un dirigeant ne sont pas classés dans les revenus d'activité pris en compte (voir l'article 163 quatervicies, II). La
             législation évolue : les plafonds et règles se revérifient chaque année sur les sources officielles.
           </p>
 
@@ -208,7 +208,9 @@ export default function GuideDeductionFiscaleIndependants() {
               "artisans-retraite-ssi",
             ]}
             autres={[
+              ["/independants", "Retraite des indépendants"],
               ["/simulateur-retraite", "Simulateur retraite"],
+              ["/bilan-retraite", "Bilan retraite"],
               ["/guide/declarer-versements-per-impots-case-6ns", "Déclarer ses versements PER (case 6NS)"],
               ["/guide/fiscalite-sortie-per", "Fiscalité de sortie du PER"],
             ]}

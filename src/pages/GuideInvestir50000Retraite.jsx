@@ -462,12 +462,12 @@ export default function GuideInvestir50000Retraite() {
             Lecture : une même assurance-vie peut coûter {euros(part(pB.av, net.gestionAnnuelle.min))} ou{" "}
             {euros(part(pB.av, bq.gestionAnnuelle.max))} par an selon l'offre, hors frais des
             supports. Pour une SCPI, l'essentiel du coût est payé dès l'entrée, d'où l'intérêt d'un
-            horizon long. Comparer, c'est lire la grille tarifaire avant de signer. Un lien vers un
-            site partenaire du réseau est proposé à titre d'information :{" "}
+            horizon long. Comparer, c'est lire la grille tarifaire avant de signer. À titre
+            d'information, le site partenaire du réseau{" "}
             <a href="https://scpirentable.fr" target="_blank" rel="noopener">
-              lien vers un site partenaire du réseau
-            </a>
-            .
+              scpirentable.fr
+            </a>{" "}
+            propose une analyse dédiée aux SCPI.
           </p>
 
           <h2 id="fiscalite">Quelle fiscalité à la sortie ? Un exemple calculé</h2>
@@ -696,6 +696,14 @@ export default function GuideInvestir50000Retraite() {
               ne préjugent pas des performances futures.
             </p>
           </div>
+          <p>
+            Pour situer ces choix dans une démarche globale, consultez la page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>, puis estimez
+            votre besoin avec le <a href="/simulateur-retraite">simulateur retraite</a>. Selon votre
+            statut, les règles et plafonds diffèrent : voir nos espaces{" "}
+            <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a>.
+          </p>
           <AuthorBox />
           <RiskNotice />
         </div>

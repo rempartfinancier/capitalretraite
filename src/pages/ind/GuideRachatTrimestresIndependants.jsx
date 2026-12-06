@@ -114,7 +114,7 @@ export default function GuideRachatTrimestresIndependants() {
             <strong>Exemple illustratif</strong> (hypothèses : moyenne des revenus cotisés de {euros(E.revenuMoyenAnnuel)} par an, soit {euros(E.revenuMoyenAnnuel / C.trimestresParAn)} par trimestre ; taux de cotisation de base de {fr(C.tauxBase, 2)} % ; demande à {E.age} ans, coefficient {fr(coef(E.age), 3)}) : environ {euros(Math.round(coutTrimestre))} par trimestre, soit environ {euros(Math.round(coutTotal))} pour {E.trimestresRachetes} trimestres. Ce n'est ni un devis ni une projection : la caisse calcule sur la carrière réelle.
           </p>
           <p>
-            Une fois la proposition reçue, le règlement doit parvenir dans les {C.delaiPaiementMois} mois ; en cas de règlement partiel ou d'absence de règlement, le rachat est annulé et le versement éventuel remboursé (Assurance retraite).
+            Une fois la proposition reçue, le règlement doit parvenir dans les {C.delaiPaiementMois} mois ; en cas de règlement partiel ou d'absence de règlement, le rachat est annulé et le versement éventuel remboursé (Assurance retraite). La page officielle ne mentionne pas de paiement échelonné pour ce rachat : la possibilité éventuelle d'étaler le règlement se demande à la caisse.
           </p>
 
           <h2 id="deduction">Le rachat est-il déductible des impôts ?</h2>
@@ -144,7 +144,7 @@ export default function GuideRachatTrimestresIndependants() {
             Un micro-entrepreneur peut relever du dispositif s'il est à jour de ses cotisations et déclarations ; les périodes sans déclaration de chiffre d'affaires sont exclues. Un conjoint collaborateur en est exclu. Après la radiation, la demande doit intervenir sous {C.delaiRadiationMois} mois. Un conjoint survivant peut, dans certaines situations, demander un rachat.
           </Reponse>
           <p>
-            Pour un micro-entrepreneur, le nombre de trimestres validés se calcule à partir du forfait de cotisations payé : le détail figure dans <LienInd slug="micro-entrepreneurs-retraite" />. Pour un conjoint survivant, la demande est à formuler dans les {C.delaiRadiationMois} mois du décès, avant la liquidation de la réversion (Cnav, fiche 4.14). Si le rachat est payé après la liquidation de la retraite, les droits sont révisés à compter du mois suivant le versement, sans effet rétroactif sur les arrérages déjà versés.
+            L'exclusion des périodes sans déclaration vient de la fiche technique de 2017 : la méthode de calcul des droits en micro a évolué depuis, et la caisse reste seule à pouvoir confirmer les années rachetables. Pour un micro-entrepreneur, le nombre de trimestres validés se calcule à partir du forfait de cotisations payé : le détail figure dans <LienInd slug="micro-entrepreneurs-retraite" />. Pour un conjoint survivant, la demande est à formuler dans les {C.delaiRadiationMois} mois du décès, avant la liquidation de la réversion (Cnav, fiche 4.14). Si le rachat est payé après la liquidation de la retraite, les droits sont révisés à compter du mois suivant le versement, sans effet rétroactif sur les arrérages déjà versés.
           </p>
           <p>
             Les trimestres supplémentaires peuvent modifier la date à laquelle le taux plein est atteint, donc le moment où l'on peut liquider sa retraite et, le cas échéant, reprendre une activité : voir <LienInd slug="cumul-emploi-retraite-independant" />. Les professions libérales réglementées relèvent d'autres caisses, avec leurs propres rachats : voir <LienPL slug="rachat-trimestres-points-liberaux" />.
@@ -181,7 +181,7 @@ export default function GuideRachatTrimestresIndependants() {
             <li>Donner son accord, puis régler dans les {C.delaiPaiementMois} mois suivant la proposition.</li>
           </ol>
           <p>
-            Pour situer le rachat dans une vision globale de la retraite, le <Link to="/simulateur-retraite">simulateur de retraite</Link> donne un ordre de grandeur, et le <Link to="/bilan-retraite">bilan retraite</Link> permet d'en parler avec un conseiller. Les statuts d'indépendant se distinguent selon la profession : voir <LienInd slug="artisans-retraite-ssi" />.
+            Pour situer le rachat dans une vision globale de la retraite, le <Link to="/simulateur-retraite">simulateur de retraite</Link> donne un ordre de grandeur, et le <Link to="/bilan-retraite">bilan retraite</Link> permet d'en parler avec un conseiller. Les statuts d'indépendant se distinguent selon la profession : voir <LienInd slug="artisans-retraite-ssi" /> ou le hub <Link to="/independants">retraite des indépendants</Link>.
           </p>
 
           <ARetenir

@@ -72,7 +72,7 @@ export default function GuideTransfererPer() {
               l'épargne, sans fiscalité si la règle de la nature des sommes est respectée. La loi
               plafonne les frais de transfert à {pct(fraisMaxPct)} des droits acquis et les
               supprime {anneesNuls} ans après le premier versement ; pour un PER individuel, le
-              délai est de {delaiMois} mois au plus une fois la demande complète (chiffres à vérifier selon votre
+              délai est de {delaiMois} mois au plus une fois la demande complète (à confirmer selon votre
               contrat). Exemple illustratif : sur {euros(encours)}, le transfert coûte au plus{" "}
               {euros(fraisTransfert)} et peut se rentabiliser en environ{" "}
               {String(pointMortAnnees).replace(".", ",")} ans si les frais de gestion baissent.
@@ -88,6 +88,7 @@ export default function GuideTransfererPer() {
               <li><a href="#frais-delais">Quels frais et quels délais prévoit la loi ?</a></li>
               <li><a href="#conserve">Qu'est-ce qui est conservé, qu'est-ce qui peut être perdu ?</a></li>
               <li><a href="#exemple">Un transfert vaut-il le coût ? Un exemple chiffré</a></li>
+              <li><a href="#quand-ou-eviter">Quand transférer vaut-il le coup, et quand éviter ?</a></li>
               <li><a href="#impossible">Peut-on transférer son PER vers une assurance-vie ?</a></li>
               <li><a href="#pieges">Quels pièges éviter ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
@@ -487,9 +488,14 @@ export default function GuideTransfererPer() {
             <a href="/strategies/per">page stratégie PER</a> la vue d'ensemble, et si vous
             souhaitez ouvrir un nouveau plan,{" "}
             <a href="/guide/ouvrir-un-per-etapes-documents-delais">le guide d'ouverture</a>{" "}
-            détaille la démarche. Pour replacer ce choix dans l'ensemble de votre épargne,{" "}
-            <a href="/bilan-retraite">le bilan retraite gratuit de 15 minutes</a> sert à poser le
-            cadre.
+            détaille la démarche. Pour replacer ce choix dans l'ensemble de votre épargne, la page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> en rappelle la
+            logique, le <a href="/simulateur-retraite">simulateur retraite</a> permet de tester
+            plusieurs hypothèses et <a href="/bilan-retraite">le bilan retraite gratuit de 15
+            minutes</a> sert à poser le cadre. Des repères propres à chaque statut figurent dans
+            les espaces <a href="/salaries">salariés</a>,{" "}
+            <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a>.
           </p>
 
           <h2 id="aller-plus-loin">Pour aller plus loin</h2>

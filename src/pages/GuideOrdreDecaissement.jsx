@@ -71,8 +71,8 @@ export default function GuideOrdreDecaissement() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Le sujet le plus différenciant du site</span>
-          <h1>L'ordre de décaissement : l'erreur qui coûte cher à la retraite</h1>
+          <span className="eyebrow">Décumulation · Guide pratique</span>
+          <h1>L'ordre de décaissement à la retraite : PEA, assurance-vie ou PER en premier ?</h1>
           <p className="sub">
             On demande beaucoup d'attention à la façon d'épargner et presque aucune à la façon de
             décaisser. C'est pourtant ce second choix qui décide, chiffre en main, combien il vous
@@ -124,8 +124,9 @@ export default function GuideOrdreDecaissement() {
             l'ordre dans lequel on remplit ses enveloppes fiscales (le cadre juridique et fiscal qui
             contient les placements), et on ignore presque toujours l'ordre dans lequel on les vide.
             Chaque enveloppe a son propre traitement fiscal au retrait et son propre sort au décès.
-            Puiser dans la mauvaise en premier peut, selon les cas, représenter plusieurs milliers
-            d'euros d'impôt superflu sur l'ensemble de la retraite, et réduire ce qu'il restera à
+            Puiser dans la mauvaise en premier peut, selon les cas, générer un impôt superflu sur
+            l'ensemble de la retraite (de l'ordre de quelques milliers d'euros dans certains
+            profils, estimation indicative à {HYPOTHESES_MAJ}, à calculer au cas par cas), et réduire ce qu'il restera à
             transmettre — pour un résultat identique en apparence, puisque le couple aura dépensé la
             même somme chaque année. Notre analyse : ce sujet mérite un calcul complet, pas un simple
             ordre de principe — c'est l'objet de cet article.
@@ -161,6 +162,12 @@ export default function GuideOrdreDecaissement() {
           </div>
 
           <h2 id="scenario">Dans quel ordre retirer son épargne à la retraite ? Un scénario chiffré sur cinq ans</h2>
+          <p>
+            En règle générale, on retire d'abord ce qui ne se transmet pas et se fiscalise
+            peu (le PEA), puis on étale les rachats d'assurance-vie sous l'abattement annuel, et
+            on garde le PER en dernier. Le scénario ci-dessous chiffre ce mécanisme sur une
+            hypothèse simplifiée, sans promesse de résultat.
+          </p>
           <div className="note">
             <strong>Exemple composite et fictif.</strong> Le couple retraité décrit ci-dessous
             n'est pas un cas réel documenté : c'est un exemple pédagogique composite, construit à
@@ -395,6 +402,26 @@ export default function GuideOrdreDecaissement() {
             fiscalité différente (revenus fonciers ou régime des BIC pour le LMNP) et s'articulent
             avec ces enveloppes sans suivre la même logique de rachat par abattement — un sujet qui
             dépasse le cadre de cet article et mérite un examen dédié à votre situation.
+          </p>
+
+          <h3>Les marchés peuvent-ils perturber cet ordre de retrait ?</h3>
+          <p>
+            Oui. Le PEA et les unités de compte de l'assurance-vie fluctuent et peuvent perdre de
+            la valeur, y compris en capital. Retirer pendant une baisse prolongée fige des pertes ;
+            c'est le « risque de séquence ». Garder une réserve de liquidités pour quelques années
+            de dépenses limite ce risque, sans le supprimer.
+          </p>
+
+          <h2 id="aller-plus-loin">Pour aller plus loin</h2>
+          <p>
+            Ce guide s'inscrit dans la <a href="/retraite-par-capitalisation">retraite par
+            capitalisation</a> : pour estimer le revenu complémentaire à viser, le{" "}
+            <a href="/simulateur-retraite">simulateur retraite</a> donne un ordre de grandeur à
+            partir d'hypothèses explicites, et le <a href="/bilan-retraite">bilan retraite</a>{" "}
+            permet d'étudier votre ordre de retrait personnel. Selon votre statut, consultez
+            l'<a href="/salaries">espace salariés</a>, l'<a href="/independants">espace
+            indépendants</a> ou l'<a href="/professions-liberales">espace professions
+            libérales</a>.
           </p>
 
           <AuthorBox />

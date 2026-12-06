@@ -574,6 +574,9 @@ export default function GuideCapitalisationFrance() {
             sources={pickSources("drees2026", "dgTresorPer", "rafp2025", "frr2025", "spPerDeduction", "spAvRachat", "spPea", "spPrelevementsSociaux")}
           />
 
+          <p>
+            Pour prolonger cette lecture : les espaces dédiés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+          </p>
           <AuthorBox />
           <RiskNotice />
         </div>

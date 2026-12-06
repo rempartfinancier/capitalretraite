@@ -153,7 +153,11 @@ export default function GuideFiscaliteCapitalisation() {
             <a href="/guide/retraite-par-capitalisation-guide-complet">
               guide complet de la retraite par capitalisation
             </a>
-            , qui présente le cadre général.
+            , qui présente le cadre général, et la page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>. Les règles
+            propres à chaque statut sont reprises dans les espaces{" "}
+            <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a>.
           </p>
 
           <Sommaire
@@ -651,6 +655,15 @@ export default function GuideFiscaliteCapitalisation() {
 
           <Sources sources={sources} />
 
+          <div className="note">
+            <p>
+              Cette analyse est générale et ne constitue pas un conseil personnalisé : elle ne tient
+              pas compte de votre situation, de vos objectifs ni de votre tolérance au risque. Les
+              exemples chiffrés sont des illustrations pédagogiques sur hypothèses affichées. Tout
+              placement comporte un risque de perte en capital, et les règles fiscales citées sont
+              celles de décembre 2026, susceptibles d'évoluer.
+            </p>
+          </div>
           <AuthorBox />
           <RiskNotice />
         </div>

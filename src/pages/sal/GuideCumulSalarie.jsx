@@ -76,7 +76,7 @@ export default function GuideCumulSalarie() {
             legende={`Règles générales du cumul emploi-retraite du salarié, service-public.gouv.fr, fiche F13243, vérifiée le 12 novembre 2026. ${RP.maj}.`}
           />
           <p>
-            La réduction éventuelle est limitée à {RP.limiteRetenueMensuelle} de l'échéance de pension mensuelle. Pour les pensions prenant effet avant 2027, les cotisations versées pendant le cumul ne créent pas de nouveaux droits à pension : l'activité apporte un revenu, pas une pension supplémentaire. La reprise d'activité se déclare à la caisse, comme le détaille le guide sur les <Link to="/guide/cumul-emploi-retraite-demarches-declarations">démarches et déclarations du cumul</Link>.
+            La réduction éventuelle est limitée à {RP.limiteRetenueMensuelle} de l'échéance de pension mensuelle. Pour les pensions prenant effet avant 2027, les cotisations versées pendant le cumul ne créent pas de nouveaux droits à pension : l'activité apporte un revenu, pas une pension supplémentaire. Le régime des droits acquis pour les pensions prenant effet à partir de 2027, les conditions précises du cumul intégral avant 2027 et les exceptions à la règle de reprise chez le dernier employeur se vérifient sur la fiche Service-public F13243 ; cette page n'en donne qu'un cadre général. La reprise d'activité se déclare à la caisse, comme le détaille le guide sur les <Link to="/guide/cumul-emploi-retraite-demarches-declarations">démarches et déclarations du cumul</Link>.
           </p>
 
           <h2 id="progressive">Quelles conditions pour la retraite progressive ?</h2>

@@ -83,7 +83,7 @@ export default function OffrePreparationCession() {
             Parce que la cession ne remplace pas la retraite : son produit n'est ni connu ni garanti à l'avance, il dépend de l'existence d'un repreneur, peut être imposé et arrive en une fois, alors que les besoins s'étalent sur des années. Les droits acquis auprès des caisses et l'épargne constituée restent la base à situer.
           </Reponse>
           <p>
-            Pour situer cette base, voyez la page sur la <LienPL slug="pension-moyenne-taux-remplacement-liberaux">pension moyenne et le taux de remplacement des libéraux</LienPL>. Si une activité réduite est envisagée après la cession, le guide sur le <LienPL slug="cumul-emploi-retraite-liberal">cumul emploi-retraite d'un libéral</LienPL> précise le cadre.
+            Pour situer cette base, voyez la page sur la <LienPL slug="pension-moyenne-taux-remplacement-liberaux">pension moyenne et le taux de remplacement des libéraux</LienPL>, et la page <Link to="/professions-liberales">Retraite des professions libérales</Link> pour retrouver le guide de votre caisse. Un horizon de plusieurs années avant le départ laisse le temps de situer ses droits, de réfléchir au placement d'un éventuel produit et d'organiser la transmission ; il ne s'agit pas d'une durée réglementaire, et le bon calendrier varie selon la profession et la situation de chacun. Si une activité réduite est envisagée après la cession, le guide sur le <LienPL slug="cumul-emploi-retraite-liberal">cumul emploi-retraite d'un libéral</LienPL> précise le cadre.
           </p>
 
           <h2 id="etapes">Quelles sont les étapes ?</h2>
@@ -115,6 +115,9 @@ export default function OffrePreparationCession() {
           <Reponse>
             Vous recevez des documents écrits : une synthèse de votre situation patrimoniale et de vos droits avec les hypothèses retenues, une trajectoire chiffrée comparée à plusieurs scénarios de cession, une présentation des pistes de placement et de leurs contreparties, et un plan d'actions. Le contenu exact et la fréquence du suivi sont précisés par écrit avant tout engagement.
           </Reponse>
+          <p>
+            Les chiffres présentés reposent sur des hypothèses affichées et modifiables (revenu visé, date de départ, rendement supposé, fiscalité en vigueur) : ils illustrent des ordres de grandeur, pas une prévision. Pour un premier repère avant tout rendez-vous, le <Link to="/simulateur-retraite">simulateur retraite</Link> et le <Link to="/bilan-retraite">bilan retraite</Link> permettent d'estimer l'écart entre pension attendue et revenu visé.
+          </p>
           <ul className="reassurance-list">
             {livrables.map((l) => (
               <li key={l}>{l}</li>
@@ -125,6 +128,9 @@ export default function OffrePreparationCession() {
           <Reponse>
             L'accompagnement ne comprend ni valorisation du cabinet ou de la patientèle, ni promesse de prix de cession, ni conseil juridique, ni conseil fiscal personnalisé. Il n'offre aucune garantie de rendement ni de résultat. Le périmètre exact, y compris l'existence éventuelle d'une gestion sous mandat, est confirmé par écrit avant tout engagement.
           </Reponse>
+          <p>
+            Pour la fiscalité de la plus-value de cession, le guide sur la <LienPL slug="transmission-cabinet-patientele-retraite" /> expose les mécanismes généraux ; leur application à votre cas relève d'un expert-comptable ou d'un avocat fiscaliste. Le premier échange de 15 minutes ne vaut pas engagement : les conditions de l'accompagnement sont communiquées par écrit avant toute décision.
+          </p>
           <Tableau
             colonnes={["Inclus", "Non inclus"]}
             lignes={[

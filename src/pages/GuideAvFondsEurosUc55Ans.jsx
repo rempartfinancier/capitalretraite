@@ -497,6 +497,9 @@ export default function GuideAvFondsEurosUc55Ans() {
               hypothèses affichées, qui ne préjugent ni de votre situation ni des règles futures.
             </p>
           </div>
+          <p>
+            Pour prolonger cette lecture : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a> et les espaces dédiés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+          </p>
           <AuthorBox />
           <RiskNotice />
         </div>

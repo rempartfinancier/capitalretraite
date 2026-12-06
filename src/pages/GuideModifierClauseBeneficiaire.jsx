@@ -329,12 +329,12 @@ export default function GuideModifierClauseBeneficiaire() {
                 <tr>
                   <td>Part taxable par bénéficiaire</td>
                   <td>{euros(partAvant)} − {euros(abatt990)} = {euros(Math.max(partAvant - abatt990, 0))}</td>
-                  <td>{euros(partApres)} − {euros(abatt990)} → {euros(Math.max(partApres - abatt990, 0))}</td>
+                  <td>{euros(partApres)} − {euros(abatt990)} = {euros(Math.max(partApres - abatt990, 0))}</td>
                 </tr>
                 <tr>
                   <td>Prélèvement par bénéficiaire</td>
                   <td>{euros(Math.max(partAvant - abatt990, 0))} × {taux1} % = {euros(prelevement(partAvant))}</td>
-                  <td>{euros(prelevement(partApres))}</td>
+                  <td>{euros(Math.max(partApres - abatt990, 0))} × {taux1} % = {euros(prelevement(partApres))}</td>
                 </tr>
                 <tr>
                   <td>Prélèvement total</td>
@@ -470,6 +470,13 @@ export default function GuideModifierClauseBeneficiaire() {
             le requièrent aussi. Il faut son accord écrit, notifié à l'assureur ; à défaut, la
             clause ne change pas.
           </p>
+          <h3>La clause bénéficiaire modifiée change-t-elle la fiscalité à mon décès ?</h3>
+          <p>
+            Elle change la répartition, donc le calcul : l'abattement de {euros(abatt990)} de
+            l'article 990 I s'applique par bénéficiaire, sur les primes versées avant 70 ans.
+            Le conjoint ou partenaire de Pacs est exonéré de droits de succession. Le résultat
+            exact dépend de votre contrat et de la date des versements.
+          </p>
           <h3>Combien de temps faut-il pour que la modification soit prise en compte ?</h3>
           <p>
             Aucun délai légal unique : de quelques jours à quelques semaines selon l'assureur.
@@ -501,7 +508,15 @@ export default function GuideModifierClauseBeneficiaire() {
             <li><a href="/guide/epargne-retraite-en-couple-et-transmission">Épargne retraite en couple et transmission</a></li>
             <li><a href="/guide/assurance-vie-garantie-repartir-plusieurs-contrats">Garantie et répartition entre plusieurs contrats</a></li>
             <li><a href="/guide/preparer-sa-retraite-guide-complet">Préparer sa retraite : le guide complet</a></li>
+            <li><a href="/retraite-par-capitalisation">Retraite par capitalisation : le cadre général</a></li>
+            <li><a href="/simulateur-retraite">Simulateur retraite : estimer son écart de revenu</a></li>
           </ul>
+          <p>
+            Selon votre statut, les espaces <a href="/salaries">salariés</a>,{" "}
+            <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a> replacent l'assurance-vie
+            dans votre préparation de retraite.
+          </p>
 
           <h2 id="sources">Sources officielles</h2>
           <p>Sources consultées en novembre 2026 :</p>

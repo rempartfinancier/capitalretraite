@@ -67,7 +67,7 @@ export default function GuideArchitectes() {
 
           <h2 id="affiliation">Un architecte relève-t-il de la CIPAV ?</h2>
           <Reponse>
-            Oui, pour l'exercice libéral. La CIPAV couvre notamment les architectes, architectes d'intérieur, économistes de la construction, maîtres d'œuvre et géomètres-experts. L'affiliation est automatique, selon le code APE déclaré à la création de l'activité (7111Z pour un architecte), sans démarche auprès de la caisse. Un architecte salarié cotise au régime général, pas à la CIPAV.
+            Oui, pour l'exercice libéral. La CIPAV couvre notamment les architectes, architectes d'intérieur, économistes de la construction et géomètres-experts. L'affiliation est automatique, selon le code APE déclaré à la création de l'activité (7111Z pour un architecte). Un architecte salarié relève en principe du régime général et non de la CIPAV (règle de droit commun, à confirmer selon la situation).
           </Reponse>
           <p>
             Le statut juridique ne change pas la caisse, mais il change les cotisations et les droits : régime réel (entreprise individuelle, EURL, gérant majoritaire de SELARL…) ou micro-entreprise. Voir aussi <LienPL slug="societe-exercice-selarl-sasu-retraite" />. Les mêmes principes valent pour les autres professions de la caisse ; le cas du consultant ou du freelance est détaillé dans <LienPL slug="consultants-freelances-retraite-cipav" />.
@@ -83,7 +83,7 @@ export default function GuideArchitectes() {
             lignes={[
               [
                 "Assiette et taux",
-                `Tranche 1 jusqu'à 1 PASS (${euros(pass)}), tranche 2 jusqu'à 5 PASS ; taux fixés chaque année (voir le guide sur les cotisations)`,
+                `Tranche 1 jusqu'à 1 PASS (${euros(pass)}), tranche 2 jusqu'à 5 PASS ; taux fixés chaque année, à vérifier dans la fiche de la CIPAV (la fiche CIPAV 2026 et la CNAVPL ne donnent pas le même taux de tranche 1 : voir le guide sur les cotisations)`,
                 `${C.complementaire.taux1} % jusqu'à 1 PASS, sans assiette minimale ; ${C.complementaire.taux2} % entre 1 et ${C.complementaire.multiplePassMax} PASS`,
               ],
               [
@@ -133,7 +133,7 @@ export default function GuideArchitectes() {
             <strong>Exemple illustratif</strong> (hypothèses : revenu net d'activité constant de {euros(exA.revenu)} puis de {euros(exB.revenu)} pendant {n} ans, barème et valeurs du point {C.annee} supposés inchangés, taux plein, pension brute avant prélèvements sociaux et impôt) : une année à {euros(exA.revenu)} représente environ {euros(exA.p.pensionBase)} de pension de base et {euros(exA.p.pensionCompl)} de complémentaire, soit environ {euros(exA.pensionCarriere)} par an sur {n} ans ({euros(exA.mensuel)} par mois, soit environ {Math.round(exA.ratio)} % du revenu de référence). À {euros(exB.revenu)}, on obtient environ {euros(exB.pensionCarriere)} par an ({euros(exB.mensuel)} par mois, soit environ {Math.round(exB.ratio)} %). Ce n'est ni une projection ni une promesse : les revenus d'un architecte varient d'une année à l'autre, la valeur du point change, et les droits réels se lisent sur le relevé de carrière.
           </p>
           <p>
-            Pour situer ces ordres de grandeur dans l'ensemble des professions libérales, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />. D'après le COR (rapport de juin 2026), les pensions moyennes des assurés de la CIPAV sont inférieures à celles de plusieurs autres caisses libérales, en raison de revenus moyens plus faibles ou de carrières plus courtes sous ce régime.
+            Pour situer ces ordres de grandeur dans l'ensemble des professions libérales, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />. Aucune statistique officielle de pension moyenne propre aux architectes n'a été retrouvée dans les documents de la CIPAV consultés : l'exemple ci-dessus est donc un calcul illustratif, non une moyenne observée. Selon le Conseil d'orientation des retraites (COR), les pensions des assurés de la CIPAV sont inférieures à celles de plusieurs autres caisses libérales ; la formulation exacte est à lire dans le rapport du COR.
           </p>
           <p>
             Détail utile : lorsque le total de points complémentaires est inférieur à {C.complementaire.seuilVfuPoints} points, la CIPAV verse la retraite complémentaire sous forme de versement forfaitaire unique, équivalent à {C.complementaire.vfuAnnees} fois le montant brut annuel, au lieu d'une rente.
@@ -144,7 +144,7 @@ export default function GuideArchitectes() {
             Il faut avoir cessé son activité (sauf cumul emploi-retraite) et avoir l'âge d'ouverture des droits, qui dépend de l'année de naissance. Le taux plein exige en plus la durée d'assurance requise ; sinon la pension de base est minorée de {fr(C.liquidation.minorationParTrimestre)} % par trimestre manquant. À {C.liquidation.ageTauxPleinSansDuree} ans, le taux plein est acquis sans condition de durée.
           </Reponse>
           <p>
-            Côté complémentaire, la CIPAV prévoit un taux majoré de {C.liquidation.majorationReportComplPct} % par année pleine de report au-delà de {C.liquidation.ageTauxPleinSansDuree} ans pour les assurés comptant {C.liquidation.anneesAffiliationReport} années d'affiliation, et une majoration de {C.liquidation.majorationEnfants3Pct} % pour trois enfants élevés. Les âges d'ouverture des droits et les durées d'assurance par génération sont fixés par la loi et ont évolué récemment : le tableau à jour se consulte sur le site de la CIPAV ou sur notre guide <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">âge de départ et durée d'assurance</Link>. Pour mesurer l'effet d'un départ plus tôt ou plus tard, voir <Link to="/guide/surcote-decote-retraite">surcote et décote</Link>.
+            Côté complémentaire, la CIPAV prévoit un taux majoré de {C.liquidation.majorationReportComplPct} % par année pleine de report au-delà de {C.liquidation.ageTauxPleinSansDuree} ans pour les assurés comptant {C.liquidation.anneesAffiliationReport} années d'affiliation, et une majoration de {C.liquidation.majorationEnfants3Pct} % pour trois enfants élevés, d'après la fiche CIPAV 2026 ; les conditions exactes sont précisées par la caisse. Les âges d'ouverture des droits et les durées d'assurance par génération sont fixés par la loi et ont évolué récemment : le tableau à jour se consulte sur le site de la CIPAV ou sur notre guide <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">âge de départ et durée d'assurance</Link>. Pour mesurer l'effet d'un départ plus tôt ou plus tard, voir <Link to="/guide/surcote-decote-retraite">surcote et décote</Link>.
           </p>
 
           <h2 id="rachat">Peut-on racheter des trimestres ?</h2>
@@ -167,6 +167,9 @@ export default function GuideArchitectes() {
           <Reponse>
             Tout assuré peut cumuler pension et activité, sous deux formes. Le cumul intégral, sans plafond de revenus, suppose d'avoir liquidé toutes ses pensions à taux plein, par la durée ou à 67 ans. Sinon, le cumul est partiel, avec un plafond de revenus. La CIPAV annonce de nouvelles règles pour les départs à compter du 1er janvier 2027.
           </Reponse>
+          <p>
+            Le plafond de revenus du cumul partiel n'est pas chiffré ici : la page de la CIPAV consultée renvoie encore à un plafond exprimé en PASS 2025, et les règles de 2027 n'ont pas été lues. Le montant à retenir se vérifie auprès de la CIPAV avant toute décision.
+          </p>
           <p>
             En cumul intégral, la poursuite d'activité peut ouvrir de nouveaux droits, donnant lieu à une seconde retraite de base et à une seconde retraite complémentaire à demander à la CIPAV. Pour un architecte qui envisage de ralentir progressivement, voir notre guide <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">cumul emploi-retraite</Link> et <Link to="/guide/retraite-progressive-ou-cumul-emploi-retraite">retraite progressive ou cumul</Link>.
           </p>
@@ -202,7 +205,7 @@ export default function GuideArchitectes() {
             ]}
           />
           <p>
-            Pour le détail du PER et de ses substituts, voir <LienPL slug="per-madelin-liberaux" />, ainsi que nos guides <Link to="/guide/retraite-independants-per-ou-madelin">PER ou Madelin pour un indépendant</Link> et <Link to="/guide/completer-sa-retraite-sans-per">compléter sa retraite sans PER</Link>. Pour situer une épargne éventuelle face à un objectif de revenus, le <Link to="/simulateur-retraite">simulateur retraite</Link> donne un premier ordre de grandeur, et le <Link to="/bilan-retraite">bilan retraite</Link> permet d'en discuter avec un conseiller. Comparer les caisses : <LienPL slug="comparatif-caisses-retraite-liberaux" />.
+            Le plafond de déduction du PER d'un indépendant dépend de ses revenus et n'est pas chiffré ici. Pour le détail du PER et de ses substituts, voir <LienPL slug="per-madelin-liberaux" />, ainsi que nos guides <Link to="/guide/retraite-independants-per-ou-madelin">PER ou Madelin pour un indépendant</Link> et <Link to="/guide/completer-sa-retraite-sans-per">compléter sa retraite sans PER</Link>. Pour situer une épargne éventuelle face à un objectif de revenus, le <Link to="/simulateur-retraite">simulateur retraite</Link> donne un premier ordre de grandeur, et le <Link to="/bilan-retraite">bilan retraite</Link> permet d'en discuter avec un conseiller. Comparer les caisses : <LienPL slug="comparatif-caisses-retraite-liberaux" />.
           </p>
 
           <ARetenir

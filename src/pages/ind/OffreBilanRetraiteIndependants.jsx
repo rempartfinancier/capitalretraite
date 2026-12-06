@@ -50,7 +50,7 @@ export default function OffreBilanRetraiteIndependants() {
       <section className="section">
         <div className="container prose">
           <EnBref>
-            ce bilan retraite en cinq étapes s'adresse aux indépendants qui veulent situer leurs droits, estimer l'écart avec un objectif de revenu et examiner des pistes avec leurs risques et leurs frais. Il ne garantit ni rendement ni résultat, et ne remplace pas un conseil fiscal, juridique ou comptable.
+            Ce bilan retraite en cinq étapes s'adresse aux indépendants qui veulent situer leurs droits, estimer l'écart avec un objectif de revenu et examiner des pistes avec leurs risques et leurs frais. Il ne garantit ni rendement ni résultat, et ne remplace pas un conseil fiscal, juridique ou comptable.
           </EnBref>
           <Sommaire
             items={[
@@ -75,7 +75,7 @@ export default function OffreBilanRetraiteIndependants() {
             Il s'adresse aux indépendants de tous statuts : artisans, commerçants, micro-entrepreneurs, gérants majoritaires de SARL ou d'EURL, présidents de SASU ou de SAS assimilés salariés, conjoints collaborateurs. Il suppose un horizon de plusieurs années, une épargne régulière possible et l'acceptation que la valeur d'une épargne investie fluctue, avec un risque de perte en capital.
           </Reponse>
           <p>
-            Les droits diffèrent selon le statut. Avant de venir, vous pouvez situer les ordres de grandeur avec notre page sur la <LienInd slug="pension-moyenne-taux-remplacement-independants">pension et le taux de remplacement des indépendants</LienInd>, puis comprendre le <LienInd slug="regime-ssi-base-complementaire-independants">régime de base et complémentaire des indépendants</LienInd> et tester une première estimation avec le <LienInd slug="simulateur-retraite-independant">simulateur de l'écart de retraite d'un indépendant</LienInd>. Les professions libérales réglementées disposent de leur propre{" "}
+            Les droits diffèrent selon le statut. Avant de venir, vous pouvez situer les ordres de grandeur avec notre page sur la <LienInd slug="pension-moyenne-taux-remplacement-independants">pension et le taux de remplacement des indépendants</LienInd>, puis comprendre le <LienInd slug="regime-ssi-base-complementaire-independants">régime de base et complémentaire des indépendants</LienInd> et tester une première estimation avec le <LienInd slug="simulateur-retraite-independant">simulateur de l'écart de retraite d'un indépendant</LienInd>. Le hub <Link to="/independants">retraite des indépendants</Link> rassemble l'ensemble des guides par statut. Les professions libérales réglementées disposent de leur propre{" "}
             <Link to="/professions-liberales">espace dédié</Link>.
           </p>
 
@@ -139,7 +139,7 @@ export default function OffreBilanRetraiteIndependants() {
             Les modalités de rémunération sont décrites par écrit avant tout engagement. Ce site est édité par EXP Capital, cabinet de conseil en gestion de patrimoine (CIF), dont l'accompagnement peut être rémunéré par des honoraires et/ou des commissions selon la mission : c'est un conflit d'intérêts potentiel que nous signalons.
           </Reponse>
           <p>
-            Pour comprendre les différents modes de rémunération et leurs risques, voyez <Link to="/comment-nous-travaillons">notre méthode et notre cadre réglementaire</Link> et le guide{" "}
+            Aucun tarif n'est publié sur cette page : il est communiqué par écrit avant tout engagement. Pour comprendre les différents modes de rémunération et leurs risques, voyez <Link to="/comment-nous-travaillons">notre méthode et notre cadre réglementaire</Link> et le guide{" "}
             <Link to="/guide/combien-coute-un-conseiller-en-gestion-de-patrimoine">Combien coûte un conseiller en gestion de patrimoine ?</Link>
           </p>
 

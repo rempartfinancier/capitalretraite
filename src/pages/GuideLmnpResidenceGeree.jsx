@@ -5,6 +5,7 @@ import {
   FISCALITE,
   RENDEMENTS,
   FRAIS_TYPES,
+  V3_REG_LOCATIFS,
   euros,
   pct,
 } from "../components/hypotheses.js";
@@ -155,8 +156,8 @@ export default function GuideLmnpResidenceGeree() {
             <li>
               <strong>Le prix et la TVA.</strong> Dans une résidence neuve, le prix est souvent
               présenté hors taxes. La TVA est en général récupérable par le bailleur, sous
-              conditions ; les modalités précises, et un éventuel reversement en cas de revente
-              ou de sortie du dispositif, sont à confirmer au contrat et auprès d'un
+              conditions ; un reversement est possible si le bien est revendu ou quitte le dispositif
+              avant un certain délai. Les modalités figurent au contrat et se vérifient avec un
               professionnel (voir la page impots.gouv.fr sur l'achat dans le neuf).
             </li>
             <li>
@@ -250,8 +251,9 @@ export default function GuideLmnpResidenceGeree() {
               longue durée, tourisme classé). Un abattement minimum de{" "}
               {euros(L.abattementMinimumMicroBic)} s'applique. Pour le tourisme non classé, le
               plafond est de {euros(L.microBicTourismeNonClasse)} avec un abattement de{" "}
-              {L.microBicTourismeNonClasseAbattement} %. Pour 2026, des montants révisés
-              existent : à confirmer sur impots.gouv.fr.
+              {L.microBicTourismeNonClasseAbattement} %. Pour les revenus 2026, le
+              plafond en longue durée est relevé à {euros(V3_REG_LOCATIFS.microBicLongueDureeRevenus2026)}
+              (service-public.gouv.fr, fiche F32744).
             </li>
             <li>
               <strong>Le régime réel</strong> : vous déduisez les charges réelles et
@@ -282,7 +284,9 @@ export default function GuideLmnpResidenceGeree() {
             </p>
           </div>
           <p>
-            Pour comparer ce régime au locatif nu, notre guide{" "}
+            Pour situer ce montage parmi les autres enveloppes de la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>, voir aussi
+            notre page dédiée. Pour comparer ce régime au locatif nu, notre guide{" "}
             <a href="/guide/lmnp-ou-locatif-nu">LMNP ou locatif nu</a> détaille les deux
             fiscalités.
           </p>
@@ -298,7 +302,7 @@ export default function GuideLmnpResidenceGeree() {
               renouvellement ? Que dit-il d'une résiliation par l'exploitant ou par vous ?
               Selon le principe du statut des baux commerciaux, si c'est vous, bailleur, qui
               refusez le renouvellement, une indemnité d'éviction peut être due à l'exploitant ;
-              son montant et ses conditions sont à confirmer au contrat.
+              son montant et ses conditions dépendent de la loi et du contrat : demandez-les par écrit.
             </li>
             <li>
               <strong>Le loyer et son indexation.</strong> Le montant est-il fixe ou indexé ?

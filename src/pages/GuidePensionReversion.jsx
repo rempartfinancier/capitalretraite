@@ -264,9 +264,10 @@ export default function GuidePensionReversion() {
 
           <h2 id="ex-conjoint">Que se passe-t-il pour un ex-conjoint ?</h2>
           <p>
-            Les ex-conjoints divorcés peuvent y avoir droit. Au régime général, l'ex-conjoint est
-            traité comme un conjoint survivant, même s'il vit en couple ; à l'Agirc-Arrco, seul
-            l'ex-conjoint non remarié peut y prétendre. Quand le défunt a connu plusieurs mariages,
+            Les ex-conjoints divorcés peuvent y avoir droit. Au régime général, l'ex-conjoint divorcé peut
+            demander la réversion dans les mêmes conditions d'âge et de ressources que le conjoint
+            survivant, y compris s'il s'est remarié ; à l'Agirc-Arrco, seul l'ex-conjoint non
+            remarié peut y prétendre. Le montant est alors proratisé selon la durée du mariage. Quand le défunt a connu plusieurs mariages,
             la pension est partagée entre les conjoints successifs, au prorata de la durée de
             chaque mariage. Si vous êtes dans ce cas, demandez à chaque caisse la règle qui s'applique à
             votre situation et conservez les actes d'état civil.
@@ -465,6 +466,13 @@ export default function GuidePensionReversion() {
             eu plusieurs conjoints. Renseignez-vous auprès de chaque caisse.
           </p>
 
+          <h3>Peut-on perdre la réversion si ses ressources augmentent ?</h3>
+          <p>
+            Au régime général, oui : la pension est révisée en fonction des ressources déclarées
+            et réduite du montant du dépassement du plafond. L'Agirc-Arrco n'applique aucune
+            condition de ressources. Tout changement de situation doit être signalé à la caisse.
+          </p>
+
           <h3>La réversion s'arrête-t-elle en cas de remariage ?</h3>
           <p>
             À l'Agirc-Arrco, oui : le remariage met fin définitivement à la réversion. Au régime
@@ -485,6 +493,13 @@ export default function GuidePensionReversion() {
             la transmission, comme l'explique notre guide{" "}
             <a href="/guide/epargne-retraite-en-couple-et-transmission">épargne retraite en couple</a>.
             Pour une vue d'ensemble, voir <a href="/guide/preparer-sa-retraite-guide-complet">notre guide complet pour préparer sa retraite</a>.
+            L'épargne constituée en complément relève de la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> ; le{" "}
+            <a href="/simulateur-retraite">simulateur retraite</a> donne une estimation indicative
+            du revenu à compléter. Les <a href="/salaries">salariés</a>,{" "}
+            <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a> relèvent de régimes
+            différents : leurs règles de réversion se vérifient auprès de leur propre caisse.
           </p>
           <p>
             Si vous souhaitez mesurer ce que vos pensions et votre épargne laisseraient à un

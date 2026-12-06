@@ -203,7 +203,7 @@ export default function ComparatifEnveloppes() {
           </Reponse>
           <p>
             Le plafond de déduction a un plancher, égal à {PER_PLAFOND.tauxPlancherPass} % du plafond de la sécurité sociale de l'année précédente
-            ({euros(plancher)} pour les versements 2026), et le plafond non utilisé se reporte sur plusieurs années (BOFiP BOI-IR-BASE-20-50-20 et
+            ({euros(plancher)} pour les versements 2026), et le plafond non utilisé peut, sous conditions, être reporté sur les années suivantes ; la durée et les modalités du report se lisent au BOFiP (BOI-IR-BASE-20-50-20 et
             BOI-IR-BASE-20-50-30). Pour un gérant ou un dirigeant qui se rémunère en salaire et en dividendes, le mode de rémunération change l'assiette :
             voir <LienInd slug="salaire-dividendes-retraite-dirigeant" />. Le niveau de pension obligatoire, qu'une épargne facultative
             complète sans le remplacer, se situe dans <LienInd slug="pension-moyenne-taux-remplacement-independants" />. Pour situer votre propre

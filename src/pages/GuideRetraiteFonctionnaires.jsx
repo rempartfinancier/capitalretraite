@@ -1,5 +1,6 @@
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import {
+  CADRE_FONCTIONNAIRE,
   RENDEMENTS,
   FISCALITE,
   HYPOTHESES_MAJ,
@@ -14,6 +15,10 @@ export default function GuideRetraiteFonctionnaires() {
         <div className="container">
           <span className="eyebrow">Profils spécifiques</span>
           <h1>Retraite des fonctionnaires : quelles spécificités, et comment la compléter ?</h1>
+          <p className="sub">
+            Calcul de la pension, RAFP, catégorie active, puis épargne complémentaire (PER,
+            assurance-vie, PEA). Règles citées au {CADRE_FONCTIONNAIRE.maj}.
+          </p>
         </div>
       </section>
       <section className="section">
@@ -56,8 +61,8 @@ export default function GuideRetraiteFonctionnaires() {
             d'État, CNRACL pour les fonctions publiques territoriale et hospitalière) ou du site
             rafp.fr. Le calcul précis d'une pension — taux de liquidation, durée de services,
             bonifications éventuelles — dépend de paramètres légaux techniques et évolutifs,
-            propres à chaque corps et à chaque génération : nous ne les detaillerons pas ici en
-            pourcentages ou en âges précis. Notre objectif est de vous donner la mécanique
+            propres à chaque corps et à chaque génération : seuls les repères stables sont donnés
+            ici, les durées et les âges exacts sont à lire sur votre relevé. Notre objectif est de vous donner la mécanique
             d'ensemble, pour que vous compreniez ce qui se joue et que vous puissiez, avec ces
             repères en tête, construire une stratégie d'épargne cohérente.
           </p>
@@ -101,12 +106,14 @@ export default function GuideRetraiteFonctionnaires() {
             régime général qui y sont décrits.
           </p>
           <p>
-            Nous ne donnerons volontairement aucun taux de liquidation ni aucune durée de
-            services en pourcentage ou en trimestres dans cet article : ces paramètres sont
-            fixés par des textes réglementaires qui évoluent au fil des réformes et diffèrent
-            parfois selon le corps d'appartenance et l'année de naissance. Le seul point stable
-            et de notoriété publique que l'on peut affirmer avec certitude, c'est le principe du
-            calcul sur les six derniers mois de traitement indiciaire, hors primes. Pour les
+            Le taux de liquidation maximal est de {CADRE_FONCTIONNAIRE.tauxLiquidationMaxFonctionnaire} %
+            du traitement de référence (code des pensions civiles et militaires de retraite,
+            situation {CADRE_FONCTIONNAIRE.maj}). Ce taux n'est atteint que si la durée de services
+            et de bonifications requise est remplie ; les durées en trimestres sont fixées par
+            des textes qui évoluent au fil des réformes et diffèrent selon l'année de naissance.
+            Un exemple chiffré avec ce taux figure dans notre{" "}
+            <a href="/guide/retraite-cadre-ou-fonctionnaire-comparaison">comparaison cadre et
+            fonctionnaire</a>. Pour les
             paramètres précis applicables à votre situation, votre service des ressources
             humaines, votre espace personnel sur info-retraite.fr, ou le site service-public.fr
             restent les sources à consulter — et à revérifier à intervalles réguliers, la
@@ -309,69 +316,53 @@ export default function GuideRetraiteFonctionnaires() {
           <h2 id="faq">Questions fréquentes</h2>
           <h3>Les primes comptent-elles vraiment pour zéro dans le calcul de la pension ?</h3>
           <p>
-            Pas totalement pour zéro, mais très partiellement. Elles restent hors du calcul de la
-            pension principale, fondée sur le traitement indiciaire des six derniers mois ; elles
-            alimentent en revanche, dans une certaine limite et à un taux fixé réglementairement,
-            le régime additionnel RAFP, qui verse un complément de retraite sous forme de points
-            convertis en rente (ou en capital pour de faibles montants). L'écart entre la
-            contribution réelle des primes au niveau de vie et leur poids dans la pension totale
-            reste néanmoins significatif pour la plupart des corps concernés.
+            Elles n'entrent pas dans la pension principale, calculée sur le traitement indiciaire
+            des six derniers mois. Elles alimentent en revanche, dans une limite fixée par
+            règlement, le RAFP, qui verse un complément en rente (ou en capital pour de faibles
+            montants). L'écart avec le niveau de vie vécu reste souvent significatif.
           </p>
           <h3>Comment savoir si mon corps relève de la catégorie active ?</h3>
           <p>
-            Le classement en catégorie active répond à des critères réglementaires précis,
-            statut par statut, et ne se déduit pas du seul intitulé du métier. Votre service des
-            ressources humaines et votre relevé de carrière individuel (accessible sur
-            info-retraite.fr) sont les sources à consulter ; le site service-public.fr recense par
-            ailleurs les grandes familles de corps concernées, mais toute vérification définitive
-            doit se faire auprès de votre employeur.
+            Le classement répond à des critères réglementaires fixés statut par statut ; il ne se
+            déduit pas de l'intitulé du métier. Interrogez votre service des ressources humaines
+            et consultez votre relevé sur info-retraite.fr ; service-public.fr recense les
+            grandes familles de corps concernées.
           </p>
           <h3>Le RAFP suffit-il à compenser la faible prise en compte des primes ?</h3>
           <p>
-            En général, non, ou seulement de façon partielle : les cotisations RAFP portent sur
-            une fraction plafonnée des primes, et la rente qui en résulte, rapportée à une carrière
-            complète, reste le plus souvent d'un montant modeste au regard de l'écart de
-            rémunération en jeu. C'est un complément réel, mais rarement suffisant à lui seul pour
-            combler l'écart ressenti au moment du départ — d'où l'intérêt d'une épargne
-            personnelle en complément.
+            Rarement en totalité : les cotisations RAFP portent sur une fraction plafonnée des
+            primes, et la rente reste souvent modeste au regard de l'écart de rémunération. C'est
+            un complément réel, qu'une épargne personnelle peut prolonger, avec les risques propres
+            à chaque placement.
           </p>
           <h3>Un fonctionnaire a-t-il intérêt à ouvrir un PER plutôt qu'une assurance-vie ?</h3>
           <p>
-            Cela dépend de sa tranche marginale d'imposition actuelle et anticipée à la retraite,
-            de son besoin de liquidité avant le départ et de ses objectifs intermédiaires. Le PER
-            offre un avantage fiscal à l'entrée mais bloque l'épargne jusqu'à la retraite, sauf cas
-            de déblocage prévus par la loi ; l'assurance-vie reste disponible à tout moment et
-            offre une fiscalité allégée après huit ans. Les deux enveloppes sont souvent
-            complémentaires plutôt que concurrentes ; notre guide{" "}
+            Cela dépend de la tranche marginale d'imposition actuelle et future, du besoin de
+            liquidité et des objectifs. Le PER offre un avantage fiscal à l'entrée mais bloque
+            l'épargne jusqu'à la retraite, hors cas de déblocage prévus par la loi ; l'assurance-vie
+            reste disponible. Les deux sont souvent complémentaires ; notre guide{" "}
             <a href="/guide/faut-il-ouvrir-un-per">faut-il ouvrir un PER ?</a> détaille les
             critères de décision.
           </p>
           <h3>La réforme des retraites a-t-elle changé les règles pour la fonction publique ?</h3>
           <p>
-            Les réformes successives ont, de façon générale, relevé progressivement les bornes
-            d'âge et les durées de services requises pour l'ensemble des régimes de retraite
-            français, fonction publique comprise, y compris pour la catégorie active. Les
-            paramètres précis applicables dépendent de votre génération de naissance et de votre
-            situation individuelle : ils évoluent régulièrement et doivent être vérifiés sur
-            info-retraite.fr ou auprès de votre service RH plutôt que déduits d'un article
-            généraliste.
+            Les réformes successives ont relevé progressivement les âges et les durées requises
+            dans tous les régimes, fonction publique comprise. Les paramètres applicables dépendent
+            de votre génération et de votre situation : vérifiez-les sur info-retraite.fr ou
+            auprès de votre service RH.
           </p>
           <h3>Est-il utile de faire un bilan retraite quand on est fonctionnaire ?</h3>
           <p>
-            Oui, sans doute même davantage que pour d'autres profils, précisément parce que le
-            décalage entre rémunération vécue et pension calculée est structurel et rarement
-            anticipé à sa juste mesure. Un bilan retraite permet de croiser votre relevé de
-            carrière individuel, votre situation RAFP, votre fiscalité et vos objectifs personnels
-            pour déterminer, au cas par cas, quelle épargne construire et selon quel calendrier.
+            C'est utile, car le décalage entre rémunération vécue et pension est structurel. Le
+            bilan croise votre relevé de carrière, votre situation RAFP, votre fiscalité et vos
+            objectifs, pour situer l'écart à couvrir. Il ne constitue pas un conseil personnalisé.
           </p>
           <h3>Faut-il se méfier des simulateurs en ligne génériques ?</h3>
           <p>
-            Les simulateurs officiels (info-retraite.fr) restent la référence la plus fiable, car
-            ils s'appuient sur votre relevé de carrière réel. Les simulateurs génériques que l'on
-            trouve par ailleurs, construits sur des hypothèses moyennes, peuvent donner une
-            première idée d'ordre de grandeur mais ne remplacent en rien une estimation
-            personnalisée, en particulier pour un régime aussi spécifique que celui de la fonction
-            publique.
+            Les simulateurs officiels (info-retraite.fr) font référence : ils s'appuient sur votre
+            relevé réel. Un simulateur générique, comme notre{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a>, donne un ordre de grandeur
+            sur des hypothèses affichées, sans remplacer une estimation personnalisée.
           </p>
 
           <h2 id="synthese">Notre analyse, en synthèse</h2>
@@ -416,6 +407,8 @@ export default function GuideRetraiteFonctionnaires() {
           </div>
           <h2 id="lire-aussi">Pour aller plus loin</h2>
           <ul>
+            <li><a href="/retraite-par-capitalisation">La retraite par capitalisation : principes et limites</a></li>
+            <li><a href="/salaries">Espace salariés : contenus dédiés</a> · <a href="/independants">espace indépendants</a> · <a href="/professions-liberales">professions libérales</a></li>
             <li><a href="/guide/capitalisation-retraite-fonctionnaires-independants-cadres">Capitaliser sa retraite : fonctionnaire, indépendant, cadre</a></li>
             <li><a href="/guide/retraite-cadre-ou-fonctionnaire-comparaison">Retraite de cadre ou de fonctionnaire : le calcul comparé</a></li>
             <li><a href="/guide/estimer-sa-pension-retraite-taux-de-remplacement">Estimer sa pension de retraite et son taux de remplacement</a></li>

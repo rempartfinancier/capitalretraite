@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { BriqueBandeau } from "../components/Parcours.jsx";
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import { RENDEMENTS, FISCALITE, FRAIS_TYPES, IMMO, pct } from "../components/hypotheses.js";
@@ -62,12 +63,12 @@ export default function StrategieImmobilier() {
           </p>
           <p>
             Pour le fonctionnement, les frais et les risques de liquidité, notre guide{" "}
-            <a href="/guide/scpi-preparer-sa-retraite">SCPI et retraite</a> reprend les chiffres
+            <Link to="/guide/scpi-preparer-sa-retraite">SCPI et retraite</Link> reprend les chiffres
             de marché 2025 et 2026 ; deux pages détaillent les choix qui pèsent le plus :{" "}
-            <a href="/guide/scpi-a-credit-ou-comptant">SCPI à crédit ou au comptant</a> et{" "}
-            <a href="/guide/scpi-assurance-vie-ou-per">SCPI en direct, en assurance-vie ou dans un PER</a>
+            <Link to="/guide/scpi-a-credit-ou-comptant">SCPI à crédit ou au comptant</Link> et{" "}
+            <Link to="/guide/scpi-assurance-vie-ou-per">SCPI en direct, en assurance-vie ou dans un PER</Link>
             , sans oublier{" "}
-            <a href="/guide/scpi-fiscalite-revenus-plus-values">la fiscalité des SCPI</a> (revenus
+            <Link to="/guide/scpi-fiscalite-revenus-plus-values">la fiscalité des SCPI</Link> (revenus
             fonciers, revenus étrangers, plus-values, IFI).
           </p>
           <p>
@@ -122,15 +123,15 @@ export default function StrategieImmobilier() {
             supprime la charge locative du quotidien mais déplace le risque : tout repose alors
             sur la solidité de l'exploitant, l'emplacement et le type de résidence — trois
             critères à examiner sans complaisance avant de signer. Notre guide{" "}
-            <a href="/guide/lmnp-risques">les risques du LMNP</a> détaille chacun de ces points
+            <Link to="/guide/lmnp-risques">les risques du LMNP</Link> détaille chacun de ces points
             au-delà de l'argument de vente habituel, et{" "}
-            <a href="/guide/lmnp-ou-locatif-nu">LMNP ou locatif nu</a> compare les deux régimes si
+            <Link to="/guide/lmnp-ou-locatif-nu">LMNP ou locatif nu</Link> compare les deux régimes si
             vous hésitez encore sur le montage à privilégier. Deux pages complètent le sujet :{" "}
-            <a href="/guide/lmnp-residence-geree-retraite">le LMNP en résidence gérée</a>{" "}
+            <Link to="/guide/lmnp-residence-geree-retraite">le LMNP en résidence gérée</Link>{" "}
             (senior, EHPAD, étudiante) et{" "}
-            <a href="/guide/lmnp-reforme-amortissement-plus-value">
+            <Link to="/guide/lmnp-reforme-amortissement-plus-value">
               l'amortissement et la plus-value à la revente
-            </a>
+            </Link>
             .
           </p>
           <p>
@@ -182,16 +183,16 @@ export default function StrategieImmobilier() {
             les règles d'endettement du HCSF (Haut Conseil de stabilité financière — taux d'effort plafonné à 35 %), la stratégie
             d'accumulation de biens en série n'est de toute façon plus accessible au commun des
             épargnants — notre guide{" "}
-            <a href="/guide/cinq-erreurs-investissement-locatif-retraite">
+            <Link to="/guide/cinq-erreurs-investissement-locatif-retraite">
               les 5 erreurs les plus coûteuses de l'investissement locatif
-            </a>{" "}
+            </Link>{" "}
             revient en détail sur ces fausses boussoles. À titre d'illustration : un bien payé
             comptant qui affiche 5 % bruts peut, une fois déduits taxe foncière, charges, entretien
             et impôts, ne laisser que 2 à 3 % nets — ordre de grandeur purement illustratif, variable
             selon les villes et les situations ; notre guide{" "}
-            <a href="/guide/combien-coute-un-investissement-locatif">
+            <Link to="/guide/combien-coute-un-investissement-locatif">
               combien coûte réellement un investissement locatif
-            </a>{" "}
+            </Link>{" "}
             détaille poste par poste ce calcul du brut au net. Notre grille de lecture : la pierre
             se juge en flux net d'impôt et de charges, rapporté à l'argent réellement sorti de sa
             poche — jamais en rendement brut affiché.
@@ -279,9 +280,9 @@ export default function StrategieImmobilier() {
           <p>
             L'immobilier n'est pas la seule voie pour se constituer un capital pendant la vie
             active : notre guide{" "}
-            <a href="/guide/immobilier-locatif-ou-assurance-vie">
+            <Link to="/guide/immobilier-locatif-ou-assurance-vie">
               immobilier locatif ou assurance-vie
-            </a>{" "}
+            </Link>{" "}
             met en regard l'effet de levier du crédit et la polyvalence sans emprunt de
             l'assurance-vie, pour trancher selon votre goût pour la gestion et votre besoin de
             liquidité.
@@ -303,14 +304,14 @@ export default function StrategieImmobilier() {
             l'échéance — sans revenus pendant la période, donc sans fiscalité sur ces revenus. Le capital n'est pas garanti (le prix des parts peut baisser) et la revente avant l'échéance est difficile. Une brique
             pertinente pour qui n'a pas besoin de revenus immédiats et pense déjà à la transmission.
             Notre guide{" "}
-            <a href="/guide/per-ou-immobilier-locatif">
+            <Link to="/guide/per-ou-immobilier-locatif">
               PER ou immobilier locatif pour transmettre
-            </a>{" "}
+            </Link>{" "}
             compare cette logique à l'abattement successoral du PER assurantiel, pour ceux qui
             hésitent entre les deux leviers de protection familiale, et{" "}
-            <a href="/guide/demembrement-nue-propriete-retraite">
+            <Link to="/guide/demembrement-nue-propriete-retraite">
               démembrement et nue-propriété
-            </a>{" "}
+            </Link>{" "}
             détaille le barème fiscal, l'usufruit temporaire et la donation avec réserve
             d'usufruit.
           </p>
@@ -331,9 +332,9 @@ export default function StrategieImmobilier() {
           <p>
             Une fois à la retraite, la question change encore : garder, déléguer, vendre ou
             transmettre. Notre guide{" "}
-            <a href="/guide/immobilier-a-la-retraite-revenus-transmission">
+            <Link to="/guide/immobilier-a-la-retraite-revenus-transmission">
               immobilier à la retraite : revenus, vente et transmission
-            </a>{" "}
+            </Link>{" "}
             traite l'effet des loyers sur la CSG des pensions, la plus-value et les options de
             transmission.
           </p>
@@ -342,13 +343,13 @@ export default function StrategieImmobilier() {
             Enfin, posséder de la pierre n'est que la moitié du chemin : vendre, démembrer ou
             convertir l'immobilier en revenus réguliers au moment voulu est un arbitrage à part
             entière — nous le détaillons dans notre page consacrée à{" "}
-            <a href="/strategies/decumulation">la décumulation</a> (l'organisation des retraits et
+            <Link to="/strategies/decumulation">la décumulation</Link> (l'organisation des retraits et
             de la consommation du patrimoine à la retraite).
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
           <ul>
-            <li><a href="/guide/immobilier-et-retraite-guide-complet">Immobilier et retraite : le guide complet</a></li>
+            <li><Link to="/guide/immobilier-et-retraite-guide-complet">Immobilier et retraite : le guide complet</Link></li>
           </ul>
 
           <AuthorBox />

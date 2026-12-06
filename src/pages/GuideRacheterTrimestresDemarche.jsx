@@ -122,7 +122,8 @@ export default function GuideRacheterTrimestresDemarche() {
             <a href="/guide/combien-coute-rachat-trimestres-retraite">notre guide sur le coût du rachat de trimestres</a>.
             Pour comparer l'opération à un PER, voir{" "}
             <a href="/guide/rachat-de-trimestres-ou-per-que-choisir">rachat de trimestres ou PER</a>.
-            Il concerne les salariés du régime général.
+            Il concerne les salariés du régime général ; l'<a href="/salaries">espace salariés</a>{" "}
+            regroupe les autres guides utiles à cette situation.
           </p>
 
           <p>Les libéraux relèvent de caisses propres : voir <Link to="/professions-liberales/rachat-trimestres-points-liberaux">racheter des trimestres ou des points quand on est libéral</Link>.</p>
@@ -436,7 +437,9 @@ export default function GuideRacheterTrimestresDemarche() {
           </p>
           <p>
             Selon votre situation, l'épargne privée peut aussi répondre au même besoin de
-            complément : voir <a href="/strategies/per">le PER</a>, le{" "}
+            complément : voir <a href="/strategies/per">le PER</a>, la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> (dont les
+            résultats ne sont pas garantis et dont le capital peut être perdu), le{" "}
             <a href="/simulateur-retraite">simulateur de retraite</a> et le{" "}
             <a href="/guide/preparer-sa-retraite-guide-complet">guide complet pour préparer sa retraite</a>.
             Pour une analyse cas par cas, le{" "}

@@ -337,7 +337,7 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
           <p>
             L'écart est de {euros(ecartFrais)} dans cet exemple. Il n'est ni une règle ni une
             comparaison d'offres réelles : il montre qu'un surcoût de frais, même de quelques
-            dixièmes de point, pèse sur dix ans. Comparez la grille complète (frais des supports et
+            dixièmes de point, pèse sur {duree} ans. Comparez la grille complète (frais des supports et
             des fonds dédiés inclus) avant de signer. Pour ce que coûte une assurance-vie en
             général, voir{" "}
             <a href="/guide/combien-coute-une-assurance-vie">combien coûte une assurance-vie</a>.
@@ -395,8 +395,9 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
             autre taux). Pour le décès, l'abattement de {euros(abattDeces)} par bénéficiaire sur les
             primes versées avant 70 ans est le même. Les détails du rachat sont dans{" "}
             <a href="/guide/rachat-partiel-assurance-vie-imposition">notre guide sur l'imposition du
-            rachat partiel</a>. Les taux sont ceux de {maj}, à vérifier au moment du rachat. La
-            neutralité fiscale du Luxembourg ne joue qu'en cas de changement de résidence fiscale.
+            rachat partiel</a>. Les taux sont ceux de {maj}, à vérifier au moment du rachat. Si
+            vous quittez la France, la résidence fiscale à la date du rachat détermine ensuite les
+            règles applicables, à faire confirmer par un professionnel.
           </p>
 
           <h2 id="checklist">Check-list et délais</h2>
@@ -409,7 +410,7 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
             <li>L'objectif du contrat est clair, et ce n'est pas l'économie d'impôt.</li>
             <li>L'intermédiaire est immatriculé à l'Orias et sa rémunération est connue par écrit.</li>
             <li>Le dépositaire, l'assureur et le régulateur sont identifiés.</li>
-            <li>Les frais complets (versement, gestion, supports) sont chiffrés sur dix ans.</li>
+            <li>Les frais complets (versement, gestion, supports) sont chiffrés sur la durée de détention ({duree} ans dans l'exemple).</li>
             <li>Le dossier d'identification est complet, l'origine des fonds est justifiée.</li>
             <li>La clause bénéficiaire est rédigée.</li>
             <li>Le formulaire {H.formulaireDeclaration} est prévu à chaque déclaration de revenus.</li>
@@ -522,6 +523,14 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
             <a href="/guide/assurance-vie-luxembourgeoise">notre présentation</a>.
           </p>
 
+          <h3>Quels risques présente une assurance-vie luxembourgeoise ?</h3>
+          <p>
+            Les mêmes que tout contrat en unités de compte : perte en capital possible, frais
+            parfois plus élevés, absence de rendement garanti. S'y ajoutent la formalité
+            déclarative annuelle et le risque de sanction en cas d'oubli. Aucun avantage fiscal
+            n'est à attendre pour un résident français.
+          </p>
+
           <h2 id="synthese">Notre analyse, en synthèse</h2>
           <p>
             Ouvrir une assurance-vie luxembourgeoise est une démarche plus lourde qu'un contrat
@@ -535,13 +544,11 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
             Pour la vue d'ensemble, voir{" "}
             <a href="/strategies/assurance-vie-retraite">la stratégie assurance-vie et retraite</a>,{" "}
             <a href="/guide/meilleure-enveloppe-retraite">le comparatif des enveloppes</a> et{" "}
-            <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a>. Un lien
-            vers un site partenaire du réseau, consacré à l'assurance-vie, est proposé à titre
-            d'information :{" "}
-            <a href="https://assurancevie.lu" target="_blank" rel="noopener">
-              lien vers un site partenaire du réseau
+            <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a>. Le site{" "}
+            <a href="https://assurancevie.lu" target="_blank" rel="noopener noreferrer">
+              assurancevie.lu
             </a>
-            . Pour confronter ces pistes à votre situation, le{" "}
+            , partenaire du réseau, est cité à titre d'information. Pour confronter ces pistes à votre situation, le{" "}
             <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à poser le
             cadre avant de décider.
           </p>
@@ -553,7 +560,15 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
             <li><a href="/guide/assurance-vie-garantie-repartir-plusieurs-contrats">Garantie et répartition entre contrats</a></li>
             <li><a href="/guide/transferer-assurance-vie-sans-perdre-anteriorite">Transférer une assurance-vie sans perdre l'antériorité</a></li>
             <li><a href="/guide/meilleure-assurance-vie-retraite">Critères d'une bonne assurance-vie pour la retraite</a></li>
+            <li><a href="/retraite-par-capitalisation">Retraite par capitalisation : le cadre général</a></li>
+            <li><a href="/simulateur-retraite">Simulateur retraite : estimer son écart de revenu</a></li>
           </ul>
+          <p>
+            Selon votre statut, les espaces <a href="/salaries">salariés</a>,{" "}
+            <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a> précisent comment
+            intégrer ce type de contrat à une préparation de retraite.
+          </p>
 
           <h2 id="sources">Sources officielles</h2>
           <p>Sources consultées en novembre 2026 :</p>

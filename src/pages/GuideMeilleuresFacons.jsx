@@ -157,7 +157,10 @@ export default function GuideMeilleuresFacons() {
             <a href="/guide/meilleure-enveloppe-retraite">comparatif des enveloppes par objectif</a>.
             Le cadre général est dans le{" "}
             <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet de la retraite par capitalisation</a>{" "}
-            et sur le <a href="/retraite-par-capitalisation">hub dédié</a>.
+            et sur le <a href="/retraite-par-capitalisation">hub dédié</a>. Selon votre statut, les
+            espaces <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a> détaillent les règles propres
+            à chacun.
           </p>
 
           <Sommaire

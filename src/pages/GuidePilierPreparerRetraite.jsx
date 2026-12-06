@@ -1,9 +1,17 @@
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
-import { RETRAITE_PROGRESSIVE_CUMUL } from "../components/hypotheses.js";
+import {
+  RETRAITE_PROGRESSIVE_CUMUL,
+  V5_LOI,
+  V5_FRANCE,
+  PER_PLAFOND,
+  HYPOTHESES_MAJ,
+  euros,
+  pct,
+} from "../components/hypotheses.js";
 
 const R = RETRAITE_PROGRESSIVE_CUMUL;
 
-// Aucun chiffre de cette page n'est en dur : les repères chiffrés sont dans les guides liés.
+// Les repères chiffrés viennent de hypotheses.js (datés) ; le détail est dans les guides liés.
 const sources = [
   {
     label: "Info-retraite.fr — Le portail officiel de l'information sur la retraite (relevé de carrière, estimation indicative globale)",
@@ -37,9 +45,10 @@ export default function GuidePilierPreparerRetraite() {
       <section className="page-header">
         <div className="container">
           <span className="eyebrow">Guide complet · de la première estimation à la transmission</span>
-          <h1>Préparer sa retraite : le guide complet</h1>
+          <h1>Préparer sa retraite : le guide complet, étape par étape</h1>
           <p className="sub">
-            Sept étapes dans l'ordre, et pour chacune les guides qui la détaillent. Mis à jour le{" "}
+            Droits, estimation de la pension, objectif de capital, enveloppes d'épargne retraite,
+            décaissement et transmission : sept étapes dans l'ordre, et pour chacune les guides qui la détaillent. Mis à jour le{" "}
             {R.maj}.
           </p>
         </div>
@@ -73,7 +82,8 @@ export default function GuidePilierPreparerRetraite() {
           </p>
           <p>
             Pour comprendre la logique de fond (financer sa retraite par ses propres versements
-            plutôt que par ceux des actifs), voir notre guide{" "}
+            plutôt que par ceux des actifs), voir notre page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> et notre guide{" "}
             <a href="/guide/retraite-par-capitalisation-guide-complet">
               retraite par capitalisation : le guide complet
             </a>
@@ -106,6 +116,18 @@ export default function GuidePilierPreparerRetraite() {
             prend tôt. Il faut ensuite situer l'âge légal de sa génération, le nombre de
             trimestres exigés, et mesurer ce que changent une décote ou une surcote.
           </p>
+          <p>
+            Repères ({V5_LOI.maj}) : l'âge légal est actuellement gelé à {V5_LOI.agelegalGele}, la
+            montée en charge de la réforme de 2023 étant suspendue temporairement ; l'âge de
+            départ effectif moyen était de {V5_LOI.ageEffectifFin2024} fin 2024 selon la DREES.
+            Ces règles peuvent changer à chaque loi de financement de la sécurité sociale : la
+            durée d'assurance exigée pour votre génération se vérifie sur info-retraite.fr ou
+            auprès de votre caisse. Si vous êtes salarié, notre{" "}
+            <a href="/salaries">espace salariés</a> rassemble les guides utiles ; si vous êtes{" "}
+            <a href="/independants">indépendant</a> ou en{" "}
+            <a href="/professions-liberales">profession libérale</a>, vos régimes obligatoires
+            sont différents et le taux de remplacement souvent plus faible.
+          </p>
           <ul>
             <li><a href="/guide/verifier-releve-de-carriere-retraite">Relevé de carrière : comment le vérifier et faire corriger les erreurs</a></li>
             <li><a href="/guide/age-de-depart-retraite-trimestres-duree-assurance">Âge de départ, trimestres et durée d'assurance : à quelle date partir ?</a></li>
@@ -125,6 +147,13 @@ export default function GuidePilierPreparerRetraite() {
             du « trou » à combler. Un simulateur donne un premier ordre de grandeur avant de
             solliciter les outils officiels.
           </p>
+          <p>
+            Pour situer l'enjeu : selon la DREES (édition 2026), la pension moyenne de droit
+            direct était d'environ {euros(V5_FRANCE.pensionMoyenneBrute)} bruts par mois fin 2024
+            pour les retraités résidant en France, tous régimes confondus. C'est une moyenne, très
+            éloignée de nombreuses carrières individuelles, notamment celles des cadres, dont le
+            taux de remplacement est souvent plus bas que celui des salaires moyens.
+          </p>
           <ul>
             <li><a href="/guide/estimer-sa-pension-retraite-taux-de-remplacement">Estimer sa pension de retraite et son taux de remplacement</a></li>
             <li><a href="/simulateur-retraite">Simulateur de retraite</a></li>
@@ -139,6 +168,16 @@ export default function GuidePilierPreparerRetraite() {
             c'est un ordre de grandeur, pas une cible précise. Plusieurs méthodes existent, et
             aucune n'est sûre, parce que la durée de la retraite, l'inflation et les marchés sont
             incertains. Cette étape sert surtout à savoir si l'effort demandé est réaliste.
+          </p>
+          <p>
+            Méthode simple : (1) estimer le revenu mensuel souhaité à la retraite, en euros
+            d'aujourd'hui ; (2) retrancher la pension estimée par vos caisses ; (3) multiplier
+            l'écart par la durée de retraite envisagée, puis tester plusieurs hypothèses de
+            rendement, dont une défavorable. Ce calcul ignore la fiscalité de sortie et
+            l'inflation s'il est fait en euros courants : le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a> permet de le refaire avec vos
+            paramètres, et la page <a href="/retraite-par-capitalisation">retraite par capitalisation</a>{" "}
+            détaille les scénarios.
           </p>
           <ul>
             <li><a href="/guide/capital-retraite-objectif-et-construction">Capital retraite : quel objectif viser et comment le construire</a></li>
@@ -155,6 +194,14 @@ export default function GuidePilierPreparerRetraite() {
             La plupart des épargnants gagnent à les combiner plutôt qu'à en choisir une seule.
             Le tableau comparatif d'une enveloppe n'a de sens qu'une fois connus votre tranche
             marginale d'imposition et votre horizon.
+          </p>
+          <p>
+            Repère ({HYPOTHESES_MAJ}) : les versements volontaires sur un PER sont déductibles dans
+            la limite de {pct(PER_PLAFOND.tauxRevenusActivite)} des revenus d'activité de l'année
+            précédente (retenus jusqu'à {PER_PLAFOND.multiplePassMaximum} fois le plafond annuel de
+            la sécurité sociale), avec un plancher de {pct(PER_PLAFOND.tauxPlancherPass)} de ce
+            plafond. L'économie d'impôt dépend de votre tranche marginale d'imposition, et la
+            somme est imposée à la sortie : l'avantage n'est donc pas acquis d'avance.
           </p>
           <p>
             <strong>Les trois enveloppes de base.</strong>
@@ -352,6 +399,14 @@ export default function GuidePilierPreparerRetraite() {
             transmission. Notre comparaison sur{" "}
             <a href="/guide/conseiller-ou-gerer-seul-sa-retraite">conseiller ou gestion en solo</a>{" "}
             en pèse les avantages et le coût.
+          </p>
+          <h3>Combien faut-il épargner pour compenser la baisse de revenu à la retraite ?</h3>
+          <p>
+            Il n'existe pas de montant universel : il dépend de l'écart entre votre revenu actuel
+            et votre pension estimée, de votre horizon et du rendement net obtenu, qui n'est jamais
+            garanti. Le guide{" "}
+            <a href="/guide/combien-epargner-par-mois-pour-la-retraite-selon-age">combien épargner par mois selon l'âge</a>{" "}
+            propose des ordres de grandeur sur hypothèses affichées.
           </p>
           <h3>Où trouver les informations officielles sur mes droits ?</h3>
           <p>

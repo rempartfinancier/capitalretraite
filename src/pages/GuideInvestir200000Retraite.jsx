@@ -416,9 +416,9 @@ export default function GuideInvestir200000Retraite() {
             {pct(pcImmoUnBien)} du capital : la concentration est le vrai sujet. Voir{" "}
             <a href="/guide/immobilier-et-retraite-guide-complet">le guide complet immobilier et retraite</a>,{" "}
             <a href="/guide/scpi-assurance-vie-ou-per">SCPI en assurance-vie ou en PER</a> et, à titre
-            d'information,{" "}
+            d'information, l'analyse dédiée aux SCPI du site partenaire du réseau{" "}
             <a href="https://scpirentable.fr" target="_blank" rel="noopener">
-              un lien vers un site partenaire du réseau
+              scpirentable.fr
             </a>
             .
           </p>
@@ -625,6 +625,25 @@ export default function GuideInvestir200000Retraite() {
             {euros(resteAvant)}).
           </p>
 
+          <h3>Peut-on transmettre 200 000 euros à ses enfants sans impôt ?</h3>
+          <p>
+            Cela dépend de l'enveloppe et du mode de transmission. En donation en ligne directe,
+            l'abattement est de {euros(TRANSMISSION.abattementDonationParEnfant)} par parent et par
+            enfant, renouvelable tous les {TRANSMISSION.renouvellementDonationAnnees} ans ; en
+            assurance-vie, un abattement de {euros(TRANSMISSION.abattementSuccessionAvParBeneficiaire)}{" "}
+            par bénéficiaire s'applique aux primes versées avant 70 ans (barèmes en vigueur en {maj}).
+            Au-delà, des droits peuvent être dus : la simulation relève d'un notaire ou d'un
+            conseiller.
+          </p>
+
+          <h3>Faut-il verser une partie des 200 000 euros sur un PER ?</h3>
+          <p>
+            Seulement si la déduction est utile à votre tranche d'imposition et si le plafond
+            disponible la permet : l'avantage est un report d'impôt, car les sommes déduites sont
+            imposées à la sortie et bloquées jusqu'à la retraite, sauf cas de déblocage anticipé.
+            Voir <a href="/guide/faut-il-ouvrir-un-per">faut-il ouvrir un PER ?</a>
+          </p>
+
           <h2 id="synthese">Notre analyse, en synthèse</h2>
           <p>
             Avec {euros(capital)}, la diversification est d'abord une affaire d'établissements et
@@ -671,6 +690,14 @@ export default function GuideInvestir200000Retraite() {
               passées ne préjugent pas des performances futures.
             </p>
           </div>
+          <p>
+            Pour situer ces choix dans une démarche globale, consultez la page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>, puis estimez
+            votre besoin avec le <a href="/simulateur-retraite">simulateur retraite</a>. Selon votre
+            statut, les règles et plafonds diffèrent : voir nos espaces{" "}
+            <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a>.
+          </p>
           <AuthorBox />
           <RiskNotice />
         </div>

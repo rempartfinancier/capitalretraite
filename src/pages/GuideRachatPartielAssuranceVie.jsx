@@ -142,7 +142,7 @@ export default function GuideRachatPartielAssuranceVie() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide prix · Assurance-vie et décaissement</span>
+          <span className="eyebrow">Guide pratique · Assurance-vie et décaissement</span>
           <h1>Rachat partiel d'assurance-vie : comment est-il imposé ?</h1>
           <p className="sub">
             Part de gains, avant et après {duree} ans, abattement, prélèvements sociaux : la
@@ -911,7 +911,13 @@ export default function GuideRachatPartielAssuranceVie() {
             Si vous souhaitez situer ces mécanismes dans votre trajectoire de retraite (pension
             attendue, épargne existante, rythme de retraits envisagé), le{" "}
             <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à poser ce
-            cadre général avant toute décision.
+            cadre général avant toute décision. Le <a href="/simulateur-retraite">simulateur de retraite</a>{" "}
+            donne un premier ordre de grandeur de pension, et la page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> replace
+            l'assurance-vie parmi les autres enveloppes. Selon votre statut, les espaces{" "}
+            <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a> détaillent les revenus de
+            remplacement à anticiper avant de racheter.
           </p>
 
           <h2 id="sources">Sources officielles</h2>

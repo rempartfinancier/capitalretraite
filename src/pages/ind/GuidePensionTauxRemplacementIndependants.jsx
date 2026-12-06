@@ -63,7 +63,7 @@ export default function GuidePensionTauxRemplacementIndependants() {
             ]}
           />
           <p>
-            La publication la plus récente de la DREES (édition 2026, données fin 2024) ne distingue plus les artisans et commerçants : depuis 2020, ils sont rattachés au régime général. Pour les retraités dont le régime principal est le régime général (ex-indépendants inclus), la pension brute moyenne de droit direct était de {nb(C.regimeGeneral2024)} € par mois fin 2024, contre {nb(C.ensembleRetraites2024)} € pour l'ensemble des retraités. Ce chiffre mêle salariés du privé et anciens indépendants : il ne s'agit pas d'une moyenne propre aux indépendants.
+            La publication la plus récente de la DREES (édition 2026, données fin 2024) ne distingue plus les artisans et commerçants : depuis 2020, ils sont rattachés au régime général. Aucune donnée plus récente par statut n'a été trouvée à la date de rédaction (décembre 2026) ; elle se cherchera à la prochaine édition. Pour les retraités dont le régime principal est le régime général (ex-indépendants inclus), la pension brute moyenne de droit direct était de {nb(C.regimeGeneral2024)} € par mois fin 2024, contre {nb(C.ensembleRetraites2024)} € pour l'ensemble des retraités. Ce chiffre mêle salariés du privé et anciens indépendants : il ne s'agit pas d'une moyenne propre aux indépendants.
           </p>
 
           <h2 id="evolution">Ces montants évoluent-ils d'une génération à l'autre ?</h2>
@@ -87,7 +87,7 @@ export default function GuidePensionTauxRemplacementIndependants() {
 
           <h2 id="micro">Et pour un micro-entrepreneur ?</h2>
           <Reponse>
-            Les publications de l'INSEE, de la DREES et du COR consultées le 6 décembre 2026 n'isolent pas les micro-entrepreneurs : aucun montant moyen officiel n'est donc cité ici. Leurs droits dépendent du chiffre d'affaires déclaré, converti en revenu cotisé, et du nombre de trimestres validés, ce qui peut produire des pensions très variables.
+            Les publications de l'INSEE, de la DREES et du COR consultées le 6 décembre 2026 n'isolent pas les micro-entrepreneurs : aucun montant moyen officiel n'est donc cité ici. Leurs droits dépendent du chiffre d'affaires déclaré, converti en revenu cotisé, et du nombre de trimestres validés; les pensions peuvent donc être très variables.
           </Reponse>
           <p>
             Les règles propres à ce statut (taux du régime micro-social, validation des trimestres, cumul avec une pension) sont détaillées dans <LienInd slug="micro-entrepreneurs-retraite" />. Pour comparer les statuts à situation donnée, voir <LienInd slug="comparatif-statuts-retraite-independants" />.
@@ -109,7 +109,7 @@ export default function GuidePensionTauxRemplacementIndependants() {
             ]}
           />
           <p>
-            Ces taux sont des projections sur carrière type, avec les hypothèses du scénario de référence du COR ; ils ne sont ni représentatifs d'un statut ni garantis. Le COR le rappelle lui-même : les cas types ne peuvent pas être considérés comme représentatifs de l'ensemble des assurés d'une même catégorie. Deux constats utiles : le taux de remplacement est en général d'autant plus élevé que le revenu est faible, et il augmente quand le départ est reporté. Un indépendant dont le revenu dépasse le plafond de la retraite de base (le PASS) voit mécaniquement son taux de remplacement diminuer.
+            Aucune statistique officielle de taux de remplacement n'est donc reprise pour ces statuts. Ces taux sont des projections sur carrière type, avec les hypothèses du scénario de référence du COR ; ils ne sont ni représentatifs d'un statut ni garantis. Le COR le rappelle lui-même : les cas types ne peuvent pas être considérés comme représentatifs de l'ensemble des assurés d'une même catégorie. Deux constats utiles : le taux de remplacement est en général d'autant plus élevé que le revenu est faible, et il augmente quand le départ est reporté. Un indépendant dont le revenu dépasse le plafond de la retraite de base (le PASS) voit mécaniquement son taux de remplacement diminuer.
           </p>
 
           <h2 id="limites">Pourquoi une moyenne est-elle un mauvais repère ?</h2>
@@ -133,7 +133,7 @@ export default function GuidePensionTauxRemplacementIndependants() {
 
           <h2 id="estimer">Comment estimer sa propre pension ?</h2>
           <Reponse>
-            La source la plus fiable est le relevé de carrière et l'estimation indicative globale de l'Assurance retraite, qui reprennent les droits réellement acquis. Pour un ordre de grandeur, on peut additionner la retraite de base (revenu annuel moyen × 50 % × trimestres validés / {C.dureeRequise}) et la complémentaire RCI (points × {C.valeurServicePointRci.toLocaleString("fr-FR")} €).
+            La source la plus fiable est le relevé de carrière et l'estimation indicative globale de l'Assurance retraite (sur lassuranceretraite.fr), qui reprennent les droits réellement acquis. Pour un ordre de grandeur, on peut additionner la retraite de base (revenu annuel moyen × 50 % × trimestres validés / {C.dureeRequise}) et la complémentaire RCI (points × {C.valeurServicePointRci.toLocaleString("fr-FR")} €).
           </Reponse>
           <p>
             Pour la retraite de base, le revenu annuel moyen est calculé sur les {25} meilleures années et plafonné au PASS ({nb(C.plafondRam)} € en 2026) ; le taux plein est de {C.tauxPlein} % (Service-public, fiches F33841 et F33535). La retraite complémentaire RCI fonctionne en points : une cotisation achète des points à la valeur d'achat de l'année ({C.valeurAchatPointRci.toLocaleString("fr-FR", { minimumFractionDigits: 3 })} € en 2026), et la pension annuelle vaut le nombre de points multiplié par la valeur de service ({C.valeurServicePointRci.toLocaleString("fr-FR")} € par point au 1er janvier 2026).
@@ -192,6 +192,8 @@ export default function GuidePensionTauxRemplacementIndependants() {
               "simulateur-retraite-independant",
             ]}
             autres={[
+              ["/independants", "Retraite des indépendants"],
+              ["/bilan-retraite", "Bilan retraite"],
               ["/simulateur-retraite", "Simulateur retraite"],
               ["/guide/estimer-sa-pension-retraite-taux-de-remplacement", "Estimer sa pension"],
               ["/guide/combien-coute-rachat-trimestres-retraite", "Le coût du rachat de trimestres"],

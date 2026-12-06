@@ -79,7 +79,7 @@ export default function GuideCotisationsRegimes() {
 
           <h2 id="calcul-base">Comment se calculent la cotisation et les droits de base ?</h2>
           <Reponse>
-            En {C.annee}, la cotisation de base est de {fr(C.tauxT1)} % des revenus jusqu'à 1 PASS ({euros(pass)}) et de {fr(C.tauxT2)} % jusqu'à {C.multiplePassT2} PASS ({euros(plafondT2)}), appliquée dès le premier euro. Elle donne au plus {C.pointsMaxT1} points en tranche 1 et {C.pointsMaxT2} en tranche 2. Un plancher de {euros(C.cotisationMinimale2026)} s'applique, sauf exonération.
+            En {C.annee}, la cotisation de base est de {fr(C.tauxT1)} % des revenus jusqu'à 1 PASS ({euros(pass)}) et de {fr(C.tauxT2)} % jusqu'à {C.multiplePassT2} PASS ({euros(plafondT2)}), appliquée dès le premier euro. Elle donne au plus {C.pointsMaxT1} points en tranche 1 et {C.pointsMaxT2} en tranche 2. Plancher de {euros(C.cotisationMinimale2026)} s'applique, sauf exonération.
           </Reponse>
           <Tableau
             legende={`Régime de base des libéraux, paramètres ${C.annee} (CNAVPL)`}
@@ -92,10 +92,17 @@ export default function GuideCotisationsRegimes() {
             ]}
           />
           <p>
+            <strong>Comment la cotisation devient des points.</strong> La cotisation versée est convertie en points à un prix d'acquisition fixé
+            chaque année par la CNAVPL ; le nombre de points reste plafonné aux maximums du tableau, quel que soit le revenu au-delà des plafonds.
+            Le détail de la conversion, le taux de liquidation et les règles de l'invalidité-décès du régime de base figurent dans le guide
+            annuel de la CNAVPL : nous ne les reproduisons pas pour éviter toute approximation. Ces règles peuvent aussi évoluer par la loi
+            de financement de la sécurité sociale ; seul le texte de l'année en cours fait foi.
+          </p>
+          <p>
             Le taux de la tranche 1 était de 8,23 % de 2015 à 2024 ; la CNAVPL indique {fr(C.tauxT1)} % à compter de 2025. La valeur de service du point est de {C.valeurPoint2026.toLocaleString("fr-FR", { minimumFractionDigits: 4 })} € au 1er janvier {C.annee}. La cotisation minimale, de {euros(C.cotisationMinimale2026)} en {C.annee}, valide en principe 3 trimestres ; certaines situations (prime d'activité, RSA, activité saisonnière accessoire) donnent lieu à exonération, sauf demande contraire.
           </p>
           <p>
-            <strong>Exemple illustratif</strong> (hypothèses : revenu professionnel de {euros(revenu)}, barème {C.annee}, hors cotisation minimale et hors régularisations) : tranche 1 = {fr(C.tauxT1)} % × {euros(pass)} ≈ {euros(exT1)} ; tranche 2 = {fr(C.tauxT2)} % × {euros(revenu)} ≈ {euros(exT2)}, soit environ {euros(exT1 + exT2)} de cotisation de base. À titre de repère, une année au maximum de points ({nb(pointsMax)}) correspond, avec la valeur du point {C.annee}, à environ {euros(pensionParAnneeMax)} de pension annuelle ; ce montant s'additionne d'année en année sur toute la carrière (d'où un ordre de grandeur de {euros(pensionParAnneeMax * carrière)} par an pour {carrière} années au maximum, valeur du point constante). Ce n'est ni une projection ni une promesse : la valeur du point évolue chaque année, et le niveau réel dépend du revenu et de la carrière de chacun.
+            <strong>Exemple illustratif, estimation de décembre 2026</strong> (hypothèses : revenu professionnel de {euros(revenu)}, barème {C.annee}, hors cotisation minimale et hors régularisations) : tranche 1 = {fr(C.tauxT1)} % × {euros(pass)} ≈ {euros(exT1)} ; tranche 2 = {fr(C.tauxT2)} % × {euros(revenu)} ≈ {euros(exT2)}, soit environ {euros(exT1 + exT2)} de cotisation de base. À titre de repère, une année au maximum de points ({nb(pointsMax)}) correspond, avec la valeur du point {C.annee}, à environ {euros(pensionParAnneeMax)} de pension annuelle ; ce montant s'additionne d'année en année sur toute la carrière (d'où un ordre de grandeur de {euros(pensionParAnneeMax * carrière)} par an pour {carrière} années au maximum, valeur du point constante, avant prélèvements ; cette arithmétique est celle du site, non un barème officiel, et très peu de carrières atteignent le maximum chaque année). Ce n'est ni une projection ni une promesse : la valeur du point évolue chaque année, et le niveau réel dépend du revenu et de la carrière de chacun.
           </p>
           <p>
             <strong>Début d'activité.</strong> Pendant les deux premières années civiles, l'assiette provisionnelle est forfaitaire ({C.assietteDebutPassPct} % du PASS), puis régularisée selon les revenus réels. À partir de la troisième année, la cotisation provisionnelle repose sur le revenu de l'avant-dernière année, avant régularisation.
@@ -125,6 +132,11 @@ export default function GuideCotisationsRegimes() {
             ]}
           />
           <p>
+            Les barèmes 2026 de la CARPIMKO (auxiliaires médicaux) et de la CIPAV (architectes, consultants, ostéopathes, etc.) ne sont pas
+            détaillés ici : ils figurent sur le site officiel de chaque caisse, à consulter pour l'année en cours. Les guides{" "}
+            <LienPL slug="architectes-retraite-cipav" /> et <LienPL slug="infirmiers-kines-retraite-carpimko" /> les situent dans leur contexte.
+          </p>
+          <p>
             Pour une vue comparée des caisses, voir <LienPL slug="comparatif-caisses-retraite-liberaux" />. Pour deux professions détaillées, voir les guides <LienPL slug="architectes-retraite-cipav" /> et <LienPL slug="infirmiers-kines-retraite-carpimko" />.
           </p>
 
@@ -152,16 +164,16 @@ export default function GuideCotisationsRegimes() {
             legende="Les 10 sections de la CNAVPL (source : CNAVPL)"
             colonnes={["Section", "Professions concernées"]}
             lignes={[
-              ["CARCDSF", "Chirurgiens-dentistes et sages-femmes"],
-              ["CARMF", "Médecins"],
-              ["CARPIMKO", "Auxiliaires médicaux (infirmiers, masseurs-kinésithérapeutes, pédicures-podologues, orthophonistes, orthoptistes)"],
-              ["CARPV", "Vétérinaires"],
-              ["CAVAMAC", "Agents généraux d'assurance"],
-              ["CAVEC", "Experts-comptables et commissaires aux comptes"],
-              ["CAVOM", "Officiers ministériels, officiers publics et compagnies judiciaires"],
-              ["CAVP", "Pharmaciens"],
-              ["CIPAV", "Architectes, ingénieurs-conseils, géomètres-experts, ostéopathes, etc."],
-              ["CPRN", "Notaires"],
+              ["CARCDSF (Caisse autonome de retraite des chirurgiens-dentistes et des sages-femmes)", "Chirurgiens-dentistes et sages-femmes"],
+              ["CARMF (Caisse autonome de retraite des médecins de France)", "Médecins"],
+              ["CARPIMKO (Caisse autonome de retraite et de prévoyance des infirmiers, masseurs-kinésithérapeutes, pédicures-podologues, orthophonistes et orthoptistes)", "Auxiliaires médicaux (infirmiers, masseurs-kinésithérapeutes, pédicures-podologues, orthophonistes, orthoptistes)"],
+              ["CARPV (Caisse autonome de retraite et de prévoyance des vétérinaires)", "Vétérinaires"],
+              ["CAVAMAC (Caisse d'assurance vieillesse des agents généraux et mandataires non salariés d'assurance et de capitalisation)", "Agents généraux d'assurance"],
+              ["CAVEC (Caisse d'assurance vieillesse des experts-comptables et des commissaires aux comptes)", "Experts-comptables et commissaires aux comptes"],
+              ["CAVOM (Caisse d'assurance vieillesse des officiers ministériels, officiers publics et compagnies judiciaires)", "Officiers ministériels, officiers publics et compagnies judiciaires"],
+              ["CAVP (Caisse d'assurance vieillesse des pharmaciens)", "Pharmaciens"],
+              ["CIPAV (Caisse interprofessionnelle de prévoyance et d'assurance vieillesse)", "Architectes, ingénieurs-conseils, géomètres-experts, ostéopathes, etc."],
+              ["CPRN (Caisse de prévoyance et de retraite des notaires)", "Notaires"],
             ]}
           />
 
@@ -201,11 +213,13 @@ export default function GuideCotisationsRegimes() {
               "comparatif-caisses-retraite-liberaux",
               "deduction-fiscale-retraite-liberaux",
               "rachat-trimestres-points-liberaux",
+              "offre-bilan-retraite-professions-liberales",
               "architectes-retraite-cipav",
               "infirmiers-kines-retraite-carpimko",
             ]}
             autres={[
               ["/simulateur-retraite", "Simulateur retraite"],
+              ["/bilan-retraite", "Faire un bilan retraite"],
               ["/guide/estimer-sa-pension-retraite-taux-de-remplacement", "Estimer sa pension de retraite"],
               ["/guide/combien-coute-rachat-trimestres-retraite", "Combien coûte un rachat de trimestres"],
             ]}

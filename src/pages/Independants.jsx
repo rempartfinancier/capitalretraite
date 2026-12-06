@@ -100,7 +100,7 @@ export default function Independants() {
         </div>
       </section>
 
-      <CtaBanner title="Un échange de 15 minutes pour situer votre retraite de indépendant." />
+      <CtaBanner title="Un échange de 15 minutes pour situer votre retraite d'indépendant." />
     </>
   );
 }

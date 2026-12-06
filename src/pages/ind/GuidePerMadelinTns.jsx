@@ -93,13 +93,13 @@ export default function GuidePerMadelinTns() {
             revenus d'activité nets de l'année précédente, compris entre {euros(PL.plafondPerMinSalaries2026)} et {euros(PL.plafondPerMaxSalaries2026)}.
             Le calcul propre au TNS fait intervenir le bénéfice, le plafond de la sécurité sociale ({euros(PER_PLAFOND.pass2025)} pour 2025) et, le
             cas échéant, les cotisations Madelin déjà déduites : il se vérifie sur l'avis d'impôt et sur la notice de l'administration fiscale
-            (BOFiP BOI-IR-BASE-20-50-20). Les plafonds non utilisés sont reportables : {PER_PLAFOND.reportAnneesPlafondsJusqua2025} ans pour ceux de 2023 à 2025,{" "}
+            (BOFiP BOI-IR-BASE-20-50-20). Le plafond maximal en euros d'un TNS, avec la fraction complémentaire de 15 % entre 1 et 8 PASS, n'est pas chiffré ici : son calcul exact se fait avec un fiscaliste ou sur l'avis d'impôt. Les plafonds non utilisés sont reportables : {PER_PLAFOND.reportAnneesPlafondsJusqua2025} ans pour ceux de 2023 à 2025,{" "}
             {PER_PLAFOND.reportAnneesPlafondsDepuis2026} ans à partir de celui de 2026. Le détail de la mécanique est traité dans{" "}
             <LienInd slug="deduction-fiscale-retraite-independants" />.
           </p>
           <p>
             Pour un contrat Madelin en cours, impots.gouv.fr indique que l'avantage fiscal est maintenu, sous les conditions propres à ces
-            contrats (versements réguliers, restitution en rente, pas de rachat avant la retraite hors rachat social). La déduction de l'impôt ne dit
+            contrats (versements réguliers, restitution en rente, pas de rachat avant la retraite hors rachat social). Les exigences exactes, comme l'obligation d'être à jour de ses cotisations ou un éventuel plafond commun avec le PER, se confirment sur impots.gouv.fr et auprès de l'assureur. La déduction de l'impôt ne dit
             rien des cotisations sociales : leur traitement relève des notices de l'Urssaf. Le PER ne se substitue jamais à la retraite obligatoire,
             présentée dans <LienInd slug="regime-ssi-base-complementaire-independants" />.
           </p>
@@ -193,6 +193,7 @@ export default function GuidePerMadelinTns() {
               "artisans-retraite-ssi",
             ]}
             autres={[
+              ["/independants", "Retraite des indépendants"],
               ["/simulateur-retraite", "Simulateur retraite"],
               ["/bilan-retraite", "Faire un bilan retraite"],
               ["/guide/retraite-independants-per-ou-madelin", "PER ou Madelin pour les indépendants"],

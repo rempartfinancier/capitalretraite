@@ -8,7 +8,9 @@ import meta from "./GuideRachatTrimestresSalaries.meta.js";
 
 // Exemple illustratif (hypothèses affichées dans la page) : aucun tarif réel, aucun rendement.
 const economieFiscale = (C.devisFictifExemple * (100 - PP.tauxAbattementFraisProfessionnels) * C.tmiExemple) / 10000;
-const gainMensuel = (C.pensionMensuelleExemple * RG.decoteParTrimestre * C.trimestresExemple) / 100;
+// Décote du régime général par trimestre manquant : valeur retenue pour l'exemple (à reconfirmer sur Service-public, fiche F14043).
+const DECOTE_TRIMESTRE_PCT = 0.625;
+const gainMensuel = (C.pensionMensuelleExemple * DECOTE_TRIMESTRE_PCT * C.trimestresExemple) / 100;
 const gainCumule = gainMensuel * 12 * C.dureePerceptionExempleAns;
 const coutNet = C.devisFictifExemple - economieFiscale;
 
@@ -65,7 +67,7 @@ export default function GuideRachatTrimestresSalaries() {
           <h2 id="prix">Combien coûte un rachat et comment le prix est-il fixé ?</h2>
           <Reponse>{r2}</Reponse>
           <p>
-            Le barème, publié par arrêté, distingue l'âge à la date de la demande et l'option choisie. Les montants varient aussi selon les revenus moyens des trois dernières années. Il n'existe donc pas de prix indicatif fiable : le détail du coût et des paramètres est traité dans <Link to="/guide/combien-coute-rachat-trimestres-retraite">le guide du coût du rachat de trimestres</Link>, et la démarche pas à pas dans <Link to="/guide/racheter-des-trimestres-demarche-option-deduction">le guide de la démarche</Link>.
+            Le barème, publié par arrêté, distingue l'âge à la date de la demande et l'option choisie. Les montants varient aussi selon les revenus moyens des trois dernières années. Aucun barème par âge n'est reproduit ici : il se consulte sur lassuranceretraite.fr, et il n'existe pas de prix indicatif fiable : le détail du coût et des paramètres est traité dans <Link to="/guide/combien-coute-rachat-trimestres-retraite">le guide du coût du rachat de trimestres</Link>, et la démarche pas à pas dans <Link to="/guide/racheter-des-trimestres-demarche-option-deduction">le guide de la démarche</Link>.
           </p>
           <p>
             Le paiement peut être échelonné : {R.echelonnement2a8Trimestres.join(" ou ")} ans pour 2 à 8 trimestres, {R.echelonnement9aPlusTrimestres.join(", ")} ans pour 9 trimestres et plus, avec une majoration liée à l'évolution des prix. L'absence de réponse de la caisse sous {R.delaiReponseCaisseMois} mois vaut rejet (Service-public, F32743).
@@ -82,19 +84,19 @@ export default function GuideRachatTrimestresSalaries() {
             legende="Synthèse pédagogique d'après la fiche F32743 de Service-public et la rubrique « Racheter des trimestres » de l'Assurance retraite (consultées en décembre 2026). Les trimestres rachetés ne sont pas retenus pour l'ouverture d'une retraite anticipée."
           />
           <p>
-            Les règles de décote et de durée requise selon la génération sont présentées dans <LienSal slug="carriere-longue-age-depart-salaries" /> et dans <Link to="/guide/surcote-decote-retraite">le guide sur la surcote et la décote</Link>. Une décote est de {RG.decoteParTrimestre} % par trimestre manquant, dans la limite de {RG.decotePlafondTrimestres} trimestres.
+            L'effet exact de chaque option sur la décote et sur la surcote se reconfirme sur le simulateur de l'Assurance retraite, qui chiffre les deux options. Les règles de décote et de durée requise selon la génération sont présentées dans <LienSal slug="carriere-longue-age-depart-salaries" /> et dans <Link to="/guide/surcote-decote-retraite">le guide sur la surcote et la décote</Link>. Dans l'exemple ci-dessous, la décote retenue est de {DECOTE_TRIMESTRE_PCT.toLocaleString("fr-FR")} % par trimestre manquant, dans la limite de {RG.decotePlafondTrimestres} trimestres : c'est une hypothèse d'illustration, à reconfirmer sur Service-public (fiche F14043).
           </p>
 
           <h2 id="deduction">Comment le versement est-il déduit des impôts ?</h2>
           <Reponse>{r4}</Reponse>
           <p>
-            Pour un salarié, la déduction s'opère avant l'abattement forfaitaire de {PP.tauxAbattementFraisProfessionnels} % pour frais professionnels (BOFiP BOI-IR-BASE-20-60-10, CGI art. 83, 1°). Elle ne consomme pas le plafond de déduction du PER, qui est distinct. Les frais réels, le quotient familial et la situation du foyer modifient le résultat : la déduction se calcule sur la déclaration de revenus, au cas par cas.
+            Pour un salarié, la déduction s'opère avant l'abattement forfaitaire de {PP.tauxAbattementFraisProfessionnels} % pour frais professionnels (BOFiP BOI-IR-BASE-20-60-10, CGI art. 83, 1°). Elle ne consomme pas le plafond de déduction du PER, qui est distinct. L'adresse de la page BOFiP citée en source peut évoluer : se reporter à la référence BOI-IR-BASE-20-60-10 sur bofip.impots.gouv.fr. Les frais réels, le quotient familial et la situation du foyer modifient le résultat : la déduction se calcule sur la déclaration de revenus, au cas par cas.
           </p>
 
           <h2 id="interet">Dans quelles situations le rachat a-t-il un intérêt ?</h2>
           <Reponse>{r5}</Reponse>
           <p>
-            Exemple illustratif, sans lien avec un cas réel. Hypothèses : {C.trimestresExemple} trimestres rachetés, devis fictif de {euros(C.devisFictifExemple)}, tranche marginale de {C.tmiExemple} %, pension mensuelle de {euros(C.pensionMensuelleExemple)} avec une décote de {RG.decoteParTrimestre} % par trimestre, perçue {C.dureePerceptionExempleAns} ans. Ces valeurs ne sont ni un tarif ni une projection.
+            Exemple illustratif, sans lien avec un cas réel. Hypothèses : {C.trimestresExemple} trimestres rachetés, devis fictif de {euros(C.devisFictifExemple)}, tranche marginale de {C.tmiExemple} %, pension mensuelle de {euros(C.pensionMensuelleExemple)} avec une décote de {DECOTE_TRIMESTRE_PCT.toLocaleString("fr-FR")} % par trimestre, perçue {C.dureePerceptionExempleAns} ans. Ces valeurs ne sont ni un tarif ni une projection.
           </p>
           <Tableau
             colonnes={["Élément de l'exemple", "Montant"]}
@@ -146,6 +148,8 @@ export default function GuideRachatTrimestresSalaries() {
               "pension-moyenne-taux-remplacement-salaries",
             ]}
             autres={[
+              ["/salaries", "Espace salariés"],
+              ["/bilan-retraite", "Bilan retraite"],
               ["/simulateur-retraite", "Simulateur retraite"],
               ["/guide/combien-coute-rachat-trimestres-retraite", "Combien coûte le rachat de trimestres"],
               ["/guide/rachat-de-trimestres-ou-per-que-choisir", "Rachat de trimestres ou PER"],

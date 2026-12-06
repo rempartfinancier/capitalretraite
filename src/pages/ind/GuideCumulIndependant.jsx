@@ -90,7 +90,7 @@ export default function GuideCumulIndependant() {
             Pour une retraite prise avant 2027, une seconde retraite est possible en cumul intégral, pour les activités exercées depuis le 1er janvier 2023. Elle se demande à l'arrêt de l'activité ; la base est plafonnée à {C.secondePensionPctPass} % du PASS. En cumul plafonné, aucun droit n'est acquis. À partir de 2027, ces droits ne subsistent qu'à partir de 67 ans.
           </Reponse>
           <p>
-            Selon l'Assurance retraite, la seconde retraite ne modifie pas la première et n'est pas automatique : elle se demande à l'arrêt de l'activité. Le plafond de la seconde pension de base est de {C.secondePensionPctPass} % du PASS, soit {euros(secondePension)} par an avec le PASS 2026 ; il est annuel et brut. Les droits nouveaux en retraite complémentaire des indépendants relèvent de règles propres, à confirmer auprès de la caisse.
+            Selon l'Assurance retraite, la seconde retraite ne modifie pas la première et n'est pas automatique : elle se demande à l'arrêt de l'activité. Le plafond de la seconde pension de base est de {C.secondePensionPctPass} % du PASS, soit {euros(secondePension)} par an avec le PASS 2026 ; il est annuel et brut. Les droits nouveaux en retraite complémentaire des indépendants relèvent de règles propres, à confirmer auprès de la caisse ; le plafond de la seconde pension complémentaire n'est pas publié ici. Aucune règle de carence ni de cessation d'activité propre aux indépendants n'est affirmée dans cette page.
           </p>
           <p>
             Le gain attendu reste modeste. Pour situer ce que représente une seconde pension par rapport au revenu, voir <LienInd slug="pension-moyenne-taux-remplacement-independants" />. Pour compléter des trimestres avant la liquidation, voir <LienInd slug="rachat-trimestres-independants" />.
@@ -156,7 +156,7 @@ export default function GuideCumulIndependant() {
               { label: "Assurance retraite — Actualité : cumuler emploi et retraite (30 novembre 2026)", url: "https://www.lassuranceretraite.fr/portail-info/sites/pub/hors-menu/actualites-nationales/actif/2026/cumuler-emploi-et-retraite.html" },
               { label: "Service-public — Cumul emploi-retraite : les nouvelles règles à partir de 2027 (10 novembre 2026)", url: "https://www.service-public.gouv.fr/particuliers/actualites/A18914" },
               { label: "Service-public — Cumul emploi-retraite du salarié (F13243)", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F13243" },
-              { label: "Loi n° 2025-1403 du 30 décembre 2025 de financement de la sécurité sociale pour 2026, art. 102 (Légifrance)", url: "https://www.legifrance.gouv.fr/" },
+              { label: "Loi n° 2025-1403 du 30 décembre 2025 de financement de la sécurité sociale pour 2026, art. 102 (Légifrance, page d'accueil : rechercher la loi par son numéro)", url: "https://www.legifrance.gouv.fr/" },
               { label: "Sapiendo — Cumul emploi-retraite des artisans, commerçants et professionnels relevant de la SSI (25 juin 2025)", url: "https://www.sapiendo-retraite.fr/information-retraite/cumul-emploi-retraite-pour-artisans-commercants-professionnels-relevant-du-ssi" },
             ]}
             consultees="6 décembre 2026"
@@ -173,6 +173,8 @@ export default function GuideCumulIndependant() {
             autres={[
               ["/guide/cumul-emploi-retraite-comment-ca-marche", "Le cumul emploi-retraite : comment ça marche"],
               ["/guide/retraite-progressive-ou-cumul-emploi-retraite", "Retraite progressive ou cumul emploi-retraite"],
+              ["/independants", "Retraite des indépendants"],
+              ["/bilan-retraite", "Bilan retraite"],
               ["/simulateur-retraite", "Simulateur retraite"],
             ]}
           />

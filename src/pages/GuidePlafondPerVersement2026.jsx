@@ -93,7 +93,7 @@ export default function GuidePlafondPerVersement2026() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide prix · PER et impôt 2026</span>
+          <span className="eyebrow">Guide pratique · PER et impôt 2026</span>
           <h1>PER : jusqu'à quand verser en 2026, et dans quelle limite déduire ?</h1>
           <p className="sub">
             Date limite, plafond, lecture de l'avis d'imposition et reports. Mis à jour le{" "}
@@ -641,15 +641,25 @@ export default function GuidePlafondPerVersement2026() {
             éléments, la question « combien puis-je déduire ? » a une réponse exacte.
           </p>
           <p>
-            Ne pas s'y pencher avant la fin de l'année a un coût précis : le reliquat de 2023
-            s'éteint, et une année de déduction à votre tranche actuelle ne se rattrape pas. À
-            l'inverse, verser dans la précipitation pour « ne pas perdre » un plafond peut bloquer
+            Ne pas s'y pencher avant la fin de l'année peut avoir un coût : un éventuel reliquat de
+            2023 s'éteint, et une année de déduction à votre tranche actuelle ne se rattrape pas.
+            À l'inverse, verser dans la précipitation pour « ne pas perdre » un plafond peut bloquer
             une épargne dont vous aurez besoin avant la retraite. La prochaine étape utile est donc
             de replacer ce plafond dans l'ensemble :{" "}
             <a href="/strategies/per">notre page consacrée à la stratégie PER</a> présente la place
             de cette enveloppe aux côtés de l'assurance-vie et du PEA, et{" "}
             <a href="/guide/a-quel-age-commencer-per">notre guide sur l'âge d'ouverture d'un PER</a>{" "}
             éclaire l'arbitrage entre horizon de placement et déduction.
+          </p>
+          <p>
+            Pour un premier ordre de grandeur de l'épargne à constituer, le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a> et la page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> donnent le
+            cadre général ; les salariés trouveront les guides qui les concernent dans l'{" "}
+            <a href="/salaries">espace salariés</a>, et les travailleurs non salariés dans les
+            espaces <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a>, où le plafond se calcule
+            sur les bénéfices.
           </p>
           <p>
             Si vous souhaitez situer ces chiffres dans votre trajectoire de retraite (pension

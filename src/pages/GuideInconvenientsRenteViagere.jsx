@@ -211,8 +211,8 @@ export default function GuideInconvenientsRenteViagere() {
             Autre lecture, à manier avec prudence : à ce taux, les versements cumulés égalent le
             capital converti au bout d'environ {Math.round(anneesPourRecupererCapital)} ans
             (100 ÷ {pct(TAUX.defaut).replace(" %", "")}), sans tenir compte ni de l'actualisation
-            ni de l'impôt. C'est un peu plus que l'espérance de vie moyenne à 65 ans d'un homme (
-            {DECUMULATION.esperanceVie65.hommes} ans) et un peu moins que celle d'une femme (
+            ni de l'impôt. C'est plus que l'espérance de vie moyenne à 65 ans d'un homme (
+            {DECUMULATION.esperanceVie65.hommes} ans) et proche de celle d'une femme (
             {DECUMULATION.esperanceVie65.femmes} ans) — ce qui ne dit rien de votre propre
             longévité : la rente est une assurance mutualisée, qui paie davantage à ceux qui vivent
             longtemps et moins à ceux qui décèdent tôt. Notre guide sur{" "}
@@ -311,10 +311,10 @@ export default function GuideInconvenientsRenteViagere() {
           <h2 id="faq">Questions fréquentes</h2>
           <h3>Peut-on annuler une rente viagère une fois signée ?</h3>
           <p>
-            Non. La conversion en rente viagère est irrévocable : il n'existe pas de délai de
-            rétractation propre à cette opération une fois le contrat de rente mis en place, ni de
+            Non. La conversion en rente viagère est irrévocable : une fois le contrat de rente mis en place, il n'existe en principe pas de
             procédure pour « annuler » la conversion et récupérer le capital, quelle que soit la
-            raison invoquée. C'est précisément ce qui distingue la rente d'un placement resté
+            raison invoquée. Avant de signer, vérifiez les conditions d'information et de renonciation
+            prévues par votre contrat et sa notice. C'est précisément ce qui distingue la rente d'un placement resté
             investi, où un changement d'avis reste toujours possible.
           </p>
           <h3>Que devient l'argent si je meurs un an après la conversion ?</h3>
@@ -429,6 +429,16 @@ export default function GuideInconvenientsRenteViagere() {
             <a href="/guide/combien-retirer-par-mois-capital-retraite">combien retirer par mois d'un capital</a>,{" "}
             <a href="/guide/capital-necessaire-completer-pension-retraite-65-ans">le capital nécessaire pour compléter sa pension</a>{" "}
             et <a href="/guide/a-quel-age-recuperer-son-capital-retraite">à quel âge récupérer son capital retraite</a>.
+          </p>
+          <p>
+            Pour mesurer ce que la rente représenterait dans votre situation, le{" "}
+            <a href="/simulateur-retraite">simulateur retraite</a> et le{" "}
+            <a href="/bilan-retraite">bilan retraite</a> permettent de chiffrer l'écart à combler ;
+            le principe général est exposé dans notre page sur la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>. Les règles
+            diffèrent selon le statut : voir nos espaces <a href="/salaries">salariés</a>,{" "}
+            <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a>.
           </p>
           <AuthorBox />
           <RiskNotice />

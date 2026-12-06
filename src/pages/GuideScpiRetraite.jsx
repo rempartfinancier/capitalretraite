@@ -118,7 +118,14 @@ export default function GuideScpiRetraite() {
             </ol>
           </div>
 
-          <p>Pour un professionnel libéral qui complète sa retraite, voir <Link to="/professions-liberales/assurance-vie-scpi-lmnp-liberaux">assurance-vie, SCPI et LMNP pour un libéral</Link>.</p>
+          <p>
+            La SCPI n'est qu'une brique d'une{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>. Pour un
+            professionnel libéral qui complète sa retraite, voir{" "}
+            <Link to="/professions-liberales/assurance-vie-scpi-lmnp-liberaux">assurance-vie, SCPI et LMNP pour un libéral</Link> ;
+            les <a href="/independants">indépendants</a> et les <a href="/salaries">salariés</a>{" "}
+            ont aussi leurs espaces dédiés.
+          </p>
           <h2 id="principe">Qu'est-ce qu'une SCPI et comment produit-elle un revenu ?</h2>
           <p>
             Une SCPI est une société gérée par un professionnel agréé, la société de gestion. Vous
@@ -144,7 +151,7 @@ export default function GuideScpiRetraite() {
             Détenues en direct, les parts produisent des revenus imposés comme des revenus
             fonciers : barème de l'impôt sur le revenu, auxquels s'ajoutent{" "}
             {pct1(FISCALITE.prelevementsSociaux.immobilier)} de prélèvements sociaux. Le détail
-            relève d'un autre guide, que nous publions dans ce même cluster :{" "}
+            fait l'objet d'un guide dédié :{" "}
             <a href="/guide/scpi-fiscalite-revenus-plus-values">
               fiscalité des SCPI, revenus et plus-values
             </a>

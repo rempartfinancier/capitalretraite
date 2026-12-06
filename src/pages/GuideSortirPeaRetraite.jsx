@@ -515,8 +515,13 @@ export default function GuideSortirPeaRetraite() {
             et dans quelle proportion, voyez{" "}
             <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a>. Et pour
             replacer ces retraits dans votre trajectoire globale, le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> est un point de
-            départ.
+            <a href="/simulateur-retraite">simulateur de retraite</a> donne un premier ordre de
+            grandeur et le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> est un
+            point de départ. Le PEA s'inscrit dans la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> ; les règles
+            autour de lui varient selon le statut (espaces{" "}
+            <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a>).
           </p>
 
           <h2 id="aller-plus-loin">Pour aller plus loin</h2>

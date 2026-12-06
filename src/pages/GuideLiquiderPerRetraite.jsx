@@ -473,6 +473,30 @@ export default function GuideLiquiderPerRetraite() {
             l'organisme et des supports à désinvestir.
           </p>
 
+          <h3>Peut-on liquider seulement une partie de son PER ?</h3>
+          <p>
+            Oui, sous réserve du règlement du plan : un retrait partiel en capital est possible
+            pour les compartiments qui l'autorisent, le solde restant investi et bloqué. Chaque
+            retrait est imposé selon la part de versements et de gains qu'il contient. C'est le
+            principe de la sortie fractionnée décrite plus haut.
+          </p>
+
+          <h3>Que devient le PER en cas de décès avant la liquidation ?</h3>
+          <p>
+            Le capital est versé aux bénéficiaires désignés, selon des règles successorales et
+            fiscales propres au PER, qui dépendent notamment de l'âge au décès. La clause
+            bénéficiaire mérite donc d'être relue avant la liquidation, et le traitement exact
+            vérifié auprès de l'organisme ou d'un notaire.
+          </p>
+
+          <h3>Le choix de la sortie en rente est-il réversible ?</h3>
+          <p>
+            En général non : une fois la rente mise en service, le capital converti ne peut plus
+            être récupéré. Comparez le taux de conversion et les options (réversion, annuités
+            garanties) avant de signer : voir{" "}
+            <a href="/guide/inconvenients-rente-viagere">les inconvénients de la rente viagère</a>.
+          </p>
+
           <h2 id="synthese">Notre analyse, en synthèse</h2>
           <p>
             Liquider un PER n'est pas un geste administratif mais un choix fiscal et patrimonial :
@@ -492,7 +516,12 @@ export default function GuideLiquiderPerRetraite() {
             <a href="/guide/preparer-sa-retraite-guide-complet">guide complet de préparation</a>{" "}
             donne le cadre global. Pour examiner votre situation avec un interlocuteur,{" "}
             <a href="/bilan-retraite">le bilan retraite gratuit de 15 minutes</a> est un point de
-            départ.
+            départ. Pour chiffrer l'effort de capitalisation en amont, le{" "}
+            <a href="/simulateur-retraite">simulateur retraite</a> et la page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> donnent le cadre ;
+            les règles propres à chaque statut figurent dans nos espaces{" "}
+            <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a>.
           </p>
 
           <h2 id="aller-plus-loin">Pour aller plus loin</h2>

@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../../components/Layout.jsx";
 import { ARetenir, Definition, EnBref, FaqSection, Reponse, Sommaire, Sources, Tableau } from "../../components/Contenu.jsx";
 import { EncadreConformiteSal, EnTeteSal, LiensSal, LienSal } from "../../components/Sal.jsx";
+import { RETRAITE_PROGRESSIVE_CUMUL as RP } from "../../components/hypotheses.js";
 import { SAL_S21 as C } from "../../components/hypotheses-sal.js";
 import meta from "./OffrePreparationDepartRetraite.meta.js";
 
@@ -118,7 +119,7 @@ export default function OffrePreparationDepartRetraite() {
             Le départ à la retraite fait partie des cas de déblocage prévus pour l'épargne salariale et le PER. Les modalités (capital, rente, fractionnement) et la fiscalité dépendent du type de plan et de ses règles. L'accompagnement les situe à partir du règlement du plan et des fiches officielles.
           </Reponse>
           <p>
-            Le détail se trouve dans <LienSal slug="per-collectif-epargne-salariale-retraite">le guide du PER collectif et de l'épargne salariale</LienSal> et dans <Link to="/guide/debloquer-pee-perco-depart-retraite">débloquer son PEE et son PERCO à la retraite</Link>. La <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34982" rel="noopener">fiche Service-public sur le PER</a> rappelle les cas de sortie.
+            Le détail se trouve dans <LienSal slug="per-collectif-epargne-salariale-retraite">le guide du PER collectif et de l'épargne salariale</LienSal> et dans <Link to="/guide/debloquer-pee-perco-depart-retraite">débloquer son PEE et son PERCO à la retraite</Link>. La <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34982" rel="noopener">fiche Service-public sur le PER</a> rappelle les cas de sortie, et les articles L. 3324-10 et suivants du Code du travail encadrent le déblocage de l'épargne salariale. La sortie en capital d'un PEE ou d'un PER peut modifier l'imposition de l'année : l'accompagnement la décrit, sans la chiffrer à votre place.
           </p>
 
           <h2 id="indemnite">Que savoir de l'indemnité de départ à la retraite ?</h2>
@@ -126,13 +127,16 @@ export default function OffrePreparationDepartRetraite() {
             Son montant minimal dépend de la convention collective ou du contrat, et son traitement fiscal et social varie selon la nature du départ (départ volontaire ou mise à la retraite). Elle s'ajoute au revenu de l'année de versement, ce qui peut compter dans le calendrier des autres opérations.
           </Reponse>
           <p>
-            Voyez le guide <Link to="/guide/indemnite-depart-retraite-impot-que-faire">indemnité de départ à la retraite : impôt et réinvestissement</Link>. L'Urssaf et le Service-public publient les règles en vigueur.
+            Voyez le guide <Link to="/guide/indemnite-depart-retraite-impot-que-faire">indemnité de départ à la retraite : impôt et réinvestissement</Link>. L'Urssaf, le Service-public et le BOFiP publient les règles en vigueur et les éventuels seuils ; aucun montant n'est repris ici faute de pouvoir le dater avec certitude.
           </p>
 
           <h2 id="fin-carriere">Cumul emploi-retraite ou retraite progressive : quelles options ?</h2>
           <Reponse>
             Le cumul emploi-retraite permet de reprendre ou poursuivre une activité après la liquidation de la pension, sous conditions. La retraite progressive permet de réduire son temps de travail en percevant une fraction de la pension, avec l'accord de l'employeur. Les conditions d'âge et de durée sont fixées par les textes.
           </Reponse>
+          <p>
+            À titre de repère, la retraite progressive est ouverte, pour les pensions prenant effet depuis le 1er septembre 2025, à partir de {RP.ageRetraiteProgressive} ans avec {RP.trimestresRetraiteProgressive} trimestres, pour une durée de travail comprise entre {RP.quotiteMin} % et {RP.quotiteMax} % d'un temps complet (Service-public, fiche F12842, à reconfirmer avant toute décision).
+          </p>
           <p>
             Le cadre est détaillé dans <LienSal slug="cumul-emploi-retraite-salarie">le cumul emploi-retraite du salarié</LienSal>, <LienSal slug="carriere-longue-age-depart-salaries">la carrière longue et l'âge de départ</LienSal> et, côté comparaison, <Link to="/guide/retraite-progressive-ou-cumul-emploi-retraite">retraite progressive ou cumul emploi-retraite</Link>.
           </p>
@@ -205,6 +209,7 @@ export default function OffrePreparationDepartRetraite() {
               "per-collectif-epargne-salariale-retraite",
             ]}
             autres={[
+              ["/salaries", "Espace salariés"],
               ["/simulateur-retraite", "Simulateur retraite"],
               ["/bilan-retraite", "Bilan retraite"],
               ["/guide/demande-de-retraite-demarches-calendrier", "Demander sa retraite : démarches"],

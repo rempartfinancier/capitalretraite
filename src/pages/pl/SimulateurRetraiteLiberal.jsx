@@ -125,7 +125,7 @@ export default function SimulateurRetraiteLiberal() {
           <Reponse>
             Le simulateur applique un taux de remplacement à votre revenu pour estimer la pension, la compare au revenu que vous souhaitez conserver, puis calcule le capital qui financerait cet écart et le versement mensuel pour le constituer. Chaque résultat est une fourchette, calculée en euros constants avec vos hypothèses de rendement et d'inflation.</Reponse>
           <p>
-            Pour comprendre le taux de remplacement, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />. Pour les règles de chaque régime, voir <LienPL slug="cotisations-retraite-liberaux-regimes" /> et <LienPL slug="comparatif-caisses-retraite-liberaux" />. Pour un tour d'horizon général de la capitalisation, le <Link to="/simulateur-retraite">simulateur général du site</Link> propose une autre approche.
+            Pour comprendre le taux de remplacement, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />. Pour les règles de chaque régime, voir <LienPL slug="cotisations-retraite-liberaux-regimes" /> et <LienPL slug="comparatif-caisses-retraite-liberaux" />. Pour un tour d'horizon général de la capitalisation, le <Link to="/simulateur-retraite">simulateur général du site</Link> propose une autre approche. Les autres outils et guides de l'espace sont réunis dans le <Link to="/professions-liberales">hub des professions libérales</Link>, et le <Link to="/bilan-retraite">bilan retraite</Link> permet de confronter ces ordres de grandeur à vos relevés.
           </p>
 
           <h2 id="lecture">Comment lire la fourchette obtenue ?</h2>
@@ -140,6 +140,9 @@ export default function SimulateurRetraiteLiberal() {
             <li>Taux de remplacement : cas type de médecin du COR pour la CARMF ; pour toute autre caisse, valeur saisie par vos soins, avec une marge de ± {C.margeTauxLibrePts} points.</li>
             <li>Rendement : choisi par vous, variation de ± {C.ecartRendementPts} point pour la fourchette ; le rendement réel est déduit de l'inflation saisie.</li>
             <li>Versements mensuels constants en euros d'aujourd'hui, effectués en fin de mois, jusqu'à l'âge de départ ; capital épuisé à la fin de la durée de retraite indiquée.</li>
+            <li>Valeurs préremplies (revenu de {euros(d.revenuNetMensuel)} net par mois, {d.age} ans, départ à {d.ageDepart} ans, rendement de {d.rendementPct} %, inflation de {d.inflationPct} %, objectif de {d.objectifPct} % du revenu, {d.dureeRetraiteAns} ans de retraite) : simples exemples pédagogiques à remplacer par les vôtres. Elles ne sont ni des prévisions ni des recommandations, et le rendement prérempli en particulier ne doit jamais être lu comme un rendement attendu.</li>
+            <li>Calcul : modèle simplifié, où les intérêts de l'épargne existante sont composés une fois par an et où les versements mensuels sont supposés réalisés en fin de mois.</li>
+            <li>Repère CARMF : il reprend un cas type du COR (génération 1960, médecin) ; il décrit ce cas type et non la situation de chaque médecin, dont la pension dépend de sa carrière et de ses revenus.</li>
             <li>Ne sont pas pris en compte : frais, impôts et prélèvements sociaux, évolution de la valeur des points, trimestres manquants, majorations, réversion, autres revenus du foyer.</li>
           </ul>
 
@@ -150,7 +153,7 @@ export default function SimulateurRetraiteLiberal() {
           <Sources
             sources={[
               { label: "COR, rapport annuel de juin 2026 (partie 3, chapitre 3, taux de remplacement des cas types)", url: "https://www.cor-retraites.fr/sites/default/files/2026-06/RA_Part3_Chap3.pdf" },
-              { label: "Info-retraite : estimation officielle de votre pension", url: "https://www.info-retraite.fr" },
+              { label: "Info-retraite (page d'accueil) : relevé de carrière et estimation officielle de votre pension", url: "https://www.info-retraite.fr" },
             ]}
           />
           <LiensPL slugs={["comparatif-caisses-retraite-liberaux", "per-madelin-liberaux", "pension-moyenne-taux-remplacement-liberaux", "cotisations-retraite-liberaux-regimes", "comparatif-per-assurance-vie-scpi-liberaux", "offre-bilan-retraite-professions-liberales"]} />

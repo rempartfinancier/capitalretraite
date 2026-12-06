@@ -53,10 +53,10 @@ export default function GuideCumulLiberal() {
             Le cumul est intégral si le libéral a liquidé toutes ses retraites personnelles, de base et complémentaires, françaises et étrangères, et qu'il bénéficie du taux plein : soit avec la durée d'assurance requise, soit à 67 ans. Dans les autres cas, le cumul est plafonné : les revenus d'activité sont limités à un plafond annuel de la Sécurité sociale.
           </Reponse>
           <Tableau
-            colonnes={["", "Cumul intégral", "Cumul plafonné"]}
+            colonnes={["Critère", "Cumul intégral", "Cumul plafonné"]}
             lignes={[
               ["Condition", "Toutes les retraites liquidées, à taux plein (durée requise ou 67 ans)", "Taux plein non obtenu, ou toutes les retraites non liquidées"],
-              ["Revenus d'activité", "Sans limite", `Limités à ${euros(C.pass2026)} par an en 2026 (1 PASS)`],
+              ["Revenus d'activité", "Sans limite", `Limités à ${euros(C.pass2026)} par an en 2026 (1 PASS ; revenus nets selon la CARMF)`],
               ["Au-delà du plafond", "Sans objet", "Pension de base réduite du montant du dépassement"],
               ["Droits nouveaux", "Possibles, une seule fois", "Aucun"],
             ]}
@@ -71,7 +71,7 @@ export default function GuideCumulLiberal() {
             Oui, mais seulement en cumul intégral et une seule fois. Depuis la réforme de 2023, les cotisations versées pendant l'activité ouvrent droit à une seconde pension de base, demandée à l'arrêt de l'activité, à taux plein et sans majoration. En cumul plafonné, aucun droit nouveau n'est acquis.
           </Reponse>
           <p>
-            Cette seconde pension est plafonnée à {C.tauxPassSecondePension} % du plafond annuel de la Sécurité sociale par régime, soit {euros(secondePension)} par an en 2026 ({euros(C.pass2026)} × {C.tauxPassSecondePension} %). Elle n'est pas automatique : il faut la demander. Une fois obtenue, les cotisations suivantes n'ouvrent plus de droits. L'enjeu financier reste donc limité : il s'agit d'un complément, pas d'une seconde carrière de cotisation. Pour augmenter sa pension avant de partir, d'autres leviers existent, comme le <LienPL slug="rachat-trimestres-points-liberaux" />.
+            Cette seconde pension est plafonnée à {C.tauxPassSecondePension} % du plafond annuel de la Sécurité sociale par régime, soit {euros(secondePension)} par an en 2026 ({euros(C.pass2026)} × {C.tauxPassSecondePension} %). Les caisses ne datent pas toutes cette réforme de la même façon (1er janvier 2023 pour la Cipav et la CARMF, 1er septembre 2023 pour la CNAVPL) : la date applicable à votre situation figure sur le site de votre caisse. Le plafond de 5 % du PASS est chiffré par la Cipav et la CARMF ; la fiche CNAVPL consultée ne le détaille pas. Elle n'est pas automatique : il faut la demander. Une fois obtenue, les cotisations suivantes n'ouvrent plus de droits. L'enjeu financier reste donc limité : il s'agit d'un complément, pas d'une seconde carrière de cotisation. Pour augmenter sa pension avant de partir, d'autres leviers existent, comme le <LienPL slug="rachat-trimestres-points-liberaux" />.
           </p>
 
           <h2 id="caisses">Que prévoient la CIPAV, la CARMF et la CARPIMKO ?</h2>
@@ -83,12 +83,12 @@ export default function GuideCumulLiberal() {
             lignes={[
               ["CIPAV", "Seconde pension possible, plafonnée à 5 % du PASS", `Seconde pension complémentaire possible, plafonnée à 5 % du PASS (soit au maximum ${euros(2 * secondePension)} par an avec la base)`],
               ["CARMF", "Nouveaux droits possibles depuis 2023, plafonnés à 5 % du PASS", "Cotisations non attributives de droits (guide de juin 2026) ; le médecin en cumul ne cotise plus à l'invalidité-décès"],
-              ["CARPIMKO", "Mêmes règles légales que le régime de base", "À confirmer auprès de la caisse (règles en évolution, voir ci-dessous)"],
+              ["CARPIMKO", "Mêmes règles légales que le régime de base", "Non détaillé ici : les pages de la caisse consultées ne concordent pas, à confirmer directement auprès d'elle"],
             ]}
             legende="Situation décrite par les caisses en 2026. Sources : Cipav (fiche pratique cumul 2026), CARMF (guide du cumul, juin 2026), CNAVPL."
           />
           <p>
-            Pour les infirmiers et kinés, le régime complémentaire et l'ASV de la CARPIMKO ont leurs propres règles, qui évoluent avec la réforme de 2026 : voir notre page <LienPL slug="infirmiers-kines-retraite-carpimko" />. Pour les médecins : <LienPL slug="medecins-retraite-carmf" />. Dans tous les cas, la décision de chaque caisse peut changer : les montants et les droits doivent être vérifiés auprès de la caisse avant de s'engager.
+            Pour les infirmiers et kinés, le régime complémentaire et l'ASV de la CARPIMKO ont leurs propres règles, et se vérifient directement auprès de la caisse (carpimko.com, rubrique « continuer mon activité libérale à la retraite ») : voir notre page <LienPL slug="infirmiers-kines-retraite-carpimko" />. Pour les médecins : <LienPL slug="medecins-retraite-carmf" />. La CARMF mentionne sur son site des évolutions annoncées pour 2027 en matière de droits nouveaux au complémentaire ; elles ne sont pas détaillées ici, son guide de juin 2026 restant la référence que nous avons lue. Dans tous les cas, la décision de chaque caisse peut changer : les montants et les droits doivent être vérifiés auprès de la caisse avant de s'engager.
           </p>
 
           <h2 id="reforme-2027">Qu'est-ce qui change pour les retraites prises à partir de 2027 ?</h2>
@@ -99,7 +99,7 @@ export default function GuideCumulLiberal() {
             Les assurés qui perçoivent déjà une retraite de base avant cette date restent soumis aux règles antérieures. La réduction porte sur l'ensemble des retraites, de base et complémentaires ; elle ne peut pas réduire le total des retraites de plus d'{C.limiteRetenueMensuelle} chaque mois, le solde étant retenu les mois suivants. Exemple tiré de la fiche de la CNAVPL : pour un retraité de 65 ans qui perçoit 2 500 € de pension par mois et {euros(exRevenus)} de revenus dans l'année, la réduction est de {euros(exReduction)} ({C.reductionAuDelaPct} % de {euros(exRevenus - C.seuilCumul2027)}), soit {euros(exReduction / 12)} par mois pendant 12 mois.
           </p>
           <p>
-            Ces règles sont issues de la loi de financement de la Sécurité sociale pour 2026 ; certaines caisses indiquent attendre des textes d'application. Elles ne constituent pas un conseil : selon la date de départ envisagée et la situation, la comparaison entre partir tôt avec cumul et partir plus tard peut varier. Un ordre de grandeur de pension s'obtient avec notre <Link to="/simulateur-retraite">simulateur retraite</Link> ; pour situer la pension par rapport au revenu, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />.
+            Ces règles sont issues de la loi de financement de la Sécurité sociale pour 2026 ; les textes d'application ne sont pas tous confirmés à la date de cette page, et certaines caisses indiquent les attendre. Le seuil de {euros(C.seuilCumul2027)} est celui que la CNAVPL indique pour 2027 : il est revalorisé chaque année. Elles ne constituent pas un conseil : selon la date de départ envisagée et la situation, la comparaison entre partir tôt avec cumul et partir plus tard peut varier. Un ordre de grandeur de pension s'obtient avec notre <Link to="/simulateur-retraite">simulateur retraite</Link> ; pour situer la pension par rapport au revenu, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />.
           </p>
 
           <h2 id="progressive">Retraite progressive ou cumul : quelle différence ?</h2>
@@ -107,7 +107,7 @@ export default function GuideCumulLiberal() {
             La retraite progressive permet de percevoir une fraction de sa pension tout en réduisant son activité, avant la retraite définitive. Elle est ouverte dès 60 ans pour les pensions prenant effet depuis le 1er septembre 2025, avec 150 trimestres tous régimes de base confondus. Le cumul emploi-retraite suppose au contraire d'avoir liquidé sa retraite.
           </Reponse>
           <p>
-            Pour un libéral affilié à la Cipav, le revenu en retraite progressive doit se situer entre 40 % et 80 % du revenu moyen des cinq dernières années, avec un revenu professionnel minimal de 40 % du Smic annuel brut ({euros(C.cipavRevenuMinProgressive)} en 2026). La fraction de pension versée correspond à la baisse de revenu : une baisse de 30 % donne 30 % de la pension de base ; la retraite est recalculée à l'arrêt total. Les règles des autres caisses n'ont pas toutes été publiées dans la même forme : la demande se fait sur le compte Info Retraite, au plus tôt cinq mois avant la date souhaitée. Notre guide <Link to="/guide/retraite-progressive-ou-cumul-emploi-retraite">retraite progressive ou cumul emploi-retraite</Link> compare les deux dispositifs.
+            Pour un libéral affilié à la Cipav, le revenu en retraite progressive doit se situer entre 40 % et 80 % du revenu moyen des cinq dernières années, avec un revenu professionnel minimal de 40 % du Smic annuel brut ({euros(C.cipavRevenuMinProgressive)} en 2026). La fraction de pension versée correspond à la baisse de revenu : une baisse de 30 % donne 30 % de la pension de base ; la retraite est recalculée à l'arrêt total. Seules les règles de la Cipav sont décrites ici (page « Retraite progressive », sans date de mise à jour affichée) ; pour les autres caisses, les conditions se vérifient sur leur site. La demande se fait sur le compte Info Retraite, au plus tôt cinq mois avant la date souhaitée. Notre guide <Link to="/guide/retraite-progressive-ou-cumul-emploi-retraite">retraite progressive ou cumul emploi-retraite</Link> compare les deux dispositifs.
           </p>
 
           <h2 id="remplacement">Peut-on remplacer ou continuer à exercer en retraite ?</h2>
@@ -134,6 +134,7 @@ export default function GuideCumulLiberal() {
               { label: "Cipav — Retraite progressive", url: "https://www.lacipav.fr/retraite-progressive" },
               { label: "CARMF — Guide du cumul retraite/activité libérale (juin 2026)", url: "https://www.carmf.fr/doc/documents/guides/guide-cumul.pdf" },
               { label: "Service-public.gouv.fr — Cumul emploi-retraite du salarié (F13243, vérifiée le 12 novembre 2026)", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F13243" },
+              { label: "CARPIMKO — Le cumul emploi-retraite", url: "https://www.carpimko.com/je-prepare-ma-retraite/continuer-mon-activite-liberale-a-la-retraite/le-cumul-emploi-retraite" },
               { label: "Assurance retraite — Retraite progressive", url: "https://www.lassuranceretraite.fr/portail-info/home/actif/je-souhaite-partir-plus-tot/retraite-progressive.html" },
             ]}
             consultees="décembre 2026"
@@ -149,6 +150,7 @@ export default function GuideCumulLiberal() {
             ]}
             autres={[
               ["/simulateur-retraite", "Simulateur retraite"],
+              ["/bilan-retraite", "Faire un bilan retraite"],
               ["/guide/cumul-emploi-retraite-comment-ca-marche", "Le cumul emploi-retraite : comment ça marche"],
               ["/guide/retraite-progressive-ou-cumul-emploi-retraite", "Retraite progressive ou cumul emploi-retraite"],
             ]}

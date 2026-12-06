@@ -77,7 +77,7 @@ export default function GuideRenteViagereCalcul() {
               l'âge au moment de la conversion, des tables de mortalité, du taux technique, des
               frais du contrat et des options choisies. À titre d'ordre de grandeur, les barèmes
               à {R.ageConversionIllustratif} ans sans option se situent autour de {T.min} % à{" "}
-              {T.max} % (à vérifier auprès de l'assureur). Sur {euros(CAPITAL)}, cela donne de{" "}
+              {T.max} % (ordre de grandeur, à confirmer auprès de l'assureur). Sur {euros(CAPITAL)}, cela donne de{" "}
               {euros(renteAnnuelle(CAPITAL, T.min))} à {euros(renteAnnuelle(CAPITAL, T.max))} par
               an. Une rente non indexée perd mécaniquement du pouvoir d'achat avec le temps.
             </p>
@@ -251,7 +251,7 @@ export default function GuideRenteViagereCalcul() {
           <p>
             Pour situer ces durées, l'espérance de vie à {R.ageConversionIllustratif} ans est
             d'environ {D.esperanceVie65.femmes} ans pour les femmes et {D.esperanceVie65.hommes} ans
-            pour les hommes (INSEE, données 2023-2024, à vérifier). Avec le taux central, le seuil
+            pour les hommes (INSEE, données 2023-2024). Avec le taux central, le seuil
             des {nombre1(anneesRecuperation(T.defaut))} ans se situe entre ces deux repères : en
             moyenne, une femme le dépasse et un homme s'en approche. Ce sont des moyennes : une
             personne en particulier peut vivre bien moins ou bien plus longtemps, et c'est
@@ -334,7 +334,10 @@ export default function GuideRenteViagereCalcul() {
           <p>
             Pour situer la rente dans l'ensemble de vos revenus, on peut partir d'un premier ordre de
             grandeur avec le <a href="/simulateur-retraite">simulateur de retraite</a>, puis faire
-            chiffrer les offres réelles.
+            chiffrer les offres réelles. La rente n'est qu'une des façons de transformer un capital en
+            revenu : la page <a href="/retraite-par-capitalisation">retraite par capitalisation</a>{" "}
+            présente l'ensemble de la démarche, sans garantie de résultat et avec un risque de perte
+            en capital pour la phase de constitution.
           </p>
 
           <h2 id="faq">Questions fréquentes</h2>
@@ -348,7 +351,7 @@ export default function GuideRenteViagereCalcul() {
           <p>
             À titre d'ordre de grandeur, les barèmes à {R.ageConversionIllustratif} ans sans option se
             situent entre {pct1(T.min)} et {pct1(T.max)}, selon l'assureur, le contrat et les options
-            (à vérifier). Ce n'est pas un taux garanti : seule l'offre chiffrée vous engage.
+            (estimation, {R.maj}). Ce n'est pas un taux garanti : seule l'offre chiffrée vous engage.
           </p>
           <h3>La rente d'une femme est-elle différente de celle d'un homme ?</h3>
           <p>
@@ -399,7 +402,10 @@ export default function GuideRenteViagereCalcul() {
             votre horizon. Pour poser cette réflexion à plat avec vos chiffres, le{" "}
             <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> en offre le cadre.
             Les limites de la rente sont à lire dans{" "}
-            <a href="/guide/inconvenients-rente-viagere">notre guide dédié</a>.
+            <a href="/guide/inconvenients-rente-viagere">notre guide dédié</a>. Selon votre statut,
+            les espaces <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a>{" "}
+            et <a href="/professions-liberales">professions libérales</a> précisent les revenus de
+            remplacement à compléter.
           </p>
 
           <h2 id="sources">Sources officielles</h2>

@@ -275,7 +275,10 @@ export default function GuideDiversifierEpargne() {
             <a href="/simulateur-retraite">simulateur de retraite</a> puis, si vous le souhaitez, en discuter lors du{" "}
             <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>. Pour la vue d'ensemble, voir le{" "}
             <a href="/retraite-par-capitalisation">hub retraite par capitalisation</a> et{" "}
-            <a href="/guide/risques-assurance-vie">les risques de l'assurance-vie</a>.
+            <a href="/guide/risques-assurance-vie">les risques de l'assurance-vie</a>. Selon votre statut,
+            les espaces <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a> détaillent les enveloppes
+            disponibles.
           </p>
 
           <LiensConnexes

@@ -103,7 +103,7 @@ export default function GuideRachatsProgrammesAv() {
           <p>
             Le rachat programmé répond à ce besoin d'organisation. Il ne répond pas, en revanche, à la
             question du bon niveau de retrait, ni à celle du bon support à vendre. Cet article
-            explique le mécanisme, les réglages à vérifier dans votre contrat et les pièges. La
+            explique le mécanisme, les réglages à contrôler dans votre contrat et les pièges. La
             fiscalité détaillée d'un rachat est traitée dans notre guide sur{" "}
             <a href="/guide/rachat-partiel-assurance-vie-imposition">
               l'imposition d'un rachat partiel d'assurance-vie
@@ -190,7 +190,7 @@ export default function GuideRachatsProgrammesAv() {
             la question n'est pas seulement « combien retirer », mais aussi « sur quoi prélever ».
             Selon les contrats, le rachat programmé peut être réparti au prorata des supports, ou
             imputé sur un support désigné ; certains permettent de combiner l'ordre permanent avec
-            des arbitrages automatiques. À vérifier dans les conditions générales.
+            des arbitrages automatiques. Les conditions générales du contrat précisent les options disponibles.
           </p>
           <ul>
             <li>
@@ -448,7 +448,12 @@ export default function GuideRachatsProgrammesAv() {
             <a href="/simulateur-retraite">simulateur de retraite</a> permet d'estimer l'écart à
             combler entre pension et revenu visé, et le{" "}
             <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à replacer ce
-            choix dans l'ensemble de votre patrimoine.
+            choix dans l'ensemble de votre patrimoine. La page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> situe
+            l'assurance-vie parmi les autres enveloppes, et les espaces{" "}
+            <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a> détaillent la pension à
+            laquelle ce revenu s'ajoute selon votre statut.
           </p>
 
           <h2 id="sources">Sources officielles</h2>

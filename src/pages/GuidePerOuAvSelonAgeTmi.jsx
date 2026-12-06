@@ -100,11 +100,6 @@ const sources = [
   },
   {
     label:
-      "Service-Public.fr — Sortie du plan d'épargne retraite, fiche F1419",
-    url: "https://www.service-public.fr/particuliers/vosdroits/F1419",
-  },
-  {
-    label:
       "BOFiP — BOI-RPPM-RCM-20-15, modalités d'imposition à l'impôt sur le revenu (version en vigueur depuis le 21 juin 2021) : taux de 12,8 % et de 7,5 %, seuil de 150 000 €",
     url: "https://bofip.impots.gouv.fr/bofip/11224-PGP.html",
   },
@@ -115,7 +110,7 @@ const sources = [
   },
   {
     label:
-      "service-public.gouv.fr — Barème de l'impôt sur le revenu",
+      "Service-Public.gouv.fr — Barème de l'impôt sur le revenu, fiche F1419 (tranches de TMI)",
     url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1419",
   },
 ];
@@ -125,7 +120,7 @@ export default function GuidePerOuAvSelonAgeTmi() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide prix · PER et assurance-vie</span>
+          <span className="eyebrow">Comparatif chiffré · PER et assurance-vie</span>
           <h1>PER ou assurance-vie : que choisir selon votre âge et votre TMI ?</h1>
           <p className="sub">
             Économie d'impôt à l'entrée, impôt à la sortie, ancienneté du contrat : une grille de
@@ -592,7 +587,15 @@ export default function GuidePerOuAvSelonAgeTmi() {
             Pour replacer ce raisonnement dans votre trajectoire (pensions attendues, épargne
             existante, TMI projetée), le{" "}
             <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet de poser le
-            cadre avant toute décision.
+            cadre avant toute décision. Vous pouvez aussi estimer votre besoin de revenu
+            complémentaire avec le <a href="/simulateur-retraite">simulateur retraite</a>{" "}
+            (estimation indicative) et situer ces deux enveloppes dans la logique de la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>. Les marges de
+            manœuvre diffèrent selon que vous êtes <a href="/salaries">salarié</a>,{" "}
+            <a href="/independants">indépendant</a> ou{" "}
+            <a href="/professions-liberales">profession libérale</a>. Aucune de ces enveloppes ne
+            garantit de rendement, et les unités de compte comportent un risque de perte en
+            capital.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>

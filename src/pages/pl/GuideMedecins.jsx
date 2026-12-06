@@ -50,7 +50,7 @@ export default function GuideMedecins() {
               ["Régime de base (CNAVPL)", "Points acquis selon les revenus, valeur du point fixée chaque année", `${pc(b.tauxT1)} jusqu'à 1 PASS, puis ${pc(b.tauxT2)} jusqu'à ${b.plafondT2Pass} PASS`],
               ["Régime complémentaire", "Points acquis selon les revenus, cotisation proportionnelle", `${pc(rc.taux)} des revenus, plafonnés à ${String(rc.plafondPass).replace(".", ",")} PASS`],
               ["ASV (médecins conventionnés)", "Allocation en points, financée en partie par l'assurance maladie en secteur 1", "Forfait et part proportionnelle selon le secteur (voir ci-dessous)"],
-              ["Invalidité-décès", "Protection en cas d'invalidité ou de décès, sans droits à la retraite", `${euros(id.cotisationBase)} pour les revenus inférieurs à 1 PASS`],
+              ["Invalidité-décès", "Protection en cas d'invalidité ou de décès, sans droits à la retraite", `${euros(id.cotisationBase)} pour les revenus inférieurs à 1 PASS (montant à confirmer auprès de la CARMF)`],
             ]}
             legende="Les trois étages de retraite de la CARMF et le régime invalidité-décès (CARMF, Taux 2026 et mémento 2026)."
           />
@@ -62,7 +62,9 @@ export default function GuideMedecins() {
           <Reponse>
             Pour 2026, calculées sur les revenus nets de 2024, les cotisations de base sont de {pc(b.tauxT1)} jusqu'à 1 PASS puis {pc(b.tauxT2)}, et la cotisation complémentaire de {pc(rc.taux)}. Selon la CARMF, la cotisation totale, ASV et invalidité-décès compris, varie sensiblement avec le revenu et le secteur conventionnel.
           </Reponse>
-          <p>La CARMF publie des exemples de cotisation totale pour 2026. Ils incluent les quatre régimes.</p>
+          <p>
+            La CARMF publie, dans son guide du cotisant, des exemples de cotisation totale pour 2026. Ils incluent les quatre régimes ; en secteur 1, les totaux tiennent compte de la prise en charge par les caisses d'assurance maladie. Ce sont des illustrations tirées de la documentation de la caisse : l'appel de cotisation personnel dépend du revenu exact, du secteur et de la situation de l'année, et seul l'avis de la CARMF fait foi.
+          </p>
           <Tableau
             colonnes={["Revenu net 2024", "Secteur 1", "Secteur 2"]}
             lignes={[
@@ -73,7 +75,7 @@ export default function GuideMedecins() {
             legende="Cotisation totale annuelle 2026 (base, complémentaire, ASV, invalidité-décès), selon la CARMF."
           />
           <p>
-            En début d'activité, des cotisations réduites s'appliquent les deux premières années : la CARMF indique, pour 2026, un total de {euros(da.s1)} en secteur 1 et {euros(da.s2)} en secteur 2. Le régime de base comporte une cotisation minimale de {euros(b.cotisationMin)}. Ces montants évoluent chaque année : seul le barème en vigueur de la CARMF fait foi.
+            En début d'activité, des cotisations réduites s'appliquent les deux premières années : la CARMF indique, pour 2026, un total de {euros(da.s1)} en secteur 1 et {euros(da.s2)} en secteur 2. Le régime de base comporte une cotisation minimale de {euros(b.cotisationMin)}. Le détail de la base de calcul de ces cotisations réduites diffère légèrement selon les documents publiés par la CARMF (page des taux et mémento) : les totaux cités sont ceux de son guide du cotisant, à confirmer auprès de la caisse. Ces montants évoluent chaque année : seul le barème en vigueur de la CARMF fait foi.
           </p>
           <p>
             Ces cotisations obligatoires se traduisent en points de retraite. Pour la déduction fiscale des versements volontaires sur un plan d'épargne retraite, voir <LienPL slug="deduction-fiscale-retraite-liberaux" />.
@@ -91,6 +93,9 @@ export default function GuideMedecins() {
             ]}
             legende="Cotisation ASV 2026 à la charge du médecin selon le secteur (CARMF, Taux 2026)."
           />
+          <p>
+            Les taux exacts de la participation des caisses d'assurance maladie en secteur 1, qui varient selon les tranches de revenus, ne sont pas détaillés ici : ils figurent dans le barème de la CARMF. Cette participation explique l'essentiel de l'écart entre les deux secteurs.
+          </p>
           <p>
             La valeur de service du point ASV est de {euros(asv.valeurPoint)} au 1er janvier 2026. Une option de proportionnalité intégrale existe pour les revenus conventionnés les plus bas : la CARMF en précise les conditions dans son guide du cotisant.
           </p>
@@ -112,6 +117,9 @@ export default function GuideMedecins() {
           </Reponse>
           <p>
             Pour le régime de base, la décote et la surcote sont de {pc(C.decoteSurcotePct)} par trimestre. Les régimes complémentaire et ASV ne demandent pas de durée d'assurance : ils peuvent être demandés dès l'âge d'ouverture des droits, et un report de la demande augmente les points de {C.reportComplementairePct} % par an entre 62 et 65 ans, selon la CARMF. La date d'effet est fixée au premier jour du trimestre civil qui suit la réunion des conditions. Pour le calcul des trimestres requis, voir <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">l'âge de départ et la durée d'assurance</Link>.
+          </p>
+          <p>
+            Le tableau complet des âges par génération figure dans le guide du cotisant de la CARMF, et le relevé de carrière reste le document de référence. Plusieurs dispositifs ne sont pas détaillés ici faute d'être documentés à la source par la caisse au moment de la rédaction : abattement ASV en cas de départ avant l'âge du taux plein, retraite anticipée pour carrière longue, majoration pour enfants, règles de cumul propres à 2027. Il convient de les vérifier directement auprès de la CARMF avant toute décision de départ.
           </p>
           <p>
             Racheter des trimestres ou des points est encadré : pour les périodes d'activité libérale non cotisées, la CARMF n'évoque dans son guide que le cas d'une activité à l'étranger. Pour le coût et l'intérêt d'un rachat, voir <Link to="/guide/combien-coute-rachat-trimestres-retraite">le coût d'un rachat de trimestres</Link>.
@@ -141,7 +149,7 @@ export default function GuideMedecins() {
             </li>
           </ul>
           <p>
-            L'exercice en société modifie la base de cotisation et les droits : selon la CARMF, le gérant majoritaire d'une société d'exercice relève de la CARMF pour l'ensemble de ses activités, le gérant minoritaire ou égalitaire pour son activité médicale seulement. Voir <LienPL slug="societe-exercice-selarl-sasu-retraite" /> pour l'effet de la forme de rémunération.
+            L'exercice en société modifie la base de cotisation et les droits : selon la CARMF, le gérant majoritaire d'une société d'exercice relève de la CARMF pour l'ensemble de ses activités, le gérant minoritaire ou égalitaire pour son activité médicale seulement. Le traitement des dividendes de société, en particulier, n'est pas détaillé ici et doit être vérifié auprès de la caisse et de son expert-comptable. Voir <LienPL slug="societe-exercice-selarl-sasu-retraite" /> pour l'effet de la forme de rémunération.
           </p>
           <p>
             Pour estimer l'ordre de grandeur de l'écart à combler et les enveloppes disponibles, le site propose aussi un <Link to="/bilan-retraite">bilan retraite</Link>. Il s'agit d'un cadrage général, qui n'est pas un conseil personnalisé.

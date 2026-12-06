@@ -2,6 +2,7 @@ import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import {
   RENDEMENTS,
   FISCALITE,
+  IMMO,
   HYPOTHESES_MAJ,
   pct,
 } from "../components/hypotheses.js";
@@ -71,9 +72,11 @@ export default function GuideLmnpOuLocatifNu() {
             Dans les deux cas, le revenu net imposable s'ajoute au barème de l'impôt sur le revenu
             (il subit votre TMI, la tranche marginale d'imposition — le taux qui frappe la dernière
             tranche de vos revenus), auquel s'ajoutent les prélèvements sociaux de{" "}
-            {pct(FISCALITE.prelevementsSociaux.immobilier)} (taux applicable aux revenus fonciers,
-            non concerné par la hausse relevant d'autres enveloppes à {pct(FISCALITE.prelevementsSociaux.per)}{" "}
-            depuis la LFSS 2026, barème en vigueur en {HYPOTHESES_MAJ}). Pour un contribuable dans
+            {pct(FISCALITE.prelevementsSociaux.immobilier)} sur les revenus fonciers (la hausse du
+            taux à {pct(FISCALITE.prelevementsSociaux.per)} prévue par la LFSS 2026 pour d'autres
+            revenus du capital ne les concerne pas ; barème en vigueur en {HYPOTHESES_MAJ}). Le
+            micro-foncier ne s'applique que sous un plafond de recettes annuelles de{" "}
+            {IMMO.scpiFiscalite.microFoncierPlafond.toLocaleString("fr-FR")} €. Pour un contribuable dans
             une tranche haute, la charge fiscale totale sur les loyers nets peut ainsi dépasser le
             tiers de la somme perçue — un point à chiffrer avant, jamais après, la signature.
           </p>
@@ -121,7 +124,12 @@ export default function GuideLmnpOuLocatifNu() {
             garantis. Notre analyse : à loyers bruts comparables, le régime réel du LMNP est
             souvent plus favorable fiscalement que le régime réel du nu, précisément parce que
             l'amortissement s'ajoute aux charges déductibles — un avantage qui grandit avec votre
-            TMI. La contrepartie est réelle : une comptabilité dédiée (bilan simplifié, souvent
+            TMI. Deux nuances à garder en tête : les loyers meublés supportent des prélèvements
+            sociaux de {pct(IMMO.lmnp.psMeuble)} (contre {pct(FISCALITE.prelevementsSociaux.immobilier)}{" "}
+            pour le foncier), et le micro-BIC à {IMMO.lmnp.microBicLongueDureeAbattement} % ne
+            vaut que sous un plafond de recettes (
+            {IMMO.lmnp.microBicLongueDuree.toLocaleString("fr-FR")} € pour les revenus 2025,
+            location de longue durée). La contrepartie est réelle : une comptabilité dédiée (bilan simplifié, souvent
             confié à un expert-comptable), du mobilier à gérer et renouveler, et un marché locatif
             parfois plus étroit ou plus rotatif selon le type de bien et la zone.
           </p>
@@ -311,6 +319,9 @@ export default function GuideLmnpOuLocatifNu() {
           </div>
           <h2 id="lire-aussi">Pour aller plus loin</h2>
           <ul>
+            <li><a href="/retraite-par-capitalisation">La retraite par capitalisation : panorama des enveloppes</a></li>
+            <li><a href="/simulateur-retraite">Simulateur retraite : estimer votre écart de revenu à la retraite</a></li>
+            <li><a href="/bilan-retraite">Bilan retraite : faire le point sur votre situation</a></li>
             <li><a href="/guide/immobilier-et-retraite-guide-complet">Immobilier et retraite : le guide complet</a></li>
           </ul>
 

@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { BriqueBandeau } from "../components/Parcours.jsx";
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import { RENDEMENTS, FRAIS_TYPES, FISCALITE, HYPOTHESES_MAJ, euros, pct } from "../components/hypotheses.js";
@@ -86,7 +87,7 @@ export default function StrategieAssuranceVie() {
             connaissance, jamais été activé ; s'il l'était un jour, ce serait précisément pour
             protéger collectivement les épargnants. Il rappelle simplement qu'aucun placement,
             même garanti, ne vit hors de son environnement. Notre guide{" "}
-            <a href="/guide/risques-assurance-vie">les risques réels de l'assurance-vie</a> passe
+            <Link to="/guide/risques-assurance-vie">les risques réels de l'assurance-vie</Link> passe
             ce sujet et les autres risques en revue, sans tabou ni catastrophisme.
           </div>
 
@@ -107,9 +108,9 @@ export default function StrategieAssuranceVie() {
             certains fonds « maison » nettement plus chargés pour un résultat souvent inférieur,
             l'écart capitalisé sur quinze ou vingt ans devient considérable — nous y consacrons
             une enquête entière :{" "}
-            <a href="/guide/pourquoi-votre-assurance-vie-rapporte-peu">
+            <Link to="/guide/pourquoi-votre-assurance-vie-rapporte-peu">
               pourquoi votre assurance-vie rapporte peu
-            </a>
+            </Link>
             . La seconde : un fonds obligataire n'est pas un fonds en euros — il n'offre aucune
             garantie en capital, mais peut viser en contrepartie un rendement supérieur. Enfin, le
             débat « unités de compte ou pas » nous paraît mal posé : la vraie question n'est pas
@@ -159,13 +160,13 @@ export default function StrategieAssuranceVie() {
             exige une méthode — définir son allocation, la tenir, la sécuriser progressivement —
             ou un accompagnement : c'est précisément le rôle d'un accompagnement personnalisé, qui
             construit l'allocation avec vous sans la figer dans un profil standard. Notre guide{" "}
-            <a href="/guide/gestion-pilotee-ou-gestion-libre">
+            <Link to="/guide/gestion-pilotee-ou-gestion-libre">
               gestion pilotée ou gestion libre
-            </a>{" "}
+            </Link>{" "}
             détaille cet arbitrage, et{" "}
-            <a href="/guide/conseiller-ou-gerer-seul-sa-retraite">
+            <Link to="/guide/conseiller-ou-gerer-seul-sa-retraite">
               faut-il un conseiller, ou peut-on gérer seul
-            </a>{" "}
+            </Link>{" "}
             aide à trancher si l'accompagnement se justifie pour votre situation.
           </p>
 
@@ -270,15 +271,15 @@ export default function StrategieAssuranceVie() {
             fonds « maison », gestion pilotée par défaut : notre enquête pédagogique détaille,
             poste par poste, pourquoi tant de contrats déçoivent — et comment lire les documents
             du vôtre. À lire avant tout rendez-vous :{" "}
-            <a href="/guide/pourquoi-votre-assurance-vie-rapporte-peu">
+            <Link to="/guide/pourquoi-votre-assurance-vie-rapporte-peu">
               pourquoi votre assurance-vie rapporte peu
-            </a>
+            </Link>
             . Pour la grille de frais complète, voir{" "}
-            <a href="/guide/combien-coute-une-assurance-vie">combien coûte une assurance-vie</a> ;
+            <Link to="/guide/combien-coute-une-assurance-vie">combien coûte une assurance-vie</Link> ;
             et pour choisir entre contrat bancaire, en ligne ou conseillé selon votre profil,{" "}
-            <a href="/guide/meilleure-assurance-vie-retraite">
+            <Link to="/guide/meilleure-assurance-vie-retraite">
               quelle est la meilleure assurance-vie
-            </a>
+            </Link>
             .
           </div>
 
@@ -296,9 +297,9 @@ export default function StrategieAssuranceVie() {
             consomme le capital accumulé) les plus souples qui existent, et il se combine bien
             avec d'autres sources de revenus. Pour chiffrer cette part de gains et l'impôt
             correspondant, voyez{" "}
-            <a href="/guide/rachat-partiel-assurance-vie-imposition">
+            <Link to="/guide/rachat-partiel-assurance-vie-imposition">
               notre guide sur l'imposition d'un rachat partiel
-            </a>
+            </Link>
             , avec trois cas détaillés.
           </p>
 
@@ -318,9 +319,9 @@ export default function StrategieAssuranceVie() {
             bénéficient d'un cadre successoral spécifique, avec un abattement par bénéficiaire
             désigné. Pour un patrimoine constitué, cette dimension pèse dans l'arbitrage entre
             enveloppes — un PER liquidé n'offre pas les mêmes possibilités. Notre guide{" "}
-            <a href="/guide/donation-ou-assurance-vie-transmission">
+            <Link to="/guide/donation-ou-assurance-vie-transmission">
               donation ou assurance-vie pour transmettre
-            </a>{" "}
+            </Link>{" "}
             compare cette voie à la donation classique, souvent complémentaire plutôt que
             concurrente.
           </p>
@@ -333,7 +334,7 @@ export default function StrategieAssuranceVie() {
             que l'on vit, quel que soit l'âge atteint. Les contreparties : le capital n'est plus
             transmissible aux héritiers, et le montant de la rente est figé à la conversion par
             les tables de mortalité de l'assureur. L'arbitrage se fait au cas par cas. Nous en
-            parlons en détail dans la page <a href="/strategies/decumulation">décumulation</a>.
+            parlons en détail dans la page <Link to="/strategies/decumulation">décumulation</Link>.
           </p>
 
           <h2>Et l'assurance-vie luxembourgeoise ?</h2>
@@ -341,15 +342,17 @@ export default function StrategieAssuranceVie() {
             Pour la grande majorité des épargnants, un très bon contrat français reste plus
             efficace et moins chargé en frais. Le contrat luxembourgeois s'étudie surtout pour
             les expatriés, certaines situations internationales ou patrimoniales spécifiques, et
-            des encours élevés — souvent plusieurs centaines de milliers d'euros. Ses atouts
-            propres : une protection renforcée du souscripteur, via le « triangle de sécurité »
+            des encours élevés — souvent plusieurs centaines de milliers d'euros.
+          </p>
+          <p>
+            Ses atouts propres : une protection renforcée du souscripteur, via le « triangle de sécurité »
             (mécanisme luxembourgeois de ségrégation des actifs auprès d'une banque dépositaire,
             sous le contrôle du régulateur) et le « super-privilège » (rang de créancier
             prioritaire accordé au souscripteur en cas de défaillance de l'assureur), un univers
             d'investissement élargi et une neutralité fiscale pour un résident français. Notre
-            guide <a href="/guide/assurance-vie-luxembourgeoise">
+            guide <Link to="/guide/assurance-vie-luxembourgeoise">
               l'assurance-vie luxembourgeoise, pour qui et pourquoi
-            </a>{" "}
+            </Link>{" "}
             détaille ce triangle de sécurité et corrige une idée reçue fréquente sur l'avantage
             fiscal réel pour un résident français. C'est aussi un sujet à part entière sur notre
             site dédié :{" "}
@@ -373,7 +376,7 @@ export default function StrategieAssuranceVie() {
           <div className="note">
             Piste de réflexion : pour beaucoup de profils, la vraie question n'est pas « PER ou
             assurance-vie ? » mais « quelle dose de chaque ? ». Voir notre comparatif complet :{" "}
-            <a href="/guide/per-vs-assurance-vie-retraite">PER vs assurance-vie retraite</a>.
+            <Link to="/guide/per-vs-assurance-vie-retraite">PER vs assurance-vie retraite</Link>.
           </div>
 
           <AuthorBox />

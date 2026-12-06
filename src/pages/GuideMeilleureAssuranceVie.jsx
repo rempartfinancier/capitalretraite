@@ -187,7 +187,8 @@ export default function GuideMeilleureAssuranceVie() {
               distributeur. Le rendement du fonds en euros (le support qui garantit le capital, porté par
               l'assureur, hors faillite de celui-ci) s'est établi en moyenne autour de{" "}
               {pct(RENDEMENTS.fondsEuros.moyen)} en {RENDEMENTS.fondsEuros.periode}, avec des écarts
-              sensibles d'un assureur à l'autre — un constat passé qui ne préjuge pas des taux futurs. De
+              sensibles d'un assureur à l'autre (millésime le plus récent retenu dans nos
+              hypothèses) — un constat passé qui ne préjuge pas des taux futurs. De
               même, la fiscalité après huit ans de détention (abattement annuel sur les gains rachetés de{" "}
               {euros(FISCALITE.avAbattementAnnuelSeul)} pour une personne seule ou{" "}
               {euros(FISCALITE.avAbattementAnnuelCouple)} pour un couple, taux réduit de{" "}
@@ -464,8 +465,8 @@ export default function GuideMeilleureAssuranceVie() {
             Pour une rente à titre onéreux démarrant à {ageRente} ans, seule une fraction de{" "}
             {pct(fractionRente)} est imposable, soit {euros(renteImposable)} ici, à soumettre au
             barème de l'impôt sur le revenu, auxquels s'ajoutent des prélèvements sociaux,
-            supposés assis sur cette même fraction au taux de {pct(RENTE_VIAGERE.prelevementsSociauxRvto)} (hypothèse à vérifier
-            auprès de l'assureur). En contrepartie, le capital n'est plus disponible ni transmissible dans les
+            supposés assis sur cette même fraction au taux de {pct(RENTE_VIAGERE.prelevementsSociauxRvto)} (hypothèse d'illustration : le
+            régime exact se confirme auprès de l'assureur). En contrepartie, le capital n'est plus disponible ni transmissible dans les
             mêmes conditions. Le sujet est approfondi dans{" "}
             <a href="/guide/assurance-vie-apres-8-ans-fiscalite-et-rente">l'assurance-vie après 8 ans :
             fiscalité et rente</a>, et l'enchaînement avec les autres enveloppes dans{" "}
@@ -609,7 +610,8 @@ export default function GuideMeilleureAssuranceVie() {
           <p>
             Pas pour l'assurance-vie : le taux de {pct(psAv)} a été maintenu, alors que celui du PER,
             du PEA et du compte-titres est passé à {pct(FISCALITE.prelevementsSociaux.per)} (LFSS
-            2026, à vérifier avant décision).
+            2026, barème en vigueur en {HYPOTHESES_MAJ}) ; les taux peuvent changer à chaque loi de
+            finances.
           </p>
           <h3>Peut-on changer de type de contrat en cours de route, par exemple passer d'un contrat bancaire à un contrat en ligne ?</h3>
           <p>
@@ -624,8 +626,9 @@ export default function GuideMeilleureAssuranceVie() {
             Non, et c'est un point que les comparatifs focalisés sur les seuls frais affichés
             occultent : ce qui compte, c'est la performance nette de frais réellement délivrée dans la
             durée, pas le niveau de frais isolé. Il existe des contrats plus coûteux qui créent de la
-            valeur après frais, notamment grâce à l'accompagnement qu'ils financent. Ils restent
-            minoritaires, ce qui justifie de vérifier plutôt que de présumer.
+            valeur après frais, notamment grâce à l'accompagnement qu'ils financent. Ce n'est
+            toutefois pas la règle : un surcoût se vérifie plutôt qu'il ne se présume, en comparant
+            le coût total et le service réellement rendu.
           </p>
           <h3>Faut-il se méfier d'un contrat qui affiche « 0 % de frais » partout ?</h3>
           <p>
@@ -696,7 +699,12 @@ export default function GuideMeilleureAssuranceVie() {
             votre stratégie retraite. C'est ce que nous faisons lors d'un{" "}
             <a href="/bilan-retraite">bilan retraite gratuit</a> : vous venez avec votre contrat actuel,
             ou vos questions sur celui qu'on vous propose, et nous reprenons ensemble chaque critère de
-            cet article, point par point.
+            cet article, point par point. Pour situer l'assurance-vie parmi les autres solutions de{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>, ou estimer
+            l'effort d'épargne nécessaire avec le{" "}
+            <a href="/simulateur-retraite">simulateur retraite</a>, ces pages complètent l'analyse.
+            Rappel : sur les unités de compte, le capital n'est pas garanti et peut diminuer ; seul
+            le fonds en euros bénéficie d'une garantie du capital par l'assureur.
           </p>
 
           <div className="note">

@@ -196,6 +196,7 @@ export default function OffreBilanRetraiteSalaries() {
               "simulateur-retraite-salarie",
             ]}
             autres={[
+              ["/salaries", "Espace salariés"],
               ["/simulateur-retraite", "Simulateur retraite"],
               ["/bilan-retraite", "Bilan retraite"],
               ["/accompagnement-retraite-capitalisation", "L'accompagnement retraite par capitalisation"],

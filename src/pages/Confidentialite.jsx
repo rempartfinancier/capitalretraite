@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 export default function Confidentialite() {
   return (
     <section className="section">
@@ -54,9 +56,12 @@ export default function Confidentialite() {
         <h2>Vos droits</h2>
         <p>
           Vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation,
-          d'opposition et de portabilité sur vos données. Pour l'exercer, écrivez-nous via la page
-          contact ou à l'adresse : [EMAIL DPO / CONTACT RGPD À COMPLÉTER]. Vous pouvez également
-          introduire une réclamation auprès de la CNIL (cnil.fr).
+          d'opposition et de portabilité sur vos données. Pour les exercer, écrivez-nous via la{" "}
+          <Link to="/contact">page contact</Link> en précisant l'objet de votre demande, ou par
+          courrier à l'adresse du siège indiquée dans les{" "}
+          <Link to="/mentions-legales">mentions légales</Link>. Une pièce justificative d'identité
+          peut vous être demandée en cas de doute raisonnable. Vous pouvez également introduire
+          une réclamation auprès de la CNIL (<a href="https://www.cnil.fr" target="_blank" rel="noopener noreferrer">cnil.fr</a>).
         </p>
       </div>
     </section>

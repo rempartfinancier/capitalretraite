@@ -13,6 +13,11 @@ const trimParEnfant = trimMat + trimEdu; // 8
 const anneeBascule = M.anneeBasculePartage; // 2010
 const delaiChoix = M.delaiChoixPartageMois; // 6
 const majEnfantACharge = AGIRC_ARRCO.majorationEnfantACharge; // 5
+// Estimation du plafond au 1er novembre 2026 : plafond 2025 indexé sur l'évolution de la valeur de service du point
+const plafondMajNov2026Estime = Math.round(
+  (AGIRC_ARRCO.plafondMajorationTroisEnfantsNov2025 * AGIRC_ARRCO.valeurServicePoint) /
+    AGIRC_ARRCO.valeurServicePointPrecedente / 10
+) * 10;
 
 // ---- Exemple 1 : majoration de pension pour trois enfants ----
 const baseAnnuelle = M.pensionBaseMensuelleExemple * 12;
@@ -147,9 +152,9 @@ export default function GuideMajorationEnfants() {
             Ils comptent dans la durée d'assurance, donc pour atteindre le taux plein et éviter
             la décote (<a href="/guide/surcote-decote-retraite">voir surcote et décote</a>). La fiche
             précise aussi que, pour les assurés nés à partir du 1er avril 1965 qui ont au moins
-            un trimestre de majoration, l'âge de départ est abaissé d'un an : les conditions
-            exactes sont à vérifier sur la fiche et avec votre caisse avant de bâtir un
-            calendrier.
+            un trimestre de majoration, l'âge de départ est abaissé d'un an selon cette fiche. Ce point dépend de la
+            génération et de la situation : demandez à votre caisse une confirmation écrite avant
+            de bâtir un calendrier de départ.
           </p>
 
           <h2 id="partage">Comment se partagent les trimestres entre les parents ?</h2>
@@ -250,9 +255,10 @@ export default function GuideMajorationEnfants() {
               sur les points acquis depuis {M.anneeTauxUniqueComplementaire} ; pour les points
               antérieurs, il varie selon les anciennes caisses et les périodes (certaines caisses
               Arrco n'en accordaient pas). Un plafond annuel s'applique, revalorisé chaque
-              novembre ({euros(AGIRC_ARRCO.plafondMajorationTroisEnfantsNov2025)} au 1er novembre
-              2025, à vérifier pour l'année en cours).
-              {/* À VÉRIFIER : plafond au 1er novembre 2026 non trouvé en source officielle (circulaire Agirc-Arrco inaccessible) ; ≈ 2 400 € si indexé sur la valeur de service du point (+1,4 %). */}
+              novembre : {euros(AGIRC_ARRCO.plafondMajorationTroisEnfantsNov2025)} au 1er novembre
+              2025 ; pour le 1er novembre 2026, nous n'avons pas de chiffre officiel et l'ordre de
+              grandeur est d'environ {euros(plafondMajNov2026Estime)} (estimation de {M.maj}, plafond
+              2025 indexé sur la valeur de service du point : confirmez-le auprès de l'Agirc-Arrco).
             </li>
             <li>
               <strong>La majoration pour enfant à charge</strong> : elle concerne les retraités qui
@@ -438,8 +444,8 @@ export default function GuideMajorationEnfants() {
           <p>
             Pour un départ anticipé, consultez aussi notre guide sur{" "}
             <a href="/guide/retraite-anticipee-carriere-longue-conditions">la retraite anticipée pour carrière longue</a> :
-            la prise en compte des trimestres liés aux enfants dans ce dispositif a fait l'objet
-            d'évolutions récentes, à confirmer auprès de votre caisse.
+            la prise en compte des trimestres liés aux enfants dans ce dispositif a évolué
+            récemment ; demandez à votre caisse comment vos trimestres seront comptés.
           </p>
 
           <h2 id="faq">Questions fréquentes</h2>
@@ -451,7 +457,7 @@ export default function GuideMajorationEnfants() {
             applique sa propre majoration sur la retraite complémentaire.
           </p>
 
-          <h3>La majoration de 10 % est-elle automatique ?</h3>
+          <h3>La majoration de {tauxMaj} % est-elle automatique ?</h3>
           <p>
             Pour des enfants du foyer connus des caisses, souvent oui. Pour les enfants du
             conjoint, ou si un justificatif manque, il faut en faire la demande. Contrôlez la
@@ -495,6 +501,13 @@ export default function GuideMajorationEnfants() {
             cas. Vérifiez le relevé de carrière avant la demande.
           </p>
 
+          <h3>La majoration pour enfants est-elle imposable ?</h3>
+          <p>
+            Oui : elle fait partie de la pension, imposable à l'impôt sur le revenu comme le
+            reste de la retraite. Seule la fiscalité de votre foyer détermine ce qu'il en reste
+            net.
+          </p>
+
           <h2 id="synthese">Notre analyse, en synthèse</h2>
           <p>
             Les enfants comptent à deux niveaux : des trimestres, qui facilitent le taux plein, et
@@ -507,7 +520,11 @@ export default function GuideMajorationEnfants() {
             Pour situer l'effet de ces droits sur votre pension, le{" "}
             <a href="/simulateur-retraite">simulateur de retraite</a> et notre{" "}
             <a href="/guide/preparer-sa-retraite-guide-complet">guide complet pour préparer sa retraite</a>{" "}
-            replacent le sujet dans l'ensemble de votre stratégie. Si vous voulez croiser ces
+            replacent le sujet dans l'ensemble de votre stratégie. Les droits familiaux ne couvrent
+            qu'une partie du revenu de remplacement : pour compléter la pension, la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> et l'
+            <a href="/salaries">espace salariés</a> présentent les solutions possibles, avec leurs
+            risques (capital non garanti, performances passées non prédictives). Si vous voulez croiser ces
             droits avec votre épargne existante, le{" "}
             <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet de poser le cadre.
           </p>

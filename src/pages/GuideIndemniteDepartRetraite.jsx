@@ -164,6 +164,16 @@ export default function GuideIndemniteDepartRetraite() {
             </table>
           </div>
           <p>
+            À titre de repère, le minimum légal d'une indemnité de départ volontaire à la retraite
+            suit un barème progressif selon l'ancienneté (de l'ordre d'un demi-mois de salaire à
+            partir de 10 ans, un mois à partir de 15 ans, un mois et demi à partir de 20 ans et deux
+            mois à partir de 30 ans, d'après le Code du travail, art. D. 1237-1). En cas de mise à la
+            retraite, le minimum correspond à l'indemnité légale de licenciement. Ce sont des
+            planchers : de nombreuses conventions collectives prévoient davantage, et c'est le
+            texte le plus favorable qui s'applique. Vérifiez ces barèmes sur Légifrance avant tout
+            calcul, car ils peuvent évoluer.
+          </p>
+          <p>
             Le montant, le caractère brut ou net et les conditions dépendent de votre contrat et de
             votre convention collective : demandez le calcul détaillé à l'employeur par écrit. Les
             indemnités versées lors d'un départ volontaire sont en principe soumises aux cotisations
@@ -196,7 +206,7 @@ export default function GuideIndemniteDepartRetraite() {
                 </tr>
                 <tr>
                   <td>Plan de sauvegarde de l'emploi</td>
-                  <td>Régime propre, parfois exonéré : voir la page officielle</td>
+                  <td>Régime propre aux indemnités de rupture, avec des limites d'exonération spécifiques : à vérifier sur la page officielle selon votre accord</td>
                 </tr>
               </tbody>
             </table>
@@ -437,8 +447,10 @@ export default function GuideIndemniteDepartRetraite() {
 
           <h3>L'indemnité de départ à la retraite est-elle imposable ?</h3>
           <p>
-            Oui en totalité lors d'un départ volontaire. En cas de mise à la retraite par
-            l'employeur, elle est exonérée dans une certaine limite (impots.gouv.fr).
+            Oui en totalité lors d'un départ volontaire à la retraite, comme un salaire, au titre de
+            l'année du versement. En cas de mise à la retraite par l'employeur, elle est exonérée
+            dans la limite du plus élevé de trois montants, et seule la fraction excédentaire est
+            imposée (impots.gouv.fr).
           </p>
 
           <h3>L'indemnité de départ à la retraite est-elle brute ou nette ?</h3>
@@ -456,8 +468,9 @@ export default function GuideIndemniteDepartRetraite() {
 
           <h3>Quelle différence entre départ volontaire et mise à la retraite ?</h3>
           <p>
-            Dans le premier cas, c'est le salarié qui décide ; dans le second, l'employeur. Les
-            conditions et le régime fiscal diffèrent.
+            Dans le premier cas, c'est le salarié qui décide ; dans le second, l'employeur, sous
+            conditions d'âge. Le régime fiscal diffère nettement : imposition totale pour le départ
+            volontaire, exonération partielle pour la mise à la retraite.
           </p>
 
           <h3>Indemnité légale ou conventionnelle : laquelle s'applique ?</h3>
@@ -482,8 +495,11 @@ export default function GuideIndemniteDepartRetraite() {
           <h3>Que faire de sa prime de départ à la retraite ?</h3>
           <p>
             Il n'y a pas de réponse unique : réserve de précaution, PER, assurance-vie, remboursement
-            d'un crédit, projet personnel. L'ordre dépend de votre tranche d'imposition et de vos
-            besoins : voir notre guide sur{" "}
+            d'un crédit, projet personnel. Un ordre de réflexion courant consiste à sécuriser
+            d'abord la période de transition avant la première pension, puis à examiner la
+            déduction PER si la tranche marginale est élevée, puis le reste de l'épargne. Cet ordre
+            dépend de votre tranche d'imposition et de vos besoins ; il ne constitue pas un conseil
+            personnalisé : voir notre guide sur{" "}
             <a href="/guide/investir-100000-euros-pour-la-retraite">les arbitrages d'une somme importante</a>.
           </p>
 
@@ -498,10 +514,15 @@ export default function GuideIndemniteDepartRetraite() {
           <p>
             Pour replacer cette somme dans votre trajectoire,{" "}
             <a href="/guide/preparer-sa-retraite-guide-complet">notre guide complet pour préparer sa retraite</a>{" "}
-            offre le cadre d'ensemble et le <a href="/simulateur-retraite">simulateur de retraite</a>{" "}
+            offre le cadre d'ensemble, la page sur la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> présente les
+            enveloppes mobilisables, et le <a href="/simulateur-retraite">simulateur de retraite</a>{" "}
             permet de tester plusieurs scénarios. Pour examiner l'usage de l'indemnité avec un
             regard extérieur avant la signature, le{" "}
             <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> est fait pour cela.
+            Selon votre statut, nos espaces <a href="/salaries">salariés</a>,{" "}
+            <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a> complètent ce guide.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>

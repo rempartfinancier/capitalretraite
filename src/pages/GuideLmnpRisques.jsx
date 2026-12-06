@@ -2,6 +2,7 @@ import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import {
   RENDEMENTS,
   FISCALITE,
+  IMMO,
   HYPOTHESES_MAJ,
   pct,
 } from "../components/hypotheses.js";
@@ -22,9 +23,10 @@ export default function GuideLmnpRisques() {
               <strong>L'essentiel :</strong> le LMNP offre un avantage fiscal réel via l'amortissement,
               mais chacun de ses six risques principaux a une contrepartie concrète — dépendance à un
               exploitant, marché de revente plus étroit, vacance et coût comptable, et une réforme
-              récente qui alourdit la fiscalité de la plus-value à la revente. Nous ne chiffrons
-              volontairement pas l'ampleur exacte de cette réforme, faute de données fiables pour le
-              faire sérieusement : mieux vaut cette prudence qu'un chiffre approximatif.
+              récente (loi de finances pour 2025) qui alourdit la fiscalité de la plus-value à la
+              revente. L'ampleur de cet alourdissement dépend de la durée de détention et du
+              montant amorti ; un exemple chiffré et daté figure dans notre guide dédié à la
+              réintégration des amortissements.
             </p>
           </div>
           <p>
@@ -67,7 +69,9 @@ export default function GuideLmnpRisques() {
             Ce que l'argumentaire commercial détaille moins, c'est qu'il existe deux régimes
             fiscaux distincts, et qu'un seul donne accès à l'amortissement. Le micro-BIC (régime
             simplifié des bénéfices industriels et commerciaux) applique un abattement forfaitaire
-            de 50 % sur les loyers perçus, sans aucune formalité comptable : simple, mais souvent
+            de {IMMO.lmnp.microBicLongueDureeAbattement} % sur les loyers perçus (sous un plafond de recettes de{" "}
+            {IMMO.lmnp.microBicLongueDuree.toLocaleString("fr-FR")} € pour les revenus 2025, en
+            location de longue durée), sans aucune formalité comptable : simple, mais souvent
             moins avantageux dès que les charges réelles ou l'amortissement dépassent ce forfait.
             Le régime réel, lui, permet de déduire les charges effectives et de pratiquer
             l'amortissement — mais il exige une vraie tenue comptable, avec bilan et liasse
@@ -85,23 +89,36 @@ export default function GuideLmnpRisques() {
             moment de vendre.
           </p>
           <p>
-            Sur l'ampleur de cet effet, nous resterons volontairement prudents. Les éléments dont
-            nous disposons indiquent que cette réintégration pénalise avant tout les reventes
-            précoces, c'est-à-dire avant vingt à trente ans de détention, et qu'elle pèse
-            beaucoup moins sur un investissement conservé sur le très long terme. Nous ne
-            disposons toutefois pas, à ce stade, d'un calcul détaillé et vérifié permettant de
-            chiffrer précisément cet impact selon la durée de détention, le prix d'achat ou le
-            taux d'amortissement retenu — et nous préférons ne publier aucun exemple chiffré
-            plutôt qu'un exemple approximatif.
+            Cette réintégration résulte de l'article 84 de la loi de finances pour 2025
+            (loi n° 2025-127 du 14 février 2025) et vise les cessions intervenues à partir de la
+            mi-février 2025. Concrètement, le prix d'achat retenu pour calculer la plus-value est
+            diminué des amortissements déduits : la plus-value imposable augmente d'autant. Des
+            exceptions existent pour certaines résidences (étudiantes, médico-sociales,
+            résidences-services pour personnes âgées ou handicapées sous conditions) ; les résidences
+            de tourisme et d'affaires paraissent concernées.
+          </p>
+          <p>
+            L'effet pèse surtout sur les reventes précoces, quand les abattements pour durée de
+            détention sont encore faibles : l'exonération d'impôt sur le revenu sur la plus-value
+            n'est complète qu'après {IMMO.scpiFiscalite.pvExonerationIRAnnees} ans de détention, et celle des
+            prélèvements sociaux après {IMMO.scpiFiscalite.pvExonerationPSAnnees} ans. Il s'atténue ensuite avec
+            la durée. Pour un exemple chiffré et simplifié (illustration pédagogique, non une
+            prévision), voir{" "}
+            <a href="/guide/lmnp-reforme-amortissement-plus-value">
+              LMNP : amortissement et plus-value, ce que change la réintégration à la revente
+            </a>
+            . Le cadre reste par ailleurs évolutif : des dispositions sur l'amortissement en
+            meublé figuraient au projet de loi de finances pour 2027, non adopté à la date de
+            cette page ({IMMO.maj}).
           </p>
           <div className="note">
             <p>
-              Point de vigilance : cette réforme touche directement l'horizon de placement optimal
-              d'un LMNP au régime réel. Avant toute décision d'achat ou d'arbitrage sur un bien
-              déjà détenu, faites vérifier par un professionnel du chiffre (expert-comptable,
-              conseiller en gestion de patrimoine) l'impact exact sur votre situation et sur la
-              durée de détention envisagée. Un projet d'achat récent doit intégrer cette donnée
-              dans le calcul de rentabilité dès le départ, et non l'découvrir à la revente.
+              Point de vigilance : cette réforme touche directement l'horizon de détention d'un
+              LMNP au régime réel. Avant toute décision d'achat ou d'arbitrage sur un bien déjà
+              détenu, faites vérifier l'impact sur votre situation par un professionnel
+              (expert-comptable, notaire ou conseiller en gestion de patrimoine). Un projet
+              d'achat doit intégrer cette donnée dans le calcul de rentabilité dès le départ, et
+              non la découvrir à la revente.
             </p>
           </div>
 
@@ -154,10 +171,10 @@ export default function GuideLmnpRisques() {
             comptable n'est pas optionnelle. Bilan, compte de résultat, liasse fiscale — la
             plupart des propriétaires en LMNP au réel délèguent cette obligation à un
             expert-comptable, ce qui représente un coût récurrent à intégrer dans le calcul de
-            rentabilité net. Ce coût varie sensiblement selon les cabinets et la complexité du
-            dossier ; nous ne disposons pas, à ce stade, d'une fourchette vérifiée que nous
-            pourrions publier de façon fiable, mais son existence doit être budgétée dès le
-            départ, au même titre que la taxe foncière ou l'assurance du bien.
+            rentabilité net. Estimation indicative (décembre 2026, non contractuelle) : de
+            quelques centaines à un millier d'euros par an environ selon le cabinet et la
+            complexité du dossier ; demandez un devis. Ce coût doit être budgété dès le départ,
+            au même titre que la taxe foncière ou l'assurance du bien.
           </p>
 
           <h2 id="direct">Le LMNP en direct, hors résidence gérée</h2>
@@ -213,9 +230,8 @@ export default function GuideLmnpRisques() {
                     cas de revente précoce
                   </td>
                   <td>
-                    Faire vérifier l'impact exact par un professionnel du chiffre avant tout achat
-                    ou arbitrage — nous ne publions volontairement aucun chiffre faute de données
-                    fiables pour le faire sérieusement
+                    Faire vérifier l'impact par un professionnel du chiffre avant tout achat ou
+                    arbitrage ; consulter l'exemple chiffré de notre guide sur la réintégration
                   </td>
                 </tr>
                 <tr>
@@ -299,8 +315,8 @@ export default function GuideLmnpRisques() {
           </p>
           <h3>Faut-il renoncer au LMNP à cause de l'incertitude sur la réforme fiscale ?</h3>
           <p>
-            Pas nécessairement : l'incertitude porte sur l'ampleur exacte de l'impact selon la durée
-            de détention, pas sur l'existence même de l'avantage fiscal en phase de détention, qui
+            Pas nécessairement : l'incertitude porte sur l'impact selon la durée de détention et sur
+            d'éventuelles évolutions législatives, pas sur l'existence même de l'avantage fiscal en phase de détention, qui
             reste réel. Elle justifie en revanche de faire vérifier l'impact par un professionnel
             avant de s'engager, et de privilégier un horizon de détention long plutôt qu'une
             revente rapide.
@@ -310,10 +326,10 @@ export default function GuideLmnpRisques() {
           <p>
             Le LMNP n'est pas un dispositif à écarter par principe : l'amortissement reste un
             avantage fiscal réel, légal, et significatif pour qui investit dans la durée. Mais il
-            se choisit en connaissance de six mécanismes précis — le régime fiscal retenu et sa
-            charge comptable, la réforme sur la plus-value de revente, la dépendance contractuelle
-            à un exploitant, l'étroitesse du marché de revente, le risque de vacance et le coût de
-            la comptabilité, la réalité de la gestion en direct — et non sur le seul argument
+            se choisit en connaissance de six mécanismes précis — la charge comptable du régime
+            réel, la réforme sur la plus-value de revente, la dépendance contractuelle à un
+            exploitant, l'étroitesse du marché de revente, le risque de vacance, la réalité de
+            la gestion en direct — et non sur le seul argument
             commercial de la brochure. Chacun de ces risques se pèse différemment selon votre
             horizon de détention, votre tolérance à la gestion et le reste de votre patrimoine.
           </p>
@@ -327,7 +343,13 @@ export default function GuideLmnpRisques() {
             </a>{" "}
             complètent cette analyse, et notre page{" "}
             <a href="/strategies/immobilier-retraite">immobilier et retraite</a> replace le LMNP
-            parmi les autres options patrimoniales.
+            parmi les autres options patrimoniales. Pour le replacer dans l'ensemble des
+            solutions de{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>, estimer votre
+            besoin avec le <a href="/simulateur-retraite">simulateur retraite</a> ou faire le
+            point lors d'un <a href="/bilan-retraite">bilan retraite</a>, ces pages donnent des
+            repères complémentaires. Les loyers et la valeur du bien ne sont jamais garantis : le
+            capital investi peut ne pas être récupéré en totalité.
           </p>
           <div className="note">
             <p>
@@ -335,8 +357,9 @@ export default function GuideLmnpRisques() {
               personnalisé : chaque situation doit faire l'objet d'une étude individuelle,
               idéalement avec un professionnel du chiffre pour les aspects comptables et fiscaux.
               Les montants et taux cités sont ceux en vigueur en {HYPOTHESES_MAJ} — notamment le
-              taux de prélèvements sociaux applicable aux revenus immobiliers, maintenu à{" "}
-              {pct(FISCALITE.prelevementsSociaux.immobilier)} — susceptibles d'évoluer à chaque
+              taux de prélèvements sociaux, de{" "}
+              {pct(FISCALITE.prelevementsSociaux.immobilier)} sur les revenus fonciers et de{" "}
+              {pct(IMMO.lmnp.psMeuble)} sur les revenus de location meublée — susceptibles d'évoluer à chaque
               loi de finances. Les rendements mentionnés sont des constats passés datés ; les
               performances passées ne préjugent pas des performances futures.
             </p>

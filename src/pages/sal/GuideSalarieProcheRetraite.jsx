@@ -56,12 +56,12 @@ export default function GuideSalarieProcheRetraite() {
             L'espace personnel Info-retraite fournit une estimation indicative globale, qui regroupe la pension de base et les retraites complémentaires de tous les régimes. Elle dépend de l'âge de départ retenu et de la carrière projetée. Elle n'engage pas les caisses : le montant définitif est fixé lors de l'étude du dossier de retraite.
           </Reponse>
           <p>
-            Cette estimation sert de point de départ pour comparer des scénarios. Elle se complète par le <LienSal slug="simulateur-retraite-salarie" /> pour tester plusieurs hypothèses, et par la lecture du <LienSal slug="regime-general-agirc-arrco-salaries" /> pour comprendre ce que recouvrent les deux étages de la pension.
+            Les montants affichés reposent sur les données du compte à la date de l'estimation et sur des hypothèses de poursuite de carrière : ils varient si la carrière, la date de départ ou les paramètres des régimes changent. Cette estimation sert de point de départ pour comparer des scénarios. Elle se complète par le <LienSal slug="simulateur-retraite-salarie" /> pour tester plusieurs hypothèses, et par la lecture du <LienSal slug="regime-general-agirc-arrco-salaries" /> pour comprendre ce que recouvrent les deux étages de la pension.
           </p>
 
           <h2 id="date">Comment choisir sa date de départ ?</h2>
           <Reponse>
-            La date dépend de l'âge légal de sa génération, du nombre de trimestres acquis et de la situation personnelle. Partir sans la durée d'assurance requise entraîne une décote de {RG.decoteParTrimestre.toLocaleString("fr-FR")} % par trimestre manquant, partir plus tard peut donner une surcote. Comparer plusieurs dates chiffrées permet d'arbitrer.
+            La date dépend de l'âge légal de sa génération, du nombre de trimestres acquis et de la situation personnelle. Partir sans la durée d'assurance requise entraîne une décote par trimestre manquant, partir plus tard peut donner une surcote. Comparer plusieurs dates chiffrées permet d'arbitrer.
           </Reponse>
           <Tableau
             colonnes={["Génération", "Âge légal (fiche Service-public F14043)"]}
@@ -85,7 +85,7 @@ export default function GuideSalarieProcheRetraite() {
             Un salarié qui part de lui-même à la retraite peut percevoir une indemnité de départ, dont le montant minimal est fixé par le code du travail ou la convention collective. Elle est en principe soumise à l'impôt sur le revenu et aux cotisations sociales. Son usage (épargne, PER, trésorerie) se prépare avant la perception.
           </Reponse>
           <p>
-            Les modalités d'imposition et les usages possibles sont expliqués dans le guide sur l'<Link to="/guide/indemnite-depart-retraite-impot-que-faire">indemnité de départ à la retraite</Link>. La convention collective et le contrat de travail précisent les montants applicables.
+            Les modalités d'imposition et les usages possibles sont expliqués dans le guide sur l'<Link to="/guide/indemnite-depart-retraite-impot-que-faire">indemnité de départ à la retraite</Link>. Les montants minimaux légaux (code du travail, articles L. 1237-9 et D. 1237-1) dépendent de l'ancienneté, et la convention collective ou le contrat de travail peuvent prévoir davantage : les valeurs en vigueur sont à lire sur service-public.gouv.fr avant de chiffrer un scénario. Un départ à l'initiative de l'employeur (mise à la retraite) suit un régime différent de celui du départ volontaire.
           </p>
 
           <h2 id="epargne">Que devient l'épargne salariale (PEE, PER collectif) ?</h2>
@@ -98,15 +98,15 @@ export default function GuideSalarieProcheRetraite() {
 
           <h2 id="activite">Retraite progressive ou cumul : continuer à travailler ?</h2>
           <Reponse>
-            La retraite progressive permet de réduire son activité (entre {RP.quotiteMin} % et {RP.quotiteMax} % d'un temps complet) en percevant une fraction de la pension, sous conditions d'âge, de trimestres et d'accord de l'employeur. Le cumul emploi-retraite suppose de liquider toutes ses pensions, avec des règles de plafonnement modifiées en 2027.
+            La retraite progressive permet de réduire son activité (entre {RP.quotiteMin} % et {RP.quotiteMax} % d'un temps complet) en percevant une fraction de la pension, sous conditions d'âge, de trimestres et d'accord de l'employeur. Le cumul emploi-retraite suppose de liquider toutes ses pensions, avec des règles de plafonnement qui changent pour les pensions prenant effet à partir du 1er janvier 2027.
           </Reponse>
           <p>
-            Les deux dispositifs ont des conditions, des délais de demande (lettre à l'employeur au moins {RP.delaiReponseEmployeurMois} mois à l'avance pour la retraite progressive) et des effets différents sur les droits acquis. Voir <LienSal slug="cumul-emploi-retraite-salarie" /> et le guide sur la <Link to="/guide/retraite-progressive-demarche-delais-employeur">retraite progressive : démarche et délais</Link>.
+            Les deux dispositifs ont des conditions, des délais de demande (lettre à l'employeur au moins {RP.delaiReponseEmployeurMois} mois à l'avance pour la retraite progressive) et des effets différents sur les droits acquis. Pour les pensions prenant effet à partir de 2027, le cumul est encadré par un seuil annuel de {RP.seuilCumul2027.toLocaleString("fr-FR")} € de revenus d'activité et de remplacement, au-delà duquel la pension est réduite de {RP.tauxReductionAuDela} % du dépassement entre l'âge légal et {RP.ageCumulLibre} ans (règles à reconfirmer sur Service-public avant décision). Voir <LienSal slug="cumul-emploi-retraite-salarie" /> et le guide sur la <Link to="/guide/retraite-progressive-demarche-delais-employeur">retraite progressive : démarche et délais</Link>.
           </p>
 
           <h2 id="calendrier">Quel calendrier suivre ?</h2>
           <Reponse>
-            À l'approche du départ, l'ordre habituel est le suivant : relevé de carrière et corrections, estimation officielle, choix de la date, éventuel rachat, information de l'employeur, dépôt de la demande de retraite, puis décisions sur l'épargne et l'indemnité. Le calendrier précis figure dans le guide sur la demande de retraite.
+            À l'approche du départ, l'ordre habituel est le suivant : relevé de carrière et corrections, estimation officielle, choix de la date, éventuel rachat, information de l'employeur, dépôt de la demande de retraite, puis décisions sur l'épargne et l'indemnité. Le délai de dépôt, compté en mois, figure sur lassuranceretraite.fr.
           </Reponse>
           <Tableau
             colonnes={["Étape", "Ce qu'il y a à faire"]}
@@ -121,7 +121,7 @@ export default function GuideSalarieProcheRetraite() {
             legende="Étapes indicatives ; les délais exacts figurent dans le guide sur la demande de retraite."
           />
           <p>
-            Le calendrier général de préparation est dans <LienSal slug="calendrier-preparation-retraite-salarie" />, et les démarches de dépôt dans le guide sur la <Link to="/guide/demande-de-retraite-demarches-calendrier">demande de retraite</Link>. Selon la situation, un échange avec un professionnel peut aider à relier ces décisions : voir <LienSal slug="offre-preparation-depart-retraite" />.
+            Le repère « moins de {C.horizonAnnees} ans avant le départ » est un cadrage éditorial, pas une règle : certaines démarches (rachat, correction du relevé) demandent davantage de temps, d'autres se font quelques mois avant. Le calendrier général de préparation est dans <LienSal slug="calendrier-preparation-retraite-salarie" />, et les démarches de dépôt dans le guide sur la <Link to="/guide/demande-de-retraite-demarches-calendrier">demande de retraite</Link>. Selon la situation, un échange avec un professionnel peut aider à relier ces décisions : voir <LienSal slug="offre-preparation-depart-retraite" />.
           </p>
 
           <ARetenir

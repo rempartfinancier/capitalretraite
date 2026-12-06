@@ -439,7 +439,13 @@ export default function GuideReconstitutionCarriere() {
             <a href="/simulateur-retraite">simulateur de retraite</a> et notre{" "}
             <a href="/guide/preparer-sa-retraite-guide-complet">guide complet pour préparer sa retraite</a>{" "}
             donnent le cadre ; le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>{" "}
-            aide à articuler carrière et épargne, cas par cas.
+            aide à articuler carrière et épargne, cas par cas. Si une pension du régime général
+            laisse un écart de revenus, la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> est une piste
+            parmi d'autres, avec un risque de perte en capital. Les <a href="/salaries">salariés</a>,
+            les <a href="/independants">indépendants</a> et les{" "}
+            <a href="/professions-liberales">professions libérales</a> relèvent de caisses
+            différentes : chacun dispose d'un espace dédié.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>

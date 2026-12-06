@@ -281,7 +281,16 @@ export default function GuidePeaOuPer() {
             de valeur que si la stratégie globale (objectif, horizon, situation familiale) le
             justifie. Le guide{" "}
             <a href="/guide/meilleure-enveloppe-retraite">quelle est la meilleure enveloppe pour la retraite ?</a>{" "}
-            replace ce duel PEA/PER dans le paysage complet des enveloppes disponibles.
+            replace ce duel PEA/PER dans le paysage complet des enveloppes disponibles. Pour
+            replacer ces choix dans une démarche globale, consultez notre présentation de la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>, testez
+            votre situation avec le <a href="/simulateur-retraite">simulateur retraite</a>{" "}
+            (estimation indicative) ou demandez un <a href="/bilan-retraite">bilan retraite</a>.
+            Les situations des <a href="/salaries">salariés</a>, des{" "}
+            <a href="/independants">indépendants</a> et des{" "}
+            <a href="/professions-liberales">professions libérales</a> y sont traitées
+            séparément. Dans tous les cas, ni le PEA ni le PER ne garantissent un rendement, et le
+            capital investi en actions peut diminuer.
           </p>
           <h2 id="faq">Questions fréquentes</h2>
           <h3>Peut-on ouvrir un PEA et un PER en même temps ?</h3>

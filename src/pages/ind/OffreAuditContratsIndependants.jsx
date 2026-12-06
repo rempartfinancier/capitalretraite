@@ -52,7 +52,7 @@ export default function OffreAuditContratsIndependants() {
       <section className="section">
         <div className="container prose">
           <EnBref>
-            l'audit de contrats s'adresse aux indépendants qui détiennent déjà un Madelin, un PER ou une assurance-vie. Il décrit les frais, les garanties et les conditions de sortie, puis présente les options avec leurs contreparties. Il ne garantit aucun rendement et ne remplace pas un conseil fiscal ou juridique.
+            L'audit de contrats s'adresse aux indépendants qui détiennent déjà un Madelin, un PER ou une assurance-vie. Il décrit les frais, les garanties et les conditions de sortie, puis présente les options avec leurs contreparties. Il ne garantit aucun rendement et ne remplace pas un conseil fiscal ou juridique.
           </EnBref>
           <Sommaire
             items={[
@@ -78,7 +78,7 @@ export default function OffreAuditContratsIndependants() {
             Il s'adresse aux indépendants (artisans, commerçants, gérants majoritaires, micro-entrepreneurs) qui détiennent déjà un ou plusieurs contrats d'épargne retraite ou d'assurance-vie et n'en connaissent plus précisément les frais ou les conditions. Il suppose de fournir les documents du contrat et d'accepter que l'audit décrive des options sans promettre de résultat.
           </Reponse>
           <p>
-            Pour situer le cadre général avant de venir, voyez <LienInd slug="per-madelin-tns-independants">le PER et le Madelin pour un indépendant</LienInd>, <LienInd slug="deduction-fiscale-retraite-independants">la déduction fiscale des versements retraite</LienInd> et <LienInd slug="regime-ssi-base-complementaire-independants">le régime de base et complémentaire des indépendants</LienInd>. Si vous partez de zéro, le <LienInd slug="offre-bilan-retraite-independants">bilan retraite pour indépendants</LienInd> couvre la vue d'ensemble.
+            Pour situer le cadre général avant de venir, voyez <LienInd slug="per-madelin-tns-independants">le PER et le Madelin pour un indépendant</LienInd>, <LienInd slug="deduction-fiscale-retraite-independants">la déduction fiscale des versements retraite</LienInd> et <LienInd slug="regime-ssi-base-complementaire-independants">le régime de base et complémentaire des indépendants</LienInd>. Si vous partez de zéro, le <LienInd slug="offre-bilan-retraite-independants">bilan retraite pour indépendants</LienInd> couvre la vue d'ensemble ; le hub <Link to="/independants">retraite des indépendants</Link> rassemble les guides par statut.
           </p>
 
           <h2 id="checklist">Que vérifie la check-list de l'audit ?</h2>
@@ -116,7 +116,7 @@ export default function OffreAuditContratsIndependants() {
             Le Madelin n'est plus commercialisé depuis le {PL_S11.dateFermetureMadelin}, mais un contrat déjà ouvert peut être conservé ou transféré vers un PER. Les frais, les garanties et l'ancienneté orientent la réflexion : conserver et transférer ont chacun des contreparties, et aucun des deux n'est systématiquement préférable.
           </Reponse>
           <p>
-            Un transfert est encadré : les frais de transfert ne peuvent excéder {PL_S11.fraisTransfertMadelinMaxPct} % de l'épargne accumulée pour un contrat détenu depuis moins de {PL_S11.anneesFraisTransfertMadelin} ans, et le délai de transfert est de {PL_S11.delaiTransfertMadelinMois} mois au maximum. Source : {PL_S11.source}. Le détail est exposé dans notre guide sur <LienInd slug="per-madelin-tns-independants">le PER et le Madelin des indépendants</LienInd> ; une version générale existe aussi : <Link to="/guide/retraite-independants-per-ou-madelin">PER ou Madelin pour les indépendants</Link>.
+            Un transfert est encadré : les frais de transfert ne peuvent excéder {PL_S11.fraisTransfertMadelinMaxPct} % de l'épargne accumulée pour un contrat détenu depuis moins de {PL_S11.anneesFraisTransfertMadelin} ans, et le délai de transfert est de {PL_S11.delaiTransfertMadelinMois} mois au maximum. Source : {PL_S11.source}. Ces conditions sont celles de la fiche officielle citée ; le texte légal et le contrat lui-même font foi, et la situation de chaque contrat se vérifie avant toute décision. Le détail est exposé dans notre guide sur <LienInd slug="per-madelin-tns-independants">le PER et le Madelin des indépendants</LienInd> ; une version générale existe aussi : <Link to="/guide/retraite-independants-per-ou-madelin">PER ou Madelin pour les indépendants</Link>.
           </p>
 
           <h2 id="livrables">Que recevez-vous à l'issue de l'audit ?</h2>

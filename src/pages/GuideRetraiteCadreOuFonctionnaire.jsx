@@ -450,6 +450,12 @@ export default function GuideRetraiteCadreOuFonctionnaire() {
             poser ce cadre. Les exemples ne sont pas des projections, et les performances passées ne
             préjugent pas des performances futures.
           </p>
+          <p>
+            Pour comprendre comment un capital constitué peut compléter les pensions obligatoires,
+            voir <a href="/retraite-par-capitalisation">la retraite par capitalisation</a> ; les
+            salariés du privé trouveront des contenus dédiés dans{" "}
+            <a href="/salaries">l'espace salariés</a>.
+          </p>
 
           <h2 id="plus-loin">Pour aller plus loin</h2>
           <ul>

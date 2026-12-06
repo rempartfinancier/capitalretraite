@@ -547,6 +547,14 @@ export default function GuideDeclarerRachatAvSortiePer() {
             notice officielle ou un conseil fiscal.
           </p>
 
+          <h3>Les prélèvements sociaux sont-ils toujours prélevés au moment du rachat ?</h3>
+          <p>
+            Pas toujours. Sur la part en fonds en euros, ils sont en principe prélevés chaque année
+            lors de l'inscription des intérêts ; sur les unités de compte, ils sont dus au rachat.
+            Seuls les prélèvements non encore acquittés figurent sur l'avis d'opération : c'est
+            pourquoi les montants varient d'un contrat à l'autre.
+          </p>
+
           <h2 id="synthese">Notre analyse, en synthèse</h2>
           <p>
             Déclarer un rachat ou une sortie de PER est surtout une affaire de vérification : le
@@ -563,7 +571,12 @@ export default function GuideDeclarerRachatAvSortiePer() {
             <a href="/strategies/decumulation">la stratégie de décumulation</a>. Si vous voulez
             situer ces retraits dans votre trajectoire,{" "}
             <a href="/bilan-retraite">le bilan retraite gratuit de 15 minutes</a> permet de poser
-            le cadre avant de signer.
+            le cadre avant de signer. Ces retraits s'inscrivent aussi dans un projet plus large de{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>, que le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a> permet d'estimer ; les
+            professions libérales, les indépendants et les salariés ont chacun un espace dédié :{" "}
+            <a href="/professions-liberales">professions libérales</a>,{" "}
+            <a href="/independants">indépendants</a>, <a href="/salaries">salariés</a>.
           </p>
 
           <h2 id="aller-plus-loin">Pour aller plus loin</h2>

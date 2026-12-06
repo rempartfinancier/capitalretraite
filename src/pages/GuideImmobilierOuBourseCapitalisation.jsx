@@ -330,11 +330,10 @@ export default function GuideImmobilierOuBourseCapitalisation() {
             prix de part baisse ({euros(s[0].total)}). Dans le scénario médian, l'écart entre
             bourse et locatif direct est de {euros(mediane(b).net20 - mediane(d).total)}. Ce
             classement tient à nos hypothèses : un rendement brut en bourse de {pct(b[0].brut)} et
-            non {pct(b[1].brut)} suffit à changer le résultat. Deux constats ressortent.
-            Le locatif direct, après vacance, charges, gestion et impôt, rapporte{" "}
+            non {pct(b[1].brut)} suffit à changer le résultat. Le locatif direct, après vacance, charges, gestion et impôt, rapporte{" "}
             {fmt(rendementNetDirect)} % net par an du capital engagé ({euros(loyerNetApresImpot)}{" "}
             par an) ; la SCPI classique démarre avec {pct(S.fraisSouscriptionPct)} de moins, ce
-            qui pèse sur {an} ans.
+            qui pèse sur {an} ans. Trois points expliquent l'essentiel des écarts :
           </p>
           <ol>
             <li>Frais : les frais d'entrée de la SCPI et du notaire sont payés tout de suite, ceux de l'ETF s'étalent.</li>
@@ -509,8 +508,7 @@ export default function GuideImmobilierOuBourseCapitalisation() {
           <p>
             Pour tester vos propres hypothèses, le <a href="/simulateur-retraite">simulateur de retraite</a>{" "}
             est un point de départ, et le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>{" "}
-            permet de poser le cadre, sans engagement.
-          </p>
+            permet de poser le cadre, sans engagement. Selon votre statut, les enveloppes disponibles et la fiscalité diffèrent : voir les espaces <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et <a href="/professions-liberales">professions libérales</a>. </p>
 
           <LiensConnexes
             liens={[

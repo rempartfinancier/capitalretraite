@@ -47,7 +47,7 @@ export default function GuideSocieteExercice() {
             ]}
           />
           <p>
-            Les professions réglementées ont des formes de société dédiées (SELARL, SELAS, SELASU) et des règles de détention du capital propres à leur ordre. La SASU « classique » vise surtout les activités non réglementées, par exemple de conseil. Pour les situations de consultants et de freelances, voir <LienPL slug="consultants-freelances-retraite-cipav" />, et pour les avocats, <LienPL slug="avocats-retraite-cnbf" />.
+            Les professions réglementées ont des formes de société dédiées (SELARL, SELAS, SELASU) et des règles de détention du capital propres à leur ordre. La SASU « classique » vise surtout les activités non réglementées, par exemple de conseil ; pour une profession réglementée, la faisabilité dépend des règles de l'ordre concerné, à vérifier auprès de lui. Pour les situations de consultants et de freelances, voir <LienPL slug="consultants-freelances-retraite-cipav" />, et pour les avocats, <LienPL slug="avocats-retraite-cnbf" />.
           </p>
 
           <h2 id="remuneration">Rémunération ou dividendes : quel effet sur la retraite ?</h2>
@@ -58,7 +58,7 @@ export default function GuideSocieteExercice() {
             Choisir de se rémunérer peu pour privilégier les dividendes peut réduire les cotisations payées aujourd'hui, mais aussi les droits acquis pour la pension, ainsi que la protection invalidité-décès, qui dépend souvent du revenu cotisé. À l'inverse, une rémunération plus élevée augmente la charge sociale immédiate. Le montant de la pension obtenue en contrepartie dépend du régime et de la carrière : voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />.
           </p>
           <p>
-            Chaque option a ses contreparties : la rémunération est déductible du résultat de la société mais soumise à cotisations ; les dividendes sont versés après impôt sur les sociétés pour une société à l'IS. Ces effets se chiffrent cas par cas avec un expert-comptable.
+            Chaque option a ses contreparties : la rémunération est déductible du résultat de la société mais soumise à cotisations ; les dividendes sont versés après impôt sur les sociétés pour une société à l'IS. Les prélèvements sociaux applicables aux dividendes évoluent d'une loi de financement à l'autre : ils se vérifient sur impots.gouv.fr avant toute décision. Ces effets se chiffrent cas par cas avec un expert-comptable.
           </p>
 
           <h2 id="dix-pour-cent">Que prévoit la règle des 10 % du capital ?</h2>
@@ -66,15 +66,15 @@ export default function GuideSocieteExercice() {
             Pour le gérant majoritaire de SARL ou de SELARL et l'associé unique d'EURL, la part des dividendes supérieure à {C.seuilDividendesCotisationsPct} % du capital social entre dans l'assiette des cotisations sociales. Le capital s'entend avec les primes d'émission et les sommes en compte courant d'associé, parts du conjoint et des enfants mineurs comprises, selon l'Urssaf.
           </Reponse>
           <p>
-            Cette règle est prévue par l'article L. 131-6 du Code de la sécurité sociale. La fraction qui ne dépasse pas ce seuil n'est pas soumise aux cotisations d'indépendant, mais reste imposée comme revenu de capitaux mobiliers. La part excédentaire se déclare dans la déclaration de revenus des indépendants. Elle ne concerne pas le président d'une SAS ou d'une SASU, assimilé salarié.
+            Cette règle est prévue par l'article L. 131-6 du Code de la sécurité sociale (texte consultable sur Légifrance). La fraction qui ne dépasse pas ce seuil n'est pas soumise aux cotisations d'indépendant, mais reste imposée comme revenu de capitaux mobiliers. La part excédentaire se déclare dans la déclaration de revenus des indépendants. Elle ne concerne pas le président d'une SAS ou d'une SASU, assimilé salarié.
           </p>
 
           <h2 id="per">Le PER du dirigeant dépend-il de la rémunération ?</h2>
           <Reponse>
-            Le plafond de déduction des versements sur un PER se calcule sur les revenus d'activité professionnelle, soit {PER_PLAFOND.tauxRevenusActivite} % des revenus de l'année précédente dans la limite de {PER_PLAFOND.multiplePassMaximum} PASS, avec un plancher. Les dividendes, revenus de capitaux mobiliers, n'en font pas partie. Une rémunération faible réduit donc la capacité de déduction.
+            Le plafond de déduction des versements sur un PER se calcule sur les revenus d'activité professionnelle, soit {PER_PLAFOND.tauxRevenusActivite} % des revenus de l'année précédente dans la limite de {PER_PLAFOND.multiplePassMaximum} PASS, avec un plancher. Les dividendes, revenus de capitaux mobiliers, n'en font pas partie selon la définition retenue par l'administration (service-public.fr). Une rémunération faible réduit donc la capacité de déduction.
           </Reponse>
           <p>
-            Pour un travailleur indépendant, la base est le bénéfice professionnel et non un salaire ; les règles de calcul propres aux indépendants et le report des plafonds non utilisés sont détaillés dans <LienPL slug="per-madelin-liberaux" /> et <LienPL slug="deduction-fiscale-retraite-liberaux" />. Un PER comporte des risques : les sommes sont en principe bloquées jusqu'à la retraite, hors cas de déblocage anticipé, la sortie est imposée, et les unités de compte peuvent perdre de la valeur. L'économie d'impôt dépend de la tranche marginale et n'est pas un rendement.
+            Pour un travailleur indépendant, la base est le bénéfice professionnel et non un salaire ; pour un dirigeant à l'IS, c'est la rémunération. Les modalités exactes se vérifient dans la documentation de l'administration fiscale (BOFiP) ou auprès de l'expert-comptable ; les règles de calcul propres aux indépendants et le report des plafonds non utilisés sont détaillés dans <LienPL slug="per-madelin-liberaux" /> et <LienPL slug="deduction-fiscale-retraite-liberaux" />. Un PER comporte des risques : les sommes sont en principe bloquées jusqu'à la retraite, hors cas de déblocage anticipé, la sortie est imposée, et les unités de compte peuvent perdre de la valeur. L'économie d'impôt dépend de la tranche marginale et n'est pas un rendement.
           </p>
           <p>
             Pour comparer le PER avec d'autres solutions, voir aussi notre guide <a href="/guide/retraite-independants-per-ou-madelin">PER ou Madelin pour les indépendants</a>.
@@ -85,7 +85,7 @@ export default function GuideSocieteExercice() {
             Les contrats Madelin sont fermés aux nouvelles souscriptions depuis le {C.madelinFermetureDate} : les contrats existants se poursuivent ou peuvent être transférés vers un PER. Un contrat de type article 83 est un dispositif collectif d'entreprise mis en place par acte juridique ; son accès pour un dirigeant dépend de son statut social.
           </Reponse>
           <p>
-            Pour un dirigeant assimilé salarié, un dispositif collectif peut s'envisager si la société le met en place pour une catégorie de bénéficiaires définie objectivement. Pour un gérant travailleur indépendant, les versements passent désormais par le PER individuel. Cette question relève de l'analyse du statut du dirigeant et de l'acte de mise en place : elle se traite avec l'expert-comptable ou l'assureur.
+            Pour un dirigeant assimilé salarié, un dispositif collectif de type article 83 peut s'envisager si la société le met en place pour une catégorie de bénéficiaires définie objectivement. Pour un gérant travailleur indépendant, les versements passent désormais par le PER individuel. Cette question relève de l'analyse du statut du dirigeant et de l'acte de mise en place : elle se traite avec l'expert-comptable ou l'assureur.
           </p>
 
           <h2 id="limites">Pourquoi aucune structure n'est « idéale » ?</h2>

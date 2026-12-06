@@ -12,10 +12,10 @@ export default function GuidePensionTauxRemplacementSalaries() {
   const ecartFH = Math.round(((C.pensionRegimeGeneralHommes - C.pensionRegimeGeneralFemmes) / C.pensionRegimeGeneralHommes) * 100);
 
   const r1 = `Fin ${C.anneeDonnees}, la DREES chiffre la pension brute moyenne de droit direct à ${eur(C.pensionTousRetraites)} par mois pour l'ensemble des retraités et à ${eur(C.pensionRegimeGeneral)} pour ceux relevant du régime général à titre principal. Ce sont des montants bruts, avant prélèvements, issus de carrières très variées.`;
-  const r2 = `Le taux de remplacement rapporte la pension au revenu d'activité. Le COR le calcule en net : première pension nette rapportée au dernier salaire net. D'autres sources le calculent en brut, ou sur le revenu moyen de carrière. Un chiffre sans sa définition, son année et son profil de carrière ne se compare pas.`;
+  const r2 = `Le taux de remplacement rapporte la pension au revenu d'activité. Le COR le calcule en net : première pension nette rapportée au dernier salaire net d'activité. D'autres sources le calculent en brut, ou sur le revenu moyen de carrière. Un chiffre sans sa définition, son année et son profil de carrière ne se compare pas.`;
   const r3 = `Dans les cas types du COR (rapport de juin 2026, génération ${C.corGeneration}, départ à l'âge d'ouverture des droits), le taux de remplacement net est de ${nf(C.corNonCadre, 1)} % pour un non-cadre du privé et de ${nf(C.corCadre, 1)} % pour un cadre. Ce sont des cas types de carrière complète, pas des moyennes observées.`;
   const r4 = `La pension de base et une partie de la complémentaire s'appuient sur la part du salaire située sous le plafond de la sécurité sociale. Un cadre dont le salaire dépasse ce plafond voit donc la part supérieure ouvrir moins de droits, ce qui abaisse son taux rapporté au dernier salaire, sans que sa pension soit plus faible en euros.`;
-  const r5 = `Selon la DREES, la pension brute moyenne du régime général est de ${eur(C.pensionRegimeGeneralFemmes)} par mois pour les femmes et de ${eur(C.pensionRegimeGeneralHommes)} pour les hommes (fin ${C.anneeDonnees}), soit un écart d'environ ${ecartFH} %. Il reflète des carrières plus courtes, davantage de temps partiel et des salaires plus faibles.`;
+  const r5 = `Selon la DREES, la pension brute moyenne du régime général est de ${eur(C.pensionRegimeGeneralFemmes)} par mois pour les femmes et de ${eur(C.pensionRegimeGeneralHommes)} pour les hommes (fin ${C.anneeDonnees}), soit un écart d'environ ${ecartFH} %. Il tient notamment à des carrières plus courtes, au temps partiel et à des salaires plus faibles.`;
   const r6 = `Les moyennes mélangent des carrières complètes et incomplètes, des générations, des régimes et des durées de retraite différents ; elles ne disent rien d'un parcours individuel. Elles servent de repère statistique, pas d'objectif. Seules les estimations officielles fondées sur la carrière réelle donnent une indication personnelle.`;
 
   return (
@@ -79,7 +79,7 @@ export default function GuidePensionTauxRemplacementSalaries() {
             legende="COR, rapport annuel de juin 2026, tableau 3.3, scénario de référence. Cas types de carrière complète : ce ne sont ni des moyennes observées ni des projections personnelles."
           />
           <p>
-            Pour le détail de chaque situation, voir <LienSal slug="non-cadres-retraite-salaries-prive" /> et <LienSal slug="cadres-retraite-agirc-arrco-epargne" />. Les hypothèses du scénario de référence du COR peuvent être révisées d'un rapport à l'autre.
+            Les pensions moyennes distinguées par catégorie (cadre ou non-cadre) ne sont pas reprises ici, faute de fiche officielle confirmée à ce jour. Pour le détail de chaque situation, voir <LienSal slug="non-cadres-retraite-salaries-prive" /> et <LienSal slug="cadres-retraite-agirc-arrco-epargne" />. Les hypothèses du scénario de référence du COR peuvent être révisées d'un rapport à l'autre.
           </p>
 
           <h2 id="ecart-cadre">Pourquoi le taux de remplacement d'un cadre est-il plus faible ?</h2>
@@ -91,7 +91,7 @@ export default function GuidePensionTauxRemplacementSalaries() {
           <h2 id="femmes">Quel écart entre les pensions des femmes et des hommes ?</h2>
           <Reponse>{r5}</Reponse>
           <p>
-            Cet écart porte sur la pension de droit direct. Il se réduit en partie lorsqu'on ajoute la pension de réversion, plus souvent perçue par les femmes, et lorsque l'on se limite aux carrières complètes. Les majorations pour enfants, les trimestres liés à la maternité ou à l'éducation des enfants et le temps partiel influent aussi sur le résultat individuel.
+            Cet écart porte sur la pension de droit direct. Il peut se réduire lorsqu'on ajoute la pension de réversion, plus souvent perçue par les femmes, et lorsque l'on se limite aux carrières complètes. Les majorations pour enfants, les trimestres liés à la maternité ou à l'éducation des enfants et le temps partiel influent aussi sur le résultat individuel.
           </p>
 
           <h2 id="limites">Quelles sont les limites des pensions moyennes ?</h2>

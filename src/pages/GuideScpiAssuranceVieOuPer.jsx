@@ -414,7 +414,7 @@ export default function GuideScpiAssuranceVieOuPer() {
             l'argent du plan.
           </p>
           <p>
-            Autre point à vérifier : la déductibilité des versements, qui dépend de la situation
+            Autre point à examiner : la déductibilité des versements, qui dépend de la situation
             fiscale et du plafond personnel, et la fiscalité de la sortie, qui peut être
             défavorable ou favorable selon le revenu de l'époque. Ces calculs sont traités dans
             nos guides sur le{" "}
@@ -445,7 +445,7 @@ export default function GuideScpiAssuranceVieOuPer() {
             </li>
             <li>
               <strong>À qui reviennent les sommes au décès, et sous quelles conditions ?</strong>{" "}
-              Clause bénéficiaire ou succession, à vérifier avec un notaire.
+              Clause bénéficiaire ou succession : un notaire peut le confirmer.
             </li>
           </ol>
           <p>
@@ -490,12 +490,22 @@ export default function GuideScpiAssuranceVieOuPer() {
             Le contrat permet en principe de demander un rachat, mais le délai et les conditions
             dépendent de l'assureur et de la liquidité de la SCPI. Rien n'est garanti.
           </p>
+          <h3>Que devient une SCPI détenue en contrat au décès du souscripteur ?</h3>
+          <p>
+            Les capitaux du contrat sont transmis aux bénéficiaires désignés dans la clause, avec
+            le régime fiscal propre à l'assurance-vie, et non selon les règles de la succession
+            des parts détenues en direct. Les conditions exactes figurent dans la notice.
+          </p>
           <h3>Quelle est la meilleure solution pour préparer sa retraite ?</h3>
           <p>
             Il n'existe pas de réponse universelle. Elle dépend de votre horizon, de votre
             fiscalité, de vos besoins de revenus et de votre tolérance au risque. Notre{" "}
             <a href="/simulateur-retraite">simulateur de retraite</a> et notre{" "}
-            <a href="/bilan-retraite">bilan retraite</a> aident à poser le cadre.
+            <a href="/bilan-retraite">bilan retraite</a> aident à poser le cadre ; pour la vue
+            d'ensemble, voir la page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>. Selon votre
+            statut : <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a>,{" "}
+            <a href="/professions-liberales">professions libérales</a>.
           </p>
 
           <h2 id="synthese">Notre analyse, en synthèse</h2>

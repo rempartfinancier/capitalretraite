@@ -248,6 +248,38 @@ export default function Home() {
 
       <BlocLiberaux />
 
+      {/* TROIS ESPACES PAR SITUATION PROFESSIONNELLE */}
+      <section className="section">
+        <div className="container">
+          <span className="eyebrow">Selon votre situation</span>
+          <h2>Trois espaces selon votre statut professionnel</h2>
+          <p style={{ maxWidth: "640px" }}>
+            Les régimes obligatoires, les cotisations et les enveloppes disponibles diffèrent selon
+            le statut. Chaque espace rassemble des guides et des comparatifs adaptés.
+          </p>
+          <div className="card-grid">
+            <Link to="/professions-liberales" className="card">
+              <span className="card-kicker">Espace 1</span>
+              <h3>Professions libérales</h3>
+              <p>Caisses autonomes, revenus variables, exercice en société : notre cœur de métier historique.</p>
+              <span className="card-more">Ouvrir l'espace →</span>
+            </Link>
+            <Link to="/independants" className="card">
+              <span className="card-kicker">Espace 2</span>
+              <h3>Indépendants</h3>
+              <p>Artisans, commerçants, micro-entrepreneurs, dirigeants : régime des indépendants, PER et Madelin.</p>
+              <span className="card-more">Ouvrir l'espace →</span>
+            </Link>
+            <Link to="/salaries" className="card">
+              <span className="card-kicker">Espace 3</span>
+              <h3>Salariés</h3>
+              <p>Régime général et Agirc-Arrco, épargne salariale, PER : compléter ses pensions.</p>
+              <span className="card-more">Ouvrir l'espace →</span>
+            </Link>
+          </div>
+        </div>
+      </section>
+
       {/* RÉASSURANCE */}
       <section className="section section-ivoire">
         <div className="container">
@@ -255,7 +287,7 @@ export default function Home() {
           <h2>Un site qui montre son travail</h2>
           <ConfianceBloc />
           <p style={{ marginTop: "1.5rem" }}>
-            Notre cabinet de conseil patrimonial global :{" "}
+            Ce site s'inscrit dans l'écosystème du cabinet de conseil patrimonial global{" "}
             <a href="https://rempartfinancier.fr" target="_blank" rel="noopener noreferrer">
               Le Rempart Financier
             </a>

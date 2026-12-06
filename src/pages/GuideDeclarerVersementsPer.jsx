@@ -282,8 +282,7 @@ export default function GuideDeclarerVersementsPer() {
             Oui : vous pouvez ne pas déduire un versement, par exemple si votre TMI actuelle est
             basse ou nulle. Dans ce cas, la part de capital correspondante n'est pas imposée à la
             sortie ; seuls les gains le sont. L'option doit être exercée auprès de l'organisme
-            au plus tard lors du versement, et elle est irrévocable (Code monétaire et
-            financier, art. L. 224-20) : à défaut, le versement relève du régime déductible. Le
+            au plus tard lors du versement, et elle est irrévocable : à défaut, le versement relève du régime déductible. Le
             versement non déduit n'est alors pas reporté dans la case de la déclaration.
             Conservez les pièces prouvant la nature non déduite des versements jusqu'à la
             liquidation.
@@ -408,6 +407,14 @@ export default function GuideDeclarerVersementsPer() {
             seuls leurs gains le seront. Conservez les justificatifs.
           </p>
 
+          <h3>Un indépendant déclare-t-il ses versements PER de la même façon qu'un salarié ?</h3>
+          <p>
+            Le principe est le même (report dans la 2042 de l'année du versement), mais les cases
+            et le calcul du plafond diffèrent, car le plafond d'un non-salarié repose sur son
+            bénéfice. Consultez les pages de l'espace{" "}
+            <a href="/independants">indépendants</a> et la notice de l'année avant de déclarer.
+          </p>
+
           <h3>Combien de temps garder les justificatifs ?</h3>
           <p>
             Au moins trois ans pour les versements déduits, et jusqu'à la liquidation du plan
@@ -440,6 +447,8 @@ export default function GuideDeclarerVersementsPer() {
             <li><a href="/guide/fiscalite-sortie-per">Fiscalité de la sortie du PER</a></li>
             <li><a href="/guide/per-ou-assurance-vie-selon-age-et-tmi">PER ou assurance-vie selon l'âge et la TMI</a></li>
             <li><a href="/simulateur-retraite">Simulateur de retraite</a></li>
+            <li><a href="/retraite-par-capitalisation">Retraite par capitalisation : principes et enveloppes</a></li>
+            <li><a href="/salaries">Espace salariés</a> · <a href="/independants">Espace indépendants</a></li>
             <li><a href="/guide/preparer-sa-retraite-guide-complet">Préparer sa retraite : le guide complet</a></li>
           </ul>
 

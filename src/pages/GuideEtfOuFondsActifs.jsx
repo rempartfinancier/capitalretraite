@@ -21,6 +21,13 @@ export default function GuideEtfOuFondsActifs() {
             existe de bons ETF, de mauvais ETF, de bons fonds actifs et des fonds actifs qui ne
             justifient pas leur prix — et le distinguer demande de sortir du slogan.
           </p>
+          <p>
+            Ce guide s'adresse à qui prépare sa <a href="/retraite-par-capitalisation">retraite par
+            capitalisation</a> (PER, assurance-vie, PEA) et doit choisir les supports logés dans
+            ces enveloppes. Il compare les deux familles sur les frais, la diversification réelle,
+            la protection en cas de baisse et la lisibilité, sans promettre de rendement : tout
+            support actions comporte un risque de perte en capital.
+          </p>
           <div className="resume-executif">
             <p>
               <strong>L'essentiel :</strong> pour la plupart des épargnants, l'ETF à bas coût est
@@ -80,9 +87,9 @@ export default function GuideEtfOuFondsActifs() {
               SPIVA (S&amp;P Indices Versus Active, publiées par S&amp;P Dow Jones Indices)
             </a>
             , qui font référence sur le sujet — <strong>le pourcentage exact varie selon la zone
-            géographique, la classe d'actifs et le millésime du rapport, et doit être vérifié dans
-            l'édition SPIVA la plus récente avant toute citation précise</strong>. La tendance de
-            fond, elle, est constante depuis que ces études existent : la majorité des fonds
+            géographique, la classe d'actifs, l'horizon et le millésime du rapport</strong> ; nous
+            ne le reproduisons pas ici, et il se lit dans l'édition SPIVA la plus récente. La
+            tendance de fond, elle, se retrouve dans les éditions successives depuis que ces études existent : la majorité des fonds
             actifs, en moyenne et dans la durée, ne battent effectivement pas leur indice net de
             frais.
           </p>
@@ -111,28 +118,15 @@ export default function GuideEtfOuFondsActifs() {
             indice. Ce constat porte, comme toujours, sur des données passées : les performances
             passées ne préjugent jamais des performances futures.
           </p>
-          <div className="note">
-            <p>
-              <strong>Chiffres à vérifier avant publication :</strong> le pourcentage précis de
-              gérants sous-performants selon les rapports{" "}
-              <a href="https://www.spglobal.com/spdji/en/research-insights/spiva/" target="_blank" rel="noopener noreferrer">
-                SPIVA
-              </a>{" "}
-              (S&amp;P Dow Jones Indices) n'est volontairement pas cité en valeur exacte dans cet
-              article — il varie selon la zone géographique, la classe d'actifs et le millésime du
-              rapport, et doit être confirmé à la source avant toute publication d'un chiffre
-              précis.
-            </p>
-          </div>
-
           <h2 id="limites-etf">Les limites réelles de l'ETF : concentration, baisses de marché, absence de stratégie</h2>
           <p>
             Répliquer un indice, c'est acheter tout l'indice sans discernement : les entreprises
             en forte croissance comme celles en déclin, dans les proportions que l'indice leur
             attribue. Un ETF ne trie pas. Cette absence de tri a une conséquence concrète sur la
             diversification réelle obtenue : les grands indices actions mondiales sont aujourd'hui
-            concentrés à hauteur d'environ 70 % sur les États-Unis (composition constatée en{" "}
-            {HYPOTHESES_MAJ}, à vérifier et à dater précisément selon le fournisseur d'indice).
+            concentrés à hauteur de plus de 60 % sur les États-Unis (estimation en ordre de grandeur,{" "}
+            {HYPOTHESES_MAJ} ; la part exacte varie selon l'indice et la date de la fiche publiée par
+            son fournisseur).
             Acheter « le monde » via un seul ETF revient donc, dans les faits, à parier
             massivement sur une seule zone économique.
           </p>
@@ -257,7 +251,13 @@ export default function GuideEtfOuFondsActifs() {
             <a href="/guide/meilleure-enveloppe-retraite">
               comparatif des enveloppes retraite
             </a>
-            .
+            . Pour mesurer l'effet des frais sur un horizon donné, vous pouvez tester des hypothèses dans le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a> ; un{" "}
+            <a href="/bilan-retraite">bilan retraite de 15 minutes</a> permet d'en discuter. Les
+            indépendants et les professions libérales retrouvent ces arbitrages dans leurs espaces
+            dédiés (<a href="/independants">indépendants</a>,{" "}
+            <a href="/professions-liberales">professions libérales</a>), et les salariés dans l'
+            <a href="/salaries">espace salariés</a>.
           </p>
 
           <h2 id="faq">Questions fréquentes</h2>

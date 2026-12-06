@@ -26,7 +26,8 @@ export default function GuideDeductionFiscaleLiberaux() {
             Pour les versements de 2026, la règle générale du PER retient {pct(PER_PLAFOND.tauxRevenusActivite)} des revenus d'activité
             de 2025, limités à {PER_PLAFOND.multiplePassMaximum} PASS, avec un plafond compris entre {euros(plancher)} et {euros(maximum)}.
             Les plafonds non utilisés sont reportables. La déduction diffère l'impôt sans l'effacer : il est dû à la sortie. Sources
-            officielles consultées en décembre 2026 ; les indépendants ont des règles particulières.
+            officielles consultées en décembre 2026 ; les indépendants ont des règles particulières. Information générale, non personnalisée :
+            retrouvez l'ensemble de l'espace <a href="/professions-liberales">professions libérales</a>.
           </EnBref>
           <Sommaire
             items={[
@@ -53,7 +54,7 @@ export default function GuideDeductionFiscaleLiberaux() {
           <h2 id="cotisations">Quelles cotisations retraite un libéral peut-il déduire ?</h2>
           <Reponse>
             Deux familles existent. Les cotisations aux régimes obligatoires de sa caisse (base, complémentaire, selon la profession) viennent
-            en principe réduire son bénéfice imposable comme charges sociales. L'épargne retraite facultative, comme le PER, relève d'un
+            réduire son bénéfice imposable : ce sont des charges sociales obligatoires, dont le traitement exact dépend du régime d'imposition (à confirmer avec son comptable). L'épargne retraite facultative, comme le PER, relève d'un
             plafond distinct, calculé à partir du bénéfice de l'année précédente.
           </Reponse>
           <p>
@@ -82,10 +83,15 @@ export default function GuideDeductionFiscaleLiberaux() {
           <p>
             Pour un travailleur non salarié, la doctrine fiscale (BOFiP BOI-IR-BASE-20-50-20) précise que le bénéfice de référence est le
             bénéfice imposable de l'année précédente, après déduction des cotisations visées à l'article 154 bis du CGI, et que les
-            cotisations d'épargne retraite déjà déduites du bénéfice viennent en diminution du plafond disponible. Une option permet aussi
-            de déduire certains versements du bénéfice professionnel plutôt que du revenu global. Ces règles sont techniques : le plafond
+            cotisations d'épargne retraite déjà déduites du bénéfice viennent en diminution du plafond disponible. Le CGI prévoit en outre,
+            pour les indépendants, une composante supplémentaire de plafond sur la fraction du bénéfice comprise entre 1 et 8 PASS
+            (article 154 bis, BOFiP 1098-PGP) : son taux et son assiette ne sont pas reproduits ici et se lisent dans la notice annuelle
+            de l'administration. Une option permet aussi de déduire certains versements du bénéfice professionnel plutôt que du revenu global. Ces règles sont techniques : le plafond
             personnalisé figure sur l'avis d'impôt, et un calcul sur le cas réel reste nécessaire. Le versement de fin d'année est détaillé
-            dans <a href="/guide/plafond-per-versement-avant-31-decembre-2026">le guide sur le plafond PER 2026</a>.
+            dans <a href="/guide/plafond-per-versement-avant-31-decembre-2026">le guide sur le plafond PER 2026</a>. Côté déclaration, le montant
+            déduit se reporte dans les cases dédiées de la déclaration de revenus (la numérotation change d'une année sur l'autre, voir la
+            notice) et, pour l'option « bénéfice professionnel », dans la déclaration de résultats ; la démarche pas à pas est décrite dans
+            <a href="/guide/declarer-versements-per-impots-case-6ns"> notre guide sur la case 6NS</a>.
           </p>
 
           <h2 id="report">Que devient un plafond non utilisé ?</h2>
@@ -97,7 +103,7 @@ export default function GuideDeductionFiscaleLiberaux() {
           <p>
             Ce mécanisme intéresse les libéraux dont les revenus varient d'une année à l'autre : une année de revenus modestes laisse
             parfois du plafond disponible pour une année plus favorable. Le report ne crée aucun droit à rendement et n'oblige à aucun
-            versement. Les couples mariés ou pacsés peuvent, sur demande, mutualiser leur plafond (BOFiP BOI-IR-BASE-20-50-30).
+            versement. Les couples mariés ou pacsés peuvent, sur demande, mutualiser leur plafond (BOFiP BOI-IR-BASE-20-50-30, que nous citons d'après le BOFiP 1124 et que nous vous invitons à lire dans sa version en vigueur).
           </p>
 
           <h2 id="tmi">Quelle économie d'impôt apporte un versement, selon la TMI ?</h2>
@@ -107,7 +113,7 @@ export default function GuideDeductionFiscaleLiberaux() {
             tranche qu'on ne connaît pas d'avance.
           </Reponse>
           <Tableau
-            legende="Illustration pédagogique, pas une projection : hypothèses de profil, hors prélèvements sociaux et gains"
+            legende="Illustration pédagogique (hypothèses de décembre 2026), pas une projection : hypothèses de profil, hors prélèvements sociaux et gains"
             colonnes={["Hypothèse", "Valeur"]}
             lignes={[
               ["Revenu d'activité retenu (année précédente)", euros(C.exempleRevenuRetenu)],
@@ -171,7 +177,7 @@ export default function GuideDeductionFiscaleLiberaux() {
             sources={[
               { label: "Service-public.gouv.fr — Plan d'épargne retraite (PER), fiche F34982", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F34982" },
               { label: "BOFiP — BOI-IR-BASE-20-50-20, plafond de déduction des cotisations d'épargne retraite", url: "https://bofip.impots.gouv.fr/bofip/1124-PGP.html" },
-              { label: "Légifrance — Code général des impôts, article 163 quatervicies", url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043662033" },
+              { label: "Légifrance — Code général des impôts (rechercher l'article 163 quatervicies)", url: "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069577" },
             ]}
             consultees="décembre 2026"
           />
@@ -186,6 +192,7 @@ export default function GuideDeductionFiscaleLiberaux() {
             ]}
             autres={[
               ["/simulateur-retraite", "Simulateur retraite"],
+              ["/bilan-retraite", "Faire un bilan retraite"],
               ["/guide/declarer-versements-per-impots-case-6ns", "Déclarer ses versements PER (case 6NS)"],
             ]}
           />

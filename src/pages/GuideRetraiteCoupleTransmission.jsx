@@ -94,9 +94,9 @@ export default function GuideRetraiteCoupleTransmission() {
           <div className="resume-executif">
             <p>
               <strong>L'essentiel :</strong> en couple, l'épargne retraite se pilote à deux niveaux.
-              Pendant la vie active, les versements sur un PER gagnent à être pensés selon la tranche
-              marginale d'imposition de chacun, les plafonds pouvant être mutualisés entre conjoints
-              soumis à imposition commune. À la retraite, l'abattement annuel sur les gains d'une
+              Pendant la vie active, les versements sur un PER se pensent selon la tranche marginale
+              d'imposition du foyer (commune aux époux et partenaires de Pacs) et selon les plafonds
+              de chacun, mutualisables entre conjoints soumis à imposition commune. À la retraite, l'abattement annuel sur les gains d'une
               assurance-vie de plus de huit ans passe de {euros(F.avAbattementAnnuelSeul)} à{" "}
               {euros(F.avAbattementAnnuelCouple)} pour un couple. Au décès, ce sont la clause
               bénéficiaire, le régime matrimonial et la pension de réversion qui décident de qui
@@ -106,9 +106,9 @@ export default function GuideRetraiteCoupleTransmission() {
 
           <p>
             Prenons une situation illustrative et composite, qui ne correspond à aucun cas réel :
-            Hélène et Marc, mariés, ont une cinquantaine d'années. Elle est cadre et se situe dans
-            une tranche d'imposition élevée ; il travaille à temps partiel et se situe dans une
-            tranche plus basse. Ils ont deux enfants, un PER ouvert au nom d'Hélène, une
+            Hélène et Marc, mariés, ont une cinquantaine d'années. Elle est cadre ; il travaille à
+            temps partiel, avec des revenus et des droits à retraite plus modestes. Ils forment un
+            seul foyer fiscal, donc une seule tranche marginale d'imposition. Ils ont deux enfants, un PER ouvert au nom d'Hélène, une
             assurance-vie à chacun, et une question simple : qui doit épargner où, et que devient
             tout cela si l'un des deux disparaît avant l'autre ?
           </p>
@@ -459,6 +459,8 @@ export default function GuideRetraiteCoupleTransmission() {
             les performances passées ne préjugent pas des performances futures.
           </p>
           <p>
+            Pour situer le rôle d'un capital constitué dans cet ensemble, voir{" "}
+            <a href="/retraite-par-capitalisation">la retraite par capitalisation</a>.
             Si vous souhaitez poser ce cadre à deux, le{" "}
             <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à réunir les
             données et à identifier les points à vérifier ; il ne remplace pas l'avis d'un notaire

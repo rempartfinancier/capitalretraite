@@ -532,9 +532,14 @@ export default function GuideTransfererPea() {
           <p>
             Si le transfert est décidé, la question suivante est de savoir quoi mettre dans le PEA
             : voir <a href="/guide/etf-ou-fonds-actifs">ETF ou fonds actifs</a>. Et si vous
-            hésitez sur le rôle du PEA dans votre retraite, le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à poser ce
-            cadre avant toute décision.
+            hésitez sur le rôle du PEA dans votre retraite, découvrez d'abord la logique de la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>, testez votre
+            situation avec le <a href="/simulateur-retraite">simulateur retraite</a>, puis
+            utilisez le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> pour
+            poser ce cadre avant toute décision. Les{" "}
+            <a href="/independants">indépendants</a>, les{" "}
+            <a href="/professions-liberales">professions libérales</a> et les{" "}
+            <a href="/salaries">salariés</a> disposent chacun d'un espace dédié.
           </p>
 
           <h2 id="aller-plus-loin">Pour aller plus loin</h2>

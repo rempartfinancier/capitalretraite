@@ -67,7 +67,7 @@ export default function GuideCalendrierPreparation() {
             Vers 40 ans, la priorité est de consulter son relevé de carrière sur Info-retraite et de repérer les périodes manquantes ou incomplètes : employeurs oubliés, années de CDD ou d'intérim, trimestres de chômage. Une première estimation de pension permet ensuite de mesurer l'écart avec ses besoins et de décider d'un budget d'épargne.
           </Reponse>
           <p>
-            Les corrections sont plus faciles à obtenir avec des justificatifs récents (bulletins de paie, contrats, attestations Pôle emploi ou France Travail). Pour comprendre comment se constituent les droits, voir <LienSal slug="regime-general-agirc-arrco-salaries" />. L'ordre de grandeur de la pension se compare ensuite aux repères de <LienSal slug="pension-moyenne-taux-remplacement-salaries" />, en gardant à l'esprit que les moyennes ne valent pas pour un cas individuel. Pour la démarche générale, voir le guide <Link to="/guide/preparer-sa-retraite-a-40-ans">préparer sa retraite à 40 ans</Link> ; l'angle de ce guide est celui du salarié du privé.
+            Les corrections sont plus faciles à obtenir avec des justificatifs récents (bulletins de paie, contrats, attestations France Travail). Pour comprendre comment se constituent les droits, voir <LienSal slug="regime-general-agirc-arrco-salaries" />. L'ordre de grandeur de la pension se compare ensuite aux repères de <LienSal slug="pension-moyenne-taux-remplacement-salaries" />, en gardant à l'esprit que les moyennes ne valent pas pour un cas individuel. Pour la démarche générale, voir le guide <Link to="/guide/preparer-sa-retraite-a-40-ans">préparer sa retraite à 40 ans</Link> ; l'angle de ce guide est celui du salarié du privé.
           </p>
 
           <h2 id="45-50">Que faire entre 45 et 50 ans ?</h2>
@@ -99,7 +99,7 @@ export default function GuideCalendrierPreparation() {
             La dernière année sert à déposer la demande de retraite en ligne plusieurs mois avant la date choisie, à rassembler les pièces demandées, à vérifier une dernière fois le relevé et à prévoir les premiers mois de revenu. L'employeur doit aussi être prévenu selon les règles de préavis applicables.
           </Reponse>
           <p>
-            La demande auprès de l'Assurance retraite vaut, pour un salarié du privé, demande de retraite complémentaire Agirc-Arrco. Les délais et pièces exactes sont précisés sur lassuranceretraite.fr. Pour un échange sur la situation, voir <LienSal slug="offre-bilan-retraite-salaries" />.
+            En principe, la demande déposée auprès de l'Assurance retraite vaut aussi demande de retraite complémentaire Agirc-Arrco pour un salarié du privé ; l'équivalence se confirme sur agirc-arrco.fr. Le délai de dépôt et les pièces exactes sont précisés sur lassuranceretraite.fr. Le préavis de départ à la retraite dépend de la convention collective et du contrat : renseignez-vous auprès de l'employeur. Les documents officiels (relevé de situation individuelle, estimation indicative globale) sont envoyés à certains âges : leur périodicité se lit sur info-retraite.fr. Pour un échange sur la situation, voir <LienSal slug="offre-bilan-retraite-salaries" />.
           </p>
 
           <h2 id="epargne">Pourquoi commencer l'épargne tôt change-t-il l'effort demandé ?</h2>
