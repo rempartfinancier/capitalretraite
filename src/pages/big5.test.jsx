@@ -116,8 +116,8 @@ describe("cohérence globale", () => {
   test("sitemap = routes", () => {
     const sitemap = fs.readFileSync("public/sitemap.xml", "utf8");
     const urls = [...sitemap.matchAll(/<loc>https:\/\/www\.capitalretraite\.com([^<]*)<\/loc>/g)].map((m) => m[1] || "/");
-    // L'espace /professions-liberales est ajouté au sitemap par scripts/prerender.mjs (dist/sitemap.xml).
-    for (const r of routesMeta.filter((x) => !x.path.startsWith("/professions-liberales") && !x.path.startsWith("/independants"))) expect(urls, r.path).toContain(r.path);
+    // Les espaces /professions-liberales, /independants et /salaries sont ajoutés au sitemap par scripts/prerender.mjs (dist/sitemap.xml).
+    for (const r of routesMeta.filter((x) => !x.path.startsWith("/professions-liberales") && !x.path.startsWith("/independants") && !x.path.startsWith("/salaries"))) expect(urls, r.path).toContain(r.path);
     for (const u of urls) expect(chemins.has(u), u).toBe(true);
   });
 });

@@ -26,6 +26,8 @@ import { plRoutesMeta } from "./lib/pl-registry.js";
 import { FAQ_PL_HUB } from "./lib/pl-hub-faq.js";
 import { indRoutesMeta } from "./lib/ind-registry.js";
 import { FAQ_IND_HUB } from "./lib/ind-hub-faq.js";
+import { salRoutesMeta } from "./lib/sal-registry.js";
+import { FAQ_SAL_HUB } from "./lib/sal-hub-faq.js";
 
 export const SITE_URL = "https://www.capitalretraite.com";
 
@@ -1868,12 +1870,24 @@ const baseRoutesMeta = [
     faq: FAQ_IND_HUB,
     breadcrumb: [["Accueil", "/"], ["Indépendants", "/independants"]],
   },
+  {
+    path: "/salaries",
+    title: "Retraite des salariés : régimes, PER, épargne salariale",
+    h1: "Retraite des salariés : régimes, PER, épargne salariale et capitalisation",
+    description:
+      "Cadres, non-cadres, temps partiel, CDD : régime général, Agirc-Arrco, PER individuel et collectif, épargne salariale, rachat de trimestres et guides par situation.",
+    datePublished: "2026-12-06",
+    dateModified: "2026-12-06",
+    faq: FAQ_SAL_HUB,
+    breadcrumb: [["Accueil", "/"], ["Salariés", "/salaries"]],
+  },
 ];
 
 // Pages de l'espace « Professions libérales » : lues automatiquement dans src/pages/pl/
 // (voir src/lib/pl-registry.js). Ne rien ajouter ici pour un nouveau contenu.
-// Idem pour l'espace « Indépendants » (src/pages/ind/, src/lib/ind-registry.js).
-export const routesMeta = [...baseRoutesMeta, ...plRoutesMeta, ...indRoutesMeta];
+// Idem pour l'espace « Indépendants » (src/pages/ind/, src/lib/ind-registry.js)
+// et l'espace « Salariés » (src/pages/sal/, src/lib/sal-registry.js).
+export const routesMeta = [...baseRoutesMeta, ...plRoutesMeta, ...indRoutesMeta, ...salRoutesMeta];
 
 export function getMeta(pathname) {
   return routesMeta.find((r) => r.path === pathname) || routesMeta[0];

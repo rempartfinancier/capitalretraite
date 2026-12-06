@@ -41,7 +41,8 @@ export default function ProfessionsLiberales() {
           <p>
             Nous accompagnons d'abord les professions libérales : c'est notre cœur de métier
             historique. Notre expérience s'est ensuite étendue aux{" "}
-            <Link to="/independants">autres travailleurs indépendants</Link>, puis aux salariés. Les professionnels libéraux cumulent des
+            <Link to="/independants">autres travailleurs indépendants</Link>, puis aux{" "}
+            <Link to="/salaries">salariés</Link>. Les professionnels libéraux cumulent des
             particularités qui justifient un espace dédié : des caisses autonomes, des revenus
             variables d'une année à l'autre, un exercice souvent en société, et un cabinet ou une
             patientèle dont la cession entre dans la réflexion de fin de carrière.
