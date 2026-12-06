@@ -197,6 +197,23 @@ export const PL_PLAN = [
     motCle: "simulateur retraite profession libérale",
     composant: "SimulateurRetraiteLiberal",
     liens: ["comparatif-caisses-retraite-liberaux", "per-madelin-liberaux", "pension-moyenne-taux-remplacement-liberaux", "cotisations-retraite-liberaux-regimes", "comparatif-per-assurance-vie-scpi-liberaux", "offre-bilan-retraite-professions-liberales"] },
+
+  // ───────────── (e) Compléments issus de l'absorption de retraite-proflib ─────────────
+  { n: 31, slug: "agents-generaux-assurance-retraite-cavamac", type: "guide", famille: "profession", nav: false,
+    titre: "Retraite d'un agent général d'assurance : CAVAMAC et épargne",
+    motCle: "retraite agent général d'assurance CAVAMAC",
+    composant: "GuideAgentsGenerauxAssurance",
+    liens: ["cotisations-retraite-liberaux-regimes", "pension-moyenne-taux-remplacement-liberaux", "per-madelin-liberaux", "transmission-cabinet-patientele-retraite", "societe-exercice-selarl-sasu-retraite", "comparatif-caisses-retraite-liberaux"] },
+  { n: 32, slug: "interdictions-investissement-profession-reglementee", type: "guide", famille: "transverse", nav: false,
+    titre: "Profession réglementée : quels placements et montages éviter",
+    motCle: "profession réglementée interdiction investissement",
+    composant: "GuideInterdictionsInvestissement",
+    liens: ["societe-exercice-selarl-sasu-retraite", "assurance-vie-scpi-lmnp-liberaux", "per-madelin-liberaux", "comparatif-per-assurance-vie-scpi-liberaux", "notaires-officiers-ministeriels-retraite", "avocats-retraite-cnbf"] },
+  { n: 33, slug: "apport-cession-holding-sel-retraite", type: "guide", famille: "transverse", nav: false,
+    titre: "Apport-cession à une holding : céder sa SEL et préparer sa retraite",
+    motCle: "apport-cession 150-0 B ter holding SEL retraite",
+    composant: "GuideApportCessionSel",
+    liens: ["societe-exercice-selarl-sasu-retraite", "transmission-cabinet-patientele-retraite", "per-madelin-liberaux", "deduction-fiscale-retraite-liberaux", "assurance-vie-scpi-lmnp-liberaux", "offre-preparation-cession-cabinet"] },
 ];
 
 export const plPath = (slug) => `${PL_BASE}/${slug}`;
