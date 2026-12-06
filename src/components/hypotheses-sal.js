@@ -273,7 +273,55 @@ export const SAL_S20 = {
   dateConsultation: "décembre 2026",
   source: "service-public.gouv.fr, fiche F34982 ; Légifrance, Code monétaire et financier, art. L. 224-6 ; ORIAS (consultés en décembre 2026)",
 };
-export const SAL_S21 = {};
-export const SAL_S22 = {};
+export const SAL_S21 = {
+  // Session 21 — page d'offre : préparation du départ. Aucun chiffre, tarif ni délai publié (voir docs/offre-a-completer.md).
+  maj: "décembre 2026",
+  dateConsultation: "décembre 2026",
+  source: "service-public.gouv.fr, fiche F34982 ; Assurance retraite ; Agirc-Arrco ; ORIAS (consultés en décembre 2026)",
+};
+export const SAL_S22 = {
+  // Session 22 — comparatif PER individuel / PER collectif / PER obligatoire (article 83). Exemple purement
+  // illustratif (arithmétique simple, sans rendement, sans lien avec un cas réel). Plafonds de déduction, frais de
+  // transfert et plafond d'abondement sont lus dans hypotheses.js (PER_PLAFOND, V3_PER_TRANSFERT) et SAL_S10.
+  maj: "décembre 2026",
+  dateConsultation: "décembre 2026",
+  versementExemple: 3000, // € versés dans l'année sur un PER individuel (hypothèse)
+  tmiExemplePct: 30, // % tranche marginale d'imposition de l'exemple (hypothèse)
+  nombreCompartiments: 3, // compartiments d'un PER : versements volontaires, épargne salariale, cotisations obligatoires
+  source:
+    "service-public.gouv.fr, fiches F34982 et F36526 ; CMF, art. L. 224-1 et s. ; CGI, art. 163 quatervicies ; code du travail (épargne salariale) ; economie.gouv.fr (consultés en décembre 2026) ; exemple = hypothèse d'illustration pédagogique",
+};
 export const SAL_S23 = {};
-export const SAL_S24 = {};
+export const SAL_S24 = {
+  // Session 24 — simulateur pédagogique « écart de retraite d'un salarié du privé ». Aucun taux de remplacement n'est inventé :
+  // la pension est ESTIMÉE par les formules du régime général et de l'Agirc-Arrco (paramètres 2026, salaire constant en euros de 2026,
+  // départ supposé au taux plein, sans décote ni surcote), à partir des paramètres ci-dessous et de AGIRC_ARRCO (hypotheses.js).
+  // Sources (consultées en décembre 2026) : service-public.gouv.fr (fiches F14043, F15396, F21552) ; Assurance retraite ;
+  // Agirc-Arrco (circulaire 2025-16-SG-DRJ, communiqué du 14 octobre 2026) ; décret n° 2025-1228 (Smic horaire 2026).
+  maj: "décembre 2026",
+  annee: 2026,
+  source: "Service-public (F14043, F15396, F21552) ; Assurance retraite ; Agirc-Arrco ; décret n° 2025-1228 — consultés en décembre 2026 ; hypothèses de saisie pédagogiques",
+  parametres: {
+    tauxPleinPct: 50, // % du salaire annuel moyen (régime général, taux plein) — CSS art. L351-1
+    nombreMeilleuresAnnees: SAL_S08.nombreMeilleuresAnnees, // années de salaire retenues (25)
+    dureeRequise: SAL_S08.dureeAssuranceTrimestres, // trimestres, générations récentes (172)
+    trimestresMaxAn: SAL_S08.nombreMaxTrimestresParAn, // trimestres validables par an (4)
+    smicHoraire: 12.02, // € brut au 1er janvier 2026 (décret n° 2025-1228)
+    heuresSmicParTrimestre: SAL_S08.heuresSmicParTrimestre, // 150 heures
+    revenuTrimestre: 1803, // € de salaire brut annuel pour valider un trimestre (150 × 12,02 € = 1 803 €)
+  },
+  // Valeurs d'exemple pédagogiques, modifiables à l'écran : ni prévisions ni recommandations.
+  defauts: {
+    salaireAnnuel: SAL_S08.exempleSalaireComplementaire, // € brut annuel constant (exemple composite, sans lien avec un cas réel)
+    annees: SAL_S08.dureeCarriereAnnees, // années de carrière à ce salaire (43 ans = 172 trimestres)
+    age: 45, // ans
+    ageDepart: 64, // ans — hypothèse de saisie modifiable, pas une affirmation sur l'âge légal de la génération
+    epargneExistante: 0, // €
+    rendementPct: 3, // % nominal hypothétique, jamais une prévision
+    inflationPct: 2, // %
+    objectifPct: 80, // % du salaire brut de référence à maintenir (objectif personnel, pas une norme)
+    dureeRetraiteAns: 25, // années de retraite à financer
+  },
+  margeTauxPts: 5, // points de part et d'autre du taux estimé (hypothèse pédagogique)
+  ecartRendementPts: 1, // point de part et d'autre du rendement choisi
+};
