@@ -291,7 +291,18 @@ export const SAL_S22 = {
   source:
     "service-public.gouv.fr, fiches F34982 et F36526 ; CMF, art. L. 224-1 et s. ; CGI, art. 163 quatervicies ; code du travail (épargne salariale) ; economie.gouv.fr (consultés en décembre 2026) ; exemple = hypothèse d'illustration pédagogique",
 };
-export const SAL_S23 = {};
+export const SAL_S23 = {
+  // Session 23 — comparatif des enveloppes. Exemple purement illustratif (arithmétique simple, sans rendement,
+  // sans projection, sans lien avec un cas réel). Les règles fiscales sont lues dans hypotheses.js
+  // (FISCALITE, PER_PLAFOND, AV_RACHAT, IMMO, ENVELOPPES_NOV2026) et dans SAL_S10 (épargne salariale).
+  maj: "décembre 2026",
+  dateConsultation: "décembre 2026",
+  versementExemple: 3000, // € versés dans l'année sur un PER (hypothèse)
+  tmiEntreeExemple: 30, // % tranche marginale d'imposition l'année du versement (hypothèse)
+  tmiSortieExemple: 11, // % tranche marginale d'imposition à la sortie en capital (hypothèse)
+  source:
+    "service-public.gouv.fr (fiches F34982 PER, F22414 assurance-vie, F2329 prélèvements sociaux, F32744 location meublée, consultées en décembre 2026) ; BOFiP (BOI-IR-BASE-20-50-20, BOI-RPPM-RCM-20-10-20-50) ; Code monétaire et financier, art. L. 221-30 et s. (PEA) ; AMF, guide « Investir dans une SCPI » ; ASPIM (communiqués 2026) ; hypothèses d'illustration pédagogique",
+};
 export const SAL_S24 = {
   // Session 24 — simulateur pédagogique « écart de retraite d'un salarié du privé ». Aucun taux de remplacement n'est inventé :
   // la pension est ESTIMÉE par les formules du régime général et de l'Agirc-Arrco (paramètres 2026, salaire constant en euros de 2026,
