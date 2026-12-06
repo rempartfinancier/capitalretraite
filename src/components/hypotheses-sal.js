@@ -151,11 +151,73 @@ export const SAL_S10 = {
   maj: "décembre 2026",
   source: "economie.gouv.fr (épargne salariale), service-public.gouv.fr (F2885, F10260, F31622, F34982), code du travail ; PASS 2026 : arrêté du 22 décembre 2025",
 };
-export const SAL_S11 = {};
-export const SAL_S12 = {};
-export const SAL_S13 = {};
-export const SAL_S14 = {};
-export const SAL_S15 = {};
+export const SAL_S11 = {
+  // Session 11 — Déduction fiscale des versements retraite du salarié. Paramètres légaux (10 %, plancher,
+  // plafond, reports, âge) lus dans PER_PLAFOND (hypotheses.js). Exemples purement illustratifs
+  // (composites pédagogiques, sans lien avec un cas réel ; hypothèses affichées dans la page).
+  maj: "décembre 2026",
+  versementExemple: 5000, // € versés dans l'année
+  tmiComparees: [11, 30, 41], // % tranches marginales d'imposition comparées (lues dans FISCALITE.tmiOptions)
+  salaireExemple: 60000, // € de revenu d'activité net de frais de l'année précédente (exemple de calcul du plafond)
+  cotisationObligatoireExemple: 1500, // € de cotisations d'un régime d'entreprise obligatoire (exemple de plafond consommé)
+  abondementExemple: 1000, // € d'abondement de l'employeur sur un PER collectif (exemple de plafond consommé)
+  source:
+    "CGI art. 163 quatervicies ; BOFiP BOI-IR-BASE-20-50-20 ; service-public.gouv.fr, fiches F34982 et F14709 (consultées en décembre 2026) ; PASS : arrêté du 22 décembre 2025 ; exemples = hypothèses d'illustration pédagogique",
+};
+export const SAL_S12 = {
+  // Session 12 — rachat d'années d'études et d'années incomplètes (versement pour la retraite). Règles : service-public.gouv.fr,
+  // fiche F32743 ; lassuranceretraite.fr, rubrique « Racheter des trimestres » ; BOFiP BOI-IR-BASE-20-60-10 — consultés en décembre 2026.
+  // Plafonds et âges lus dans V4_RACHAT_TRIMESTRES et REGIME_GENERAL (hypotheses.js). Ce bloc ne porte que l'exemple illustratif.
+  trimestresExemple: 4, // trimestres rachetés dans l'exemple (une année d'études supérieures)
+  devisFictifExemple: 20000, // € : montant FICTIF d'un devis ; le prix réel vient du simulateur officiel de l'Assurance retraite
+  tmiExemple: 30, // % : tranche marginale d'imposition de l'exemple
+  pensionMensuelleExemple: 1800, // € : pension mensuelle brute de l'exemple, avant décote (hypothèse)
+  dureePerceptionExempleAns: 20, // années de perception de la pension retenues (hypothèse de calcul, non une espérance de vie)
+  maj: "décembre 2026",
+  source:
+    "service-public.gouv.fr (F32743) ; lassuranceretraite.fr (Racheter des trimestres) ; BOFiP BOI-IR-BASE-20-60-10 ; exemple = hypothèses d'illustration pédagogique (décembre 2026), aucun tarif réel",
+};
+export const SAL_S13 = {
+  // Session 13 — âge de départ, carrière longue, surcote et décote. Les âges, durées et taux du régime général
+  // sont lus dans hypotheses.js (RETRAITE_PROGRESSIVE_CUMUL, V3_REG_CARRIERE_LONGUE, REGIME_GENERAL, V5_LOI).
+  // Coefficients de solidarité Agirc-Arrco (agirc-arrco.fr, « Coefficient de solidarité », consulté en décembre 2026).
+  coefSolidariteTauxPct: 10, // % de minoration temporaire de la retraite complémentaire
+  coefSolidariteDureeAnnees: 3, // durée maximale de la minoration (années), sauf report du départ d'au moins un an
+  coefMajorantsPct: [10, 20, 30], // % de majoration pour un report de 1, 2 ou 3 ans, versée pendant un an
+  // Exemple purement illustratif (composite pédagogique, sans lien avec un cas réel) : pension de base mensuelle de l'exemple
+  // lue dans ILLUSTRATIF.pensionMensuelleIllustrative ; nombre de trimestres manquants ou excédentaires de l'exemple :
+  trimestresExemple: 4,
+  maj: "décembre 2026",
+  source:
+    "service-public.gouv.fr, fiches F14043 (âge légal), F13845 (carrière longue), F21552 et F15396 (Agirc-Arrco) ; Légifrance, loi n° 2025-1403 du 30 décembre 2025, art. 105 ; circulaire Cnav n° 2026-29 du 4 septembre 2026 ; Code de la sécurité sociale (décote, surcote) ; agirc-arrco.fr ; exemple = hypothèse d'illustration pédagogique (décembre 2026)",
+};
+export const SAL_S14 = {
+  // Exemples purement illustratifs (composites pédagogiques, sans lien avec un cas réel), montants bruts.
+  // Les règles (âge, trimestres, quotité, seuils) sont lues dans RETRAITE_PROGRESSIVE_CUMUL (hypotheses.js).
+  progressive: {
+    quotite: 60, // % d'un temps complet (entre 40 % et 80 %)
+    salaireTempsPleinMensuel: 3500, // € bruts mensuels à temps complet (hypothèse)
+    pensionEntiereMensuelle: 1900, // € : pension entière estimée (base + complémentaire), donnée posée
+  },
+  cumul2027: {
+    pensionAnnuelle: 20400, // € bruts par an (1 700 € par mois), donnée posée
+    revenuActiviteAnnuel: 12000, // € bruts par an, salaire de reprise (hypothèse)
+  },
+  maj: "décembre 2026",
+  source: "service-public.gouv.fr, fiches F12842 (retraite progressive du salarié) et F13243 (cumul emploi-retraite, vérifiée le 12 novembre 2026) ; lassuranceretraite.fr ; exemples d'illustration pédagogique (consultés en décembre 2026)",
+};
+export const SAL_S15 = {
+  // Session 15 — assurance-vie, SCPI, LMNP. Exemples purement illustratifs (composites pédagogiques,
+  // sans lien avec un cas réel, sans projection). Les règles fiscales sont lues dans hypotheses.js
+  // (FISCALITE, AV_RACHAT, IMMO, V3_REG_LOCATIFS) et ne sont pas recopiées ici.
+  maj: "décembre 2026",
+  avRachatExemple: { valeurContrat: 60000, primes: 45000, rachat: 20000 }, // € : rachat partiel d'un contrat de plus de 8 ans, primes versées après le 27/09/2017, inférieures à 150 000 €
+  scpiExemple: { versement: 20000, fraisSouscriptionPct: 10 }, // € versés et % de frais de souscription (hypothèse située dans la fourchette de l'AMF)
+  scpiBaissePrixPartPct: 15, // % de baisse du prix de part retenue pour le scénario défavorable de l'exemple
+  lmnpExemple: { recettesAnnuelles: 9000, tmiPct: 30 }, // € de loyers meublés encaissés par an et TMI de l'exemple (%)
+  source:
+    "service-public.gouv.fr (fiches F22414 assurance-vie, F32744 location meublée, F2329 prélèvements sociaux, consultées en décembre 2026) ; BOFiP (BOI-RPPM-RCM-20-10-20-50 ; BOI-BIC-CHAMP-40-20) ; AMF, guide « Investir dans une SCPI » ; ASPIM (communiqués 2026) ; hypothèses d'illustration pédagogique",
+};
 export const SAL_S16 = {};
 export const SAL_S17 = {};
 export const SAL_S18 = {};
