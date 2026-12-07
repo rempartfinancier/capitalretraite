@@ -691,3 +691,14 @@ export const PL_S32 = {
     avocats: "article 111 du décret n° 91-1197 du 27 novembre 1991", // incompatibilités de la profession d'avocat avec l'activité commerciale
   },
 };
+export const PL_S34 = {
+  // Code général des impôts, art. 199 undecies B (réduction d'impôt pour investissements productifs outre-mer, « Girardin industriel »),
+  // art. 200-0 A (plafonnement global des avantages fiscaux) ; BOFIP (BOI-BIC-RICI-20-10, BOI-IR-LIQ-20-20-10, BOI-SJ-AGR-40) ;
+  // economie.gouv.fr (plafonnement global). Consultés le 7 décembre 2026.
+  // Aucun montant de plafond, seuil d'agrément ni taux de « rentabilité fiscale » n'est chiffré : les sources consultées sont en partie
+  // anciennes ou commerciales, et le texte en vigueur se vérifie sur legifrance.gouv.fr et bofip.impots.gouv.fr.
+  source: "CGI, art. 199 undecies B et 200-0 A (legifrance.gouv.fr) ; BOFIP (bofip.impots.gouv.fr) ; economie.gouv.fr ; consultés en décembre 2026",
+  dateMaj: "7 décembre 2026",
+  articleDispositif: "199 undecies B",
+  articlePlafonnement: "200-0 A",
+};

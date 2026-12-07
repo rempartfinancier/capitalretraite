@@ -214,6 +214,11 @@ export const PL_PLAN = [
     motCle: "apport-cession 150-0 B ter holding SEL retraite",
     composant: "GuideApportCessionSel",
     liens: ["societe-exercice-selarl-sasu-retraite", "transmission-cabinet-patientele-retraite", "per-madelin-liberaux", "deduction-fiscale-retraite-liberaux", "assurance-vie-scpi-lmnp-liberaux", "offre-preparation-cession-cabinet"] },
+  { n: 34, slug: "girardin-industriel-profession-liberale", type: "guide", famille: "transverse", nav: false,
+    titre: "Girardin industriel pour un libéral à forte TMI : principe et risques",
+    motCle: "girardin industriel profession libérale",
+    composant: "GuideGirardinIndustriel",
+    liens: ["interdictions-investissement-profession-reglementee", "deduction-fiscale-retraite-liberaux", "per-madelin-liberaux", "comparatif-per-assurance-vie-scpi-liberaux", "assurance-vie-scpi-lmnp-liberaux", "offre-bilan-retraite-professions-liberales"] },
 ];
 
 export const plPath = (slug) => `${PL_BASE}/${slug}`;

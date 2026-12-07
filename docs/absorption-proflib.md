@@ -2,7 +2,7 @@
 
 Objet : permettre au propriétaire de fermer le dépôt `rempartfinancier/retraite-proflib` (application Lovable / TanStack Start + Supabase, domaine `retraite-proflib.fr`) sans perdre de contenu utile. Inventaire réalisé le 7 décembre 2026, en lecture seule, sur le dernier commit `8f03b5f`. **Aucune suppression ni archivage n'est effectué par cette PR.**
 
-Constat : `capitalretraite` couvrait déjà presque tout (30 contenus libéraux, espaces Indépendants et Salariés, une centaine de guides, simulateur, formulaire de contact avec relais Brevo et CRM). Trois sujets seulement étaient réellement absents ; ils sont absorbés (pages 31 à 33 du plan `src/lib/pl-plan.js`). Le reste est classé « déjà couvert » ou « écarté », avec la raison.
+Constat : `capitalretraite` couvrait déjà presque tout (30 contenus libéraux, espaces Indépendants et Salariés, une centaine de guides, simulateur, formulaire de contact avec relais Brevo et CRM). Quatre sujets seulement étaient réellement absents ; ils sont absorbés (pages 31 à 34 du plan `src/lib/pl-plan.js`). Le reste est classé « déjà couvert » ou « écarté », avec la raison.
 
 ## 1. Inventaire et classement
 
@@ -13,6 +13,7 @@ Légende : **Couvert** = une page équivalente existe ; **Absorbé** = nouvelle 
 | Ancien article | Statut | Page capitalretraite ou raison |
 |---|---|---|
 | apport-cession-150-0-b-ter-holding | Absorbé | `/professions-liberales/apport-cession-holding-sel-retraite` (n° 33) |
+| avis-girardin-industriel-profession-liberale | Absorbé (décision du propriétaire) | `/professions-liberales/girardin-industriel-profession-liberale` (n° 34), sans chiffres de rentabilité ni promesse de gain |
 | interdictions-investissement-profession-reglementee | Absorbé | `/professions-liberales/interdictions-investissement-profession-reglementee` (n° 32) |
 | per-obligatoire-pero-dirigeant-sel | Couvert + absorbé | n° 33 (volet PER obligatoire) et `/professions-liberales/societe-exercice-selarl-sasu-retraite` |
 | remuneration-dirigeant-sel-salaire-ou-dividendes | Couvert | `/professions-liberales/societe-exercice-selarl-sasu-retraite`, `/independants/salaire-dividendes-retraite-dirigeant` |
@@ -48,7 +49,6 @@ Légende : **Couvert** = une page équivalente existe ; **Absorbé** = nouvelle 
 | sortie-per-rente-ou-capital | Couvert | `/guide/fiscalite-sortie-per`, `/guide/rente-viagere-ou-retraits-programmes` |
 | tns-ou-assimile-salarie-quel-statut-retraite | Couvert | `/independants/comparatif-statuts-retraite-independants` |
 | usufruit-scpi-societe-tresorerie-dirigeant | Couvert (partiel) | `/guide/scpi-demembrement-temporaire-retraite` ; le volet « trésorerie de société » est écarté (voir ci-dessous) |
-| avis-girardin-industriel-profession-liberale | Écarté | Produit de défiscalisation à risque de perte en capital, incompatible avec le positionnement retenu (aucune promesse de rendement) ; la page n° 32 traite seulement l'incompatibilité statutaire. |
 | compte-titres-foncieres-cotees-brique-retraite | Écarté | Sujet de niche sans demande SEO identifiée ; l'arbitrage actions/fonds est couvert par `/guide/etf-ou-fonds-actifs`. |
 | contrat-capitalisation-societe-tresorerie-entreprise, tresorerie-entreprise-plus-values-latentes-piege | Écarté | Gestion de la trésorerie d'une société d'exercice : hors périmètre « retraite du particulier », et cadre fiscal à instruire au cas par cas. À reprendre seulement sur décision éditoriale. |
 
@@ -146,11 +146,12 @@ Produits :
 | `/produits/contrat-madelin` | `/professions-liberales/per-madelin-liberaux` |
 | `/produits/compte-titres`, `/produits/mymarguerit` | `/strategies` |
 
-Articles (`/articles/<slug>` → nouvelle URL ; tout slug d'article de §1.1 non listé ici, notamment les articles écartés, redirige vers `/guides`) :
+Articles (`/articles/<slug>` → nouvelle URL ; tout slug d'article de §1.1 non listé ici, notamment les articles écartés (trésorerie de société, foncières cotées), redirige vers `/guides`) :
 
 | Slug ancien | Nouvelle URL |
 |---|---|
 | apport-cession-150-0-b-ter-holding | `/professions-liberales/apport-cession-holding-sel-retraite` |
+| avis-girardin-industriel-profession-liberale | `/professions-liberales/girardin-industriel-profession-liberale` |
 | interdictions-investissement-profession-reglementee | `/professions-liberales/interdictions-investissement-profession-reglementee` |
 | per-obligatoire-pero-dirigeant-sel, remuneration-dirigeant-sel-salaire-ou-dividendes | `/professions-liberales/societe-exercice-selarl-sasu-retraite` |
 | avis-gestion-pilotee-per | `/guide/gestion-pilotee-ou-gestion-libre` |
