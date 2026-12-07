@@ -655,3 +655,50 @@ export const PL_S30 = {
   defauts: { revenuNetMensuel: 5000, age: 45, ageDepart: 65, epargneExistante: 0, rendementPct: 3, inflationPct: 2, objectifPct: PL_S14.exemple.objectifMaintienPct, dureeRetraiteAns: PL_S14.exemple.dureeRetraiteAns }, // valeurs d'exemple pédagogiques, ni prévisions ni recommandations
   source: "COR (rapport de juin 2026) ; hypothèses de saisie propres au simulateur, à modifier par l'utilisateur ; consulté en décembre 2026",
 };
+export const PL_S31 = {
+  // CAVAMAC (cavamac.fr) : pages « Mes cotisations RBL », « Taux de cotisations RCO-RID 2026 », « Conditions de départ »,
+  // « Le calcul de ma pension » et statistiques 2025 ; PASS 2026 : arrêté du 22 décembre 2025. Consultés le 7 décembre 2026.
+  annee: 2026,
+  source: "CAVAMAC (cavamac.fr) : cotisations RBL, taux RCO-RID 2026, conditions de départ, calcul de la pension, statistiques 2025 ; consultés en décembre 2026",
+  pass2026: 48060, // € — PASS 2026
+  rbl: { taux1: 8.73, taux2: 1.87, multiplePassMax: 5, pointsT1: 557, pointsT2: 25, pointsMax: 582, minorationParTrimestre: 1.25 }, // % ; PASS ; points/an ; % par trimestre manquant
+  rco: { tauxEffectif: 7.66, tauxBase: 6.3, tauxAppel: 121.6, plafondAssiette: 625777, ageTauxPlein: 67, majorationParAnPct: 5, majorationMaxPct: 25, ageMajorationMax: 72 }, // plafond 2026 en €
+  rid: { tauxEffectif: 0.57 }, // % des commissions
+  stats: { exercice: 2025, agentsCotisants: 12452, allocatairesDroitsPropres: 18814, revenuMoyenDeclare: 115443, anneeRevenu: 2024, ageMoyenDepart: "64 ans et 10 mois" },
+  exempleCommissions: 100000, // € — montant illustratif de commissions annuelles (hypothèse pédagogique)
+};
+export const PL_S33 = {
+  // Code général des impôts, art. 150-0 B ter (report d'imposition de la plus-value d'apport de titres à une société contrôlée) ;
+  // BOFIP BOI-RPPM-PVBMI-30-10-60-20 (délai de trois ans, cas de réinvestissement du I-2°) ; loi n° 2026-103 du 19 février 2026 de finances
+  // pour 2026, art. 11 (aménagement des modalités de réinvestissement du 2° du I) ; Urssaf (dividendes du gérant majoritaire : voir PL_S16).
+  // Les seuils et durées de remploi modifiés en 2026 ne sont volontairement pas chiffrés : les sources consultées ne concordent pas
+  // et le texte en vigueur se vérifie sur legifrance.gouv.fr. Consultés le 7 décembre 2026.
+  source: "CGI, art. 150-0 B ter (legifrance.gouv.fr) ; BOFIP BOI-RPPM-PVBMI-30-10-60-20 (bofip.impots.gouv.fr) ; loi n° 2026-103 du 19 février 2026 de finances pour 2026, art. 11 ; consultés en décembre 2026",
+  article: "150-0 B ter",
+  loiFinances2026: { ref: "loi n° 2026-103 du 19 février 2026", article: "11" },
+  delaiEvenementAns: 3, // années, décomptées de date à date à partir de l'apport (BOFIP, I-2° de l'art. 150-0 B ter)
+};
+export const PL_S32 = {
+  // Textes consultés sur legifrance.gouv.fr, conseil-national.medecin.fr et ordre-chirurgiens-dentistes.fr (décembre 2026).
+  // Aucune donnée chiffrée : page qualitative. Les références juridiques ci-dessous sont celles dont l'existence et l'objet ont été vérifiés.
+  annee: 2026,
+  source: "Légifrance (code de commerce, code de la santé publique, décret n° 91-1197) ; Conseil national de l'Ordre des médecins ; Ordre national des chirurgiens-dentistes (consultés en décembre 2026)",
+  dateMaj: "7 décembre 2026",
+  textes: {
+    snc: "article L221-1 du code de commerce", // associés de SNC : qualité de commerçant, responsabilité indéfinie et solidaire
+    medecins: "article R4127-19 du code de la santé publique", // la médecine ne doit pas être pratiquée comme un commerce
+    dentistes: "article R4127-215 du code de la santé publique", // la profession de chirurgien-dentiste ne doit pas être pratiquée comme un commerce
+    avocats: "article 111 du décret n° 91-1197 du 27 novembre 1991", // incompatibilités de la profession d'avocat avec l'activité commerciale
+  },
+};
+export const PL_S34 = {
+  // Code général des impôts, art. 199 undecies B (réduction d'impôt pour investissements productifs outre-mer, « Girardin industriel »),
+  // art. 200-0 A (plafonnement global des avantages fiscaux) ; BOFIP (BOI-BIC-RICI-20-10, BOI-IR-LIQ-20-20-10, BOI-SJ-AGR-40) ;
+  // economie.gouv.fr (plafonnement global). Consultés le 7 décembre 2026.
+  // Aucun montant de plafond, seuil d'agrément ni taux de « rentabilité fiscale » n'est chiffré : les sources consultées sont en partie
+  // anciennes ou commerciales, et le texte en vigueur se vérifie sur legifrance.gouv.fr et bofip.impots.gouv.fr.
+  source: "CGI, art. 199 undecies B et 200-0 A (legifrance.gouv.fr) ; BOFIP (bofip.impots.gouv.fr) ; economie.gouv.fr ; consultés en décembre 2026",
+  dateMaj: "7 décembre 2026",
+  articleDispositif: "199 undecies B",
+  articlePlafonnement: "200-0 A",
+};
