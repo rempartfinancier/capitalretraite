@@ -269,7 +269,8 @@ export default function GuideMeilleurPer() {
             transfert encadrés par la loi (plafonnés à 1 % de l'épargne transférée avant cinq ans de
             détention, nuls ensuite, règles à confirmer dans les conditions de votre contrat). Ce transfert conserve
             l'antériorité fiscale acquise ; il ne fait en revanche pas disparaître les frais de gestion
-            déjà supportés jusque-là.
+            déjà supportés jusque-là. Les conditions et la check-list sont détaillées dans notre guide{" "}
+            <a href="/guide/transferer-son-per">transférer son PER</a>.
           </p>
           <h3>La grille de 8 critères s'applique-t-elle aussi bien à un PER bancaire qu'assurantiel ?</h3>
           <p>
