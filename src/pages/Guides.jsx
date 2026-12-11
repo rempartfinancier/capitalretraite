@@ -267,6 +267,11 @@ const categories = [
         text: "Sortir de son PER à la retraite : demande, options de sortie et impôt selon l'origine des versements.",
       },
       {
+        to: "/guide/per-deces-transmission-beneficiaires-fiscalite",
+        title: "PER au décès : qui reçoit les capitaux, quelle fiscalité",
+        text: "Clause bénéficiaire, PER assurantiel ou bancaire, âge au décès : ce que deviennent les capitaux transmis.",
+      },
+      {
         to: "/guide/debloquer-pee-perco-depart-retraite",
         title: "Débloquer son PEE et son PERCO à la retraite",
         text: "PEE, PERCO, PER collectif : ce qui se débloque, la fiscalité, la démarche et le transfert vers un PER.",

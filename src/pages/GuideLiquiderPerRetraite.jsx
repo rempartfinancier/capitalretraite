@@ -486,7 +486,11 @@ export default function GuideLiquiderPerRetraite() {
             Le capital est versé aux bénéficiaires désignés, selon des règles successorales et
             fiscales propres au PER, qui dépendent notamment de l'âge au décès. La clause
             bénéficiaire mérite donc d'être relue avant la liquidation, et le traitement exact
-            vérifié auprès de l'organisme ou d'un notaire.
+            vérifié auprès de l'organisme ou d'un notaire. Le détail figure dans{" "}
+            <a href="/guide/per-deces-transmission-beneficiaires-fiscalite">
+              notre guide sur le PER au décès
+            </a>
+            .
           </p>
 
           <h3>Le choix de la sortie en rente est-il réversible ?</h3>

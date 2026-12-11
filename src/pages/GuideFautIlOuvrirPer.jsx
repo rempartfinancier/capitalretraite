@@ -365,6 +365,7 @@ export default function GuideFautIlOuvrirPer() {
           <ul>
             <li><a href="/guide/plafond-per-versement-avant-31-decembre-2026">Plafond PER et versement avant le 31 décembre 2026</a></li>
             <li><a href="/guide/combien-coute-un-per">Combien coûte un PER ?</a></li>
+            <li><a href="/guide/per-deces-transmission-beneficiaires-fiscalite">PER au décès : qui reçoit les capitaux, quelle fiscalité</a></li>
             <li><a href="/salaries">Espace salariés</a>, <a href="/independants">espace indépendants</a> et <a href="/professions-liberales">espace professions libérales</a> : les règles propres à chaque statut</li>
             <li><a href="/bilan-retraite">Bilan retraite de 15 minutes</a></li>
             <li><a href="/guide/completer-sa-retraite-sans-per">Compléter sa retraite sans PER</a></li>
