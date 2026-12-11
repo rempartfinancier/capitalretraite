@@ -187,6 +187,7 @@ export const ETAPES_HUB = [
       "/guide/assurance-vie-apres-8-ans-fiscalite-et-rente",
       "/guide/fiscalite-sortie-per",
       "/guide/liquider-son-per-a-la-retraite-demarche",
+      "/guide/per-deces-transmission-beneficiaires-fiscalite",
       "/guide/deblocage-anticipe-per",
       "/guide/a-quel-age-recuperer-son-capital-retraite",
       "/guide/sortir-du-pea-a-la-retraite-retrait-rente",

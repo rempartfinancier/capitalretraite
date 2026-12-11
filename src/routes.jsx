@@ -972,6 +972,17 @@ const baseRoutesMeta = [
     ],
   },
   {
+    path: "/guide/per-deces-transmission-beneficiaires-fiscalite",
+    title: "PER au décès : qui reçoit les capitaux, quelle fiscalité",
+    description:
+      "Que devient un PER au décès du titulaire : clause bénéficiaire, PER assurantiel ou bancaire, âge au décès, conjoint exonéré, rente de réversion.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["PER au décès", "/guide/per-deces-transmission-beneficiaires-fiscalite"],
+    ],
+  },
+  {
     path: "/guide/comment-ouvrir-une-assurance-vie-etapes",
     title: "Comment ouvrir une assurance-vie : étapes, documents, frais",
     description:

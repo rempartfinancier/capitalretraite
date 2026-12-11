@@ -71,6 +71,7 @@ import GuideOuvrirPerEtapes from "./pages/GuideOuvrirPerEtapes.jsx";
 import GuideTransfererPer from "./pages/GuideTransfererPer.jsx";
 import GuideDeclarerVersementsPer from "./pages/GuideDeclarerVersementsPer.jsx";
 import GuideLiquiderPerRetraite from "./pages/GuideLiquiderPerRetraite.jsx";
+import GuidePerDeces from "./pages/GuidePerDeces.jsx";
 import GuideOuvrirAssuranceVie from "./pages/GuideOuvrirAssuranceVie.jsx";
 import GuideTransfererAssuranceVie from "./pages/GuideTransfererAssuranceVie.jsx";
 import GuideClauseBeneficiaireAv from "./pages/GuideClauseBeneficiaireAv.jsx";
@@ -315,6 +316,7 @@ export default function App() {
           <Route path="/guide/transferer-son-per-frais-demarche" element={<GuideTransfererPer />} />
           <Route path="/guide/declarer-versements-per-impots-case-6ns" element={<GuideDeclarerVersementsPer />} />
           <Route path="/guide/liquider-son-per-a-la-retraite-demarche" element={<GuideLiquiderPerRetraite />} />
+          <Route path="/guide/per-deces-transmission-beneficiaires-fiscalite" element={<GuidePerDeces />} />
           <Route path="/guide/comment-ouvrir-une-assurance-vie-etapes" element={<GuideOuvrirAssuranceVie />} />
           <Route path="/guide/transferer-assurance-vie-sans-perdre-anteriorite" element={<GuideTransfererAssuranceVie />} />
           <Route path="/guide/clause-beneficiaire-assurance-vie-comment-la-rediger" element={<GuideClauseBeneficiaireAv />} />

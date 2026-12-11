@@ -933,6 +933,15 @@ export const V3_AVA_GARANTIE = {
   source: "FGAP (fgap.fr) ; Code des assurances, art. L423-1 et R423-1 ; plafond lu dans GARANTIES (70 000 € par assuré et par assureur, tous contrats confondus ; 90 000 € pour certaines rentes de prévoyance selon des sources secondaires, non chiffré dans la page) ; la garantie des dépôts bancaires de 100 000 € relève d'un autre mécanisme (Code monétaire et financier)", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
+// Guide « PER au décès : que deviennent les capitaux, qui les reçoit, quelle fiscalité » (cycle SEO 2026-12-11)
+// Exemple purement illustratif (composite pédagogique). Taux, seuils et abattements lus dans V3_AVA_CLAUSE et TRANSMISSION.
+export const PER_DECES = {
+  capitalExemple: 400000, // capital d'un PER assurantiel au décès du titulaire, avant 70 ans, dans l'exemple (€) — illustratif // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
+  nombreBeneficiairesExemple: 2, // bénéficiaires à parts égales dans l'exemple — illustratif
+  maj: "décembre 2026",
+  source: "CGI art. 990 I et 757 B (capitaux versés au décès d'un PER assurantiel selon l'âge du titulaire) ; CGI art. 796-0 bis (exonération du conjoint et du partenaire de Pacs) ; Code des assurances, art. L132-8 (clause bénéficiaire) ; service-public.gouv.fr, fiche F34982 ; hypothèses d'illustration pédagogique", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
+};
+
 // ---- Vague 3 « intention d'action » : guides PER (ouvrir, transférer, déclarer, liquider) ----
 // Blocs datés novembre 2026 — TOUTES les valeurs sont À VÉRIFIER avant publication.
 // Exemples purement illustratifs (composites pédagogiques, sans lien avec un cas réel).
