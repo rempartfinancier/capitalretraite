@@ -191,6 +191,17 @@ const baseRoutesMeta = [
     ],
   },
   {
+    path: "/guide/per-deces-transmission-beneficiaires",
+    title: "PER et décès : ce que reçoivent vos proches et à quelles conditions",
+    description:
+      "Que devient un PER au décès du titulaire ? PER assurantiel ou bancaire, décès avant ou après 70 ans, abattements, clause bénéficiaire et cas du conjoint : le point sur la transmission.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["PER et décès", "/guide/per-deces-transmission-beneficiaires"],
+    ],
+  },
+  {
     path: "/guide/pourquoi-votre-assurance-vie-rapporte-peu",
     title: "Pourquoi votre assurance-vie rapporte si peu — et comment le vérifier",
     description:
