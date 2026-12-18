@@ -264,7 +264,9 @@ export default function GuideFautIlOuvrirPer() {
               le revenu qui aurait dû être payée sur les versements — sans jamais avoir supporté
               de prélèvements sociaux sur les gains. Vu sous cet angle, l'enveloppe présentée par
               beaucoup comme un simple outil de défiscalisation retraite est d'abord, dans notre
-              analyse, un outil de protection du conjoint et des enfants.
+              analyse, un outil de protection du conjoint et des enfants. Le détail des règles
+              selon l'âge au décès et le type de PER se trouve dans notre guide{" "}
+              <a href="/guide/per-deces-transmission-beneficiaires">PER et décès</a>.
             </p>
           </div>
           <p>

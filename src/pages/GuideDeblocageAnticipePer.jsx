@@ -359,7 +359,9 @@ export default function GuideDeblocageAnticipePer() {
             l'article L224-4 : les sommes déduites à l'entrée ne sont pas réintégrées au revenu
             imposable du défunt. C'est l'un des atouts les moins connus du PER assurantiel, détaillé
             dans notre guide{" "}
-            <a href="/guide/faut-il-ouvrir-un-per">faut-il ouvrir un PER</a>.
+            <a href="/guide/faut-il-ouvrir-un-per">faut-il ouvrir un PER</a> ; les règles
+            selon l'âge au décès sont détaillées dans{" "}
+            <a href="/guide/per-deces-transmission-beneficiaires">PER et décès</a>.
           </p>
           <h3>Un fonctionnaire dispose-t-il des mêmes cas de déblocage ?</h3>
           <p>
