@@ -207,6 +207,11 @@ const categories = [
     name: "PER",
     items: [
       {
+        to: "/guide/per-entreprise-ou-per-individuel",
+        title: "PER d'entreprise ou PER individuel : lequel choisir ?",
+        text: "Abondement, frais, supports, déblocage et sort du plan d'entreprise après un départ.",
+      },
+      {
         to: "/guide/faut-il-ouvrir-un-per",
         title: "Faut-il ouvrir un PER ? Les cas où la réponse est non",
         text: "Le PER n'est pas la solution magique pour la retraite — voici quand l'ouvrir est une erreur.",
@@ -277,6 +282,11 @@ const categories = [
     id: "assurance-vie",
     name: "Assurance-vie",
     items: [
+      {
+        to: "/guide/choisir-intermediaire-assurance-vie-luxembourgeoise",
+        title: "Assurance-vie luxembourgeoise : par qui passer, quel coût ?",
+        text: "Rémunération de l'intermédiaire, frais réels et questions à poser avant de signer.",
+      },
       {
         to: "/guide/assurance-vie-fonds-euros-ou-uc-a-55-ans",
         title: "Assurance-vie à 55 ans : fonds euros ou UC ?",

@@ -312,6 +312,11 @@ export default function GuideCoutPer() {
             </li>
           </ol>
 
+          <p>
+            Pour choisir entre le plan de votre entreprise et un plan individuel, lisez notre comparatif{" "}
+            <a href="/guide/per-entreprise-ou-per-individuel">PER d'entreprise ou PER individuel</a>.
+          </p>
+
           <h2 id="faq">Questions fréquentes</h2>
           <h3>Le PER a-t-il des frais de sortie ou de transfert ?</h3>
           <p>

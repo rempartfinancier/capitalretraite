@@ -473,6 +473,11 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
             </li>
           </ul>
 
+          <p>
+            Pour savoir par qui passer et comment l'intermédiaire est rémunéré, lisez notre guide{" "}
+            <a href="/guide/choisir-intermediaire-assurance-vie-luxembourgeoise">assurance-vie luxembourgeoise : par qui passer, quel coût ?</a>
+          </p>
+
           <h2 id="faq">Questions fréquentes</h2>
 
           <h3>Comment ouvrir une assurance-vie luxembourgeoise depuis la France ?</h3>

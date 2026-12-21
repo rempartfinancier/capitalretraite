@@ -403,6 +403,11 @@ export default function GuideAssuranceVieLuxembourgeoise() {
             domiciliation du contrat, ne préjugent jamais des performances futures.
           </p>
 
+          <p>
+            Pour savoir par qui passer et comment l'intermédiaire est rémunéré, lisez notre guide{" "}
+            <a href="/guide/choisir-intermediaire-assurance-vie-luxembourgeoise">assurance-vie luxembourgeoise : par qui passer, quel coût ?</a>
+          </p>
+
           <h2 id="faq">Questions fréquentes</h2>
 
           <h3>L'assurance-vie luxembourgeoise permet-elle de payer moins d'impôts en France ?</h3>

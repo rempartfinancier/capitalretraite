@@ -418,6 +418,11 @@ export default function GuideTransfererPer() {
             </li>
           </ul>
 
+          <p>
+            Pour choisir entre le plan de votre entreprise et un plan individuel, lisez notre comparatif{" "}
+            <a href="/guide/per-entreprise-ou-per-individuel">PER d'entreprise ou PER individuel</a>.
+          </p>
+
           <h2 id="faq">Questions fréquentes</h2>
 
           <h3>Comment transférer son PER vers un autre organisme ?</h3>

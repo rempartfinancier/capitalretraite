@@ -172,6 +172,8 @@ import GuideDiversifierEpargne from "./pages/GuideDiversifierEpargne.jsx";
 import GuideRisquesFiscauxReglementaires from "./pages/GuideRisquesFiscauxReglementaires.jsx";
 import GuideSecuriserCapitalRetraite from "./pages/GuideSecuriserCapitalRetraite.jsx";
 import GuideEpargneProtegeeChecklist from "./pages/GuideEpargneProtegeeChecklist.jsx";
+import GuidePerEntrepriseOuIndividuel from "./pages/GuidePerEntrepriseOuIndividuel.jsx";
+import GuideChoisirIntermediaireAvLuxembourgeoise from "./pages/GuideChoisirIntermediaireAvLuxembourgeoise.jsx";
 import GuideVitalPourquoi from "./pages/GuideVitalPourquoi.jsx";
 import GuideVitalRatio from "./pages/GuideVitalRatio.jsx";
 import GuideVitalRemplacement from "./pages/GuideVitalRemplacement.jsx";
@@ -370,6 +372,8 @@ export default function App() {
           <Route path="/guide/risques-fiscaux-reglementaires-epargne-taxe-blocage-assurance-vie" element={<GuideRisquesFiscauxReglementaires />} />
           <Route path="/guide/securiser-son-capital-avant-la-retraite-glissement-progressif" element={<GuideSecuriserCapitalRetraite />} />
           <Route path="/guide/mon-epargne-est-elle-protegee-checklist" element={<GuideEpargneProtegeeChecklist />} />
+          <Route path="/guide/per-entreprise-ou-per-individuel" element={<GuidePerEntrepriseOuIndividuel />} />
+          <Route path="/guide/choisir-intermediaire-assurance-vie-luxembourgeoise" element={<GuideChoisirIntermediaireAvLuxembourgeoise />} />
           <Route path="/guide/pourquoi-la-retraite-par-capitalisation-est-devenue-vitale" element={<GuideVitalPourquoi />} />
           <Route path="/guide/ratio-cotisants-retraites-vieillissement-ce-que-cela-change" element={<GuideVitalRatio />} />
           <Route path="/guide/taux-de-remplacement-retraite-en-baisse-quel-revenu" element={<GuideVitalRemplacement />} />

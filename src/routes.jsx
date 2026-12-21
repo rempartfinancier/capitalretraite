@@ -1986,6 +1986,28 @@ const baseRoutesMeta = [
     breadcrumb: [["Accueil", "/"], ["Contact", "/contact"]],
   },
   {
+    path: "/guide/per-entreprise-ou-per-individuel",
+    title: "PER d'entreprise ou PER individuel : lequel choisir ?",
+    description:
+      "PER collectif ou PER individuel : abondement, frais, supports, déblocage, et que faire du plan d'entreprise quand on quitte son employeur. Comparatif détaillé.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["PER d'entreprise ou individuel", "/guide/per-entreprise-ou-per-individuel"],
+    ],
+  },
+  {
+    path: "/guide/choisir-intermediaire-assurance-vie-luxembourgeoise",
+    title: "Assurance-vie luxembourgeoise : par qui passer, quel coût ?",
+    description:
+      "Courtier, conseiller, banque privée ou plateforme : rémunération de l'intermédiaire, frais réels d'une assurance-vie luxembourgeoise et questions à poser avant de signer.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Choisir son intermédiaire (assurance-vie luxembourgeoise)", "/guide/choisir-intermediaire-assurance-vie-luxembourgeoise"],
+    ],
+  },
+  {
     path: "/mentions-legales",
     title: "Mentions légales — Capital Retraite",
     description:
