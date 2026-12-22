@@ -234,7 +234,7 @@ const categories = [
       {
         to: "/guide/quel-est-le-meilleur-per",
         title: "Quel est le meilleur PER ?",
-        text: "Pourquoi nous ne publions pas de classement — et la grille pour juger n'importe quel contrat.",
+        text: "Guide d'achat : huit critères, profils types, alternatives, frais et étapes pour choisir son contrat.",
       },
       {
         to: "/guide/fiscalite-sortie-per",

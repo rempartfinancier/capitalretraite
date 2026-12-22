@@ -313,9 +313,9 @@ const baseRoutesMeta = [
   },
   {
     path: "/guide/quel-est-le-meilleur-per",
-    title: "Quel est le meilleur PER ? Pourquoi nous ne publions pas de classement",
+    title: "Quel est le meilleur PER en 2026 ? Guide pour choisir son contrat",
     description:
-      "Les classements « meilleur PER » sont presque tous biaisés par l'affiliation. Notre réponse : pas de palmarès, mais la grille de critères pour juger n'importe quel contrat vous-même.",
+      "Comment choisir un PER en 2026 : huit critères, profils types, différences entre contrats, alternatives, frais et étapes de souscription, sans classement biaisé.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],
