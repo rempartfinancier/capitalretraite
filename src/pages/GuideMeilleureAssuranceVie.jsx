@@ -13,6 +13,10 @@ import {
   ENVELOPPES_NOV2026,
   AV_RACHAT,
   ENRICH_AVPER_NOV2026,
+  TRANSMISSION,
+  PER_PLAFOND,
+  ILLUSTRATIF,
+  V3_AVA_OUVRIR,
   euros,
   pct,
 } from "../components/hypotheses.js";
@@ -55,6 +59,21 @@ const ageRente = ENVELOPPES_NOV2026.ageDepartReference;
 const fractionRente = ENVELOPPES_NOV2026.avRenteFractionImposable.find((t) => t.ages === "60 à 69 ans").pct;
 const renteImposable = (renteAnnuelle * fractionRente) / 100;
 const retraitAnnuel = (capitalSortie * EPARGNE_RETRAITE_EXEMPLES.regleRetraitAnnuel) / 100;
+
+// ---- Coût réel illustratif des trois familles de contrats (tout vient de hypotheses.js) ----
+const versementCout = V3_AVA_OUVRIR.versementExemple;
+const dureeCout = V3_AVA_OUVRIR.dureeExempleAnnees;
+const brutCout = ILLUSTRATIF.tauxDynamique;
+const capitalNet = (entreePct, fraisAnnuelsPct) =>
+  versementCout * (1 - entreePct / 100) * Math.pow(1 + (brutCout - fraisAnnuelsPct) / 100, dureeCout);
+const capitalSansFrais = versementCout * Math.pow(1 + brutCout / 100, dureeCout);
+const entreeBancaire = moy(FRAIS_TYPES.contratBancaireTraditionnel.entree);
+const entreeInternet = moy(FRAIS_TYPES.contratInternet.entree);
+const lignesCout = [
+  { nom: "Contrat bancaire traditionnel, fonds « maison »", entree: entreeBancaire, annuel: fraisBancaireAnnuel },
+  { nom: "Contrat en ligne, gestion libre en ETF", entree: entreeInternet, annuel: fraisInternetAnnuel },
+  { nom: "Contrat conseillé, gestion pilotée ou conseillée", entree: entreeInternet, annuel: fraisConseilleAnnuel },
+];
 
 export default function GuideMeilleureAssuranceVie() {
   return (
@@ -121,24 +140,27 @@ export default function GuideMeilleureAssuranceVie() {
           <div className="sommaire">
             <strong>Sommaire</strong>
             <ol>
-              <li><a href="#nexiste-pas">Existe-t-il vraiment une « meilleure » assurance-vie ?</a></li>
+              <li><a href="#nexiste-pas">Quelle est la meilleure assurance-vie pour la retraite ?</a></li>
               <li><a href="#bancaire">Le contrat bancaire traditionnel : la simplicité a un prix</a></li>
               <li><a href="#internet">Le contrat en ligne en gestion libre : pour qui veut tout faire seul</a></li>
               <li><a href="#conseille">Le contrat conseillé, en gestion pilotée ou conseillée : pour qui veut être accompagné</a></li>
               <li><a href="#comparatif">Le tableau comparatif des trois profils</a></li>
-              <li><a href="#choisir">Comment choisir entre gérer seul et être accompagné ?</a></li>
+              <li><a href="#choisir">Comment choisir son assurance-vie pour la retraite : gérer seul ou être accompagné ?</a></li>
               <li><a href="#luxembourg">Et l'assurance-vie luxembourgeoise, dans tout ça ?</a></li>
               <li><a href="#av-retraite">Comment l'assurance-vie sert la retraite : constituer puis sortir</a></li>
               <li><a href="#fiscalite-2026">La fiscalité de l'assurance-vie en {E.maj}</a></li>
+              <li><a href="#difference">Quelle est la différence entre l'assurance-vie, le PER, le PEA et le contrat de capitalisation ?</a></li>
+              <li><a href="#alternatives">Quelles sont les alternatives à l'assurance-vie pour préparer sa retraite ?</a></li>
               <li><a href="#checklist">Critères de choix : la checklist avant de souscrire</a></li>
               <li><a href="#erreurs">Les erreurs fréquentes</a></li>
+              <li><a href="#solutions">Quelles sont les solutions du marché, et comment souscrire ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
               <li><a href="#synthese">Notre analyse, en synthèse</a></li>
             </ol>
           </div>
 
           <p>Pour un professionnel libéral, voir <Link to="/professions-liberales/assurance-vie-scpi-lmnp-liberaux">assurance-vie, SCPI et LMNP pour compléter sa retraite</Link>.</p>
-          <h2 id="nexiste-pas">Existe-t-il vraiment une « meilleure » assurance-vie ?</h2>
+          <h2 id="nexiste-pas">Quelle est la meilleure assurance-vie pour la retraite ?</h2>
           <p>
             Avant de comparer les catégories de contrats, il faut comprendre pourquoi les classements
             « meilleure assurance-vie » que vous avez déjà consultés se contredisent aussi souvent. La
@@ -368,7 +390,7 @@ export default function GuideMeilleureAssuranceVie() {
             frais.
           </p>
 
-          <h2 id="choisir">Comment choisir entre gérer seul et être accompagné ?</h2>
+          <h2 id="choisir">Comment choisir son assurance-vie pour la retraite : gérer seul ou être accompagné ?</h2>
           <p>
             Derrière « quelle est la meilleure assurance-vie » se cache en réalité une question plus
             simple à trancher : préférez-vous gérer seul, ou être accompagné ? Une fois cette question
@@ -538,6 +560,218 @@ export default function GuideMeilleureAssuranceVie() {
             {AV_RACHAT.maj} : ils peuvent changer à chaque loi de finances.
           </p>
 
+          <h2 id="difference">Quelle est la différence entre l'assurance-vie, le PER, le PEA et le contrat de capitalisation ?</h2>
+          <p>
+            Les trois familles de contrats comparées plus haut sont des variantes d'un même produit.
+            La question se pose aussi à l'étage au-dessus : l'assurance-vie est-elle la bonne
+            enveloppe pour votre retraite, ou une autre ferait-elle mieux le travail ? Quatre
+            enveloppes reviennent dans presque tous les dossiers. Elles ne diffèrent pas par les
+            placements qu'elles contiennent, souvent proches, mais par cinq règles : le plafond, la
+            disponibilité de l'argent, l'avantage fiscal à l'entrée, l'impôt à la sortie et le sort
+            du capital au décès.
+          </p>
+          <div className="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Règle</th>
+                  <th>Assurance-vie</th>
+                  <th>PER individuel</th>
+                  <th>PEA</th>
+                  <th>Contrat de capitalisation</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Plafond de versement</td>
+                  <td>Aucun</td>
+                  <td>
+                    Aucun pour verser ; la déduction est plafonnée à {pct(PER_PLAFOND.tauxRevenusActivite)}{" "}
+                    des revenus d'activité, avec un plancher et un maximum liés au plafond de la
+                    sécurité sociale
+                  </td>
+                  <td>{euros(ENVELOPPES_NOV2026.peaPlafondVersements)} de versements, un seul plan par personne</td>
+                  <td>Aucun</td>
+                </tr>
+                <tr>
+                  <td>Disponibilité de l'argent</td>
+                  <td>À tout moment, par rachat partiel ou total</td>
+                  <td>
+                    Bloqué jusqu'à la retraite, sauf cas prévus par la loi (accidents de la vie, achat
+                    de la résidence principale)
+                  </td>
+                  <td>
+                    Retrait possible, mais un retrait avant {FISCALITE.peaExonerationIRApres} ans
+                    entraîne en principe la clôture du plan
+                  </td>
+                  <td>À tout moment, par rachat partiel ou total</td>
+                </tr>
+                <tr>
+                  <td>Avantage fiscal à l'entrée</td>
+                  <td>Aucun</td>
+                  <td>
+                    Versements déductibles du revenu imposable, jusqu'à {PER_PLAFOND.ageFinDeduction} ans
+                  </td>
+                  <td>Aucun</td>
+                  <td>Aucun</td>
+                </tr>
+                <tr>
+                  <td>Impôt sur le revenu à la sortie</td>
+                  <td>
+                    Sur les gains seulement ; après {dureeAv} ans, abattement annuel de{" "}
+                    {euros(FISCALITE.avAbattementAnnuelSeul)} ou {euros(FISCALITE.avAbattementAnnuelCouple)},
+                    puis {pct(FISCALITE.avTauxReduitApres8Ans)} sous conditions
+                  </td>
+                  <td>
+                    Si les versements ont été déduits : capital versé imposé au barème, gains soumis
+                    au prélèvement forfaitaire
+                  </td>
+                  <td>Gains exonérés d'impôt sur le revenu après {FISCALITE.peaExonerationIRApres} ans</td>
+                  <td>Mêmes règles que l'assurance-vie pour les rachats</td>
+                </tr>
+                <tr>
+                  <td>Prélèvements sociaux sur les gains</td>
+                  <td>{pct(psAv)}</td>
+                  <td>{pct(FISCALITE.prelevementsSociaux.per)}</td>
+                  <td>{pct(FISCALITE.prelevementsSociaux.pea)}</td>
+                  <td>À vérifier auprès de l'assureur selon le contrat et la date</td>
+                </tr>
+                <tr>
+                  <td>Supports accessibles</td>
+                  <td>Fonds en euros et unités de compte (fonds, ETF, immobilier selon le contrat)</td>
+                  <td>Proches de l'assurance-vie pour un PER assurantiel, avec une gestion à horizon par défaut</td>
+                  <td>Actions européennes et fonds éligibles ; pas de fonds en euros</td>
+                  <td>Les mêmes que l'assurance-vie</td>
+                </tr>
+                <tr>
+                  <td>Au décès</td>
+                  <td>
+                    Capital versé aux bénéficiaires désignés, hors succession ; abattement de{" "}
+                    {euros(TRANSMISSION.abattementSuccessionAvParBeneficiaire)} par bénéficiaire pour les
+                    primes versées avant 70 ans, de {euros(TRANSMISSION.abattementSuccessionAvApres70Collectif)}{" "}
+                    pour l'ensemble des bénéficiaires au-delà
+                  </td>
+                  <td>Règles proches de l'assurance-vie pour un PER assurantiel, selon l'âge au décès</td>
+                  <td>Le plan est clôturé et sa valeur entre dans la succession</td>
+                  <td>
+                    La valeur entre dans la succession ; le contrat peut en revanche être donné ou
+                    transmis en gardant son ancienneté fiscale
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Barèmes en vigueur en {HYPOTHESES_MAJ}, susceptibles de changer à chaque loi de finances.
+            Le tableau simplifie volontairement : chaque case comporte des exceptions, qui se
+            vérifient sur les fiches de service-public.gouv.fr ou avec un professionnel.
+          </p>
+          <p>
+            Trois différences pèsent plus que les autres dans un projet de retraite. La première est
+            la disponibilité : l'assurance-vie est la seule des trois grandes enveloppes de retraite
+            qui laisse l'argent accessible sans condition et sans plafond. La deuxième est le moment
+            où l'avantage fiscal intervient : le PER le donne à l'entrée et reprend une partie à la
+            sortie, l'assurance-vie ne donne rien à l'entrée et allège la sortie. La troisième est le
+            décès : l'assurance-vie se transmet à la personne de votre choix par la clause
+            bénéficiaire, ce que ni le PEA ni le contrat de capitalisation ne permettent. Chaque
+            comparaison a son guide détaillé :{" "}
+            <a href="/guide/per-vs-assurance-vie-retraite">PER ou assurance-vie</a>, où le résultat
+            est chiffré selon la tranche d'imposition, <a href="/guide/pea-ou-assurance-vie">PEA ou
+            assurance-vie</a> pour la part investie en actions, et{" "}
+            <a href="/guide/fiscalite-retraite-par-capitalisation-per-assurance-vie-pea">la fiscalité
+            comparée du PER, de l'assurance-vie et du PEA</a> pour la sortie.
+          </p>
+          <p>
+            Une variante mérite un mot : le contrat de capitalisation. Il fonctionne comme une
+            assurance-vie pour les versements, les supports et les rachats, mais il n'y a ni assuré
+            ni bénéficiaire. Il intéresse surtout ceux qui veulent donner le contrat de leur vivant,
+            ou qui ont déjà versé beaucoup sur une assurance-vie après 70 ans. Pour un premier
+            contrat destiné à la retraite, l'assurance-vie reste le point de départ habituel.
+          </p>
+
+          <h2 id="alternatives">Quelles sont les alternatives à l'assurance-vie pour préparer sa retraite ?</h2>
+          <p>
+            L'assurance-vie n'est pas toujours la bonne réponse, et elle est rarement la seule. Six
+            autres solutions méritent d'être examinées avant de la retenir ; chacune a ses atouts
+            et son prix.
+          </p>
+          <div className="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Alternative</th>
+                  <th>Ce qu'elle apporte</th>
+                  <th>Ses limites</th>
+                  <th>Elle passe devant l'assurance-vie quand…</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>PER individuel</td>
+                  <td>Une réduction d'impôt immédiate, proportionnelle à votre tranche d'imposition</td>
+                  <td>Argent bloqué jusqu'à la retraite ; sortie imposée ; prélèvements sociaux plus élevés</td>
+                  <td>votre tranche est de 30 % ou plus aujourd'hui et sera plus basse à la retraite</td>
+                </tr>
+                <tr>
+                  <td>PEA</td>
+                  <td>Des gains exonérés d'impôt sur le revenu après {FISCALITE.peaExonerationIRApres} ans, des frais souvent bas</td>
+                  <td>Plafond de versement ; actions seulement, donc pas de poche sécurisée ; pas d'avantage au décès</td>
+                  <td>vous cherchez une exposition en actions sur quinze ans ou plus et acceptez de gérer seul</td>
+                </tr>
+                <tr>
+                  <td>Immobilier locatif ou SCPI en direct</td>
+                  <td>Des revenus réguliers, un effet de levier par le crédit</td>
+                  <td>Fiscalité des loyers, frais d'entrée élevés, revente lente, gestion à assumer</td>
+                  <td>vous pouvez emprunter et disposez de dix ans ou plus avant la retraite</td>
+                </tr>
+                <tr>
+                  <td>Rachat de trimestres</td>
+                  <td>Une pension de base augmentée à vie, parfois un départ plus tôt</td>
+                  <td>Coût élevé, irréversible, rentable seulement dans certaines carrières</td>
+                  <td>il vous manque quelques trimestres pour le taux plein et le départ approche</td>
+                </tr>
+                <tr>
+                  <td>Livrets réglementés et épargne de précaution</td>
+                  <td>Capital garanti, disponible le jour même, intérêts exonérés</td>
+                  <td>Plafonds bas, rendement qui suit à peine l'inflation sur la durée</td>
+                  <td>vous n'avez pas encore trois à six mois de dépenses de côté</td>
+                </tr>
+                <tr>
+                  <td>Remboursement anticipé d'un crédit</td>
+                  <td>Une économie d'intérêts certaine, des mensualités en moins à la retraite</td>
+                  <td>Argent définitivement immobilisé ; peu utile sur un crédit ancien à taux bas</td>
+                  <td>vous remboursez un crédit à la consommation ou un prêt à taux élevé</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Dans la plupart des situations, la question est moins de choisir que de doser. Un cadre
+            imposé à 30 % verse souvent d'abord sur un PER, dans la limite de ce qu'il accepte de
+            bloquer, puis sur une assurance-vie pour tout ce qui doit rester disponible. Un épargnant
+            peu imposé fait l'inverse. Les SCPI se logent aussi dans une assurance-vie, avec une
+            fiscalité différente de la détention en direct : voir{" "}
+            <a href="/guide/scpi-assurance-vie-ou-per">SCPI en assurance-vie ou en PER</a>. Pour une
+            vue d'ensemble sans PER, voir{" "}
+            <a href="/guide/completer-sa-retraite-sans-per">compléter sa retraite sans PER</a>, et
+            pour l'arbitrage avec la pierre,{" "}
+            <a href="/guide/immobilier-locatif-ou-assurance-vie">immobilier locatif ou
+            assurance-vie</a>.
+          </p>
+          <h3>Dans quels cas vaut-il mieux ne pas souscrire d'assurance-vie ?</h3>
+          <ul>
+            <li><strong>Vous n'avez pas d'épargne de précaution.</strong> Un contrat ouvert avec de l'argent dont vous aurez besoin dans six mois vous obligera à racheter au mauvais moment. Les livrets passent d'abord.</li>
+            <li><strong>Vous remboursez un crédit à la consommation.</strong> Aucun placement prudent ne rapporte, net de frais et d'impôt, ce que coûte ce type de crédit.</li>
+            <li><strong>Vous aurez besoin de la somme dans moins de trois ans</strong> et vous envisagez des unités de compte. Le capital n'y est pas garanti, et l'horizon est trop court pour absorber une baisse.</li>
+            <li><strong>Votre seul objectif est de réduire votre impôt cette année.</strong> L'assurance-vie n'offre aucune déduction à l'entrée ; c'est le rôle du PER.</li>
+            <li><strong>Vous voulez un revenu garanti à vie et rien d'autre.</strong> Le rachat de trimestres ou une rente répondent plus directement à ce besoin, avec leurs propres contraintes.</li>
+            <li><strong>On vous propose un contrat sans vous avoir interrogé</strong> sur vos revenus, votre patrimoine et votre horizon. Le problème n'est alors pas le produit, mais la manière dont il est vendu.</li>
+          </ul>
+          <p>
+            Hors de ces cas, ouvrir un contrat tôt, même avec un petit versement, a un intérêt
+            concret : l'ancienneté fiscale de {dureeAv} ans commence à courir.
+          </p>
+
           <h2 id="checklist">Critères de choix : la checklist avant de souscrire</h2>
           <ol>
             <li><strong>Les frais sur versement</strong> : de {pct(FRAIS_TYPES.contratInternet.entree.min)} sur un contrat en ligne à {pct(FRAIS_TYPES.contratBancaireTraditionnel.entree.min)}–{pct(FRAIS_TYPES.contratBancaireTraditionnel.entree.max)} sur un contrat bancaire, ordres de grandeur à vérifier.</li>
@@ -568,6 +802,161 @@ export default function GuideMeilleureAssuranceVie() {
             <li><strong>Opposer systématiquement PER et assurance-vie</strong> alors que les deux se complètent : voir{" "}
               <a href="/guide/per-vs-assurance-vie-retraite">PER ou assurance-vie</a>.</li>
           </ul>
+
+          <h2 id="solutions">Quelles sont les solutions du marché, et comment souscrire ?</h2>
+          <p>
+            Une fois la catégorie de contrat choisie, il reste à savoir à qui s'adresser, ce que
+            cela coûtera vraiment et comment se déroule la souscription.
+          </p>
+          <h3>Qui distribue l'assurance-vie en France ?</h3>
+          <div className="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Type d'acteur</th>
+                  <th>Ce qu'il propose</th>
+                  <th>Comment il est rémunéré</th>
+                  <th>Point à vérifier</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Banque de réseau, bancassureur</td>
+                  <td>Le ou les contrats de l'assureur du groupe, en agence</td>
+                  <td>Frais sur versement, frais de gestion, frais des fonds du groupe</td>
+                  <td>La part de fonds extérieurs au groupe, et la possibilité de négocier les frais d'entrée</td>
+                </tr>
+                <tr>
+                  <td>Assureur ou mutuelle, par ses agents ou ses conseillers salariés</td>
+                  <td>Les contrats d'une seule compagnie</td>
+                  <td>Commissions versées par la compagnie</td>
+                  <td>Les conditions d'accès au fonds en euros et la largeur de la gamme</td>
+                </tr>
+                <tr>
+                  <td>Courtier en ligne</td>
+                  <td>Des contrats de plusieurs assureurs, souscrits à distance, en gestion libre ou pilotée</td>
+                  <td>Partage des frais de gestion avec l'assureur</td>
+                  <td>Le service en cas de succession ou de question fiscale, et la solidité de l'assureur derrière la marque</td>
+                </tr>
+                <tr>
+                  <td>Conseiller en gestion de patrimoine, courtier ou mandataire en assurance</td>
+                  <td>Une sélection de contrats, avec une étude préalable de votre situation</td>
+                  <td>Part des frais de gestion du contrat, parfois des honoraires</td>
+                  <td>L'inscription à l'ORIAS, le statut exact, la liste des contrats accessibles et la rémunération perçue</td>
+                </tr>
+                <tr>
+                  <td>Banque privée</td>
+                  <td>Des contrats haut de gamme, parfois luxembourgeois, avec mandat de gestion</td>
+                  <td>Frais de gestion et de mandat</td>
+                  <td>Le montant minimum demandé et le coût total, mandat compris</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Tout distributeur doit être inscrit au registre de l'ORIAS, que chacun peut consulter
+            gratuitement sur orias.fr. Vous avez aussi le droit de savoir comment il est payé : la
+            question se pose sans gêne dès le premier rendez-vous.
+          </p>
+          <h3>Combien coûte réellement une assurance-vie sur {dureeCout} ans ?</h3>
+          <p>
+            Prenons {euros(versementCout)} versés en une fois et laissés {dureeCout} ans sur des
+            supports dynamiques. Supposons un rendement de {pct(brutCout)} par an avant tous frais,
+            le même dans les trois cas. Cette hypothèse est fictive : elle sert uniquement à isoler
+            l'effet des frais, et aucun rendement n'est garanti sur des unités de compte.
+          </p>
+          <div className="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Famille de contrat</th>
+                  <th>Frais sur versement retenus</th>
+                  <th>Frais annuels cumulés retenus</th>
+                  <th>Capital après {dureeCout} ans, avant fiscalité</th>
+                  <th>Écart avec un placement sans aucun frais</th>
+                </tr>
+              </thead>
+              <tbody>
+                {lignesCout.map((l) => (
+                  <tr key={l.nom}>
+                    <td>{l.nom}</td>
+                    <td>{pct(l.entree)}</td>
+                    <td>{pct(Math.round(l.annuel * 100) / 100)}</td>
+                    <td>{euros(capitalNet(l.entree, l.annuel))}</td>
+                    <td>{euros(capitalSansFrais - capitalNet(l.entree, l.annuel))}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Les frais retenus sont les milieux des fourchettes citées plus haut, révisées en{" "}
+            {HYPOTHESES_MAJ}. Le tableau ne dit pas quel contrat rapportera le plus : il suppose des
+            supports identiques, ce qui n'est jamais le cas en pratique, et il ne compte ni
+            l'accompagnement reçu ni les erreurs évitées. Il montre une seule chose : un point de
+            frais par an pèse plusieurs milliers d'euros sur {dureeCout} ans. Le détail poste par
+            poste figure dans{" "}
+            <a href="/guide/combien-coute-une-assurance-vie">combien coûte une assurance-vie</a>.
+          </p>
+          <h3>Quelles sont les étapes de la souscription ?</h3>
+          <ol>
+            <li><strong>Fixer l'objectif.</strong> Un montant, un horizon, la part qui doit rester disponible. Le <a href="/simulateur-retraite">simulateur retraite</a> donne un premier ordre de grandeur.</li>
+            <li><strong>Comparer deux ou trois contrats</strong> sur pièces : conditions générales, liste des supports, document d'informations clés de chaque support, grille de frais complète.</li>
+            <li><strong>Répondre au questionnaire du distributeur.</strong> Il porte sur vos revenus, votre patrimoine, vos connaissances financières et votre tolérance au risque. Ce n'est pas une formalité : la loi impose au distributeur de vérifier que le contrat vous convient, et ses recommandations en dépendent.</li>
+            <li><strong>Rédiger la clause bénéficiaire.</strong> La clause type convient à beaucoup de familles, pas à toutes : voir <a href="/guide/clause-beneficiaire-assurance-vie-comment-la-rediger">comment rédiger la clause bénéficiaire</a>.</li>
+            <li><strong>Signer et effectuer le premier versement.</strong> La date d'effet du contrat fait démarrer l'ancienneté fiscale.</li>
+            <li><strong>Mettre en place des versements programmés</strong> si vous épargnez chaque mois, puis revoir l'allocation une fois par an et à chaque changement de situation.</li>
+          </ol>
+          <h3>Quels documents faut-il fournir, et dans quels délais ?</h3>
+          <p>
+            Le dossier comprend en général une pièce d'identité en cours de validité, un justificatif
+            de domicile récent, un relevé d'identité bancaire à votre nom et une déclaration de
+            résidence fiscale. Pour un versement important, l'assureur demande un justificatif de
+            l'origine des fonds (acte de vente, relevé d'épargne, attestation notariée) : c'est une
+            obligation de la lutte contre le blanchiment, pas une marque de défiance.
+          </p>
+          <p>
+            La souscription en ligne se fait souvent en moins d'une heure, signature électronique
+            comprise. Le contrat est ensuite enregistré par l'assureur en quelques jours à quelques
+            semaines selon l'acteur et la complétude du dossier ; ce délai est un ordre de grandeur,
+            à vous faire préciser. Le versement initial minimum des contrats grand public se situe
+            couramment entre {euros(V3_AVA_OUVRIR.versementInitialOrdreGrandeur.min)} et{" "}
+            {euros(V3_AVA_OUVRIR.versementInitialOrdreGrandeur.max)}. La démarche complète est
+            décrite dans{" "}
+            <a href="/guide/comment-ouvrir-une-assurance-vie-etapes">comment ouvrir une
+            assurance-vie, étape par étape</a>.
+          </p>
+          <h3>Peut-on changer d'avis après avoir signé ?</h3>
+          <p>
+            Oui. Vous disposez de {V3_AVA_OUVRIR.delaiRenonciationJours} jours calendaires pour
+            renoncer au contrat, à compter du moment où vous êtes informé qu'il est conclu (Code des
+            assurances, art. L132-5-1). La renonciation se fait par lettre recommandée avec accusé de
+            réception, ou par envoi recommandé électronique ; un modèle figure dans la notice du
+            contrat. L'assureur doit alors restituer l'intégralité des sommes versées, dans un délai
+            de trente jours. Passé ce délai de renonciation, vous restez libre de racheter le contrat
+            à tout moment, mais à sa valeur du jour et avec la fiscalité des rachats.
+          </p>
+          <p>
+            Si vous détenez déjà un contrat qui ne vous convient plus, ne le clôturez pas avant
+            d'avoir lu{" "}
+            <a href="/guide/transferer-assurance-vie-sans-perdre-anteriorite">comment transférer une
+            assurance-vie sans perdre son antériorité</a>. Et si vous prévoyez de dépasser{" "}
+            {euros(GARANTIES.fgapPlafondParAssureParAssureur)} chez un même assureur, la question de
+            la répartition entre plusieurs compagnies se pose : voir{" "}
+            <a href="/guide/garantie-assurance-vie-fgap-faillite-assureur">la garantie de
+            l'assurance-vie en cas de faillite de l'assureur</a>.
+          </p>
+          <h3>Comment demander un avis avant de signer ?</h3>
+          <p>
+            Vous pouvez soumettre un contrat qu'on vous propose, ou celui que vous détenez déjà, lors
+            d'un <a href="/bilan-retraite">bilan retraite gratuit</a> de quinze minutes. Munissez-vous
+            de la grille de frais et de votre dernier relevé annuel. Nous reprenons les critères de ce
+            guide un par un et nous vous disons ce que nous en pensons, y compris quand la conclusion
+            est de ne rien changer. EXP Capital est mandataire d'intermédiaire d'assurance, inscrit à
+            l'ORIAS sous le n° 25005915 : à ce titre, nous ne distribuons qu'une sélection de contrats et non
+            l'ensemble du marché, et nous le disons. Notre façon de travailler et d'être rémunérés est exposée
+            dans <Link to="/comment-nous-travaillons">comment nous travaillons</Link>.
+          </p>
 
           <h2 id="faq">Questions fréquentes</h2>
           <h3>L'assurance-vie est-elle un bon placement pour la retraite ?</h3>
@@ -709,8 +1098,8 @@ export default function GuideMeilleureAssuranceVie() {
 
           <div className="note">
             <p>
-              Cet article compare des catégories de contrats, pas des marques commerciales précises : en
-              tant que conseil en investissement financier, nous ne publions pas de classement nommé, et
+              Cet article compare des catégories de contrats, pas des marques commerciales précises : EXP
+              Capital est mandataire d'intermédiaire d'assurance (ORIAS n° 25005915) ; nous ne publions pas de classement nommé, et
               cette analyse ne constitue pas un conseil en investissement personnalisé. Les montants,
               abattements et taux cités sont les barèmes en vigueur en {HYPOTHESES_MAJ}, susceptibles
               d'évoluer à chaque loi de finances ; les frais indiqués sont des ordres de grandeur

@@ -447,7 +447,9 @@ const baseRoutesMeta = [
     path: "/guide/meilleure-assurance-vie-retraite",
     title: "Assurance-vie pour la retraite : laquelle choisir ?",
     description:
-      "Assurance-vie et retraite : constituer, retirer, fiscalité 2026, critères de choix et erreurs à éviter. Comparatif par profil.",
+      "Assurance-vie pour la retraite : comment choisir, différences avec le PER et le PEA, alternatives, coût réel, étapes de souscription et fiscalité 2026.",
+    datePublished: "2026-07-04",
+    dateModified: "2026-12-22",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],
