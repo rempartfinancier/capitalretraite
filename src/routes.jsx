@@ -469,7 +469,9 @@ const baseRoutesMeta = [
     path: "/guide/combien-coute-rachat-trimestres-retraite",
     title: "Combien coûte le rachat de trimestres pour la retraite ?",
     description:
-      "Versement pour la retraite (ex-rachat Fillon) : ce qui détermine le prix d'un trimestre racheté, comment l'estimer avec le simulateur officiel, et quand l'opération est réellement rentable.",
+      "Rachat de trimestres : ce qui fixe le prix, le calcul de rentabilité, la comparaison avec le PER et l'assurance-vie, les alternatives et la marche à suivre auprès de votre caisse.",
+    datePublished: "2026-07-04",
+    dateModified: "2026-12-22",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],

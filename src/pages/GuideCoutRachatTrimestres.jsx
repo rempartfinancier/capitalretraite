@@ -4,6 +4,11 @@ import {
   REGIME_GENERAL,
   ILLUSTRATIF,
   HYPOTHESES_MAJ,
+  V4_RACHAT_TRIMESTRES as RT,
+  V4_RACHAT_OU_PER,
+  PER_PLAFOND,
+  FISCALITE,
+  AV_RACHAT,
   euros,
   pct,
 } from "../components/hypotheses.js";
@@ -14,6 +19,20 @@ import {
 // Purement pédagogique — aucun lien avec un prix de rachat réel.
 const gainMensuelIllustratifParTrimestre =
   (ILLUSTRATIF.pensionMensuelleIllustrative * REGIME_GENERAL.decoteParTrimestre) / 100;
+
+// Exemple de coût complet : devis FICTIF repris de V4_RACHAT_OU_PER (aucun tarif réel).
+// Salarié au forfait : le rachat se déduit de la rémunération brute, donc avant l'abattement
+// de 10 % ; l'économie d'impôt vaut environ versement × 90 % × TMI.
+const devisFictif = V4_RACHAT_OU_PER.devisHypothetiqueTotal;
+const trimestresFictifs = V4_RACHAT_OU_PER.trimestresRachetesExemple;
+const tmiFictive = V4_RACHAT_OU_PER.tmiEntree;
+const abattementFrais = PER_PLAFOND.tauxAbattementFraisProfessionnels;
+const economieFictive = Math.round(devisFictif * (1 - abattementFrais / 100) * (tmiFictive / 100));
+const coutNetFictif = devisFictif - economieFictive;
+const gainMensuelFictif = trimestresFictifs * gainMensuelIllustratifParTrimestre;
+const pointMortFictif = (coutNetFictif / (gainMensuelFictif * 12)).toLocaleString("fr-FR", {
+  maximumFractionDigits: 1,
+});
 
 export default function GuideCoutRachatTrimestres() {
   return (
@@ -90,6 +109,11 @@ export default function GuideCoutRachatTrimestres() {
               <li><a href="#plafond">Combien de trimestres peut-on racheter au maximum ?</a></li>
               <li><a href="#rentabilite">Le rachat de trimestres est-il rentable ? La méthode du seuil de rentabilité</a></li>
               <li><a href="#per-ou-rachat">Rachat de trimestres ou épargne sur un PER : lequel privilégier ?</a></li>
+              <li><a href="#comment-choisir">Comment choisir entre racheter des trimestres et épargner autrement ?</a></li>
+              <li><a href="#meilleur-choix">Quel est le meilleur choix : rachat de trimestres, PER ou assurance-vie ?</a></li>
+              <li><a href="#differences">Quelle est la différence entre le rachat de trimestres, le PER et l'assurance-vie ?</a></li>
+              <li><a href="#alternatives">Quelles sont les alternatives au rachat de trimestres ?</a></li>
+              <li><a href="#passer-a-l-acte">Quelles sont les solutions possibles, et comment passer à l'acte ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
               <li><a href="#synthese">Notre analyse, en synthèse</a></li>
             </ol>
@@ -395,6 +419,502 @@ export default function GuideCoutRachatTrimestres() {
             les indépendants, la question se pose différemment compte tenu de l'existence du{" "}
             <a href="/guide/retraite-independants-per-ou-madelin">PER ou Madelin</a>, avec ses
             propres règles de déduction.
+          </p>
+
+          <h2 id="comment-choisir">Comment choisir entre racheter des trimestres et épargner autrement ?</h2>
+          <p>
+            Avant de comparer des produits, il faut savoir ce que l'on cherche à acheter. Un rachat
+            de trimestres achète une pension plus élevée, versée à vie, ou la possibilité de partir
+            plus tôt sans minoration. Une épargne achète un capital dont vous restez maître. Les
+            deux répondent rarement au même besoin. Nous examinons les critères dans cet ordre en
+            rendez-vous, du plus déterminant au plus secondaire.
+          </p>
+          <ol>
+            <li>
+              <strong>Le manque est-il réel ?</strong> Un trimestre oublié sur le relevé se
+              rétablit gratuitement sur justificatifs. Un trimestre qui sera de toute façon acquis
+              en travaillant jusqu'à la date de départ prévue n'a pas à être payé. Seul l'écart qui
+              subsiste à la date de départ visée mérite un chiffrage.
+            </li>
+            <li>
+              <strong>La date de départ est-elle arrêtée ?</strong> Le rachat est définitif. Si
+              vous travaillez finalement plus longtemps que prévu, les trimestres rachetés peuvent
+              devenir inutiles, et la somme versée ne vous est pas rendue. Plus la date de départ
+              est incertaine, plus la prudence s'impose.
+            </li>
+            <li>
+              <strong>Combien d'années faut-il pour rentrer dans ses frais ?</strong> C'est le
+              calcul du point mort présenté plus haut, mené sur le coût net d'impôt et non sur le
+              montant du devis.
+            </li>
+            <li>
+              <strong>Quelle est votre tranche marginale d'imposition ?</strong> La déduction pèse
+              lourd à 30 % et au-delà, peu à 11 %, et rien pour un foyer non imposable. Un rachat
+              étalé sur plusieurs années peut répartir la déduction sur plusieurs déclarations.
+            </li>
+            <li>
+              <strong>Qui dépend de vous ?</strong> Le rachat ne laisse aucun capital à vos
+              proches. Il peut toutefois relever la pension de réversion du conjoint marié, sous
+              les conditions propres à chaque régime (voir{" "}
+              <a href="/guide/pension-de-reversion-conditions-demarche">
+                les conditions de la pension de réversion
+              </a>
+              ). Un partenaire de Pacs ou un concubin n'y a pas droit dans les régimes de base.
+            </li>
+            <li>
+              <strong>Que reste-t-il comme épargne disponible après le versement ?</strong> Une
+              somme versée à la caisse de retraite ne se récupère pas en cas de coup dur. Le rachat
+              ne devrait pas entamer l'épargne de précaution.
+            </li>
+            <li>
+              <strong>Quel est votre état de santé, et quelle longévité observe-t-on dans votre
+              famille ?</strong> Personne ne connaît la durée de sa retraite, mais c'est elle qui
+              décide de la rentabilité. Ce critère est personnel, et il ne se délègue pas.
+            </li>
+          </ol>
+          <h3>Les vérifications à faire avant de demander un devis</h3>
+          <ul>
+            <li>Télécharger le relevé de carrière et le contrôler année par année.</li>
+            <li>Noter la durée d'assurance exigée pour votre génération et le nombre de trimestres qui manqueront à la date de départ visée.</li>
+            <li>Vérifier l'âge : la demande est ouverte à partir de {RT.ageMinEtudesEtIncompletes} ans et avant {RT.ageMaxRachat} ans, tant qu'aucune pension n'a été demandée.</li>
+            <li>Vérifier que les périodes visées sont rachetables (études supérieures validées par un diplôme, années incomplètes) et que chaque année ne dépasse pas {RT.trimestresMaxParAnneeCivile} trimestres au total.</li>
+            <li>Relever la tranche marginale d'imposition sur le dernier avis d'impôt.</li>
+            <li>Demander l'évaluation pour les deux options, afin de comparer deux prix et deux gains.</li>
+          </ul>
+          <h3>Les pièges que nous rencontrons le plus souvent</h3>
+          <ul>
+            <li>
+              <strong>Racheter pour une carrière longue.</strong> Les trimestres rachetés au titre
+              des études ou des années incomplètes ne comptent pas pour ouvrir une{" "}
+              <a href="/guide/retraite-anticipee-carriere-longue-conditions">
+                retraite anticipée pour carrière longue
+              </a>
+              . C'est l'erreur la plus coûteuse, parce qu'elle ne se découvre qu'au moment du
+              départ.
+            </li>
+            <li>
+              <strong>Racheter plus que le manque.</strong> Un trimestre au-delà de la durée exigée
+              n'apporte rien au taux, et un trimestre racheté n'ouvre pas droit à la surcote.
+            </li>
+            <li>
+              <strong>Raisonner sur le prix affiché.</strong> Le montant du devis n'est ni le coût
+              net d'impôt, ni le coût total en cas d'étalement, puisque les échéances étalées sont
+              majorées.
+            </li>
+            <li>
+              <strong>Oublier que la pension est imposable.</strong> Le supplément de pension
+              obtenu supporte l'impôt sur le revenu et les prélèvements sociaux applicables aux
+              retraites. Le gain net est inférieur au gain brut.
+            </li>
+            <li>
+              <strong>Attendre la dernière année.</strong> Le barème augmente avec l'âge, et un
+              dossier déposé trop tard laisse peu de temps pour comparer.
+            </li>
+          </ul>
+
+          <h2 id="meilleur-choix">Quel est le meilleur choix : rachat de trimestres, PER ou assurance-vie ?</h2>
+          <p>
+            Il n'y a pas de meilleur choix dans l'absolu, et un classement général serait
+            trompeur. Le résultat dépend de quatre données : le nombre de trimestres manquants,
+            le temps qui vous sépare du départ, votre tranche d'imposition et ce que vous voulez
+            laisser à vos proches. Les profils qui suivent sont des cas d'école, construits pour
+            montrer le raisonnement. Ils ne décrivent aucun client réel et ne valent pas
+            recommandation.
+          </p>
+          <div className="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Profil type</th>
+                  <th>Piste à étudier en premier</th>
+                  <th>Raison</th>
+                  <th>Point de vigilance</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Salarié de 58 à 62 ans, quelques trimestres manquants, date de départ arrêtée, imposé à 30 % ou plus</td>
+                  <td>Rachat de trimestres, option « taux seul »</td>
+                  <td>Le manque est précis, la déduction est forte et la décote évitée s'applique à toute la retraite</td>
+                  <td>Vérifier le point mort sur le coût net et la solidité de la date de départ</td>
+                </tr>
+                <tr>
+                  <td>Actif de 35 à 45 ans, années d'études non validées, départ lointain</td>
+                  <td>Épargne de long terme (PER ou assurance-vie)</td>
+                  <td>Les règles de retraite peuvent encore changer plusieurs fois, et une épargne reste adaptable</td>
+                  <td>Le rachat coûte moins cher à cet âge : demander tout de même une évaluation pour comparer</td>
+                </tr>
+                <tr>
+                  <td>Personne qui prévoit de travailler jusqu'à l'âge du taux plein automatique ({REGIME_GENERAL.ageTauxPleinAutomatique} ans)</td>
+                  <td>Aucun rachat « taux seul »</td>
+                  <td>La décote disparaît d'elle-même à cet âge</td>
+                  <td>L'option « taux et durée » peut garder un intérêt si la pension est proratisée</td>
+                </tr>
+                <tr>
+                  <td>Foyer peu ou pas imposé</td>
+                  <td>Assurance-vie, ou rachat si le point mort reste court</td>
+                  <td>La déduction du rachat comme celle du PER apportent peu</td>
+                  <td>Comparer sur le coût brut, sans compter sur l'avantage fiscal</td>
+                </tr>
+                <tr>
+                  <td>Personne dont l'objectif premier est de transmettre un capital</td>
+                  <td>Assurance-vie</td>
+                  <td>Le rachat de trimestres ne laisse aucun capital</td>
+                  <td>Une pension plus élevée profite aussi au conjoint marié par la réversion</td>
+                </tr>
+                <tr>
+                  <td>Plus de {REGIME_GENERAL.rachatTrimestresPlafond} trimestres manquants</td>
+                  <td>Combinaison : rachat partiel, épargne et date de départ ajustée</td>
+                  <td>Le plafond légal empêche de tout combler</td>
+                  <td>Chiffrer la décote résiduelle avant de payer quoi que ce soit</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Pour départager deux pistes, nous retenons toujours les mêmes critères : le coût net
+            d'impôt, la durée nécessaire pour récupérer la mise, la part de l'effort que vous
+            pouvez reprendre en cas de besoin, le degré de certitude du résultat et ce qui revient
+            à vos proches. Le rachat l'emporte sur la certitude et sur la durée, puisque la pension
+            est versée à vie. L'épargne l'emporte sur la souplesse et sur la transmission. Aucun
+            contrat d'épargne ne valide de trimestres, et aucun rachat ne constitue un capital.
+            Pour le choix du contrat lui-même, voir{" "}
+            <a href="/guide/quel-est-le-meilleur-per">quel est le meilleur PER</a> et{" "}
+            <a href="/guide/meilleure-assurance-vie-retraite">
+              quelle assurance-vie choisir pour la retraite
+            </a>
+            .
+          </p>
+
+          <h2 id="differences">Quelle est la différence entre le rachat de trimestres, le PER et l'assurance-vie ?</h2>
+          <p>
+            Le tableau de la section précédente opposait le rachat au seul PER. Celui-ci ajoute
+            l'assurance-vie et porte sur les points pratiques : qui reçoit l'argent, quand il
+            redevient disponible, ce qu'il coûte et ce que l'on peut encore changer après coup.
+          </p>
+          <div className="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Critère</th>
+                  <th>Rachat de trimestres</th>
+                  <th>PER individuel</th>
+                  <th>Assurance-vie</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>À qui verse-t-on ?</td>
+                  <td>À la caisse de retraite de base</td>
+                  <td>À un assureur ou à un gestionnaire d'actifs</td>
+                  <td>À un assureur</td>
+                </tr>
+                <tr>
+                  <td>Ce que l'on obtient</td>
+                  <td>Des trimestres, donc une pension plus élevée ou un départ plus tôt à taux plein</td>
+                  <td>Un capital, une rente ou les deux à la retraite</td>
+                  <td>Un capital disponible, des retraits libres ou une rente</td>
+                </tr>
+                <tr>
+                  <td>Disponibilité de l'argent</td>
+                  <td>Aucune : la somme est définitivement acquise au régime</td>
+                  <td>Bloqué jusqu'à la retraite, sauf cas de déblocage anticipé prévus par la loi (dont l'achat de la résidence principale)</td>
+                  <td>Disponible à tout moment par rachat partiel ou total</td>
+                </tr>
+                <tr>
+                  <td>Avantage fiscal à l'entrée</td>
+                  <td>Déduction sans plafond (rémunération brute pour un salarié)</td>
+                  <td>Déduction du revenu global dans la limite d'un plafond ({PER_PLAFOND.tauxRevenusActivite} % des revenus d'activité de l'année précédente, avec plancher et plafond)</td>
+                  <td>Aucun</td>
+                </tr>
+                <tr>
+                  <td>Fiscalité à la sortie</td>
+                  <td>Le supplément de pension est imposé comme une pension de retraite</td>
+                  <td>Le capital issu de versements déduits est imposé au barème, les gains à part ; la rente est imposée comme une pension</td>
+                  <td>Seuls les gains sont imposés, avec un abattement annuel après {AV_RACHAT.dureeTauxReduitAnnees} ans ({euros(FISCALITE.avAbattementAnnuelSeul)} pour une personne seule, {euros(FISCALITE.avAbattementAnnuelCouple)} pour un couple imposé en commun)</td>
+                </tr>
+                <tr>
+                  <td>Risque porté</td>
+                  <td>Longévité (une retraite courte rend l'opération perdante) et évolution des règles du régime</td>
+                  <td>Marchés financiers sur les unités de compte, avec un risque de perte en capital</td>
+                  <td>Marchés financiers sur les unités de compte ; le fonds en euros est garanti par l'assureur, souvent brut de frais de gestion</td>
+                </tr>
+                <tr>
+                  <td>Frais</td>
+                  <td>Aucuns frais de dossier ni de gestion ; majoration des échéances en cas d'étalement</td>
+                  <td>Frais sur versements, de gestion, des supports et d'arbitrage selon le contrat</td>
+                  <td>Frais sur versements, de gestion, des supports et d'arbitrage selon le contrat</td>
+                </tr>
+                <tr>
+                  <td>En cas de décès</td>
+                  <td>Rien au titre du rachat ; réversion possible pour le conjoint marié</td>
+                  <td>Capital transmis aux bénéficiaires selon les règles du PER</td>
+                  <td>Capital transmis aux bénéficiaires désignés, avec la fiscalité propre à l'assurance-vie</td>
+                </tr>
+                <tr>
+                  <td>Possibilité de revenir en arrière</td>
+                  <td>Aucune après le paiement</td>
+                  <td>Renonciation dans les 30 jours pour un PER assurantiel, puis arbitrages et transfert vers un autre PER</td>
+                  <td>Renonciation dans les 30 jours, puis arbitrages et rachats</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Deux lignes décident souvent de tout : la disponibilité et la possibilité de revenir
+            en arrière. Le rachat est le seul des trois où l'argent ne revient jamais sous forme de
+            capital. C'est aussi le seul qui ne dépend ni des marchés ni d'un niveau de frais. Sur
+            le détail des deux contrats d'épargne, voir{" "}
+            <a href="/guide/per-vs-assurance-vie-retraite">
+              notre comparaison du PER et de l'assurance-vie
+            </a>{" "}
+            et, pour le traitement fiscal du PER au moment de la retraite,{" "}
+            <a href="/guide/fiscalite-sortie-per">la fiscalité de sortie du PER</a>.
+          </p>
+
+          <h2 id="alternatives">Quelles sont les alternatives au rachat de trimestres ?</h2>
+          <p>
+            Le rachat n'est qu'une des façons de traiter un manque de trimestres, et ce n'est pas
+            toujours la première à étudier. Les solutions gratuites passent avant les solutions
+            payantes.
+          </p>
+          <ul>
+            <li>
+              <strong>Faire rectifier le relevé de carrière.</strong> Avantage : c'est gratuit et
+              cela peut suffire. Limite : il faut des justificatifs (bulletins de salaire,
+              attestations), parfois anciens. La marche à suivre est décrite dans{" "}
+              <a href="/guide/reconstitution-de-carriere-demande-justificatifs">
+                notre guide de la reconstitution de carrière
+              </a>
+              .
+            </li>
+            <li>
+              <strong>Faire le compte des trimestres qui ne se rachètent pas mais se
+              déclarent.</strong> Majorations pour enfants, service national, chômage indemnisé,
+              maladie, périodes à l'étranger : ces trimestres sont validés sans versement
+              lorsqu'ils figurent au dossier.
+            </li>
+            <li>
+              <strong>Travailler quelques trimestres de plus.</strong> Avantage : vous validez des
+              trimestres, vous acquérez des points de retraite complémentaire et vous percevez un
+              salaire. Limite : cela suppose de pouvoir et de vouloir rester en poste.
+            </li>
+            <li>
+              <strong>Passer en retraite progressive.</strong> Vous réduisez votre temps de
+              travail, percevez une fraction de votre pension et continuez à valider des
+              trimestres. Limite : l'accord de l'employeur et des conditions d'âge et de durée
+              d'assurance. Voir{" "}
+              <a href="/guide/retraite-progressive-ou-cumul-emploi-retraite">
+                retraite progressive ou cumul emploi-retraite
+              </a>
+              .
+            </li>
+            <li>
+              <strong>Accepter une décote partielle.</strong> Avantage : aucun versement, et un
+              départ à la date souhaitée. Limite : la minoration est définitive et touche aussi la
+              retraite complémentaire. Pour un ou deux trimestres manquants, le calcul mérite
+              d'être fait avant d'écarter cette voie.
+            </li>
+            <li>
+              <strong>Compenser par une épargne.</strong> PER, assurance-vie ou plan d'épargne en
+              actions ne valident aucun trimestre, mais ils peuvent financer la différence de
+              revenu ou les mois qui séparent l'arrêt du travail de la retraite à taux plein.
+              Limite : le résultat dépend des versements, de la durée, des frais et des marchés,
+              avec un risque de perte en capital sur les supports non garantis. Voir{" "}
+              <a href="/guide/meilleure-enveloppe-retraite">
+                quelle enveloppe choisir pour la retraite
+              </a>
+              .
+            </li>
+            <li>
+              <strong>Racheter des points de retraite complémentaire.</strong> Possible auprès de
+              l'Agirc-Arrco pour des périodes déjà rachetées au régime général. Limite : c'est un
+              second versement, avec son propre barème.
+            </li>
+          </ul>
+          <h3>Dans quels cas vaut-il mieux ne pas racheter ?</h3>
+          <ul>
+            <li>La date de départ n'est pas arrêtée, ou votre poste est menacé avant cette date.</li>
+            <li>Vous visez un départ anticipé pour carrière longue : les trimestres rachetés n'y ouvrent pas droit.</li>
+            <li>Vous travaillerez de toute façon jusqu'à {REGIME_GENERAL.ageTauxPleinAutomatique} ans, et seule la décote vous préoccupait.</li>
+            <li>Le point mort, calculé sur le coût net, dépasse une durée de retraite que vous jugez raisonnable pour vous.</li>
+            <li>Le versement absorberait votre épargne de précaution ou vous obligerait à emprunter.</li>
+            <li>Les trimestres manquants figurent peut-être déjà dans votre carrière, et le relevé n'a pas été vérifié.</li>
+          </ul>
+
+          <h2 id="passer-a-l-acte">Quelles sont les solutions possibles, et comment passer à l'acte ?</h2>
+          <p>
+            Le rachat de trimestres ne s'achète pas chez un intermédiaire. Il se demande à la
+            caisse de retraite dont vous relevez, et à elle seule. Aucun courtier, aucune banque,
+            aucun cabinet ne peut le vendre à sa place, et l'évaluation de la caisse est gratuite.
+            Trois types d'acteurs interviennent, chacun dans son rôle.
+          </p>
+          <div className="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Acteur</th>
+                  <th>Ce qu'il fait</th>
+                  <th>Ce qu'il ne fait pas</th>
+                  <th>Coût pour vous</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Caisse de retraite de base (Carsat ou Cnav pour les salariés, MSA, caisse de la profession pour les libéraux, service des pensions pour les fonctionnaires)</td>
+                  <td>Vérifie les conditions, chiffre le rachat, encaisse le versement, valide les trimestres</td>
+                  <td>Ne compare pas le rachat à une épargne et ne tient pas compte de votre patrimoine</td>
+                  <td>Gratuit ; vous ne payez que le rachat lui-même</td>
+                </tr>
+                <tr>
+                  <td>Assureurs, banques et courtiers en ligne</td>
+                  <td>Proposent des PER et des contrats d'assurance-vie</td>
+                  <td>Ne valident aucun trimestre</td>
+                  <td>Les frais du contrat, détaillés dans sa notice</td>
+                </tr>
+                <tr>
+                  <td>Conseiller en gestion de patrimoine, courtier ou mandataire en assurance, expert en retraite</td>
+                  <td>Relit le relevé, compare les pistes, accompagne la souscription d'un contrat le cas échéant</td>
+                  <td>Ne dépose pas la demande de rachat à votre place et ne fixe pas son prix</td>
+                  <td>Honoraires, ou rémunération versée par l'assureur sur les contrats souscrits, selon le professionnel : à demander par écrit</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <h3>Combien coûte réellement un rachat, une fois tout compté ?</h3>
+          <p>
+            Le tableau qui suit applique la méthode à un devis inventé pour l'exemple. Le montant
+            de {euros(devisFictif)} pour {trimestresFictifs} trimestres est une hypothèse de
+            calcul et non un tarif : il ne correspond à aucun barème. La pension de{" "}
+            {euros(ILLUSTRATIF.pensionMensuelleIllustrative)} par mois et la tranche à {tmiFictive} %
+            sont également des hypothèses. Remplacez-les par votre devis, votre estimation de
+            pension et votre tranche.
+          </p>
+          <div className="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Poste</th>
+                  <th>Exemple fictif</th>
+                  <th>Où trouver votre chiffre</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Montant du devis pour {trimestresFictifs} trimestres</td>
+                  <td>{euros(devisFictif)} (hypothèse)</td>
+                  <td>Évaluation de votre caisse de retraite</td>
+                </tr>
+                <tr>
+                  <td>Frais de dossier</td>
+                  <td>0 €</td>
+                  <td>Aucuns frais à prévoir auprès de la caisse</td>
+                </tr>
+                <tr>
+                  <td>Majoration en cas d'étalement</td>
+                  <td>Non chiffrée ici (paiement comptant supposé)</td>
+                  <td>Échéancier joint à la proposition de la caisse</td>
+                </tr>
+                <tr>
+                  <td>Économie d'impôt, salarié au forfait de {abattementFrais} %, tranche à {tmiFictive} %</td>
+                  <td>Environ {euros(economieFictive)}</td>
+                  <td>Votre avis d'impôt (tranche marginale)</td>
+                </tr>
+                <tr>
+                  <td>Coût net d'impôt</td>
+                  <td>Environ {euros(coutNetFictif)}</td>
+                  <td>Devis moins économie d'impôt</td>
+                </tr>
+                <tr>
+                  <td>Supplément de pension de base, avant impôt et prélèvements</td>
+                  <td>Environ {euros(gainMensuelFictif)} par mois</td>
+                  <td>Estimation de pension avec et sans rachat, sur votre compte retraite</td>
+                </tr>
+                <tr>
+                  <td>Durée pour récupérer le coût net</td>
+                  <td>Environ {pointMortFictif} ans de retraite</td>
+                  <td>Coût net divisé par le supplément annuel</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>
+            Cet exemple ne tient compte ni de la revalorisation des pensions, ni de l'impôt sur le
+            supplément de pension, ni d'un éventuel effet sur la retraite complémentaire, ni de ce
+            qu'aurait rapporté ou perdu la même somme placée ailleurs. Il donne un ordre de
+            raisonnement, pas un résultat. La comparaison complète avec un PER, à montant égal,
+            figure dans{" "}
+            <a href="/guide/rachat-de-trimestres-ou-per-que-choisir">notre guide « rachat de trimestres ou PER »</a>.
+          </p>
+          <h3>Les étapes, les documents et les délais</h3>
+          <ol>
+            <li>
+              <strong>Contrôler le relevé de carrière</strong> sur votre compte retraite, et faire
+              corriger ce qui doit l'être.
+            </li>
+            <li>
+              <strong>Utiliser le simulateur officiel</strong> pour obtenir un premier ordre de
+              grandeur, option par option.
+            </li>
+            <li>
+              <strong>Déposer la demande d'évaluation</strong> auprès de la caisse, avec les
+              justificatifs : pièce d'identité, diplôme ou attestation de scolarité pour les années
+              d'études, justificatifs de revenus des trois dernières années, relevé d'identité
+              bancaire. La liste exacte figure sur le formulaire de votre caisse.
+            </li>
+            <li>
+              <strong>Attendre la réponse.</strong> Une absence de réponse dans les{" "}
+              {RT.delaiReponseCaisseMois} mois qui suivent la réception de la demande vaut rejet ;
+              il faut alors relancer la caisse ou contester.
+            </li>
+            <li>
+              <strong>Comparer avant d'accepter.</strong> La proposition chiffrée ne vous engage
+              pas tant que vous ne l'avez pas acceptée. C'est à ce moment que le calcul du point
+              mort et la comparaison avec une épargne doivent être faits. Le courrier de la caisse
+              indique le délai dont vous disposez pour répondre.
+            </li>
+            <li>
+              <strong>Choisir le mode de paiement.</strong> Comptant, ou échelonné sur{" "}
+              {RT.echelonnement2a8Trimestres.join(" ou ")} ans de 2 à 8 trimestres, et sur{" "}
+              {RT.echelonnement9aPlusTrimestres.join(", ").replace(/, (\d+)$/, " ou $1")} ans à
+              partir de 9 trimestres, avec une majoration des échéances étalées.
+            </li>
+            <li>
+              <strong>Conserver les attestations de paiement</strong> pour la déclaration de
+              revenus, puis vérifier que les trimestres apparaissent sur le relevé.
+            </li>
+          </ol>
+          <p>
+            Sur la renonciation, les règles s'opposent. Un rachat de trimestres payé ne se rétracte
+            pas et ne se rembourse pas. Un contrat d'assurance-vie ou un PER assurantiel ouvre un
+            délai de renonciation de 30 jours calendaires à compter du moment où vous êtes informé
+            de la conclusion du contrat (article L. 132-5-1 du Code des assurances). La prudence
+            n'a donc pas le même prix des deux côtés : une erreur sur un contrat se corrige, une
+            erreur sur un rachat se conserve. Le détail de la procédure, formulaire par formulaire,
+            est décrit dans{" "}
+            <a href="/guide/racheter-des-trimestres-demarche-option-deduction">
+              notre guide de la démarche de rachat
+            </a>
+            .
+          </p>
+          <h3>Où demander un avis avant de vous engager ?</h3>
+          <p>
+            Votre caisse de retraite répond gratuitement sur les règles et sur le prix ; un
+            entretien avec un conseiller de la caisse peut être demandé depuis votre compte
+            retraite. Pour la comparaison avec une épargne, il faut quelqu'un qui regarde aussi vos
+            impôts, votre patrimoine et votre situation familiale.
+          </p>
+          <p>
+            Précisons notre place. Notre cabinet, EXP Capital, est mandataire d'intermédiaire
+            d'assurance (ORIAS n° 25005915). Nous ne vendons pas de rachat de trimestres, et
+            personne ne le peut. Nous pouvons en revanche présenter des contrats d'assurance-vie
+            et des PER : dans la comparaison « rachat ou épargne », nous sommes donc juge et
+            partie, et vous devez le savoir avant de nous écouter. Lors du{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit</a>, nous reprenons avec vous le
+            relevé de carrière et le devis de la caisse, nous refaisons le calcul du point mort
+            sur votre coût net, et nous vous disons quand le rachat nous paraît préférable à un
+            contrat. La décision vous revient, et la demande de rachat se fait directement auprès
+            de votre caisse.
           </p>
 
           <h2 id="faq">Questions fréquentes</h2>
