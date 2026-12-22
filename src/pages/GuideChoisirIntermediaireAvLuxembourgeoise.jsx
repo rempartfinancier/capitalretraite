@@ -298,9 +298,9 @@ export default function GuideChoisirIntermediaireAvLuxembourgeoise() {
           <h2 id="conflits">Les conflits d'intérêts à connaître</h2>
           <p>
             Tout intermédiaire rémunéré à la commission a un intérêt à la souscription. Cela ne
-            disqualifie personne, mais cela impose de la transparence : le Code des assurances et la
-            réglementation de la distribution imposent un devoir de conseil, une information sur la
-            nature de la rémunération et la prise en compte de vos besoins. Quatre situations méritent
+            disqualifie personne, mais cela impose de la transparence : le Code des assurances, issu de la directive sur la distribution d'assurances, impose
+            un devoir de conseil, une information sur la nature de la rémunération et la prise en compte
+            de vos exigences et besoins. Quatre situations méritent
             une attention particulière.
           </p>
           <ul>
@@ -318,8 +318,8 @@ export default function GuideChoisirIntermediaireAvLuxembourgeoise() {
             </li>
             <li>
               Une promesse de rendement, ou des performances passées présentées comme un engagement. La
-              réglementation l'interdit, et les performances passées ne préjugent pas des performances
-              futures.
+            réglementation impose une information claire, exacte et non trompeuse, et les performances
+            passées ne préjugent pas des performances futures.
             </li>
           </ul>
 
@@ -334,8 +334,8 @@ export default function GuideChoisirIntermediaireAvLuxembourgeoise() {
           </p>
           <p>
             Vérifiez aussi l'identité de l'assureur sur le registre du Commissariat aux assurances luxembourgeois (caa.lu)
-            et, pour la libre prestation de services en France, l'autorisation correspondante
-            auprès de l'Autorité de contrôle prudentiel et de résolution (ACPR). Enfin, repérez la banque
+            et vérifiez qu'il figure parmi les organismes habilités à exercer en France en libre prestation de
+            services, sur la liste publiée par l'Autorité de contrôle prudentiel et de résolution (ACPR). Enfin, repérez la banque
             dépositaire désignée dans le contrat : c'est un des trois sommets du triangle de sécurité. Notre
             guide sur{" "}
             <a href="/guide/garantie-assurance-vie-fgap-faillite-assureur">la garantie de l'assurance-vie en cas de faillite</a>{" "}
@@ -383,8 +383,10 @@ export default function GuideChoisirIntermediaireAvLuxembourgeoise() {
             pour gérer seul vos supports, un contrat français en ligne sera souvent plus économique. Si
             vous n'avez aucun besoin des fonctions propres au contrat luxembourgeois (supports élargis,
             multidevises, gestion dédiée, cadre de protection spécifique), vous paieriez pour des
-            services dont vous ne vous servez pas. Enfin, la déclaration annuelle d'un contrat détenu à l'étranger
-            est une obligation : l'oublier expose à des amendes. Notre guide sur l'ouverture détaille ce point.
+            services dont vous ne vous servez pas. Enfin, la déclaration annuelle d'un contrat détenu à l'étranger (formulaire 3916-3916 bis,
+            joint à la déclaration de revenus) est une obligation : l'oublier expose à une amende de 1 500 €
+            par contrat non déclaré, ou de 5 % de la valeur du contrat lorsqu'elle atteint 50 000 €
+            (article 1766 du Code général des impôts). Notre guide sur l'ouverture détaille ce point.
           </p>
           <p>
             Le contrat luxembourgeois a des avantages réels pour certains patrimoines. Il reste un outil, pas

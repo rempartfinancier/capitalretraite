@@ -16,8 +16,8 @@ export default function GuidePerEntrepriseOuIndividuel() {
           <div className="resume-executif">
             <p>
               <strong>L'essentiel :</strong> si votre employeur propose un PER d'entreprise avec abondement,
-              c'est presque toujours la première enveloppe à remplir, car l'abondement est un gain que
-              aucun PER individuel n'offre. Au-delà de l'abondement, ou si les frais du plan d'entreprise
+              c'est le plus souvent la première enveloppe à examiner, car l'abondement est un apport
+              qu'aucun PER individuel n'offre. Au-delà de l'abondement, ou si les frais du plan d'entreprise
               sont élevés ou les supports pauvres, un PER individuel choisi librement peut être plus adapté.
               Les deux peuvent coexister, et les droits acquis se transfèrent d'un plan à l'autre, avec des
               frais encadrés par la loi.
@@ -36,9 +36,9 @@ export default function GuidePerEntrepriseOuIndividuel() {
           <p>
             Le plan d'épargne retraite (PER) est né de la loi Pacte de 2019. Il existe en trois familles :
             le PER individuel, que vous ouvrez de votre propre initiative, le PER d'entreprise collectif
-            (souvent appelé PER collectif ou PERECO, du nom de l'ancien dispositif), ouvert à tous les
-            salariés de l'entreprise, et le PER d'entreprise obligatoire, réservé à une catégorie de
-            salariés pour qui l'employeur a prévu des cotisations obligatoires. Cet article compare surtout
+            (souvent appelé PER collectif ou PERECO ; il a succédé à l'ancien PERCO), ouvert à tous les
+            salariés de l'entreprise, et le PER d'entreprise obligatoire, qui couvre l'ensemble des
+            salariés ou une catégorie définie selon des critères objectifs, et pour lequel l'employeur a prévu des cotisations obligatoires. Cet article compare surtout
             les deux premiers, qui sont ceux entre lesquels hésite la plupart des salariés, et traite
             ensuite le cas fréquent du départ de l'entreprise. Pour le cadre général, vous pouvez commencer par
             notre guide <a href="/guide/faut-il-ouvrir-un-per">faut-il ouvrir un PER</a>.
@@ -131,24 +131,28 @@ export default function GuidePerEntrepriseOuIndividuel() {
             Oui, et c'est le critère le plus puissant. L'abondement est une somme que l'employeur ajoute à
             votre versement, selon une règle que l'entreprise fixe : par exemple un euro versé pour un euro
             placé, jusqu'à un plafond annuel, ou un pourcentage de votre versement. La loi encadre le
-            montant maximal de l'abondement par un plafond annuel exprimé en proportion du plafond annuel de
-            la sécurité sociale (PASS) ; le chiffre exact figure dans votre accord d'entreprise et sur la
-            fiche de service-public.gouv.fr consacrée au PER, à consulter au moment de votre décision.
+            montant maximal de l'abondement : il ne peut pas dépasser le triple de votre propre versement,
+            ni 16 % du plafond annuel de la sécurité sociale (PASS), soit environ 7 690 € en 2026 selon
+            service-public.gouv.fr. Le plafond propre à votre entreprise, souvent plus bas, figure dans
+            votre accord ou règlement de plan.
           </p>
           <p>
             Pour mesurer ce que cela représente, prenons un exemple volontairement simple, purement
-            illustratif : l'employeur abonde à 100 % jusqu'à 1 000 € par an. Vous versez 1 000 €, il ajoute
-            1 000 € : votre capital passe immédiatement à 2 000 €, soit un gain de 100 % avant tout
-            rendement. Aucun placement, aussi performant soit-il, n'offre ce rendement certain, et aucun
-            frais de contrat ne le fait disparaître. Même avec des frais de gestion supérieurs à ceux d'un
-            PER individuel, le plan d'entreprise reste très avantageux tant que l'abondement est
-            réellement disponible.
+            illustratif et hypothétique : l'employeur abonde à 100 % jusqu'à 1 000 € par an. Vous versez 1 000 €, il ajoute
+            1 000 € : votre capital passe immédiatement à 2 000 €, soit un apport égal à 100 % de votre versement avant tout
+            rendement (un peu moins après CSG-CRDS). Peu de placements offrent un apport de cet ordre
+            sans risque, et des frais annuels un peu plus élevés que ceux d'un PER individuel mettent
+            en général de nombreuses années à l'effacer. Tant que l'abondement est réellement disponible,
+            le plan d'entreprise part donc avec une avance importante, ce qui ne dispense pas de vérifier
+            les supports, qui restent soumis au risque de marché.
           </p>
           <p>
             Trois précautions s'imposent. D'abord, vérifiez les conditions : ancienneté minimale,
             versement minimal, plafond annuel, et surtout le sort de l'abondement si vous quittez
-            l'entreprise. Ensuite, l'abondement est soumis à des prélèvements sociaux selon des règles
-            propres, que votre employeur ou son teneur de compte doit pouvoir détailler. Enfin, ne
+            l'entreprise. Ensuite, l'abondement n'est pas totalement « net » : il supporte la CSG et la CRDS
+            côté salarié, et l'employeur paie en principe un forfait social dont le taux dépend de la
+            taille de l'entreprise et de l'orientation de la gestion ; votre teneur de compte peut
+            détailler le montant réellement crédité. Enfin, ne
             confondez pas l'abondement avec l'intéressement ou la participation : ces deux dispositifs
             vous reviennent de droit (selon les accords) et peuvent aussi être placés sur le PER, mais
             ils ne constituent pas une aide supplémentaire de l'employeur à votre propre effort d'épargne.
@@ -266,8 +270,9 @@ export default function GuidePerEntrepriseOuIndividuel() {
             Pour l'épargne salariale placée sur un PER d'entreprise (intéressement, participation), le
             traitement est différent : les sommes sont en principe exonérées d'impôt sur le revenu à
             l'entrée, dans les limites prévues par la loi, mais elles ne sont pas déduites de votre revenu,
-            car elles n'y ont jamais été incluses. À la sortie, la part de versements n'est pas imposée à
-            l'impôt sur le revenu, seuls les gains le sont. Cette distinction explique pourquoi un même
+            car elles n'y ont jamais été incluses. À la sortie en capital, la part de versements est exonérée
+            d'impôt sur le revenu et de prélèvements sociaux, tandis que les gains supportent les
+            prélèvements sociaux ; vérifiez la ventilation exacte sur le relevé de votre teneur de compte. Cette distinction explique pourquoi un même
             plan peut contenir plusieurs « compartiments » aux règles de sortie différentes :
             versements volontaires, épargne salariale, versements obligatoires de l'employeur. Votre relevé
             les distingue, et il faut les lire séparément. Pour le détail de la sortie, voir notre guide sur la{" "}
@@ -288,15 +293,15 @@ export default function GuidePerEntrepriseOuIndividuel() {
             Dans les deux cas, le blocage est la règle et le déblocage anticipé l'exception. La loi prévoit
             des situations précises : décès du conjoint ou du partenaire de PACS, invalidité, surendettement,
             expiration des droits à l'assurance chômage, cessation d'activité non salariée à la suite d'une
-            liquidation judiciaire, et l'achat de la résidence principale. Ce dernier cas est le plus
-            utilisé, mais il ne s'applique pas à toutes les sommes : les versements obligatoires de
+            liquidation judiciaire, affection grave d'un enfant à charge, et l'achat de la résidence principale.
+            Ce dernier cas est le plus utilisé, mais il ne s'applique pas à toutes les sommes : les versements obligatoires de
             l'employeur en sont en principe exclus. C'est une raison de plus de lire les compartiments de
             votre plan. Le détail est dans notre guide sur le{" "}
             <a href="/guide/deblocage-anticipe-per">déblocage anticipé du PER</a>.
           </p>
           <p>
-            Il existe une nuance utile pour le PER d'entreprise : le PEE et le PERCO, ses ancêtres,
-            avaient leurs propres cas de déblocage. Si vous avez encore un ancien plan, notre guide sur{" "}
+            Il existe une nuance utile pour le PER d'entreprise : le PEE (qui existe toujours, avec un
+            blocage de cinq ans) et l'ancien PERCO, prédécesseur du PER collectif, ont leurs propres cas de déblocage. Si vous avez encore un ancien plan, notre guide sur{" "}
             <a href="/guide/debloquer-pee-perco-depart-retraite">le déblocage du PEE et du PERCO au départ
             à la retraite</a> explique ce qui s'applique aujourd'hui.
           </p>
@@ -330,19 +335,20 @@ export default function GuidePerEntrepriseOuIndividuel() {
           <p>
             Le transfert d'un PER vers un autre est un droit. La demande se fait auprès du nouvel
             organisme, qui se charge de la procédure auprès de l'ancien. Les frais de transfert sont plafonnés par
-            la loi : en principe 1 % maximum des droits acquis tant que le plan a moins de cinq ans, et
-            aucun frais au-delà (cinq ans après le premier versement dans le plan, ou à partir de l'âge légal de départ à la
-            retraite). Les délais légaux sont de l'ordre de deux mois pour un PER individuel et de trois
-            mois pour un PER d'entreprise une fois le dossier complet. Ces chiffres sont à confirmer sur la
-            fiche de service-public.gouv.fr et sur votre contrat au moment du transfert. Notre guide{" "}
+            la loi : au maximum 1 % de l'épargne accumulée si le plan est détenu depuis moins de cinq ans, et
+            aucun frais au-delà. L'ancien gestionnaire d'un PER individuel dispose de deux mois pour transmettre
+            les fonds ; pour un PER d'entreprise collectif, le délai maximal est de trois mois. Attention :
+            tant que vous êtes salarié de l'entreprise, le PER collectif ne peut être transféré qu'une fois
+            tous les trois ans ; après votre départ, cette limite ne s'applique plus (source : fiche PER de
+            service-public.gouv.fr, à relire au moment du transfert). Notre guide{" "}
             <a href="/guide/transferer-son-per-frais-demarche">transférer son PER</a> détaille la
             démarche pas à pas.
           </p>
           <p>
             Avant de transférer, faites un calcul simple : frais annuels actuels, frais annuels du nouveau plan,
             frais de transfert éventuels, et durée avant la retraite. Un transfert qui économise 0,5 point
-            de frais annuels et coûte 1 % une fois est amorti en deux ans. Sur 15 ans restants, le gain est
-            net. En revanche, un transfert qui économise 0,1 point sur un encours très faible n'a pas
+            de frais annuels et coûte 1 % une fois est amorti en deux ans environ, à rendement égal des supports. Sur 15 ans
+            restants, l'économie de frais dépasse nettement le coût du transfert. En revanche, un transfert qui économise 0,1 point sur un encours très faible n'a pas
             d'intérêt, et fait perdre du temps. Autre précaution : si une partie de votre épargne figure
             dans un compartiment à règles particulières, vérifiez que le plan d'accueil les reprend
             sans les dénaturer (par exemple le caractère obligatoire de certaines sorties).
@@ -420,7 +426,8 @@ export default function GuidePerEntrepriseOuIndividuel() {
           <h3>Peut-on avoir un PER d'entreprise et un PER individuel en même temps ?</h3>
           <p>
             Oui, rien ne l'interdit. Le plafond de déduction est personnel et se partage entre vos
-            plans. Tenir deux plans a un coût de gestion et demande plus de suivi, ce qui ne se justifie que
+            plans ; pour un salarié, il est aussi diminué de l'abondement et des cotisations
+            d'entreprise versées sur les plans retraite. Tenir deux plans a un coût de gestion et demande plus de suivi, ce qui ne se justifie que
             si chacun apporte quelque chose : l'abondement pour l'un, la liberté de choix pour l'autre.
           </p>
           <h3>L'abondement est-il perdu si je quitte l'entreprise ?</h3>
@@ -449,8 +456,9 @@ export default function GuidePerEntrepriseOuIndividuel() {
           </p>
           <h3>Que faire d'un ancien PERCO ou PEE ?</h3>
           <p>
-            Ces plans ont été transformés en PER d'entreprise collectif par la loi Pacte, avec des
-            règles de déblocage qui ont évolué. Relisez votre dernier relevé et consultez notre guide
+            Le PEE existe toujours ; le PERCO n'est plus proposé depuis le 1er octobre 2020, mais les
+            plans existants continuent de fonctionner et peuvent être transférés vers un PER, qui a ses
+            propres règles de déblocage. Relisez votre dernier relevé et consultez notre guide
             sur le PEE et le PERCO avant toute décision.
           </p>
           <h3>À partir de quel âge faut-il se poser ces questions ?</h3>
@@ -462,7 +470,7 @@ export default function GuidePerEntrepriseOuIndividuel() {
 
           <h2 id="synthese">Notre analyse, en synthèse</h2>
           <p>
-            Résolution : un abondement de l'employeur l'emporte presque toujours sur la différence de
+            Résolution : un abondement de l'employeur l'emporte le plus souvent sur la différence de
             frais entre un plan collectif et un plan individuel, donc le plan d'entreprise passe en
             premier tant qu'il abonde. Sans abondement, la comparaison porte sur les frais totaux, la
             qualité des supports et la souplesse. Rappel : ne rien décider, c'est laisser un plan
