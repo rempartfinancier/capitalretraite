@@ -1100,7 +1100,7 @@ const baseRoutesMeta = [
     path: "/guide/comment-choisir-une-scpi-checklist",
     title: "Comment choisir une SCPI : la check-list avant de souscrire",
     description:
-      "Pas de meilleure SCPI, mais une méthode : DIC, SRI, taux de distribution et TOF, frais, endettement, liquidité. Check-list et exemple chiffré.",
+      "Guide d'achat SCPI : comment choisir, quelle SCPI selon son profil, direct, assurance-vie ou PER, alternatives, coût réel et étapes de souscription.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],

@@ -1083,6 +1083,16 @@ export const V3_IMM_CHOISIR_SCPI = {
     "AMF, guide « Investir dans une SCPI » (2023) et « Comprendre le DIC » ; ASPIM, communiqués du 10 février et du 5 août 2026 ; hypothèses d'illustration", // À VÉRIFIER (marqueur interne, voir docs/a-verifier-fabienne.md)
 };
 
+// Guide d'achat SCPI (décembre 2026) : coût cumulé selon le mode de détention.
+// Hypothèses d'école, sans lien avec un contrat ou une SCPI réels ; valeur de part supposée constante.
+export const V3_IMM_SCPI_COUT_DETENTION = {
+  montant: 10000, // € investis
+  dureeAns: 10, // durée de détention de l'exemple
+  fraisGestionContratPct: 0.85, // % par an, frais de gestion du contrat sur les unités de compte (hypothèse)
+  partLoyersConserveeAssureurPct: 10, // % des loyers conservés par l'assureur (hypothèse ; variable selon les contrats)
+  maj: "décembre 2026",
+};
+
 // ---- Vague 3 « intention d'action » : guides retraite régime général (novembre 2026) ----
 // Blocs préfixés V3_REG_. Bloc daté novembre 2026 — TOUTES les valeurs sont À VÉRIFIER avant publication.
 // Exemples = composites pédagogiques, jamais des projections ni des cas réels.

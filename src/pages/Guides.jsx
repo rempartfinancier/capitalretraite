@@ -482,7 +482,7 @@ const categories = [
       {
         to: "/guide/comment-choisir-une-scpi-checklist",
         title: "Comment choisir une SCPI : la check-list avant de souscrire",
-        text: "La check-list en dix points pour juger une SCPI avant de souscrire, sans classement.",
+        text: "Guide d'achat : dix points à vérifier, profils, direct, assurance-vie ou PER, alternatives, coût réel, souscription.",
       },
       {
         to: "/guide/revenus-locatifs-et-retraite-cumul-impots-cotisations",
