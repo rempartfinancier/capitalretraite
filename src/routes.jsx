@@ -31,6 +31,12 @@ import { FAQ as FAQ_P_FISCAL } from "./lib/proteger-faq/fiscal.js";
 import { FAQ as FAQ_P_SECURISER } from "./lib/proteger-faq/securiser.js";
 import { FAQ as FAQ_P_CHECKLIST } from "./lib/proteger-faq/checklist.js";
 
+import { FAQ as FAQ_C_PER } from "./lib/articles-comp-faq-per.js";
+import { FAQ as FAQ_C_SCPI } from "./lib/articles-comp-faq-scpi.js";
+import { FAQ as FAQ_C_RACHAT } from "./lib/articles-comp-faq-rachat.js";
+import { FAQ as FAQ_C_AV } from "./lib/articles-comp-faq-av.js";
+import { FAQ as FAQ_C_LUX } from "./lib/articles-comp-faq-lux.js";
+import { FAQ as FAQ_C_CAPI } from "./lib/articles-comp-faq-capi.js";
 import { plRoutesMeta } from "./lib/pl-registry.js";
 import { FAQ_PL_HUB } from "./lib/pl-hub-faq.js";
 import { indRoutesMeta } from "./lib/ind-registry.js";
@@ -2022,6 +2028,78 @@ const baseRoutesMeta = [
       ["Accueil", "/"],
       ["Guides", "/guides"],
       ["Choisir son contrat de capitalisation", "/guide/comment-choisir-son-contrat-de-capitalisation"],
+    ],
+  },
+  {
+    path: "/guide/per-erreurs-couteuses-sortie-capital-cas-chiffres",
+    title: "PER : les 7 erreurs coûteuses, chiffrées | Capital Retraite",
+    description:
+      "PER à la retraite : sept erreurs qui coûtent cher (TMI, sortie en capital, case 6NS, frais, plafonds) chiffrées sur trois profils de retraités.",
+    faq: FAQ_C_PER,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["PER : 7 erreurs coûteuses chiffrées", "/guide/per-erreurs-couteuses-sortie-capital-cas-chiffres"],
+    ],
+  },
+  {
+    path: "/guide/scpi-retraite-rendement-net-apres-impot-cas-chiffres",
+    title: "SCPI à la retraite : rendement net après impôt, cas chiffrés",
+    description:
+      "Combien rapporte vraiment une SCPI à un retraité ? Rendement brut, impôt, micro-foncier, frais d'entrée et CSG : cas chiffrés selon la TMI.",
+    faq: FAQ_C_SCPI,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["SCPI : rendement net après impôt", "/guide/scpi-retraite-rendement-net-apres-impot-cas-chiffres"],
+    ],
+  },
+  {
+    path: "/guide/rachat-trimestres-pieges-delai-amortissement-cas-chiffres",
+    title: "Rachat de trimestres : 6 pièges et délai d'amortissement",
+    description:
+      "Rachat de trimestres : les six pièges (option, carrière longue, âge, délais, déduction), le délai pour être remboursé et les alternatives chiffrées.",
+    faq: FAQ_C_RACHAT,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Rachat de trimestres : 6 pièges chiffrés", "/guide/rachat-trimestres-pieges-delai-amortissement-cas-chiffres"],
+    ],
+  },
+  {
+    path: "/guide/assurance-vie-retraite-impot-sur-les-rachats-cas-chiffres",
+    title: "Assurance-vie à la retraite : l'impôt sur vos rachats chiffré",
+    description:
+      "Combien d'impôt sur un rachat d'assurance-vie à la retraite ? Cinq cas chiffrés : abattement, 7,5 %, 150 000 € de primes, couple, contrat de moins de 8 ans.",
+    faq: FAQ_C_AV,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Assurance-vie : l'impôt sur les rachats", "/guide/assurance-vie-retraite-impot-sur-les-rachats-cas-chiffres"],
+    ],
+  },
+  {
+    path: "/guide/assurance-vie-luxembourgeoise-pieges-cout-amende-declaration",
+    title: "Assurance-vie luxembourgeoise : pièges, coût et amende",
+    description:
+      "Assurance-vie luxembourgeoise : coût réel sur dix ans, déclaration annuelle (3916), amende, garantie et seuil de rentabilité, avec cas chiffrés.",
+    faq: FAQ_C_LUX,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Assurance-vie luxembourgeoise : 6 pièges", "/guide/assurance-vie-luxembourgeoise-pieges-cout-amende-declaration"],
+    ],
+  },
+  {
+    path: "/guide/contrat-de-capitalisation-apres-70-ans-succession-cas-chiffres",
+    title: "Capitalisation après 70 ans : droits de succession chiffrés",
+    description:
+      "Contrat de capitalisation ou assurance-vie après 70 ans : droits de succession chiffrés, donation en nue-propriété, concubin et société.",
+    faq: FAQ_C_CAPI,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Capitalisation après 70 ans : droits chiffrés", "/guide/contrat-de-capitalisation-apres-70-ans-succession-cas-chiffres"],
     ],
   },
   {

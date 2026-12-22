@@ -175,6 +175,12 @@ import GuideEpargneProtegeeChecklist from "./pages/GuideEpargneProtegeeChecklist
 import GuidePerEntrepriseOuIndividuel from "./pages/GuidePerEntrepriseOuIndividuel.jsx";
 import GuideChoisirIntermediaireAvLuxembourgeoise from "./pages/GuideChoisirIntermediaireAvLuxembourgeoise.jsx";
 import GuideChoisirContratCapitalisation from "./pages/GuideChoisirContratCapitalisation.jsx";
+import ArticlePerErreursCout from "./pages/ArticlePerErreursCout.jsx";
+import ArticleScpiRetraiteRendementNet from "./pages/ArticleScpiRetraiteRendementNet.jsx";
+import ArticleRachatTrimestresPieges from "./pages/ArticleRachatTrimestresPieges.jsx";
+import ArticleAvRetraiteRachatsImpot from "./pages/ArticleAvRetraiteRachatsImpot.jsx";
+import ArticleAvLuxPiegesCout from "./pages/ArticleAvLuxPiegesCout.jsx";
+import ArticleCapitalisationApres70Ans from "./pages/ArticleCapitalisationApres70Ans.jsx";
 import GuideVitalPourquoi from "./pages/GuideVitalPourquoi.jsx";
 import GuideVitalRatio from "./pages/GuideVitalRatio.jsx";
 import GuideVitalRemplacement from "./pages/GuideVitalRemplacement.jsx";
@@ -376,6 +382,12 @@ export default function App() {
           <Route path="/guide/per-entreprise-ou-per-individuel" element={<GuidePerEntrepriseOuIndividuel />} />
           <Route path="/guide/choisir-intermediaire-assurance-vie-luxembourgeoise" element={<GuideChoisirIntermediaireAvLuxembourgeoise />} />
           <Route path="/guide/comment-choisir-son-contrat-de-capitalisation" element={<GuideChoisirContratCapitalisation />} />
+          <Route path="/guide/per-erreurs-couteuses-sortie-capital-cas-chiffres" element={<ArticlePerErreursCout />} />
+          <Route path="/guide/scpi-retraite-rendement-net-apres-impot-cas-chiffres" element={<ArticleScpiRetraiteRendementNet />} />
+          <Route path="/guide/rachat-trimestres-pieges-delai-amortissement-cas-chiffres" element={<ArticleRachatTrimestresPieges />} />
+          <Route path="/guide/assurance-vie-retraite-impot-sur-les-rachats-cas-chiffres" element={<ArticleAvRetraiteRachatsImpot />} />
+          <Route path="/guide/assurance-vie-luxembourgeoise-pieges-cout-amende-declaration" element={<ArticleAvLuxPiegesCout />} />
+          <Route path="/guide/contrat-de-capitalisation-apres-70-ans-succession-cas-chiffres" element={<ArticleCapitalisationApres70Ans />} />
           <Route path="/guide/pourquoi-la-retraite-par-capitalisation-est-devenue-vitale" element={<GuideVitalPourquoi />} />
           <Route path="/guide/ratio-cotisants-retraites-vieillissement-ce-que-cela-change" element={<GuideVitalRatio />} />
           <Route path="/guide/taux-de-remplacement-retraite-en-baisse-quel-revenu" element={<GuideVitalRemplacement />} />

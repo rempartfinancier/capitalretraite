@@ -207,6 +207,11 @@ const categories = [
     name: "PER",
     items: [
       {
+        to: "/guide/per-erreurs-couteuses-sortie-capital-cas-chiffres",
+        title: "PER : les 7 erreurs qui coûtent cher (cas chiffrés)",
+        text: "Sortie en une fois ou étalée, TMI, case 6NS, frais, plafonds : le coût chiffré de chaque erreur sur trois profils.",
+      },
+      {
         to: "/guide/per-entreprise-ou-per-individuel",
         title: "PER d'entreprise ou PER individuel : lequel choisir ?",
         text: "Abondement, frais, supports, déblocage et sort du plan d'entreprise après un départ.",
@@ -282,6 +287,21 @@ const categories = [
     id: "assurance-vie",
     name: "Assurance-vie",
     items: [
+      {
+        to: "/guide/contrat-de-capitalisation-apres-70-ans-succession-cas-chiffres",
+        title: "Contrat de capitalisation après 70 ans : droits chiffrés",
+        text: "Veuve de 72 ans, concubin, société : les droits de succession en capitalisation, assurance-vie et donation.",
+      },
+      {
+        to: "/guide/assurance-vie-luxembourgeoise-pieges-cout-amende-declaration",
+        title: "Assurance-vie luxembourgeoise : pièges, coût, amende",
+        text: "Coût sur dix ans, déclaration obligatoire, amende de l'article 1766, garantie : six pièges et trois profils.",
+      },
+      {
+        to: "/guide/assurance-vie-retraite-impot-sur-les-rachats-cas-chiffres",
+        title: "Assurance-vie à la retraite : l'impôt sur vos rachats",
+        text: "Cinq rachats chiffrés : abattement annuel, taux de 7,5 %, seuil de 150 000 €, couple ou personne seule.",
+      },
       {
         to: "/guide/comment-choisir-son-contrat-de-capitalisation",
         title: "Contrat de capitalisation : comment le choisir ?",
@@ -414,6 +434,11 @@ const categories = [
     id: "immobilier",
     name: "Immobilier",
     items: [
+      {
+        to: "/guide/scpi-retraite-rendement-net-apres-impot-cas-chiffres",
+        title: "SCPI à la retraite : rendement net après impôt",
+        text: "Un taux de 4,5 % brut devient 2,4 à 3,4 % net : calcul selon TMI, micro-foncier, frais d'entrée et prix de sortie.",
+      },
       {
         to: "/guide/immobilier-et-retraite-guide-complet",
         title: "Immobilier et retraite : le guide complet",
@@ -571,6 +596,11 @@ const categories = [
     id: "mecanique-retraite",
     name: "Comprendre le système de retraite",
     items: [
+      {
+        to: "/guide/rachat-trimestres-pieges-delai-amortissement-cas-chiffres",
+        title: "Rachat de trimestres : 6 pièges et délai d'amortissement",
+        text: "En combien d'années un rachat est-il remboursé ? Six pièges et trois leviers comparés sur des cas chiffrés.",
+      },
       {
         to: "/guide/age-de-depart-retraite-trimestres-duree-assurance",
         title: "Âge de départ retraite, trimestres et durée d'assurance",
