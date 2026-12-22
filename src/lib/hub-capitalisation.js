@@ -86,6 +86,7 @@ export const ETAPES_HUB = [
       "/guide/etf-ou-fonds-actifs",
       "/guide/gestion-pilotee-ou-gestion-libre",
       "/guide/assurance-vie-luxembourgeoise",
+      "/guide/comment-choisir-son-contrat-de-capitalisation",
       "/guide/a-quel-age-commencer-per",
       "/guide/per-assurance-vie-pea-scpi-capitaliser-matrice-de-decision",
       "/guide/capitalisation-individuelle-collective-fonds-de-pension",

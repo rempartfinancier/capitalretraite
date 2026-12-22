@@ -283,6 +283,11 @@ const categories = [
     name: "Assurance-vie",
     items: [
       {
+        to: "/guide/comment-choisir-son-contrat-de-capitalisation",
+        title: "Contrat de capitalisation : comment le choisir ?",
+        text: "Guide d'achat : critères de choix, différences avec l'assurance-vie, coût réel, donation, succession, souscription.",
+      },
+      {
         to: "/guide/choisir-intermediaire-assurance-vie-luxembourgeoise",
         title: "Assurance-vie luxembourgeoise : par qui passer, quel coût ?",
         text: "Rémunération de l'intermédiaire, frais réels et questions à poser avant de signer.",

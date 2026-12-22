@@ -2014,6 +2014,17 @@ const baseRoutesMeta = [
     ],
   },
   {
+    path: "/guide/comment-choisir-son-contrat-de-capitalisation",
+    title: "Contrat de capitalisation : comment le choisir ? Guide d'achat",
+    description:
+      "Comment choisir un contrat de capitalisation : critères, différences avec l'assurance-vie, le PER et le PEA, coût réel, donation, succession et étapes de souscription.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Choisir son contrat de capitalisation", "/guide/comment-choisir-son-contrat-de-capitalisation"],
+    ],
+  },
+  {
     path: "/mentions-legales",
     title: "Mentions légales — Capital Retraite",
     description:
