@@ -537,9 +537,11 @@ const baseRoutesMeta = [
   },
   {
     path: "/guide/assurance-vie-luxembourgeoise",
-    title: "Assurance-vie luxembourgeoise : pour qui, et quels avantages réels ?",
+    title: "Assurance-vie luxembourgeoise : pour qui, comment choisir, à quel coût ? (guide 2026)",
     description:
-      "Triangle de sécurité, neutralité fiscale, multidevises : ce que l'assurance-vie luxembourgeoise apporte réellement par rapport à un contrat français, et pour quels patrimoines cela change la donne.",
+      "Triangle de sécurité, fiscalité, catégories de souscripteurs 2026, critères de choix, alternatives, coût réel et étapes de souscription : le guide complet de l'assurance-vie luxembourgeoise.",
+    datePublished: "2026-07-04",
+    dateModified: "2026-12-22",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],
