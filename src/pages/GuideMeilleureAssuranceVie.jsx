@@ -299,8 +299,7 @@ export default function GuideMeilleureAssuranceVie() {
           <h2 id="conseille">Le contrat conseillé, en gestion pilotée ou conseillée : pour qui veut être accompagné</h2>
           <p>
             La troisième catégorie regroupe les contrats souscrits avec l'accompagnement d'un
-            professionnel — conseiller en gestion de patrimoine ou conseiller en investissement financier
-            (CIF, un statut réglementé par l'ORIAS) — en gestion pilotée (les choix d'investissement sont
+            professionnel — conseiller en gestion de patrimoine, courtier ou mandataire en assurance, immatriculé à l'ORIAS — en gestion pilotée (les choix d'investissement sont
             délégués à un gérant, selon un profil de risque) ou en gestion conseillée (le professionnel
             propose, vous décidez). Le point commun : un interlocuteur identifié, capable de répondre à
             une question fiscale, d'ajuster l'allocation quand votre situation change, et d'articuler
@@ -634,7 +633,7 @@ export default function GuideMeilleureAssuranceVie() {
                   <td>{pct(psAv)}</td>
                   <td>{pct(FISCALITE.prelevementsSociaux.per)}</td>
                   <td>{pct(FISCALITE.prelevementsSociaux.pea)}</td>
-                  <td>À vérifier auprès de l'assureur selon le contrat et la date</td>
+                  <td>{pct(psAv)}, comme l'assurance-vie</td>
                 </tr>
                 <tr>
                   <td>Supports accessibles</td>
@@ -1050,9 +1049,7 @@ export default function GuideMeilleureAssuranceVie() {
           </p>
           <h3>Un conseiller en gestion de patrimoine peut-il proposer n'importe quel contrat du marché ?</h3>
           <p>
-            Cela dépend de son statut et des accords de distribution qu'il a mis en place. Un conseiller
-            en investissement financier (CIF), statut réglementé par l'ORIAS, doit motiver ses
-            recommandations par l'intérêt du client, mais son offre de contrats reste par nature limitée
+            Cela dépend de son statut et des accords de distribution qu'il a mis en place. Un intermédiaire en assurance, immatriculé à l'ORIAS, doit agir au mieux des intérêts du client et motiver son conseil, mais son offre de contrats reste par nature limitée
             à ceux avec lesquels il a noué un partenariat de distribution — demander la liste des
             contrats accessibles fait partie des questions légitimes à poser avant de s'engager.
           </p>

@@ -114,9 +114,9 @@ export default function ArticlePerErreursCout() {
         <p>
           L'écart entre la première et la dernière ligne dépasse 20 000 €, pour un capital identique. Il
           reflète la progressivité du barème : dix retraits de 10 000 € se placent presque entièrement dans la
-          tranche à 11 %, alors qu'un retrait unique de 100 000 € monte jusqu'à la tranche à 30 %. Ce calcul
+          tranche à 11 %, alors qu'un retrait unique de 100 000 € monte jusqu'à la tranche à 41 %. Ce calcul
           simplifié ignore la décote, le quotient familial et les effets de seuil sur la CSG des retraités et
-          sur certaines aides, qui jouent dans le même sens : lisser est presque toujours préférable. Il
+          sur certaines aides, qui jouent dans le même sens : lisser est le plus souvent préférable. Il
           suppose aussi que les gains sortent au prorata des versements dans chaque retrait, ce que prévoit la
           règle de calcul des fractions de capital.
         </p>
@@ -133,20 +133,15 @@ export default function ArticlePerErreursCout() {
       <div>
         <h2 id="erreur-case">Erreur n° 3 : la case 6NS et le choix déduire ou non</h2>
         <p>
-          Vous pouvez renoncer à déduire un versement : il suffit de cocher la case 6NS de la déclaration de
-          revenus, l'année du versement. En contrepartie, le capital correspondant sera exonéré à la sortie,
+          Vous pouvez renoncer à déduire un versement, mais cela ne se décide pas sur la déclaration de revenus : l'option se déclare au gestionnaire du plan, au plus tard au moment de chaque versement (service-public.gouv.fr, fiche F34982), et elle est irrévocable. La case 6NS sert à l'inverse à reporter les versements que vous déduisez. En contrepartie, le capital correspondant sera exonéré à la sortie,
           seuls les gains restant taxés. Pour un contribuable à 11 % de TMI qui sait qu'il sera imposé plus
-          fortement à la retraite, c'est un excellent réflexe. Pour un contribuable à 41 %, c'est une erreur
-          coûteuse : il abandonne 41 % d'économie immédiate pour éviter une taxation future qui sera
+          fortement à la retraite, ce peut être un choix cohérent. Pour un contribuable à 41 %, c'est souvent une erreur coûteuse : il abandonne 41 % d'économie immédiate pour éviter une taxation future qui sera
           probablement plus faible.
         </p>
         <p>
-          L'erreur inverse existe aussi : déduire par défaut parce que la déclaration pré-remplie le propose,
-          sans avoir regardé sa tranche réelle. Le choix doit être documenté et conservé. Pour la procédure,
+          L'erreur inverse existe aussi : déduire par défaut, parce que c'est le régime appliqué quand on ne demande rien, sans avoir regardé sa tranche réelle. Le choix doit être documenté et conservé. Pour la procédure,
           lisez <a href="/guide/declarer-versements-per-impots-case-6ns">déclarer ses versements PER, case 6NS</a>.
-          Un point mal connu : un versement non déduit doit être justifié à la sortie, faute de quoi
-          l'administration peut traiter tout le capital comme déduit. Gardez la déclaration de l'année du
-          versement et le relevé de compte.
+          Un point mal connu : c'est à vous de pouvoir prouver, à la sortie, qu'un versement n'a pas été déduit. Gardez le justificatif de l'option, la déclaration de l'année du versement et le relevé de compte.
         </p>
       </div>
 
@@ -166,8 +161,7 @@ export default function ArticlePerErreursCout() {
           conservation de la date d'ouverture. Le coût réel d'un PER est détaillé dans{" "}
           <a href="/guide/combien-coute-un-per">combien coûte un PER</a> et le transfert dans{" "}
           <a href="/guide/transferer-son-per-frais-demarche">transférer son PER</a>. À 55 ou 60 ans, avec dix
-          ans devant vous, un transfert bien conduit est souvent la décision la plus rentable de votre dossier
-          retraite, parce qu'elle ne dépend d'aucune hypothèse de marché.
+          ans devant vous, un transfert bien conduit peut être l'une des décisions les plus utiles de votre dossier retraite : à supports comparables, l'économie de frais ne dépend pas d'une hypothèse de marché.
         </p>
       </div>
 
@@ -176,11 +170,10 @@ export default function ArticlePerErreursCout() {
         <p>
           Le plafond de déduction est de 10 % de vos revenus d'activité de l'année précédente, plafonné à huit
           fois le plafond annuel de la sécurité sociale (PASS), avec un minimum de 10 % du PASS. Avec un PASS
-          2025 de 47 100 €, le plancher pour les versements de 2026 est de 4 710 € et le maximum de 37 680 € pour
-          un salarié. Les plafonds non utilisés se reportent trois ans pour 2023 à 2025, et cinq ans à partir de
+          2025 de 47 100 €, le plancher pour les versements de 2026 est de 4 710 € et le maximum de 37 680 € pour un salarié (la fiche de service-public.gouv.fr affiche 38 448 €, montant calculé sur le PASS 2026 ; le chiffre qui vous concerne est celui de votre avis d'impôt). Les plafonds non utilisés se reportent trois ans pour 2023 à 2025, et cinq ans à partir de
           celui de 2026. Deux erreurs en découlent : laisser expirer un plafond reportable sans l'avoir
           regardé, et continuer à verser après 70 ans en pensant déduire alors que, depuis le 1er janvier 2026,
-          les versements après 70 ans ne sont plus déductibles selon nos sources (à confirmer sur le texte en vigueur).
+          les versements après 70 ans ne sont plus déductibles (service-public.gouv.fr, fiche F34982).
         </p>
         <p>
           Le plafond figure sur votre avis d'impôt ; notre page sur le{" "}
@@ -194,8 +187,7 @@ export default function ArticlePerErreursCout() {
       <div>
         <h2 id="erreur-deblocage">Erreur n° 6 : bloquer ce qui servira avant la retraite</h2>
         <p>
-          Le PER est bloqué jusqu'à la liquidation de la pension, sauf cas légaux : acquisition de la
-          résidence principale, décès du conjoint, invalidité, surendettement, expiration des droits au
+          Le PER est bloqué jusqu'à la liquidation de la pension, sauf cas légaux : acquisition de la résidence principale, décès du conjoint ou partenaire de Pacs, invalidité, affection grave d'un enfant à charge, surendettement, expiration des droits au
           chômage, cessation d'activité non salariée après liquidation judiciaire. Tout autre besoin, une
           rénovation, un coup dur familial, un projet, ne permet pas de sortir. Le piège classique concerne les
           retraités de 62 ou 63 ans qui ont mis 80 % de leur épargne financière dans un PER, puis découvrent
@@ -216,16 +208,12 @@ export default function ArticlePerErreursCout() {
       <div>
         <h2 id="erreur-transmission">Erreur n° 7 : oublier la clause bénéficiaire</h2>
         <p>
-          Si le titulaire décède avant la liquidation, un PER assurantiel est versé aux bénéficiaires désignés
-          dans le régime de l'assurance-vie : abattement de 152 500 € par bénéficiaire pour les versements
-          avant 70 ans (article 990 I du CGI), puis 20 % jusqu'à 700 000 € et 31,25 % au-delà, pour les primes
-          concernées. Pour les versements après 70 ans, l'abattement global est de 30 500 € (article 757 B).
+          Si le titulaire décède avant la liquidation, un PER assurantiel est versé aux bénéficiaires désignés, avec une fiscalité proche de l'assurance-vie, mais c'est l'âge au décès qui compte, et non l'âge aux versements. Décès avant 70 ans : abattement de 152 500 € par bénéficiaire (article 990 I du CGI), puis 20 % jusqu'à 700 000 € et 31,25 % au-delà. Décès à partir de 70 ans : les sommes, gains compris, sont soumises aux droits de succession après un abattement global de 30 500 € (article 757 B).
           Une clause « mon conjoint, à défaut mes enfants » ne dit rien de la répartition, des enfants
           prédécédés ni des petits-enfants. Un PER bancaire, lui, entre dans la succession, sans ce régime.
         </p>
         <p>
-          L'erreur la plus fréquente est de ne jamais relire la clause d'un contrat ouvert il y a quinze ans,
-          alors que la famille a changé. Sur ce sujet, notre guide sur la{" "}
+          L'erreur la plus fréquente est de ne jamais relire la clause d'un contrat ouvert il y a des années, alors que la famille a changé. Sur ce sujet, notre guide sur la{" "}
           <a href="/guide/clause-beneficiaire-assurance-vie-comment-la-rediger">clause bénéficiaire</a> donne
           la méthode ; et pour une transmission en couple, voir{" "}
           <a href="/guide/epargne-retraite-en-couple-et-transmission">épargne retraite en couple et transmission</a>.
@@ -243,7 +231,7 @@ export default function ArticlePerErreursCout() {
           rows={[
             ["Marie, 63 ans", "PER de 140 000 € (100 000 € déduits), revenus imposables de 20 000 €", "Sortie en une fois", "environ 20 300 € par rapport à une sortie sur 10 ans", "Fractionner sur 5 à 10 ans, vérifier la clause de fractionnement"],
             ["Jean, 58 ans", "TMI de 11 %, a versé 5 000 € par an pendant 8 ans, hérite et passe à 30 %", "Déduction à 11 %, sortie à 30 %", "950 € par tranche de 5 000 € versée, soit environ 7 600 € sur 8 versements", "Étaler les sorties pour retomber à 11 % ; cesser de verser tant que la TMI est basse"],
-            ["Sylvie, 66 ans", "PER ouvert en réseau il y a 15 ans, 90 000 €, frais cumulés de 2,5 % par an", "Frais élevés", "environ 1 350 € par an par rapport à un contrat à 1 % de frais cumulés", "Transférer, gratuit après cinq ans"],
+            ["Sylvie, 66 ans", "PER ouvert en réseau il y a 6 ans, 90 000 €, frais cumulés de 2,5 % par an", "Frais élevés", "environ 1 350 € par an par rapport à un contrat à 1 % de frais cumulés", "Transférer, gratuit après cinq ans"],
           ]}
         />
         <p>
@@ -257,9 +245,7 @@ export default function ArticlePerErreursCout() {
         <p>
           Trois points d'actualité pèsent sur la décision. D'abord, la loi de finances pour 2026 a modifié le
           régime de déduction des versements au-delà de 70 ans et la durée de report des plafonds, comme nous
-          le résumons ci-dessus. Ensuite, le taux des prélèvements sociaux sur les revenus du capital a été
-          relevé à 18,6 % en 2026 selon nos sources, avec une exception pour l'assurance-vie qui reste à
-          17,2 % : cela alourdit légèrement la sortie d'un PER par rapport à une assurance-vie. Enfin, les
+          le résumons ci-dessus. Ensuite, le taux des prélèvements sociaux sur les revenus du capital a été relevé à 18,6 % en 2026, avec notamment une exception pour l'assurance-vie qui reste à 17,2 % (service-public.gouv.fr, fiche F2329) : cela alourdit légèrement la sortie d'un PER par rapport à une assurance-vie. Enfin, les
           débats récurrents sur les plafonds et les niches fiscales rappellent que l'avantage d'aujourd'hui
           n'est pas garanti : le PER vaut surtout par ce qu'il permet de faire de l'argent après la retraite,
           pas par la promesse d'une niche. Pour comparer les enveloppes selon votre profil, voir notre guide
@@ -287,8 +273,8 @@ export default function ArticlePerErreursCout() {
           Si vous souhaitez un chiffrage sur votre situation (avis d'imposition, relevé PER, projet de
           départ), nous vous proposons un échange de quinze minutes, gratuit et sans engagement : prenez{" "}
           <a href="/bilan-retraite">rendez-vous pour un bilan retraite</a>. Vous pouvez aussi commencer par le{" "}
-          <a href="/simulateur-retraite">simulateur retraite</a> pour situer l'écart à financer, ou relire le{" "}
-          <a href="/guide/faut-il-ouvrir-un-per">arbitrage « faut-il ouvrir un PER »</a>.
+          <a href="/simulateur-retraite">simulateur retraite</a> pour situer l'écart à financer, ou relire
+          l'<a href="/guide/faut-il-ouvrir-un-per">arbitrage « faut-il ouvrir un PER »</a>.
         </p>
       </div>
     </Article>

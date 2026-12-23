@@ -166,7 +166,7 @@ export default function GuideChoisirScpi() {
 
           <h2 id="meilleure">Quelle est la meilleure SCPI pour préparer sa retraite ?</h2>
           <p>
-            Non : il n'existe pas de meilleure SCPI en soi, seulement des SCPI plus ou moins
+            Aucune en particulier : il n'existe pas de meilleure SCPI en soi, seulement des SCPI plus ou moins
             adaptées à un objectif, un horizon, une fiscalité et une tolérance au risque. Les
             performances passées ne préjugent pas des performances futures, et une SCPI en tête
             d'un classement une année peut reculer l'année suivante.
@@ -307,8 +307,7 @@ export default function GuideChoisirScpi() {
               Comparez-le avec le taux d'occupation et le prix de part, pas seul (voir plus bas).
             </li>
             <li>
-              <strong>Le taux d'occupation financier (TOF).</strong> Part des loyers effectivement
-              encaissés par rapport aux loyers potentiels : un TOF bas annonce des distributions
+              <strong>Le taux d'occupation financier (TOF).</strong> Part des loyers facturés par rapport aux loyers facturables si tout le patrimoine était loué : un TOF bas annonce des distributions
               plus faibles.
             </li>
             <li>
@@ -395,7 +394,7 @@ export default function GuideChoisirScpi() {
                 </tr>
                 <tr>
                   <td>Taux d'occupation financier</td>
-                  <td>Loyers encaissés ÷ loyers possibles</td>
+                  <td>Loyers facturés ÷ loyers facturables si tout était loué</td>
                   <td>La valeur du patrimoine ni la dette</td>
                 </tr>
                 <tr>
@@ -1179,8 +1178,7 @@ export default function GuideChoisirScpi() {
           <h3>Peut-on vendre ses parts de SCPI quand on veut ?</h3>
           <p>
             Non : selon le type de SCPI, la sortie passe par le retrait ou par le marché
-            secondaire, sans garantie de délai ni de prix. Voir la section « Pourquoi rester
-            prudent en 2026 ? ».
+            secondaire, sans garantie de délai ni de prix. Voir la section « Quels risques garder en tête en 2026 ? ».
           </p>
 
           <h3>Vaut-il mieux acheter une SCPI en direct ou dans une assurance-vie ?</h3>

@@ -56,10 +56,7 @@ export default function ArticleScpiRetraiteRendementNet() {
         <h2 id="taux-affiche">Rendement affiché, rendement perçu, rendement réel</h2>
         <p>
           Trois chiffres coexistent et se confondent. Le taux de distribution est le dividende brut versé sur
-          l'année, rapporté au prix de souscription moyen, avant impôt. Il comprend parfois une fraction
-          prélevée sur des réserves (report à nouveau) qui n'est pas un revenu courant mais une restitution de
-          capital déguisée : notre hypothèse pédagogique en retient 15 % dans l'exemple d'école, ce qui varie
-          fortement d'une société à l'autre. Le rendement perçu est ce qui vous reste après impôt et
+          l'année, rapporté au prix de souscription de la part, avant impôt. Il comprend parfois une fraction prélevée sur des réserves (report à nouveau), c'est-à-dire sur des bénéfices d'années antérieures et non sur les loyers de l'année : cette part varie fortement d'une société à l'autre. Le rendement perçu est ce qui vous reste après impôt et
           prélèvements sociaux. Le rendement réel est le taux de rentabilité de votre opération entière,
           entrée et sortie comprises, après impôt.
         </p>
@@ -83,13 +80,13 @@ export default function ArticleScpiRetraiteRendementNet() {
           rows={[
             ["TMI de 11 %, régime réel", "495 €", "774 €", "3 231 €", "3,23 %"],
             ["TMI de 30 %, régime réel", "1 350 €", "774 €", "2 376 €", "2,38 %"],
-            ["TMI de 11 %, micro-foncier", "347 €", "774 €", "3 380 €", "3,38 %"],
-            ["TMI de 30 %, micro-foncier", "945 €", "774 €", "2 781 €", "2,78 %"],
+            ["TMI de 11 %, micro-foncier", "347 €", "542 €", "3 612 €", "3,61 %"],
+            ["TMI de 30 %, micro-foncier", "945 €", "542 €", "3 013 €", "3,01 %"],
           ]}
         />
         <p>
-          Lecture : la fiscalité absorbe de 24 % à 47 % de la distribution brute, selon la tranche et le régime.
-          Une SCPI à 4,5 % brut rapporte donc entre 2,4 % et 3,4 % net dans notre exemple. La perte est
+          Lecture : la fiscalité absorbe de 20 % à 47 % de la distribution brute, selon la tranche et le régime.
+          Une SCPI à 4,5 % brut rapporte donc entre 2,4 % et 3,6 % net dans notre exemple. Les lignes « micro-foncier » ne concernent que les retraités qui louent aussi un logement nu en direct (voir ci-dessous). La perte est
           mécanique : elle ne dit rien de la qualité de la SCPI, elle dit que le revenu foncier est le
           plus lourdement taxé des revenus du capital pour un contribuable à 30 % de TMI. Nous ne chiffrons pas
           ici la déductibilité d'une fraction de la CSG, ni les revenus d'origine étrangère, qui suivent un
@@ -100,15 +97,10 @@ export default function ArticleScpiRetraiteRendementNet() {
       <div>
         <h2 id="micro-foncier">Micro-foncier : le détail qui change le résultat</h2>
         <p>
-          Si vos revenus fonciers bruts annuels ne dépassent pas 15 000 € et que vous remplissez les
-          conditions, le régime micro-foncier applique un abattement forfaitaire de 30 % : seuls 70 % des
-          loyers sont soumis au barème. Les prélèvements sociaux, eux, restent calculés sur la totalité. Dans
-          notre exemple à 30 % de TMI, le gain est de 405 € par an (945 € au lieu de 1 350 €), soit 0,4 point de
-          rendement. Ce n'est pas anodin, et c'est gratuit.
+          Si vos revenus fonciers bruts annuels ne dépassent pas 15 000 €, le régime micro-foncier applique un abattement forfaitaire de 30 % : seuls 70 % des loyers sont soumis au barème et aux prélèvements sociaux. Mais ce régime est fermé à celui qui ne perçoit que des revenus de SCPI : il faut aussi déclarer les loyers d'un immeuble loué nu dont vous êtes directement propriétaire (article 32 du CGI, brochure pratique 2026 d'impots.gouv.fr). Dans notre exemple à 30 % de TMI, et à cette condition, le gain est de 637 € par an (405 € d'impôt et 232 € de prélèvements sociaux), soit 0,6 point de rendement.
         </p>
         <p>
-          Deux précautions. D'abord, l'accès au micro-foncier dépend de l'ensemble de vos revenus fonciers : si
-          vous louez en plus un appartement en direct, vous cumulez les recettes. Ensuite, une SCPI peut
+          Deux précautions. D'abord, le plafond de 15 000 € s'apprécie sur l'ensemble de vos revenus fonciers : les loyers de votre bien en direct et votre quote-part des recettes brutes de la SCPI se cumulent. Ensuite, une SCPI peut
           procurer des revenus d'autres natures (financiers, étrangers) qui n'entrent pas toutes dans le
           micro-foncier. L'administration fiscale l'indique sur le relevé fiscal annuel de la société de
           gestion, qui est la bonne pièce de départ pour votre déclaration. Notre hypothèse interne signale ce
@@ -130,8 +122,8 @@ export default function ArticleScpiRetraiteRendementNet() {
           rows={[
             ["TMI de 11 %, régime réel", "2,33 % par an", "3,23 % par an"],
             ["TMI de 30 %, régime réel", "1,44 % par an", "2,38 % par an"],
-            ["TMI de 11 %, micro-foncier", "2,49 % par an", "3,38 % par an"],
-            ["TMI de 30 %, micro-foncier", "1,86 % par an", "2,78 % par an"],
+            ["TMI de 11 %, micro-foncier", "2,73 % par an", "3,61 % par an"],
+            ["TMI de 30 %, micro-foncier", "2,10 % par an", "3,01 % par an"],
           ]}
         />
         <p>
@@ -174,7 +166,7 @@ export default function ArticleScpiRetraiteRendementNet() {
           850 € de frais, soit environ 3 200 € capitalisés par an avant toute imposition.
         </p>
         <p>
-          À TMI de 11 %, la détention directe fait presque aussi bien (3 231 € à 3 380 € nets par an) et vous
+          À TMI de 11 %, la détention directe fait presque aussi bien (3 231 € nets par an au régime réel) et vous
           verse du revenu sans avoir à racheter. À TMI de 30 %, le contrat prend l'avantage tant que les gains
           sont peu taxés : lors d'un rachat après huit ans, les gains sont imposés à 7,5 % (jusqu'à 150 000 € de
           primes) plus 17,2 % de prélèvements sociaux, après un abattement annuel de 4 600 € (9 200 € pour un
@@ -225,7 +217,7 @@ export default function ArticleScpiRetraiteRendementNet() {
         <Table
           head={["Profil fictif", "Situation", "Choix qui tient la route", "Pourquoi"]}
           rows={[
-            ["Denis, 64 ans, TMI de 11 %", "Pension de 22 000 €, 80 000 € d'épargne, besoin de 250 € par mois", "SCPI en direct, 30 000 à 40 000 €, micro-foncier si éligible", "Faible fiscalité, revenu régulier, attention au seuil de CSG"],
+            ["Denis, 64 ans, TMI de 11 %", "Pension de 22 000 €, 80 000 € d'épargne, besoin de 250 € par mois", "SCPI en direct, 30 000 à 40 000 €, au régime réel sauf s'il loue aussi un bien nu", "Faible fiscalité, revenu régulier, attention au seuil de CSG"],
             ["Christine, 60 ans, TMI de 30 %", "Encore en activité, 150 000 € disponibles, prépare la retraite", "SCPI plutôt en assurance-vie ou en démembrement, après PER selon la TMI", "Revenus fonciers taxés à 47,2 % dans la tranche à 30 %"],
             ["Paul et Anne, 68 ans, TMI de 30 %", "Patrimoine de 600 000 €, transmission à deux enfants", "SCPI en assurance-vie avec clause adaptée, part limitée du patrimoine", "Liquidité et transmission, abattements AV"],
           ]}
@@ -244,16 +236,14 @@ export default function ArticleScpiRetraiteRendementNet() {
           professionnelle ASPIM publie régulièrement des chiffres de collecte, de distribution et de capitalisation
           (communiqués consultés en 2026 pour nos hypothèses) : lisez le dernier avant d'investir, et ne prenez
           pas pour acquis un taux de distribution constaté en 2022. Le prélèvement social sur les revenus fonciers
-          reste à 17,2 % selon notre lecture de la loi de financement de la sécurité sociale pour 2026, qui
-          relève à 18,6 % celui des revenus financiers hors assurance-vie. Ce point est à vérifier sur la notice
-          de la déclaration 2026.
+          reste à 17,2 % après la loi de financement de la sécurité sociale pour 2026, qui relève à 18,6 % celui de la plupart des revenus financiers, hors assurance-vie notamment (service-public.gouv.fr, fiche F2329).
         </p>
       </div>
 
       <div>
         <h2 id="conclusion">Ce qu'il faut retenir</h2>
         <p>
-          <strong>Retenir.</strong> Une SCPI à 4,5 % brut rapporte de 2,4 % à 3,4 % net dans notre exemple, et
+          <strong>Retenir.</strong> Une SCPI à 4,5 % brut rapporte de 2,4 % à 3,6 % net dans notre exemple, et
           moins encore si le prix de sortie n'efface pas les frais d'entrée. <strong>Réfléchir.</strong>
           Posez-vous trois questions avant de signer : quelle est ma TMI, quel régime fiscal s'applique, et
           à quel prix pourrai-je sortir ? <strong>Réagir.</strong> Si vous détenez déjà des parts, calculez

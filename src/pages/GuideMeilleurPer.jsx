@@ -75,8 +75,7 @@ export default function GuideMeilleurPer() {
             classements qui ne désignent pas le même vainqueur.
           </p>
           <p>
-            C'est normal : la plupart de ces palmarès sont financés par les contrats qu'ils
-            classent. Nous distribuons nous-mêmes des PER, en tant que mandataire d'intermédiaire
+            C'est normal : beaucoup de ces palmarès sont financés par les contrats qu'ils classent. Nous distribuons nous-mêmes des PER, en tant que mandataire d'intermédiaire
             d'assurance : nous sommes donc juge et partie, et c'est la raison pour laquelle ce guide
             ne cite aucun nom de contrat. Il vous donne la méthode que nous appliquons en
             rendez-vous, pour que vous puissiez juger seul n'importe quelle offre : celle de votre
@@ -703,7 +702,7 @@ export default function GuideMeilleurPer() {
                 <tr>
                   <td>Compte-titres ordinaire</td>
                   <td>Aucune contrainte de supports ni de plafond, disponible</td>
-                  <td>Aucun avantage fiscal : gains imposés chaque année</td>
+                  <td>Aucun avantage fiscal : revenus et plus-values imposés à mesure qu'ils sont perçus ou réalisés</td>
                   <td>vos autres enveloppes sont pleines</td>
                 </tr>
               </tbody>
@@ -983,8 +982,7 @@ export default function GuideMeilleurPer() {
             </li>
             <li>
               <strong>Le blocage.</strong> L'épargne n'est disponible qu'à la retraite. Les cas de
-              sortie anticipée sont limités : achat de la résidence principale, invalidité, décès
-              du conjoint ou du partenaire de Pacs, surendettement, fin des droits au chômage,
+              sortie anticipée sont limités : achat de la résidence principale, invalidité, décès du conjoint ou du partenaire de Pacs, affection grave d'un enfant à charge, surendettement, fin des droits au chômage,
               liquidation judiciaire. Le détail figure dans notre guide sur le{" "}
               <a href="/guide/deblocage-anticipe-per">déblocage anticipé du PER</a>.
             </li>

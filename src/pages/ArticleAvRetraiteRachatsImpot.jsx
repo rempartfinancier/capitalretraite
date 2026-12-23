@@ -7,7 +7,7 @@ const toc = [
   ["abattement", "L'abattement annuel : 345 € que beaucoup laissent filer"],
   ["huit-ans", "Le piège du contrat de moins de 8 ans"],
   ["seuil", "Au-delà de 150 000 € de primes"],
-  ["fonds-euros", "Fonds en euros ou unités de compte : ce que vous vendez change l'impôt"],
+  ["fonds-euros", "Fonds en euros ou unités de compte : ce que contient le contrat change la note"],
   ["profils", "Trois retraités, trois stratégies de rachat"],
   ["ordre", "Assurance-vie, PER, PEA : qui décaisser en premier ?"],
   ["actualite", "Actualité 2026"],
@@ -27,8 +27,7 @@ export default function ArticleAvRetraiteRachatsImpot() {
           30 000 € d'un contrat de 200 000 € (120 000 € de primes) coûte 2 619 € à une personne seule, soit 8,7 % du
           rachat, et 2 274 € à un couple (7,6 %), contre 3 600 € (12 %) si le contrat a moins de huit ans. Quatre
           erreurs pèsent : gaspiller l'abattement annuel (jusqu'à 345 € par an et par personne), racheter avant
-          huit ans, oublier le seuil de 150 000 € de primes, vendre ce qui monte au lieu de ce qui est en
-          surplus. Hypothèses fictives, barèmes à vérifier.
+          huit ans, oublier le seuil de 150 000 € de primes, croire que vendre un support en perte allège l'impôt du rachat. Hypothèses fictives, barèmes à vérifier.
         </p>
       }
     >
@@ -110,8 +109,7 @@ export default function ArticleAvRetraiteRachatsImpot() {
         <p>
           L'astuce du « rachat puis reversement » consiste à retirer des gains à hauteur de l'abattement pour
           les « purger » : la fraction de gains passe en capital, donc non imposable lors des retraits futurs.
-          Elle est légitime si le contrat l'autorise et si les frais d'arbitrage sont nuls ; elle est inutile si
-          vous êtes sûr de ne jamais racheter sous l'abattement. Elle se décide avec l'état de votre contrat,
+          Elle n'a d'intérêt que si les frais sur versement sont nuls, et elle a un prix immédiat : les prélèvements sociaux restent dus sur les gains retirés. Attention après 70 ans : la somme reversée est une nouvelle prime, soumise au régime successoral moins favorable de l'article 757 B du CGI. Elle se décide avec l'état de votre contrat,
           pas par principe.
         </p>
       </div>
@@ -126,8 +124,7 @@ export default function ArticleAvRetraiteRachatsImpot() {
           urgent, mieux vaut chercher du cash ailleurs (PEA, livret) que dilapider l'avantage.
         </p>
         <p>
-          Le contrat « d'ancienneté » se calcule depuis la date d'ouverture. Si vous transférez votre contrat chez
-          un autre assureur, vous perdez cette date, sauf si le transfert est fait dans le cadre prévu : lisez{" "}
+          Le contrat « d'ancienneté » se calcule depuis la date d'ouverture. Le transfert qui conserve cette date n'existe qu'au sein du même assureur ; changer d'assureur suppose de racheter et de repartir de zéro : lisez{" "}
           <a href="/guide/transferer-assurance-vie-sans-perdre-anteriorite">transférer son assurance-vie sans
           perdre l'antériorité</a>. Les règles de l'âge du contrat sont rappelées dans{" "}
           <a href="/guide/assurance-vie-apres-8-ans-fiscalite-et-rente">assurance-vie après 8 ans</a>.
@@ -154,14 +151,12 @@ export default function ArticleAvRetraiteRachatsImpot() {
       </div>
 
       <div>
-        <h2 id="fonds-euros">Fonds en euros ou unités de compte : ce que vous vendez change l'impôt</h2>
+        <h2 id="fonds-euros">Fonds en euros ou unités de compte : ce que contient le contrat change la note</h2>
         <p>
           Les gains du fonds en euros subissent les prélèvements sociaux chaque année, au moment de leur
           inscription au contrat. Au rachat, ils sont déjà passés par cette case et ne sont plus soumis qu'à
           l'impôt sur le revenu. Les gains des unités de compte, eux, ne sont taxés qu'au rachat. Un contrat
-          surtout investi en fonds en euros affiche donc, dans nos tableaux, un coût réel inférieur au nôtre. À
-          l'inverse, un retraité qui vend des unités de compte en moins-value pour financer un rachat ne paie
-          ni impôt ni prélèvements sociaux sur la part sans gain, mais il fige sa perte.
+          surtout investi en fonds en euros affiche donc, dans nos tableaux, un coût réel inférieur au nôtre. En revanche, la part de gains d'un rachat se calcule sur l'ensemble du contrat, quel que soit le support vendu : céder des unités de compte en moins-value pour financer un rachat ne réduit pas l'impôt, et fige la perte.
         </p>
         <p>
           Quel support vendre ? Une règle prudente consiste à constituer à l'approche de la retraite un

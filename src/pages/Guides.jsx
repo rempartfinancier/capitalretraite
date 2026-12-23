@@ -437,7 +437,7 @@ const categories = [
       {
         to: "/guide/scpi-retraite-rendement-net-apres-impot-cas-chiffres",
         title: "SCPI à la retraite : rendement net après impôt",
-        text: "Un taux de 4,5 % brut devient 2,4 à 3,4 % net : calcul selon TMI, micro-foncier, frais d'entrée et prix de sortie.",
+        text: "Un taux de 4,5 % brut devient 2,4 à 3,6 % net : calcul selon TMI, micro-foncier, frais d'entrée et prix de sortie.",
       },
       {
         to: "/guide/immobilier-et-retraite-guide-complet",

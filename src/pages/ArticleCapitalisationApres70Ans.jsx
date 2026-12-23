@@ -27,7 +27,7 @@ export default function ArticleCapitalisationApres70Ans() {
           décès coûte environ 16 400 € de droits en capitalisation, contre environ 500 € en assurance-vie après 70
           ans et 0 € en assurance-vie avant 70 ans. La capitalisation reprend l'avantage par la donation de la
           nue-propriété de son vivant (environ 500 € de droits dans le même cas), ou quand le souscripteur est une
-          société. Pour un partenaire non marié, l'écart dépasse 150 000 €. Chiffres fictifs, barèmes à
+          société. Pour un partenaire non marié, l'écart avec une assurance-vie alimentée avant 70 ans approche 150 000 €. Chiffres fictifs, barèmes à
           vérifier.
         </p>
       }
@@ -91,7 +91,7 @@ export default function ArticleCapitalisationApres70Ans() {
           plus cher que l'assurance-vie ou que la donation en nue-propriété. Le calcul suppose que les deux enfants
           n'ont rien reçu d'autre ni consommé leur abattement : si le patrimoine total est plus élevé, les tranches
           à 20 % puis 30 % s'appliquent et l'écart augmente. À l'inverse, si Mme B. avait versé ses primes avant ses
-          70 ans, l'assurance-vie aurait été imbattable.
+          70 ans, l'assurance-vie n'aurait donné lieu à aucun droit dans cet exemple.
         </p>
       </div>
 
@@ -112,8 +112,7 @@ export default function ArticleCapitalisationApres70Ans() {
           ]}
         />
         <p>
-          Pour un concubin, la capitalisation est le pire choix pour transmettre : l'écart avec l'assurance-vie
-          avant 70 ans dépasse 150 000 €. Si vous avez dépassé 70 ans, la bonne question devient : la
+          Pour un concubin, la capitalisation est le pire choix pour transmettre : l'écart avec l'assurance-vie avant 70 ans approche 150 000 €. Si vous avez dépassé 70 ans, la bonne question devient : la
           donation est-elle possible ? Un don de somme d'argent à un tiers est lui aussi taxé à 60 %, mais le mariage
           ou le Pacs, qui exonèrent, méritent d'être discutés avec un notaire. Notre page{" "}
           <a href="/guide/epargne-retraite-en-couple-et-transmission">épargne retraite en couple et transmission</a>{" "}
@@ -173,8 +172,7 @@ export default function ArticleCapitalisationApres70Ans() {
       <div>
         <h2 id="societe">Cas n° 3 : la trésorerie d'une société</h2>
         <p>
-          Une société (SCI à l'IS, holding, société d'exercice) ne peut pas souscrire d'assurance-vie, mais peut
-          détenir un contrat de capitalisation pour placer sa trésorerie excédentaire. Les produits s'inscrivent
+          Une société (SCI à l'IS, holding, société d'exercice) ne peut pas souscrire d'assurance-vie, mais peut détenir un contrat de capitalisation pour placer sa trésorerie excédentaire, sous réserve d'acceptation par l'assureur, qui réserve souvent cette souscription aux sociétés patrimoniales. Les produits s'inscrivent
           alors au résultat imposable à l'impôt sur les sociétés, avec des règles spécifiques d'évaluation à la
           clôture. Le sujet relève de l'expert-comptable et du commissaire aux comptes. Nous le mentionnons parce que
           beaucoup de dirigeants retraités et de professions libérales passent par une société : voir{" "}
@@ -224,7 +222,7 @@ export default function ArticleCapitalisationApres70Ans() {
             ["Primes après 70 ans, enfants", "Assurance-vie, complétée de donations", "Gains exonérés, abattement de 30 500 €"],
             ["Volonté de donner de son vivant et de garder les revenus", "Capitalisation en nue-propriété", "Valeur réduite, ancienneté conservée"],
             ["Partenaire non marié", "Assurance-vie avant 70 ans, mariage ou Pacs à examiner", "Droits de 60 % sinon"],
-            ["Société ou holding", "Capitalisation", "Seule enveloppe ouverte aux personnes morales"],
+            ["Société ou holding", "Capitalisation", "L'assurance-vie n'est pas ouverte aux personnes morales"],
           ]}
         />
         <p>
@@ -241,8 +239,7 @@ export default function ArticleCapitalisationApres70Ans() {
           Nous n'avons relevé, à la date de rédaction, aucune modification des abattements de succession de 100 000 €
           par enfant ni des abattements d'assurance-vie de 152 500 € et 30 500 € ; les débats budgétaires rappellent
           toutefois que ces montants peuvent évoluer. Les prélèvements sociaux de l'assurance-vie et du contrat de
-          capitalisation sont restés à 17,2 % selon nos sources, alors que les autres revenus du capital passent à
-          18,6 % en 2026. À vérifier avant toute décision : barème des droits, valeur de l'usufruit, abattements,
+          capitalisation sont restés à 17,2 %, alors que la plupart des autres revenus de placement passent à 18,6 % en 2026. À vérifier avant toute décision : barème des droits, valeur de l'usufruit, abattements,
           taux de prélèvements sociaux et conditions de donation de l'assureur choisi.
         </p>
       </div>

@@ -51,7 +51,7 @@ export default function GuideCoutRachatTrimestres() {
               racheté (le nom officiel est « versement pour la retraite », parfois encore appelé
               « rachat Fillon » par habitude). Le montant dépend de trois paramètres propres à
               votre situation — l'âge que vous avez au moment de la demande, votre revenu des
-              trois dernières années, et l'option choisie (taux seul, ou taux et durée
+              dernières années, et l'option choisie (taux seul, ou taux et durée
               d'assurance) — et il évolue chaque année selon un barème publié par l'administration.
               Seul le simulateur officiel sur{" "}
               <a href="https://www.info-retraite.fr" target="_blank" rel="noopener noreferrer">
@@ -218,8 +218,7 @@ export default function GuideCoutRachatTrimestres() {
               rachat aurait été nettement moins coûteux quinze ou vingt ans plus tôt.
             </li>
             <li>
-              <strong>Votre revenu professionnel des trois dernières années.</strong> Le barème
-              officiel utilise vos revenus d'activité récents pour estimer le montant. Plus vos
+              <strong>Vos revenus d'activité récents.</strong> Le barème officiel comporte trois tranches, selon que votre revenu moyen est inférieur à 75 % du plafond de la sécurité sociale, compris entre 75 % et 100 %, ou supérieur ; la période retenue vous est précisée par le simulateur et le formulaire. Plus vos
               revenus sont élevés, plus le trimestre racheté est cher — car la future pension que
               ce trimestre contribue à financer sera elle-même plus élevée.
             </li>
@@ -859,7 +858,7 @@ export default function GuideCoutRachatTrimestres() {
             <li>
               <strong>Déposer la demande d'évaluation</strong> auprès de la caisse, avec les
               justificatifs : pièce d'identité, diplôme ou attestation de scolarité pour les années
-              d'études, justificatifs de revenus des trois dernières années, relevé d'identité
+              d'études, justificatifs de revenus demandés par le formulaire, relevé d'identité
               bancaire. La liste exacte figure sur le formulaire de votre caisse.
             </li>
             <li>
@@ -937,8 +936,7 @@ export default function GuideCoutRachatTrimestres() {
           <p>
             Le mode de calcul du prix repose sur les mêmes facteurs (âge, revenu, option), que le
             trimestre racheté corresponde à une année d'études ou à une année incomplète. En
-            revanche, certains dispositifs de rachat à tarif réduit existent pour les rachats
-            d'études supérieures effectués dans les dix ans suivant la fin des études — un point à
+            revanche, un tarif réduit existe pour le rachat d'années d'études supérieures demandé au plus tard le 31 décembre de l'année des 40 ans, dans la limite d'un nombre de trimestres — un point à
             vérifier explicitement lors de la simulation, car il peut réduire sensiblement le
             montant.
           </p>

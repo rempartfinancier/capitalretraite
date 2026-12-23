@@ -259,7 +259,7 @@ export default function GuidePerEntrepriseOuIndividuel() {
             de l'année précédente, avec un plancher et un plafond exprimés en fonction du PASS, soit pour
             les versements de 2026 un plancher de {euros(PER_PLAFOND.pass2025 * PER_PLAFOND.tauxPlancherPass / 100)}
             et un plafond de {euros(PER_PLAFOND.pass2025 * PER_PLAFOND.multiplePassMaximum * PER_PLAFOND.tauxRevenusActivite / 100)},
-            selon service-public.gouv.fr, à contrôler sur votre avis d'imposition). La déduction
+            calculés sur le PASS 2025, à contrôler sur votre avis d'imposition). La déduction
             réduit l'impôt à proportion de votre tranche marginale d'imposition, et elle se paie à la sortie :
             le capital correspondant aux versements déduits est imposé au barème de l'impôt sur le revenu,
             tandis que la part de gains est soumise au prélèvement forfaitaire unique ({FISCALITE.pfuIR} %

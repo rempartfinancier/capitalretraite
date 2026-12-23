@@ -26,8 +26,7 @@ export default function ArticleRachatTrimestresPieges() {
           <strong>L'essentiel :</strong> un rachat de trimestres n'est pas un placement, c'est l'achat d'une
           pension plus haute, remboursée sur vingt ans ou plus. Avec les hypothèses fictives de cet article
           (4 trimestres pour 20 000 €, pension de base de 1 200 € par mois), la pension augmente de 720 € par an
-          si la décote est effacée : il faut alors 28 ans pour amortir le prix brut, environ 20 ans avec la
-          déduction fiscale à 30 % de TMI. Six pièges coûtent cher : racheter ce que l'on obtient gratuitement
+          si la décote est effacée : il faut alors 28 ans pour amortir le prix brut, environ 20 ans avec la déduction fiscale à 30 % de TMI, hors effet éventuel sur la retraite complémentaire. Six pièges coûtent cher : racheter ce que l'on obtient gratuitement
           à 67 ans, se tromper d'option, croire que le rachat avance un départ en carrière longue, racheter
           trop tard, manquer le délai de réponse, mal calculer la déduction. Le prix réel vient toujours du
           simulateur officiel.
@@ -39,8 +38,7 @@ export default function ArticleRachatTrimestresPieges() {
           Vous avez reçu votre relevé de carrière, il manque des trimestres, et on vous a conseillé de les
           racheter « pour partir à taux plein ». Le conseil n'est pas faux, il est incomplet. Un rachat de
           trimestres coûte plusieurs milliers d'euros par trimestre selon l'âge et le
-          revenu, et ne se rembourse que sur la durée de votre retraite, à condition d'en jouir longtemps. Dans
-          un cas sur trois que nous examinons, il est inutile, mal dimensionné ou mal choisi.
+          revenu, et ne se rembourse que sur la durée de votre retraite, à condition d'en jouir longtemps. Selon les situations, il peut être inutile, mal dimensionné ou mal choisi.
         </p>
         <p>
           Notre guide{" "}
@@ -57,8 +55,7 @@ export default function ArticleRachatTrimestresPieges() {
         <h2 id="rentabilite">Combien de temps pour être remboursé ?</h2>
         <p>
           Chaque trimestre manquant par rapport à la durée requise entraîne une décote de 1,25 % de la pension de
-          base du régime général (0,625 point sur le taux de 50 %, nombre plafonné à 20 trimestres ; nos
-          paramètres internes, à vérifier). Un trimestre racheté efface donc 1,25 % de décote, à condition
+          base du régime général (0,625 point sur le taux de 50 %, nombre plafonné à 20 trimestres). Un trimestre racheté efface donc 1,25 % de décote, à condition
           qu'il y ait une décote à effacer. Les trimestres supplémentaires au-delà de la durée requise ne
           donnent aucune majoration par eux-mêmes.
         </p>
@@ -79,7 +76,7 @@ export default function ArticleRachatTrimestresPieges() {
         <p>
           L'économie fiscale est calculée selon la règle de la doctrine : le rachat d'un salarié se déduit de la
           rémunération brute, avant l'abattement forfaitaire de 10 %, soit environ 90 % du versement multiplié
-          par la TMI. La pension supplémentaire est elle aussi imposable, ce qui rallonge un peu les durées. À
+          par la TMI. La pension supplémentaire est elle aussi imposable, ce qui rallonge les durées. À l'inverse, si le rachat vous donne le taux plein au régime de base, la minoration de la retraite Agirc-Arrco liée aux trimestres manquants disparaît aussi : ce gain, non compté ici, peut les raccourcir nettement. À
           63 ans, avec une espérance de vie moyenne qui dépasse 20 ans, le rachat est un placement à rendement
           modeste : il gagne si vous vivez longtemps, il perd si vous ne vivez pas assez. C'est une assurance
           longévité, non un produit de rendement, et c'est précisément pourquoi il ne faut pas le choisir
@@ -141,8 +138,7 @@ export default function ArticleRachatTrimestresPieges() {
         </p>
         <p>
           Le rachat ne concerne que le régime de base. Pour le régime complémentaire, un rachat de points
-          Agirc-Arrco est une démarche distincte, avec son propre barème. Un cadre qui rachète des trimestres
-          et oublie les points complémentaires ne règle donc qu'une partie de sa décote : voir{" "}
+          Agirc-Arrco est une démarche distincte, avec son propre barème. Le rachat de trimestres n'ajoute aucun point ; en revanche, s'il vous donne le taux plein au régime de base, la minoration de la complémentaire liée aux trimestres manquants ne s'applique plus : voir{" "}
           <a href="/guide/retraite-complementaire-agirc-arrco-cadres-calcul">calcul Agirc-Arrco pour les cadres</a>.
         </p>
       </div>
@@ -151,15 +147,11 @@ export default function ArticleRachatTrimestresPieges() {
         <h2 id="piege-age">Piège n° 4 : racheter trop tard</h2>
         <p>
           Le prix d'un trimestre racheté augmente avec l'âge au moment de la demande, parce que le barème
-          tient compte de la durée restante avant la retraite et de vos revenus. Un rachat à 55 ans peut coûter
-          nettement moins cher qu'à 62 ans pour le même trimestre. Si l'on est certain d'en avoir besoin, mieux
-          vaut le faire tôt, d'autant que la déduction fiscale sera aussi plus avantageuse en fin de carrière,
-          quand le revenu est au plus haut. Si l'on hésite, l'attente a un coût. Cette tension se règle avec
+          tient compte de la durée restante avant la retraite et de vos revenus. Un rachat à 55 ans peut coûter moins cher qu'à 62 ans pour le même trimestre. Si l'on est certain d'en avoir besoin, le faire tôt a donc un intérêt. En sens inverse, la déduction fiscale pèse davantage les années où le revenu est au plus haut, souvent en fin de carrière, et un rachat précoce expose aux changements de règles. Cette tension se règle avec
           deux devis, l'un maintenant, l'autre à l'âge envisagé.
         </p>
         <p>
-          Le plafond d'âge est de 67 ans : le rachat n'est plus possible une fois la pension demandée ou à partir
-          de cet âge. Si vous avez 66 ans et que vous vous réveillez, il est trop tard.
+          Le plafond d'âge est de 67 ans : le rachat n'est plus possible une fois la pension demandée ou à partir de cet âge. À 66 ans, il reste ouvert, mais il n'a plus guère d'intérêt pour la décote, qui disparaît un an plus tard.
         </p>
       </div>
 
@@ -169,8 +161,8 @@ export default function ArticleRachatTrimestresPieges() {
           La caisse dispose de deux mois : l'absence de réponse à la réception de la demande vaut rejet.
           Beaucoup d'assurés, dans l'attente, laissent filer le délai sans relancer, puis découvrent qu'il faut
           recommencer. Autre piège : le paiement. Le versement intervient dans un délai limité après l'accord,
-          avec la possibilité d'un échelonnement de une à trois ans pour 2 à 8 trimestres et jusqu'à cinq ans à
-          partir de 9 trimestres, avec majoration selon l'indice des prix. Le coût total augmente donc avec la
+          avec la possibilité d'un échelonnement d'un à trois ans pour 2 à 8 trimestres et jusqu'à cinq ans à
+          partir de 9 trimestres, avec, au-delà d'un an, une majoration selon l'indice des prix. Le coût total augmente donc avec la
           durée d'étalement.
         </p>
         <p>
@@ -208,9 +200,7 @@ export default function ArticleRachatTrimestresPieges() {
           ]}
         />
         <p>
-          Placer 14 600 € dans un PER qui rapporterait en moyenne 3 % net de frais sur vingt ans donnerait un
-          capital d'environ 26 400 € avant impôt de sortie, soit environ 1 320 € par an si on le consomme en
-          vingt ans, ce qui dépasse 720 € mais ne bénéficie pas de l'indexation ni de la garantie viagère.
+          Placer 14 600 € dans un PER qui rapporterait en moyenne 3 % net de frais sur vingt ans et que l'on consommerait progressivement dès maintenant donnerait environ 980 € par an pendant ces vingt ans, avant impôt de sortie. C'est plus que 720 €, mais le versement s'arrête une fois le capital épuisé, sans indexation ni garantie viagère.
           Le rachat, lui, offre un revenu viager indexé : sa valeur tient à la protection contre la longévité,
           pas au rendement. Les deux mondes sont détaillés dans{" "}
           <a href="/guide/rachat-de-trimestres-ou-per-que-choisir">rachat de trimestres ou PER : que choisir</a>{" "}
@@ -236,8 +226,7 @@ export default function ArticleRachatTrimestresPieges() {
         <p>
           Les règles de durée requise et d'âge légal évoluent avec la réforme de 2023 (montée progressive de
           l'âge légal à 64 ans et de la durée à 172 trimestres selon la génération) et font régulièrement
-          l'objet de débats ; la suspension ou l'aménagement de ces paliers a été discutée en 2025 et 2026.
-          Consultez le calendrier applicable à votre année de naissance sur lassuranceretraite.fr : toute
+          l'objet de débats. La loi de financement de la sécurité sociale pour 2026 a suspendu cette montée jusqu'en janvier 2028 : l'âge légal est de 62 ans et 9 mois pour les personnes nées en 1964 et au premier trimestre 1965, puis remonte par paliers jusqu'à 64 ans pour les générations 1969 et suivantes (service-public.gouv.fr, fiche F14043). Consultez le calendrier applicable à votre année de naissance sur lassuranceretraite.fr : toute
           décision de rachat dépend de l'âge légal et de la durée exacte qui vous concernent, que nous donnons ici
           à titre indicatif et à vérifier. Le barème de prix du rachat est révisé périodiquement : le
           simulateur officiel fait foi, à la date de votre demande.

@@ -208,15 +208,12 @@ export default function GuideAssuranceVieLuxembourgeoise() {
               souscripteurs, en dehors du bilan de l'assureur ;
             </li>
             <li>
-              <strong>Le régulateur</strong>, le Commissariat aux Assurances (CAA), qui valide le
-              choix du dépositaire, approuve la convention tripartite entre assureur, dépositaire
-              et souscripteurs, et exerce un contrôle prudentiel continu sur l'ensemble.
+              <strong>Le régulateur</strong>, le Commissariat aux Assurances (CAA), qui approuve la convention de dépôt conclue entre l'assureur et la banque dépositaire, et exerce un contrôle prudentiel continu sur l'ensemble.
             </li>
           </ul>
           <p>
             Concrètement, cette ségrégation signifie que les actifs qui correspondent à votre
-            contrat ne sont pas mélangés avec les actifs propres de la compagnie d'assurance, ni
-            avec ceux des autres souscripteurs. En cas de difficulté financière, voire de faillite
+            contrat ne sont pas mélangés avec les actifs propres de la compagnie d'assurance. En cas de difficulté financière, voire de faillite
             de l'assureur, les souscripteurs bénéficient d'un « super-privilège » : ils sont
             remboursés en priorité sur les actifs ainsi ségrégués, avant même les autres créanciers
             de la compagnie, y compris l'État luxembourgeois. C'est ce dispositif qui explique la
@@ -747,8 +744,7 @@ export default function GuideAssuranceVieLuxembourgeoise() {
               vendu.
             </li>
             <li>
-              <strong>Oublier la déclaration annuelle.</strong> L'amende s'applique par contrat non
-              déclaré (CGI, art. 1766), même si vous n'avez fait aucun rachat.
+              <strong>Oublier la déclaration annuelle.</strong> L'amende est de 1 500 € par contrat non déclaré et par année (CGI, art. 1766), même si vous n'avez fait aucun rachat.
             </li>
           </ul>
 
@@ -898,7 +894,7 @@ export default function GuideAssuranceVieLuxembourgeoise() {
           <p>
             Dans cet exemple, l'écart entre la gestion libre luxembourgeoise et le contrat français
             en ligne est faible ({euros(totalEur(EX.luxLibre) - totalEur(EX.frLigne))} sur {EX.duree}{" "}
-            ans) : à ce niveau de frais, la protection renforcée ne coûte presque rien. Le fonds
+            ans) : à ce niveau de frais, le surcoût de la protection renforcée reste limité, sous réserve que votre devis réel s'en approche. Le fonds
             dédié sous mandat, lui, coûte {euros(totalEur(EX.luxDedie) - totalEur(EX.luxLibre))} de
             plus que la gestion libre sur la même durée. Ce n'est pas le Luxembourg qui coûte cher,
             c'est la gestion déléguée et l'empilement des couches. Ces chiffres ne décrivent aucune

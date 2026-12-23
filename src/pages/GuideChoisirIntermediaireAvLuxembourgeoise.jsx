@@ -385,8 +385,7 @@ export default function GuideChoisirIntermediaireAvLuxembourgeoise() {
             multidevises, gestion dédiée, cadre de protection spécifique), vous paieriez pour des
             services dont vous ne vous servez pas. Enfin, la déclaration annuelle d'un contrat détenu à l'étranger (formulaire 3916-3916 bis,
             joint à la déclaration de revenus) est une obligation : l'oublier expose à une amende de 1 500 €
-            par contrat non déclaré, ou de 5 % de la valeur du contrat lorsqu'elle atteint 50 000 €
-            (article 1766 du Code général des impôts). Notre guide sur l'ouverture détaille ce point.
+            par contrat non déclaré et par année, portée à 10 000 € si l'État concerné n'a pas d'accord d'assistance administrative avec la France (article 1766 du Code général des impôts). Notre guide sur l'ouverture détaille ce point.
           </p>
           <p>
             Le contrat luxembourgeois a des avantages réels pour certains patrimoines. Il reste un outil, pas

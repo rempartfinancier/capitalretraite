@@ -27,8 +27,7 @@ export default function ArticleAvLuxPiegesCout() {
           Avec une grille fictive à 1 % à l'entrée et 0,8 % de gestion annuelle, dix ans coûtent 22 500 € sur
           250 000 € d'encours, 45 000 € sur 500 000 €, 90 000 € sur 1 000 000 €, contre 15 000, 30 000 et 60 000 € pour
           un contrat en ligne à 0,6 %. Le piège le plus brutal est administratif : un contrat non déclaré
-          chaque année expose à une amende de 1 500 € par contrat et par an, voire 10 000 € (CGI art. 1766, à
-          vérifier). Six pièges, des chiffres, et trois profils pour savoir si c'est pour vous.
+          chaque année expose à une amende de 1 500 € par contrat et par an, voire 10 000 € (CGI art. 1766). Six pièges, des chiffres, et trois profils pour savoir si c'est pour vous.
         </p>
       }
     >
@@ -69,7 +68,7 @@ export default function ArticleAvLuxPiegesCout() {
           ]}
         />
         <p>
-          L'écart, de 1,5 % à 3 % de l'encours sur dix ans, est le prix de la structure de protection, de l'accès
+          L'écart, 3 % de l'encours sur dix ans dans cette grille, est le prix de la structure de protection, de l'accès
           à des supports institutionnels et de la multidevise. Il est négociable : sur 500 000 €, un dixième de
           point de gestion en moins vaut 500 € par an, soit 5 000 € sur dix ans. Les grilles réelles sont dégressives et
           propres à chaque assureur : demandez toujours le devis écrit et comparez à encours égal. Pour l'effet
@@ -103,10 +102,7 @@ export default function ArticleAvLuxPiegesCout() {
         <p>
           Un contrat d'assurance-vie souscrit auprès d'un assureur établi hors de France se déclare chaque année
           avec la déclaration de revenus, sur l'imprimé n° 3916-3916 bis (cadre 7), même s'il n'a généré aucun
-          revenu (article 1649 AA du CGI). L'omission est sanctionnée par l'article 1766 du CGI : notre lecture
-          retient 1 500 € par contrat non déclaré et par déclaration, 10 000 € si l'État n'a pas d'accord
-          d'assistance administrative avec la France, avec des montants réduits pour les petits contrats. Ces
-          montants sont à vérifier sur impots.gouv.fr au moment de votre déclaration.
+          revenu (article 1649 AA du CGI). L'omission est sanctionnée par l'article 1766 du CGI : 1 500 € par contrat non déclaré, pour chaque année non prescrite, et 10 000 € si l'État n'a pas conclu avec la France d'accord d'assistance administrative (BOFiP, BOI-CF-INF-20-10-50). Si des droits sont rappelés, une majoration pouvant atteindre 80 % s'y ajoute. L'ancienne amende proportionnelle de 5 % de la valeur du contrat n'existe plus.
         </p>
         <Table
           head={["Situation fictive", "Amende théorique", "Commentaire"]}
@@ -206,7 +202,7 @@ export default function ArticleAvLuxPiegesCout() {
           head={["Profil fictif", "Patrimoine concerné", "Contrat luxembourgeois ?", "Raison"]}
           rows={[
             ["Michel, 62 ans, vend son entreprise", "800 000 € de liquidités à placer", "À étudier", "Encours élevé, supports institutionnels utiles, frais négociables"],
-            ["Isabelle, 58 ans, cadre", "120 000 € d'épargne disponible", "Non, en principe", "Surcoût de 4 000 € à 5 000 € sur dix ans sans besoin spécifique"],
+            ["Isabelle, 58 ans, cadre", "120 000 € d'épargne disponible", "Non, en principe", "Surcoût d'environ 3 600 € sur dix ans dans notre grille sans besoin spécifique"],
             ["Philippe et Laure, 55 ans, expatriation prévue dans 3 ans", "400 000 €", "À étudier", "Contrat qui suit le titulaire, fiscalité du futur pays à vérifier"],
           ]}
         />
@@ -220,13 +216,12 @@ export default function ArticleAvLuxPiegesCout() {
       <div>
         <h2 id="actualite">Actualité 2026 et points à vérifier</h2>
         <p>
-          Les prélèvements sociaux de 17,2 % sur l'assurance-vie ne sont pas concernés, selon nos sources, par le
-          relèvement à 18,6 % des revenus du capital en 2026 : cela vaut pour un contrat luxembourgeois comme
+          Les prélèvements sociaux de 17,2 % sur l'assurance-vie ne sont pas concernés par le relèvement à 18,6 % des revenus du capital en 2026 : cela vaut pour un contrat luxembourgeois comme
           pour un contrat français. Le débat sur une taxation accrue de l'assurance-vie, brandi comme argument
           pour partir à l'étranger, concerne tous les contrats d'un résident français quel que soit le pays de
           l'assureur : un contrat luxembourgeois n'y échapperait pas. Nous vous invitons à lire la page sur les{" "}
           <a href="/guide/risques-fiscaux-reglementaires-epargne-taxe-blocage-assurance-vie">risques fiscaux et
-          réglementaires</a>. À vérifier : montants de l'amende de l'article 1766, délai de reprise, formulaire
+          réglementaires</a>. À vérifier au moment de votre déclaration : délai de reprise, formulaire
           n° 3916-3916 bis du millésime en cours, taux de prélèvements sociaux.
         </p>
       </div>
@@ -234,8 +229,7 @@ export default function ArticleAvLuxPiegesCout() {
       <div>
         <h2 id="conclusion">Ce qu'il faut retenir</h2>
         <p>
-          <strong>Retenir.</strong> Un contrat luxembourgeois n'allège pas l'impôt d'un résident français, il coûte
-          de 1,5 % à 3 % de l'encours de plus sur dix ans dans notre grille, et il se déclare chaque année.
+          <strong>Retenir.</strong> Un contrat luxembourgeois n'allège pas l'impôt d'un résident français, il coûte 3 % de l'encours de plus sur dix ans dans notre grille, et il se déclare chaque année.
           <strong> Réfléchir.</strong> Qu'est-ce que je ne peux pas faire dans un contrat français ? Mon encours
           dépasse-t-il 250 000 à 500 000 € ? <strong>Réagir.</strong> Exigez un devis écrit, négociez les frais,
           inscrivez la déclaration à votre calendrier. <strong>Répondre.</strong> Si les réponses sont « rien
