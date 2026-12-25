@@ -229,3 +229,70 @@ prerendues après ce cycle (51 avant, +2 guides).
   déjà assignée par la plateforme, sans pouvoir la renommer — intention du garde-fou
   respectée (aucun commit direct sur main, PR, pas d'auto-merge) même quand le nom
   littéral `seo-cycle-AAAA-MM-JJ` n'est pas utilisé.
+
+---
+
+## Cycle 002 — clôturé le 2026-12-18 (guide : PER et décès)
+
+**Branche : `seo-cycle-2026-12-18`, PR vers main (non mergée à la clôture — la merger
+avant le prochain déclenchement pour que la garde anti-doublon fonctionne).**
+Écart de 120 jours avec le cycle 001 (le trigger hebdomadaire n'a pas produit de cycle
+dans l'intervalle côté journal).
+
+### Phase 1 — Bilan
+KPIs **non vérifiables** (pas de Search Console, GA4, Ahrefs ; connecteurs en échec de
+tunnel proxy 403). Aucun chiffre inventé. Aucun contact Phase 4 n'ayant eu lieu au
+cycle 001, rien à relancer ni à abandonner. Le site est passé de 53 à 259 pages
+prérendues entre les deux cycles (séries capitalisation, salariés, indépendants,
+professions libérales) : les sujets « transfert de PER » et « Agirc-Arrco cadres »
+pressentis au cycle 001 **existent déjà** et ne sont plus à produire.
+
+### Phase 2 — Recherche & angle
+Gap retenu : la transmission du PER au décès n'était traitée qu'en une section de
+`GuideFautIlOuvrirPer` et une FAQ, sans page dédiée (requête Big 5 « problèmes »).
+Règle vérifiée par WebSearch (extraits BOFiP/presse) : décès avant 70 ans → art. 990 I ;
+après 70 ans → droits de succession, abattement global 30 500 €.
+Écartés : épargne salariale (déjà couverte par `debloquer-pee-perco`), SCPI (règle
+anti-cannibalisation).
+
+### Phase 3 — Production
+Guide : `/guide/per-deces-transmission-beneficiaires` (`GuidePerDeces.jsx`), catégorie
+**per** de `Guides.jsx`. Chiffres lus dans `TRANSMISSION` et `V3_AVA_CLAUSE` (aucun taux
+en dur ; exemple 400 000 € / 2 bénéficiaires → 9 500 € chacun, vérifié sur le HTML
+prérendu). Maillage sortant : per-bancaire, assurance-vie-apres-70-ans, clause
+bénéficiaire (×2), deblocage-anticipe-per, couple-et-transmission, faut-il-ouvrir-un-per,
+donation-ou-assurance-vie, bilan-retraite. Entrants : `GuideFautIlOuvrirPer`,
+`GuideDeblocageAnticipePer`. Câblage : routes.jsx, App.jsx, Guides.jsx, sitemap.xml,
+**+ `src/lib/hub-capitalisation.js` (étape « transmettre »)** — un test (`refonte.test.jsx`)
+exige désormais que tout nouveau guide figure dans le hub ; à ajouter à la checklist.
+`bun run typecheck`, `test` (546) et `build` (259/259) passent. Grep anti-plagiat des
+formules signature : 0 occurrence (`content-corpus/` toujours absent du clone).
+
+### Positions éditoriales en attente
+Aucune touchée (ni rente hors PER, ni mix rente/retraits, ni nue-propriété SCPI).
+
+### Points à faire valider par Alexandre
+- Le texte « les versements déduits ne sont pas réintégrés au décès » reprend la ligne
+  déjà publiée sur le site ; non confirmé dans les sources consultées ce cycle.
+- Le texte existant de `GuideFautIlOuvrirPer` dit que l'abattement tombe à 30 500 € après
+  70 ans « pour l'ensemble des bénéficiaires » et que les gains échappent aux prélèvements
+  sociaux : seul le premier point est confirmé. Le nouveau guide ne reprend pas le second.
+- `AuthorBox` : mention CIF / Épargne Plurielle toujours à vérifier (accroc du cycle 001).
+- Les sources divergent sur l'abattement 990 I (152 500 € vs 152 000 € selon les sites) :
+  la valeur de `hypotheses.js` (152 500 €) est conservée, À VÉRIFIER.
+
+### Phase 4 — Netlinking
+Aucun brouillon rédigé : la règle « donner avant de demander » n'est toujours pas
+remplie (aucune cible citée dans un guide) et la lecture des sites cibles n'a pas été
+possible. Le guide de ce cycle cite uniquement CGI/BOFiP en note, sans lien sortant.
+Cibles inchangées (voir cycle 001) : prismo-retraite.fr, jobpublic.fr en tête.
+
+### Phase 5 — Preuve sociale
+Aucune action possible (pas de CRM, pas de connecteur).
+
+### Décisions pour le cycle 003 (à partir du 2027-01-01)
+1. Alexandre lit 2-3 contenus de prismo-retraite.fr / jobpublic.fr et transmet ses
+   observations ; un guide cite alors la cible, puis un brouillon authentique est rédigé.
+2. Prochain sujet pressenti : « PER ou assurance-vie : que transmettre avant 70 ans »
+   (comparatif court, chiffres déjà dans `hypotheses.js`) ou audit de maillage des anciens guides.
+3. Merger la PR du cycle 002 avant le prochain déclenchement.

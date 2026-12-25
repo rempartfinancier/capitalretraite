@@ -232,6 +232,7 @@ export const ETAPES_HUB = [
     liens: [
       "/guide/epargne-retraite-en-couple-et-transmission",
       "/guide/pension-de-reversion-conditions-demarche",
+      "/guide/per-deces-transmission-beneficiaires",
       "/guide/donation-ou-assurance-vie-transmission",
       "/guide/assurance-vie-apres-70-ans-fiscalite-succession",
     ],
