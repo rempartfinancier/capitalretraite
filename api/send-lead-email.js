@@ -72,7 +72,8 @@ export default async function handler(req, res) {
   ].filter(Boolean);
 
   // Deux canaux indépendants lancés ensemble : email Brevo (avec un nouvel essai) et CRM.
-  // Succès si au moins un a confirmé ; 502 (le client garde alors le lead en attente) sinon.
+  // Succès seulement si l'email Brevo est parti ; sinon 502 et le client garde le lead en attente.
+  // Le CRM est un canal de secours : il reçoit la demande même si Brevo échoue.
   const envoyerEmail = async () => {
     if (!apiKey) return false;
     for (let essai = 1; essai <= 2; essai++) {
@@ -108,9 +109,9 @@ export default async function handler(req, res) {
       pageUrl: req.body?.pageUrl,
     }),
   ]);
-  if (!emailOk && !crmOk) {
-    console.error("[send-lead-email] ÉCHEC TOTAL (Brevo + CRM) — lead à retenter côté client:", email);
-    res.status(502).json({ error: "echec_total" });
+  if (!emailOk) {
+    console.error(`[send-lead-email] ÉCHEC Brevo (crm=${crmOk}), lead à retenter côté client:`, email);
+    res.status(502).json({ error: "echec_email" });
     return;
   }
   if (!emailOk || !crmOk) console.error(`[send-lead-email] Canal dégradé : email=${emailOk} crm=${crmOk} (${email})`);

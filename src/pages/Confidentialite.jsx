@@ -47,10 +47,23 @@ export default function Confidentialite() {
           longue.
         </p>
 
-        <h2>Mesure d'audience</h2>
+        <h2>Cookies, mesure d'audience et publicité</h2>
         <p>
-          Ce site peut utiliser Google Analytics 4 à des fins de mesure d'audience. Aucun dispositif
-          de publicité ciblée tierce n'est utilisé.
+          Aucun outil de mesure n'est chargé sans votre accord. Si vous cliquez sur « Accepter »,
+          le site charge Google Tag Manager, qui déclenche Google Analytics 4 (mesure d'audience)
+          et le pixel Meta (mesure et ciblage des publicités sur Facebook et Instagram). Ces outils
+          de Google et de Meta peuvent déposer des cookies et traiter des données hors de l'Union
+          européenne, notamment aux États-Unis.
+        </p>
+        <p>
+          Refuser ne change rien à votre accès au site. Votre choix est conservé six mois dans votre
+          navigateur et vous pouvez le modifier à tout moment avec le lien « Gérer les cookies » en
+          bas de page. Les cookies déjà déposés peuvent être supprimés dans les réglages de votre
+          navigateur.
+        </p>
+        <p>
+          Les polices de caractères du site sont chargées depuis Google Fonts, qui reçoit à cette
+          occasion votre adresse IP.
         </p>
 
         <h2>Vos droits</h2>

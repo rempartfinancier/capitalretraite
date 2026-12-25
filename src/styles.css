@@ -111,7 +111,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .main-nav a:hover { color: var(--cuivre-fonce); text-decoration: none; }
 .nav-toggle { display: none; background: none; border: 1px solid var(--gris-filet); border-radius: var(--radius); padding: 0.4rem 0.7rem; font-size: 0.9rem; color: var(--marine); cursor: pointer; }
 
-@media (max-width: 1100px) {
+@media (max-width: 1179px) {
   .nav-toggle { display: block; }
   .main-nav {
     display: none;
@@ -688,6 +688,13 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .faq-liste summary { cursor: pointer; font-weight: 600; color: var(--marine); }
 .faq-liste details p { margin-top: 0.6rem; }
 .main-nav a { white-space: nowrap; }
+/* Grands écrans : menu resserré pour que le bouton « Bilan retraite » reste entier. */
+@media (min-width: 1180px) {
+  .header-inner { max-width: 1400px; gap: 0.75rem; }
+  .main-nav { gap: 0.65rem; }
+  .main-nav a { font-size: 0.84rem; }
+  .main-nav .btn { padding: 0.55rem 0.8rem; }
+}
 /* ---------- Composants éditoriaux (Contenu.jsx) ---------- */
 .reponse-directe { font-weight: 500; color: var(--marine); }
 .definition, .a-retenir {
@@ -732,3 +739,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .nav-submenu { display: block; position: static; box-shadow: none; border: 0; min-width: 0; padding: 0 0 0 1rem; }
   .nav-submenu a { font-size: 0.9rem; }
 }
+
+/* ---------- Bandeau cookies ---------- */
+.bandeau-cookies { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.6rem 1.5rem; padding: 0.75rem 1rem; background: var(--blanc); border-top: 1px solid var(--gris-filet); box-shadow: 0 -4px 16px rgba(18, 38, 65, 0.08); }
+.bandeau-cookies p { margin: 0; font-size: 0.85rem; line-height: 1.4; max-width: 44rem; }
+.bandeau-cookies div { display: flex; gap: 0.75rem; }
+.bandeau-cookies .btn { padding: 0.45rem 1.25rem; font-size: 0.9rem; cursor: pointer; }
+.lien-cookies { background: none; border: 0; padding: 0; font: inherit; color: inherit; text-decoration: underline; cursor: pointer; }
