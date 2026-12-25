@@ -53,13 +53,15 @@ export default function Confidentialite() {
           le site charge Google Tag Manager, qui déclenche Google Analytics 4 (mesure d'audience)
           et le pixel Meta (mesure et ciblage des publicités sur Facebook et Instagram). Ces outils
           de Google et de Meta peuvent déposer des cookies et traiter des données hors de l'Union
-          européenne, notamment aux États-Unis.
+          européenne, notamment aux États-Unis. Après votre accord, l'envoi d'un formulaire ou la
+          prise d'un rendez-vous est aussi signalé à Meta.
         </p>
         <p>
           Refuser ne change rien à votre accès au site. Votre choix est conservé six mois dans votre
           navigateur et vous pouvez le modifier à tout moment avec le lien « Gérer les cookies » en
-          bas de page. Les cookies déjà déposés peuvent être supprimés dans les réglages de votre
-          navigateur.
+          bas de page. Si vous refusez ou retirez votre accord, le site efface les cookies de Google
+          Analytics et de Meta (_ga, _fbp, _fbc), puis se recharge si ces outils étaient déjà
+          lancés.
         </p>
         <p>
           Les polices de caractères du site sont chargées depuis Google Fonts, qui reçoit à cette

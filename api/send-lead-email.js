@@ -100,7 +100,8 @@ export default async function handler(req, res) {
   };
   const [emailOk, crmOk] = await Promise.all([
     envoyerEmail(),
-    envoyerAuCrm({
+    // Rejeu : si le CRM a déjà accepté cette demande, on ne la lui renvoie pas (pas de doublon).
+    req.body.crmDejaRecu === true ? true : envoyerAuCrm({
       email,
       prenom,
       telephone,
@@ -111,7 +112,7 @@ export default async function handler(req, res) {
   ]);
   if (!emailOk) {
     console.error(`[send-lead-email] ÉCHEC Brevo (crm=${crmOk}), lead à retenter côté client:`, email);
-    res.status(502).json({ error: "echec_email" });
+    res.status(502).json({ error: "echec_email", crm: crmOk });
     return;
   }
   if (!emailOk || !crmOk) console.error(`[send-lead-email] Canal dégradé : email=${emailOk} crm=${crmOk} (${email})`);

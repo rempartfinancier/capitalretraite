@@ -1,6 +1,7 @@
 import { Suspense, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { getMeta } from "../routes.jsx";
+import SecoursPage, { PageAffichee } from "./SecoursPage.jsx";
 import { SITE_MAJ, PILIER } from "./Parcours.jsx";
 import { plNav } from "../lib/pl-registry.js";
 import { indNav } from "../lib/ind-registry.js";
@@ -210,6 +211,7 @@ export function CtaBanner({
 }
 
 export default function Layout({ children }) {
+  const { pathname } = useLocation();
   return (
     <>
       <Header />
@@ -217,7 +219,12 @@ export default function Layout({ children }) {
       {/* Frontière d'attente : chaque page a son propre fichier JavaScript. Pendant son
           chargement, React garde le HTML prérendu tel quel. */}
       <main>
-        <Suspense fallback={null}>{children}</Suspense>
+        <SecoursPage chemin={pathname}>
+          <Suspense fallback={null}>
+            {children}
+            <PageAffichee key={pathname} />
+          </Suspense>
+        </SecoursPage>
       </main>
       <Footer />
       <BandeauCookies />

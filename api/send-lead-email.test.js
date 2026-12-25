@@ -9,7 +9,7 @@ function reponse() {
   return res;
 }
 
-async function envoyer(brevoOk) {
+async function envoyer(brevoOk, extra = {}) {
   vi.stubEnv("BREVO_API_KEY", "cle-de-test");
   vi.stubEnv("INGEST_TOKEN", "jeton-de-test");
   vi.stubGlobal("fetch", vi.fn(async (url) => {
@@ -17,7 +17,7 @@ async function envoyer(brevoOk) {
     return { ok, status: ok ? 200 : 400, text: async () => "" };
   }));
   const res = reponse();
-  await handler({ method: "POST", body: { EMAIL: "test@example.com", PRENOM: "Test", formulaire: "contact", MESSAGE: "x" } }, res);
+  await handler({ method: "POST", body: { EMAIL: "test@example.com", PRENOM: "Test", formulaire: "contact", MESSAGE: "x", ...extra } }, res);
   return res;
 }
 
@@ -32,5 +32,10 @@ describe("send-lead-email : succès conditionné à Brevo", () => {
   });
   it("répond 502 quand Brevo refuse, même si le CRM a réussi", async () => {
     expect((await envoyer(false)).statut).toBe(502);
+  });
+  it("signale que le CRM a reçu, et ne le rappelle pas au rejeu", async () => {
+    expect((await envoyer(false)).corps.crm).toBe(true);
+    await envoyer(true, { crmDejaRecu: true });
+    expect(fetch.mock.calls.every(([url]) => String(url).includes("brevo.com"))).toBe(true);
   });
 });

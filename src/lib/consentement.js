@@ -22,6 +22,20 @@ export function enregistrerChoix(choix) {
   }
 }
 
+/** Efface les cookies de Google Analytics (_ga*) et de Meta (_fbp, _fbc), sur tous les domaines du site. */
+export function effacerCookiesMesure() {
+  const parties = window.location.hostname.split(".");
+  const domaines = ["", window.location.hostname];
+  for (let i = 0; i < parties.length - 1; i++) domaines.push(`.${parties.slice(i).join(".")}`);
+  for (const cookie of document.cookie.split(";")) {
+    const nom = cookie.split("=")[0].trim();
+    if (!/^(_ga|_gid$|_fbp$|_fbc$)/.test(nom)) continue;
+    for (const d of domaines) {
+      document.cookie = `${nom}=; Max-Age=0; path=/${d ? `; domain=${d}` : ""}`;
+    }
+  }
+}
+
 export function chargerGTM() {
   if (window.__gtmCharge) return;
   window.__gtmCharge = true;

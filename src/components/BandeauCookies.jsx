@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { EVENEMENT_REOUVRIR, chargerGTM, enregistrerChoix, lireChoix } from "../lib/consentement.js";
+import { EVENEMENT_REOUVRIR, chargerGTM, effacerCookiesMesure, enregistrerChoix, lireChoix } from "../lib/consentement.js";
 
 // Rien n'est rendu au prérendu : le bandeau n'apparaît qu'une fois le choix lu dans le navigateur.
 export default function BandeauCookies() {
@@ -9,6 +9,7 @@ export default function BandeauCookies() {
   useEffect(() => {
     const choix = lireChoix();
     if (choix === "accepte") chargerGTM();
+    else effacerCookiesMesure();
     if (!choix) setVisible(true);
     const rouvrir = () => setVisible(true);
     window.addEventListener(EVENEMENT_REOUVRIR, rouvrir);
@@ -20,9 +21,13 @@ export default function BandeauCookies() {
   const choisir = (choix) => {
     enregistrerChoix(choix);
     setVisible(false);
-    if (choix === "accepte") chargerGTM();
+    if (choix === "accepte") {
+      chargerGTM();
+      return;
+    }
+    effacerCookiesMesure();
     // Retrait après un accord : on recharge pour arrêter les outils déjà lancés.
-    else if (window.__gtmCharge) window.location.reload();
+    if (window.__gtmCharge) window.location.reload();
   };
 
   return (

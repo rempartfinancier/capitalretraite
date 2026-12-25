@@ -3,6 +3,9 @@ import { BrowserRouter } from "react-router-dom";
 import App from "./App.jsx";
 import "./styles.css";
 import { demarrerRejeu } from "./lib/envoi-fiable.js";
+import { surveillerFichiersManquants } from "./lib/rechargement.js";
+
+surveillerFichiersManquants();
 
 const container = document.getElementById("root");
 // v7_startTransition : pendant le chargement du fichier d'une page (voir
