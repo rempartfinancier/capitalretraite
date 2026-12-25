@@ -229,3 +229,29 @@ prerendues après ce cycle (51 avant, +2 guides).
   déjà assignée par la plateforme, sans pouvoir la renommer — intention du garde-fou
   respectée (aucun commit direct sur main, PR, pas d'auto-merge) même quand le nom
   littéral `seo-cycle-AAAA-MM-JJ` n'est pas utilisé.
+
+---
+
+## Cycle 004 — clôturé le 2026-12-11 (guide : PER au décès)
+
+**Branche : `seo-cycle-2026-12-11`, PR vers main.** Le journal de `main` s'arrêtait au cycle 001
+(2026-08-20) : les cycles 002/003 (guide « transfert de PER ») n'ont jamais été mergés sous cette
+forme — 9 PR ouvertes (#7, #9, #12, #13, #15, #18, #19, #21 + #8 PACS) restent en doublon, alors que
+`/guide/transferer-son-per-frais-demarche` existe déjà sur `main` (via la série SEO mergée en #20).
+**Ces PR sont à fermer** (sauf #8 PACS/concubinage, à examiner séparément).
+Le site est passé de 53 à 259 pages prerendues depuis (séries capitalisation, protéger, espaces
+salariés/indépendants/libéraux).
+
+- **Sujet :** « PER au décès » (gap : seule une réponse de FAQ vague dans `GuideLiquiderPerRetraite`).
+  Guide `/guide/per-deces-transmission-beneficiaires-fiscalite` (`GuidePerDeces.jsx`), catégorie PER.
+- **Câblage :** routes.jsx, App.jsx, Guides.jsx, `public/sitemap.xml`, **et** `src/lib/hub-capitalisation.js`
+  (un test impose que le hub liste chaque guide). Build : 259/259 pages. Tests 546/546, typecheck OK.
+- **Chiffres :** nouveau bloc `PER_DECES` (capital d'exemple 400 000 €, 2 bénéficiaires) ; taux/abattements
+  lus dans `TRANSMISSION` et `V3_AVA_CLAUSE`. **À VÉRIFIER** (egress bloqué : Légifrance/service-public non lus) —
+  surtout l'application de 990 I / 757 B à un PER assurantiel selon l'âge au décès.
+- **Maillage :** 6 sortants (clause bénéficiaire ×2, AV après 70 ans, donation/AV, liquider son PER, fiscalité sortie PER,
+  réversion, couple/transmission) ; 2 entrants (`GuideLiquiderPerRetraite` FAQ décès, `GuideFautIlOuvrirPer` « aller plus loin »).
+- **Positions en attente :** rente viagère évoquée uniquement via options de réversion, sans recommandation. Rien tranché.
+- **Phase 4/5 :** aucun outreach (egress bloqué, aucune cible lue ni citée) ; KPIs non vérifiables (Ahrefs/GSC/GA4 indisponibles).
+- **Décisions cycle 005 :** (1) fermer les PR doublons ; (2) Alexandre valide `PER_DECES` ; (3) lire 2-3 contenus de
+  prismo-retraite.fr / jobpublic.fr ; (4) toujours ouvert : `AuthorBox` sans mention CIF Épargne Plurielle.
