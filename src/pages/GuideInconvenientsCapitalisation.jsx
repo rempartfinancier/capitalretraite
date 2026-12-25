@@ -601,8 +601,7 @@ export default function GuideInconvenientsCapitalisation() {
               composites pédagogiques, sans lien avec un cas réel ; les rendements et frais sont
               des hypothèses d'école, non des prévisions. Tout investissement comporte un risque
               de perte en capital ; les performances passées ne préjugent pas des performances
-              futures. Ce site est édité par EXP Capital, cabinet de conseil en gestion de
-              patrimoine (CIF) : un accompagnement peut être rémunéré (honoraires et/ou commissions
+              futures. Ce site est édité par EXP Capital, mandataire d'intermédiaire d'assurance : un accompagnement peut être rémunéré (honoraires et/ou commissions
               selon la mission, communiqués avant tout engagement), ce qui constitue un conflit
               d'intérêts potentiel que nous signalons.
             </p>

@@ -478,7 +478,7 @@ export default function GuideCapitalisationIndivCollective() {
               composites ; les rendements retenus sont des hypothèses d'école, pas des projections.
               Les rendements passés ne préjugent pas des rendements futurs. Règles de service-public.gouv.fr
               et chiffres des rapports cités à vérifier sur les sources officielles. Ce site est édité
-              par EXP Capital, cabinet de conseil en gestion de patrimoine (CIF) : un accompagnement
+              par EXP Capital, mandataire d'intermédiaire d'assurance : un accompagnement
               peut être rémunéré (honoraires et/ou commissions selon la mission, communiqués avant
               tout engagement), ce qui constitue un conflit d'intérêts potentiel que nous signalons.
             </p>

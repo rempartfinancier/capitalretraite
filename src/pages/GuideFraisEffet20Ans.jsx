@@ -255,8 +255,7 @@ export default function GuideFraisEffet20Ans() {
             <li>Révisez la décision tous les trois à cinq ans.</li>
           </ol>
           <p>
-            Transparence : ce site est édité par EXP Capital, cabinet de conseil en gestion de
-            patrimoine (CIF) ; un accompagnement peut être rémunéré (honoraires et/ou commissions
+            Transparence : ce site est édité par EXP Capital, mandataire d'intermédiaire d'assurance ; un accompagnement peut être rémunéré (honoraires et/ou commissions
             selon la mission, communiqués avant tout engagement). C'est un conflit d'intérêts
             potentiel que nous signalons.
           </p>

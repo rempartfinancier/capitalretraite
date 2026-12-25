@@ -21,9 +21,8 @@ export default function NotreHistoire() {
           <h2>Un cabinet de gestion de patrimoine depuis 2021</h2>
           <p>
             Notre activité de conseil en gestion de patrimoine a débuté en 2021. Le site que vous
-            lisez est édité par EXP Capital, cabinet de conseil en gestion de patrimoine
-            immatriculé à l'ORIAS sous le n° 25005915 en qualité de conseiller en investissements
-            financiers (CIF), une profession réglementée dont le registre est consultable sur{" "}
+            lisez est édité par EXP Capital, mandataire d'intermédiaire d'assurance
+            immatriculé à l'ORIAS sous le n° 25005915, registre consultable sur{" "}
             <a href="https://www.orias.fr" target="_blank" rel="noopener noreferrer">
               orias.fr
             </a>
