@@ -432,7 +432,7 @@ export default function GuideGrilleChoix() {
 
           <h2 id="independance">Quels conflits d'intérêts devez-vous connaître ?</h2>
           <p>
-            Ce site est édité par EXP Capital, cabinet de conseil en gestion de patrimoine (CIF) : un
+            Ce site est édité par EXP Capital, mandataire d'intermédiaire d'assurance : un
             accompagnement peut être rémunéré (honoraires et/ou commissions selon la mission,
             communiqués avant tout engagement). C'est un conflit d'intérêts potentiel que nous
             signalons ; cette page décrit des catégories, pas des produits à vendre. Pour situer le
