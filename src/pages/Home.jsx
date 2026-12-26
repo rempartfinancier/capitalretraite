@@ -56,12 +56,13 @@ const QUESTIONS = [
   },
 ];
 
+// Chaque page contient la vidéo correspondante.
 const VIDEOS = [
-  ["-fVBwUzp-ZQ", "-40 % en Bourse : retraite fichue ?", "24 décembre"],
-  ["0oIS6Vo6M8Y", "8 % par an en bourse : une utopie ?", "24 décembre"],
-  ["EAJUwX9AXCA", "Retraite : 2 € reçus pour 1 € cotisé, ça vaut quoi ?", "23 décembre"],
-  ["g3Kg2l8fEH0", "Pas d'assurance-vie commune sans avoir vu ça", "22 décembre"],
-  ["Rco9oIFZao8", "Le PER n'est pas un placement retraite", "16 décembre"],
+  ["/guide/krach-avant-la-retraite-que-faire", "-40 % en Bourse : retraite fichue ?", "24 décembre"],
+  ["/guide/8-pour-cent-par-an-en-bourse-realiste", "8 % par an en bourse : une utopie ?", "24 décembre"],
+  ["/guide/2-euros-de-retraite-pour-1-euro-cotise", "Retraite : 2 € reçus pour 1 € cotisé, ça vaut quoi ?", "23 décembre"],
+  ["/guide/assurance-vie-commune-entre-epoux", "Pas d'assurance-vie commune sans avoir vu ça", "22 décembre"],
+  ["/strategies/per", "Le PER n'est pas un placement retraite", "16 décembre"],
 ];
 
 const METIERS = [
@@ -166,12 +167,12 @@ export default function Home() {
         <div className="container">
           <h2>Vos commentaires, mes réponses en vidéo</h2>
           <ul className="lignes">
-            {VIDEOS.map(([id, titre, date]) => (
-              <li key={id}>
-                <a href={`https://www.youtube.com/watch?v=${id}`} target="_blank" rel="noopener noreferrer">
+            {VIDEOS.map(([to, titre, date]) => (
+              <li key={to}>
+                <Link to={to}>
                   <span>{titre}</span>
                   <span className="lignes-detail">{date}</span>
-                </a>
+                </Link>
               </li>
             ))}
           </ul>
