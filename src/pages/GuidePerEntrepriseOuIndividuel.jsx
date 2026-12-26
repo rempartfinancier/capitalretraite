@@ -1,4 +1,5 @@
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
+import { VIDEOS, VideoRempart } from "../components/VideoRempart.jsx";
 import { FISCALITE, PER_PLAFOND, HYPOTHESES_MAJ, euros } from "../components/hypotheses.js";
 
 export default function GuidePerEntrepriseOuIndividuel() {
@@ -168,6 +169,8 @@ export default function GuidePerEntrepriseOuIndividuel() {
             </p>
           </div>
 
+          <VideoRempart video={VIDEOS.percoAbondement} />
+
           <h2 id="frais">Quels frais comparer, et où les trouver ?</h2>
           <p>
             Les frais d'un PER se lisent sur quatre lignes, et il faut les additionner pour comparer :
@@ -251,6 +254,8 @@ export default function GuidePerEntrepriseOuIndividuel() {
             des variations importantes de valeur, y compris des baisses temporaires de 30 % ou plus lors
             d'un krach, et ne garantit jamais le capital sur les supports en unités de compte.
           </p>
+
+          <VideoRempart video={VIDEOS.percoPieges} />
 
           <h2 id="fiscalite">Que change la fiscalité entre les deux plans ?</h2>
           <p>

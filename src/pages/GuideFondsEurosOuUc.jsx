@@ -1,4 +1,5 @@
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
+import { VIDEOS, VideoRempart } from "../components/VideoRempart.jsx";
 import {
   ARetenir,
   Definition,
@@ -152,6 +153,8 @@ export default function GuideFondsEurosOuUc() {
             approfondir l'inflation, voir{" "}
             <a href="/guide/proteger-son-epargne-de-l-inflation">protéger son épargne de l'inflation</a>.
           </p>
+
+          <VideoRempart video={VIDEOS.prudents} />
 
           <h2 id="uc">Quel est le risque des unités de compte ?</h2>
           <Reponse>
