@@ -1,0 +1,6 @@
+export const FAQ = [
+  { q: "Mon ex-époux touchera-t-il une partie de ma retraite ?", a: "Pas directement. Votre retraite de base dépend de vos propres trimestres et de vos propres salaires. En revanche, le juge regarde les pensions prévisibles de chacun pour décider d'une prestation compensatoire, et votre ex-époux pourra demander une pension de réversion après votre décès s'il en remplit les conditions." },
+  { q: "Peut-on demander une prestation compensatoire après le divorce ?", a: "Non. La demande se fait pendant la procédure, ou dans la convention si le divorce est par consentement mutuel. Une fois le divorce définitif, il est trop tard." },
+  { q: "Je pars à la retraite : puis-je faire baisser la prestation que je verse ?", a: "Si c'est une rente, vous pouvez demander sa révision au juge en cas de changement important de ressources, et la retraite peut en être un. Si c'est un capital échelonné, seuls le montant des échéances et leur calendrier peuvent être revus. Le total reste dû." },
+  { q: "Et si nous étions pacsés ?", a: "La prestation compensatoire et la pension de réversion sont réservées aux personnes qui ont été mariées. Après une rupture de Pacs, chacun repart avec ses propres droits à la retraite, ce qui rend l'épargne personnelle d'autant plus importante." },
+];

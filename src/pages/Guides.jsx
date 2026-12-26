@@ -207,6 +207,11 @@ const categories = [
     name: "PER",
     items: [
       {
+        to: "/guide/verser-sur-son-per-juste-avant-la-retraite",
+        title: "Faut-il verser sur son PER juste avant la retraite ?",
+        text: "Le même versement de 10 000 € avec deux sorties différentes, et les cas où il vaut mieux s'abstenir.",
+      },
+      {
         to: "/guide/per-erreurs-couteuses-sortie-capital-cas-chiffres",
         title: "PER : les 7 erreurs qui coûtent cher (cas chiffrés)",
         text: "Sortie en une fois ou étalée, TMI, case 6NS, frais, plafonds : le coût chiffré de chaque erreur sur trois profils.",
@@ -687,6 +692,16 @@ const categories = [
     id: "profils-specifiques",
     name: "Profils spécifiques",
     items: [
+      {
+        to: "/guide/licenciement-58-60-ans-avant-retraite",
+        title: "Licencié à 58, 59 ou 60 ans, comment tenir jusqu'à la retraite",
+        text: "Combien de mois le chômage couvre, ce que deviennent les trimestres et quelle épargne utiliser d'abord.",
+      },
+      {
+        to: "/guide/divorce-apres-55-ans-retraite-epargne",
+        title: "Divorcer après 55 ans, ce que cela change pour votre retraite",
+        text: "Partage de l'épargne, prestation compensatoire et réversion : les points à régler avant de signer.",
+      },
       {
         to: "/guide/retraite-cadre-ou-fonctionnaire-comparaison",
         title: "Retraite de cadre ou de fonctionnaire : le calcul comparé",

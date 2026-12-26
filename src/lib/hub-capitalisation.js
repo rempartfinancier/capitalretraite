@@ -214,9 +214,11 @@ export const ETAPES_HUB = [
       "Le jour du départ : demande de pension, déclaration, prélèvements, cumul emploi-retraite, retraite progressive.",
     liens: [
       "/guide/demande-de-retraite-demarches-calendrier",
+      "/guide/licenciement-58-60-ans-avant-retraite",
       "/guide/declarer-pension-de-retraite-impots-abattement",
       "/guide/csg-retraite-taux-selon-revenu-fiscal",
       "/guide/indemnite-depart-retraite-impot-que-faire",
+      "/guide/verser-sur-son-per-juste-avant-la-retraite",
       "/guide/cumul-emploi-retraite-comment-ca-marche",
       "/guide/cumul-emploi-retraite-demarches-declarations",
       "/guide/retraite-progressive-ou-cumul-emploi-retraite",
@@ -232,6 +234,7 @@ export const ETAPES_HUB = [
     liens: [
       "/guide/epargne-retraite-en-couple-et-transmission",
       "/guide/pension-de-reversion-conditions-demarche",
+      "/guide/divorce-apres-55-ans-retraite-epargne",
       "/guide/donation-ou-assurance-vie-transmission",
       "/guide/assurance-vie-apres-70-ans-fiscalite-succession",
     ],

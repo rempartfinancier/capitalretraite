@@ -37,6 +37,9 @@ import { FAQ as FAQ_C_RACHAT } from "./lib/articles-comp-faq-rachat.js";
 import { FAQ as FAQ_C_AV } from "./lib/articles-comp-faq-av.js";
 import { FAQ as FAQ_C_LUX } from "./lib/articles-comp-faq-lux.js";
 import { FAQ as FAQ_C_CAPI } from "./lib/articles-comp-faq-capi.js";
+import { FAQ as FAQ_D_DIVORCE } from "./lib/articles-dec-faq-divorce.js";
+import { FAQ as FAQ_D_CHOMAGE } from "./lib/articles-dec-faq-chomage.js";
+import { FAQ as FAQ_D_PER_FIN } from "./lib/articles-dec-faq-per-fin.js";
 import { plRoutesMeta } from "./lib/pl-registry.js";
 import { FAQ_PL_HUB } from "./lib/pl-hub-faq.js";
 import { indRoutesMeta } from "./lib/ind-registry.js";
@@ -2100,6 +2103,51 @@ const baseRoutesMeta = [
       ["Accueil", "/"],
       ["Guides", "/guides"],
       ["Capitalisation après 70 ans : droits chiffrés", "/guide/contrat-de-capitalisation-apres-70-ans-succession-cas-chiffres"],
+    ],
+  },
+  {
+    path: "/guide/divorce-apres-55-ans-retraite-epargne",
+    title: "Divorce après 55 ans et retraite, ce qui se partage",
+    h1: "Divorcer après 55 ans, ce que cela change pour votre retraite",
+    description:
+      "Trimestres, épargne, PER, prestation compensatoire, réversion : ce qu'un divorce après 55 ans change pour la retraite, avec des exemples chiffrés.",
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    faq: FAQ_D_DIVORCE,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Divorcer après 55 ans et retraite", "/guide/divorce-apres-55-ans-retraite-epargne"],
+    ],
+  },
+  {
+    path: "/guide/licenciement-58-60-ans-avant-retraite",
+    title: "Licencié à 58, 59 ou 60 ans, tenir jusqu'à la retraite",
+    h1: "Licencié à 58, 59 ou 60 ans, comment tenir jusqu'à la retraite",
+    description:
+      "Perdre son emploi à 58, 59 ou 60 ans : durée du chômage en 2026, trimestres validés, indemnité et ordre des retraits jusqu'à la retraite.",
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    faq: FAQ_D_CHOMAGE,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Licencié à 58-60 ans avant la retraite", "/guide/licenciement-58-60-ans-avant-retraite"],
+    ],
+  },
+  {
+    path: "/guide/verser-sur-son-per-juste-avant-la-retraite",
+    title: "Verser sur son PER juste avant la retraite, bonne idée ?",
+    h1: "Faut-il verser sur son PER juste avant la retraite ?",
+    description:
+      "Verser sur un PER la dernière année de travail : économie d'impôt, sortie en une fois ou étalée, plafond et cas où il vaut mieux s'abstenir.",
+    datePublished: "2026-12-26",
+    dateModified: "2026-12-26",
+    faq: FAQ_D_PER_FIN,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Verser sur son PER avant la retraite", "/guide/verser-sur-son-per-juste-avant-la-retraite"],
     ],
   },
   {

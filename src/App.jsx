@@ -181,6 +181,9 @@ import ArticleRachatTrimestresPieges from "./pages/ArticleRachatTrimestresPieges
 import ArticleAvRetraiteRachatsImpot from "./pages/ArticleAvRetraiteRachatsImpot.jsx";
 import ArticleAvLuxPiegesCout from "./pages/ArticleAvLuxPiegesCout.jsx";
 import ArticleCapitalisationApres70Ans from "./pages/ArticleCapitalisationApres70Ans.jsx";
+import ArticleDivorceRetraite from "./pages/ArticleDivorceRetraite.jsx";
+import ArticleChomageAvantRetraite from "./pages/ArticleChomageAvantRetraite.jsx";
+import ArticlePerAvantRetraite from "./pages/ArticlePerAvantRetraite.jsx";
 import GuideVitalPourquoi from "./pages/GuideVitalPourquoi.jsx";
 import GuideVitalRatio from "./pages/GuideVitalRatio.jsx";
 import GuideVitalRemplacement from "./pages/GuideVitalRemplacement.jsx";
@@ -388,6 +391,9 @@ export default function App() {
           <Route path="/guide/assurance-vie-retraite-impot-sur-les-rachats-cas-chiffres" element={<ArticleAvRetraiteRachatsImpot />} />
           <Route path="/guide/assurance-vie-luxembourgeoise-pieges-cout-amende-declaration" element={<ArticleAvLuxPiegesCout />} />
           <Route path="/guide/contrat-de-capitalisation-apres-70-ans-succession-cas-chiffres" element={<ArticleCapitalisationApres70Ans />} />
+          <Route path="/guide/divorce-apres-55-ans-retraite-epargne" element={<ArticleDivorceRetraite />} />
+          <Route path="/guide/licenciement-58-60-ans-avant-retraite" element={<ArticleChomageAvantRetraite />} />
+          <Route path="/guide/verser-sur-son-per-juste-avant-la-retraite" element={<ArticlePerAvantRetraite />} />
           <Route path="/guide/pourquoi-la-retraite-par-capitalisation-est-devenue-vitale" element={<GuideVitalPourquoi />} />
           <Route path="/guide/ratio-cotisants-retraites-vieillissement-ce-que-cela-change" element={<GuideVitalRatio />} />
           <Route path="/guide/taux-de-remplacement-retraite-en-baisse-quel-revenu" element={<GuideVitalRemplacement />} />
