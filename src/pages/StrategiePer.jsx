@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { BriqueBandeau } from "../components/Parcours.jsx";
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
+import { VIDEOS, VideoRempart } from "../components/VideoRempart.jsx";
 import { SimulateurCapitalisation } from "../components/Simulateurs.jsx";
 import {
   RENDEMENTS,
@@ -51,6 +52,8 @@ export default function StrategiePer() {
             la cause est rarement l'enveloppe elle-même — c'est presque toujours son contenu. D'où
             le détour qui suit, avant même de parler fiscalité.
           </p>
+
+          <VideoRempart video={VIDEOS.perEnveloppe} />
 
           <h2>Ce qu'il y a à l'intérieur d'un PER : les trois supports</h2>
           <p>

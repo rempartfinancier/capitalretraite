@@ -105,3 +105,37 @@ export const PER_FIN_EXEMPLE = {
 // Montant au centime (584,40 €), pour les barèmes publiés avec leurs décimales.
 export const eurosCts = (n) =>
   new Intl.NumberFormat("fr-FR", { style: "currency", currency: "EUR" }).format(n);
+
+// ============================================================
+// Articles tirés des vidéos (26 décembre 2026). Hypothèses de calcul reprises des légendes des vidéos
+// et recalculées ici : aucune n'est une prévision ni une statistique.
+// ============================================================
+export const VIDEO_REPARTITION = {
+  recuPourUn: 2, // € reçus pour 1 € cotisé, en euros courants (hypothèse de la vidéo, sans source officielle lue)
+  ecartAnnees: 30, // années entre la cotisation et la pension
+  inflationsPct: [2, 2.3], // % par an
+  versementMensuel: 500, // €
+  dureeAnnees: 43,
+  rendementsPct: [8, 6], // % bruts par an
+  fraisPct: 1, // point de frais annuels (hypothèse de l'article)
+  inflationPct: 2, // % (hypothèse de l'article)
+};
+
+export const VIDEO_BOURSE = {
+  capital: 10000, // €
+  annees: 20,
+  brutPct: 8,
+  fraisPct: 1,
+  inflationPct: 2,
+  baissePct: 40,
+  alternancePct: [30, -14], // moyenne simple de 8 % par an, pour montrer l'effet des secousses
+};
+
+export const VIDEO_BITCOIN = {
+  capital: 200000, // €
+  partsPct: [2, 20],
+  baissePct: 50,
+  impotPct: 12.8, // BOI-RPPM-PVBMC-30-30, publié le 23 avril 2024 (CGI art. 200 C)
+  prelevementsSociauxPct: 18.6, // F2329, cas général, vérifiée le 30 juin 2026
+  seuilCessions: 305, // € de cessions par an, même BOFiP
+};

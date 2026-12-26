@@ -1,4 +1,5 @@
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
+import { VIDEOS, VideoRempart } from "../components/VideoRempart.jsx";
 import {
   ARetenir,
   ArticleJsonLd,
@@ -234,6 +235,8 @@ export default function GuideKrachAvantRetraite() {
             épisodes, que personne ne connaît : c'est la mesure de l'exposition d'un capital au
             moment où il est le plus gros.
           </p>
+
+          <VideoRempart video={VIDEOS.krach} />
 
           <h2 id="rente">Quel effet sur la rente soutenable ?</h2>
           <Reponse>

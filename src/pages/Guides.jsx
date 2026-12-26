@@ -80,6 +80,11 @@ const categories = [
     name: "Retraite par capitalisation",
     items: [
       {
+        to: "/guide/2-euros-de-retraite-pour-1-euro-cotise",
+        title: "Recevoir 2 € de retraite pour 1 € cotisé, est-ce une bonne affaire ?",
+        text: "Le calcul après inflation, la comparaison avec 500 € par mois placés pendant 43 ans, et ce qu'elle oublie.",
+      },
+      {
         to: "/guide/retraite-par-capitalisation-guide-complet",
         title: "Retraite par capitalisation : le guide complet",
         text: "Définition, enveloppes en France, pays étrangers, risques, fiscalité et plan d'action : la référence sur la capitalisation.",
@@ -292,6 +297,11 @@ const categories = [
     id: "assurance-vie",
     name: "Assurance-vie",
     items: [
+      {
+        to: "/guide/assurance-vie-commune-entre-epoux",
+        title: "Assurance-vie commune entre époux, ce qu'il faut savoir avant de signer",
+        text: "Qui peut retirer l'argent, que se passe-t-il au premier décès, et pourquoi deux contrats font souvent aussi bien.",
+      },
       {
         to: "/guide/contrat-de-capitalisation-apres-70-ans-succession-cas-chiffres",
         title: "Contrat de capitalisation après 70 ans : droits chiffrés",
@@ -743,6 +753,16 @@ const categories = [
     id: "capitalisation-questions",
     name: "Capitalisation : coûts, risques, comparatifs, avis",
     items: [
+      {
+        to: "/guide/bitcoin-et-retraite",
+        title: "Faut-il du Bitcoin pour préparer sa retraite ?",
+        text: "L'avis d'Alexandre Pollet, le meilleur argument contraire et ce que coûte une chute à deux ans du départ.",
+      },
+      {
+        to: "/guide/8-pour-cent-par-an-en-bourse-realiste",
+        title: "8 % par an en bourse, est-ce réaliste ?",
+        text: "Ce qui reste de 8 % après frais, prélèvements sociaux et inflation, et pourquoi fuir une promesse garantie.",
+      },
       {
         to: "/guide/combien-coute-une-retraite-par-capitalisation",
         title: "Combien coûte une retraite par capitalisation ?",
