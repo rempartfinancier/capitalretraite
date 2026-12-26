@@ -3,7 +3,6 @@
 .reponse-directe { font-weight: 500; color: var(--marine); }
 .definition, .a-retenir {
   border: 1px solid var(--gris-filet);
-  border-left: 3px solid var(--cuivre);
   background: var(--cuivre-pale);
   border-radius: 0 var(--radius) var(--radius) 0;
   padding: 1rem 1.3rem;

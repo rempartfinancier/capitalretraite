@@ -2,9 +2,7 @@ import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { getMeta } from "../routes.jsx";
 import { SITE_MAJ, PILIER } from "./Parcours.jsx";
-import { plNav } from "../lib/pl-registry.js";
-import { indNav } from "../lib/ind-registry.js";
-import { salNav } from "../lib/sal-registry.js";
+import QuestionBox from "./QuestionBox.jsx";
 
 const HUB_URL = "https://rempartfinancier.fr";
 
@@ -15,7 +13,7 @@ function Header() {
       <div className="header-inner">
         <div className="brand">
           <Link to="/" className="brand-name" aria-label="Capital Retraite, accueil">
-            Capital<em>Retraite</em>
+            Capital Retraite
           </Link>
           <span className="brand-sub">
             <a href={HUB_URL} target="_blank" rel="noopener noreferrer">
@@ -32,52 +30,24 @@ function Header() {
           Menu
         </button>
         <nav id="main-nav" className={`main-nav${open ? " open" : ""}`} onClick={() => setOpen(false)}>
-          <Link to="/retraite-par-capitalisation">Capitalisation</Link>
           <div className="nav-dropdown">
-            <Link to="/professions-liberales" className="nav-dropdown-toggle">
-              Professions libérales
+            <Link to="/guides" className="nav-dropdown-toggle">
+              Guides
             </Link>
             <div className="nav-submenu">
-              <Link to="/professions-liberales">Toutes les professions libérales</Link>
-              {plNav.map((e) => (
-                <Link key={e.slug} to={e.meta.path}>
-                  {e.label}
-                </Link>
-              ))}
+              <Link to="/guides">Tous les guides</Link>
+              <Link to="/retraite-par-capitalisation">Retraite par capitalisation</Link>
+              <Link to="/professions-liberales">Professions libérales</Link>
+              <Link to="/independants">Indépendants</Link>
+              <Link to="/salaries">Salariés</Link>
             </div>
           </div>
-          <div className="nav-dropdown">
-            <Link to="/independants" className="nav-dropdown-toggle">
-              Indépendants
-            </Link>
-            <div className="nav-submenu">
-              <Link to="/independants">Tous les indépendants</Link>
-              {indNav.map((e) => (
-                <Link key={e.slug} to={e.meta.path}>
-                  {e.label}
-                </Link>
-              ))}
-            </div>
-          </div>
-          <div className="nav-dropdown">
-            <Link to="/salaries" className="nav-dropdown-toggle">
-              Salariés
-            </Link>
-            <div className="nav-submenu">
-              <Link to="/salaries">Tous les salariés</Link>
-              {salNav.map((e) => (
-                <Link key={e.slug} to={e.meta.path}>
-                  {e.label}
-                </Link>
-              ))}
-            </div>
-          </div>
-          <Link to="/strategies">Stratégies</Link>
+          <Link to="/strategies">Placements</Link>
           <Link to="/simulateur-retraite">Simulateur</Link>
-          <Link to="/guides">Guides</Link>
-          <Link to="/contact">Contact</Link>
-          <Link to="/bilan-retraite" className="btn btn-primary">
-            Bilan retraite gratuit
+          <Link to="/notre-histoire">Qui répond</Link>
+          <a href="tel:+33184163791" className="nav-tel">01 84 16 37 91</a>
+          <Link to="/contact" className="btn btn-jaune">
+            Poser une question
           </Link>
         </nav>
       </div>
@@ -90,6 +60,7 @@ export function Breadcrumb() {
   const meta = getMeta(pathname);
   if (!meta.breadcrumb) return null;
   return (
+    <div className="breadcrumb-bande">
     <nav className="breadcrumb container" aria-label="Fil d'Ariane">
       {meta.breadcrumb.map(([name, href], i) => (
         <span key={href}>
@@ -98,6 +69,7 @@ export function Breadcrumb() {
         </span>
       ))}
     </nav>
+    </div>
   );
 }
 
@@ -188,17 +160,18 @@ export function RiskNotice() {
   );
 }
 
-export function CtaBanner({
-  title = "Vous vous posez une question sur votre retraite ?",
-  button = "Bilan retraite gratuit (15 min)",
-  to = "/bilan-retraite",
-}) {
+// Fin de page : le champ de question d'abord, le bilan en second choix.
+export function CtaBanner({ title, button = "Bilan retraite gratuit (15 min)", to = "/bilan-retraite" }) {
   return (
-    <section className="section-marine cta-banner">
-      <h2>{title}</h2>
-      <Link to={to} className="btn btn-light">
-        {button}
-      </Link>
+    <section className="cta-banner">
+      <div className="container">
+        <h2>Il vous reste une question ?</h2>
+        <QuestionBox exemple="Écrivez-la comme elle vient" />
+        <p className="cta-suite">
+          {title ? `${title} ` : "Vous préférez en parler ? "}
+          <Link to={to}>{button}</Link>
+        </p>
+      </div>
     </section>
   );
 }

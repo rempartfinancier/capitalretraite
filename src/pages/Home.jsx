@@ -1,288 +1,268 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
-import { CtaBanner } from "../components/Layout.jsx";
+import QuestionBox from "../components/QuestionBox.jsx";
 import { FormLeadMagnet } from "../components/Forms.jsx";
 import { ConfianceBloc, PILIER } from "../components/Parcours.jsx";
-import BlocLiberaux from "../components/BlocLiberaux.jsx";
 
-const strategies = [
+// Photo d'Alexandre : déposer le fichier dans public/ puis indiquer son chemin ici
+// (exemple : "/alexandre-pollet.jpg"). Tant que c'est vide, le bloc s'affiche sans photo.
+const PHOTO_ALEXANDRE = null;
+
+const QUESTIONS = [
   {
-    to: "/strategies/per",
-    title: "Le PER",
-    text: "Il fait baisser l'impôt l'année du versement. En échange, l'argent est bloqué jusqu'à la retraite, sauf exceptions, et la sortie est imposée.",
+    q: "Et si la bourse chute juste avant mon départ ?",
+    r: [
+      "C'est le bon moment pour y penser, avant que ça arrive. Rien n'oblige à garder tout son argent en actions jusqu'au dernier jour : on peut réduire la part risquée pendant les années qui précèdent.",
+      "On garde aussi de côté de quoi vivre un certain temps sans rien vendre. Cela limite les dégâts, sans les supprimer.",
+    ],
+    to: "/guide/krach-avant-la-retraite-que-faire",
+    lien: "Lire le guide sur le krach avant la retraite",
   },
   {
-    to: "/strategies/assurance-vie-retraite",
-    title: "L'assurance-vie",
-    text: "L'argent reste disponible et l'impôt s'allège après huit ans. Tout dépend ensuite des frais et des fonds du contrat.",
+    q: "PER ou assurance-vie ?",
+    r: [
+      "Regardez d'abord deux choses : votre tranche d'impôt, et si vous risquez d'avoir besoin de cet argent avant la retraite.",
+      "Le PER fait baisser l'impôt aujourd'hui, mais il est bloqué sauf exceptions et la sortie est taxée. L'assurance-vie reste disponible. On peut aussi avoir les deux.",
+    ],
+    to: "/guide/per-ou-assurance-vie-selon-age-et-tmi",
+    lien: "Lire la comparaison",
   },
   {
-    to: "/strategies/pea-retraite",
-    title: "Le PEA",
-    text: "Pour investir en actions sur longue durée. Après cinq ans, les gains échappent à l'impôt sur le revenu, mais pas aux prélèvements sociaux.",
+    q: "J'ai 58 ans, est-ce trop tard ?",
+    r: [
+      "Non, mais on ne fait pas la même chose qu'à 40 ans. À 58 ans, vérifier son relevé de carrière et choisir sa date de départ peut compter autant qu'un nouveau placement.",
+      "L'argent dont vous aurez besoin dans les premières années n'a pas grand-chose à faire en bourse.",
+    ],
+    to: "/guide/preparer-sa-retraite-a-50-ans",
+    lien: "Voir par où commencer après 50 ans",
   },
   {
-    to: "/strategies/immobilier-retraite",
-    title: "L'immobilier",
-    text: "SCPI, location meublée, démembrement : des loyers possibles à la retraite, avec des frais, des travaux et une revente parfois lente.",
+    q: "Mon contrat à la banque est-il trop cher ?",
+    r: [
+      "Prenez votre dernier relevé annuel. Additionnez les frais du contrat et ceux des fonds qu'il contient : c'est ce total qui compte.",
+      "Si vous ne trouvez pas les frais des fonds, demandez-les par écrit à votre banque.",
+    ],
+    to: "/guide-audit-assurance-vie",
+    lien: "Faire le calcul avec la grille en 20 points",
   },
   {
-    to: "/strategies/decumulation",
-    title: "Les retraits",
-    text: "Une fois à la retraite, dans quel ordre vider ses comptes, et à quel rythme ? On y pense souvent trop tard.",
+    q: "De combien vais-je manquer chaque mois ?",
+    r: [
+      "Votre pension estimée se trouve sur info-retraite.fr. Comparez-la à ce que vous dépensez réellement aujourd'hui, moins ce qui aura disparu, comme un crédit.",
+      "La différence, c'est ce qu'il reste à financer.",
+    ],
+    to: "/simulateur-retraite",
+    lien: "Ouvrir le simulateur",
   },
 ];
+
+const VIDEOS = [
+  ["-fVBwUzp-ZQ", "-40 % en Bourse : retraite fichue ?", "24 décembre"],
+  ["0oIS6Vo6M8Y", "8 % par an en bourse : une utopie ?", "24 décembre"],
+  ["EAJUwX9AXCA", "Retraite : 2 € reçus pour 1 € cotisé, ça vaut quoi ?", "23 décembre"],
+  ["g3Kg2l8fEH0", "Pas d'assurance-vie commune sans avoir vu ça", "22 décembre"],
+  ["Rco9oIFZao8", "Le PER n'est pas un placement retraite", "16 décembre"],
+];
+
+const METIERS = [
+  ["/professions-liberales", "Je suis en profession libérale"],
+  ["/independants", "Je suis artisan, commerçant ou gérant"],
+  ["/salaries", "Je suis salarié"],
+];
+
+const PLACEMENTS = [
+  ["/strategies/per", "Le PER", "Moins d'impôt aujourd'hui, argent bloqué jusqu'à la retraite sauf exceptions, sortie imposée."],
+  ["/strategies/assurance-vie-retraite", "L'assurance-vie", "L'argent reste disponible. Les frais varient beaucoup d'un contrat à l'autre."],
+  ["/strategies/pea-retraite", "Le PEA", "Des actions, sur longue durée. Le capital peut baisser."],
+  ["/strategies/immobilier-retraite", "L'immobilier", "Des loyers possibles, avec des travaux, des impôts et une revente parfois lente."],
+  ["/strategies/decumulation", "Les retraits", "Dans quel ordre vider ses comptes une fois à la retraite."],
+];
+
+const LECTURES = [
+  [PILIER, "La retraite par capitalisation, expliquée du début à la fin"],
+  ["/guide/combien-faut-il-epargner-pour-la-retraite", "Combien mettre de côté chaque mois"],
+  ["/guide/combien-coute-une-assurance-vie", "Ce que coûte vraiment une assurance-vie"],
+  ["/guide/combien-coute-rachat-trimestres-retraite", "Racheter des trimestres, ou pas"],
+  ["/guide/ordre-de-decaissement-retraite", "Dans quel ordre retirer son argent"],
+];
+
+function QuestionsFrequentes() {
+  const [choix, setChoix] = useState(0);
+  return (
+    <section className="bande-bleu-fonce">
+      <div className="container">
+        <h2>On nous demande souvent</h2>
+        <div className="qr">
+          {QUESTIONS.map(({ q, r, to, lien }, i) => (
+            <div className="qr-item" key={q}>
+              <button
+                type="button"
+                className="qr-question"
+                aria-expanded={choix === i}
+                aria-controls={`qr-${i}`}
+                onClick={() => setChoix(i)}
+              >
+                {q}
+              </button>
+              <div className="qr-reponse" id={`qr-${i}`} hidden={choix !== i}>
+                <h3>{q}</h3>
+                {r.map((p) => (
+                  <p key={p}>{p}</p>
+                ))}
+                <Link to={to}>{lien}</Link>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
 
 export default function Home() {
   return (
     <>
-      {/* HERO */}
       <section className="hero">
         <div className="container">
-          <h1>Retraite par capitalisation : combien vous manquera-t-il, et comment le financer ?</h1>
+          <h1>Qu'est-ce qui vous tracasse pour la retraite&nbsp;?</h1>
+          <QuestionBox />
           <p className="sub">
-            Votre pension ne remplacera qu'une partie de vos revenus. On vous aide à estimer le
-            reste, puis à comparer les façons de l'épargner, frais et risques compris.
+            Nous lisons chaque message et répondons par mail. Une phrase suffit, les fautes ne
+            dérangent personne.
           </p>
-          <div className="hero-ctas">
-            <Link to="/simulateur-retraite" className="btn btn-primary">
-              Estimer ce qu'il me manquera
-            </Link>
-            <Link to="/contact" className="btn btn-secondary">
-              Poser une question
-            </Link>
-          </div>
-          <div className="lifeline" aria-hidden="true">
-            <div className="mark" style={{ left: "8%" }}>
-              <strong>45 ans</strong>
-              <span>épargner</span>
-            </div>
-            <div className="mark" style={{ left: "45%" }}>
-              <strong>58 ans</strong>
-              <span>sécuriser</span>
-            </div>
-            <div className="mark accent" style={{ left: "72%" }}>
-              <strong>64 ans</strong>
-              <span>partir</span>
-            </div>
-            <div className="mark accent" style={{ left: "94%" }}>
-              <strong>90 ans +</strong>
-              <span>faire durer</span>
+        </div>
+      </section>
+
+      <QuestionsFrequentes />
+
+      <section className="section" id="qui">
+        <div className={`container${PHOTO_ALEXANDRE ? " deux-colonnes" : ""}`}>
+          {PHOTO_ALEXANDRE && (
+            <img className="photo-alexandre" src={PHOTO_ALEXANDRE} alt="Alexandre Pollet" width="440" height="550" loading="lazy" />
+          )}
+          <div className={PHOTO_ALEXANDRE ? undefined : "deux-colonnes"}>
+            <h2>C'est moi qui vous réponds.</h2>
+            <div className="texte-large">
+              <p>
+                Alexandre Pollet. J'ai fait l'EDHEC, travaillé dans des cabinets parisiens, passé un
+                an en banque, puis je suis redevenu indépendant. Je publie aussi des vidéos sous le
+                nom Le Rempart Financier.
+              </p>
+              <p>
+                Lire le site et poser une question ne coûte rien. Si vous voulez aller plus loin, ma
+                rémunération vous est précisée par écrit avant tout engagement.
+              </p>
+              <p>
+                <Link to="/bilan-retraite" className="btn btn-secondary">
+                  Choisir un horaire pour s'appeler
+                </Link>
+              </p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* PAR OÙ COMMENCER */}
+      <section className="section bande-jaune" id="videos">
+        <div className="container">
+          <h2>Vos commentaires, mes réponses en vidéo</h2>
+          <ul className="lignes">
+            {VIDEOS.map(([id, titre, date]) => (
+              <li key={id}>
+                <a href={`https://www.youtube.com/watch?v=${id}`} target="_blank" rel="noopener noreferrer">
+                  <span>{titre}</span>
+                  <span className="lignes-detail">{date}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="container deux-colonnes">
+          <div>
+            <h2>Votre métier change le calcul</h2>
+            <p>
+              Un infirmier libéral, une salariée et un gérant de SARL ne cotisent pas au même endroit
+              et ne toucheront pas la même part de leur revenu.
+            </p>
+          </div>
+          <ul className="lignes">
+            {METIERS.map(([to, t]) => (
+              <li key={to}>
+                <Link to={to}>{t}</Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       <section className="section section-ivoire">
-        <div className="container prose">
-          <h2>Par où commencer ?</h2>
-          <p>
-            Si le sujet est nouveau pour vous, lisez d'abord{" "}
-            <Link to={PILIER}>le guide complet de la retraite par capitalisation</Link>. Il explique
-            ce que couvre la pension, ce qu'elle laisse de côté et ce que vous risquez en épargnant
-            par vous-même.
-          </p>
-          <p>
-            Vous savez déjà que vous voulez épargner ? Voyez{" "}
-            <Link to="/guide/meilleure-enveloppe-retraite">quel placement convient à quel objectif</Link>
-            , ou parcourez{" "}
-            <Link to="/retraite-par-capitalisation">tous nos guides classés par profil</Link>.
-          </p>
-          <p>
-            Vous préférez en parler ? Le{" "}
-            <Link to="/bilan-retraite">premier échange est gratuit</Link> et se fait en visio.
-          </p>
-        </div>
-      </section>
-
-      {/* À LA UNE — articles phares */}
-      <section className="section">
-        <div className="container">
-          <h2>Ce que coûtent les contrats déjà ouverts</h2>
-          <p style={{ maxWidth: "640px" }}>
-            Beaucoup de gens ont une assurance-vie, un PER ou un PEA ouvert un jour à la banque et
-            jamais relu depuis. Voici ce qu'il faut regarder dessus.
-          </p>
-          <div className="card-grid">
-            <Link to="/guide/pourquoi-votre-assurance-vie-rapporte-peu" className="card">
-              <h3>Pourquoi votre assurance-vie rapporte si peu</h3>
-              <p>
-                Les frais ne sont pas tous sur le relevé. Où les trouver, et comment savoir si votre
-                contrat est cher.
-              </p>
-              <span className="card-more">Lire l'article</span>
-            </Link>
-            <Link to="/guide/per-bancaire-frais-gestion-horizon" className="card">
-              <h3>PER bancaire : ce qu'il faut vérifier</h3>
-              <p>
-                L'économie d'impôt fait oublier le reste. Regardez aussi les frais, les fonds
-                proposés et la gestion choisie par défaut.
-              </p>
-              <span className="card-more">Lire l'article</span>
-            </Link>
-            <Link to="/guide/pea-banque-ou-courtier" className="card">
-              <h3>PEA : banque ou courtier en ligne ?</h3>
-              <p>
-                Le même PEA coûte plus ou moins cher selon l'endroit où il est ouvert. On compare, et
-                on explique comment le transférer.
-              </p>
-              <span className="card-more">Lire l'article</span>
-            </Link>
+        <div className="container deux-colonnes">
+          <div>
+            <h2>Où mettre son argent</h2>
+            <p>
+              Le choix dépend surtout de votre âge, de votre impôt et de la date à laquelle vous aurez
+              besoin de l'argent.
+            </p>
+            <p>
+              <Link to="/strategies">Tout comparer côte à côte</Link>
+            </p>
           </div>
+          <ul className="lignes">
+            {PLACEMENTS.map(([to, t, d]) => (
+              <li key={to}>
+                <Link to={to} className="lignes-texte">
+                  <strong>{t}</strong>
+                  <span>{d}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
-      {/* GUIDE GRATUIT — lead magnet PDF (section additive, indépendante des autres) */}
       <section className="section">
-        <div className="container">
-          <h2>Vérifiez votre assurance-vie en 20 points</h2>
-          <p style={{ maxWidth: "640px" }}>
-            Un PDF à remplir avec votre dernier relevé annuel sous les yeux. Comptez vingt minutes. À
-            la fin, vous savez si votre contrat est cher.
-          </p>
-          <div style={{ maxWidth: "480px", marginTop: "1.5rem" }}>
-            <FormLeadMagnet
+        <div className="container deux-colonnes">
+          <div>
+            <h2>Si vous préférez lire avant d'écrire</h2>
+            <p>
+              <Link to="/guides">Voir tous les guides</Link>
+            </p>
+          </div>
+          <ul className="lignes">
+            {LECTURES.map(([to, t]) => (
+              <li key={to}>
+                <Link to={to}>{t}</Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="section section-ivoire">
+        <div className="container deux-colonnes">
+          <div>
+            <h2>Vérifiez votre assurance-vie en 20 points</h2>
+            <p>
+              Un PDF à remplir avec votre dernier relevé annuel sous les yeux. Comptez vingt minutes.{" "}
+              <Link to="/guide-audit-assurance-vie">Voir ce que contient le PDF</Link>
+            </p>
+          </div>
+          <FormLeadMagnet
               pdfUrl="/guides/grille-audit-assurance-vie.pdf"
               pdfNomFichier="grille-audit-assurance-vie.pdf"
               guideTitre="la grille d'audit assurance-vie"
             />
-          </div>
-          <p style={{ marginTop: "1rem" }}>
-            <Link to="/guide-audit-assurance-vie">Voir ce que contient le PDF</Link>
-          </p>
         </div>
       </section>
 
-      {/* PROBLÈME — 3 réalités */}
-      <section className="section section-ivoire">
-        <div className="container">
-          <h2>Ce que l'on découvre souvent trop tard</h2>
-          <div className="realites">
-            <div className="realite">
-              <h3>Plus on gagne, plus la chute est forte</h3>
-              <p>
-                La part du revenu couverte par la pension diminue quand le salaire monte. Pour un
-                cadre, la première pension peut être nettement inférieure au dernier salaire.
-              </p>
-            </div>
-            <div className="realite">
-              <h3>À somme égale, il ne reste pas la même chose</h3>
-              <p>
-                Un PER, une assurance-vie et un PEA ne sont pas imposés de la même façon, ni au même
-                moment. Ce qui compte, c'est la somme que vous toucherez une fois l'impôt payé.
-              </p>
-            </div>
-            <div className="realite">
-              <h3>Épargner est une chose, retirer en est une autre</h3>
-              <p>
-                Le compte que vous videz en premier et le rythme de vos retraits changent l'impôt à
-                payer et le temps pendant lequel votre argent durera.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* LES 5 STRATÉGIES */}
       <section className="section">
-        <div className="container">
-          <h2>Où mettre son argent pour la retraite</h2>
-          <p style={{ maxWidth: "640px" }}>
-            Le choix dépend surtout de votre âge, de votre impôt et de la date à laquelle vous aurez
-            besoin de l'argent. On peut très bien en combiner plusieurs.
-          </p>
-          <div className="card-grid">
-            {strategies.map((s) => (
-              <Link key={s.to} to={s.to} className="card">
-                <h3>{s.title}</h3>
-                <p>{s.text}</p>
-                <span className="card-more">En savoir plus</span>
-              </Link>
-            ))}
-            <Link to="/strategies" className="card">
-              <h3>Tout comparer</h3>
-              <p>Les cinq solutions côte à côte, avec leurs défauts.</p>
-              <span className="card-more">Voir la comparaison</span>
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      <BlocLiberaux />
-
-      {/* TROIS ESPACES PAR SITUATION PROFESSIONNELLE */}
-      <section className="section">
-        <div className="container">
-          <h2>Selon votre métier</h2>
-          <p style={{ maxWidth: "640px" }}>
-            Un infirmier libéral, une salariée et un gérant de SARL ne cotisent pas au même endroit et
-            ne toucheront pas la même part de leur revenu.
-          </p>
-          <div className="card-grid">
-            <Link to="/professions-liberales" className="card">
-              <h3>Professions libérales</h3>
-              <p>Votre caisse, vos cotisations, la vente du cabinet. C'est avec les libéraux que nous avons commencé.</p>
-              <span className="card-more">Voir les guides</span>
-            </Link>
-            <Link to="/independants" className="card">
-              <h3>Indépendants</h3>
-              <p>Artisans, commerçants, micro-entrepreneurs, gérants : ce que vos cotisations vous donneront.</p>
-              <span className="card-more">Voir les guides</span>
-            </Link>
-            <Link to="/salaries" className="card">
-              <h3>Salariés</h3>
-              <p>Pension de base, points Agirc-Arrco, épargne de l'entreprise : ce que vous avez déjà, ce qui manque.</p>
-              <span className="card-more">Voir les guides</span>
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* RÉASSURANCE */}
-      <section className="section section-ivoire">
-        <div className="container">
+        <div className="container deux-colonnes">
           <h2>Qui est derrière ce site</h2>
           <ConfianceBloc />
-          <p style={{ marginTop: "1.5rem" }}>
-            Capital Retraite est un site du{" "}
-            <a href="https://rempartfinancier.fr" target="_blank" rel="noopener noreferrer">
-              Rempart Financier
-            </a>
-            .
-          </p>
         </div>
       </section>
-
-      {/* ASSIGNMENT SELLING */}
-      <section className="section">
-        <div className="container">
-          <h2>À lire avant de nous appeler</h2>
-          <p style={{ maxWidth: "640px" }}>
-            Ces trois guides répondent à des questions qui reviennent souvent. Vous n'aurez peut-être
-            plus besoin de nous après.
-          </p>
-          <div className="card-grid">
-            <Link to="/guide/combien-faut-il-epargner-pour-la-retraite" className="card">
-              <h3>Combien faut-il vraiment épargner pour la retraite ?</h3>
-              <p>Des ordres de grandeur selon l'âge où vous commencez et ce que vous visez.</p>
-              <span className="card-more">Lire le guide</span>
-            </Link>
-            <Link to="/guide/per-vs-assurance-vie-retraite" className="card">
-              <h3>PER ou assurance-vie ?</h3>
-              <p>Payer moins d'impôt maintenant ou plus tard : votre tranche fait souvent la différence.</p>
-              <span className="card-more">Lire le guide</span>
-            </Link>
-            <Link to="/strategies/decumulation" className="card">
-              <h3>Retirer son argent sans se tromper d'ordre</h3>
-              <p>Ce qui se passe quand on arrête de verser et qu'on commence à vivre dessus.</p>
-              <span className="card-more">Lire le guide</span>
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      {/* CTA FINAL */}
-      <CtaBanner title="Une question sur votre retraite ? Posez-la." button="Écrire ou prendre rendez-vous" to="/contact" />
     </>
   );
 }
