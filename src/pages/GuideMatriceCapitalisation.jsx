@@ -699,7 +699,7 @@ export default function GuideMatriceCapitalisation() {
               avec un cas réel ; les rendements sont des hypothèses d'école, jamais des projections.
               Les rendements passés ne préjugent pas des rendements futurs. Barèmes à vérifier sur
               les sources officielles. Ce site est édité par EXP Capital, cabinet de conseil en
-              gestion de patrimoine (CIF) : un accompagnement peut être rémunéré (honoraires et/ou
+              gestion de patrimoine : un accompagnement peut être rémunéré (honoraires et/ou
               commissions selon la mission, communiqués avant tout engagement), ce qui constitue un
               conflit d'intérêts potentiel que nous signalons.
             </p>

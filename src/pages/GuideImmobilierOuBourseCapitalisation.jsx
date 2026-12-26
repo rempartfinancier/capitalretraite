@@ -542,7 +542,7 @@ export default function GuideImmobilierOuBourseCapitalisation() {
               revalorisations sont des hypothèses d'école, non des prévisions, et l'exemple
               simplifie la fiscalité. Cette page compare des catégories, pas des produits à
               vendre : le site est édité par EXP Capital, cabinet de conseil en gestion de
-              patrimoine (CIF), dont l'accompagnement peut être rémunéré, ce qui constitue un
+              patrimoine, dont l'accompagnement peut être rémunéré, ce qui constitue un
               conflit d'intérêts potentiel. Tout investissement comporte un risque de perte en
               capital ; les performances passées ne préjugent pas des performances futures.
             </p>

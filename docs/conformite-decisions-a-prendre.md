@@ -1,6 +1,6 @@
 # Décisions de conformité à prendre par le propriétaire
 
-Document d'inventaire — branche `fix-conformite-contenus`, 5 décembre 2026. **Aucune de ces pages n'a été modifiée pour ces deux points** : ce sont des choix éditoriaux et juridiques qui reviennent à EXP Capital (CIF, ORIAS 25005915).
+Document d'inventaire — branche `fix-conformite-contenus`, 5 décembre 2026. **Aucune de ces pages n'a été modifiée pour ces deux points** : ce sont des choix éditoriaux et juridiques qui reviennent à EXP Capital (ORIAS 25005915 ; pas CIF, confirmé et corrigé sur les pages le 26 décembre 2026).
 
 ## 1. Divulgation de la rémunération et gratuité du « bilan »
 

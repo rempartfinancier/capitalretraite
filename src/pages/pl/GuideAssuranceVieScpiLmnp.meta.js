@@ -36,7 +36,7 @@ export default {
     },
     {
       q: "Quelle part de son épargne retraite un libéral doit-il consacrer à chaque placement ?",
-      a: "Il n'existe pas de répartition standard : elle dépend de la situation, de l'horizon, de la fiscalité et de la tolérance au risque. Ce guide présente le rôle de chaque support, pas un conseil personnalisé. Un échange avec un conseiller en investissements financiers permet de situer sa propre situation avant toute décision.",
+      a: "Il n'existe pas de répartition standard : elle dépend de la situation, de l'horizon, de la fiscalité et de la tolérance au risque. Ce guide présente le rôle de chaque support, pas un conseil personnalisé. Un échange avec un professionnel habilité permet de situer sa propre situation avant toute décision.",
     },
   ],
 };

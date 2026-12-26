@@ -85,7 +85,7 @@ Exigences GEO/SEO (testées) : un seul H1 ; ≥ 5 réponses directes de 40 à 60
 - Pas de source officielle vérifiée → pas de chiffre publié. Mettre la question dans `docs/a-verifier-sal-<n>.md`. Les chiffres trouvés sur des blogs ou comparateurs ne sont pas des sources.
 - Les régimes et organismes publient des barèmes par année : afficher l'année concernée.
 
-## 5. Conformité CIF/AMF (éditeur EXP Capital, ORIAS 25005915)
+## 5. Conformité AMF (éditeur EXP Capital, ORIAS 25005915, jamais présenté comme CIF)
 
 Obligatoire : ton factuel et pédagogique ; risques énoncés (perte en capital, blocage, fiscalité de sortie, frais) ; contreparties de chaque solution ; hypothèses affichées pour tout exemple chiffré ; mention que ce n'est pas un conseil personnalisé ; liens partenaires ou rémunérations signalés ; sources datées.
 

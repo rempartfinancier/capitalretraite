@@ -36,7 +36,7 @@ export default {
     },
     {
       q: "Quelle part de son épargne placer en assurance-vie, SCPI ou LMNP ?",
-      a: "Aucune répartition ne convient à tous. Elle dépend de l'horizon, de la tolérance au risque, du besoin de liquidité, de la situation professionnelle et du patrimoine déjà détenu, notamment l'entreprise elle-même. Un échange avec un conseiller en investissements financiers permet d'examiner une situation précise ; cette page est pédagogique et ne constitue pas un conseil personnalisé.",
+      a: "Aucune répartition ne convient à tous. Elle dépend de l'horizon, de la tolérance au risque, du besoin de liquidité, de la situation professionnelle et du patrimoine déjà détenu, notamment l'entreprise elle-même. Un échange avec un professionnel habilité permet d'examiner une situation précise ; cette page est pédagogique et ne constitue pas un conseil personnalisé.",
     },
   ],
 };

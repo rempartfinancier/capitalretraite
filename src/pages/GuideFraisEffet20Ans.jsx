@@ -256,7 +256,7 @@ export default function GuideFraisEffet20Ans() {
           </ol>
           <p>
             Transparence : ce site est édité par EXP Capital, cabinet de conseil en gestion de
-            patrimoine (CIF) ; un accompagnement peut être rémunéré (honoraires et/ou commissions
+            patrimoine ; un accompagnement peut être rémunéré (honoraires et/ou commissions
             selon la mission, communiqués avant tout engagement). C'est un conflit d'intérêts
             potentiel que nous signalons.
           </p>

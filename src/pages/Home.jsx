@@ -146,7 +146,7 @@ export default function Home() {
             <div className="texte-large">
               <p>
                 Alexandre Pollet. J'ai fait l'EDHEC, travaillé dans des cabinets parisiens, passé un
-                an en banque, puis je suis redevenu indépendant. Je publie aussi des vidéos sous le
+                an en banque, puis je suis reparti à mon compte. Je publie aussi des vidéos sous le
                 nom Le Rempart Financier.
               </p>
               <p>

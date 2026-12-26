@@ -156,7 +156,7 @@ export const SAL_PLAN = [
     titre: "Bilan retraite pour salariés : cadrage en 5 étapes",
     motCle: "bilan retraite salarié conseil",
     composant: "OffreBilanRetraiteSalaries",
-    perimetre: "Page d'offre (modèle : src/pages/ind/OffreBilanRetraiteIndependants.jsx et AccompagnementCapitalisation.jsx) : cadrage du bilan, documents à réunir (relevé de carrière, relevé de points, contrats d'entreprise), étapes, livrables, cadre CIF, CTA vers /bilan-retraite. Aucun tarif ni promesse non validés.",
+    perimetre: "Page d'offre (modèle : src/pages/ind/OffreBilanRetraiteIndependants.jsx et AccompagnementCapitalisation.jsx) : cadrage du bilan, documents à réunir (relevé de carrière, relevé de points, contrats d'entreprise), étapes, livrables, CTA vers /bilan-retraite. Aucun tarif ni promesse non validés.",
     liens: ["pension-moyenne-taux-remplacement-salaries", "regime-general-agirc-arrco-salaries", "per-individuel-salarie", "comparatif-per-assurance-vie-immobilier-salaries", "offre-audit-contrats-salaries", "simulateur-retraite-salarie"] },
   { n: 20, slug: "offre-audit-contrats-salaries", type: "offre", famille: "offre", nav: false,
     titre: "Audit de vos contrats retraite : PER, article 83, assurance-vie",
