@@ -7,12 +7,10 @@ export default function BilanRetraite() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Bilan retraite capitalisation — sans engagement</span>
-          <h1>Bilan retraite capitalisation : situer votre démarche en 15 minutes</h1>
+          <h1>Bilan retraite : 15 minutes pour y voir plus clair</h1>
           <p className="sub">
-            Un échange en visio pour faire le point : ce que vos régimes obligatoires devraient
-            couvrir, l'écart à financer, et la place que peut y prendre une retraite par
-            capitalisation.
+            En visio, nous regardons ce que vous devriez toucher, ce qu'il pourrait manquer et ce que
+            vous avez déjà mis de côté. C'est gratuit et sans engagement.
           </p>
         </div>
       </section>
@@ -22,25 +20,24 @@ export default function BilanRetraite() {
           <h2>Ce que nous regardons ensemble</h2>
           <ul>
             <li>
-              <strong>L'écart à financer</strong> — la différence entre le niveau de vie visé et ce
-              que vos régimes obligatoires devraient couvrir, en ordre de grandeur et avec les
-              hypothèses affichées.
+              <strong>Ce qu'il pourrait manquer.</strong> La différence entre ce dont vous aurez besoin
+              et ce que vos régimes devraient verser, en ordre de grandeur.
             </li>
             <li>
-              <strong>Vos enveloppes existantes</strong> — PER, assurance-vie, PEA, épargne
-              salariale, immobilier : ce que vous avez déjà, ce qui manque, et pourquoi.
+              <strong>Ce que vous avez déjà.</strong> PER, assurance-vie, PEA, épargne salariale,
+              immobilier.
             </li>
             <li>
-              <strong>Les premières pistes</strong> — versements, clauses, arbitrages simples à
-              examiner, sans tout bouleverser.
+              <strong>Ce qu'il faut vérifier en premier.</strong> Souvent un relevé de carrière, une
+              clause bénéficiaire ou des frais.
             </li>
           </ul>
 
-          <h2>Ce que ce bilan n'est pas</h2>
+          <h2>Ce que vous ne trouverez pas</h2>
           <ul>
-            <li>Ce n'est pas un conseil personnalisé en investissement : il situe votre démarche et vous oriente.</li>
-            <li>Ce n'est pas une promesse de rendement ni de résultat.</li>
-            <li>Il ne vous engage à rien : vous restez libre de poursuivre avec nous ou non.</li>
+            <li>Un conseil personnalisé en investissement : ce premier échange sert à faire le point.</li>
+            <li>Une promesse de rendement ou de résultat.</li>
+            <li>Une obligation de continuer avec nous.</li>
           </ul>
 
           <h2>Pour que l'échange soit utile</h2>
@@ -52,7 +49,7 @@ export default function BilanRetraite() {
             <Link to="/simulateur-retraite">simulateur retraite</Link>.
           </p>
           <p>
-            Pour comprendre la démarche avant de réserver :{" "}
+            À lire avant de réserver, si vous le souhaitez :{" "}
             <Link to="/retraite-par-capitalisation">retraite par capitalisation</Link>,{" "}
             <Link to="/pour-qui-retraite-capitalisation">pour qui, pour qui pas</Link>,{" "}
             <Link to="/comment-nous-travaillons">comment nous travaillons</Link> et{" "}

@@ -48,17 +48,15 @@ export default function Contact() {
 
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Contact</span>
-          <h1>Parlons de votre retraite</h1>
+          <h1>Posez-nous votre question</h1>
           <p className="sub">
-            Un entretien de 15 minutes pour faire le point — sans engagement, sans jargon.
+            Votre âge, votre métier et ce qui vous préoccupe : deux lignes suffisent. Nous vous répondons, en général sous 48 h ouvrées.
           </p>
         </div>
       </section>
 
       <section className="section">
         <div className="container prose">
-          <h2>Écrivez-nous</h2>
           <p>
             Vous préférez appeler ? Joignez-nous au{" "}
             <a href="tel:+33184163791">01 84 16 37 91</a>.
@@ -67,9 +65,9 @@ export default function Contact() {
 
           <h2>Ce qui se passe après votre message</h2>
           <p>
-            Nous lisons votre message et revenons vers vous pour répondre à votre question ou
-            convenir d'un échange. Cet entretien est un point de situation : il ne constitue pas un
-            conseil personnalisé et ne vous engage à rien. Vous pouvez aussi commencer par le{" "}
+            Nous lisons votre message, puis nous vous répondons ou vous proposons d'en parler de vive
+            voix. Ce premier échange ne constitue pas un conseil personnalisé et ne vous engage à
+            rien. Vous pouvez aussi commencer par le{" "}
             <Link to="/bilan-retraite">bilan retraite</Link>, estimer votre écart avec le{" "}
             <Link to="/simulateur-retraite">simulateur retraite</Link> ou voir{" "}
             <Link to="/comment-nous-travaillons">comment nous travaillons</Link>.

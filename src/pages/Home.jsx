@@ -1,39 +1,34 @@
 import { Link } from "react-router-dom";
 import { CtaBanner } from "../components/Layout.jsx";
 import { FormLeadMagnet } from "../components/Forms.jsx";
-import { ParcoursEtapes, ConfianceBloc, PILIER } from "../components/Parcours.jsx";
+import { ConfianceBloc, PILIER } from "../components/Parcours.jsx";
 import BlocLiberaux from "../components/BlocLiberaux.jsx";
 
 const strategies = [
   {
     to: "/strategies/per",
-    kicker: "Brique 01",
-    title: "PER",
-    text: "Déduire aujourd'hui, percevoir demain : l'avantage fiscal à l'entrée, ses conditions et ses contreparties.",
+    title: "Le PER",
+    text: "Il fait baisser l'impôt l'année du versement. En échange, l'argent est bloqué jusqu'à la retraite, sauf exceptions, et la sortie est imposée.",
   },
   {
     to: "/strategies/assurance-vie-retraite",
-    kicker: "Brique 02",
-    title: "Assurance-vie retraite",
-    text: "Souplesse, fiscalité après 8 ans, rachats programmés : l'enveloppe polyvalente au service de la retraite.",
+    title: "L'assurance-vie",
+    text: "L'argent reste disponible et l'impôt s'allège après huit ans. Tout dépend ensuite des frais et des fonds du contrat.",
   },
   {
     to: "/strategies/pea-retraite",
-    kicker: "Brique 03",
-    title: "PEA retraite",
-    text: "Capitaliser en actions sur longue durée, puis sortir en rente viagère exonérée d'impôt sur le revenu (prélèvements sociaux dus) : un levier souvent sous-estimé.",
+    title: "Le PEA",
+    text: "Pour investir en actions sur longue durée. Après cinq ans, les gains échappent à l'impôt sur le revenu, mais pas aux prélèvements sociaux.",
   },
   {
     to: "/strategies/immobilier-retraite",
-    kicker: "Brique 04",
-    title: "Immobilier retraite",
-    text: "SCPI à crédit, LMNP, démembrement : la place de la pierre dans une stratégie retraite équilibrée.",
+    title: "L'immobilier",
+    text: "SCPI, location meublée, démembrement : des loyers possibles à la retraite, avec des frais, des travaux et une revente parfois lente.",
   },
   {
     to: "/strategies/decumulation",
-    kicker: "Brique 05",
-    title: "Décumulation",
-    text: "Convertir un capital en revenus sans se tromper d'ordre, de timing ni de fiscalité. Le sujet oublié.",
+    title: "Les retraits",
+    text: "Une fois à la retraite, dans quel ordre vider ses comptes, et à quel rythme ? On y pense souvent trop tard.",
   },
 ];
 
@@ -43,28 +38,23 @@ export default function Home() {
       {/* HERO */}
       <section className="hero">
         <div className="container">
-          <span className="eyebrow">Retraite par capitalisation</span>
-          <h1>Construire sa retraite par capitalisation, avec méthode.</h1>
+          <h1>Retraite par capitalisation : combien vous manquera-t-il, et comment le financer ?</h1>
           <p className="sub">
-            La retraite par répartition reste la base. La capitalisation sert à financer l'écart
-            avec le niveau de vie que vous visez : comprendre, comparer, puis agir — sans promesse
-            de rendement et en regardant les risques en face.
+            Votre pension ne remplacera qu'une partie de vos revenus. On vous aide à estimer le
+            reste, puis à comparer les façons de l'épargner, frais et risques compris.
           </p>
           <div className="hero-ctas">
-            <Link to="/bilan-retraite" className="btn btn-primary">
-              Faire mon bilan retraite gratuit
+            <Link to="/simulateur-retraite" className="btn btn-primary">
+              Estimer ce qu'il me manquera
             </Link>
-            <Link to="/retraite-par-capitalisation" className="btn btn-secondary">
-              Explorer la démarche
+            <Link to="/contact" className="btn btn-secondary">
+              Poser une question
             </Link>
           </div>
-          <p style={{ marginTop: "1rem" }}>
-            <Link to="/simulateur-retraite">Ou estimez votre écart de revenus en 3 minutes →</Link>
-          </p>
           <div className="lifeline" aria-hidden="true">
             <div className="mark" style={{ left: "8%" }}>
               <strong>45 ans</strong>
-              <span>constituer</span>
+              <span>épargner</span>
             </div>
             <div className="mark" style={{ left: "45%" }}>
               <strong>58 ans</strong>
@@ -72,86 +62,71 @@ export default function Home() {
             </div>
             <div className="mark accent" style={{ left: "72%" }}>
               <strong>64 ans</strong>
-              <span>décaisser</span>
+              <span>partir</span>
             </div>
             <div className="mark accent" style={{ left: "94%" }}>
               <strong>90 ans +</strong>
-              <span>durer</span>
+              <span>faire durer</span>
             </div>
           </div>
         </div>
       </section>
 
-      {/* PARCOURS 3 ÉTAPES + ENTRÉES */}
+      {/* PAR OÙ COMMENCER */}
       <section className="section section-ivoire">
-        <div className="container">
-          <ParcoursEtapes />
-          <div className="card-grid">
-            <Link to={PILIER} className="card">
-              <span className="card-kicker">Comprendre</span>
-              <h3>Retraite par capitalisation : le guide complet</h3>
-              <p>Définition, fonctionnement, limites et risques, et place de la capitalisation à côté de la répartition.</p>
-              <span className="card-more">Lire le guide →</span>
-            </Link>
-            <Link to="/guide/meilleure-enveloppe-retraite" className="card">
-              <span className="card-kicker">Comparer</span>
-              <h3>Quelle enveloppe pour quel objectif ?</h3>
-              <p>PER, assurance-vie, PEA, immobilier : un classement par objectif plutôt qu'un vainqueur unique.</p>
-              <span className="card-more">Voir le comparatif →</span>
-            </Link>
-            <Link to="/simulateur-retraite" className="card">
-              <span className="card-kicker">Agir</span>
-              <h3>Estimer l'écart à financer</h3>
-              <p>Un diagnostic en 3 minutes, hypothèses affichées : l'écart de revenus et l'effort d'épargne correspondant.</p>
-              <span className="card-more">Lancer le simulateur →</span>
-            </Link>
-            <Link to="/retraite-par-capitalisation" className="card">
-              <span className="card-kicker">Tout le site</span>
-              <h3>La carte de la démarche</h3>
-              <p>Les guides classés par étape de la décision et par profil : cadre, fonctionnaire, indépendant, couple.</p>
-              <span className="card-more">Ouvrir le hub →</span>
-            </Link>
-          </div>
+        <div className="container prose">
+          <h2>Par où commencer ?</h2>
+          <p>
+            Si le sujet est nouveau pour vous, lisez d'abord{" "}
+            <Link to={PILIER}>le guide complet de la retraite par capitalisation</Link>. Il explique
+            ce que couvre la pension, ce qu'elle laisse de côté et ce que vous risquez en épargnant
+            par vous-même.
+          </p>
+          <p>
+            Vous savez déjà que vous voulez épargner ? Voyez{" "}
+            <Link to="/guide/meilleure-enveloppe-retraite">quel placement convient à quel objectif</Link>
+            , ou parcourez{" "}
+            <Link to="/retraite-par-capitalisation">tous nos guides classés par profil</Link>.
+          </p>
+          <p>
+            Vous préférez en parler ? Le{" "}
+            <Link to="/bilan-retraite">premier échange est gratuit</Link> et se fait en visio.
+          </p>
         </div>
       </section>
 
       {/* À LA UNE — articles phares */}
       <section className="section">
         <div className="container">
-          <span className="eyebrow">À la une</span>
-          <h2>Votre épargne actuelle travaille-t-elle vraiment pour vous ?</h2>
+          <h2>Ce que coûtent les contrats déjà ouverts</h2>
           <p style={{ maxWidth: "640px" }}>
-            Trois enquêtes pédagogiques sur ce que coûtent réellement les contrats standards —
-            frais, supports imposés, gestion packagée. À lire avant tout rendez-vous, ici ou
-            ailleurs.
+            Beaucoup de gens ont une assurance-vie, un PER ou un PEA ouvert un jour à la banque et
+            jamais relu depuis. Voici ce qu'il faut regarder dessus.
           </p>
           <div className="card-grid">
             <Link to="/guide/pourquoi-votre-assurance-vie-rapporte-peu" className="card">
-              <span className="card-kicker">Article phare — assurance-vie</span>
               <h3>Pourquoi votre assurance-vie rapporte si peu</h3>
               <p>
-                Fonds euros, fonds maison, frais d'entrée et de gestion, gestion pilotée : les
-                mécanismes qui rognent votre rendement — et comment auditer votre contrat.
+                Les frais ne sont pas tous sur le relevé. Où les trouver, et comment savoir si votre
+                contrat est cher.
               </p>
-              <span className="card-more">Lire l'enquête →</span>
+              <span className="card-more">Lire l'article</span>
             </Link>
             <Link to="/guide/per-bancaire-frais-gestion-horizon" className="card">
-              <span className="card-kicker">Article phare — PER</span>
               <h3>PER bancaire : ce qu'il faut vérifier</h3>
               <p>
-                Un PER peut être fiscalement brillant et financièrement décevant. Frais, gestion à
-                horizon par défaut, supports maison : la grille de lecture complète.
+                L'économie d'impôt fait oublier le reste. Regardez aussi les frais, les fonds
+                proposés et la gestion choisie par défaut.
               </p>
-              <span className="card-more">Lire l'enquête →</span>
+              <span className="card-more">Lire l'article</span>
             </Link>
             <Link to="/guide/pea-banque-ou-courtier" className="card">
-              <span className="card-kicker">Article phare — PEA</span>
               <h3>PEA : banque ou courtier en ligne ?</h3>
               <p>
-                Le même PEA peut coûter nettement plus cher selon l'établissement. Droits de garde,
-                courtage, fonds maison : le comparatif pour choisir — ou transférer.
+                Le même PEA coûte plus ou moins cher selon l'endroit où il est ouvert. On compare, et
+                on explique comment le transférer.
               </p>
-              <span className="card-more">Lire l'enquête →</span>
+              <span className="card-more">Lire l'article</span>
             </Link>
           </div>
         </div>
@@ -160,12 +135,10 @@ export default function Home() {
       {/* GUIDE GRATUIT — lead magnet PDF (section additive, indépendante des autres) */}
       <section className="section">
         <div className="container">
-          <span className="eyebrow">Guide gratuit</span>
-          <h2>Assurance-vie : la grille d'audit en 20 points</h2>
+          <h2>Vérifiez votre assurance-vie en 20 points</h2>
           <p style={{ maxWidth: "640px" }}>
-            Le PDF à télécharger pour savoir, en 20 minutes et avec votre relevé annuel en main,
-            si votre contrat vous coûte cher — un score sur 20 points, pas un argumentaire
-            commercial.
+            Un PDF à remplir avec votre dernier relevé annuel sous les yeux. Comptez vingt minutes. À
+            la fin, vous savez si votre contrat est cher.
           </p>
           <div style={{ maxWidth: "480px", marginTop: "1.5rem" }}>
             <FormLeadMagnet
@@ -175,7 +148,7 @@ export default function Home() {
             />
           </div>
           <p style={{ marginTop: "1rem" }}>
-            <Link to="/guide-audit-assurance-vie">Voir le détail du guide →</Link>
+            <Link to="/guide-audit-assurance-vie">Voir ce que contient le PDF</Link>
           </p>
         </div>
       </section>
@@ -183,34 +156,27 @@ export default function Home() {
       {/* PROBLÈME — 3 réalités */}
       <section className="section section-ivoire">
         <div className="container">
-          <span className="eyebrow">Pourquoi capitaliser : trois constats</span>
-          <h2>Trois constats avant de commencer à épargner</h2>
+          <h2>Ce que l'on découvre souvent trop tard</h2>
           <div className="realites">
             <div className="realite">
-              <span className="num">1</span>
-              <h3>Le taux de remplacement réel d'un cadre du privé</h3>
+              <h3>Plus on gagne, plus la chute est forte</h3>
               <p>
-                Plus vos revenus d'activité sont élevés, plus la part couverte par les régimes
-                obligatoires diminue. Pour un cadre, la pension représente souvent une fraction
-                nettement inférieure au dernier salaire — et l'écart, c'est à vous de le financer.
+                La part du revenu couverte par la pension diminue quand le salaire monte. Pour un
+                cadre, la première pension peut être nettement inférieure au dernier salaire.
               </p>
             </div>
             <div className="realite">
-              <span className="num">2</span>
-              <h3>L'impact fiscal selon l'enveloppe choisie</h3>
+              <h3>À somme égale, il ne reste pas la même chose</h3>
               <p>
-                À effort d'épargne identique, un PER, une assurance-vie et un PEA ne produisent pas
-                le même résultat net. La fiscalité à l'entrée, pendant la vie du contrat et à la
-                sortie change la donne — avec un écart parfois important sur le revenu réellement perçu.
+                Un PER, une assurance-vie et un PEA ne sont pas imposés de la même façon, ni au même
+                moment. Ce qui compte, c'est la somme que vous toucherez une fois l'impôt payé.
               </p>
             </div>
             <div className="realite">
-              <span className="num">3</span>
-              <h3>Capitaliser n'est pas décapitaliser</h3>
+              <h3>Épargner est une chose, retirer en est une autre</h3>
               <p>
-                Construire un capital et le transformer en revenus sont deux disciplines
-                différentes. L'ordre dans lequel on puise dans ses enveloppes, le rythme et le
-                timing fiscal des retraits pèsent autant que des années d'épargne.
+                Le compte que vous videz en premier et le rythme de vos retraits changent l'impôt à
+                payer et le temps pendant lequel votre argent durera.
               </p>
             </div>
           </div>
@@ -220,27 +186,23 @@ export default function Home() {
       {/* LES 5 STRATÉGIES */}
       <section className="section">
         <div className="container">
-          <span className="eyebrow">Les briques d'une retraite par capitalisation</span>
-          <h2>Cinq briques, un seul bon ordre : le vôtre</h2>
+          <h2>Où mettre son argent pour la retraite</h2>
           <p style={{ maxWidth: "640px" }}>
-            Aucune de ces briques n'est bonne ou mauvaise en soi. Ce qui compte, c'est leur
-            articulation avec votre âge, votre tranche d'imposition, votre horizon et votre besoin
-            de liquidité.
+            Le choix dépend surtout de votre âge, de votre impôt et de la date à laquelle vous aurez
+            besoin de l'argent. On peut très bien en combiner plusieurs.
           </p>
           <div className="card-grid">
             {strategies.map((s) => (
               <Link key={s.to} to={s.to} className="card">
-                <span className="card-kicker">{s.kicker}</span>
                 <h3>{s.title}</h3>
                 <p>{s.text}</p>
-                <span className="card-more">Comprendre cette brique →</span>
+                <span className="card-more">En savoir plus</span>
               </Link>
             ))}
             <Link to="/strategies" className="card">
-              <span className="card-kicker">Vue d'ensemble</span>
-              <h3>Les 5 briques comparées</h3>
-              <p>Comment ces briques s'articulent selon votre profil — et par où commencer.</p>
-              <span className="card-more">Voir le panorama →</span>
+              <h3>Tout comparer</h3>
+              <p>Les cinq solutions côte à côte, avec leurs défauts.</p>
+              <span className="card-more">Voir la comparaison</span>
             </Link>
           </div>
         </div>
@@ -251,30 +213,26 @@ export default function Home() {
       {/* TROIS ESPACES PAR SITUATION PROFESSIONNELLE */}
       <section className="section">
         <div className="container">
-          <span className="eyebrow">Selon votre situation</span>
-          <h2>Trois espaces selon votre statut professionnel</h2>
+          <h2>Selon votre métier</h2>
           <p style={{ maxWidth: "640px" }}>
-            Les régimes obligatoires, les cotisations et les enveloppes disponibles diffèrent selon
-            le statut. Chaque espace rassemble des guides et des comparatifs adaptés.
+            Un infirmier libéral, une salariée et un gérant de SARL ne cotisent pas au même endroit et
+            ne toucheront pas la même part de leur revenu.
           </p>
           <div className="card-grid">
             <Link to="/professions-liberales" className="card">
-              <span className="card-kicker">Espace 1</span>
               <h3>Professions libérales</h3>
-              <p>Caisses autonomes, revenus variables, exercice en société : notre cœur de métier historique.</p>
-              <span className="card-more">Ouvrir l'espace →</span>
+              <p>Votre caisse, vos cotisations, la vente du cabinet. C'est avec les libéraux que nous avons commencé.</p>
+              <span className="card-more">Voir les guides</span>
             </Link>
             <Link to="/independants" className="card">
-              <span className="card-kicker">Espace 2</span>
               <h3>Indépendants</h3>
-              <p>Artisans, commerçants, micro-entrepreneurs, dirigeants : régime des indépendants, PER et Madelin.</p>
-              <span className="card-more">Ouvrir l'espace →</span>
+              <p>Artisans, commerçants, micro-entrepreneurs, gérants : ce que vos cotisations vous donneront.</p>
+              <span className="card-more">Voir les guides</span>
             </Link>
             <Link to="/salaries" className="card">
-              <span className="card-kicker">Espace 3</span>
               <h3>Salariés</h3>
-              <p>Régime général et Agirc-Arrco, épargne salariale, PER : compléter ses pensions.</p>
-              <span className="card-more">Ouvrir l'espace →</span>
+              <p>Pension de base, points Agirc-Arrco, épargne de l'entreprise : ce que vous avez déjà, ce qui manque.</p>
+              <span className="card-more">Voir les guides</span>
             </Link>
           </div>
         </div>
@@ -283,13 +241,12 @@ export default function Home() {
       {/* RÉASSURANCE */}
       <section className="section section-ivoire">
         <div className="container">
-          <span className="eyebrow">Pourquoi nous faire confiance</span>
-          <h2>Un site qui montre son travail</h2>
+          <h2>Qui est derrière ce site</h2>
           <ConfianceBloc />
           <p style={{ marginTop: "1.5rem" }}>
-            Ce site s'inscrit dans l'écosystème du cabinet de conseil patrimonial global{" "}
+            Capital Retraite est un site du{" "}
             <a href="https://rempartfinancier.fr" target="_blank" rel="noopener noreferrer">
-              Le Rempart Financier
+              Rempart Financier
             </a>
             .
           </p>
@@ -299,38 +256,33 @@ export default function Home() {
       {/* ASSIGNMENT SELLING */}
       <section className="section">
         <div className="container">
-          <span className="eyebrow">Avant notre rendez-vous, lisez ça</span>
-          <h2>Trois lectures pour arriver préparé</h2>
+          <h2>À lire avant de nous appeler</h2>
           <p style={{ maxWidth: "640px" }}>
-            Un bon entretien commence par un client informé. Ces trois guides répondent aux
-            questions qu'on nous pose le plus souvent — franchement, chiffres datés et limites
-            comprises.
+            Ces trois guides répondent à des questions qui reviennent souvent. Vous n'aurez peut-être
+            plus besoin de nous après.
           </p>
           <div className="card-grid">
             <Link to="/guide/combien-faut-il-epargner-pour-la-retraite" className="card">
-              <span className="card-kicker">Guide</span>
               <h3>Combien faut-il vraiment épargner pour la retraite ?</h3>
-              <p>Une question très fréquente — avec des ordres de grandeur honnêtes, pas un chiffre magique.</p>
-              <span className="card-more">Lire le guide →</span>
+              <p>Des ordres de grandeur selon l'âge où vous commencez et ce que vous visez.</p>
+              <span className="card-more">Lire le guide</span>
             </Link>
             <Link to="/guide/per-vs-assurance-vie-retraite" className="card">
-              <span className="card-kicker">Guide</span>
-              <h3>PER ou assurance-vie : le vrai comparatif</h3>
-              <p>Fiscalité à l'entrée contre fiscalité à la sortie — et pourquoi votre TMI décide.</p>
-              <span className="card-more">Lire le guide →</span>
+              <h3>PER ou assurance-vie ?</h3>
+              <p>Payer moins d'impôt maintenant ou plus tard : votre tranche fait souvent la différence.</p>
+              <span className="card-more">Lire le guide</span>
             </Link>
             <Link to="/strategies/decumulation" className="card">
-              <span className="card-kicker">Guide</span>
-              <h3>La décumulation expliquée simplement</h3>
-              <p>Convertir son capital en revenus : l'étape que presque personne ne prépare.</p>
-              <span className="card-more">Lire le guide →</span>
+              <h3>Retirer son argent sans se tromper d'ordre</h3>
+              <p>Ce qui se passe quand on arrête de verser et qu'on commence à vivre dessus.</p>
+              <span className="card-more">Lire le guide</span>
             </Link>
           </div>
         </div>
       </section>
 
       {/* CTA FINAL */}
-      <CtaBanner />
+      <CtaBanner title="Une question sur votre retraite ? Posez-la." button="Écrire ou prendre rendez-vous" to="/contact" />
     </>
   );
 }

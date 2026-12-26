@@ -86,7 +86,7 @@ export function FormBilan() {
           <option>300 000 – 500 000 €</option>
           <option>Plus de 500 000 €</option>
         </select>
-        <p className="hint">Une fourchette suffit — elle sert uniquement à préparer l'entretien.</p>
+        <p className="hint">Une fourchette suffit. Elle sert uniquement à préparer l'entretien.</p>
       </div>
       <div>
         <label htmlFor="b-situation">Situation</label>
@@ -157,7 +157,7 @@ export function FormContact({ onSuccess }) {
         <input id="c-email" name="EMAIL" type="email" required autoComplete="email" />
       </div>
       <div>
-        <label htmlFor="c-message">Message</label>
+        <label htmlFor="c-message">Votre question</label>
         <textarea id="c-message" name="MESSAGE" required />
       </div>
       <button type="submit" className="btn btn-primary" disabled={envoi} aria-busy={envoi}>Envoyer</button>
@@ -205,7 +205,7 @@ export function FormLeadMagnet({ pdfUrl, pdfNomFichier, guideTitre }) {
     return (
       <div className="form-confirm" role="status">
         <h3>Votre guide est prêt</h3>
-        <p>Merci. Téléchargez-le dès maintenant — ce lien reste valable, vous pouvez le reprendre à tout moment.</p>
+        <p>Merci. Vous pouvez le télécharger maintenant. Le lien reste valable si vous préférez le faire plus tard.</p>
         <p style={{ marginTop: "1rem" }}>
           <a className="btn btn-primary" href={pdfUrl} download={pdfNomFichier}>
             Télécharger le guide (PDF)

@@ -10,7 +10,7 @@ export const PARCOURS = [
     num: "1",
     nom: "Comprendre",
     texte:
-      "Ce que couvre la répartition, ce qu'elle laisse à financer, et ce qu'est (et n'est pas) une retraite par capitalisation.",
+      "Ce que votre pension couvrira, ce qu'elle ne couvrira pas, et comment fonctionne une épargne retraite.",
     liens: [
       [PILIER, "Le guide complet de la capitalisation"],
       ["/guide/estimer-sa-pension-retraite-taux-de-remplacement", "Estimer sa pension"],
@@ -20,9 +20,9 @@ export const PARCOURS = [
     num: "2",
     nom: "Comparer",
     texte:
-      "PER, assurance-vie, PEA, immobilier : les briques, leurs frais, leur fiscalité et leurs contreparties, côte à côte.",
+      "PER, assurance-vie, PEA, immobilier : les frais, l'impôt et les défauts de chacun.",
     liens: [
-      ["/strategies", "Les 5 briques d'une retraite par capitalisation"],
+      ["/strategies", "Les cinq façons d'épargner pour sa retraite"],
       ["/guide/meilleure-enveloppe-retraite", "Quelle enveloppe pour quel objectif ?"],
     ],
   },
@@ -30,7 +30,7 @@ export const PARCOURS = [
     num: "3",
     nom: "Agir",
     texte:
-      "Chiffrer son objectif, mettre en place un versement régulier, puis préparer la sortie en revenus.",
+      "Fixer un montant, commencer à verser, puis organiser les retraits le moment venu.",
     liens: [
       ["/simulateur-retraite", "Simulateur retraite"],
       ["/bilan-retraite", "Bilan retraite capitalisation"],
@@ -38,7 +38,7 @@ export const PARCOURS = [
   },
 ];
 
-export function ParcoursEtapes({ titre = "Comprendre, comparer, agir : trois étapes" }) {
+export function ParcoursEtapes({ titre = "Par où commencer ?" }) {
   return (
     <div className="parcours">
       <h2>{titre}</h2>
@@ -64,29 +64,19 @@ export function ParcoursEtapes({ titre = "Comprendre, comparer, agir : trois ét
 
 const BRIQUES = {
   per: {
-    n: 1,
-    nom: "le PER",
-    role: "Épargner avec une déduction fiscale à l'entrée, en contrepartie d'un capital bloqué jusqu'à la retraite (sauf cas de déblocage) et d'une fiscalité à la sortie.",
+    role: "Vos versements réduisent l'impôt de l'année. En échange, l'argent est bloqué jusqu'à la retraite, sauf cas de déblocage, et la sortie est imposée.",
   },
   av: {
-    n: 2,
-    nom: "l'assurance-vie",
-    role: "Constituer un capital souple, disponible à tout moment, avec une fiscalité qui s'adoucit après huit ans et des atouts de transmission.",
+    role: "L'argent reste disponible, l'impôt s'allège après huit ans et la transmission suit des règles à part.",
   },
   pea: {
-    n: 3,
-    nom: "le PEA",
-    role: "Capitaliser en actions sur longue durée, avec une sortie exonérée d'impôt sur le revenu sur les gains après cinq ans (prélèvements sociaux dus) et le risque de marché qui va avec.",
+    role: "Pour investir en actions sur longue durée. Après cinq ans, les gains échappent à l'impôt sur le revenu (prélèvements sociaux dus). Le capital peut baisser.",
   },
   decumulation: {
-    n: 5,
-    nom: "la décumulation",
-    role: "La dernière étape d'une retraite par capitalisation : transformer le capital en revenus, dans le bon ordre, sans l'épuiser trop tôt.",
+    role: "Une fois à la retraite, il faut tirer un revenu de son épargne sans l'épuiser trop tôt. L'ordre des retraits compte.",
   },
   immobilier: {
-    n: 4,
-    nom: "l'immobilier",
-    role: "Compléter la capitalisation financière par des revenus tirés de la pierre, avec ses délais, sa fiscalité et ses risques propres.",
+    role: "Des loyers peuvent compléter la pension. Il faut compter avec l'impôt, les travaux, les loyers vides et le temps de revendre.",
   },
 };
 
@@ -95,12 +85,11 @@ export function BriqueBandeau({ id }) {
   const b = BRIQUES[id];
   if (!b) return null;
   return (
-    <aside className="brique-bandeau" aria-label="Place de cette page dans la démarche">
+    <aside className="brique-bandeau" aria-label="En résumé">
       <div className="container">
         <p>
-          <strong>Brique {b.n} sur 5 d'une retraite par capitalisation :</strong> {b.nom}.{" "}
           {b.role}{" "}
-          <Link to="/retraite-par-capitalisation">Voir l'ensemble de la démarche →</Link>
+          <Link to="/retraite-par-capitalisation">Comparer avec les autres solutions</Link>
         </p>
       </div>
     </aside>
@@ -112,25 +101,22 @@ export function ConfianceBloc() {
   return (
     <ul className="confiance-liste">
       <li>
-        <strong>Éditeur identifié.</strong> EXP Capital, SASU au capital de 1 000 €, RCS Versailles
+        <strong>L'éditeur.</strong> EXP Capital, SASU au capital de 1 000 €, RCS Versailles
         987 986 247, immatriculée à l'ORIAS sous le n° 25005915 (vérifiable sur{" "}
         <a href="https://www.orias.fr" target="_blank" rel="noopener noreferrer">orias.fr</a>).{" "}
         <Link to="/mentions-legales">Mentions légales</Link>.
       </li>
       <li>
-        <strong>Contenu pédagogique.</strong> Les pages décrivent des mécanismes, jamais une
-        recommandation personnalisée ni un rendement garanti. Les risques sont écrits en clair.
+        <strong>Des informations générales.</strong> Nous expliquons comment les choses marchent, avec
+        leurs risques. Ce n'est pas un conseil personnalisé et aucun rendement n'est garanti.
       </li>
       <li>
-        <strong>Chiffres datés, hypothèses affichées.</strong> Les ordres de grandeur viennent d'une
-        source unique et datée (dernière révision : {HYPOTHESES_MAJ}).
+        <strong>Des chiffres datés.</strong> Chaque calcul indique ses hypothèses. Dernière révision :{" "}
+        {HYPOTHESES_MAJ}.
       </li>
       <li>
-        <strong>Méthode exposée, rémunération précisée par écrit avant tout engagement.</strong>{" "}
+        <strong>Notre rémunération.</strong> Elle vous est précisée par écrit avant tout engagement.{" "}
         <Link to="/comment-nous-travaillons">Comment nous travaillons</Link>.
-      </li>
-      <li>
-        <strong>Mise à jour.</strong> Parcours « capitalisation » révisé le {SITE_MAJ}.
       </li>
     </ul>
   );

@@ -6,17 +6,15 @@ export default function BlocLiberaux({ titre = "Vous êtes profession libérale 
   return (
     <section className="section section-ivoire" aria-labelledby="bloc-liberaux-titre">
       <div className="container prose">
-        <span className="eyebrow">Espace professions libérales</span>
         <h2 id="bloc-liberaux-titre">{titre}</h2>
         <p>
-          Les professionnels libéraux sont notre cœur de métier historique ; nous accompagnons
-          ensuite les indépendants, et aujourd'hui aussi les salariés. Médecins, avocats,
-          architectes, experts-comptables, infirmiers, pharmaciens… : chaque profession dépend de
-          sa propre caisse de retraite, avec des règles qui lui sont propres.
+          Médecin, avocat, architecte, expert-comptable, infirmier : votre pension dépend de votre
+          caisse, et les règles changent de l'une à l'autre. C'est avec des libéraux que nous avons
+          commencé, et nous avons écrit un guide pour les principaux métiers.
         </p>
         <p>
           <Link to="/professions-liberales">
-            Découvrir l'espace professions libérales : caisses, PER, Madelin, épargne →
+            Trouver le guide de votre profession libérale
           </Link>
         </p>
       </div>

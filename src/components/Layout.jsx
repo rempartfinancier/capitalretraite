@@ -14,11 +14,10 @@ function Header() {
     <header className="site-header">
       <div className="header-inner">
         <div className="brand">
-          <Link to="/" className="brand-name" aria-label="Capital Retraite — accueil">
+          <Link to="/" className="brand-name" aria-label="Capital Retraite, accueil">
             Capital<em>Retraite</em>
           </Link>
           <span className="brand-sub">
-            Un service{" "}
             <a href={HUB_URL} target="_blank" rel="noopener noreferrer">
               Le Rempart Financier
             </a>
@@ -76,7 +75,6 @@ function Header() {
           <Link to="/strategies">Stratégies</Link>
           <Link to="/simulateur-retraite">Simulateur</Link>
           <Link to="/guides">Guides</Link>
-          <Link to="/comment-nous-travaillons">Notre méthode</Link>
           <Link to="/contact">Contact</Link>
           <Link to="/bilan-retraite" className="btn btn-primary">
             Bilan retraite gratuit
@@ -121,7 +119,7 @@ function Footer() {
           <nav aria-label="Comparer">
             <h2>Comparer</h2>
             <ul>
-              <li><Link to="/strategies">Les 5 briques</Link></li>
+              <li><Link to="/strategies">Toutes les solutions</Link></li>
               <li><Link to="/strategies/per">PER</Link></li>
               <li><Link to="/strategies/assurance-vie-retraite">Assurance-vie</Link></li>
               <li><Link to="/strategies/pea-retraite">PEA</Link></li>
@@ -146,9 +144,9 @@ function Footer() {
           </nav>
         </div>
         <p className="footer-brand">
-          © {year} capitalretraite.com — Un service{" "}
+          © {year} capitalretraite.com, un site du{" "}
           <a href={HUB_URL} target="_blank" rel="noopener noreferrer">
-            Le Rempart Financier
+            Rempart Financier
           </a>
         </p>
         <p>EXP Capital, SASU au capital de 1 000 €, RCS Versailles 987 986 247, ORIAS n° 25005915</p>
@@ -174,7 +172,8 @@ function Footer() {
 export function AuthorBox() {
   return (
     <aside className="author-box" aria-label="À propos de l'auteur">
-      <strong>Alexandre Pollet</strong> — Conseiller en gestion de patrimoine, EXP Capital.
+      <strong>Alexandre Pollet</strong>, conseiller en gestion de patrimoine chez EXP
+      Capital. <Link to="/contact">Lui poser une question</Link>
     </aside>
   );
 }
@@ -182,7 +181,7 @@ export function AuthorBox() {
 export function RiskNotice() {
   return (
     <p className="risk-notice">
-      Contenu pédagogique général — il ne constitue pas un conseil personnalisé. Tout investissement
+      Contenu pédagogique général, qui ne constitue pas un conseil personnalisé. Tout investissement
       comporte des risques, dont la perte partielle ou totale du capital investi. Les performances
       passées ne préjugent pas des performances futures.
     </p>
@@ -190,7 +189,7 @@ export function RiskNotice() {
 }
 
 export function CtaBanner({
-  title = "Votre situation est unique. Votre stratégie devrait l'être aussi.",
+  title = "Vous vous posez une question sur votre retraite ?",
   button = "Bilan retraite gratuit (15 min)",
   to = "/bilan-retraite",
 }) {
