@@ -99,11 +99,11 @@ export default function GuideRevenusLocatifsRetraite() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · Immobilier et retraite</span>
+          <span className="eyebrow">Immobilier et retraite</span>
           <h1>Revenus locatifs et retraite : cumul, impôts et cotisations</h1>
           <p className="sub">
-            Peut-on cumuler pension et loyers, que paie-t-on dessus, et que change la location sur
-            l'impôt et les aides ? Un cas chiffré, du micro-foncier au meublé. Mis à jour le{" "}
+            Votre pension ne baissera pas à cause de vos loyers. Votre impôt, lui, peut augmenter :
+            nous l'avons calculé en location nue et en meublé. Mis à jour le{" "}
             {L.maj}.
           </p>
         </div>
@@ -112,15 +112,14 @@ export default function GuideRevenusLocatifsRetraite() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> les loyers se cumulent sans limite avec une pension de
-              retraite : ils ne sont pas des revenus d'activité, donc aucun écrêtement ni condition
-              de cumul ne s'applique. Pas non plus de cotisation retraite sur les loyers d'un
-              particulier, mais ils sont soumis à l'impôt sur le revenu et aux prélèvements sociaux
-              ({pct(psFoncier)} sur les revenus fonciers). Les loyers s'ajoutent à votre revenu
-              imposable : ils peuvent faire monter la tranche marginale, et le revenu fiscal de
-              référence dont dépendent plusieurs taux et aides. Le cas du loueur meublé
-              professionnel, ou du meublé de tourisme au-delà de {euros(seuilLmp)} de recettes, est
-              à part et relève d'un régime social distinct.
+              <strong>L'essentiel :</strong> un particulier peut cumuler sa pension de retraite et des
+              loyers sans limite, car ce ne sont pas des revenus d'activité. Il ne paie pas de
+              cotisation retraite dessus, mais il doit l'impôt sur le revenu et les prélèvements
+              sociaux ({pct(psFoncier)} sur les revenus fonciers). Les loyers peuvent aussi vous faire
+              changer de tranche et augmentent votre revenu fiscal de référence, dont dépendent
+              plusieurs taux et aides. Le loueur meublé
+              professionnel et le meublé de tourisme au-delà de {euros(seuilLmp)} de recettes
+              relèvent d'un régime social distinct.
             </p>
           </div>
 
@@ -137,26 +136,25 @@ export default function GuideRevenusLocatifsRetraite() {
               <li><a href="#scpi">Et si les revenus viennent de parts de SCPI ?</a></li>
               <li><a href="#etapes">Comment déclarer ses loyers, étape par étape ?</a></li>
               <li><a href="#pieges">Quels pièges éviter ?</a></li>
-              <li><a href="#quand">Quel régime choisir : quand ça vaut le coup, quand éviter</a></li>
+              <li><a href="#quand">Quel régime choisir ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Avant d'acheter pour louer</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Prenons Marc et Annie, 64 et 62 ans (cas composite, sans lien avec une situation réelle).
-            Ils ont acheté un petit appartement qu'ils louent, et Marc vient de prendre sa retraite.
-            Une collègue leur a dit que les loyers risquaient d'être « écrêtés », un voisin qu'ils
-            allaient cotiser dessus : ils ne savent plus qui croire, ni combien il leur restera.
+            Marc et Annie, un couple fictif de 64 et 62 ans, louent un petit appartement, et Marc vient
+            de prendre sa retraite. Une collègue leur a dit que les loyers risquaient d'être
+            « écrêtés », un voisin qu'ils allaient cotiser dessus. Les deux se trompent, mais il
+            reste à savoir combien l'impôt leur prendra.
           </p>
           <p>
-            Ce guide traite d'une seule question : ce que coûtent, en impôts et en cotisations, des
-            loyers perçus pendant la retraite, et ce qu'ils changent à d'autres calculs. Il ne dit pas
-            s'il faut investir dans l'immobilier (voir{" "}
-            <a href="/guide/immobilier-a-la-retraite-revenus-transmission">immobilier à la retraite : revenus et transmission</a>),
-            ni comment cumuler une pension avec un salaire (voir{" "}
-            <a href="/guide/cumul-emploi-retraite-comment-ca-marche">le cumul emploi-retraite</a>).
+            Nous ne parlons ici que d'impôts et de cotisations. Si vous vous demandez s'il faut
+            garder ou acheter un bien, lisez{" "}
+            <a href="/guide/immobilier-a-la-retraite-revenus-transmission">immobilier à la retraite : revenus et transmission</a>.
+            Si vous voulez cumuler votre pension avec un salaire, voyez{" "}
+            <a href="/guide/cumul-emploi-retraite-comment-ca-marche">le cumul emploi-retraite</a>.
           </p>
 
           <h2 id="cumul">Peut-on cumuler pension de retraite et loyers ?</h2>
@@ -168,18 +166,18 @@ export default function GuideRevenusLocatifsRetraite() {
             (service-public.gouv.fr, F13243, pour la définition du cumul emploi-retraite).
           </p>
           <p>
-            La nuance vient du statut : un loueur meublé professionnel exerce une activité
-            économique, ce qui peut changer le régime social (voir plus bas). Pour la location nue
-            ou la location meublée non professionnelle, le principe reste simple : la pension est
-            versée en entier, quel que soit le montant des loyers.
+            En location nue ou en location meublée non professionnelle, votre pension est donc versée
+            en entier, quel que soit le montant des loyers. Seul le loueur meublé professionnel est
+            dans une situation différente : il exerce une activité économique, ce qui peut changer
+            son régime social (voir plus bas).
           </p>
 
           <h2 id="cotisations">Paie-t-on des cotisations retraite sur les loyers ?</h2>
           <p>
-            Non, pour un particulier : les loyers fonciers et les revenus d'une location meublée non
+            Non, pour un particulier. Les loyers fonciers et les revenus d'une location meublée non
             professionnelle ne donnent lieu à aucune cotisation de retraite, et n'ouvrent donc
-            aucun droit à pension. Ils supportent en revanche des prélèvements sociaux, qui
-            financent la protection sociale sans créer de droits à la retraite.
+            aucun droit à pension. Vous payez en revanche des prélèvements sociaux, qui
+            financent la protection sociale sans améliorer votre retraite.
           </p>
           <div className="table-scroll">
             <table>
@@ -210,17 +208,17 @@ export default function GuideRevenusLocatifsRetraite() {
             </table>
           </div>
           <p>
-            Les taux de prélèvements sociaux ont été modifiés en 2026 pour plusieurs revenus du
-            capital : les revenus fonciers sont restés à {pct(psFoncier)} d'après les sources que
-            nous avons retenues, alors que les revenus de location meublée non professionnelle
-            supportent {pct(psMeuble)} (service-public.gouv.fr, fiche F2329).
+            Les taux ont changé en 2026 pour plusieurs revenus du capital. D'après les sources que nous
+            avons retenues, les revenus fonciers sont restés à {pct(psFoncier)}, alors que la location
+            meublée non professionnelle est passée à {pct(psMeuble)} (service-public.gouv.fr, fiche
+            F2329).
           </p>
 
           <h2 id="impots">Comment les loyers sont-ils imposés ?</h2>
           <p>
-            Les loyers s'ajoutent à vos autres revenus et sont imposés au barème progressif de
-            l'impôt sur le revenu, après application du régime choisi : micro ou réel. Deux familles
-            existent.
+            Ils s'ajoutent à vos autres revenus et suivent le barème progressif de l'impôt sur le
+            revenu. Avant cela, vous déduisez soit un abattement forfaitaire (régime micro), soit vos
+            charges réelles (régime réel).
           </p>
           <div className="table-scroll">
             <table>
@@ -261,29 +259,27 @@ export default function GuideRevenusLocatifsRetraite() {
             </table>
           </div>
           <p>
-            Plafonds et abattements sont ceux en vigueur selon nos sources ; ils sont réajustés
-            régulièrement, et le plafond du micro-BIC a connu plusieurs revalorisations ou
-            réformes : vérifiez-les pour l'année de vos revenus. Pour choisir entre location nue et
-            meublée, notre guide sur{" "}
-            <a href="/guide/lmnp-ou-locatif-nu">LMNP ou location nue</a> détaille la comparaison, et
-            celui sur <a href="/guide/lmnp-reforme-amortissement-plus-value">la réforme du LMNP</a>{" "}
-            ses conséquences à la revente.
+            Vérifiez ces plafonds et ces abattements pour l'année de vos revenus : ils sont réajustés
+            régulièrement, et celui du micro-BIC a changé plusieurs fois. Pour choisir entre location
+            nue et meublée, lisez notre comparaison{" "}
+            <a href="/guide/lmnp-ou-locatif-nu">LMNP ou location nue</a>. Si vous comptez revendre un
+            meublé, voyez aussi ce que change{" "}
+            <a href="/guide/lmnp-reforme-amortissement-plus-value">la réforme du LMNP</a>.
           </p>
 
           <h2 id="exemple">Exemple chiffré : mêmes loyers, quatre résultats</h2>
           <div className="note">
             <p>
-              Hypothèses d'illustration, sans lien avec un cas réel : pensions de{" "}
+              Hypothèses : pensions de{" "}
               {euros(L.pensionAnnuelleExemple)} par an et loyers bruts de {euros(loyers)} par an.
-              Aucune charge n'est déduite hors abattement forfaitaire. Les tranches de {pct(tmiBasse)}{" "}
-              et {pct(tmiHaute)} servent de repères et sont à adapter à votre foyer. Ce n'est ni une
-              prévision de rendement ni un conseil.
+              Aucune charge n'est déduite hors abattement forfaitaire. Nous faisons le calcul pour
+              deux tranches, {pct(tmiBasse)} et {pct(tmiHaute)} : prenez celle de votre foyer.
             </p>
           </div>
           <p>
             Le tableau applique le micro-foncier ({pct(abattMicroFoncier)} d'abattement, prélèvements
             sociaux à {pct(psFoncier)}) et le micro-BIC ({pct(abattMicroBic)} d'abattement, prélèvements
-            sociaux à {pct(psMeuble)}) pour deux tranches marginales.
+            sociaux à {pct(psMeuble)}).
           </p>
           <div className="table-scroll">
             <table>
@@ -343,39 +339,40 @@ export default function GuideRevenusLocatifsRetraite() {
             </table>
           </div>
           <p>
-            Deux lectures. D'abord, la tranche marginale pèse davantage que le régime : dans le
-            micro-foncier, passer de {pct(tmiBasse)} à {pct(tmiHaute)} ajoute {eur(ecartTmiFoncier)}{" "}
-            d'impôt sur les mêmes loyers. Ensuite, le micro-BIC allège le prélèvement
-            parce que l'abattement est plus élevé, mais il ne dit rien de la rentabilité réelle :
-            charges, vacance locative, travaux, taxe foncière et, à la revente, la plus-value
-            viennent s'y ajouter.
+            Votre tranche pèse davantage que le régime. En micro-foncier, passer
+            de {pct(tmiBasse)} à {pct(tmiHaute)} ajoute {eur(ecartTmiFoncier)}{" "}
+            d'impôt sur les mêmes loyers. Le micro-BIC coûte moins cher parce que son abattement est
+            plus élevé.
+          </p>
+          <p>
+            Ce qui reste dans la dernière ligne n'est pas encore votre bénéfice. Il faut en retirer
+            les charges, la taxe foncière, les travaux et les mois sans locataire, puis l'impôt sur
+            la plus-value si vous revendez.
           </p>
 
           <h2 id="tmi">Quel effet sur la tranche d'imposition et sur le revenu fiscal de référence ?</h2>
           <p>
-            Les loyers imposables s'ajoutent à vos pensions : la tranche marginale applicable à
-            l'ensemble du revenu peut monter, et le revenu fiscal de référence (RFR) augmente du
-            montant imposable des loyers. Dans l'exemple, le RFR monte de {eur(foncierBas.base)} en
+            Les loyers imposables s'ajoutent à vos pensions. Ils peuvent vous faire passer dans la
+            tranche supérieure, et ils augmentent d'autant votre revenu fiscal de référence (RFR).
+            Dans l'exemple, le RFR monte de {eur(foncierBas.base)} en
             micro-foncier et de {eur(meubleBas.base)} en micro-BIC, avant toute autre variation.
           </p>
           <p>
-            Le RFR ne sert pas qu'à l'impôt : plusieurs taux, comme la CSG sur les pensions de
-            retraite, et certains seuils d'exonération ou d'aide en dépendent. Un RFR plus élevé peut
-            donc relever le taux de CSG appliqué sur votre pension, sans que la pension elle-même ait
-            changé. Les seuils exacts sont publiés chaque année : consultez votre avis d'impôt et
-            impots.gouv.fr. L'effet se mesure par simulation sur votre situation, pas par
-            une règle générale ; voir aussi{" "}
+            Le taux de CSG prélevé sur votre pension dépend du RFR, tout comme certains seuils
+            d'exonération ou d'aide. Avec un RFR plus élevé, votre pension nette peut donc baisser
+            alors que la pension brute n'a pas changé. Les seuils exacts sont publiés chaque année :
+            comparez-les, sur impots.gouv.fr, au RFR inscrit sur votre avis d'impôt. Pour savoir
+            quelle pension vous toucherez, voir{" "}
             <a href="/guide/estimer-sa-pension-retraite-taux-de-remplacement">notre guide sur l'estimation de la pension</a>.
           </p>
 
           <h2 id="aides">Et sur les aides sous condition de ressources ?</h2>
           <p>
-            Les loyers sont comptés dans les ressources prises en compte pour plusieurs aides
-            soumises à condition de ressources, notamment certaines aides de solidarité ou la
-            complémentaire santé solidaire, selon des règles propres à chaque dispositif. Les
-            retraités aux revenus modestes sont les premiers concernés : des loyers modestes peuvent
-            suffire à franchir un seuil. Renseignez-vous auprès de l'organisme qui verse l'aide
-            avant d'acquérir un bien destiné à la location.
+            Les loyers comptent dans les ressources retenues pour plusieurs aides, notamment certaines
+            aides de solidarité et la complémentaire santé solidaire. Chacune a ses propres règles. Si
+            vous avez une petite retraite, quelques loyers peuvent suffire à vous faire franchir un
+            seuil. Renseignez-vous auprès de l'organisme qui verse l'aide avant d'acheter un bien
+            pour le louer.
           </p>
 
           <h2 id="lmp">Que change le statut de loueur meublé professionnel ?</h2>
@@ -387,14 +384,13 @@ export default function GuideRevenusLocatifsRetraite() {
             plus exigée depuis 2020. Ce statut
             peut entraîner l'affiliation à la sécurité sociale des indépendants et le paiement de
             cotisations sociales sur les bénéfices, au lieu des seuls prélèvements sociaux du
-            patrimoine. L'articulation avec le statut de retraité, notamment le lien avec le cumul
-            emploi-retraite, est complexe.
+            patrimoine. Les règles se compliquent encore quand on est déjà retraité, notamment à cause
+            du cumul emploi-retraite.
           </p>
           <div className="note">
             <p>
-              Point hors du champ de ce guide : le régime de cotisations applicable à un retraité
-              loueur meublé professionnel, et son effet sur la pension, dépendent de la situation de
-              chacun et ne sont pas détaillés ici. Avant d'envisager ce statut pendant la retraite,
+              Nous ne détaillons pas ici les cotisations d'un retraité loueur meublé professionnel, ni
+              leur effet sur sa pension. Avant d'envisager ce statut pendant la retraite,
               demandez une confirmation écrite à l'administration fiscale et à votre caisse de
               retraite, puis faites-vous accompagner par un professionnel.
             </p>
@@ -406,12 +402,11 @@ export default function GuideRevenusLocatifsRetraite() {
 
           <h2 id="scpi">Et si les revenus viennent de parts de SCPI ?</h2>
           <p>
-            Les parts de SCPI détenues en direct produisent des revenus fonciers : ils sont imposés
+            Les parts de SCPI détenues en direct produisent des revenus fonciers. Ils sont imposés
             comme des loyers, avec les mêmes prélèvements sociaux ({pct(psFoncier)}), et sans
-            cotisation retraite. Une partie des revenus peut en outre provenir de produits de
-            placement de la trésorerie, imposés différemment. Détenues dans un contrat d'assurance-vie
-            ou un PER, les parts relèvent en revanche de la fiscalité de l'enveloppe. Sur ce point,
-            voir <a href="/guide/scpi-fiscalite-revenus-plus-values">la fiscalité des revenus de SCPI</a>{" "}
+            cotisation retraite. Une partie des revenus peut aussi venir de placements de
+            trésorerie, imposés différemment. Dans une assurance-vie ou un PER, c'est la fiscalité du
+            contrat qui s'applique : voir <a href="/guide/scpi-fiscalite-revenus-plus-values">la fiscalité des revenus de SCPI</a>{" "}
             et <a href="/guide/scpi-assurance-vie-ou-per">SCPI, assurance-vie ou PER</a>. Les parts
             de SCPI comportent un risque de perte en capital, et les revenus distribués ne sont pas
             garantis.
@@ -448,8 +443,8 @@ export default function GuideRevenusLocatifsRetraite() {
           <h2 id="pieges">Quels pièges éviter ?</h2>
           <ul>
             <li>
-              <strong>Croire qu'il y a un plafond de cumul.</strong> Il n'existe pas pour les
-              loyers de particuliers : le plafond du cumul emploi-retraite concerne l'activité.
+              <strong>Croire qu'il y a un plafond de cumul.</strong> Celui du cumul emploi-retraite ne
+              vise que les revenus d'activité, et non les loyers d'un particulier.
             </li>
             <li>
               <strong>Oublier les prélèvements sociaux</strong>, dus même si l'impôt sur le revenu
@@ -467,12 +462,12 @@ export default function GuideRevenusLocatifsRetraite() {
               <strong>Basculer en LMP sans le savoir</strong> en dépassant les seuils de recettes.
             </li>
             <li>
-              <strong>Compter les loyers comme une retraite garantie</strong> : vacance, impayés et
-              travaux sont des risques réels.
+              <strong>Compter les loyers comme une retraite garantie.</strong> Un départ de locataire, un
+              impayé ou des travaux peuvent vous en priver pendant plusieurs mois.
             </li>
           </ul>
 
-          <h2 id="quand">Quel régime choisir : quand ça vaut le coup, quand éviter</h2>
+          <h2 id="quand">Quel régime choisir ?</h2>
           <div className="table-scroll">
             <table>
               <thead>
@@ -506,14 +501,15 @@ export default function GuideRevenusLocatifsRetraite() {
 
           <h3>Peut-on cumuler retraite et revenu locatif ?</h3>
           <p>
-            Oui, sans limite : les loyers d'un particulier ne sont pas des revenus d'activité, donc
-            ne déclenchent ni plafond ni écrêtement de la pension.
+            Oui, sans limite. Les loyers d'un particulier ne sont pas des revenus d'activité : ils ne
+            déclenchent ni plafond ni écrêtement de la pension.
           </p>
 
           <h3>Paie-t-on des cotisations retraite sur les revenus locatifs ?</h3>
           <p>
             Non pour un particulier : les loyers supportent des prélèvements sociaux, mais pas de
-            cotisation retraite. Le cas du loueur meublé professionnel est particulier : il relève des cotisations d'indépendant et doit être confirmé auprès de l'Urssaf.
+            cotisation retraite. Le loueur meublé professionnel, lui, relève des cotisations
+            d'indépendant ; faites confirmer votre cas par l'Urssaf.
           </p>
 
           <h3>Les loyers font-ils baisser la pension de retraite ?</h3>
@@ -531,11 +527,11 @@ export default function GuideRevenusLocatifsRetraite() {
 
           <h3>Les loyers peuvent-ils compléter une épargne retraite en capital ?</h3>
           <p>
-            Ils constituent un revenu régulier mais non garanti (vacance, impayés, travaux). Ils se
-            combinent avec d'autres sources, comme l'épargne investie en capitalisation : voir{" "}
-            <a href="/retraite-par-capitalisation">la retraite par capitalisation</a> et le{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a>, dont les résultats restent
-            des illustrations et non des prévisions.
+            Oui. Ils apportent un revenu régulier mais non garanti, qu'une épargne plus disponible aide
+            à compenser en cas de vacance ou de travaux. Voir{" "}
+            <a href="/retraite-par-capitalisation">la retraite par capitalisation</a>, et le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a> pour estimer ce qu'il vous
+            faudra.
           </p>
 
           <h3>Faut-il déclarer ses loyers à la retraite ?</h3>
@@ -552,45 +548,40 @@ export default function GuideRevenusLocatifsRetraite() {
 
           <h3>Micro-foncier ou régime réel à la retraite ?</h3>
           <p>
-            Le micro est simple, mais le réel est plus avantageux si les charges dépassent
-            l'abattement. Le calcul se fait année par année ; voir{" "}
+            Le micro est plus simple. Le réel devient plus avantageux si vos charges dépassent
+            l'abattement, ce qui peut changer d'une année à l'autre. Voir aussi{" "}
             <a href="/guide/cinq-erreurs-investissement-locatif-retraite">cinq erreurs à éviter en investissement locatif</a>.
           </p>
 
           <h3>Que devient le statut en cas de loueur meublé professionnel à la retraite ?</h3>
           <p>
-            Il peut entraîner des cotisations sociales spécifiques et des interactions avec le
-            statut de retraité. Ce point dépend de chaque situation : il se confirme auprès de
-            l'administration fiscale, de la caisse de retraite et d'un professionnel.
+            Il peut entraîner des cotisations sociales spécifiques, et les règles du cumul avec une
+            pension sont complexes. Demandez une réponse écrite à l'administration fiscale et à votre
+            caisse de retraite.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Avant d'acheter pour louer</h2>
           <p>
-            Les loyers se cumulent librement avec la pension et ne génèrent pas de cotisation
-            retraite : la vraie question n'est donc pas « combien puis-je cumuler ? » mais « combien
-            me restera-t-il après impôt, prélèvements sociaux et effet sur mon RFR ? ». Dans
-            l'exemple, la fiscalité absorbe de {pct(meubleBas.pctLoyers)} à {pct(foncierHaut.pctLoyers)}{" "}
-            des loyers bruts, selon le régime et la tranche, avant toute charge réelle.
+            Dans notre exemple, l'impôt et les prélèvements sociaux prennent
+            de {pct(meubleBas.pctLoyers)} à {pct(foncierHaut.pctLoyers)}{" "}
+            des loyers bruts, avant toute charge réelle. Refaites ce calcul avec la tranche que vous
+            aurez à la retraite, en location nue puis en meublé, et vérifiez si le RFR obtenu change
+            votre taux de CSG ou vos aides.
           </p>
           <p>
-            La décision utile se joue sur trois points : le régime (micro ou réel), la tranche
-            d'imposition du foyer à la retraite et le statut (nue, meublée, professionnelle). Pour
-            replacer les loyers dans un revenu de retraite complet, voir{" "}
+            Pour choisir entre les différentes façons d'investir dans la pierre, voir{" "}
             <a href="/guide/immobilier-et-retraite-guide-complet">notre guide complet immobilier et retraite</a>{" "}
             et <a href="/strategies/immobilier-retraite">notre page sur l'immobilier pour la
-            retraite</a>.
-          </p>
-          <p>
-            Pour situer vos loyers par rapport à votre pension et à votre épargne, le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet de poser ce
-            cadre avant toute décision d'achat.
+            retraite</a>. Nous pouvons aussi regarder vos chiffres ensemble lors d'un{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>, avant toute décision
+            d'achat.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
           <ul>
             <li><a href="/retraite-par-capitalisation">La retraite par capitalisation</a></li>
             <li><a href="/simulateur-retraite">Simulateur de retraite</a></li>
-            <li><a href="/salaries">Espace salariés</a> · <a href="/independants">espace indépendants</a> · <a href="/professions-liberales">espace professions libérales</a></li>
+            <li>Selon votre métier : <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a>, <a href="/professions-liberales">professions libérales</a></li>
             <li><a href="/guide/immobilier-a-la-retraite-revenus-transmission">Immobilier à la retraite : revenus et transmission</a></li>
             <li><a href="/guide/cumul-emploi-retraite-comment-ca-marche">Cumul emploi-retraite : comment ça marche</a></li>
             <li><a href="/guide/lmnp-ou-locatif-nu">LMNP ou location nue ?</a></li>
@@ -612,10 +603,9 @@ export default function GuideRevenusLocatifsRetraite() {
 
           <div className="note">
             <p>
-              Cette analyse est générale et ne constitue pas un conseil personnalisé : votre
-              situation fiscale et sociale relève de l'administration et de vos conseils. Les taux,
-              plafonds et abattements cités sont ceux retenus en novembre 2026 et peuvent évoluer ;
-              les cotisations du loueur meublé professionnel retraité ne sont pas détaillées. Le cas chiffré est une illustration pédagogique. Un
+              Cette analyse est générale et ne constitue pas un conseil personnalisé. Les taux,
+              plafonds et abattements cités sont ceux retenus en novembre 2026 et peuvent évoluer.
+              Le cas chiffré est fictif. Un
               investissement immobilier ou en SCPI présente un risque de perte en capital, une
               liquidité limitée et des revenus non garantis ; les performances passées ne préjugent
               pas des performances futures.
@@ -625,7 +615,7 @@ export default function GuideRevenusLocatifsRetraite() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Les loyers se cumulent avec la pension. Ce qu'il en reste après impôt se calcule." />
+      <CtaBanner title="Combien vous restera-t-il de vos loyers à la retraite ? Calculons-le." />
     </>
   );
 }

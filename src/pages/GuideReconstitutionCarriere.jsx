@@ -62,12 +62,11 @@ export default function GuideReconstitutionCarriere() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · Procédure de correction</span>
+          <span className="eyebrow">Guide pratique</span>
           <h1>Reconstitution de carrière : comment la demander et quels justificatifs fournir</h1>
           <p className="sub">
-            Une période manque sur votre relevé ? Voici la marche à suivre pour la faire reconnaître :
-            pièces à retrouver, démarche en ligne, interlocuteurs et délais. Mis à jour en{" "}
-            {C.maj}.
+            Une période manque sur votre relevé ? Les pièces à retrouver, la demande en ligne, les
+            interlocuteurs et les délais pour la faire reconnaître. Mis à jour en {C.maj}.
           </p>
         </div>
       </section>
@@ -77,7 +76,7 @@ export default function GuideReconstitutionCarriere() {
             <p>
               <strong>L'essentiel :</strong> demander une « reconstitution » ou une « régularisation »
               de carrière consiste à faire ajouter à votre relevé une période absente ou
-              incomplète, en la prouvant. La démarche se fait en ligne dans votre espace personnel
+              incomplète, en la prouvant. La demande se fait en ligne dans votre espace personnel
               (service « Compléter ma carrière » de l'Assurance retraite), avec des justificatifs :
               bulletins de salaire en priorité, à défaut attestation de l'employeur ou certificat de
               travail. Chaque régime (Assurance retraite, Agirc-Arrco, autres caisses) corrige ses
@@ -97,28 +96,26 @@ export default function GuideReconstitutionCarriere() {
               <li><a href="#delais">Quels délais, et y a-t-il une prescription ?</a></li>
               <li><a href="#exemple">Exemple chiffré : ce que peut valoir une année retrouvée</a></li>
               <li><a href="#pieges">Quels pièges éviter ?</a></li>
-              <li><a href="#quand-vaut">Quand ça vaut le coup, quand éviter</a></li>
+              <li><a href="#quand-vaut">Quand faire la demande, quand s'abstenir</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Après la correction</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Prenons Karim, 60 ans, ancien salarié de plusieurs entreprises (cas composite, sans
-            lien avec une situation réelle). En consultant son relevé, il constate qu'un employeur
-            des années 1990 a disparu du document et qu'une année semble comptée à un seul
-            trimestre. Il n'a gardé que quelques bulletins. Que faire, dans quel ordre, auprès de
-            qui ?
+            Prenons un personnage fictif : Karim, 60 ans, ancien salarié de plusieurs entreprises.
+            En consultant son relevé, il constate qu'un employeur des années 1990 a disparu du
+            document et qu'une année semble comptée à un seul trimestre. Il n'a gardé que quelques
+            bulletins. Il lui faut savoir quoi envoyer, à qui et dans quel ordre.
           </p>
           <p>
             Ce guide traite la <strong>procédure de correction</strong>. Pour repérer les anomalies
-            et comprendre pourquoi un relevé peut être incomplet, voir notre guide sur{" "}
-            <a href="/guide/verifier-releve-de-carriere-retraite">la vérification du relevé de carrière</a>.
-            Pour le calendrier de la demande de retraite elle-même, voir{" "}
-            <a href="/guide/demande-de-retraite-demarches-calendrier">demande de retraite : démarches et calendrier</a>.
-            Les trimestres qui comptent sont expliqués dans{" "}
-            <a href="/guide/age-de-depart-retraite-trimestres-duree-assurance">notre guide âge de départ et trimestres</a>.
+            et comprendre pourquoi un relevé peut être incomplet, commencez par notre guide sur <a href="/guide/verifier-releve-de-carriere-retraite">la
+            vérification du relevé de carrière</a>. Le calendrier de la demande de retraite
+            elle-même est dans <a href="/guide/demande-de-retraite-demarches-calendrier">demande de
+            retraite : démarches et calendrier</a>, et les trimestres qui comptent dans <a href="/guide/age-de-depart-retraite-trimestres-duree-assurance">notre
+            guide âge de départ et trimestres</a>.
           </p>
 
           <h2 id="quand">Quand faut-il demander une reconstitution ?</h2>
@@ -131,10 +128,10 @@ export default function GuideReconstitutionCarriere() {
             selon l'Assurance retraite.
           </p>
           <p>
-            Le bon moment est bien avant le départ : le dossier est parfois long à constituer, et
-            une pièce ancienne est plus difficile à retrouver avec le temps. Un trimestre non
-            reconnu pèse sur la décote, la durée d'assurance et parfois l'âge de départ : voir{" "}
-            <a href="/guide/surcote-decote-retraite">surcote et décote</a>.
+            N'attendez pas l'approche du départ : le dossier est parfois long à constituer, et une
+            pièce ancienne est plus difficile à retrouver avec le temps. Un trimestre non reconnu
+            pèse sur la décote, la durée d'assurance et parfois l'âge de départ : voir <a href="/guide/surcote-decote-retraite">surcote
+            et décote</a>.
           </p>
 
           <h2 id="etapes">Comment demander une reconstitution de carrière, étape par étape ?</h2>
@@ -216,9 +213,9 @@ export default function GuideReconstitutionCarriere() {
             </table>
           </div>
           <p>
-            La liste exacte dépend de votre situation : l'outil « Mes justificatifs » du portail et
-            les messages de la caisse font foi. Conservez désormais vos bulletins et attestations :
-            le meilleur justificatif est celui qu'on a gardé.
+            La liste exacte varie selon la période à corriger et le régime : fiez-vous à l'outil «
+            Mes justificatifs » du portail et aux messages de la caisse. Et gardez désormais tous
+            vos bulletins et attestations, même anciens.
           </p>
 
           <h2 id="introuvables">Que faire quand les bulletins sont introuvables ?</h2>
@@ -239,8 +236,8 @@ export default function GuideReconstitutionCarriere() {
               d'anciens collègues. Leur recevabilité est appréciée par la caisse.
             </li>
             <li>
-              <strong>Employeur disparu :</strong> signalez-le ; des voies de régularisation
-              existent selon la situation et l'ancienneté, à voir avec la caisse.
+              <strong>Signaler un employeur disparu.</strong> Des voies de régularisation existent
+              selon le cas et l'ancienneté de la période. Demandez à la caisse laquelle s'applique.
             </li>
           </ul>
 
@@ -248,7 +245,7 @@ export default function GuideReconstitutionCarriere() {
           <div className="table-scroll">
             <table>
               <thead>
-                <tr><th>Régime</th><th>Interlocuteur</th><th>Démarche</th></tr>
+                <tr><th>Régime</th><th>Interlocuteur</th><th>Comment faire</th></tr>
               </thead>
               <tbody>
                 <tr>
@@ -275,32 +272,31 @@ export default function GuideReconstitutionCarriere() {
             </table>
           </div>
           <p>
-            Chaque régime calcule sa part (service-public.gouv.fr, F31666) : corriger l'un ne
-            corrige pas automatiquement l'autre.
+            Chaque régime calcule sa part (service-public.gouv.fr, F31666). Si vous faites corriger
+            l'un, l'autre n'est donc pas automatiquement mis à jour.
           </p>
 
           <h2 id="delais">Quels délais, et y a-t-il une prescription ?</h2>
           <p>
-            Aucun délai de traitement garanti n'est publié pour la reconstitution : il varie avec
-            la complexité du dossier et la charge de la caisse. D'où le conseil de s'y prendre
-            environ {moisReleve} mois avant le départ, c'est-à-dire bien avant la demande de
-            retraite elle-même (voir{" "}
-            <a href="/guide/demande-de-retraite-demarches-calendrier">le calendrier de départ</a>).
+            Aucun délai de traitement garanti n'est publié pour la reconstitution : il varie avec la
+            complexité du dossier et la charge de la caisse. Prenez de l'avance et commencez environ{" "}
+            {moisReleve} mois avant le départ, bien avant la demande de retraite elle-même (voir <a href="/guide/demande-de-retraite-demarches-calendrier">le
+            calendrier de départ</a>).
           </p>
           <p>
-            La question de la prescription (jusqu'à quand une période ou un salaire peut être
-            réclamé) dépend de la nature de la période, de la responsabilité de l'employeur et de
-            la règle applicable à la date des faits. Nous ne la chiffrons pas ici : demandez à votre
-            caisse une réponse écrite pour votre cas, ou à un juriste en droit social. En pratique,
-            plus la période est ancienne, plus la preuve se complique : agissez tôt.
+            La prescription (jusqu'à quand une période ou un salaire peut être réclamé) dépend de la
+            nature de la période, de la responsabilité de l'employeur et de la règle applicable à la
+            date des faits. Il n'y a donc pas un délai unique à retenir : demandez à votre caisse
+            une réponse écrite pour votre cas, ou consultez un juriste en droit social. Plus la
+            période est ancienne, plus la preuve est difficile à apporter.
           </p>
 
           <h2 id="exemple">Exemple chiffré : ce que peut valoir une année retrouvée</h2>
           <div className="note">
             <p>
-              Illustration pédagogique, sans lien avec un cas réel. Elle isole le seul effet de la
-              décote sur une pension type ; elle ne s'applique que si la durée d'assurance requise
-              n'est pas atteinte, et ne prévoit pas le résultat d'un dossier.
+              Cet exemple fictif isole le seul effet de la décote sur une pension type. Il ne
+              s'applique que si la durée d'assurance requise n'est pas atteinte, et ne prévoit pas
+              le résultat d'un dossier.
             </p>
           </div>
           <p>
@@ -338,10 +334,10 @@ export default function GuideReconstitutionCarriere() {
             </table>
           </div>
           <p>
-            L'enjeu d'un dossier de reconstitution peut donc se compter en milliers d'euros de
-            pension, alors que la démarche est gratuite, là où un rachat de trimestres se paie (voir{" "}
-            <a href="/guide/racheter-des-trimestres-demarche-option-deduction">la démarche de rachat</a>).
-            Rien n'assure que la période sera reconnue : tout dépend des preuves.
+            Une seule année retrouvée peut donc représenter plusieurs milliers d'euros de pension,
+            et la demande est gratuite, alors qu'un rachat de trimestres se paie (voir <a href="/guide/racheter-des-trimestres-demarche-option-deduction">la
+            démarche de rachat</a>). Rien n'assure en revanche que la période sera reconnue : la
+            caisse se prononce sur les preuves que vous apportez.
           </p>
 
           <h2 id="pieges">Quels pièges éviter ?</h2>
@@ -354,11 +350,11 @@ export default function GuideReconstitutionCarriere() {
             <li><strong>Croire à une correction acquise sans la voir.</strong> Contrôlez le relevé actualisé.</li>
           </ul>
 
-          <h2 id="quand-vaut">Quand ça vaut le coup, quand éviter</h2>
+          <h2 id="quand-vaut">Quand faire la demande, quand s'abstenir</h2>
           <div className="table-scroll">
             <table>
               <thead>
-                <tr><th>Ça vaut le coup quand…</th><th>À éviter ou à repousser quand…</th></tr>
+                <tr><th>Faites la demande si…</th><th>Évitez ou repoussez si…</th></tr>
               </thead>
               <tbody>
                 <tr>
@@ -387,15 +383,15 @@ export default function GuideReconstitutionCarriere() {
 
           <h3>Quels justificatifs pour une reconstitution de carrière ?</h3>
           <p>
-            Les bulletins de salaire en priorité ; à défaut, une attestation de l'employeur conforme
-            au livre de paie, puis un certificat ou un contrat de travail. D'autres pièces pour le
-            chômage, la maladie, le service national.
+            Les bulletins de salaire en priorité. À défaut, une attestation de l'employeur conforme
+            au livre de paie, puis un certificat ou un contrat de travail. Le chômage, la maladie et
+            le service national demandent d'autres pièces, listées dans le tableau plus haut.
           </p>
 
           <h3>Combien de temps prend une reconstitution de carrière ?</h3>
           <p>
-            Aucun délai n'est garanti ; il dépend du dossier. Commencez environ {moisReleve} mois
-            avant le départ.
+            Aucun délai n'est garanti. Il varie avec la complexité du dossier et la charge de la
+            caisse, d'où l'intérêt de commencer environ {moisReleve} mois avant le départ.
           </p>
 
           <h3>Que faire si mon ancien employeur n'existe plus ?</h3>
@@ -412,8 +408,8 @@ export default function GuideReconstitutionCarriere() {
 
           <h3>Y a-t-il une prescription pour réclamer des trimestres ?</h3>
           <p>
-            Cela dépend de la nature de la période et de la règle applicable. Demandez une réponse
-            écrite à la caisse pour votre cas.
+            Il n'existe pas de réponse unique : la règle varie selon la nature de la période et la
+            date des faits. Demandez une réponse écrite à la caisse pour votre cas.
           </p>
 
           <h3>Les périodes de chômage sont-elles reprises automatiquement ?</h3>
@@ -424,27 +420,26 @@ export default function GuideReconstitutionCarriere() {
 
           <h3>Après une correction, que faire ?</h3>
           <p>
-            Vérifiez le relevé actualisé, puis relancez le contrôle de l'estimation de pension.
-            Voir <a href="/guide/estimer-sa-pension-retraite-taux-de-remplacement">l'estimation de la pension</a>.
+            Vérifiez que la période figure bien sur le relevé actualisé, puis regardez de combien
+            votre estimation de pension a changé. Voir <a href="/guide/estimer-sa-pension-retraite-taux-de-remplacement">l'estimation
+            de la pension</a>.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Après la correction</h2>
           <p>
-            La reconstitution de carrière est une démarche gratuite dont le succès tient à la
-            preuve : mieux vaut un dossier propre, période par période, et lancé tôt. Elle précède
-            toute décision de rachat, qui n'a de sens que pour un manque réel.
+            Attendez de voir le relevé corrigé avant de décider d'un rachat de trimestres : payer
+            n'a de sens que pour un manque réel. S'il reste des trimestres à racheter après la
+            correction, vous saurez exactement combien.
           </p>
           <p>
-            Pour mesurer l'impact sur vos revenus de retraite, le{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> et notre{" "}
-            <a href="/guide/preparer-sa-retraite-guide-complet">guide complet pour préparer sa retraite</a>{" "}
-            donnent le cadre ; le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>{" "}
-            aide à articuler carrière et épargne, cas par cas. Si une pension du régime général
-            laisse un écart de revenus, la{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> est une piste
-            parmi d'autres, avec un risque de perte en capital. Les <a href="/salaries">salariés</a>,
-            les <a href="/independants">indépendants</a> et les{" "}
-            <a href="/professions-liberales">professions libérales</a> relèvent de caisses
+            Vous pourrez ensuite mesurer l'effet sur vos revenus de retraite avec le <a href="/simulateur-retraite">simulateur
+            de retraite</a> et notre <a href="/guide/preparer-sa-retraite-guide-complet">guide
+            complet pour préparer sa retraite</a>. Lors du <a href="/bilan-retraite">bilan retraite
+            gratuit de 15 minutes</a>, nous regardons la carrière et l'épargne ensemble. Si votre
+            pension laisse un écart de revenus, la <a href="/retraite-par-capitalisation">retraite
+            par capitalisation</a> peut en combler une partie, avec un risque de perte en capital.
+            Les <a href="/salaries">salariés</a>, les <a href="/independants">indépendants</a> et
+            les <a href="/professions-liberales">professions libérales</a> relèvent de caisses
             différentes : chacun dispose d'un espace dédié.
           </p>
 
@@ -472,17 +467,16 @@ export default function GuideReconstitutionCarriere() {
             <p>
               Cette analyse est générale et ne constitue pas un conseil personnalisé : seule la
               caisse concernée peut reconnaître une période et en fixer les effets. Les règles
-              citées sont celles en vigueur en novembre 2026 et peuvent évoluer. Le cas chiffré est
-              une illustration pédagogique. Les placements en unités de compte présentent un risque
-              de perte en capital ; les performances passées ne préjugent pas des performances
-              futures.
+              citées sont celles en vigueur en novembre 2026 et peuvent évoluer. Les placements en
+              unités de compte présentent un risque de perte en capital ; les performances passées
+              ne préjugent pas des performances futures.
             </p>
           </div>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Une carrière corrigée à temps, c'est une pension calculée sur des bases justes. Faisons le point sur la vôtre." />
+      <CtaBanner title="Un doute sur votre relevé de carrière ? Faisons le point avant votre départ." />
     </>
   );
 }

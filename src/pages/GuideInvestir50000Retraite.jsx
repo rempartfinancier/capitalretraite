@@ -122,12 +122,11 @@ export default function GuideInvestir50000Retraite() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · Construire son capital retraite</span>
+          <span className="eyebrow">Guide pratique</span>
           <h1>Investir {euros(capital)} pour la retraite : par où commencer ?</h1>
           <p className="sub">
-            Réserve de précaution, plafonds du PER, PEA, assurance-vie, SCPI : une démarche en
-            étapes et trois profils composites chiffrés, sans promesse de rendement. Mis à jour en{" "}
-            {maj}.
+            Combien garder de côté, combien verser sur un PER, un PEA, une assurance-vie ou en SCPI :
+            la marche à suivre et trois profils fictifs chiffrés. Mis à jour en {maj}.
           </p>
         </div>
       </section>
@@ -135,15 +134,14 @@ export default function GuideInvestir50000Retraite() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> avec {euros(capital)}, le premier réflexe n'est pas de
-              choisir un produit mais de fixer une réserve de précaution (de {euros(reserve3)} à{" "}
-              {euros(reserve6)} pour {euros(depense)} de dépenses mensuelles, à titre de repère),
-              puis de répartir le reste selon l'horizon et la tranche d'imposition. Le PER n'a de
-              sens que si la déduction vaut la peine et reste dans le plafond annuel (
-              {euros(plancherPer)} au minimum pour un salarié) ; le PEA suppose de ne pas toucher
-              à l'argent avant {dureePea} ans ; l'assurance-vie reste la plus souple. Les trois
-              profils de ce guide illustrent l'effet de l'âge, sans recommandation ni rendement
-              supposé.
+              <strong>L'essentiel :</strong> avant de choisir un produit pour vos {euros(capital)},
+              fixez une réserve de précaution (de {euros(reserve3)} à {euros(reserve6)} pour{" "}
+              {euros(depense)} de dépenses mensuelles, à titre de repère). Répartissez ensuite le
+              reste selon la date à laquelle vous en aurez besoin et votre tranche d'imposition. Le
+              PER n'a de sens que si la déduction vaut la peine et reste dans le plafond annuel
+              ({euros(plancherPer)} au minimum pour un salarié). Le PEA suppose de ne pas toucher à
+              l'argent avant {dureePea} ans. L'assurance-vie est la plus souple. Les trois profils
+              de ce guide montrent ce que l'âge change à la répartition.
             </p>
           </div>
 
@@ -152,52 +150,51 @@ export default function GuideInvestir50000Retraite() {
             <ol>
               <li><a href="#reserve">Faut-il d'abord garder une réserve sur ces {euros(capital)} ?</a></li>
               <li><a href="#etapes">Comment investir {euros(capital)} pour la retraite, étape par étape ?</a></li>
-              <li><a href="#arbitrage">PER, assurance-vie, PEA ou SCPI : que change votre situation ?</a></li>
-              <li><a href="#profils">Trois profils composites chiffrés</a></li>
+              <li><a href="#arbitrage">PER, assurance-vie, PEA ou SCPI : lequel pour quel besoin ?</a></li>
+              <li><a href="#profils">Trois profils fictifs chiffrés</a></li>
               <li><a href="#per">Peut-on verser tout sur un PER ? Les plafonds</a></li>
               <li><a href="#echelonner">Faut-il investir en une fois ou par versements échelonnés ?</a></li>
               <li><a href="#frais">Combien coûtent les frais ?</a></li>
               <li><a href="#fiscalite">Quelle fiscalité à la sortie ? Un exemple calculé</a></li>
               <li><a href="#documents">Documents, délais et check-list</a></li>
-              <li><a href="#tableau">Quand ça vaut le coup, quand éviter</a></li>
+              <li><a href="#tableau">Dans quels cas investir, dans quels cas attendre</a></li>
               <li><a href="#pieges">Pièges fréquents</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Ce qui change selon l'âge</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Prenons un cas composite, sans lien avec une personne réelle : une salariée de{" "}
-            {pB.age} ans reçoit {euros(capital)} (solde d'un héritage, prime de départ d'un ancien
-            employeur) et se demande comment en faire un vrai complément de retraite. Les
-            conseils qu'elle reçoit se contredisent : « mets tout sur un PER, tu paieras moins
-            d'impôt », « garde tout en assurance-vie, c'est disponible », « prends de la pierre
-            papier ». Chacun a un morceau de raison, et aucun ne regarde sa réserve, ses plafonds
-            ni son calendrier.
+            Prenons un cas fictif : une salariée de {pB.age} ans reçoit {euros(capital)} (solde d'un
+            héritage, prime de départ d'un ancien employeur) et veut en faire un complément de
+            retraite. Les conseils qu'elle reçoit se contredisent : « mets tout sur un PER, tu
+            paieras moins d'impôt », « garde tout en assurance-vie, c'est disponible », « prends de
+            la pierre papier ». Chacun a en partie raison, mais personne ne lui a demandé combien
+            elle garde de côté, quel est son plafond PER, ni quand elle aura besoin de l'argent.
           </p>
           <p>
-            {euros(capital)} est une somme qui se place bien, mais qui ne permet pas de tout
-            faire : les frais fixes et les plafonds pèsent plus lourd que sur un gros capital, et
-            une erreur de liquidité coûte cher. Ce guide donne la méthode pour une somme de cette
-            taille. Pour un montant double, voir plutôt{" "}
-            <a href="/guide/investir-100000-euros-pour-la-retraite">notre guide sur 100 000 €</a>
-            , et pour comparer les enveloppes entre elles,{" "}
-            <a href="/guide/meilleure-enveloppe-retraite">le comparatif des enveloppes retraite</a>.
+            Avec {euros(capital)}, vous avez accès à tous ces placements, mais vous ne pouvez pas
+            tout faire à la fois. Les frais fixes et les plafonds pèsent plus lourd que sur un gros
+            capital, et devoir revendre au mauvais moment coûte cher. Pour un montant double, voir
+            plutôt <a href="/guide/investir-100000-euros-pour-la-retraite">notre guide sur 100 000
+            €</a>. Pour comparer les placements entre eux, voir <a href="/guide/meilleure-enveloppe-retraite">le
+            comparatif des enveloppes retraite</a>.
           </p>
 
           <h2 id="reserve">Faut-il d'abord garder une réserve sur ces {euros(capital)} ?</h2>
           <p>
-            Oui, c'est la décision qui compte le plus. Une réserve de précaution évite de devoir
+            Oui, et c'est la décision qui compte le plus. Une réserve de précaution évite de devoir
             vendre un PEA après une baisse ou de racheter une assurance-vie au mauvais moment. Un
-            repère courant va de trois à six mois de dépenses : avec {euros(depense)} par mois,
-            cela représente de {euros(reserve3)} à {euros(reserve6)}, soit{" "}
+            repère courant va de trois à six mois de dépenses : avec {euros(depense)} par mois, cela
+            représente de {euros(reserve3)} à {euros(reserve6)}, soit{" "}
             {pct(r2((reserve3 / capital) * 100))} à {pct(r2((reserve6 / capital) * 100))} des{" "}
-            {euros(capital)}. Selon la stabilité de vos revenus et la présence d'un conjoint qui
-            travaille, vous irez vers le bas ou le haut de cette fourchette. Cette somme reste sur
-            des supports disponibles et sans exposition aux marchés financiers (livrets réglementés, par exemple, dans la limite de leurs plafonds) ; elle ne fait pas partie
-            de l'investissement retraite. Si vous avez un crédit à taux élevé, le rembourser est
-            une décision à comparer avant tout placement.
+            {euros(capital)}. Des revenus stables ou un conjoint qui travaille permettent de rester
+            en bas de cette fourchette ; dans le cas contraire, visez le haut. Cette somme reste sur
+            des supports disponibles et sans exposition aux marchés financiers (livrets réglementés,
+            par exemple, dans la limite de leurs plafonds) et ne fait pas partie de l'investissement
+            retraite. Si vous avez un crédit à taux élevé, comparez son remboursement avec tout
+            placement avant d'investir.
           </p>
 
           <h2 id="etapes">Comment investir {euros(capital)} pour la retraite, étape par étape ?</h2>
@@ -224,7 +221,7 @@ export default function GuideInvestir50000Retraite() {
               avant {dureeAv} ans, ou à la retraite.
             </li>
             <li>
-              <strong>Ouvrir les enveloppes retenues</strong> (voir{" "}
+              <strong>Ouvrir les comptes et contrats retenus</strong> (voir{" "}
               <a href="/guide/ouvrir-un-per-etapes-documents-delais">l'ouverture d'un PER</a> et{" "}
               <a href="/guide/comment-ouvrir-une-assurance-vie-etapes">celle d'une assurance-vie</a>
               ), puis échelonner les versements exposés aux marchés.
@@ -235,15 +232,14 @@ export default function GuideInvestir50000Retraite() {
             </li>
           </ol>
 
-          <h2 id="arbitrage">PER, assurance-vie, PEA ou SCPI : que change votre situation ?</h2>
+          <h2 id="arbitrage">PER, assurance-vie, PEA ou SCPI : lequel pour quel besoin ?</h2>
           <div className="table-scroll">
             <table>
               <thead>
                 <tr>
-                  <th>Enveloppe</th>
-                  <th>Intérêt principal</th>
+                  <th>Placement</th> <th>Intérêt principal</th>
                   <th>Contrainte</th>
-                  <th>Plutôt pertinente si…</th>
+                  <th>Plutôt adapté si…</th>
                 </tr>
               </thead>
               <tbody>
@@ -269,27 +265,25 @@ export default function GuideInvestir50000Retraite() {
                   <td>SCPI</td>
                   <td>Revenus potentiels, diversification immobilière</td>
                   <td>Frais d'entrée élevés, liquidité réduite, revenus non garantis</td>
-                  <td>une petite poche, après la réserve, sur un horizon long</td>
+                  <td>une petite part, après la réserve, sur un horizon long</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p>
-            Le choix entre PER et assurance-vie se joue surtout sur la tranche d'imposition et
-            l'âge : voir{" "}
-            <a href="/guide/per-ou-assurance-vie-selon-age-et-tmi">notre guide PER ou assurance-vie
-            selon l'âge et la TMI</a>. Pour savoir dans quel ordre retirer les sommes une fois
-            à la retraite, voir{" "}
-            <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a>.
+            Entre PER et assurance-vie, la tranche d'imposition et l'âge font l'essentiel de la
+            différence : voir <a href="/guide/per-ou-assurance-vie-selon-age-et-tmi">notre guide PER
+            ou assurance-vie selon l'âge et la TMI</a>. L'ordre dans lequel vous retirerez ces
+            sommes une fois à la retraite compte aussi, et nous l'expliquons dans le guide sur <a href="/guide/ordre-de-decaissement-retraite">l'ordre
+            de décaissement</a>.
           </p>
 
-          <h2 id="profils">Trois profils composites chiffrés</h2>
+          <h2 id="profils">Trois profils fictifs chiffrés</h2>
           <div className="note">
             <p>
-              Ces profils sont des composites pédagogiques, sans lien avec une personne réelle. Les
-              répartitions ne sont ni des recommandations ni des projections : aucun rendement
-              n'est supposé, et chaque enveloppe peut perdre de la valeur ou, pour le PER, bloquer
-              les sommes. La réserve est le reliquat des {euros(capital)}.
+              Ces trois profils sont fictifs et les répartitions ne sont pas des recommandations.
+              Nous ne supposons aucun rendement. Chaque placement peut perdre de la valeur ou, pour
+              le PER, bloquer les sommes. La réserve correspond à ce qui reste des {euros(capital)}.
             </p>
           </div>
           <div className="table-scroll">
@@ -366,31 +360,33 @@ export default function GuideInvestir50000Retraite() {
           </div>
           <h3>Profil 1, {pA.age} ans, TMI {pct(pA.tmi)} : pas de PER, priorité au long terme</h3>
           <p>
-            À {pct(pA.tmi)}, une déduction de PER rapporterait peu ; l'horizon de {pA.horizon} ans
-            avant le départ permet de loger l'essentiel sur un PEA ({euros(pA.pea)}), en acceptant
-            ses variations, et le reste sur une assurance-vie qui atteindra {dureeAv} ans à{" "}
-            {pA.ageAv} ans.
+            À {pct(pA.tmi)}, une déduction de PER rapporterait peu, et ce profil s'en passe. Avec{" "}
+            {pA.horizon} ans avant le départ, il peut placer la plus grosse part sur un PEA
+            ({euros(pA.pea)}), en acceptant ses variations, et le reste sur une assurance-vie qui
+            atteindra {dureeAv} ans à {pA.ageAv} ans.
           </p>
-          <h3>Profil 2, {pB.age} ans, TMI {pct(pB.tmi)} : PER mesuré, immobilier en petite poche</h3>
+          <h3>Profil 2, {pB.age} ans, TMI {pct(pB.tmi)} : PER mesuré, un peu d'immobilier</h3>
           <p>
             Avec {pB.horizon} ans d'horizon et une TMI de {pct(pB.tmi)}, {euros(pB.per)} sur un
             PER économisent {euros(pB.economiePer)} d'impôt à l'entrée. Si la TMI à la sortie est de{" "}
             {pct(H.tmiSortieHypothese)}, l'impôt sur ces versements sera de{" "}
             {euros(pB.impotSortieSiBasse)} ; si elle reste à {pct(pB.tmi)}, de{" "}
-            {euros(pB.impotSortieSiIdentique)} : l'avantage est un décalage, pas un gain acquis.
-            Une petite poche de SCPI ({euros(pB.scpi)}) diversifie sans concentrer.
+            {euros(pB.impotSortieSiIdentique)}, soit autant que l'économie de départ. L'impôt est
+            donc surtout reporté, et le gain dépend de la baisse de la TMI. Une petite part de SCPI
+            ({euros(pB.scpi)}) ajoute de l'immobilier sans y concentrer l'épargne.
           </p>
           <h3>Profil 3, {pC.age} ans, TMI {pct(pC.tmi)} : réserve plus large, PER rapide</h3>
           <p>
             À {pC.horizon} ans du départ, la réserve monte à {fmt(pC.moisReserve)} mois de
             dépenses. L'assurance-vie ouverte aujourd'hui n'atteindra {dureeAv} ans qu'à{" "}
-            {pC.ageAv} ans, après le départ : elle sert surtout à organiser la transmission et la
-            souplesse. Le PER ({euros(pC.per)}) s'étale sur {pC.anneesPer} ans de plafond.
+            {pC.ageAv} ans, après le départ : elle sert surtout à préparer la transmission et à
+            garder de l'argent accessible. Le versement sur le PER ({euros(pC.per)}) s'étale sur{" "}
+            {pC.anneesPer} ans de plafond.
           </p>
 
           <h2 id="per">Peut-on verser tout sur un PER ? Les plafonds</h2>
           <p>
-            Non, pas en une fois. La déduction annuelle est limitée à {PER_PLAFOND.tauxRevenusActivite} %
+            Non, pas en une fois si vous voulez tout déduire. La déduction annuelle est limitée à {PER_PLAFOND.tauxRevenusActivite} %
             des revenus d'activité nets de frais de l'année précédente, dans la limite de{" "}
             {PER_PLAFOND.multiplePassMaximum} fois le plafond de la sécurité sociale, avec un
             plancher de {PER_PLAFOND.tauxPlancherPass} % de ce plafond, soit {euros(plancherPer)}. Avec{" "}
@@ -405,26 +401,26 @@ export default function GuideInvestir50000Retraite() {
 
           <h2 id="echelonner">Faut-il investir en une fois ou par versements échelonnés ?</h2>
           <p>
-            Pour {euros(capital)}, l'échelonnement concerne surtout les poches exposées aux marchés.
-            Le profil 2 peut ainsi verser {euros(pB.pea)} sur son PEA en {H.echelonnementMois} mensualités
-            de {euros(mensualitePea)}. Cela limite le risque d'entrer d'un coup au plus haut, sans
-            l'éliminer ni garantir un meilleur résultat : si les marchés montent pendant
-            l'échelonnement, la part encore en attente en profite moins. Les sommes en attente
-            restent sur la réserve ou un support disponible. Pour le PER, l'échelonnement est de
-            toute façon imposé par le plafond.
+            L'échelonnement concerne surtout les sommes exposées aux marchés. Le profil 2 peut ainsi
+            verser {euros(pB.pea)} sur son PEA en {H.echelonnementMois} mensualités de{" "}
+            {euros(mensualitePea)}. Il limite le risque d'entrer d'un coup au plus haut, sans
+            l'éliminer ni garantir un meilleur résultat : si les marchés montent entre-temps, la
+            part encore en attente en profite moins. En attendant, l'argent reste avec la réserve ou
+            sur un support disponible. Pour le PER, c'est le plafond qui oblige à étaler les
+            versements.
           </p>
 
           <h2 id="frais">Combien coûtent les frais ?</h2>
           <p>
             Sur un capital de cette taille, les frais fixes et les frais d'entrée pèsent plus lourd.
-            Les montants ci-dessous sont des ordres de grandeur issus des fourchettes du site, pas
-            des offres réelles.
+            Les montants ci-dessous sont calculés à partir des fourchettes de frais utilisées sur ce
+            site et ne correspondent pas à l'offre d'un établissement précis.
           </p>
           <div className="table-scroll">
             <table>
               <thead>
                 <tr>
-                  <th>Poche du profil 2</th>
+                  <th>Placement du profil 2</th>
                   <th>Calcul</th>
                   <th>Coût</th>
                 </tr>
@@ -459,28 +455,24 @@ export default function GuideInvestir50000Retraite() {
             </table>
           </div>
           <p>
-            Lecture : une même assurance-vie peut coûter {euros(part(pB.av, net.gestionAnnuelle.min))} ou{" "}
-            {euros(part(pB.av, bq.gestionAnnuelle.max))} par an selon l'offre, hors frais des
-            supports. Pour une SCPI, l'essentiel du coût est payé dès l'entrée, d'où l'intérêt d'un
-            horizon long. Comparer, c'est lire la grille tarifaire avant de signer. À titre
-            d'information, le site partenaire du réseau{" "}
-            <a href="https://scpirentable.fr" target="_blank" rel="noopener">
-              scpirentable.fr
-            </a>{" "}
+            La même somme en assurance-vie peut coûter {euros(part(pB.av, net.gestionAnnuelle.min))}{" "}
+            ou {euros(part(pB.av, bq.gestionAnnuelle.max))} par an selon l'offre, hors frais des
+            supports. Lisez la grille tarifaire avant de signer. Pour une SCPI, la plus grande
+            partie du coût est payée dès l'entrée, d'où l'intérêt d'un horizon long. À titre
+            d'information, le site partenaire du réseau <a href="https://scpirentable.fr" target="_blank" rel="noopener">scpirentable.fr</a>{" "}
             propose une analyse dédiée aux SCPI.
           </p>
 
           <h2 id="fiscalite">Quelle fiscalité à la sortie ? Un exemple calculé</h2>
           <p>
-            Prenons un retrait qui comprend {euros(gains)} de gains (hypothèse de calcul, pas un
-            rendement attendu), pour une personne seule.
+            Prenons un retrait qui comprend {euros(gains)} de gains, pour une personne seule. Ce
+            montant est une hypothèse de calcul et ne préjuge d'aucun rendement.
           </p>
           <div className="table-scroll">
             <table>
               <thead>
                 <tr>
-                  <th>Enveloppe</th>
-                  <th>Calcul sur {euros(gains)} de gains</th>
+                  <th>Placement</th> <th>Calcul sur {euros(gains)} de gains</th>
                   <th>Impôt et prélèvements</th>
                 </tr>
               </thead>
@@ -507,38 +499,38 @@ export default function GuideInvestir50000Retraite() {
             </table>
           </div>
           <p>
-            Ce tableau montre l'intérêt des enveloppes, pas leur supériorité : l'abattement de{" "}
-            {euros(FISCALITE.avAbattementAnnuelSeul)} joue ici à plein parce que les gains sont
-            faibles, et la part des primes versées au-delà de {euros(AV_RACHAT.seuilPrimesTauxReduit)} est
-            traitée à part. Le PER obéit à une autre logique : les versements déduits sont imposés à
-            la sortie (voir{" "}
-            <a href="/guide/fiscalite-sortie-per">la fiscalité de sortie du PER</a>). Les taux sont
-            ceux en vigueur en {maj}, à vérifier au moment de la sortie.
+            L'assurance-vie s'en sort bien ici parce que les gains sont faibles : l'abattement de{" "}
+            {euros(FISCALITE.avAbattementAnnuelSeul)} joue à plein. Avec des gains plus élevés,
+            l'écart se réduirait, et la part des primes versées au-delà de{" "}
+            {euros(AV_RACHAT.seuilPrimesTauxReduit)} est traitée à part. Le PER suit une autre
+            logique, puisque les versements déduits sont imposés à la sortie (voir <a href="/guide/fiscalite-sortie-per">la
+            fiscalité de sortie du PER</a>). Les taux sont ceux en vigueur en {maj} : vérifiez-les
+            au moment de la sortie.
           </p>
 
           <h2 id="documents">Documents, délais et check-list</h2>
           <p>
-            Pour chaque enveloppe : pièce d'identité, justificatif de domicile, RIB, et un
-            justificatif d'origine des fonds pour une somme de cette taille (acte notarié,
-            attestation de prime). Un PER, une assurance-vie ou un PEA en ligne s'ouvrent en
-            quelques jours à quelques semaines ; le PER se déduit sur l'avis d'impôt de l'année
-            suivante.
+            Pour chaque ouverture, on vous demandera une pièce d'identité, un justificatif de
+            domicile, un RIB et, pour une somme de cette taille, un justificatif d'origine des fonds
+            (acte notarié, attestation de prime). Un PER, une assurance-vie ou un PEA en ligne
+            s'ouvrent en quelques jours à quelques semaines. Le versement sur le PER se déduit sur
+            l'avis d'impôt de l'année suivante. Avant de signer, vérifiez que :
           </p>
           <ul>
-            <li>La réserve est chiffrée et placée sur un support disponible.</li>
-            <li>Le plafond PER disponible a été lu avant de décider du versement.</li>
-            <li>Chaque poche a un horizon et une date d'usage.</li>
-            <li>Les frais de chaque offre ont été chiffrés pour la somme réellement placée.</li>
-            <li>Les versements exposés aux marchés sont échelonnés.</li>
-            <li>Le risque de perte en capital a été compris, enveloppe par enveloppe.</li>
+            <li>la réserve est chiffrée et placée sur un support disponible ;</li>
+            <li>vous avez lu votre plafond PER disponible avant de décider du versement ;</li>
+            <li>chaque somme a un horizon et une date d'usage ;</li>
+            <li>les frais de chaque offre ont été chiffrés pour la somme réellement placée ;</li>
+            <li>les versements exposés aux marchés sont échelonnés ;</li>
+            <li>vous avez compris le risque de perte en capital de chaque placement.</li>
           </ul>
 
-          <h2 id="tableau">Quand ça vaut le coup, quand éviter</h2>
+          <h2 id="tableau">Dans quels cas investir, dans quels cas attendre</h2>
           <div className="table-scroll">
             <table>
               <thead>
                 <tr>
-                  <th>Cette démarche vaut le coup si…</th>
+                  <th>Vous pouvez investir si…</th>
                   <th>Mieux vaut éviter ou différer si…</th>
                 </tr>
               </thead>
@@ -552,15 +544,15 @@ export default function GuideInvestir50000Retraite() {
                   <td>la TMI est faible, ou le plafond est déjà consommé</td>
                 </tr>
                 <tr>
-                  <td>l'horizon dépasse {dureePea} ans pour la poche PEA</td>
+                  <td>l'horizon dépasse {dureePea} ans pour la part en PEA</td>
                   <td>vous aurez besoin de l'argent dans moins de deux ou trois ans</td>
                 </tr>
                 <tr>
-                  <td>vous comparez au moins deux offres par enveloppe</td>
+                  <td>vous comparez au moins deux offres par placement</td>
                   <td>une offre promet un rendement ou une défiscalisation garantis</td>
                 </tr>
                 <tr>
-                  <td>la poche immobilière reste petite, après la réserve</td>
+                  <td>la part immobilière reste petite, après la réserve</td>
                   <td>tout le capital irait sur une seule SCPI ou un seul bien</td>
                 </tr>
               </tbody>
@@ -570,11 +562,12 @@ export default function GuideInvestir50000Retraite() {
           <h2 id="pieges">Pièges fréquents</h2>
           <ul>
             <li>
-              <strong>Investir la réserve :</strong> on vend alors au pire moment.
+              <strong>Investir la réserve :</strong> au premier imprévu, il faut vendre, parfois au
+              pire moment.
             </li>
             <li>
-              <strong>Verser sur un PER pour la seule déduction :</strong> l'impôt est reporté,
-              pas supprimé, et les sommes sont bloquées.
+              <strong>Verser sur un PER pour la seule déduction :</strong> l'impôt est reporté à la
+              sortie, et les sommes sont bloquées d'ici là.
             </li>
             <li>
               <strong>Ignorer le plafond :</strong> une partie du versement peut ne pas être
@@ -598,71 +591,71 @@ export default function GuideInvestir50000Retraite() {
           <h3>Comment investir 50 000 euros pour sa retraite ?</h3>
           <p>
             Commencez par la réserve de précaution, lisez votre tranche d'imposition et votre
-            plafond PER, puis répartissez le reste selon l'horizon entre PER, assurance-vie, PEA
-            et, éventuellement, une petite poche immobilière. Il n'existe pas de répartition
-            unique : elle dépend de votre âge, de votre TMI et de votre tolérance au risque.
+            plafond PER, puis répartissez le reste selon l'horizon entre PER, assurance-vie, PEA et,
+            éventuellement, une petite part d'immobilier. La bonne répartition n'est pas la même à{" "}
+            {pA.age} et à {pC.age} ans, et elle change aussi avec votre TMI et les baisses que vous
+            êtes prêt à supporter.
           </p>
 
           <h3>Où placer 50 000 euros sans risque ?</h3>
           <p>
             Aucun placement n'est sans risque à tous égards. Les livrets et les fonds en euros
             n'exposent pas le capital aux marchés (sous réserve des garanties de chaque
-            établissement), mais leur rendement peut ne pas compenser l'inflation. Pour la retraite,
-            le risque se juge sur l'horizon : voir{" "}
-            <a href="/guide/pourquoi-votre-assurance-vie-rapporte-peu">pourquoi une assurance-vie
-            rapporte peu</a>.
+            établissement), mais leur rendement peut ne pas compenser l'inflation. Plus la retraite
+            est loin, plus ce point pèse : voir <a href="/guide/pourquoi-votre-assurance-vie-rapporte-peu">pourquoi
+            une assurance-vie rapporte peu</a>.
           </p>
 
           <h3>Investir 50 000 euros en bourse : PEA ou compte-titres ?</h3>
           <p>
-            Le PEA est la première enveloppe à regarder pour des actions européennes sur plus de{" "}
-            {dureePea} ans, en raison de l'absence d'impôt sur le revenu sur les gains après ce
-            délai. Le compte-titres ordinaire n'a pas de plafond ni de blocage, mais il est taxé
-            à chaque cession. Voir{" "}
+            Pour des actions européennes gardées plus de {dureePea} ans, regardez d'abord le PEA :
+            passé ce délai, les gains ne supportent pas d'impôt sur le revenu. Le compte-titres
+            ordinaire n'a ni plafond ni blocage, mais il est taxé à chaque cession. Voir{" "}
             <a href="/guide/pea-en-ligne-comment-choisir-pour-la-retraite">le guide du PEA en ligne</a>.
           </p>
 
           <h3>Investir 50 000 euros en SCPI : est-ce une bonne idée ?</h3>
           <p>
-            Cela dépend du reste de votre patrimoine. Placer toute la somme sur des parts de SCPI
-            concentre le risque et immobilise le capital ; une poche limitée peut diversifier. Voir{" "}
+            Pas pour la totalité. Placer toute la somme sur des parts de SCPI concentre le risque et
+            immobilise le capital. Une part limitée peut diversifier, surtout si vous n'avez pas
+            déjà beaucoup d'immobilier. Voir{" "}
             <a href="/guide/comment-choisir-une-scpi-checklist">la check-list pour choisir une SCPI</a>.
           </p>
 
           <h3>Investir 50 000 euros en assurance-vie : quels avantages ?</h3>
           <p>
-            Souplesse des retraits, fiscalité allégée après {dureeAv} ans, transmission organisée
-            par la clause bénéficiaire. Les frais et la qualité des supports varient beaucoup : voir{" "}
+            Vous retirez quand vous voulez, la fiscalité s'allège après {dureeAv} ans et la clause
+            bénéficiaire organise la transmission. Les frais et la qualité des supports varient beaucoup : voir{" "}
             <a href="/guide/meilleure-assurance-vie-retraite">notre comparatif des critères</a>.
           </p>
 
           <h3>Que faire de 50 000 euros à 55 ou 60 ans pour la retraite ?</h3>
           <p>
-            L'horizon se raccourcit : on augmente la réserve, on regarde les seuils de {dureePea} et{" "}
-            {dureeAv} ans, et on utilise le PER s'il reste utile à la TMI. Le profil 3 de ce guide
-            illustre la démarche, sans constituer une recommandation.
+            L'horizon se raccourcit : on augmente la réserve, on regarde à quel âge tomberont les
+            seuils de {dureePea} et {dureeAv} ans, et on utilise le PER si la TMI le justifie
+            encore. Le profil 3 de ce guide en donne un exemple chiffré.
           </p>
 
           <h3>Faut-il investir ses 50 000 euros d'un seul coup ?</h3>
           <p>
-            Pas nécessairement : l'échelonnement limite le risque d'un mauvais point d'entrée sur
-            les marchés, sans le supprimer. Il ne s'applique pas à la réserve.
+            Pas nécessairement. Étaler les versements limite le risque d'un mauvais point d'entrée
+            sur les marchés, sans le supprimer. La réserve, elle, se place tout de suite.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Ce qui change selon l'âge</h2>
           <p>
-            Pour {euros(capital)}, la méthode compte plus que le produit : réserve d'abord, plafond
-            PER lu avant de verser, horizon par poche, frais chiffrés, versements échelonnés. Les
-            trois profils montrent que la même somme se répartit différemment à {pA.age}, {pB.age} et{" "}
-            {pC.age} ans, et que l'avantage fiscal d'un PER est un report plus qu'un gain.
+            La même somme ne se répartit pas de la même façon à {pA.age}, {pB.age} et {pC.age} ans.
+            Le plus jeune se passe du PER et compte sur la durée, le deuxième l'utilise en visant
+            une TMI plus basse à la retraite, le troisième garde davantage d'argent disponible. Dans
+            les trois cas, la réserve passe avant le reste et le plafond PER se vérifie avant de
+            verser.
           </p>
           <p>
             Pour la vue d'ensemble, voir{" "}
             <a href="/guide/preparer-sa-retraite-guide-complet">le guide complet pour préparer sa
-            retraite</a> et <a href="/strategies/per">la stratégie PER</a>. Pour confronter ces
-            pistes à votre situation, le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à poser le
-            cadre avant de décider.
+            retraite</a> et <a href="/strategies/per">la stratégie PER</a>. Et si vous hésitez sur
+            la répartition, le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>{" "}
+            permet d'en parler avec nous avant de décider.
           </p>
 
           <h2 id="aller-plus-loin">Pour aller plus loin</h2>
@@ -688,16 +681,14 @@ export default function GuideInvestir50000Retraite() {
 
           <div className="note">
             <p>
-              Cette analyse est générale et ne constitue pas un conseil personnalisé : elle se
-              limite à une piste de réflexion à examiner cas par cas. Les règles, plafonds et
-              taux cités sont ceux en vigueur en {maj} et peuvent évoluer. Les profils sont des
-              composites pédagogiques, sans lien avec un cas réel, et aucun rendement n'est promis.
-              Tout investissement comporte un risque de perte en capital ; les performances passées
-              ne préjugent pas des performances futures.
+              Cette analyse est générale et ne constitue pas un conseil personnalisé. Les règles,
+              plafonds et taux cités sont ceux en vigueur en {maj} et peuvent évoluer. Tout
+              investissement comporte un risque de perte en capital ; les performances passées ne
+              préjugent pas des performances futures.
             </p>
           </div>
           <p>
-            Pour situer ces choix dans une démarche globale, consultez la page{" "}
+            Pour replacer ces choix dans l'ensemble de votre préparation, consultez la page{" "}
             <a href="/retraite-par-capitalisation">retraite par capitalisation</a>, puis estimez
             votre besoin avec le <a href="/simulateur-retraite">simulateur retraite</a>. Selon votre
             statut, les règles et plafonds diffèrent : voir nos espaces{" "}

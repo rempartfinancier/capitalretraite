@@ -1,5 +1,5 @@
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
-import { IMMO, IMMO_EXEMPLES, FISCALITE, euros, pct } from "../components/hypotheses.js";
+import { IMMO, IMMO_EXEMPLES, euros, pct } from "../components/hypotheses.js";
 
 // ---- Paramètres : tout vient de hypotheses.js ----
 const D = IMMO.demembrement;
@@ -96,11 +96,11 @@ export default function GuideDemembrementRetraite() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Immobilier · transmission</span>
+          <span className="eyebrow">Immobilier et transmission</span>
           <h1>Démembrement et nue-propriété : comment s'en servir pour préparer sa retraite ?</h1>
           <p className="sub">
-            Usufruit, nue-propriété, usufruit temporaire : ce que ces montages font, et ce qu'ils ne
-            font pas. Mis à jour le {IMMO.maj}.
+            Le barème fiscal, une donation chiffrée et les limites de l'usufruit temporaire et de la
+            nue-propriété de SCPI. Mis à jour le {IMMO.maj}.
           </p>
         </div>
       </section>
@@ -115,29 +115,27 @@ export default function GuideDemembrementRetraite() {
               valeur du bien : c'est sur cette base que sont calculés les droits de donation. Dans
               l'exemple de cette page, la donation avec réserve d'usufruit d'un bien de{" "}
               {euros(E.valeurBien)} réduit les droits de {euros(droitsPPTotal)} à{" "}
-              {euros(droitsNPTotal)}. Le démembrement organise surtout une transmission ; il ne crée
+              {euros(droitsNPTotal)}. Le démembrement sert surtout à transmettre ; il ne crée
               ni revenu ni capital supplémentaire.
             </p>
           </div>
 
           <p>
-            Le mot « démembrement » revient dans les brochures de gestion de patrimoine, souvent
-            associé à des promesses de fiscalité allégée. Derrière lui, il y a pourtant une idée
-            simple : un bien immobilier a deux « faces », et on peut les partager.
+            Les brochures de gestion de patrimoine associent volontiers le démembrement à une
+            fiscalité allégée. Le principe est simple : la propriété d'un bien immobilier se
+            compose de deux droits, et on peut les répartir entre deux personnes.
           </p>
           <p>
-            Prenons une situation illustrative et composite, qui ne correspond à aucun cas réel :
-            Michel, {E.ageDonateur} ans, retraité, possède un bien locatif de {euros(E.valeurBien)}.
-            Il a {E.nombreEnfants} enfants, ne veut pas se priver des loyers de son vivant, mais
-            souhaite alléger la facture fiscale de sa transmission. Un autre lecteur, plus jeune,
-            s'interroge sur l'achat de la nue-propriété de parts de SCPI pour se constituer un
-            patrimoine sans revenu imposable pendant la durée du démembrement. Les deux utilisent le
-            même mécanisme, avec des objectifs et des risques très différents.
+            Prenons un personnage fictif. Michel, {E.ageDonateur} ans, retraité, possède un bien
+            locatif de {euros(E.valeurBien)}. Il a {E.nombreEnfants} enfants et veut garder ses
+            loyers de son vivant, tout en réduisant les droits que ses enfants paieront. Un
+            acheteur plus jeune peut utiliser le même mécanisme autrement : il acquiert la
+            nue-propriété de parts de SCPI pour se constituer un patrimoine, sans revenu imposable
+            tant que dure le démembrement. Leurs objectifs et leurs risques n'ont pas grand-chose en
+            commun, et nous traitons les deux cas.
           </p>
           <p>
-            Cet article explique le principe, le barème, les deux usages les plus courants à
-            l'approche de la retraite, et leurs limites. Il ne remplace pas l'avis d'un notaire,
-            indispensable pour toute donation.
+            Pour toute donation, l'avis d'un notaire reste indispensable.
           </p>
 
           <div className="sommaire">
@@ -154,7 +152,7 @@ export default function GuideDemembrementRetraite() {
               <li><a href="#erreurs">Quelles erreurs éviter ?</a></li>
               <li><a href="#sens">Dans quels cas le démembrement peut-il avoir du sens ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Par où commencer ?</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
@@ -167,13 +165,13 @@ export default function GuideDemembrementRetraite() {
             l'usufruit dure. Réunies, les deux forment la <strong>pleine propriété</strong>.
           </p>
           <p>
-            Un démembrement peut naître de deux façons. Soit un propriétaire donne ou vend l'une
-            des deux parts et garde l'autre (par exemple : il donne la nue-propriété à ses enfants et
-            conserve l'usufruit). Soit un acheteur acquiert seulement l'une des deux parts. Dans les
-            deux cas, l'usufruit s'éteint un jour, à une date fixée à l'avance ou au décès de
-            l'usufruitier, et le nu-propriétaire retrouve alors la pleine propriété. L'
+            Un démembrement naît de deux façons. Un propriétaire peut donner ou vendre l'une des deux
+            parts et garder l'autre : il donne par exemple la nue-propriété à ses enfants et conserve
+            l'usufruit. Un acheteur peut aussi n'acquérir que l'une des deux. Dans les deux cas,
+            l'usufruit s'éteint un jour, à une date fixée à l'avance ou au décès de l'usufruitier, et
+            le nu-propriétaire retrouve alors la pleine propriété. L'
             <a href="#sources">article 1133 du CGI</a> prévoit que cette extinction ne donne pas
-            lieu à une taxation supplémentaire : c'est le cœur de l'intérêt fiscal du dispositif.
+            lieu à une taxation supplémentaire. L'intérêt fiscal du démembrement vient de là.
           </p>
 
           <h2 id="bareme">Comment le fisc valorise-t-il l'usufruit et la nue-propriété ?</h2>
@@ -205,24 +203,22 @@ export default function GuideDemembrementRetraite() {
             </table>
           </div>
           <p>
-            Ce barème est forfaitaire : il ignore l'état de santé réel de l'usufruitier et la
-            valeur de marché des deux parts. Il sert de base fiscale, pas de prix. Lors d'une vente
-            de nue-propriété entre particuliers ou d'un achat en SCPI, le prix se négocie
-            séparément, et peut s'écarter de ce barème.
+            Ce barème est forfaitaire. Il ignore l'état de santé de l'usufruitier et la valeur de
+            marché des deux parts, et ne sert qu'à calculer l'impôt. Lors d'une vente de
+            nue-propriété entre particuliers ou d'un achat en SCPI, le prix se négocie séparément et
+            peut s'en écarter.
           </p>
 
           <h2 id="donation">Que donne une donation avec réserve d'usufruit ?</h2>
           <p>
-            Le donateur donne la nue-propriété à ses enfants et se réserve l'usufruit. Les droits de
-            donation se calculent alors sur la seule valeur de la nue-propriété, appréciée au barème
-            de l'article 669 le jour de la donation, et non sur la pleine propriété. À son décès,
-            l'usufruit s'éteint et les enfants deviennent pleins propriétaires sans nouvelle taxation
-            sur cette part.
+            Vous donnez la nue-propriété à vos enfants et vous vous réservez l'usufruit. Les droits de
+            donation se calculent alors sur la seule valeur de la nue-propriété, fixée par le barème
+            de l'article 669 au jour de la donation. À votre décès, l'usufruit s'éteint et vos
+            enfants deviennent pleins propriétaires sans nouvelle taxation sur cette part.
           </p>
           <div className="note">
             <p>
-              Exemple purement illustratif, composite, sans lien avec un cas réel. Hypothèses :
-              bien de {euros(E.valeurBien)} en pleine propriété ; donateur de {E.ageDonateur} ans
+              Hypothèses de l'exemple : bien de {euros(E.valeurBien)} en pleine propriété ; donateur de {E.ageDonateur} ans
               (tranche « {tranche.age} » : usufruit à {pct(partUsufruit)}, nue-propriété à{" "}
               {pct(partNuePropriete)}) ; {E.nombreEnfants} enfants, à parts égales ; un seul parent
               donateur ; abattement en ligne directe de {euros(D.abattementEnfant)} par parent et par
@@ -247,8 +243,8 @@ export default function GuideDemembrementRetraite() {
             </li>
           </ol>
           <p>
-            Comparons avec la donation du même bien en pleine propriété, dans les mêmes conditions :
-            chaque enfant reçoit {euros(parEnfantPP)}, soit {euros(taxablePP)} imposables après
+            Si Michel donnait le même bien en pleine propriété, dans les mêmes conditions, chaque
+            enfant recevrait {euros(parEnfantPP)}, soit {euros(taxablePP)} imposables après
             abattement, et {eurosPrecis(droitsPPParEnfant)} de droits.
           </p>
           <div className="table-scroll">
@@ -296,40 +292,39 @@ export default function GuideDemembrementRetraite() {
           </div>
           <p>
             Dans cet exemple, l'écart est de <strong>{eurosPrecis(economie)}</strong> de droits.
-            L'économie vient de deux effets cumulés : l'assiette est réduite par le barème, et
-            l'abattement absorbe tout ou partie de ce qui reste. Elle n'a rien de systématique : avec
-            une valeur plus faible, l'abattement seul peut déjà suffire en pleine propriété ; avec
-            un donateur plus jeune, la nue-propriété vaut moins, mais l'usufruit réservé dure
-            statistiquement plus longtemps.
+            Le barème réduit la valeur taxée, puis l'abattement absorbe tout ou partie de ce qui
+            reste. Le gain varie beaucoup d'une famille à l'autre. Avec un bien de moindre valeur,
+            l'abattement peut déjà suffire en pleine propriété. Avec un donateur plus jeune, la
+            nue-propriété vaut moins, mais l'usufruit réservé dure statistiquement plus longtemps.
           </p>
           <div className="note">
             <p>
-              Cet exemple ignore volontairement les frais de notaire et les émoluments de la
-              donation, l'évolution de la valeur du bien entre la donation et le décès (le barème
-              fige la valeur au jour de l'acte), les donations antérieures qui auraient déjà
-              consommé tout ou partie de l'abattement (renouvelable tous les {D.renouvellementAnnees}{" "}
+              Ce calcul laisse de côté les frais de notaire et les émoluments de la donation,
+              l'évolution de la valeur du bien entre la donation et le décès (la valeur retenue est
+              celle du jour de l'acte), les donations antérieures qui auraient déjà consommé tout ou
+              partie de l'abattement (renouvelable tous les {D.renouvellementAnnees}{" "}
               ans), la situation du second parent, et les cas où les enfants sont de rangs ou de
-              situations différentes. Il s'agit d'un ordre de grandeur pédagogique, pas d'un devis.
-              Les montants d'abattement et les tranches du barème sont ceux publiés au {IMMO.maj}
+              situations différentes. Seul un notaire peut établir le montant exact.
+              Les montants d'abattement et les tranches du barème sont ceux publiés au {IMMO.maj}{" "}
               (fiches F14203 et F14205 de Service-Public).
             </p>
           </div>
           <p>
-            Pour replacer la donation parmi les autres outils de transmission (assurance-vie,
-            don familial de sommes d'argent), voir notre guide{" "}
+            La donation se combine avec d'autres façons de transmettre, comme l'assurance-vie ou le don
+            familial de sommes d'argent. Nous les comparons dans le guide{" "}
             <a href="/guide/donation-ou-assurance-vie-transmission">
               donation ou assurance-vie : quel dosage pour transmettre ?
             </a>
-            . Pour l'articulation avec le PER, voir{" "}
+            . Si vous hésitez avec un PER, lisez{" "}
             <a href="/guide/per-ou-immobilier-locatif">PER ou immobilier locatif</a>.
           </p>
 
           <h2 id="ifi-revenus">Qui perçoit les revenus et déclare le bien à l'IFI ?</h2>
           <p>
             Pendant le démembrement, l'<strong>usufruitier</strong> perçoit les loyers (ou habite le
-            bien) et les déclare. C'est tout l'attrait de la donation avec réserve d'usufruit pour un
-            retraité : il garde son revenu et son logement. Les charges d'entretien courant lui
-            reviennent aussi, les grosses réparations relevant en principe du nu-propriétaire,
+            bien) et les déclare. Voilà pourquoi la donation avec réserve d'usufruit attire les
+            retraités : ils gardent leur revenu et leur logement. L'usufruitier paie aussi
+            l'entretien courant. Les grosses réparations relèvent en principe du nu-propriétaire,
             sauf convention contraire à faire préciser dans l'acte.
           </p>
           <p>
@@ -338,8 +333,8 @@ export default function GuideDemembrementRetraite() {
             CGI), et le nu-propriétaire n'a en principe rien à déclarer, sauf cas particuliers. Cette
             règle n'a d'effet que si le patrimoine immobilier net du foyer franchit le seuil
             d'assujettissement, de {euros(F.ifiSeuilAssujettissement)} au 1er janvier, le barème ne
-            commençant qu'au-delà de {euros(F.ifiSeuilBareme)}. Elle ne concerne donc qu'une minorité
-            de lecteurs, mais elle compte : donner la nue-propriété ne retire pas le bien de
+            commençant qu'au-delà de {euros(F.ifiSeuilBareme)}. Peu de foyers sont donc concernés, mais
+            ceux qui le sont doivent le savoir : donner la nue-propriété ne retire pas le bien de
             l'assiette IFI du donateur tant qu'il en garde l'usufruit. Les exceptions prévues par
             le texte (certains usufruits légaux, par exemple) se vérifient dans la doctrine
             administrative (BOFiP) ou avec un notaire.
@@ -362,9 +357,9 @@ export default function GuideDemembrementRetraite() {
               avant toute donation tardive ou en cas de maladie.
             </li>
             <li>
-              <strong>Le besoin de revenus futur.</strong> Se dessaisir d'une part de sa
-              pleine propriété réduit sa liberté de vendre. Un retraité qui devrait financer une
-              dépendance ou un changement de vie aura besoin de l'accord de ses enfants.
+              <strong>Vos besoins futurs.</strong> Après la donation, vous n'êtes plus libre de vendre
+              seul. S'il faut un jour financer une dépendance ou un changement de vie avec ce bien,
+              vous aurez besoin de l'accord de vos enfants.
             </li>
             <li>
               <strong>L'égalité entre enfants.</strong> Le barème fige la valeur au jour de la
@@ -377,7 +372,8 @@ export default function GuideDemembrementRetraite() {
 
           <h2 id="temporaire">Comment fonctionne l'usufruit temporaire ?</h2>
           <p>
-            Un usufruit peut être limité à une durée fixe plutôt qu'à la vie de l'usufruitier. Le
+            Un usufruit peut porter sur une durée fixe au lieu de courir jusqu'au décès de
+            l'usufruitier. Le
             barème fiscal de l'article 669 le valorise alors à {pct(D.usufruitTemporairePar10Ans)} de
             la pleine propriété par période de {PERIODE_ANS} ans <em>entière</em>, sans prise en
             compte des fractions. À l'extinction de la durée prévue, le nu-propriétaire retrouve la
@@ -413,18 +409,17 @@ export default function GuideDemembrementRetraite() {
           </p>
           <div className="note">
             <p>
-              <strong>Valeur fiscale n'est pas prix de marché.</strong> Le barème sert à calculer
-              des droits ; le prix auquel un usufruit temporaire s'achète ou se vend se négocie en
-              fonction des revenus attendus, de la durée et des conditions de marché. Les deux
-              peuvent différer sensiblement. Cette page ne chiffre volontairement aucun prix de
-              marché.
+              <strong>Le prix de marché est un autre chiffre.</strong> Le barème sert à calculer
+              des droits. Le prix auquel un usufruit temporaire s'achète ou se vend se négocie en
+              fonction des revenus attendus, de la durée et des conditions de marché, et peut s'en
+              écarter sensiblement. Nous n'en chiffrons aucun ici.
             </p>
           </div>
           <p>
-            Ce que cela signifie concrètement pour un épargnant : l'usufruit temporaire procure un{" "}
-            <strong>revenu pour une période donnée</strong>, puis <strong>plus rien</strong>. Il n'y
-            a pas de capital à récupérer à l'échéance : le prix payé se « consomme » au fil des
-            loyers perçus. Un revenu qui s'arrête à date fixe ne remplace pas un capital.
+            Pour celui qui l'achète, l'usufruit temporaire procure un{" "}
+            <strong>revenu pour une période donnée</strong>, puis <strong>plus rien</strong>. Le prix
+            payé se consomme au fil des loyers perçus, et il n'y a aucun capital à récupérer à
+            l'échéance.
           </p>
 
           <h2 id="scpi">Acheter la nue-propriété de SCPI : quel principe, quels risques ?</h2>
@@ -432,7 +427,7 @@ export default function GuideDemembrementRetraite() {
             Une SCPI (société civile de placement immobilier) permet de détenir des parts d'un parc
             immobilier géré par une société de gestion. Certaines offres proposent de les acheter en
             démembrement : un investisseur achète l'usufruit temporaire, un autre la nue-propriété,
-            à un prix décoté par rapport à la pleine propriété. Le principe général est le suivant.
+            à un prix décoté par rapport à la pleine propriété.
           </p>
           <ul>
             <li>
@@ -450,15 +445,15 @@ export default function GuideDemembrementRetraite() {
             </li>
           </ul>
           <p>
-            Pour un lecteur qui prépare sa retraite, l'attrait est de constituer un capital en
-            immobilier sans augmenter son revenu imposable avant la retraite, la pleine propriété
-            étant reconstituée à une date proche de la cessation d'activité. Les risques sont réels
-            et se cumulent :
+            Si vous préparez votre retraite, la nue-propriété vous permet de constituer un capital
+            immobilier sans augmenter votre revenu imposable pendant vos dernières années de travail.
+            Vous récupérez la pleine propriété à une date proche de votre départ. En échange, vous
+            prenez plusieurs risques, qui se cumulent :
           </p>
           <ul>
             <li>
               <strong>Le capital n'est pas garanti.</strong> Le prix des parts peut baisser : en
-              2025, le prix de part moyen pondéré des SCPI a varié de {pct(IMMO.scpiMarche.variationPrixPart2025)}
+              2025, le prix de part moyen pondéré des SCPI a varié de {pct(IMMO.scpiMarche.variationPrixPart2025)}{" "}
               selon l'ASPIM, et de {pct(IMMO.scpiMarche.variationPrixPartS12026)} au premier
               semestre 2026. Ces chiffres sont des moyennes : les écarts entre SCPI sont importants.
             </li>
@@ -484,29 +479,28 @@ export default function GuideDemembrementRetraite() {
             </li>
           </ul>
           <p>
-            Pour comprendre le fonctionnement, les frais et la liquidité des SCPI en général, voir
-            notre guide{" "}
-            <a href="/guide/scpi-preparer-sa-retraite">SCPI pour préparer sa retraite</a> et celui sur
-            la <a href="/guide/scpi-fiscalite-revenus-plus-values">fiscalité des SCPI</a>. Si vous
-            souhaitez approfondir une souscription accompagnée, vous pouvez consulter{" "}
+            Le fonctionnement, les frais et la liquidité des SCPI sont expliqués dans notre guide{" "}
+            <a href="/guide/scpi-preparer-sa-retraite">SCPI pour préparer sa retraite</a>, et leur
+            imposition dans celui sur
+            la <a href="/guide/scpi-fiscalite-revenus-plus-values">fiscalité des SCPI</a>. Pour une
+            souscription accompagnée, vous pouvez consulter{" "}
             <a href="https://scpirentable.fr" target="_blank" rel="noopener noreferrer">scpirentable.fr</a>{" "}
             ; pour comparer les offres,{" "}
             <a href="https://immobilierpassif.com" target="_blank" rel="noopener noreferrer">immobilierpassif.com</a>.
-            Ce ne sont pas des recommandations d'achat : l'adéquation d'un produit à votre
-            situation relève d'un conseil personnalisé.
+            Ces liens ne sont pas des recommandations d'achat.
           </p>
 
           <h2 id="limites">Que ne fait pas le démembrement ?</h2>
           <ul>
             <li>
               <strong>Il ne crée pas de rendement.</strong> Il répartit entre deux personnes (ou
-              deux périodes) des flux qui existaient déjà.
+              deux périodes) des revenus qui existaient déjà.
             </li>
             <li>
-              <strong>Il ne complète pas une pension.</strong> Un usufruit temporaire finit ; une
-              nue-propriété ne paie rien avant l'échéance. Aucun des deux ne remplace un revenu à vie.
-              Pour cela, voir notre{" "}
-              <a href="/strategies/decumulation">stratégie de décumulation</a>.
+              <strong>Il ne donne pas de revenu à vie.</strong> Un usufruit temporaire prend fin ; une
+              nue-propriété ne paie rien avant l'échéance. Pour compléter durablement une pension,
+              voyez notre page sur la{" "}
+              <a href="/strategies/decumulation">décumulation</a>.
             </li>
             <li>
               <strong>Il n'efface pas l'impôt de façon automatique.</strong> L'économie dépend de
@@ -526,7 +520,7 @@ export default function GuideDemembrementRetraite() {
           <ul>
             <li>
               <strong>Confondre valeur fiscale et valeur de marché.</strong> Le barème de
-              l'article 669 sert aux droits, pas à fixer un prix.
+              l'article 669 sert à calculer les droits. Le prix, lui, se négocie.
             </li>
             <li>
               <strong>Donner la nue-propriété trop tard</strong>, sans regarder la présomption de
@@ -538,15 +532,15 @@ export default function GuideDemembrementRetraite() {
             </li>
             <li>
               <strong>Croire qu'une nue-propriété de SCPI est « sans risque »</strong> parce qu'elle ne
-              verse rien : le prix des parts, lui, reste exposé au marché.
+              verse rien. Le prix des parts reste exposé au marché.
             </li>
             <li>
               <strong>Ignorer l'IFI</strong> quand le patrimoine immobilier est élevé : l'usufruitier
               déclare en principe la pleine propriété.
             </li>
             <li>
-              <strong>Se dessaisir de tout.</strong> Garder une marge pour les besoins de revenus et
-              de liquidité en fin de vie : voir notre guide sur l'
+              <strong>Se dessaisir de tout.</strong> Gardez de quoi vivre et faire face aux dépenses de
+              la fin de vie : voir notre guide sur l'
               <a href="/guide/ordre-de-decaissement-retraite">ordre de décaissement</a>.
             </li>
             <li>
@@ -558,45 +552,44 @@ export default function GuideDemembrementRetraite() {
 
           <h2 id="sens">Dans quels cas le démembrement peut-il avoir du sens ?</h2>
           <p>
-            Sans se substituer à un conseil, voici des pistes de réflexion, à discuter avec un notaire
-            ou un conseiller.
+            Trois profils peuvent y trouver un intérêt, à valider avec un notaire ou un conseiller.
           </p>
           <ul>
             <li>
               <strong>Un retraité propriétaire d'un bien locatif ou de sa résidence</strong>, qui
               souhaite transmettre à ses enfants à terme en gardant les revenus ou le logement, et
-              dont le patrimoine ne dépend pas de ce bien pour vivre. La donation avec réserve
+              qui n'a pas besoin de vendre ce bien pour vivre. La donation avec réserve
               d'usufruit est alors le montage le plus courant.
             </li>
             <li>
               <strong>Un actif en forte tranche d'imposition, sans besoin de revenus immobiliers à
-              court terme</strong>, qui envisage la nue-propriété pour constituer un patrimoine
-              reconstitué à la retraite. Le risque de prix et de liquidité reste entier, et la
-              durée doit être choisie en fonction de la date de retraite visée.
+              court terme</strong>, qui achète une nue-propriété pour en retrouver la pleine propriété à
+              la retraite. Le risque de prix et de liquidité reste entier, et la durée doit être
+              choisie en fonction de la date de départ visée.
             </li>
             <li>
-              <strong>Un investisseur déjà imposé aux revenus fonciers</strong> et à la recherche de
-              revenus temporaires peut s'intéresser à l'usufruit, en mesurant qu'il n'y a pas de
-              capital à l'échéance.
+              <strong>Un investisseur déjà imposé aux revenus fonciers</strong>, qui cherche un revenu
+              temporaire et accepte de ne récupérer aucun capital à l'échéance. L'usufruit peut lui
+              convenir.
             </li>
           </ul>
           <p>
-            Avant d'aller plus loin, reprenez le cadre d'ensemble : notre page{" "}
-            <a href="/strategies/immobilier-retraite">immobilier et retraite</a> compare les grandes
-            voies, et l'article{" "}
+            Notre page{" "}
+            <a href="/strategies/immobilier-retraite">immobilier et retraite</a> compare les autres
+            façons d'investir dans la pierre, et l'article{" "}
             <a href="/guide/immobilier-a-la-retraite-revenus-transmission">
               immobilier à la retraite : revenus, vente et transmission
             </a>{" "}
-            traite les arbitrages une fois la retraite engagée.
+            traite les choix à faire une fois à la retraite.
           </p>
 
           <h2 id="faq">Questions fréquentes</h2>
           <h3>Le nu-propriétaire paie-t-il des impôts pendant le démembrement ?</h3>
           <p>
-            Il ne perçoit pas de revenus tant que l'usufruit dure, donc il n'est pas imposé sur des
-            loyers. Il peut rester concerné par certaines charges, notamment les grosses
-            réparations selon l'acte ; la taxe foncière est en principe établie au nom de
-            l'usufruitier. À faire préciser avec le notaire.
+            Il ne perçoit aucun loyer tant que l'usufruit dure, donc il n'est pas imposé dessus. Il
+            peut devoir payer certaines charges, notamment les grosses réparations, selon l'acte. La
+            taxe foncière est en principe établie au nom de l'usufruitier. Faites préciser ces points
+            par le notaire.
           </p>
           <h3>Que se passe-t-il au décès de l'usufruitier ?</h3>
           <p>
@@ -617,9 +610,9 @@ export default function GuideDemembrementRetraite() {
           </p>
           <h3>L'usufruit temporaire rapporte-t-il plus qu'un placement classique ?</h3>
           <p>
-            La comparaison n'a pas de sens sans tenir compte de l'absence de capital à l'échéance.
-            Le prix payé est consommé par les revenus reçus. Ni le prix, ni le revenu futur ne
-            sont garantis.
+            On ne peut pas comparer les deux taux directement, car il ne reste aucun capital à
+            l'échéance : une partie de chaque loyer ne fait que rembourser le prix payé. Ni le prix, ni
+            le revenu futur ne sont garantis.
           </p>
           <h3>Le démembrement permet-il d'échapper aux droits de succession ?</h3>
           <p>
@@ -630,37 +623,31 @@ export default function GuideDemembrementRetraite() {
           <h3>Le démembrement permet-il de compléter sa retraite ?</h3>
           <p>
             Pas de façon durable. L'usufruit temporaire procure un revenu qui s'arrête à date
-            fixe, et la nue-propriété ne verse rien avant l'échéance. Pour un complément viager, on
-            étudie plutôt les enveloppes de{" "}
+            fixe, et la nue-propriété ne verse rien avant l'échéance. Pour un complément à vie,
+            regardez plutôt les placements de{" "}
             <a href="/retraite-par-capitalisation">retraite par capitalisation</a> (PER,
             assurance-vie), dont le capital reste exposé aux marchés et n'est pas garanti.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Par où commencer ?</h2>
           <p>
-            Le démembrement est un outil de transmission avant d'être un outil de revenu. Pour un
-            retraité qui possède un bien, la donation avec réserve d'usufruit permet de transmettre
-            sur une base fiscale réduite sans perdre les loyers. Dans l'exemple de cette page, les
-            droits passent de {euros(droitsPPTotal)} à {euros(droitsNPTotal)}, mais l'exemple
-            ignore les frais, l'évolution de la valeur et les donations antérieures.
+            Décidez d'abord ce que vous cherchez. Si vous possédez un bien et voulez le transmettre
+            sans perdre les loyers, la donation avec réserve d'usufruit est faite pour cela.
+            Vérifiez l'abattement qu'il vous reste pour chaque enfant, puis voyez un notaire.
           </p>
           <p>
-            Pour un épargnant plus jeune, la nue-propriété de SCPI ne produit aucun revenu et
-            expose le capital au prix des parts et à l'illiquidité ; l'usufruit temporaire produit
-            un revenu qui s'arrête. Aucun des deux n'est un complément de retraite à vie.
-          </p>
-          <p>
-            La bonne démarche consiste à poser le besoin (revenu, transmission, ou les deux), à
-            vérifier l'abattement disponible, puis à se faire accompagner par un notaire. Notre{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> aide à mesurer le revenu dont
-            vous aurez besoin ; le <a href="/bilan-retraite">bilan retraite gratuit</a> permet de
-            replacer le démembrement parmi les autres leviers.
+            Si vous cherchez un revenu pour vos vieux jours, le démembrement répond mal à ce besoin,
+            que ce soit par l'usufruit temporaire ou par la nue-propriété de SCPI. Commencez par
+            mesurer la somme qu'il vous faudra avec notre{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a>. Le{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit</a> permet ensuite de comparer les
+            solutions entre elles.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
           <ul>
-            <li><a href="/retraite-par-capitalisation">Retraite par capitalisation : les enveloppes comparées</a></li>
-            <li>Espaces dédiés : <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a>, <a href="/professions-liberales">professions libérales</a></li>
+            <li><a href="/retraite-par-capitalisation">Retraite par capitalisation : les placements comparés</a></li>
+            <li>Selon votre métier : <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a>, <a href="/professions-liberales">professions libérales</a></li>
             <li><a href="/guide/immobilier-et-retraite-guide-complet">Immobilier et retraite : le guide complet</a></li>
             <li><a href="/guide/epargne-retraite-en-couple-et-transmission">Épargne retraite en couple et transmission</a></li>
           </ul>
@@ -681,9 +668,8 @@ export default function GuideDemembrementRetraite() {
             <p>
               Cette analyse est générale et ne constitue pas un conseil personnalisé : seul un
               notaire peut rédiger et chiffrer une donation. Les règles citées sont celles publiées
-              au {IMMO.maj} et peuvent évoluer ; les exemples chiffrés sont des illustrations
-              pédagogiques, composites, établies sur des hypothèses affichées, sans lien avec un cas
-              réel. Les performances passées des SCPI ne préjugent pas de leurs performances
+              au {IMMO.maj} et peuvent évoluer. Les exemples chiffrés sont fictifs et reposent sur
+              les hypothèses affichées. Les performances passées des SCPI ne préjugent pas de leurs performances
               futures ; le capital et les revenus ne sont pas garantis.
             </p>
           </div>
@@ -691,7 +677,7 @@ export default function GuideDemembrementRetraite() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Transmettre sans se priver de revenus se prépare avec un notaire et un bilan d'ensemble." />
+      <CtaBanner title="Vous voulez transmettre un bien sans perdre vos loyers ? Parlons-en." />
     </>
   );
 }

@@ -103,12 +103,11 @@ export default function GuideCapitalRetraite() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide · Objectif et construction du capital</span>
+          <span className="eyebrow">Guide</span>
           <h1>Capital retraite : quel objectif viser et comment le construire ?</h1>
           <p className="sub">
-            Ce que « capital retraite » veut dire, ce que {euros(capitalRef)} financent
-            réellement chaque mois, et comment PER, assurance-vie et PEA se partagent
-            la construction. Hypothèses de {EX.maj}.
+            Ce que {euros(capitalRef)} peuvent financer chaque mois, combien épargner pour y arriver,
+            et ce qu'apportent le PER, l'assurance-vie et le PEA. Hypothèses de {EX.maj}.
           </p>
         </div>
       </section>
@@ -124,8 +123,8 @@ export default function GuideCapitalRetraite() {
               {euros(Math.max(gRef.regle, gRef.annuiteFixe, gRef.annuiteIndexee))} par mois
               (repère des {pct(tauxRetrait)} ou annuité), et de l'ordre de {euros(gRef.renteMin)} à{" "}
               {euros(gRef.renteMax)} par mois si on le convertit en rente viagère à 65 ans.
-              Ces ordres de grandeur ne sont garantis par personne : ils dépendent des marchés, de
-              l'inflation, de la durée de vie et de la fiscalité.
+              Ces montants ne sont pas garantis : ils varient avec les marchés, l'inflation, la durée de
+              vie et la fiscalité.
             </p>
           </div>
 
@@ -134,62 +133,57 @@ export default function GuideCapitalRetraite() {
             <ol>
               <li><a href="#definition">Qu'appelle-t-on capital retraite ?</a></li>
               <li><a href="#grille">Quel complément mensuel pour quel capital ?</a></li>
-              <li><a href="#regle-4">La règle des {pct(tauxRetrait)} : un repère, pas une promesse</a></li>
+              <li><a href="#regle-4">La règle des {pct(tauxRetrait)} et ses limites</a></li>
               <li><a href="#rente">Et si l'on convertit le capital en rente viagère ?</a></li>
               <li><a href="#enveloppes">Comment construire ce capital : PER, assurance-vie, PEA</a></li>
-              <li><a href="#trajectoire">Quelle trajectoire pour y arriver ?</a></li>
+              <li><a href="#trajectoire">Combien verser chaque mois pour y arriver ?</a></li>
               <li><a href="#erreurs">Les erreurs qui faussent l'objectif</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Par où commencer ?</a></li>
               <li><a href="#sources">Sources</a></li>
             </ol>
           </div>
 
           <p>
-            « Combien me faut-il de capital pour ma retraite ? » est la question que l'on pose
-            quand on commence à regarder son relevé de carrière. La réponse commence presque
-            toujours par un chiffre rond, {euros(grilleCapitaux[2])} ou{" "}
-            {euros(grilleCapitaux[3])}, repris de forum en forum. Or un
-            capital seul ne veut rien dire : ce qui compte, c'est le revenu mensuel qu'il peut
-            soutenir, pendant combien de temps, et dans quelle enveloppe il est détenu. Ce guide
-            part donc du capital pour aller vers le revenu, puis remonte vers la façon de le
-            construire.
+            « Combien me faut-il de capital pour ma retraite ? » La réponse est souvent un chiffre
+            rond, {euros(grilleCapitaux[2])} ou {euros(grilleCapitaux[3])}, repris de forum en
+            forum. Pour savoir ce qu'il vaut, il faut regarder le revenu mensuel qu'il peut
+            financer, pendant combien d'années, et sur quel type de contrat l'argent est placé.
+            Nous commençons par convertir le capital en revenu, puis nous voyons comment le
+            constituer.
           </p>
           <p>
-            Il ne remplace pas la démarche de fond, qui part de votre revenu cible et de vos
-            pensions estimées :{" "}
+            Si vous préférez partir de votre revenu cible et de vos pensions estimées, lisez plutôt{" "}
             <a href="/guide/combien-faut-il-epargner-pour-la-retraite">
               combien faut-il épargner pour la retraite
-            </a>{" "}
-            en détaille la méthode. Ici, nous prenons le chemin inverse : à partir d'un capital,
-            que peut-on espérer en tirer ?
+            </a>
+            , qui détaille cette méthode.
           </p>
 
           <h2 id="definition">Qu'appelle-t-on capital retraite ?</h2>
           <p>
             Le capital retraite désigne l'ensemble du patrimoine financier que vous affectez à
             votre retraite, en plus des pensions des régimes obligatoires (base et
-            complémentaires). Il peut être logé dans un plan d'épargne retraite (PER), un contrat
+            complémentaires). Il peut être placé sur un plan d'épargne retraite (PER), un contrat
             d'assurance-vie, un plan d'épargne en actions (PEA), parfois un compte-titres ou de
             l'immobilier locatif. Il ne comprend ni la résidence principale que vous occupez, ni
             l'épargne de précaution, qui répondent à d'autres besoins.
           </p>
           <p>
-            Ce capital a un rôle précis : combler l'écart entre le revenu que vous souhaitez et
-            les pensions que vous toucherez. Plus cet écart est large et plus la retraite est
-            longue, plus le capital nécessaire est élevé. Il ne s'agit donc pas d'atteindre un
-            montant symbolique, mais de financer un flux.
+            Il sert à combler l'écart entre le revenu que vous souhaitez et les pensions que vous
+            toucherez. Plus cet écart est large et plus la retraite est longue, plus le capital
+            nécessaire est élevé.
           </p>
 
           <h2 id="grille">Quel complément mensuel pour quel capital ?</h2>
           <p>
-            Le tableau ci-dessous convertit quatre capitaux en complément mensuel brut, selon
-            trois lectures. La première applique le repère des{" "}
+            Le tableau ci-dessous convertit quatre capitaux en complément mensuel brut, de trois
+            façons. La première applique le repère des{" "}
             {pct(tauxRetrait)} (retrait initial annuel, voir plus bas). Les deux autres
-            transforment le capital en versements réguliers sur {duree} ans, avec un capital
-            consommé à zéro au terme, pour un rendement net pendant les retraits de{" "}
-            {pct(rendDecaissement)} par an : soit un montant fixe en euros courants, soit un
-            montant qui suit l'inflation de {pct(inflation)} par an (calculé au taux réel de{" "}
+            répartissent le capital en versements réguliers sur {duree} ans, avec un rendement net
+            de {pct(rendDecaissement)} par an pendant les retraits. À la fin, il ne reste rien. Le
+            versement est soit fixe en euros courants, soit indexé sur une inflation de{" "}
+            {pct(inflation)} par an (calculé au taux réel de{" "}
             {pct(Math.round(tauxReel * 100) / 100)}).
           </p>
           <div className="table-scroll">
@@ -215,35 +209,34 @@ export default function GuideCapitalRetraite() {
             </table>
           </div>
           <p>
-            Lecture : avec {euros(capitalRef)}, on se situe entre {euros(gRef.annuiteIndexee)} et{" "}
-            {euros(gRef.annuiteFixe)} par mois selon que l'on exige un revenu qui suit l'inflation
-            ou non, le repère des {pct(tauxRetrait)} donnant {euros(gRef.regle)}. Les montants
-            sont bruts : ils ne tiennent compte ni de l'impôt sur le revenu ni des prélèvements
-            sociaux à la sortie, qui varient selon l'enveloppe (voir plus bas). Ils sont
-            proportionnels au capital : doubler le capital double le complément.
+            Avec {euros(capitalRef)}, vous disposez de {euros(gRef.annuiteIndexee)} par mois si vous
+            voulez un revenu qui suit l'inflation, et de {euros(gRef.annuiteFixe)} si vous acceptez
+            qu'il reste fixe. Le repère des {pct(tauxRetrait)} donne {euros(gRef.regle)}. Ces
+            montants sont bruts, avant l'impôt sur le revenu et les prélèvements sociaux, qui ne
+            sont pas les mêmes pour un PER, une assurance-vie ou un PEA (voir plus bas). Si vous
+            doublez le capital, vous doublez le complément.
           </p>
           <div className="note">
             <p>
-              Ces chiffres sont des illustrations pédagogiques ({EX.maj}) fondées sur des
-              hypothèses constantes. Aucun rendement n'est garanti ; les supports en unités de
-              compte ou en actions présentent un risque de perte en capital, et les marchés ne
-              rapportent jamais {pct(rendDecaissement)} par an en ligne droite.
+              Le calcul ({EX.maj}) suppose un rendement identique chaque année. Les marchés ne
+              rapportent jamais {pct(rendDecaissement)} par an en ligne droite, et les unités de
+              compte comme les actions peuvent faire perdre une partie du capital.
             </p>
           </div>
 
-          <h2 id="regle-4">La règle des {pct(tauxRetrait)} : un repère, pas une promesse</h2>
+          <h2 id="regle-4">La règle des {pct(tauxRetrait)} et ses limites</h2>
           <p>
             La règle dite des {pct(tauxRetrait)} suggère de retirer chaque année{" "}
             {pct(tauxRetrait)} du capital initial, puis de revaloriser ce montant de l'inflation.
-            Elle est née d'études de marchés américains sur de longues périodes ; elle n'a pas la
-            valeur d'une loi, et sa transposition à votre situation demande de la prudence.
+            Elle vient d'études menées sur les marchés américains, sur de longues périodes. Rien ne dit
+            qu'elle fonctionnera aussi bien pour un épargnant français.
           </p>
           <p>
             Avec les hypothèses de ce guide ({pct(rendDecaissement)} net, inflation de{" "}
             {pct(inflation)}, {duree} ans), des retraits de {pct(tauxRetrait)} du capital initial,
             indexés chaque année, laisseraient environ {euros(soldeApresRetraitsIndexes)} sur{" "}
-            {euros(capitalRef)} au bout de {duree} ans : le capital n'est pas épuisé, la marge
-            existe. Mais elle repose sur un rendement régulier. Quatre limites à garder en tête :
+            {euros(capitalRef)} au bout de {duree} ans. Il reste donc une marge, à condition que le
+            rendement soit régulier. La règle a quatre limites :
           </p>
           <ul>
             <li>
@@ -260,23 +253,22 @@ export default function GuideCapitalRetraite() {
               <strong>L'inflation.</strong> Elle ronge un revenu fixe ; l'indexer coûte du capital.
             </li>
             <li>
-              <strong>La fiscalité.</strong> Le repère s'applique à un montant brut ; selon
-              l'enveloppe, une part des retraits repart en impôt et en prélèvements sociaux.
+              <strong>La fiscalité.</strong> Le repère s'applique à un montant brut. Une part des
+              retraits part ensuite en impôt et en prélèvements sociaux, plus ou moins selon le
+              placement.
             </li>
           </ul>
           <p>
-            À {pct(tauxRetrait)}, un capital de {euros(capitalRef)} soutient donc environ{" "}
-            {euros(gRef.regle)} par mois en brut. C'est un point de départ pour dimensionner un
-            objectif, non un revenu à budgéter les yeux fermés.
+            Servez-vous des {pct(tauxRetrait)} pour fixer un premier objectif. Ne construisez pas votre
+            budget de retraité dessus sans avoir vérifié ces quatre points.
           </p>
 
           <h2 id="rente">Et si l'on convertit le capital en rente viagère ?</h2>
           <p>
-            La rente viagère répond à une autre question : non plus « combien puis-je retirer
-            sans épuiser mon capital ? » mais « combien vais-je percevoir tant que je vis ? ». À
-            65 ans, les barèmes de conversion des assureurs se situent grosso modo entre{" "}
-            {pct(convMin)} et {pct(convMax)} du capital par an, sans réversion (ordre de grandeur,
-            variable selon le contrat, l'âge et les options).
+            Avec une rente viagère, vous cédez le capital à un assureur, qui vous verse un revenu tant
+            que vous vivez. À 65 ans, les barèmes de conversion se situent à peu près entre{" "}
+            {pct(convMin)} et {pct(convMax)} du capital par an, sans réversion. Le taux varie selon
+            le contrat, l'âge et les options.
           </p>
           <div className="table-scroll">
             <table>
@@ -299,10 +291,10 @@ export default function GuideCapitalRetraite() {
             </table>
           </div>
           <p>
-            Ces montants atteignent ou dépassent ceux du repère des {pct(tauxRetrait)} parce que la rente
-            mutualise le risque de longévité : l'assureur garantit un revenu à vie, mais le capital
-            converti est en principe perdu pour les héritiers, et la rente n'est pas toujours
-            revalorisée. Le choix entre rente et retraits est détaillé dans notre comparatif{" "}
+            Ces montants atteignent ou dépassent ceux du repère des {pct(tauxRetrait)} parce que
+            l'assureur mutualise le risque de longévité entre ses clients. En échange de ce revenu
+            à vie, le capital converti est en principe perdu pour les héritiers, et la rente n'est
+            pas toujours revalorisée. Pour choisir, lisez notre comparatif{" "}
             <a href="/guide/rente-viagere-ou-retraits-programmes">
               rente viagère ou retraits programmés
             </a>
@@ -311,18 +303,18 @@ export default function GuideCapitalRetraite() {
 
           <h2 id="enveloppes">Comment construire ce capital : PER, assurance-vie, PEA</h2>
           <p>
-            Il n'existe pas de « meilleure » enveloppe dans l'absolu : chacune joue un rôle
-            différent dans la construction, et la plupart des patrimoines équilibrés en combinent
-            au moins deux. Notre guide{" "}
+            Le PER réduit l'impôt à l'entrée, l'assurance-vie laisse l'argent disponible, le PEA permet
+            d'investir en actions sur longue durée. Les qualités des uns compensent les défauts des
+            autres, et il est courant d'en combiner au moins deux. Notre guide{" "}
             <a href="/guide/meilleure-enveloppe-retraite">quelle est la meilleure enveloppe pour préparer sa retraite</a>{" "}
-            compare les trois en détail ; voici leur rôle dans la construction d'un capital.
+            va plus loin dans la comparaison.
           </p>
           <div className="table-scroll">
             <table>
               <thead>
                 <tr>
-                  <th>Enveloppe</th>
-                  <th>Rôle dans la construction</th>
+                  <th>Placement</th>
+                  <th>Ce qu'il apporte</th>
                   <th>Point d'attention</th>
                 </tr>
               </thead>
@@ -330,9 +322,9 @@ export default function GuideCapitalRetraite() {
                 <tr>
                   <td>PER</td>
                   <td>
-                    Discipline d'épargne et déduction possible des versements du revenu imposable
-                    (pour qui est imposable) ; capital bloqué jusqu'à la retraite, sauf cas de
-                    déblocage anticipé
+                    Déduction possible des versements du revenu imposable, si vous êtes imposable ; capital
+                    bloqué jusqu'à la retraite, sauf cas de déblocage anticipé, ce qui évite d'y
+                    toucher
                   </td>
                   <td>
                     Sortie imposée (capital ou rente) ; prélèvements sociaux de {pct(psPer)} sur les
@@ -342,8 +334,8 @@ export default function GuideCapitalRetraite() {
                 <tr>
                   <td>Assurance-vie</td>
                   <td>
-                    Enveloppe polyvalente et disponible : fonds en euros pour la part sécurisée,
-                    unités de compte pour la part dynamique ; cadre successoral favorable
+                    Épargne disponible : fonds en euros pour la part sécurisée, unités de compte pour la part
+                    dynamique ; cadre successoral favorable
                   </td>
                   <td>
                     Fiscalité des gains à la sortie, plus douce après {AV_RACHAT.dureeTauxReduitAnnees}{" "}
@@ -367,30 +359,26 @@ export default function GuideCapitalRetraite() {
             </table>
           </div>
           <p>
-            Le choix de la répartition dépend de votre tranche d'imposition, de votre horizon, de
-            votre tolérance au risque et de vos objectifs de transmission : ce n'est pas un
-            réglage universel. Ce qui est universel, c'est que la phase de construction prépare
-            la phase de retrait : un capital réparti entre enveloppes offre plus de souplesse pour
-            piloter l'impôt à la sortie. L'ordre dans lequel puiser est traité dans{" "}
+            La répartition se décide selon votre tranche d'imposition, le nombre d'années qui vous
+            séparent du départ, votre tolérance au risque et ce que vous voulez transmettre. Pensez
+            aussi aux retraits : avec plusieurs comptes, il est plus facile de limiter l'impôt à la
+            sortie, parce que vous choisissez où puiser. Voyez{" "}
             <a href="/guide/ordre-de-decaissement-retraite">
               dans quel ordre retirer son épargne à la retraite
-            </a>
-            , et la mécanique globale dans notre page{" "}
-            <a href="/strategies/decumulation">décumulation</a>.
+            </a>{" "}
+            et notre page sur la <a href="/strategies/decumulation">décumulation</a>.
           </p>
 
-          <h2 id="trajectoire">Quelle trajectoire pour y arriver ?</h2>
+          <h2 id="trajectoire">Combien verser chaque mois pour y arriver ?</h2>
           <p>
-            Pour mesurer l'effet du temps, prenons un objectif volontairement modeste, un capital
-            de {euros(capitalTraj)}, et voyons le versement mensuel qui l'atteindrait selon la
-            durée de constitution et un rendement net annuel constant, scénario illustratif et
-            non une prévision.
+            Prenons un objectif modeste de {euros(capitalTraj)}. Le tableau donne le versement mensuel
+            nécessaire selon la durée d'épargne, avec un rendement net annuel supposé constant.
           </p>
           <div className="table-scroll">
             <table>
               <thead>
                 <tr>
-                  <th>Durée de constitution</th>
+                  <th>Durée d'épargne</th>
                   {rendements.map((t) => (
                     <th key={t}>Rendement net {pct(t)}</th>
                   ))}
@@ -409,20 +397,23 @@ export default function GuideCapitalRetraite() {
             </table>
           </div>
           <p>
-            Deux enseignements. D'abord, la durée pèse plus lourd que le rendement : allonger la
-            constitution de {horizons[0]} à {horizons[1]} ans divise l'effort par deux environ, voire
-            davantage quand le rendement supposé est élevé. Ensuite, les écarts entre scénarios de rendement sont réels mais moins
-            décisifs que l'on ne le croit, alors que la fourchette de long terme que l'on observe
-            sur les actions ({pct(RENDEMENTS.ucActionsLongTerme.min)} à{" "}
+            La durée pèse plus lourd que le rendement. Épargner pendant {horizons[1]} ans au lieu de{" "}
+            {horizons[0]} divise l'effort par deux environ, voire davantage quand le rendement
+            supposé est élevé. Les écarts entre les colonnes de rendement comptent moins qu'on ne
+            le croit, et viser la plus élevée a un prix : les actions ont rapporté{" "}
+            {pct(RENDEMENTS.ucActionsLongTerme.min)} à{" "}
             {pct(RENDEMENTS.ucActionsLongTerme.max)} par an en moyenne historique, avant frais et
-            fiscalité) s'accompagne d'années négatives. Pour un objectif plus élevé, multipliez
-            simplement : les montants sont proportionnels au capital visé. L'effort mensuel selon
-            votre âge est traité dans notre guide{" "}
+            fiscalité, mais avec des années négatives.
+          </p>
+          <p>
+            Pour un objectif plus élevé, multipliez : les montants sont proportionnels au capital
+            visé. Notre guide{" "}
             <a href="/guide/combien-epargner-par-mois-pour-la-retraite-selon-age">
               combien épargner par mois selon l'âge
-            </a>
-            , et le <a href="/simulateur-retraite">simulateur de retraite</a> permet de tester vos
-            propres paramètres.
+            </a>{" "}
+            donne les montants selon l'âge auquel vous commencez, et le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a> permet de tester vos propres
+            chiffres.
           </p>
 
           <h2 id="erreurs">Les erreurs qui faussent l'objectif</h2>
@@ -444,8 +435,8 @@ export default function GuideCapitalRetraite() {
               mauvaise séquence au moment du départ.
             </li>
             <li>
-              <strong>Attendre la certitude.</strong> Le calcul est imparfait par nature ; un
-              objectif approximatif révisé chaque année vaut mieux qu'un calcul parfait jamais fait.
+              <strong>Attendre d'avoir un calcul exact.</strong> Vous ne l'aurez pas. Fixez un objectif
+              approximatif et révisez-le chaque année.
             </li>
           </ul>
 
@@ -453,86 +444,80 @@ export default function GuideCapitalRetraite() {
 
           <h3>Quel capital faut-il avoir à la retraite ?</h3>
           <p>
-            Il n'y a pas de montant universel. Un repère consiste à multiplier le complément
-            annuel visé par un facteur lié à la durée et au mode de sortie : environ{" "}
+            Partez du complément annuel que vous visez et multipliez-le par un facteur qui varie selon
+            le mode de sortie : environ{" "}
             {Math.round(100 / tauxRetrait)} fois le complément annuel avec le repère des{" "}
             {pct(tauxRetrait)}, et {Math.round(100 / convMax)} à {Math.round(100 / convMin)} fois
             avec une rente viagère. À titre d'exemple, un complément de{" "}
             {euros(EX.complementsMensuelsCibles[1])} par mois, soit{" "}
-            {euros(EX.complementsMensuelsCibles[1] * 12)} par an, appelle de l'ordre de{" "}
+            {euros(EX.complementsMensuelsCibles[1] * 12)} par an, demande de l'ordre de{" "}
             {euros(EX.complementsMensuelsCibles[1] * 12 * Math.round(100 / tauxRetrait))} avec le
-            repère des {pct(tauxRetrait)}. Ce n'est pas un conseil personnalisé.
+            repère des {pct(tauxRetrait)}.
           </p>
 
           <h3>La règle des {pct(tauxRetrait)} est-elle fiable en France ?</h3>
           <p>
-            Elle reste un repère, pas une garantie. Elle a été construite sur des marchés
-            américains ; la fiscalité française, l'inflation, la durée de la retraite et le
-            niveau de frais modifient le résultat. Utilisez-la pour dimensionner un ordre de
-            grandeur, puis vérifiez-la avec vos propres hypothèses.
+            Elle donne un ordre de grandeur, sans garantie. Elle a été construite sur les marchés
+            américains, et la fiscalité française, l'inflation, la durée de la retraite et les frais
+            modifient le résultat. Refaites ensuite le calcul avec vos propres hypothèses.
           </p>
 
           <h3>Vaut-il mieux une rente ou des retraits sur le capital ?</h3>
           <p>
-            La rente sécurise un revenu à vie mais fige le capital ; les retraits conservent la
-            souplesse et la transmission, au prix d'un risque de marché et de longévité. Beaucoup de
-            situations combinent les deux. Le détail est dans{" "}
+            La rente garantit un revenu à vie, mais vous ne récupérez plus le capital. Avec des
+            retraits, vous gardez la main et pouvez transmettre ce qui reste, en supportant les
+            baisses de marché et le risque de vivre plus longtemps que votre épargne. On peut
+            combiner les deux : voir{" "}
             <a href="/guide/rente-viagere-ou-retraits-programmes">notre comparatif</a>.
           </p>
 
           <h3>Dans quelle enveloppe commencer à construire son capital ?</h3>
           <p>
-            Cela dépend de votre imposition, de votre horizon et de votre besoin de disponibilité.
-            Le PER est surtout utile pour qui est imposé ; l'assurance-vie et le PEA offrent plus
-            de souplesse. Voir{" "}
-            <a href="/guide/meilleure-enveloppe-retraite">notre comparatif des enveloppes</a>.
+            Par l'assurance-vie ou le PEA si vous payez peu d'impôt ou si vous risquez d'avoir besoin
+            de l'argent avant la retraite. Le PER est surtout utile à ceux qui sont imposés et
+            acceptent le blocage. Voir{" "}
+            <a href="/guide/meilleure-enveloppe-retraite">notre comparatif des placements retraite</a>.
           </p>
 
           <h3>Le capital retraite est-il imposé quand je le retire ?</h3>
           <p>
-            Oui, selon l'enveloppe : sortie en capital du PER soumise à l'impôt sur le revenu au
-            barème sur les versements déduits, et au prélèvement forfaitaire (impôt et
-            prélèvements sociaux) sur les gains ; gains d'assurance-vie imposés
-            selon l'ancienneté du contrat ; gains du PEA exonérés d'impôt sur le revenu après{" "}
-            {FISCALITE.peaExonerationIRApres} ans mais soumis aux prélèvements sociaux. Les taux
-            sont rappelés dans les sources ci-dessous.
+            Oui, au moins en partie. À la sortie en capital du PER, les versements déduits sont soumis
+            au barème de l'impôt sur le revenu et les gains au prélèvement forfaitaire (impôt et
+            prélèvements sociaux). Les gains d'assurance-vie sont imposés selon l'ancienneté du
+            contrat. Ceux du PEA sont exonérés d'impôt sur le revenu après{" "}
+            {FISCALITE.peaExonerationIRApres} ans, mais soumis aux prélèvements sociaux. Les taux
+            figurent dans les sources ci-dessous.
           </p>
 
           <h3>À partir de quand ajuster son objectif ?</h3>
           <p>
-            Au moins une fois par an, et à chaque changement de situation (revenu, famille,
-            projet immobilier, réforme). Plus le départ approche, plus l'écart entre objectif et
-            réalité doit être surveillé et la part sécurisée du capital réexaminée.
+            Au moins une fois par an, et à chaque changement important (revenu, famille, projet
+            immobilier, réforme). À l'approche du départ, vérifiez plus souvent où vous en êtes et
+            quelle part du capital est sécurisée.
           </p>
 
           <h3>Le logement compte-t-il dans le capital retraite ?</h3>
           <p>
             La résidence principale occupée ne produit pas de revenu : elle réduit vos dépenses
-            (pas de loyer), mais elle n'est pas un capital de complément de revenu. Un bien
-            locatif, lui, peut en faire partie, avec ses risques propres (vacance, travaux,
+            (pas de loyer), sans compléter votre pension. Un bien locatif, lui, peut faire partie du
+            capital retraite, avec ses risques propres (vacance, travaux,
             fiscalité). Voir <a href="/strategies/immobilier-retraite">immobilier et retraite</a>.
           </p>
 
           <h3>Que faire si mon capital cible paraît hors de portée ?</h3>
           <p>
-            Agir sur les trois leviers : durée (décaler le départ), effort (augmenter le versement
-            quand le budget le permet) et objectif (ajuster le revenu visé). Un objectif réduit mais
-            atteint vaut mieux qu'un objectif ambitieux abandonné.
+            Vous pouvez décaler le départ, augmenter le versement quand le budget le permet, ou réduire
+            le revenu visé. Mieux vaut un objectif plus bas, mais que vous tiendrez.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Par où commencer ?</h2>
           <p>
-            Un capital retraite se pense à l'envers : on part du revenu que l'on veut financer, on
-            en déduit un ordre de grandeur de capital avec une marge de prudence, puis on construit
-            ce capital par étapes, dans plusieurs enveloppes, en laissant au temps le rôle
-            principal. Avec les hypothèses de ce guide, {euros(capitalRef)} financent de l'ordre de{" "}
-            {euros(Math.min(gRef.regle, gRef.annuiteFixe, gRef.annuiteIndexee))} à{" "}
-            {euros(Math.max(gRef.regle, gRef.annuiteFixe, gRef.annuiteIndexee))} par mois pendant{" "}
-            {duree} ans : un complément, pas un salaire de remplacement. Pour chiffrer votre
-            propre objectif à partir de vos droits réels, commencez par la méthode de{" "}
-            <a href="/guide/combien-faut-il-epargner-pour-la-retraite">combien faut-il épargner</a>, testez
-            vos paramètres dans le <a href="/simulateur-retraite">simulateur de retraite</a>, puis
-            faites le point lors d'un <a href="/bilan-retraite">bilan retraite gratuit</a>.
+            Fixez d'abord le revenu que vous voulez, retirez-en vos pensions estimées, puis calculez
+            le capital qui financera la différence, avec une marge de prudence. Le guide{" "}
+            <a href="/guide/combien-faut-il-epargner-pour-la-retraite">combien faut-il épargner</a>{" "}
+            explique comment faire à partir de vos droits réels. Testez ensuite vos chiffres dans le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a>. Si vous voulez en parler, nous
+            proposons un <a href="/bilan-retraite">bilan retraite gratuit</a>.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
@@ -556,20 +541,19 @@ export default function GuideCapitalRetraite() {
           <div className="note">
             <p>
               Cette analyse est générale et ne constitue pas un conseil personnalisé. Les
-              montants sont des illustrations pédagogiques ({EX.maj}) : ils ne garantissent
-              aucun rendement, et les placements en unités de compte ou en actions présentent un
-              risque de perte en capital. Les règles fiscales citées sont celles en vigueur à
-              cette date et peuvent évoluer.
+              montants sont des illustrations pédagogiques ({EX.maj}) et ne garantissent aucun
+              rendement. Les règles fiscales citées sont celles en vigueur à cette date et peuvent
+              évoluer.
             </p>
           </div>
           <p>
-            Pour prolonger cette lecture : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a> et les espaces dédiés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+            À lire aussi : nos guides sur la <a href="/retraite-par-capitalisation">retraite par capitalisation</a> et ceux destinés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>.
           </p>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Votre objectif de capital se calcule à partir de vos chiffres, pas de moyennes." />
+      <CtaBanner title="Quel capital viser dans votre cas ? Faisons le calcul ensemble." />
     </>
   );
 }

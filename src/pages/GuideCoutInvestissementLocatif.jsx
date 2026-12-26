@@ -24,22 +24,18 @@ export default function GuideCoutInvestissementLocatif() {
               {pct(RENDEMENTS.locatifDirect.max)} se traduit souvent, une fois le crédit, les
               charges, la gestion, la vacance locative et la fiscalité déduits, par un rendement
               net de l'ordre de {pct(RENDEMENTS.locatifDirect.min)} à{" "}
-              {pct(RENDEMENTS.locatifDirect.moyen - 1)} seulement. L'écart tient à une dizaine de
-              postes de coûts, ponctuels ou récurrents, que cet article détaille un par un pour que
-              vous puissiez chiffrer votre propre projet plutôt que de vous fier au seul pourcentage
-              d'une annonce.
+              {pct(RENDEMENTS.locatifDirect.moyen - 1)} seulement. L'écart vient d'une dizaine de coûts,
+              payés une fois ou chaque année. Nous les passons en revue pour que vous puissiez
+              chiffrer votre propre projet au lieu de vous fier au pourcentage d'une annonce.
             </p>
           </div>
           <p>
             Une annonce affichant {pct(RENDEMENTS.locatifDirect.max - 1.5)} à{" "}
-            {pct(RENDEMENTS.locatifDirect.max)} de rendement brut fait naturellement de l'œil.
-            Le problème n'est pas que ce chiffre soit faux : c'est qu'il ne mesure presque
-            jamais ce que le propriétaire touchera vraiment. Entre le loyer annoncé et l'argent
-            qui atterrit sur le compte, une succession de postes de coûts s'intercale — certains
-            ponctuels, d'autres récurrents, certains visibles dès l'achat, d'autres qui
-            n'apparaissent qu'à l'usage. Notre analyse détaille ici chacun d'entre eux, pour
-            remplacer le rendement affiché par un ordre de grandeur du rendement réellement
-            perçu.
+            {pct(RENDEMENTS.locatifDirect.max)} de rendement brut attire l'œil. Le chiffre peut être exact, mais il ne mesure presque jamais
+            ce que le propriétaire touchera. Entre le loyer annoncé et l'argent qui arrive sur votre compte, il y a toute une série de
+            dépenses. Certaines se voient dès l'achat, d'autres
+            n'apparaissent qu'à l'usage, une fois le logement loué. En les déduisant une à une, on
+            obtient une idée plus juste du rendement perçu.
           </p>
           <div className="sommaire">
             <strong>Sommaire</strong>
@@ -51,89 +47,84 @@ export default function GuideCoutInvestissementLocatif() {
               <li><a href="#vacance">La vacance locative</a></li>
               <li><a href="#fiscalite">La fiscalité des loyers</a></li>
               <li><a href="#exemple">Un exemple chiffré, du brut au net</a></li>
-              <li><a href="#tableau">Le récapitulatif en un tableau</a></li>
+              <li><a href="#tableau">Tableau récapitulatif</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#conclusion">Notre analyse, en synthèse</a></li>
+              <li><a href="#conclusion">Ce qu'il faut regarder avant d'acheter</a></li>
             </ol>
           </div>
 
           <h2 id="achat">Les coûts à l'achat</h2>
           <p>
-            Le premier prélèvement intervient avant même d'avoir touché un seul loyer. Dans
-            l'ancien, les frais dits « de notaire » — qui recouvrent en réalité des droits
-            d'enregistrement reversés au département et à l'État, la rémunération du notaire
-            n'en représentant qu'une fraction — s'élèvent en ordre de grandeur à{" "}
+            Vous payez avant d'avoir touché un seul loyer. Dans l'ancien, les frais dits « de notaire »
+            représentent environ{" "}
             {pct(FRAIS_TYPES.immobilierLocatif.fraisNotaireAncien.min)}-
             {pct(FRAIS_TYPES.immobilierLocatif.fraisNotaireAncien.max)} du prix du bien (usages
-            de marché en vigueur en {HYPOTHESES_MAJ}, à vérifier au cas par cas selon la
-            localisation). Sur un achat à 200 000 €, cela représente déjà 14 000 à 16 000 €
-            immobilisés dès le jour de la signature, avant tout rendement.
+            de marché en vigueur en {HYPOTHESES_MAJ}, variables selon la localisation). Ils sont
+            surtout composés de droits d'enregistrement reversés au département et à l'État ; la
+            rémunération du notaire n'en est qu'une fraction. Sur un achat à 200 000 €, cela fait
+            déjà 14 000 à 16 000 € dépensés le jour de la signature.
           </p>
           <p>
-            S'y ajoutent, lorsque la transaction passe par un intermédiaire, des frais d'agence :
-            leur montant varie fortement d'un mandat à l'autre et d'une région à l'autre, si bien
-            qu'aucun ordre de grandeur national ne serait fiable ici — le montant exact figure
-            systématiquement dans le mandat de vente et se négocie parfois. Ce qui compte, à ce
-            stade, est de les intégrer au calcul de rentabilité au même titre que le prix du
-            bien, et non de les traiter comme un détail annexe.
+            Si vous passez par un intermédiaire, ajoutez les frais d'agence. Ils varient trop d'un
+            mandat et d'une région à l'autre pour que nous donnions une moyenne nationale : le
+            montant exact figure dans le mandat de vente et se négocie parfois. Comptez-les dans la
+            rentabilité au même titre que le prix du bien.
           </p>
 
           <h2 id="credit">Le crédit et son assurance</h2>
           <p>
-            Quand l'achat est financé à crédit, deux lignes de coût s'ajoutent. Les intérêts
-            d'abord, dont le montant total dépend du taux négocié et de la durée choisie — plus
-            la durée s'allonge, plus la mensualité baisse mais plus le coût total du crédit
-            augmente, un arbitrage qui se pose différemment selon qu'on cherche à maximiser le
-            cash-flow mensuel ou à minimiser le coût final. L'assurance emprunteur ensuite,
-            exigée par la banque pour garantir le remboursement en cas de décès ou d'invalidité
-            de l'emprunteur (la garantie ADI, pour assurance décès-invalidité) : son taux dépend
-            de l'âge, de l'état de santé et de la quotité assurée, si bien qu'aucun pourcentage
-            générique ne serait honnête à afficher ici — seul un devis personnalisé le donne.
-            Cette assurance protège d'abord la famille de l'emprunteur ; elle a aussi un coût
-            réel, qui doit figurer dans le calcul du rendement net et non être oublié comme une
-            simple formalité administrative.
+            Un achat à crédit ajoute deux dépenses. D'abord les intérêts, qui dépendent du taux négocié
+            et de la durée. Allonger le prêt fait baisser la mensualité mais augmente le coût total
+            du crédit ; il faut donc choisir entre plus de trésorerie chaque mois et moins
+            d'intérêts au bout du compte.
+          </p>
+          <p>
+            Ensuite l'assurance emprunteur, exigée par la banque pour garantir le remboursement en
+            cas de décès ou d'invalidité (la garantie ADI, pour assurance décès-invalidité). Son
+            taux varie selon l'âge, l'état de santé et la quotité assurée, c'est pourquoi seul un
+            devis à votre nom permet de la chiffrer. Elle protège d'abord la famille de
+            l'emprunteur, et son coût doit figurer dans le calcul du rendement net.
           </p>
 
           <h2 id="charges">Les charges récurrentes</h2>
           <p>
-            Une fois le bien acquis et loué, trois postes reviennent chaque année. La taxe
-            foncière d'abord, dont le montant varie considérablement d'une commune à l'autre
-            selon les taux votés localement — au point qu'un même bien peut supporter une taxe
-            deux à trois fois supérieure selon sa ville, ce qui interdit tout chiffre national
-            de référence : seul l'avis d'imposition du bien visé, ou celui d'un bien comparable
-            dans le même secteur, donne une estimation fiable. Les charges de copropriété
-            ensuite, lorsque le bien est en copropriété : une partie (les charges dites
-            récupérables) peut être refacturée au locataire, l'autre reste définitivement à la
-            charge du propriétaire. L'entretien et les travaux enfin — remise en état entre deux
-            locataires, mise aux normes, rénovation énergétique — sont par nature irréguliers
-            mais jamais nuls sur la durée de détention : un bien qui n'exige aucun entretien
-            pendant dix ans finit presque toujours par en réclamer davantage l'année suivante.
+            Une fois le bien loué, trois dépenses reviennent. La taxe foncière d'abord : selon les taux
+            votés localement, un même bien peut supporter une taxe deux à trois fois supérieure d'une
+            ville à l'autre. Demandez l'avis d'imposition du bien visé, ou à défaut celui d'un bien
+            comparable dans le même secteur.
+          </p>
+          <p>
+            Les charges de copropriété ensuite, si le logement est en immeuble collectif. Une partie,
+            dite récupérable, peut être refacturée au locataire ; le reste est définitivement pour
+            vous.
+          </p>
+          <p>
+            L'entretien et les travaux enfin : remise en état entre deux locataires, mise aux normes,
+            rénovation énergétique. Leur montant est irrégulier, mais il n'est jamais nul sur la durée
+            de détention. Un bien qui n'a rien coûté pendant dix ans finit presque toujours par
+            réclamer un rattrapage.
           </p>
 
           <h2 id="gestion">La gestion locative</h2>
           <p>
-            Deux options s'opposent ici, et aucune n'est gratuite. Confier la gestion à une
-            agence — recherche de locataire, état des lieux, encaissement des loyers, suivi des
-            travaux, gestion des impayés — coûte en ordre de grandeur{" "}
+            Une agence peut s'occuper de tout : recherche du locataire, état des lieux, encaissement des
+            loyers, suivi des travaux, impayés. Elle prend en général{" "}
             {pct(FRAIS_TYPES.immobilierLocatif.fraisGestionLocative.min)}-
             {pct(FRAIS_TYPES.immobilierLocatif.fraisGestionLocative.max)} des loyers encaissés
-            (usages de marché en vigueur en {HYPOTHESES_MAJ}, à vérifier selon le prestataire).
-            Gérer soi-même évite cette ligne de frais, mais ne rend pas la gestion gratuite pour
-            autant : elle se paie alors en temps et en disponibilité — répondre à un dégât des
-            eaux un dimanche soir, relancer un loyer en retard, trouver un nouvel occupant —,
-            une charge réelle qu'il est raisonnable de valoriser avant de la choisir par défaut.
+            (usages de marché en vigueur en {HYPOTHESES_MAJ}, variables selon le prestataire). En
+            gérant vous-même, vous économisez ces frais et vous payez en temps : répondre à un dégât
+            des eaux un dimanche soir, relancer un loyer en retard, trouver un nouvel occupant.
+            Estimez ce que vaut ce temps avant de choisir.
           </p>
 
           <h2 id="vacance">La vacance locative</h2>
           <p>
             Entre le départ d'un locataire et l'entrée du suivant, le bien ne rapporte rien alors
             que la taxe foncière, d'éventuelles charges de copropriété et, le cas échéant, le
-            crédit continuent de courir. C'est un coût invisible dans la plupart des simulations
-            en ligne, qui raisonnent en général sur un taux d'occupation de 100 % — un scénario
-            qui ne se vérifie presque jamais sur la durée complète d'une détention. Même un bien
-            recherché, bien situé et correctement entretenu, connaît tôt ou tard une période sans
-            occupant ; l'ignorer dans un calcul de rentabilité revient à présenter un rendement
-            qui n'existera qu'une année sur plusieurs.
+            crédit continuent de courir. Beaucoup de simulations en ligne l'ignorent et supposent un
+            logement occupé à 100 %, ce qui ne se vérifie presque jamais sur toute la durée d'une
+            détention. Même un bien recherché, bien situé et bien entretenu reste vide un jour ou
+            l'autre. Prévoyez cette perte de loyer dès le départ.
           </p>
 
           <h2 id="fiscalite">La fiscalité des loyers</h2>
@@ -141,26 +132,23 @@ export default function GuideCoutInvestissementLocatif() {
             Les loyers perçus sont imposés soit dans la catégorie des revenus fonciers (location
             nue), soit dans celle des bénéfices industriels et commerciaux ou BIC (location
             meublée), selon le régime choisi et ses règles propres d'abattement ou de charges
-            déductibles — le comparatif entre les deux régimes mérite un examen à part entière,
-            voir notre guide <a href="/guide/lmnp-ou-locatif-nu">LMNP ou locatif nu</a>. Dans les
-            deux cas, l'impôt sur le revenu se double des prélèvements sociaux, au taux de{" "}
+            déductibles. Notre guide <a href="/guide/lmnp-ou-locatif-nu">LMNP ou locatif nu</a> compare
+            les deux. Dans les deux cas, les prélèvements sociaux s'ajoutent à l'impôt sur le revenu,
+            au taux de{" "}
             {pct(FISCALITE.prelevementsSociaux.immobilier)} sur les revenus immobiliers (barème
-            en vigueur en {HYPOTHESES_MAJ}). Pour un propriétaire déjà fortement imposé, la
-            fiscalité peut ainsi absorber une part très significative du loyer perçu — c'est
-            souvent le poste le plus sous-estimé par les simulateurs grand public, qui
-            raisonnent en rendement brut et ne l'intègrent qu'en toute fin de calcul, quand ils
-            l'intègrent.
+            en vigueur en {HYPOTHESES_MAJ}). Pour un propriétaire déjà fortement imposé, la fiscalité
+            peut absorber une part très importante du loyer. C'est souvent la dépense la plus
+            sous-estimée par les simulateurs grand public, qui raisonnent en rendement brut et ne
+            tiennent compte de l'impôt qu'à la fin, quand ils le font.
           </p>
 
           <h2 id="exemple">Un exemple chiffré, du brut au net</h2>
           <p>
-            Pour rendre ces postes concrets, prenons un cas d'école. Un bien acheté dans l'ancien
-            affiche un rendement locatif brut nu de l'ordre de{" "}
-            {pct(RENDEMENTS.locatifDirect.max)} — soit le haut de la fourchette{" "}
+            Prenons un bien ancien qui affiche un rendement locatif brut nu de l'ordre de{" "}
+            {pct(RENDEMENTS.locatifDirect.max)}, soit le haut de la fourchette{" "}
             {pct(RENDEMENTS.locatifDirect.min)}-{pct(RENDEMENTS.locatifDirect.max)} observée sur
             {" "}{RENDEMENTS.locatifDirect.periode} selon les villes ({RENDEMENTS.locatifDirect.source}
-            ). Voici, poste par poste et dans l'ordre du tableau récapitulatif ci-dessous, comment
-            ce rendement brut affiché s'érode jusqu'au rendement net réellement perçu :
+            ). Dans l'ordre du tableau récapitulatif, ce rendement diminue ainsi :
           </p>
           <ol>
             <li>
@@ -171,38 +159,34 @@ export default function GuideCoutInvestissementLocatif() {
               <strong>Frais de notaire, amortis sur la durée de détention.</strong> Les{" "}
               {pct(FRAIS_TYPES.immobilierLocatif.fraisNotaireAncien.min)}-
               {pct(FRAIS_TYPES.immobilierLocatif.fraisNotaireAncien.max)} du prix payés à l'achat ne
-              sont jamais récupérés : rapportés chaque année sur une détention longue, ils rognent
-              mécaniquement le rendement affiché dès la première ligne du calcul.
+              sont jamais récupérés. Répartis sur une détention longue, ils retirent chaque année un peu
+              de rendement.
             </li>
             <li>
               <strong>Intérêts d'emprunt et assurance emprunteur, si le bien est financé à crédit.</strong>{" "}
-              Ces deux lignes, variables selon le taux, la durée et le profil de l'emprunteur,
-              réduisent le flux de loyers disponible chaque mois, avant même de parler de charges ou
-              de fiscalité.
+              Leur montant varie selon le taux, la durée et le profil de l'emprunteur. Ils réduisent
+              chaque mois ce qui reste du loyer, avant même les charges et l'impôt.
             </li>
             <li>
-              <strong>Charges récurrentes non récupérables</strong> — taxe foncière, quote-part de
-              charges de copropriété non refacturable au locataire, entretien courant — qui reviennent
-              chaque année, y compris les années sans incident particulier.
+              <strong>Charges récurrentes non récupérables.</strong> La taxe foncière, la part des charges
+              de copropriété que le locataire ne rembourse pas et l'entretien courant reviennent
+              chaque année, même quand il ne se passe rien.
             </li>
             <li>
-              <strong>Gestion locative, déléguée ou assumée en direct.</strong> Une gestion déléguée
-              coûte en ordre de grandeur{" "}
+              <strong>Gestion locative, déléguée ou assumée en direct.</strong> Une agence coûte environ{" "}
               {pct(FRAIS_TYPES.immobilierLocatif.fraisGestionLocative.min)}-
-              {pct(FRAIS_TYPES.immobilierLocatif.fraisGestionLocative.max)} des loyers encaissés ; une
-              gestion en direct déplace ce coût vers du temps passé plutôt que de le supprimer.
+              {pct(FRAIS_TYPES.immobilierLocatif.fraisGestionLocative.max)} des loyers encaissés ; en
+              gérant vous-même, vous y passez du temps.
             </li>
             <li>
-              <strong>Vacance locative</strong>, même réduite : chaque mois sans occupant réduit
-              d'autant les loyers réellement perçus dans l'année, alors que la taxe foncière et le
-              crédit, eux, continuent de courir.
+              <strong>Vacance locative</strong>, même réduite. Chaque mois sans occupant est un loyer en
+              moins, alors que la taxe foncière et le crédit restent dus.
             </li>
             <li>
               <strong>Impôt sur le revenu, selon la TMI et le régime fiscal choisi</strong> (fonciers
               ou BIC), puis les prélèvements sociaux au taux de{" "}
               {pct(FISCALITE.prelevementsSociaux.immobilier)} sur les revenus immobiliers (barème en
-              vigueur en {HYPOTHESES_MAJ}) — la dernière déduction, et souvent la plus sous-estimée
-              par les simulateurs grand public.
+              vigueur en {HYPOTHESES_MAJ}). Plus votre tranche est élevée, plus cette déduction pèse.
             </li>
             <li>
               <strong>
@@ -213,23 +197,20 @@ export default function GuideCoutInvestissementLocatif() {
             </li>
           </ol>
           <p>
-            L'écart entre le point de départ et le point d'arrivée tient tout entier dans
-            l'addition de ces sept postes intermédiaires, détaillés plus haut dans l'article et
-            repris dans le tableau récapitulatif ci-dessous : aucun d'eux n'est exceptionnel pris
-            isolément, et c'est justement leur addition silencieuse qui change la donne.
+            Aucune de ces dépenses n'est exceptionnelle prise isolément. C'est leur addition qui fait
+            passer du rendement de l'annonce au rendement net.
           </p>
           <div className="note">
             <p>
-              Cet enchaînement est un ordre de grandeur illustratif construit à hypothèses
-              fixées, pas une martingale ni une performance promise. L'écart réel entre brut et
-              net varie fortement selon la ville, le régime fiscal retenu, le montant du crédit,
-              la qualité de la gestion et la durée de détention : chaque situation doit être
-              chiffrée individuellement, et les performances passées ne préjugent pas des
-              performances futures.
+              Cet exemple illustre une méthode, avec des hypothèses fixées. L'écart réel entre brut et
+              net varie fortement selon la ville, le régime fiscal retenu, le montant du crédit, la
+              qualité de la gestion et la durée de détention. Refaites le calcul avec les chiffres du
+              bien que vous visez : la taxe foncière de l'avis d'imposition, les charges de
+              copropriété réelles, le taux et l'assurance proposés par votre banque.
             </p>
           </div>
 
-          <h2 id="tableau">Le récapitulatif en un tableau</h2>
+          <h2 id="tableau">Tableau récapitulatif</h2>
           <div className="table-scroll">
             <table>
               <thead>
@@ -323,81 +304,80 @@ export default function GuideCoutInvestissementLocatif() {
             </table>
           </div>
           <p>
-            Les ordres de grandeur de ce tableau sont ceux en vigueur en {HYPOTHESES_MAJ} ; les
-            usages de marché comme les barèmes fiscaux évoluent, et chaque ligne doit être
-            revérifiée au moment du projet.
+            Chiffres en vigueur en {HYPOTHESES_MAJ}. Les usages de marché et les barèmes fiscaux
+            évoluent : revérifiez chaque ligne au moment de votre projet.
           </p>
 
           <h2 id="faq">Questions fréquentes</h2>
           <h3>Existe-t-il un rendement net « normal » à viser pour un investissement locatif ?</h3>
           <p>
-            Non, il n'existe pas de seuil universel : le rendement net dépend de la ville, du
-            régime fiscal retenu, du montant du crédit et de la qualité de la gestion. Ce qui
-            compte, c'est de chiffrer votre propre projet poste par poste plutôt que de vous fier à
-            un pourcentage moyen évoqué en ligne.
+            Non. Le rendement net dépend de la ville, du régime fiscal retenu, du montant du crédit et
+            de la qualité de la gestion. Mieux vaut chiffrer votre projet dépense par dépense que
+            viser un pourcentage moyen lu en ligne.
           </p>
           <h3>Les frais de notaire sont-ils vraiment incompressibles ?</h3>
           <p>
-            Pour l'essentiel oui : la plus grande partie correspond à des droits d'enregistrement
-            reversés au département et à l'État, pas à la rémunération du notaire, qui n'en
-            représente qu'une fraction limitée et peu négociable.
+            En grande partie, oui. Ils correspondent surtout à des droits d'enregistrement reversés au
+            département et à l'État. La rémunération du notaire n'en représente qu'une fraction
+            limitée et peu négociable.
           </p>
           <h3>Faut-il privilégier un crédit long pour améliorer le rendement net ?</h3>
           <p>
-            Cela dépend de l'objectif : une durée plus longue réduit la mensualité et peut améliorer
-            le cash-flow mensuel, mais elle augmente le coût total du crédit sur la durée, donc le
-            montant global des intérêts déduits du calcul de rendement net.
+            Un crédit long réduit la mensualité et peut améliorer votre trésorerie chaque mois. Mais il
+            coûte plus cher au total, et ces intérêts supplémentaires viennent en déduction du rendement
+            net. Il s'adresse donc plutôt à celui qui cherche à limiter son effort mensuel qu'à celui
+            qui veut payer le moins possible au bout du compte.
           </p>
           <h3>La vacance locative est-elle vraiment inévitable sur un bon emplacement ?</h3>
           <p>
-            Un bon emplacement la réduit, mais ne l'élimine jamais totalement : même un bien
-            recherché connaît, tôt ou tard, une période entre deux locataires. L'intégrer au calcul
-            dès le départ évite de découvrir un rendement réel inférieur à celui annoncé.
+            Oui, un bon emplacement la réduit sans la supprimer. Même un bien recherché connaît, tôt ou
+            tard, une période entre deux locataires. Intégrez-la au calcul dès le départ, vous
+            éviterez une mauvaise surprise.
           </p>
           <h3>Gérer soi-même son bien permet-il d'atteindre le rendement net le plus élevé possible ?</h3>
           <p>
-            Cela supprime la ligne de frais de gestion déléguée, mais ne rend pas la gestion
-            gratuite : le temps passé à chercher un locataire, gérer un impayé ou intervenir en
-            urgence a une valeur réelle, à intégrer dans le calcul plutôt qu'à ignorer.
+            Vous économisez les frais d'agence, mais vous y passez du temps : chercher un locataire,
+            gérer un impayé, intervenir en urgence. Ce temps a une valeur, à compter dans le calcul.
           </p>
           <h3>Le calcul du rendement net change-t-il selon qu'on loue nu ou meublé ?</h3>
           <p>
             Oui, les règles de charges déductibles et d'abattement diffèrent entre revenus fonciers
             et BIC, ce qui modifie la dernière ligne du calcul. Notre guide{" "}
-            <a href="/guide/lmnp-ou-locatif-nu">LMNP ou locatif nu</a> détaille ce comparatif fiscal
-            en profondeur.
+            <a href="/guide/lmnp-ou-locatif-nu">LMNP ou locatif nu</a> compare les deux fiscalités.
           </p>
 
-          <h2 id="conclusion">Notre analyse, en synthèse</h2>
+          <h2 id="conclusion">Ce qu'il faut regarder avant d'acheter</h2>
           <p>
-            Le rendement brut affiché sur une annonce est un point de départ, jamais une
-            conclusion. Il ignore par construction le notaire, le crédit et son assurance, les
-            charges qui courent chaque année, la gestion — déléguée ou assumée soi-même —, la
-            vacance qui s'invite tôt ou tard, et la fiscalité qui referme le calcul. Un bien ne
-            se juge sérieusement qu'en flux net d'impôt et de charges, sur la durée réelle de
-            détention — jamais sur le pourcentage annoncé en haut d'une annonce. C'est également
-            ce qui explique pourquoi les mêmes fondamentaux, mal évalués, comptent parmi les
-            erreurs les plus coûteuses du secteur : voir notre guide{" "}
+            Le pourcentage d'une annonce ne tient compte ni du notaire, ni du crédit et de son
+            assurance, ni des charges annuelles, ni de la gestion, ni des mois sans locataire, ni de
+            l'impôt. Jugez plutôt un bien sur ce qu'il vous laisse une fois tout cela payé, sur la
+            durée pendant laquelle vous comptez le garder. Se fier au rendement brut fait partie des erreurs les
+            plus coûteuses : voir notre guide{" "}
             <a href="/guide/cinq-erreurs-investissement-locatif-retraite">
               les 5 erreurs de l'investissement locatif
             </a>
-            , et, pour le cas spécifique de la location meublée, notre page{" "}
-            <a href="/guide/lmnp-risques">les risques du LMNP</a>. Plus largement, la place de
-            la pierre dans une stratégie de retraite se réfléchit dans son ensemble sur notre
-            page <a href="/strategies/immobilier-retraite">immobilier et retraite</a>.
+            . Si vous pensez louer meublé, lisez aussi{" "}
+            <a href="/guide/lmnp-risques">les risques du LMNP</a>. Et pour décider de la place de la
+            pierre dans votre épargne, voyez notre page{" "}
+            <a href="/strategies/immobilier-retraite">immobilier et retraite</a>.
           </p>
           <div className="note">
             <p>
               Cette analyse est générale et ne constitue pas un conseil en investissement
-              personnalisé : chaque projet locatif doit faire l'objet d'un chiffrage individuel.
-              Les ordres de grandeur cités sont des usages de marché ou des barèmes en vigueur en{" "}
-              {HYPOTHESES_MAJ}, susceptibles d'évoluer ; les rendements mentionnés sont des
-              constats passés datés, et les performances passées ne préjugent pas des
-              performances futures.
+              personnalisé. Un investissement locatif comporte un risque de perte en capital. Les
+              chiffres cités sont des usages de marché ou des barèmes en vigueur en{" "}
+              {HYPOTHESES_MAJ}, susceptibles d'évoluer ; les rendements sont des constats passés, qui
+              ne préjugent pas des performances futures.
             </p>
           </div>
           <p>
-            Pour prolonger cette lecture : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a>, le <a href="/simulateur-retraite">simulateur de retraite</a> pour chiffrer un ordre de grandeur selon vos propres hypothèses, le <a href="/bilan-retraite">bilan retraite</a> pour faire le point sur votre situation et les espaces dédiés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+            Pour aller plus loin, consultez le{" "}
+            <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a>,
+            estimez vos besoins avec le <a href="/simulateur-retraite">simulateur de retraite</a> ou
+            faites le point avec le <a href="/bilan-retraite">bilan retraite</a>. Nous avons aussi des
+            pages pour les <a href="/salaries">salariés</a>, les{" "}
+            <a href="/independants">indépendants</a> et les{" "}
+            <a href="/professions-liberales">professions libérales</a>.
           </p>
           <AuthorBox />
           <RiskNotice />

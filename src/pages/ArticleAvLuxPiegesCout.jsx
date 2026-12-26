@@ -22,42 +22,46 @@ export default function ArticleAvLuxPiegesCout() {
       ctaTitle="Un contrat luxembourgeois a-t-il du sens pour votre patrimoine ? Faisons le calcul."
       resume={
         <p>
-          <strong>L'essentiel :</strong> pour un résident fiscal français, un contrat luxembourgeois n'est pas moins
-          taxé qu'un contrat français : il se choisit pour sa protection et ses supports, et il coûte plus cher.
-          Avec une grille fictive à 1 % à l'entrée et 0,8 % de gestion annuelle, dix ans coûtent 22 500 € sur
-          250 000 € d'encours, 45 000 € sur 500 000 €, 90 000 € sur 1 000 000 €, contre 15 000, 30 000 et 60 000 € pour
-          un contrat en ligne à 0,6 %. Le piège le plus brutal est administratif : un contrat non déclaré
-          chaque année expose à une amende de 1 500 € par contrat et par an, voire 10 000 € (CGI art. 1766). Six pièges, des chiffres, et trois profils pour savoir si c'est pour vous.
+          <strong>L'essentiel :</strong> pour un résident fiscal français, un contrat
+          luxembourgeois est taxé comme un contrat français, et il coûte plus cher. On le
+          choisit pour sa protection et ses supports. Avec une grille fictive à 1 % à l'entrée
+          et 0,8 % de gestion annuelle, dix ans coûtent 22 500 € sur 250 000 € d'encours, 45
+          000 € sur 500 000 € et 90 000 € sur 1 000 000 €, contre 15 000, 30 000 et 60 000 €
+          pour un contrat en ligne à 0,6 %. L'oubli le plus cher est administratif : un
+          contrat non déclaré expose à une amende de 1 500 € par contrat et par an, voire 10
+          000 € (CGI art. 1766).
         </p>
       }
     >
       <>
         <p>
-          Votre conseiller ou un confrère vous a parlé d'assurance-vie luxembourgeoise : « le contrat des
-          grands patrimoines », protégé, sur mesure, sans risque d'être « ponctionné par l'État ». Une partie de
-          ces affirmations est exacte, une partie relève du marketing. Ce qui ne figure pas sur la plaquette,
-          c'est le coût réel sur dix ans, la déclaration annuelle obligatoire et le seuil en dessous duquel le
-          contrat n'a pas de sens.
+          On vous a parlé de l'assurance-vie luxembourgeoise comme du « contrat des grands
+          patrimoines », protégé, sur mesure, à l'abri de toute « ponction de l'État ». Une
+          partie est exacte, une autre relève du marketing. La plaquette parle rarement du
+          coût sur dix ans, de la déclaration annuelle obligatoire et du montant en dessous
+          duquel le contrat n'a pas de sens.
         </p>
         <p>
-          Notre <a href="/guide/assurance-vie-luxembourgeoise">guide d'achat de l'assurance-vie luxembourgeoise</a>{" "}
-          explique le fonctionnement, les critères de choix et la souscription ; nous ne le répétons pas ici. Cet
-          article se concentre sur ce qui coûte de l'argent ou expose à une sanction, avec des cas chiffrés. Pour
-          l'étape d'après, voyez <a href="/guide/ouvrir-assurance-vie-luxembourgeoise-etapes">ouvrir une
-          assurance-vie luxembourgeoise</a> et{" "}
-          <a href="/guide/choisir-intermediaire-assurance-vie-luxembourgeoise">choisir son intermédiaire</a>. Mis à
-          jour le 22 décembre 2026.
+          Cet article traite uniquement de ce qui coûte de l'argent ou expose à une sanction.
+          Pour le fonctionnement et les critères de choix, lisez
+          notre <a href="/guide/assurance-vie-luxembourgeoise">guide d'achat de
+          l'assurance-vie luxembourgeoise</a>. Pour passer à l'action, voyez
+          comment <a href="/guide/ouvrir-assurance-vie-luxembourgeoise-etapes">ouvrir une
+          assurance-vie
+          luxembourgeoise</a> et <a href="/guide/choisir-intermediaire-assurance-vie-luxembourgeoise">choisir
+          son intermédiaire</a>. Mis à jour le 22 décembre 2026.
         </p>
       </>
 
       <div>
         <h2 id="cout-reel">Le coût réel sur dix ans, selon votre encours</h2>
         <p>
-          Les contrats luxembourgeois prélèvent des frais sur versement et des frais de gestion annuels, parfois
-          dégressifs avec l'encours, auxquels s'ajoutent les frais des supports et des mandats. Voici une grille
-          purement fictive (1 % d'entrée, 0,8 % de gestion par an, encours supposé constant) comparée à un contrat
-          français en ligne à 0,6 % de gestion, sans frais d'entrée (les ordres de grandeur de nos fiches
-          internes vont jusqu'à 0,6 % de gestion et 0,4 % de frais de supports pour un contrat en ligne en ETF).
+          Les contrats luxembourgeois prélèvent des frais sur versement et des frais de
+          gestion annuels, parfois dégressifs avec l'encours. Les frais des supports et des
+          mandats s'y ajoutent. La grille ci-dessous est fictive : 1 % d'entrée, 0,8 % de
+          gestion par an, encours supposé constant. Nous la comparons à un contrat français en
+          ligne à 0,6 % de gestion, sans frais d'entrée (pour un contrat en ligne en ETF, nous
+          retenons jusqu'à 0,6 % de gestion et 0,4 % de frais de supports).
         </p>
         <Table
           head={["Encours", "Contrat luxembourgeois (grille fictive)", "Contrat français en ligne", "Écart sur 10 ans"]}
@@ -68,32 +72,39 @@ export default function ArticleAvLuxPiegesCout() {
           ]}
         />
         <p>
-          L'écart, 3 % de l'encours sur dix ans dans cette grille, est le prix de la structure de protection, de l'accès
-          à des supports institutionnels et de la multidevise. Il est négociable : sur 500 000 €, un dixième de
-          point de gestion en moins vaut 500 € par an, soit 5 000 € sur dix ans. Les grilles réelles sont dégressives et
-          propres à chaque assureur : demandez toujours le devis écrit et comparez à encours égal. Pour l'effet
-          cumulé des frais, lisez{" "}
-          <a href="/guide/frais-de-gestion-effet-sur-20-ans-epargne-retraite">l'effet des frais sur vingt ans</a> et{" "}
-          <a href="/guide/combien-coute-une-assurance-vie">combien coûte une assurance-vie</a>. Cette grille est une
-          hypothèse de travail, non un tarif de marché : à vérifier.
+          L'écart représente 3 % de l'encours sur dix ans. C'est ce que vous payez pour la
+          structure de protection, l'accès à des supports institutionnels et la multidevise.
+          Il se négocie : sur 500 000 €, un dixième de point de gestion en moins vaut 500 €
+          par an, soit 5 000 € sur dix ans.
+        </p>
+        <p>
+          Les vraies grilles sont dégressives et propres à chaque assureur, alors que la nôtre
+          est une hypothèse de travail. Demandez un devis écrit et comparez à encours égal.
+          Pour l'effet cumulé des frais,
+          lisez <a href="/guide/frais-de-gestion-effet-sur-20-ans-epargne-retraite">l'effet
+          des frais sur vingt
+          ans</a> et <a href="/guide/combien-coute-une-assurance-vie">combien coûte une
+          assurance-vie</a>.
         </p>
       </div>
 
       <div>
         <h2 id="piege-fiscal">Piège n° 1 : croire qu'on paie moins d'impôt</h2>
         <p>
-          C'est le malentendu le plus courant. Un résident fiscal français qui rachète son contrat luxembourgeois
-          est imposé comme pour un contrat français : mêmes taux de 12,8 % ou 7,5 % après huit ans, même abattement
-          de 4 600 € ou 9 200 €, mêmes prélèvements sociaux (article 125-0 A du CGI). À la transmission, les articles
-          990 I (152 500 € par bénéficiaire pour les primes versées avant 70 ans) et 757 B (30 500 € globaux après
-          70 ans) s'appliquent de la même façon. Les différences se situent ailleurs : la protection, les supports,
-          la possibilité de changer de pays de résidence.
+          Un résident fiscal français qui rachète son contrat luxembourgeois est imposé comme
+          pour un contrat français : mêmes taux de 12,8 % ou 7,5 % après huit ans, même
+          abattement de 4 600 € ou 9 200 €, mêmes prélèvements sociaux (article 125-0 A du
+          CGI). À la transmission, les articles 990 I (152 500 € par bénéficiaire pour les
+          primes versées avant 70 ans) et 757 B (30 500 € globaux après 70 ans) s'appliquent
+          de la même façon. Ce qui change, ce sont la protection, les supports et la
+          possibilité de garder le contrat en changeant de pays.
         </p>
         <p>
-          Si on vous promet un avantage fiscal, demandez la référence du texte. Si elle n'existe pas, c'est de
-          l'argumentaire commercial. Le plus ancien « avantage », celui de la fiscalité des non-résidents, ne vous
-          concerne que si vous quittez la France, auquel cas votre situation se traite avec la convention fiscale
-          du nouveau pays : voir <a href="/guide/retraite-a-l-etranger-pension-impot-demarches">retraite à l'étranger</a>.
+          Si on vous promet un avantage fiscal, demandez la référence du texte. La fiscalité
+          des non-résidents, souvent mise en avant, ne vous concerne que si vous quittez la
+          France. Votre cas dépend alors de la convention fiscale signée avec le nouveau
+          pays : voir <a href="/guide/retraite-a-l-etranger-pension-impot-demarches">retraite
+          à l'étranger</a>.
         </p>
       </div>
 
@@ -114,32 +125,39 @@ export default function ArticleAvLuxPiegesCout() {
           ]}
         />
         <p>
-          L'amende n'est pas le seul risque : l'administration peut aussi remettre en cause la fiscalité des
-          revenus non déclarés sur une période longue (le délai de reprise est plus long en matière de contrats à
-          l'étranger, à vérifier). Le réflexe est simple : à la souscription, demandez à votre intermédiaire ou à
-          l'assureur de vous remettre un document rappelant les références du contrat à reporter, et inscrivez la
-          déclaration à votre calendrier fiscal. Au rachat, l'assureur peut vous demander de régler un acompte
-          ou de déposer une déclaration spécifique (formulaire n° 2778-SD) selon l'organisation du contrat : posez
-          la question avant, pas après. La démarche est décrite pas à pas dans notre{" "}
-          <a href="/guide/declarer-rachat-assurance-vie-sortie-per">guide sur la déclaration d'un rachat</a>.
+          L'administration peut aussi revoir la fiscalité des revenus non déclarés sur une
+          période longue (le délai de reprise est plus long pour les contrats à l'étranger, à
+          vérifier). À la souscription, demandez à votre intermédiaire ou à l'assureur un
+          document qui rappelle les références à reporter, et notez la déclaration dans votre
+          calendrier fiscal.
+        </p>
+        <p>
+          Au rachat, l'assureur peut vous demander de régler un acompte ou de déposer une
+          déclaration spécifique (formulaire n° 2778-SD), selon l'organisation du contrat.
+          Posez la question avant de demander les fonds.
+          Notre <a href="/guide/declarer-rachat-assurance-vie-sortie-per">guide sur la
+          déclaration d'un rachat</a> détaille chaque étape.
         </p>
       </div>
 
       <div>
         <h2 id="piege-seuil">Piège n° 3 : souscrire sous le seuil de rentabilité</h2>
         <p>
-          Le ticket d'entrée usuel des contrats luxembourgeois va de 100 000 à 250 000 €. Mais l'entrée possible n'est
-          pas l'entrée raisonnable. Dans notre grille, le surcoût de 7 500 € sur dix ans pour 250 000 € n'est
-          compensé que si le contrat apporte au moins 0,3 point de rendement ou de protection par an. Pour
-          100 000 €, le surcoût de 3 000 € sur dix ans est rarement justifié si vos besoins sont couverts par un
-          contrat français en ligne.
+          Le ticket d'entrée usuel des contrats luxembourgeois va de 100 000 à 250 000 €.
+          Pouvoir entrer ne veut pas dire que le calcul est bon. Dans notre grille, le surcoût
+          de 7 500 € sur dix ans pour 250 000 € n'est compensé que si le contrat apporte au
+          moins 0,3 point de rendement ou de protection par an. Pour 100 000 €, le surcoût de
+          3 000 € sur dix ans est rarement justifié si un contrat français en ligne couvre vos
+          besoins.
         </p>
         <p>
-          La question est : qu'est-ce que je ne peux pas faire dans un contrat français ? Si la réponse est
-          « rien de précis », le contrat luxembourgeois est un luxe. Si elle est « investir en devises, détenir
-          des fonds institutionnels ou des actifs non cotés, loger un patrimoine de 500 000 € et plus avec un
-          privilège de souscripteur », il commence à avoir du sens. Pour comparer sur 100 000 € ou 200 000 €,
-          reportez-vous à <a href="/guide/investir-200000-euros-pour-la-retraite">investir 200 000 € pour la retraite</a>.
+          Demandez-vous ce que vous ne pouvez pas faire dans un contrat français. Si vous ne
+          trouvez rien de précis, restez-y. Le contrat luxembourgeois commence à avoir du sens
+          pour investir en devises, détenir des fonds institutionnels ou des actifs non cotés,
+          ou loger un patrimoine de 500 000 € et plus avec un privilège de souscripteur. Pour
+          un exemple de placement de 100 000 € ou 200 000 €,
+          voyez <a href="/guide/investir-200000-euros-pour-la-retraite">investir 200 000 €
+          pour la retraite</a>.
         </p>
       </div>
 
@@ -154,26 +172,32 @@ export default function ArticleAvLuxPiegesCout() {
           l'assureur, ils sont payés avant les autres créanciers.
         </p>
         <p>
-          Deux nuances. D'abord, ce privilège protège contre la défaillance de l'assureur, pas contre la
-          baisse des supports : si votre fonds perd 20 %, votre contrat perd 20 %. Ensuite, il ne protège pas
-          contre une panne de la banque dépositaire si les actifs ne sont pas ségrégués : vérifiez sa solidité et
-          la structure des comptes. Notre page sur la{" "}
-          <a href="/guide/garantie-assurance-vie-fgap-faillite-assureur">garantie en cas de faillite de
-          l'assureur</a> compare les deux régimes, et celle sur la{" "}
-          <a href="/guide/assurance-vie-garantie-repartir-plusieurs-contrats">répartition entre plusieurs
-          contrats</a> propose des alternatives sans passer à l'étranger.
+          Ce privilège joue si l'assureur fait défaut. Il ne couvre pas la baisse des
+          supports : si votre fonds perd 20 %, votre contrat perd 20 %. Il ne protège pas non
+          plus d'une panne de la banque dépositaire si les actifs ne sont pas ségrégués,
+          c'est-à-dire séparés des siens. Vérifiez donc la solidité de cette banque et la
+          structure des comptes.
+        </p>
+        <p>
+          Notre page sur
+          la <a href="/guide/garantie-assurance-vie-fgap-faillite-assureur">garantie en cas de
+          faillite de l'assureur</a> compare les deux régimes. Celle sur
+          la <a href="/guide/assurance-vie-garantie-repartir-plusieurs-contrats">répartition
+          entre plusieurs contrats</a> montre comment réduire ce risque sans passer par
+          l'étranger.
         </p>
       </div>
 
       <div>
         <h2 id="piege-frais">Piège n° 5 : les frais qui ne figurent pas sur la plaquette</h2>
         <p>
-          Au-delà des frais d'entrée et de gestion, quatre lignes se cachent souvent : les frais de la banque
-          dépositaire, les frais d'arbitrage ou de mandat de gestion, les frais des fonds dédiés ou internes, et
-          les frais de sortie (rachat, transfert). Un fonds interne peut afficher des frais de 1 % à 2 % par an
-          qui ne figurent pas dans la grille du contrat. Les frais sur versement versés à l'intermédiaire
-          s'ajoutent à ceux de l'assureur. La seule méthode fiable : un devis écrit qui totalise les coûts
-          annuels pour votre profil, et la comparaison à un contrat français à encours égal.
+          Quatre lignes s'ajoutent souvent aux frais d'entrée et de gestion : les frais de la
+          banque dépositaire, les frais d'arbitrage ou de mandat de gestion, les frais des
+          fonds dédiés ou internes, et les frais de sortie (rachat, transfert). Un fonds
+          interne peut afficher de 1 % à 2 % par an de frais qui ne figurent pas dans la
+          grille du contrat. Les frais sur versement versés à l'intermédiaire s'ajoutent à
+          ceux de l'assureur. Demandez un devis écrit qui totalise les coûts annuels pour
+          votre profil, puis comparez-le à un contrat français à encours égal.
         </p>
         <p>
           Demandez aussi à l'intermédiaire comment il est rémunéré. Nous sommes mandataire d'intermédiaire
@@ -186,13 +210,15 @@ export default function ArticleAvLuxPiegesCout() {
       <div>
         <h2 id="piege-succession">Piège n° 6 : la succession et les enfants à l'étranger</h2>
         <p>
-          La transmission suit les articles 990 I et 757 B quand le bénéficiaire ou le défunt est résident fiscal
-          français. Si un enfant vit à l'étranger, la clause bénéficiaire peut déclencher des règles locales, des
-          délais et des frais supplémentaires. Une clause mal rédigée dans une langue étrangère complique
-          davantage encore. Rédigez-la avec soin en suivant notre guide sur la{" "}
-          <a href="/guide/clause-beneficiaire-assurance-vie-comment-la-rediger">clause bénéficiaire</a>, et
-          comparez avec <a href="/guide/donation-ou-assurance-vie-transmission">donation ou assurance-vie</a> avant de
-          loger 300 000 € dans un seul contrat.
+          La transmission suit les articles 990 I et 757 B quand le bénéficiaire ou le défunt
+          est résident fiscal français. Si un enfant vit à l'étranger, la clause bénéficiaire
+          peut déclencher des règles locales, des délais et des frais supplémentaires, et une
+          clause mal rédigée dans une langue étrangère complique encore les choses. Avant de
+          loger 300 000 € dans un seul contrat, lisez notre guide sur
+          la <a href="/guide/clause-beneficiaire-assurance-vie-comment-la-rediger">clause
+          bénéficiaire</a> et
+          comparez <a href="/guide/donation-ou-assurance-vie-transmission">donation et
+          assurance-vie</a>.
         </p>
       </div>
 
@@ -207,39 +233,44 @@ export default function ArticleAvLuxPiegesCout() {
           ]}
         />
         <p>
-          Ces profils servent à illustrer un raisonnement, pas à prescrire. La décision se prend avec un chiffrage
-          sur devis réel, un calendrier de souscription (comptez trois à huit semaines selon l'assureur et
-          l'origine des fonds) et trente jours de renonciation après la signature.
+          Décidez sur un devis réel plutôt que sur ces profils. La souscription prend trois à
+          huit semaines selon l'assureur et l'origine des fonds, et vous avez trente jours
+          pour renoncer après la signature.
         </p>
       </div>
 
       <div>
         <h2 id="actualite">Actualité 2026 et points à vérifier</h2>
         <p>
-          Les prélèvements sociaux de 17,2 % sur l'assurance-vie ne sont pas concernés par le relèvement à 18,6 % des revenus du capital en 2026 : cela vaut pour un contrat luxembourgeois comme
-          pour un contrat français. Le débat sur une taxation accrue de l'assurance-vie, brandi comme argument
-          pour partir à l'étranger, concerne tous les contrats d'un résident français quel que soit le pays de
-          l'assureur : un contrat luxembourgeois n'y échapperait pas. Nous vous invitons à lire la page sur les{" "}
-          <a href="/guide/risques-fiscaux-reglementaires-epargne-taxe-blocage-assurance-vie">risques fiscaux et
-          réglementaires</a>. À vérifier au moment de votre déclaration : délai de reprise, formulaire
-          n° 3916-3916 bis du millésime en cours, taux de prélèvements sociaux.
+          Les prélèvements sociaux restent à 17,2 % sur l'assurance-vie, luxembourgeoise ou
+          française : elle échappe au relèvement à 18,6 % des revenus du capital en 2026. On
+          entend aussi qu'il faudrait partir à l'étranger pour éviter une future taxe sur
+          l'assurance-vie. L'argument ne tient pas, car une telle taxe viserait tous les
+          contrats d'un résident français, quel que soit le pays de l'assureur. Notre page sur
+          les <a href="/guide/risques-fiscaux-reglementaires-epargne-taxe-blocage-assurance-vie">risques
+          fiscaux et réglementaires</a> revient sur ce débat.
+        </p>
+        <p>
+          À vérifier au moment de votre déclaration : le délai de reprise, le formulaire n°
+          3916-3916 bis du millésime en cours et le taux des prélèvements sociaux.
         </p>
       </div>
 
       <div>
         <h2 id="conclusion">Ce qu'il faut retenir</h2>
         <p>
-          <strong>Retenir.</strong> Un contrat luxembourgeois n'allège pas l'impôt d'un résident français, il coûte 3 % de l'encours de plus sur dix ans dans notre grille, et il se déclare chaque année.
-          <strong> Réfléchir.</strong> Qu'est-ce que je ne peux pas faire dans un contrat français ? Mon encours
-          dépasse-t-il 250 000 à 500 000 € ? <strong>Réagir.</strong> Exigez un devis écrit, négociez les frais,
-          inscrivez la déclaration à votre calendrier. <strong>Répondre.</strong> Si les réponses sont « rien
-          de précis » et « non », restez en France.
+          Pour un résident français, le contrat luxembourgeois n'allège pas l'impôt, coûte 3 %
+          de l'encours de plus sur dix ans dans notre grille et se déclare chaque année. En
+          dessous de 250 000 à 500 000 € d'encours, et sans besoin précis qu'un contrat
+          français ne couvre pas, restez en France. Au-delà, exigez un devis écrit et négociez
+          les frais.
         </p>
         <p>
-          Si vous hésitez, nous comparons gratuitement les deux options sur vos chiffres lors d'un{" "}
-          <a href="/bilan-retraite">rendez-vous de quinze minutes</a>. Vous pouvez aussi lire notre{" "}
-          <a href="/guide/meilleure-assurance-vie-retraite">guide de l'assurance-vie pour la retraite</a> pour
-          vérifier ce qu'un contrat français vous offre déjà.
+          Si vous hésitez, nous comparons gratuitement les deux options sur vos chiffres lors
+          d'un <a href="/bilan-retraite">rendez-vous de quinze minutes</a>. Pour savoir ce
+          qu'un contrat français vous offre déjà, lisez
+          notre <a href="/guide/meilleure-assurance-vie-retraite">guide de l'assurance-vie
+          pour la retraite</a>.
         </p>
       </div>
     </Article>

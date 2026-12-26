@@ -28,7 +28,6 @@ import {
   capitalConstitue,
   coutDesFrais,
   fmt,
-  r2,
   tauxNetFrais,
   totalVerse,
   valeurApresSequence,
@@ -94,19 +93,19 @@ const surcoutReserve = ventePourBesoin - R.besoinImprevu;
 export const FAQ = [
   {
     q: "Quelles sont les erreurs les plus coûteuses dans un plan de capitalisation retraite ?",
-    a: `Dans nos illustrations, les plus coûteuses sont commencer ${E.retardAnnees} ans plus tard (de l'ordre de ${euros(capTot - capTard)} de capital en moins à ${euros(V)} par mois), accepter des frais élevés (${euros(capFraisBas - capFraisHaut)} d'écart entre ${pct(fraisBas)} et ${pct(fraisHaut)} sur ${N} ans) et vendre après une baisse de marché. Hypothèses d'école, non des prévisions.`,
+    a: `Dans nos illustrations, les plus coûteuses sont commencer ${E.retardAnnees} ans plus tard (de l'ordre de ${euros(capTot - capTard)} de capital en moins à ${euros(V)} par mois), accepter des frais élevés (${euros(capFraisBas - capFraisHaut)} d'écart entre ${pct(fraisBas)} et ${pct(fraisHaut)} sur ${N} ans) et vendre après une baisse de marché. Ces montants reposent sur des hypothèses d'école.`,
   },
   {
     q: "Combien coûte, en effort mensuel, le fait de commencer tard ?",
-    a: `Nettement plus. Pour atteindre le capital qu'un plan de ${N + retard} ans aurait constitué à ${euros(V)} par mois, il faudrait verser environ ${euros(versTard)} par mois pendant ${N} ans dans nos hypothèses, soit ${fmt(versTard / V)} fois plus. Commencer tard reste préférable à ne pas commencer.`,
+    a: `L'effort est nettement plus lourd. Pour atteindre le capital qu'un plan de ${N + retard} ans aurait constitué à ${euros(V)} par mois, il faudrait verser environ ${euros(versTard)} par mois pendant ${N} ans dans nos hypothèses, soit ${fmt(versTard / V)} fois plus. Mieux vaut quand même commencer tard que pas du tout.`,
   },
   {
     q: "Peut-on tout placer sur un fonds en euros pour la retraite ?",
-    a: `C'est possible et sécurisant pour le capital, mais le rendement net peut laisser peu de marge face à l'inflation. À ${euros(V)} par mois pendant ${N} ans, ${pct(fe)} par an laissent ${euros(capFE)} contre ${euros(capDiv)} à ${pct(rDiversifie)} net : écart d'hypothèses, sans garantie, la part risquée pouvant aussi perdre du capital.`,
+    a: `C'est possible et sécurisant pour le capital, mais le rendement net peut laisser peu de marge face à l'inflation. À ${euros(V)} par mois pendant ${N} ans, ${pct(fe)} par an laissent ${euros(capFE)}, contre ${euros(capDiv)} à ${pct(rDiversifie)} net avec un placement diversifié, qui peut aussi perdre du capital.`,
   },
   {
     q: "Faut-il vendre quand les marchés baissent ?",
-    a: `Vendre après une baisse transforme une perte provisoire en perte définitive et fait manquer la reprise éventuelle. Dans notre séquence d'école (une baisse de ${Math.abs(seq[0])} % puis trois années à ${pct(seq[1])}), rester investi laisse ${euros(resteInvesti)} contre ${euros(vendeur)} en vendant. La décision dépend de votre horizon et de votre tolérance au risque.`,
+    a: `Vendre après une baisse transforme une perte provisoire en perte définitive et fait manquer la reprise éventuelle. Dans notre séquence d'école (une baisse de ${Math.abs(seq[0])} % puis trois années à ${pct(seq[1])}), rester investi laisse ${euros(resteInvesti)} contre ${euros(vendeur)} en vendant. Mais une reprise n'est jamais garantie, et votre horizon compte.`,
   },
   {
     q: "Pourquoi la concentration est-elle une erreur ?",
@@ -114,7 +113,7 @@ export const FAQ = [
   },
   {
     q: "Quelle est l'erreur fiscale la plus fréquente à la sortie ?",
-    a: `Retirer sans tenir compte de l'ancienneté des contrats et de l'ordre des enveloppes. Pour ${euros(gains)} de gains d'assurance-vie, l'impôt est d'environ ${euros(avant8)} avant ${AV_RACHAT.dureeTauxReduitAnnees} ans et ${euros(apres8)} après, dans nos hypothèses de personne seule. Chaque situation appelle une analyse cas par cas.`,
+    a: `Retirer sans regarder l'ancienneté des contrats ni l'ordre dans lequel on les vide. Pour ${euros(gains)} de gains d'assurance-vie, l'impôt est d'environ ${euros(avant8)} avant ${AV_RACHAT.dureeTauxReduitAnnees} ans et ${euros(apres8)} après, pour une personne seule dans nos hypothèses.`,
   },
   {
     q: "Une réserve de précaution est-elle nécessaire avant d'investir pour la retraite ?",
@@ -128,12 +127,11 @@ export default function GuideSeptErreursCapitalisation() {
       <ArticleJsonLd path={PATH} titre={TITRE} description={DESCRIPTION} publie={V6_BIG5.publie} modifie={V6_BIG5.modifie} faq={FAQ} />
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · Erreurs à éviter</span>
+          <span className="eyebrow">Guide pratique</span>
           <h1>{TITRE}</h1>
           <p className="sub">
-            Sept erreurs courantes, leur mécanisme, un coût chiffré quand il est calculable, la
-            parade, un tableau récapitulatif et une check-list d'auto-audit. Hypothèses
-            affichées, aucune promesse de rendement.
+            Pourquoi elles coûtent cher, combien quand on peut le calculer, et comment les éviter.
+            En fin de page, une liste de questions pour vérifier votre propre plan.
           </p>
           <DatesPage publie={V6_BIG5.publie} modifie={V6_BIG5.modifie} />
         </div>
@@ -141,21 +139,21 @@ export default function GuideSeptErreursCapitalisation() {
       <section className="section">
         <div className="container prose">
           <EnBref>
-            sept erreurs dégradent le plus un plan de capitalisation : commencer tard, subir des
-            frais élevés, tout placer en fonds en euros, vendre après une baisse, se concentrer,
-            ignorer la fiscalité de sortie, négliger réserve et clause bénéficiaire. Commencer {retard} ans plus tard coûte de l'ordre de{" "}
+            les sept erreurs sont de commencer tard, payer des frais élevés, tout placer en fonds en
+            euros, vendre après une baisse, miser sur un seul actif, ignorer la fiscalité de sortie et
+            négliger sa réserve ou sa clause bénéficiaire. Commencer {retard} ans plus tard coûte de l'ordre de{" "}
             {euros(capTot - capTard)} de capital à {euros(V)} par mois.
           </EnBref>
 
           <p>
-            Cas composite, sans lien avec une personne réelle : une cadre de 49 ans a ouvert un
-            PER, une assurance-vie et un PEA au fil des conseils reçus. Dix ans plus tard, elle
-            se demande pourquoi le total ne ressemble pas à ses attentes. Les causes sont
-            rarement exotiques : ce sont toujours les mêmes erreurs. Cette liste complète le{" "}
+            Imaginons une cadre de 49 ans qui a ouvert un PER, une assurance-vie et un PEA au fil des
+            conseils reçus. Dix ans plus tard, elle se demande pourquoi le total est si loin de ses
+            attentes. L'explication se trouve le plus souvent dans les sept erreurs qui suivent. Pour
+            le cadre général, voyez le{" "}
             <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet de la retraite par capitalisation</a>{" "}
             et la page <a href="/retraite-par-capitalisation">retraite par capitalisation</a>.
             Les calculs reposent sur {euros(V)} par mois et un rendement brut d'école de{" "}
-            {pct(BRUT)} : ce sont des sensibilités, pas des prévisions.
+            {pct(BRUT)}, choisi pour l'exemple et qui ne prévoit rien.
           </p>
 
           <Sommaire
@@ -164,49 +162,49 @@ export default function GuideSeptErreursCapitalisation() {
               ["frais", "Erreur 2 : accepter des frais élevés"],
               ["fonds-euros", "Erreur 3 : tout placer en fonds en euros"],
               ["vente", "Erreur 4 : vendre après une baisse"],
-              ["concentration", "Erreur 5 : se concentrer"],
+              ["concentration", "Erreur 5 : tout miser sur une ligne ou un actif"],
               ["fiscalite", "Erreur 6 : ignorer la fiscalité et l'ordre de sortie"],
               ["reserve", "Erreur 7 : pas de réserve, pas de clause bénéficiaire à jour"],
-              ["recap", "Quelles sont les 7 erreurs, en un coup d'œil ?"],
-              ["audit", "Comment auditer son propre plan ?"],
+              ["recap", "Les 7 erreurs en un tableau"],
+              ["audit", "Vérifier son propre plan"],
               ["faq", "Questions fréquentes"],
-              ["synthese", "Que retenir de notre analyse ?"],
+              ["synthese", "Notre avis"],
             ]}
           />
 
-          <h2 id="retard">Erreur 1 : commencer {retard} ans trop tard, quel coût ?</h2>
+          <h2 id="retard">Erreur 1 : commencer {retard} ans trop tard</h2>
           <Reponse>
             Commencer {retard} ans plus tard réduit le capital de {euros(capTot)} à {euros(capTard)}{" "}
             à {euros(V)} par mois et {pct(BRUT)} brut, soit {euros(capTot - capTard)} de moins, alors
-            que les versements ne diminuent que de {euros(versTot - totalVerse(V, N))}. Le temps
-            travaille plus que le versement.
+            que les versements ne diminuent que de {euros(versTot - totalVerse(V, N))}. Le reste, ce
+            sont des intérêts perdus.
           </Reponse>
           <p>
-            Mécanisme : les premiers versements restent investis le plus longtemps et produisent
+            Les premiers versements restent investis le plus longtemps et produisent
             des intérêts sur intérêts. Les {retard} premières années pèsent donc plus que leur
             part dans les sommes versées. Pour rattraper, il faudrait verser environ{" "}
             {euros(versTard)} par mois pendant {N} ans, soit {fmt(versTard / V)} fois le versement de base.
-            Comment l'éviter : commencer avec un petit montant plutôt que d'attendre le « bon »
-            moment, puis l'augmenter. Le montant à viser dépend de l'âge : voir{" "}
+            N'attendez pas le « bon » moment : commencez avec un petit montant, puis augmentez-le. Pour
+            savoir combien viser à votre âge, voir{" "}
             <a href="/guide/combien-epargner-par-mois-pour-la-retraite-selon-age">combien épargner par mois selon l'âge</a>{" "}
             et <a href="/guide/combien-faut-il-epargner-pour-la-retraite">combien faut-il épargner pour la retraite</a>.
           </p>
 
-          <h2 id="frais">Erreur 2 : accepter des frais élevés, combien ça coûte ?</h2>
+          <h2 id="frais">Erreur 2 : accepter des frais élevés</h2>
           <Reponse>
             Des frais annuels de {pct(fraisHaut)} au lieu de {pct(fraisBas)} laissent {euros(capFraisHaut)}{" "}
             au lieu de {euros(capFraisBas)} après {N} ans, soit {euros(capFraisBas - capFraisHaut)} de
             moins à rendement brut identique. Les frais cumulés s'élèvent à {euros(coutHaut)} par rapport à un plan sans frais.
           </Reponse>
           <p>
-            Mécanisme : les frais sont prélevés chaque année sur l'encours et amputent le capital
-            qui produirait les intérêts suivants. Comment l'éviter : additionner frais de contrat
-            et frais de supports, demander le détail par écrit, comparer. Détails dans{" "}
+            Les frais sont prélevés chaque année sur l'encours. Ils réduisent donc aussi le capital
+            qui aurait produit les intérêts suivants. Additionnez les frais du contrat et ceux des
+            supports, demandez le détail par écrit, puis comparez. Pour aller plus loin :{" "}
             <a href="/guide/frais-de-gestion-effet-sur-20-ans-epargne-retraite">frais de gestion : leur effet sur 20 ans</a>{" "}
             et <a href="/guide/combien-coute-une-retraite-par-capitalisation">combien coûte une retraite par capitalisation</a>.
           </p>
 
-          <h2 id="fonds-euros">Erreur 3 : tout placer en fonds en euros, est-ce risqué ?</h2>
+          <h2 id="fonds-euros">Erreur 3 : tout placer en fonds en euros</h2>
           <Reponse>
             Un plan 100 % fonds en euros protège le capital nominal mais expose à l'inflation et à
             un rendement faible. À {euros(V)} par mois pendant {N} ans, {pct(fe)} par an donnent{" "}
@@ -214,18 +212,17 @@ export default function GuideSeptErreursCapitalisation() {
             portefeuille diversifié, qui peut en revanche perdre du capital.
           </Reponse>
           <p>
-            Mécanisme : le rendement moyen des fonds en euros (de l'ordre de {pct(fe)} selon nos
-            hypothèses) est proche de l'inflation supposée ({pct(infl)}) : le pouvoir d'achat
-            progresse peu. Il ne s'agit pas de déconseiller le fonds en euros, utile pour la
-            réserve, la part sécurisée et l'approche du départ, mais de ne pas en faire l'unique
-            poche d'un plan de vingt ans. L'erreur symétrique, tout en supports risqués à
-            l'approche de la retraite, est tout aussi coûteuse : l'allocation dépend de
-            l'horizon et de la tolérance au risque. Voir{" "}
+            Le rendement moyen des fonds en euros (de l'ordre de {pct(fe)} selon nos
+            hypothèses) est proche de l'inflation supposée ({pct(infl)}), si bien que le pouvoir
+            d'achat progresse peu. Le fonds en euros reste utile pour la réserve, la part sécurisée et
+            l'approche du départ. Il est plus discutable d'y laisser tout un plan de vingt ans.
+            L'erreur inverse coûte tout aussi cher : garder uniquement des supports risqués quand la
+            retraite approche. Voir{" "}
             <a href="/guide/pourquoi-votre-assurance-vie-rapporte-peu">pourquoi votre assurance-vie rapporte peu</a>{" "}
             et <a href="/guide/risques-assurance-vie">risques de l'assurance-vie</a>.
           </p>
 
-          <h2 id="vente">Erreur 4 : vendre après une baisse, que perd-on ?</h2>
+          <h2 id="vente">Erreur 4 : vendre après une baisse</h2>
           <Reponse>
             Dans une séquence d'école (une baisse de {Math.abs(seq[0])} % puis trois années à{" "}
             {pct(seq[1])}), un capital de {euros(E.capitalVendeur)} reste à {euros(resteInvesti)} pour qui
@@ -233,32 +230,31 @@ export default function GuideSeptErreursCapitalisation() {
             {pct(E.rendementLiquiditesVendeur)} : {euros(ecartVente)} d'écart.
           </Reponse>
           <p>
-            Mécanisme : vendre après la baisse fige la perte et fait manquer la reprise, dont la
-            date est imprévisible. Cette séquence est une hypothèse d'école, pas un historique :
-            une reprise n'est jamais garantie, et l'inverse (une baisse prolongée) est possible.
-            C'est pourquoi l'allocation doit être choisie avant la baisse, avec un niveau de
-            risque que l'on est capable de supporter. Comment l'éviter : écrire sa règle (horizon,
-            rééquilibrage annuel) à l'avance, et ne pas regarder son contrat chaque semaine.
+            Vendre après la baisse fige la perte et fait manquer la reprise, dont la
+            date est imprévisible. Notre séquence est inventée pour le calcul : une reprise n'est
+            jamais garantie, et une baisse peut durer. Choisissez donc votre allocation avant, avec un
+            niveau de risque que vous êtes capable de supporter. Écrivez votre règle à l'avance
+            (horizon, rééquilibrage annuel), et ne regardez pas votre contrat chaque semaine.
           </p>
 
-          <h2 id="concentration">Erreur 5 : se concentrer sur une ligne ou un actif, quel risque ?</h2>
+          <h2 id="concentration">Erreur 5 : tout miser sur une ligne ou un actif</h2>
           <Reponse>
             Avec {pct(C.partLignePct)} d'un capital de {euros(C.capital)} sur une seule ligne qui
             perd {pct(C.baisseLignePct)}, la perte est de {euros(perteConcentree)}. Avec{" "}
             {C.nbLignesDiversifie} lignes de poids égal, la même baisse sur une ligne coûte{" "}
-            {euros(perteDiversifiee)}. La diversification réduit le risque propre à une ligne, pas
-            celui du marché.
+            {euros(perteDiversifiee)}. La diversification réduit le risque propre à une ligne, sans
+            effacer celui du marché.
           </Reponse>
           <p>
-            Mécanisme : concentrer sur un titre, un secteur, un pays, un seul bien immobilier ou un
-            seul gestionnaire expose à un événement unique. Comment l'éviter : plafonner le poids
-            de chaque ligne, répartir entre enveloppes et classes d'actifs, vérifier les
-            expositions cachées (plusieurs fonds qui détiennent les mêmes titres). Voir aussi{" "}
+            Le problème est le même avec un titre, un secteur, un pays, un seul bien immobilier ou un
+            seul gestionnaire : un unique événement suffit à faire mal. Fixez un poids maximal par
+            ligne et répartissez entre plusieurs contrats et classes d'actifs. Vérifiez aussi que vos
+            différents fonds ne détiennent pas les mêmes titres. Voir{" "}
             <a href="/guide/etf-ou-fonds-actifs">ETF ou fonds actifs</a> et, pour la pierre,{" "}
             <a href="/guide/cinq-erreurs-investissement-locatif-retraite">cinq erreurs de l'investissement locatif pour la retraite</a>.
           </p>
 
-          <h2 id="fiscalite">Erreur 6 : ignorer la fiscalité et l'ordre de sortie, quel coût ?</h2>
+          <h2 id="fiscalite">Erreur 6 : ignorer la fiscalité et l'ordre de sortie</h2>
           <Reponse>
             Pour {euros(gains)} de gains d'assurance-vie retirés, l'impôt est d'environ{" "}
             {euros(avant8)} avant {AV_RACHAT.dureeTauxReduitAnnees} ans et {euros(apres8)} après, dans nos
@@ -269,15 +265,14 @@ export default function GuideSeptErreursCapitalisation() {
             {pct(FISCALITE.pfuIR)} plus prélèvements sociaux de {pct(FISCALITE.prelevementsSociaux.assuranceVie)} ;
             après, taux de {pct(FISCALITE.avTauxReduitApres8Ans)} sur les gains au-delà de l'abattement
             annuel de {euros(FISCALITE.avAbattementAnnuelSeul)} (taux réduit applicable aux primes versées jusqu'à 150 000 €, 12,8 % au-delà), plus prélèvements sociaux.
-            Mécanisme : chaque enveloppe a sa propre règle, et l'ordre dans
-            lequel on retire change le total d'impôt. Au-delà du retrait, la tranche marginale
-            d'imposition à la sortie du PER est aussi à anticiper. Comment l'éviter : planifier
-            les retraits plusieurs années à l'avance. Voir{" "}
+            Chaque placement a sa propre règle, et l'ordre dans lequel vous les videz change le total
+            d'impôt. Pour le PER, anticipez aussi votre tranche marginale au moment de la sortie. Le
+            plus sûr est de planifier vos retraits plusieurs années à l'avance. Voir{" "}
             <a href="/guide/ordre-de-decaissement-retraite">ordre de décaissement à la retraite</a> et{" "}
             <a href="/guide/per-ou-assurance-vie-selon-age-et-tmi">PER ou assurance-vie selon l'âge et la TMI</a>.
           </p>
 
-          <h2 id="reserve">Erreur 7 : pas de réserve, pas de clause bénéficiaire à jour, quels risques ?</h2>
+          <h2 id="reserve">Erreur 7 : pas de réserve, pas de clause bénéficiaire à jour</h2>
           <Reponse>
             Sans réserve, un besoin imprévu de {euros(R.besoinImprevu)} pendant une baisse de{" "}
             {R.baisseMarchePct} % oblige à vendre {euros(ventePourBesoin)} de titres de départ, soit{" "}
@@ -285,21 +280,23 @@ export default function GuideSeptErreursCapitalisation() {
             outre attribuer le capital à une personne que vous n'aviez plus en tête.
           </Reponse>
           <p>
-            Mécanisme (réserve) : si l'épargne retraite sert à financer les imprévus, on vend
-            quand il faut, pas quand on veut. Comment l'éviter : constituer d'abord une épargne de
-            précaution, repère usuel de trois à six mois de dépenses, à adapter. Mécanisme
-            (clause) : le capital d'une assurance-vie est transmis selon la clause désignée, et
+            Si votre épargne retraite sert aussi à financer les imprévus, vous vendrez le jour où il
+            faut payer, même si les marchés sont au plus bas. Constituez d'abord une épargne de
+            précaution : le repère usuel est de trois à six mois de dépenses, à adapter.
+          </p>
+          <p>
+            Quant à l'assurance-vie, son capital est transmis selon la clause désignée, et
             non selon le testament ; un divorce, une naissance ou un décès peuvent la rendre
             inadaptée. Les abattements de transmission de l'assurance-vie (de l'ordre de{" "}
             {euros(TRANSMISSION.abattementSuccessionAvParBeneficiaire)} par bénéficiaire pour les versements
             avant 70 ans) ne servent que si la clause est exacte et à jour. Relisez-la à
-            chaque événement de vie.
+            chaque changement dans votre famille.
           </p>
 
-          <h2 id="recap">Quelles sont les 7 erreurs, en un coup d'œil ?</h2>
+          <h2 id="recap">Les 7 erreurs en un tableau</h2>
           <Tableau
-            legende={`Synthèse chiffrée (illustrations ${maj}, hypothèses affichées)`}
-            colonnes={["Erreur", "Mécanisme", "Coût illustré", "Parade"]}
+            legende={`Ce que coûte chaque erreur dans nos exemples (${maj})`}
+            colonnes={["Erreur", "Pourquoi", "Coût dans notre exemple", "Comment l'éviter"]}
             lignes={[
               [`1. Commencer ${retard} ans trop tard`, "moins d'années d'intérêts composés", `${euros(capTot - capTard)} de capital en moins`, "commencer petit, augmenter ensuite"],
               ["2. Frais élevés", "prélèvement annuel sur l'encours", `${euros(capFraisBas - capFraisHaut)} entre ${pct(fraisBas)} et ${pct(fraisHaut)}`, "additionner et comparer les frais"],
@@ -311,27 +308,27 @@ export default function GuideSeptErreursCapitalisation() {
             ]}
           />
           <Tableau
-            legende="Part de chaque erreur dans la liste : ce qui est calculable et ce qui ne l'est pas"
+            legende="Ce qu'on peut calculer à l'avance, et ce qu'on ne peut pas"
             colonnes={["Erreur", "Calculable ?", "Pourquoi"]}
             lignes={[
               ["Commencer tard, frais", "oui", "dépend seulement des hypothèses affichées"],
               ["Fonds en euros, vente après baisse", "en partie", "dépend du rendement futur et de la séquence réelle, inconnus"],
               ["Concentration, réserve", "en partie", "dépend de l'événement qui survient"],
-              ["Fiscalité, clause", "selon votre situation", "dépend de la législation et de votre profil à la sortie"],
+              ["Fiscalité, clause", "en partie", "dépend de la législation, de vos revenus et de votre famille à la sortie"],
             ]}
           />
           <ARetenir
             points={[
               "Les erreurs 1 et 2 se mesurent à l'avance ; les erreurs 4, 5 et 7 se préparent par des règles écrites.",
-              "Aucune erreur ne se corrige par une promesse de rendement plus élevé.",
-              "Un calcul d'école n'est pas une prévision : testez toujours plusieurs hypothèses.",
+              "Chercher un rendement plus élevé ne rattrape aucune de ces erreurs.",
+              "Quand vous refaites ces calculs, testez toujours plusieurs hypothèses.",
             ]}
           />
 
-          <h2 id="audit">Comment auditer son propre plan ?</h2>
+          <h2 id="audit">Vérifier son propre plan</h2>
           <Definition terme="Auto-audit">
-            revue annuelle de son plan de capitalisation à partir de questions fermées, qui permet
-            de repérer une erreur avant qu'elle ne coûte.
+            passer son plan de capitalisation en revue une fois par an, avec quelques questions
+            précises, pour repérer une erreur avant qu'elle ne coûte trop cher.
           </Definition>
           <ol>
             <li>Ai-je commencé à épargner, même petit, ou est-ce que j'attends encore ?</li>
@@ -345,22 +342,22 @@ export default function GuideSeptErreursCapitalisation() {
           </ol>
           <p>
             Pour tester vos hypothèses, utilisez notre <a href="/simulateur-retraite">simulateur retraite</a>.
-            Selon votre statut, les enveloppes et plafonds diffèrent : voir les espaces{" "}
+            Les contrats accessibles et les plafonds changent avec le statut : voir les espaces{" "}
             <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
             <a href="/professions-liberales">professions libérales</a>.
           </p>
 
           <PourQui
-            titrePour="Faire cet audit maintenant si"
-            titrePasPour="Pas urgent si"
+            titrePour="Faites cette vérification maintenant si"
+            titrePasPour="Rien ne presse si"
             pour={[
               "vous n'avez jamais relu vos frais ni votre clause bénéficiaire",
               "vous approchez de la retraite et n'avez pas simulé la fiscalité de sortie",
               "vous avez réagi à une baisse de marché par une vente",
-              "vous détenez peu de lignes ou une seule enveloppe",
+              "vous détenez peu de lignes ou un seul contrat",
             ]}
             pasPour={[
-              "vous avez fait cet audit récemment et rien n'a changé",
+              "vous l'avez faite récemment et rien n'a changé",
               "votre plan vient d'être ouvert et vos frais sont connus",
               "vous êtes accompagné et suivez un rapport annuel détaillé",
               "vos montants sont faibles et l'horizon très court",
@@ -369,22 +366,22 @@ export default function GuideSeptErreursCapitalisation() {
 
           <h3>Ce que nous ne savons pas</h3>
           <ul>
-            <li>Le rendement futur de chaque support, donc le coût réel d'une vente ou d'une absence de risque.</li>
+            <li>Le rendement futur de chaque support, donc ce que coûtera vraiment une vente ou un excès de prudence.</li>
             <li>La législation fiscale à la date de vos retraits.</li>
             <li>Votre tolérance au risque réelle lors d'une vraie baisse, que seule l'expérience révèle.</li>
           </ul>
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Que retenir de notre analyse ?</h2>
+          <h2 id="synthese">Notre avis</h2>
           <p>
-            Les sept erreurs ont un point commun : elles sont invisibles année après année et
-            visibles seulement au bilan. Dans nos illustrations, les deux plus coûteuses
-            sont commencer trop tard ({euros(capTot - capTard)}) et laisser des frais élevés
-            ({euros(capFraisBas - capFraisHaut)}). Les autres se préparent par des règles écrites : allocation,
-            rééquilibrage, réserve, clause à jour, plan de sortie. Chiffres d'école, jamais
-            des prévisions ; chaque situation appelle une analyse cas par cas, par exemple
-            lors d'un <a href="/bilan-retraite">bilan retraite</a>.
+            Si vous ne devez en corriger que deux, prenez les premières : commencer trop tard
+            ({euros(capTot - capTard)} dans notre exemple) et laisser courir des frais élevés
+            ({euros(capFraisBas - capFraisHaut)}). Elles se remarquent peu d'une année sur l'autre, et
+            c'est en faisant les comptes à la fin qu'on les découvre. Pour les autres, décidez à
+            l'avance de votre allocation, de votre réserve et de votre plan de sortie, puis mettez-le
+            par écrit. Un <a href="/bilan-retraite">bilan retraite</a> peut servir à faire ce tri avec
+            vous.
           </p>
 
           <LiensConnexes
@@ -402,11 +399,9 @@ export default function GuideSeptErreursCapitalisation() {
 
           <div className="note">
             <p>
-              Cette analyse est générale et ne constitue pas un conseil personnalisé : elle se
-              limite à une piste de réflexion à examiner cas par cas. Les règles, plafonds et
-              taux cités sont ceux en vigueur en {maj} et peuvent évoluer. Les exemples sont des
-              composites pédagogiques, sans lien avec un cas réel, calculés sur des hypothèses
-              affichées ; aucun rendement n'est promis. Tout investissement comporte un risque de
+              Cette analyse est générale et ne constitue pas un conseil personnalisé. Les règles,
+              plafonds et taux cités sont ceux en vigueur en {maj} et peuvent évoluer. Les exemples
+              sont fictifs et aucun rendement n'est promis. Tout investissement comporte un risque de
               perte en capital ; les performances passées ne préjugent pas des performances futures.
               Ce site est édité par EXP Capital, cabinet de conseil en gestion de patrimoine (CIF) :
               un accompagnement peut être rémunéré (honoraires et/ou commissions selon la mission,
@@ -418,7 +413,7 @@ export default function GuideSeptErreursCapitalisation() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Pour auditer votre plan et chiffrer ces erreurs sur votre situation, un bilan retraite est possible, sans engagement." />
+      <CtaBanner title="Faire vérifier votre plan, sans engagement" />
     </>
   );
 }

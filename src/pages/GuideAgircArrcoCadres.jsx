@@ -100,11 +100,11 @@ export default function GuideAgircArrcoCadres() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide problème · Retraite des cadres</span>
+          <span className="eyebrow">Retraite des cadres</span>
           <h1>Retraite complémentaire Agirc-Arrco des cadres : comment est-elle calculée ?</h1>
           <p className="sub">
-            Du salaire aux points, des points à la pension : le calcul pas à pas, avec les
-            paramètres 2026. Mis à jour le {A.maj}.
+            Comment votre salaire devient des points, puis une pension. Le calcul est refait ici
+            étape par étape avec les paramètres 2026. Mis à jour le {A.maj}.
           </p>
         </div>
       </section>
@@ -136,28 +136,25 @@ export default function GuideAgircArrcoCadres() {
               <li><a href="#minoration">Quand la retraite complémentaire est-elle minorée ?</a></li>
               <li><a href="#verifier">Comment vérifier son nombre de points Agirc-Arrco ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Que faire de votre total de points ?</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Beaucoup de cadres découvrent le sujet tard, en ouvrant leur première estimation de
-            retraite : la pension annoncée paraît faible au regard du dernier salaire, et la ligne
-            « Agirc-Arrco » affiche un nombre de points dont on ne sait pas quoi faire. Est-ce
-            beaucoup, 9 000 points ? Pourquoi des cotisations si lourdes sur la fiche de paie
-            pour ce résultat ? Et que se passe-t-il si l'on part avant d'avoir tous ses
-            trimestres ?
+            À la première estimation de retraite, la pension annoncée paraît souvent faible à côté du
+            dernier salaire. La ligne « Agirc-Arrco », elle, affiche un nombre de points sans dire
+            ce qu'il vaut. Difficile de savoir si 9 000 points, c'est beaucoup, ni ce qu'on perd en
+            partant avant d'avoir tous ses trimestres.
           </p>
           <p>
             L'Agirc-Arrco est le régime de retraite complémentaire obligatoire des salariés du
-            secteur privé, cadres et non-cadres. Il fonctionne par points : les cotisations d'une
-            année sont converties en points, et les points accumulés sont convertis en pension au
-            moment du départ. Pour un cadre, il pèse particulièrement lourd, parce que la retraite
-            de base ne tient compte du salaire que jusqu'au plafond de la sécurité sociale. Ce
-            guide déroule le calcul avec les paramètres en vigueur au {A.maj}, sur un exemple
-            chiffré, puis explique pourquoi le résultat déçoit souvent et où vérifier ses propres
-            chiffres. Il décrit une mécanique générale, pas votre situation.
+            secteur privé, cadres et non-cadres. Les cotisations d'une année sont converties en points, et les points accumulés
+            sont convertis en pension au moment du départ. Pour un cadre, il pèse lourd, parce que
+            la retraite de base ne tient compte du salaire que jusqu'au plafond de la sécurité
+            sociale. Nous faisons le calcul sur un exemple, avec les paramètres en vigueur au{" "}
+            {A.maj}, puis nous expliquons pourquoi le résultat déçoit et où vérifier vos propres
+            chiffres.
           </p>
 
           <h2 id="formule">Comment est calculée la retraite complémentaire Agirc-Arrco ?</h2>
@@ -167,10 +164,10 @@ export default function GuideAgircArrcoCadres() {
               multiplié par la valeur de service du point à la date du versement, soit{" "}
               {eurosPrecis(A.valeurServicePoint, 4)} depuis le 1er novembre 2026.
             </strong>{" "}
-            Aucune référence aux « meilleures années » ni au dernier salaire : chaque année de
-            carrière compte, y compris les années de début à faible salaire.
+            Ni les « meilleures années » ni le dernier salaire n'entrent dans le calcul : chaque
+            année de carrière compte, y compris les premières, quand le salaire était faible.
           </p>
-          <p>Le calcul tient en quatre étapes, que nous résumons ainsi : Salaire → Tranches → Points → Pension.</p>
+          <p>Le calcul se fait en quatre étapes :</p>
           <ol>
             <li>
               <strong>Découper le salaire brut de l'année en deux tranches.</strong> La tranche 1
@@ -196,9 +193,9 @@ export default function GuideAgircArrcoCadres() {
           </ol>
           <p>
             Depuis la fusion de l'Agirc et de l'Arrco au 1er janvier 2019, ces règles sont les
-            mêmes pour tous les salariés du privé. Ce qui distingue un cadre n'est donc plus son
-            statut mais son niveau de salaire : dès que la rémunération dépasse le PASS, une part
-            croissante des droits se constitue sur la tranche 2. Les points acquis avant 2019
+            mêmes pour tous les salariés du privé. Le statut de cadre ne change plus rien au calcul,
+            seul le salaire compte : dès qu'il dépasse le PASS, une part croissante des droits se
+            constitue sur la tranche 2. Les points acquis avant 2019
             auprès des anciens régimes ont été repris dans le compte de points unique.
           </p>
 
@@ -290,10 +287,9 @@ export default function GuideAgircArrcoCadres() {
             </table>
           </div>
           <p>
-            Deux précisions de lecture. Les taux de cotisation indiqués sont ceux du cas général :
-            certaines entreprises appliquent des taux ou une répartition différents en vertu
-            d'obligations anciennes, ce qui modifie le nombre de points obtenus. Et la valeur de
-            service a été relevée de {pct(A.tauxRevalorisationNovembre2026)} au 1er novembre 2026
+            Les taux de cotisation indiqués sont ceux du cas général. Certaines entreprises appliquent
+            des taux ou une répartition différents en vertu d'obligations anciennes, ce qui modifie
+            le nombre de points obtenus. La valeur de service a été relevée de {pct(A.tauxRevalorisationNovembre2026)} au 1er novembre 2026
             (elle était de {eurosPrecis(A.valeurServicePointPrecedente, 4)} auparavant) ; la
             valeur d'achat applicable aux salaires de 2027 n'était pas reprise dans les documents
             que nous avons consultés au {A.maj}.
@@ -306,10 +302,9 @@ export default function GuideAgircArrcoCadres() {
               {nb(exPoints)} points Agirc-Arrco, qui représentent {euros(exPension)} de pension
               complémentaire brute par an, soit environ {euros(exPension / 12)} par mois.
             </strong>{" "}
-            Ce profil est une illustration pédagogique sans lien avec une personne réelle :
-            salarié cadre, taux du cas général, année complète, salaire brut soumis à cotisations
-            de {euros(s)}. Le montant a été choisi parce qu'il dépasse nettement le PASS et fait
-            donc jouer les deux tranches.
+            Nous prenons un cadre fictif, employé toute l'année, avec les taux du cas général et un
+            salaire brut soumis à cotisations de {euros(s)}. Ce montant dépasse nettement le PASS,
+            ce qui permet de voir les deux tranches à l'œuvre.
           </p>
           <div className="table-scroll">
             <table>
@@ -358,8 +353,8 @@ export default function GuideAgircArrcoCadres() {
           <p>
             Dans cet exemple, près des deux tiers des points de l'année viennent de la tranche 2,
             alors qu'elle ne représente que {pct1((assietteT2(s) / s) * 100)} du salaire : c'est
-            l'effet du taux de {pct(A.tauxCalculPointsT2)}. Le même calcul, répété sur d'autres
-            niveaux de salaire, donne la grille suivante (mêmes hypothèses illustratives).
+            l'effet du taux de {pct(A.tauxCalculPointsT2)}. Le tableau suivant refait le même calcul
+            pour d'autres salaires.
           </p>
           <div className="table-scroll">
             <table>
@@ -387,10 +382,10 @@ export default function GuideAgircArrcoCadres() {
           </div>
           <div className="note">
             <p>
-              Ces montants sont fournis à titre illustratif. Ils supposent que la valeur de
-              service du point reste celle du 1er novembre 2026 : elle est révisée chaque année,
-              et la pension réellement versée dépendra de la valeur en vigueur à ce moment-là. Ils
-              sont exprimés en brut, avant prélèvements sociaux et impôt sur le revenu.
+              Ces montants sont bruts, avant prélèvements sociaux et impôt sur le revenu. Ils supposent
+              que la valeur de service du point reste celle du 1er novembre 2026. Or elle est révisée
+              chaque année, et votre pension dépendra de la valeur en vigueur au moment où elle vous
+              sera versée.
             </p>
           </div>
 
@@ -402,9 +397,8 @@ export default function GuideAgircArrcoCadres() {
               {euros(pensionAnnuelle(1000) / 12)} par mois, à la valeur de service du 1er novembre
               2026 ({eurosPrecis(A.valeurServicePoint, 4)}).
             </strong>{" "}
-            Il suffit donc de multiplier le total de points de son relevé par cette valeur pour
-            obtenir un ordre de grandeur de la pension complémentaire à taux plein, hors
-            majorations.
+            Multipliez le total de points de votre relevé par cette valeur : vous obtenez à peu près
+            votre pension complémentaire à taux plein, hors majorations.
           </p>
           <div className="table-scroll">
             <table>
@@ -427,9 +421,8 @@ export default function GuideAgircArrcoCadres() {
             </table>
           </div>
           <p>
-            Les totaux de ce tableau sont de simples repères de lecture, pas des profils types. La
-            pension est versée chaque mois, le 1er jour ouvré du mois. Deux exceptions concernent les très petits
-            comptes, d'après la fiche Service-Public F15396 : jusqu'à {A.seuilVersementUnique}{" "}
+            La pension est versée chaque mois, le 1er jour ouvré du mois. Les très petits comptes font
+            exception, d'après la fiche Service-Public F15396 : jusqu'à {A.seuilVersementUnique}{" "}
             points, le versement se fait en une seule fois ; de {A.seuilVersementUnique + 1} à{" "}
             {A.seuilVersementAnnuel} points, il est annuel.
           </p>
@@ -503,10 +496,10 @@ export default function GuideAgircArrcoCadres() {
             </table>
           </div>
           <p>
-            Reprenons l'exemple illustratif à {euros(s)} bruts. Cotisation de retraite, CEG et CET
+            Reprenons l'exemple à {euros(s)} bruts. Cotisation de retraite, CEG et CET
             réunies, salarié et employeur versent environ {euros(exCotisationsPrelevees)} à
             l'Agirc-Arrco dans l'année, dont {euros(exCotisationsReference)} servent au calcul des
-            points. Autre façon de le lire : 100 € de cotisation de référence achètent{" "}
+            points. Avec 100 € de cotisation de référence, vous obtenez{" "}
             {nb(100 / A.valeurAchatPoint2026)} points, soit{" "}
             {eurosPrecis(pensionPour100Reference)} de pension brute par an ; rapportés aux {A.tauxAppel} €
             réellement prélevés pour les obtenir, cela fait {eurosPrecis(pensionPour100Appeles)}{" "}
@@ -515,10 +508,10 @@ export default function GuideAgircArrcoCadres() {
             {A.apec.multiplePassAssiette} PASS), sans lien avec la retraite.
           </p>
           <p>
-            Ce n'est pas une anomalie : l'Agirc-Arrco est un régime par répartition, dans lequel
-            les cotisations de l'année paient les pensions de l'année. Mais c'est la première
-            raison pour laquelle le montant des cotisations lu sur une fiche de paie ne permet pas
-            d'estimer directement ses droits.
+            L'Agirc-Arrco est un régime par répartition : les cotisations de l'année paient les pensions
+            de l'année. Une partie de ce que vous versez sert donc à équilibrer le régime, et le
+            montant des cotisations lu sur votre fiche de paie ne vous dit pas quels droits vous
+            avez acquis.
           </p>
 
           <h2 id="decevant">Pourquoi la retraite d'un cadre remplace-t-elle moins bien son salaire ?</h2>
@@ -529,17 +522,17 @@ export default function GuideAgircArrcoCadres() {
               soit {euros(retraiteDeBaseMaximale)} par an en 2026 ({eurosPrecis(retraiteDeBaseMaximale / 12)}{" "}
               bruts par mois, hors surcote), quel que soit le salaire.
             </strong>{" "}
-            Au-dessus du plafond, seuls les points Agirc-Arrco de la tranche 2 constituent des
-            droits, et ils ne compensent qu'en partie.
+            Au-dessus du plafond, il ne reste que les points Agirc-Arrco de la tranche 2, qui ne
+            compensent qu'en partie.
           </p>
           <p>
-            Le tableau ci-dessous donne un ordre de grandeur volontairement théorique. Hypothèses,
-            choisies pour isoler l'effet du plafond : carrière complète de{" "}
+            Le tableau ci-dessous est théorique : ses hypothèses servent à isoler l'effet du
+            plafond. Nous supposons une carrière complète de{" "}
             {E.dureeCarriereAnnees} ans ({E.dureeCarriereAnnees * 4} trimestres, la durée d'assurance requise pour les
             générations nées à partir de 1966), salaire constant sur toute la carrière, exprimé en
             euros de 2026, paramètres 2026 figés, retraite de base à taux plein calculée sur un
             salaire annuel moyen égal au salaire dans la limite du PASS, aucune majoration. Aucune
-            carrière réelle ne ressemble à cela ; l'intérêt est la comparaison entre les lignes.
+            carrière réelle ne ressemble à cela. Regardez surtout l'écart entre les lignes.
           </p>
           <div className="table-scroll">
             <table>
@@ -574,16 +567,16 @@ export default function GuideAgircArrcoCadres() {
             </table>
           </div>
           <p>
-            La lecture est nette : plus le salaire s'élève au-dessus du PASS, plus la part de la
-            retraite de base s'effondre, et la complémentaire, bien qu'en hausse, ne rattrape pas
-            l'écart. Dans la réalité, quatre facteurs creusent encore la différence entre la
-            pension et le dernier salaire d'un cadre :
+            Plus le salaire s'élève au-dessus du PASS, plus la part couverte par la retraite de base
+            diminue. La complémentaire augmente, mais sans rattraper l'écart. Dans une vraie
+            carrière, quatre facteurs creusent encore la différence entre la pension et le dernier
+            salaire :
           </p>
           <ul>
             <li>
               <strong>La progression de carrière.</strong> Les points des premières années ont été
-              acquis sur des salaires bien plus bas que le dernier. La pension complémentaire
-              reflète la moyenne de la carrière, pas son sommet.
+              acquis sur des salaires bien plus bas que le dernier, et la pension complémentaire
+              reflète toute la carrière.
             </li>
             <li>
               <strong>Les éléments de rémunération sans cotisations de retraite.</strong>{" "}
@@ -602,12 +595,11 @@ export default function GuideAgircArrcoCadres() {
             </li>
           </ul>
           <p>
-            C'est cet écart, et non un rendement de placement, qui dimensionne l'effort d'épargne
-            d'un cadre. Pour le traduire en capital à constituer,{" "}
+            C'est à partir de cet écart qu'un cadre peut décider combien épargner.{" "}
             <a href="/guide/combien-faut-il-epargner-pour-la-retraite">
-              notre guide « Combien faut-il épargner pour la retraite ? »
+              Notre guide « Combien faut-il épargner pour la retraite ? »
             </a>{" "}
-            part précisément du taux de remplacement et déroule la méthode de calcul.
+            explique comment passer du taux de remplacement au capital à constituer.
           </p>
 
           <h2 id="minoration">Quand la retraite complémentaire est-elle minorée ?</h2>
@@ -644,20 +636,21 @@ export default function GuideAgircArrcoCadres() {
             </table>
           </div>
           <p>
-            Trois points évitent les confusions les plus courantes. D'abord, cette minoration est
-            définitive, contrairement à l'ancien « malus » temporaire de 10 % (le coefficient de
+            Cette minoration est définitive. Ne la confondez pas avec l'ancien « malus » temporaire de 10 % (le coefficient de
             solidarité), supprimé, selon La finance pour tous (Institut pour l'éducation
             financière du public), pour les retraites prenant effet à partir du 1er décembre 2023,
-            puis au 1er avril 2024 pour les retraités qui le subissaient encore. Ensuite, il est
-            possible de demander sa retraite complémentaire dès {A.ageMinimumAnticipation} ans
-            sans avoir liquidé sa retraite de base, mais avec une minoration forte : à 62 ans, par
+            puis au 1er avril 2024 pour les retraités qui le subissaient encore.
+          </p>
+          <p>
+            Vous pouvez demander votre retraite complémentaire dès {A.ageMinimumAnticipation} ans
+            sans avoir liquidé votre retraite de base, mais la minoration est forte : à 62 ans, par
             exemple, le coefficient d'anticipation pour âge est de{" "}
-            {nb(A.coefficientAnticipation62Ans, 2)}. Enfin, ces règles sont distinctes de la
-            décote du régime de base, que détaille{" "}
+            {nb(A.coefficientAnticipation62Ans, 2)}. La décote du régime de base suit d'autres
+            règles, expliquées dans{" "}
             <a href="/guide/surcote-decote-retraite">
               notre guide sur la surcote et la décote
             </a>
-            , à lire en parallèle puisque c'est le taux de la retraite de base qui déclenche ou non
+            . Les deux sont liées, puisque c'est le taux de la retraite de base qui déclenche ou non
             la minoration de la complémentaire.
           </p>
           <p>
@@ -678,10 +671,10 @@ export default function GuideAgircArrcoCadres() {
               le compte retraite du site info-retraite.fr et dans l'espace personnel du site
               agirc-arrco.fr, avec le détail année par année.
             </strong>{" "}
-            C'est ce total, et non une estimation tirée du salaire actuel, qui permet d'appliquer
-            la formule de ce guide.
+            C'est ce total qu'il faut utiliser dans la formule. Une estimation tirée de votre salaire
+            actuel serait faussée par les années où vous gagniez moins.
           </p>
-          <p>Avec le relevé sous les yeux, cinq vérifications suffisent :</p>
+          <p>Relevé sous les yeux, vérifiez cinq choses :</p>
           <ol>
             <li>
               <strong>Une ligne par année travaillée dans le privé.</strong> Une année sans points
@@ -697,9 +690,8 @@ export default function GuideAgircArrcoCadres() {
               Leur absence est l'anomalie la plus coûteuse pour un cadre.
             </li>
             <li>
-              <strong>Les périodes particulières.</strong> Chômage indemnisé, arrêts longs,
-              activité à l'étranger, changements d'employeur ou de statut : ce sont les périodes où
-              les oublis se concentrent.
+              <strong>Les périodes particulières.</strong> Les oublis se concentrent sur le chômage indemnisé, les arrêts longs, l'activité à
+              l'étranger et les changements d'employeur ou de statut.
             </li>
             <li>
               <strong>Les justificatifs.</strong> Bulletins de paie de décembre et attestations
@@ -711,11 +703,10 @@ export default function GuideAgircArrcoCadres() {
             <a href="/guide/verifier-releve-de-carriere-retraite">
               notre guide pour vérifier son relevé de carrière
             </a>{" "}
-            liste les anomalies à chercher et la marche à suivre pour les faire corriger. Et pour
-            situer le résultat par rapport à vos besoins, le{" "}
-            <a href="/simulateur-retraite">simulateur retraite de ce site</a> met en regard
-            pension estimée, épargne existante et revenu souhaité : c'est la suite logique une
-            fois votre nombre de points connu.
+            liste les anomalies à chercher et la marche à suivre pour les faire corriger. Une fois
+            votre nombre de points connu, le{" "}
+            <a href="/simulateur-retraite">simulateur retraite de ce site</a> compare votre pension
+            estimée et votre épargne au revenu que vous souhaitez.
           </p>
           <div className="note">
             <p>
@@ -734,9 +725,9 @@ export default function GuideAgircArrcoCadres() {
           <p>
             Depuis le 1er novembre 2026, un point vaut {eurosPrecis(A.valeurServicePoint, 4)} de
             pension brute par an (valeur de service), contre{" "}
-            {eurosPrecis(A.valeurServicePointPrecedente, 4)} auparavant. À ne pas confondre avec la
-            valeur d'achat, {eurosPrecis(A.valeurAchatPoint2026, 4)} en 2026, qui sert à convertir
-            les cotisations en points.
+            {eurosPrecis(A.valeurServicePointPrecedente, 4)} auparavant. La valeur d'achat,{" "}
+            {eurosPrecis(A.valeurAchatPoint2026, 4)} en 2026, est autre chose : elle sert à
+            convertir les cotisations en points.
           </p>
           <h3>Un cadre cotise-t-il plus qu'un non-cadre à l'Agirc-Arrco ?</h3>
           <p>
@@ -785,38 +776,32 @@ export default function GuideAgircArrcoCadres() {
             se cumule pas avec celle de {pct(A.majorationEnfantACharge)} par enfant à charge.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Que faire de votre total de points ?</h2>
           <p>
-            La retraite complémentaire d'un cadre n'a rien d'opaque une fois la formule posée : un
-            nombre de points, multiplié par {eurosPrecis(A.valeurServicePoint, 4)}. Les points de
-            l'année se déduisent du salaire ({pct(A.tauxCalculPointsT1)} jusqu'à {euros(pass)},{" "}
-            {pct(A.tauxCalculPointsT2)} au-delà, divisés par{" "}
-            {eurosPrecis(A.valeurAchatPoint2026, 4)}), et le total se lit sur le relevé de
-            carrière. Avec ces trois chiffres, chacun peut reconstituer l'ordre de grandeur de sa
-            pension complémentaire et comprendre d'où vient l'écart avec son salaire.
+            Relevez d'abord votre total et multipliez-le par {eurosPrecis(A.valeurServicePoint, 4)}.
+            Faites-le sans attendre l'approche du départ. Une année de points de tranche 2 oubliée
+            passe inaperçue tant qu'on ne la cherche pas, et la correction devient plus difficile
+            quand les justificatifs vieillissent. Et si la pension ne couvre qu'une part réduite de
+            votre dernier salaire, mieux vaut l'apprendre quand vous avez encore des années pour
+            épargner.
           </p>
           <p>
-            Ne pas faire ce calcul a un coût concret : une année de points de tranche 2 oubliée
-            sur un relevé ne se voit pas tant qu'on ne l'a pas cherchée, et se corrige plus
-            difficilement à mesure que les justificatifs vieillissent. Surtout, découvrir à
-            quelques années du départ que la pension couvrira une part réduite du dernier salaire
-            laisse peu de temps pour s'y préparer. La prochaine étape utile consiste à relever
-            votre total de points, puis à regarder comment une épargne peut compléter l'ensemble :{" "}
+            Pour combler l'écart,{" "}
             <a href="/guide/meilleure-enveloppe-retraite">
-              notre comparaison des enveloppes pour préparer sa retraite
+              notre comparaison des placements pour préparer sa retraite
             </a>{" "}
-            présente le rôle respectif du PER, de l'assurance-vie et du PEA, et, si vos revenus
-            vous placent dans une tranche d'imposition élevée,{" "}
+            explique à quoi servent le PER, l'assurance-vie et le PEA. Si vos revenus vous placent
+            dans une tranche d'imposition élevée, lisez aussi{" "}
             <a href="/guide/plafond-per-versement-avant-31-decembre-2026">
               notre guide sur le plafond de déduction du PER en 2026
-            </a>{" "}
-            explique la limite dans laquelle des versements peuvent être déduits.
+            </a>
+            , qui indique jusqu'à quel montant les versements peuvent être déduits.
           </p>
           <p>
-            Si vous souhaitez replacer ces chiffres dans une vue d'ensemble (pension de base,
-            complémentaire, épargne existante, revenu visé), le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à poser ce
-            cadre général, relevé de carrière en main.
+            Vous pouvez aussi venir avec votre relevé de carrière au{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>. Nous regardons
+            ensemble la pension de base, la complémentaire, l'épargne que vous avez déjà et le
+            revenu que vous visez.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
@@ -841,19 +826,19 @@ export default function GuideAgircArrcoCadres() {
             <p>
               Cette analyse est générale et ne constitue pas un conseil personnalisé : seuls le
               relevé de carrière et les estimations délivrés par les régimes de retraite font foi
-              pour vos droits. Les paramètres cités sont ceux en vigueur au {A.maj} ; les exemples
-              chiffrés sont des illustrations pédagogiques établies à paramètres constants, qui ne
-              préjugent ni de l'évolution de la valeur du point ni des règles futures du régime.
+              pour vos droits. Les paramètres cités sont ceux en vigueur au {A.maj}. Les exemples
+              chiffrés les supposent constants, alors que la valeur du point et les règles du régime
+              peuvent changer.
             </p>
           </div>
           <p>
-            Pour prolonger cette lecture : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a> et l'<a href="/salaries">espace salariés</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+            À lire aussi : nos guides sur la <a href="/retraite-par-capitalisation">retraite par capitalisation</a> et l'<a href="/salaries">espace salariés</a>.
           </p>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Vos points sont sur votre relevé de carrière. L'écart avec votre salaire se prépare." />
+      <CtaBanner title="Vous avez votre nombre de points ? Regardons ce qu'il manquera." />
     </>
   );
 }

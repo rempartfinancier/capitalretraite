@@ -157,7 +157,7 @@ const categories = [
       },
       {
         to: "/guide/etf-ou-fonds-actifs",
-        title: "ETF ou fonds de gestion active : le vrai match",
+        title: "ETF ou fonds de gestion active : lequel choisir ?",
         text: "Les frais et les performances des deux familles de fonds, avec les limites de chacune.",
       },
       {
@@ -446,7 +446,7 @@ const categories = [
       },
       {
         to: "/guide/lmnp-risques",
-        title: "LMNP : les risques que l'on vous cache",
+        title: "LMNP : les risques à connaître avant d'acheter",
         text: "L'amortissement, la réforme fiscale et la dépendance à l'exploitant, dont l'argumentaire de vente parle peu.",
       },
       {
@@ -537,7 +537,7 @@ const categories = [
     items: [
       {
         to: "/guide/inconvenients-rente-viagere",
-        title: "Rente viagère : les inconvénients qu'on ne vous dit jamais",
+        title: "Rente viagère : les inconvénients à connaître avant de signer",
         text: "Le capital est cédé définitivement et le taux est figé. Ce qu'il faut savoir avant un choix irréversible.",
       },
       {

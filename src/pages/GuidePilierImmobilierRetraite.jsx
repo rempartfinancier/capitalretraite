@@ -40,10 +40,10 @@ export default function GuidePilierImmobilierRetraite() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide complet · immobilier et revenus de retraite</span>
+          <span className="eyebrow">Guide complet</span>
           <h1>Immobilier et retraite : le guide complet</h1>
           <p className="sub">
-            Pourquoi, avec quel véhicule, comment le financer, à quelle fiscalité, et que faire du
+            Faut-il en acheter, sous quelle forme, avec ou sans crédit, avec quel impôt, et que faire du
             bien une fois à la retraite. Mis à jour le {R.maj}.
           </p>
         </div>
@@ -52,73 +52,72 @@ export default function GuidePilierImmobilierRetraite() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> l'immobilier peut financer une partie d'une retraite,
-              mais il n'est ni simple ni liquide ni sans risque. Ce guide structure le sujet en six
-              temps : pourquoi (et pourquoi pas), quel véhicule (location directe nue ou meublée,
-              SCPI, démembrement), quel financement, quelle fiscalité, quels risques, et comment
-              l'utiliser à la retraite. Chaque rubrique est résumée en quelques lignes et renvoie
-              vers l'article qui la traite à fond. Il ne s'agit pas d'un conseil personnalisé.
+              <strong>L'essentiel :</strong> l'immobilier peut financer une partie de votre retraite,
+              mais il demande du temps, se revend lentement et peut perdre de la valeur. Vous pouvez
+              louer un logement en direct, nu ou meublé, acheter des parts de SCPI ou investir en
+              nue-propriété. Ce guide résume chaque solution, son financement, sa fiscalité et ses
+              risques, puis renvoie vers l'article qui la traite en détail.
             </p>
             <p>
-              <strong>Ordres de grandeur ({HYPOTHESES_MAJ}) :</strong> les rendements locatifs
+              <strong>Les rendements ({HYPOTHESES_MAJ}) :</strong> les rendements locatifs
               bruts constatés se situent, selon les villes, autour de {pct(RENDEMENTS.locatifDirect.min)} à{" "}
               {pct(RENDEMENTS.locatifDirect.max)} en location nue et de {pct(RENDEMENTS.lmnp.min)} à{" "}
               {pct(RENDEMENTS.lmnp.max)} en meublé ; le taux de distribution moyen des SCPI publié
               pour {RENDEMENTS.scpi.periode} était d'environ {pct(RENDEMENTS.scpi.moyen)}. Ce sont
-              des chiffres bruts et passés (estimations de marché), avant vacance, travaux, frais
-              et fiscalité, et non des promesses de rendement.
+              des chiffres bruts et passés (estimations de marché), avant vacance, travaux, frais et
+              fiscalité. Rien ne garantit qu'ils se maintiendront.
             </p>
           </div>
 
           <p>
-            Prenons une situation illustrative et composite, qui ne correspond à aucun cas réel :
-            un couple de cinquante ans, propriétaire de sa résidence principale, qui s'interroge
-            sur un deuxième bien « pour la retraite ». Louer en direct, acheter des parts de
-            SCPI, emprunter ou non, attendre la retraite ou agir maintenant : chaque réponse
-            ouvre une dizaine de questions fiscales, financières et familiales.
+            Prenons un exemple fictif : un couple de cinquante ans, propriétaire de sa résidence
+            principale, pense à un deuxième bien « pour la retraite ». Il peut louer en direct ou
+            acheter des parts de SCPI, emprunter ou non, agir maintenant ou attendre. Chaque choix a
+            des conséquences sur l'impôt, le budget et la famille.
           </p>
           <p>
-            Ce guide pilier ne remplace pas les articles détaillés. Il en donne l'ordre de lecture
-            et rappelle, pour chaque étape, ce qu'il faut avoir en tête avant d'approfondir.
+            Lisez les parties dans l'ordre si le sujet est nouveau pour vous, ou allez directement à celle
+            qui vous concerne.
           </p>
 
           <div className="sommaire">
             <strong>Sommaire</strong>
             <ol>
               <li><a href="#pourquoi">Pourquoi (ou pourquoi pas) de l'immobilier pour sa retraite ?</a></li>
-              <li><a href="#vehicule">Quel véhicule choisir : location directe, SCPI ou démembrement ?</a></li>
+              <li><a href="#vehicule">Location directe, SCPI ou démembrement : que choisir ?</a></li>
               <li><a href="#financer">Comment financer : comptant ou à crédit ?</a></li>
               <li><a href="#fiscalite">Quelle fiscalité pour les revenus et la revente ?</a></li>
               <li><a href="#risques">Quels risques et quelle liquidité ?</a></li>
               <li><a href="#retraite">Et à la retraite : revenus, vente, transmission ?</a></li>
               <li><a href="#checklist">Les questions à se poser avant d'acheter</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Notre avis</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <h2 id="pourquoi">Pourquoi (ou pourquoi pas) de l'immobilier pour sa retraite ?</h2>
           <p>
-            L'attrait est réel : un loyer ou un revenu de parts versé régulièrement ressemble à un
-            complément de pension, et un bien se transmet. Mais cet attrait cache des coûts, de
-            l'illiquidité et du temps de gestion. Avant de choisir un véhicule, il faut décider si
-            l'immobilier mérite une place dans le patrimoine, et comment le comparer aux autres
-            enveloppes.
+            Un loyer versé régulièrement ressemble à un complément de pension, et un bien se transmet. En
+            face, il y a des coûts, du temps de gestion et une revente qui peut être longue. Demandez-vous
+            donc d'abord si l'immobilier a sa place dans votre patrimoine, et ce que le même argent
+            donnerait dans une assurance-vie ou un PER.
           </p>
           <p>
-            Le premier réflexe utile est de raisonner en revenu net et non en loyer affiché : à
-            l'achat, les frais de notaire dans l'ancien représentent de l'ordre de {pct(IM.fraisNotaireAncien.min)} à{" "}
-            {pct(IM.fraisNotaireAncien.max)} du prix (estimation, {HYPOTHESES_MAJ}), une gestion
-            locative déléguée de {pct(IM.fraisGestionLocative.min)} à {pct(IM.fraisGestionLocative.max)}{" "}
-            des loyers, sans compter la taxe foncière, les charges non récupérables, la vacance et
-            les travaux. Pour un indépendant ou un professionnel libéral, dont la pension de base
-            est souvent plus faible que celle d'un salarié, l'immobilier est fréquemment envisagé
-            comme complément : voir nos pages{" "}
+            Raisonnez en revenu net. À l'achat, les frais de notaire dans l'ancien représentent environ{" "}
+            {pct(IM.fraisNotaireAncien.min)} à {pct(IM.fraisNotaireAncien.max)} du prix (estimation,{" "}
+            {HYPOTHESES_MAJ}). Une gestion locative déléguée coûte de {pct(IM.fraisGestionLocative.min)} à {pct(IM.fraisGestionLocative.max)}{" "}
+            des loyers, sans compter la taxe foncière, les charges non récupérables, la vacance et les
+            travaux.
+          </p>
+          <p>
+            Les indépendants et les professionnels libéraux, dont la pension de base est souvent plus
+            faible que celle d'un salarié, envisagent fréquemment l'immobilier comme complément : voir
+            nos pages{" "}
             <a href="/independants">indépendants</a> et{" "}
-            <a href="/professions-liberales">professions libérales</a>. Pour la place de
-            l'immobilier parmi les autres supports, voir la page{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>.
+            <a href="/professions-liberales">professions libérales</a>. La page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> présente les autres
+            placements.
           </p>
           <ul>
             <li><a href="/strategies/immobilier-retraite">Stratégie immobilier-retraite : le flux plutôt que la pierre</a></li>
@@ -129,16 +128,16 @@ export default function GuidePilierImmobilierRetraite() {
             <li><a href="/guide/combien-faut-il-epargner-pour-la-retraite">Combien épargner pour sa retraite : la place de l'immobilier dans le total</a></li>
           </ul>
 
-          <h2 id="vehicule">Quel véhicule choisir : location directe, SCPI ou démembrement ?</h2>
+          <h2 id="vehicule">Location directe, SCPI ou démembrement : que choisir ?</h2>
           <p>
-            Trois grandes familles se distinguent par le degré d'implication demandé, le ticket
-            d'entrée et la nature du revenu.
+            Tout dépend du temps que vous voulez y consacrer, de la somme dont vous disposez et du
+            moment où vous avez besoin d'un revenu.
           </p>
           <div className="table-scroll">
             <table>
               <thead>
                 <tr>
-                  <th>Véhicule</th>
+                  <th>Solution</th>
                   <th>Principe</th>
                   <th>Implication</th>
                   <th>À lire</th>
@@ -167,20 +166,20 @@ export default function GuidePilierImmobilierRetraite() {
             </table>
           </div>
           <p>
-            <strong>Location meublée (LMNP).</strong> Le statut séduit par son régime fiscal, mais
-            il a ses règles à la revente et ses pièges. Trois articles en détaillent les facettes :
+            <strong>Location meublée (LMNP).</strong> Le statut séduit par son régime fiscal. Avant de
+            vous décider, regardez aussi ce qui se passe à la revente et, en résidence gérée, si
+            l'exploitant est solide :
           </p>
           <ul>
             <li><a href="/guide/lmnp-ou-locatif-nu">LMNP ou locatif nu : lequel choisir pour la retraite ?</a></li>
             <li><a href="/guide/lmnp-reforme-amortissement-plus-value">LMNP : amortissement et plus-value, réintégration à la revente</a></li>
             <li><a href="/guide/lmnp-residence-geree-retraite">LMNP en résidence gérée : senior, EHPAD, étudiante</a></li>
-            <li><a href="/guide/lmnp-risques">LMNP : les risques que l'on vous cache</a></li>
+            <li><a href="/guide/lmnp-risques">LMNP : les risques à connaître avant d'acheter</a></li>
           </ul>
           <p>
-            <strong>SCPI.</strong> Elles externalisent la gestion mais pas le risque : revenu
-            non garanti, valeur des parts variable, sortie parfois longue. On peut les détenir en
-            direct, dans une assurance-vie ou dans un PER, avec des conséquences fiscales
-            différentes.
+            <strong>SCPI.</strong> Une société gère les immeubles à votre place. Le revenu n'est pas
+            garanti, la valeur des parts varie et la revente est parfois longue. Vous pouvez détenir
+            les parts en direct, dans une assurance-vie ou dans un PER, et l'impôt ne sera pas le même.
           </p>
           <ul>
             <li><a href="/guide/scpi-preparer-sa-retraite">SCPI et retraite : comment s'en servir pour préparer ses revenus</a></li>
@@ -188,25 +187,25 @@ export default function GuidePilierImmobilierRetraite() {
             <li><a href="/guide/scpi-fiscalite-revenus-plus-values">Fiscalité des SCPI : revenus fonciers, revenus étrangers, plus-values, IFI</a></li>
           </ul>
           <p>
-            Pour comparer des sociétés de gestion ou des SCPI précises, ce site n'est pas le bon
-            endroit : des ressources spécialisées existent, comme{" "}
+            Nous ne comparons pas ici les sociétés de gestion ni les SCPI une par une. Des sites spécialisés
+            le font, comme{" "}
             <a href="https://immobilierpassif.com" target="_blank" rel="noopener noreferrer">immobilierpassif.com</a>{" "}
             ou{" "}
             <a href="https://scpirentable.fr" target="_blank" rel="noopener noreferrer">scpirentable.fr</a>.
           </p>
           <p>
-            <strong>Démembrement.</strong> Utile pour bâtir un patrimoine sans revenus imposables
-            pendant la phase de détention, il suppose de bloquer des fonds et d'accepter un
-            rendement différé :{" "}
+            <strong>Démembrement.</strong> En achetant la nue-propriété, vous n'avez pas de revenus
+            imposables pendant la durée du démembrement. En échange, l'argent est bloqué et ne
+            rapporte rien avant la fin :{" "}
             <a href="/guide/demembrement-nue-propriete-retraite">démembrement et nue-propriété pour préparer sa retraite</a>.
           </p>
 
           <h2 id="financer">Comment financer : comptant ou à crédit ?</h2>
           <p>
-            Le crédit permet d'acheter plus grand que ce que l'épargne autorise, mais il
-            amplifie aussi les pertes si le revenu ou la valeur déçoivent, et la mensualité reste
-            due quelle que soit la situation du bien. À l'approche de la retraite, l'horizon de
-            remboursement doit être confronté à la baisse de revenus attendue.
+            Le crédit permet d'acheter plus que ce que l'épargne autorise. Il amplifie aussi les pertes si
+            le loyer ou le prix du bien déçoivent, et la mensualité reste due même quand le logement est
+            vide. À l'approche de la retraite, regardez la date de la dernière échéance : après votre
+            départ, vous rembourserez avec des revenus plus faibles.
           </p>
           <ul>
             <li><a href="/guide/scpi-a-credit-ou-comptant">SCPI à crédit ou au comptant : que change l'emprunt à l'approche de la retraite</a></li>
@@ -216,14 +215,16 @@ export default function GuidePilierImmobilierRetraite() {
 
           <h2 id="fiscalite">Quelle fiscalité pour les revenus et la revente ?</h2>
           <p>
-            Revenus fonciers, bénéfices industriels et commerciaux (location meublée),
-            plus-values de cession, impôt sur la fortune immobilière : la fiscalité immobilière
-            se superpose à l'impôt sur le revenu, aux prélèvements sociaux et parfois à l'impôt
-            sur la fortune immobilière. Les règles dépendent du véhicule, de la durée de
-            détention et du statut du bien. Elles évoluent régulièrement (plafonds, régimes, taux de prélèvements sociaux) : faites
-            vérifier la règle applicable à votre situation auprès de l'administration fiscale ou
-            d'un professionnel avant toute décision. À titre de repère, les revenus fonciers et
-            immobiliers supportent des prélèvements sociaux de {pct(FISCALITE.prelevementsSociaux.immobilier)} ({HYPOTHESES_MAJ}), taux
+            Une location vide produit des revenus fonciers, une location meublée des bénéfices industriels
+            et commerciaux. Dans les deux cas, vous payez l'impôt sur le revenu et les prélèvements
+            sociaux. S'y ajoutent un impôt sur l'éventuelle plus-value à la revente et parfois l'impôt sur la fortune
+            immobilière. Les règles dépendent du type d'investissement, de la durée de détention et du
+            statut du bien.
+          </p>
+          <p>
+            Les plafonds, les régimes et les taux changent régulièrement : faites vérifier la règle
+            applicable à votre cas par l'administration fiscale ou un professionnel avant de vous
+            décider. Les revenus fonciers et immobiliers supportent des prélèvements sociaux de {pct(FISCALITE.prelevementsSociaux.immobilier)} ({HYPOTHESES_MAJ}), taux
             distinct de celui des revenus de placements financiers.
           </p>
           <ul>
@@ -235,32 +236,30 @@ export default function GuidePilierImmobilierRetraite() {
 
           <h2 id="risques">Quels risques et quelle liquidité ?</h2>
           <p>
-            Un bien immobilier se vend en plusieurs mois, parfois avec une décote ; les loyers
-            peuvent baisser ; la vacance locative et les travaux pèsent sur la rentabilité ; la
-            concentration sur un seul actif ou une seule ville aggrave le risque. Les parts de
-            SCPI sont moins liquides qu'un placement financier coté, et leur valeur peut baisser.
-            Les performances passées ne préjugent pas des performances futures.
+            Un logement se vend en plusieurs mois, parfois avec une décote. Entre-temps, les loyers peuvent
+            baisser, le bien peut rester vide et des travaux peuvent devenir nécessaires. Le risque est plus fort
+            encore si tout votre argent est dans un seul bien ou une seule ville. Les parts de SCPI sont
+            moins faciles à revendre qu'un placement coté en Bourse, et leur valeur peut baisser.
           </p>
           <p>
-            Côté SCPI, les frais de souscription des SCPI classiques se situent historiquement
+            Les frais de souscription des SCPI classiques se situent historiquement
             entre {pct(FRAIS_TYPES.scpiEntree.min)} et {pct(FRAIS_TYPES.scpiEntree.max)} du prix de
             la part (certaines SCPI récentes affichent 0 % à l'entrée avec des frais de gestion plus
-            élevés) : il faut donc compter plusieurs années de détention avant que ces frais soient
-            amortis, et la revente peut se faire sous le prix de souscription.
+            élevés). Il faut donc plusieurs années de détention pour les amortir, et la revente peut se
+            faire sous le prix de souscription.
           </p>
           <ul>
             <li><a href="/guide/cinq-erreurs-investissement-locatif-retraite">Les 5 erreurs les plus coûteuses de l'investissement locatif</a></li>
-            <li><a href="/guide/lmnp-risques">LMNP : les risques que l'on vous cache</a></li>
+            <li><a href="/guide/lmnp-risques">LMNP : les risques à connaître avant d'acheter</a></li>
             <li><a href="/guide/lmnp-residence-geree-retraite">Résidence gérée : ce que vaut ce revenu pour la retraite</a></li>
-            <li><a href="/guide/immobilier-locatif-ou-assurance-vie">Immobilier locatif ou assurance-vie : arbitrage de liquidité</a></li>
+            <li><a href="/guide/immobilier-locatif-ou-assurance-vie">Immobilier locatif ou assurance-vie : lequel se récupère le plus facilement ?</a></li>
           </ul>
 
           <h2 id="retraite">Et à la retraite : revenus, vente, transmission ?</h2>
           <p>
-            Une fois à la retraite, le bien devient une source de revenus à intégrer à la
-            fiscalité des pensions, ou un capital à arbitrer : conserver, vendre en une fois,
-            donner, démembrer. La transmission aux héritiers se prépare en amont, avec les autres
-            enveloppes du patrimoine.
+            Une fois à la retraite, vous pouvez garder le bien et ajouter les loyers à vos pensions, le
+            vendre, le donner ou le démembrer. Les loyers sont imposés avec vos pensions. Si vous voulez
+            transmettre, préparez-le à l'avance, en tenant compte de vos autres placements.
           </p>
           <ul>
             <li><a href="/guide/immobilier-a-la-retraite-revenus-transmission">Immobilier à la retraite : revenus complémentaires, vente et transmission</a></li>
@@ -268,7 +267,7 @@ export default function GuidePilierImmobilierRetraite() {
             <li><a href="/guide/donation-ou-assurance-vie-transmission">Donation ou assurance-vie : transmettre à ses enfants</a></li>
             <li><a href="/guide/epargne-retraite-en-couple-et-transmission">Épargne retraite en couple et transmission</a></li>
             <li><a href="/strategies/decumulation">Décumulation : convertir son capital en revenus</a></li>
-            <li><a href="/guide/ordre-de-decaissement-retraite">Ordre de décaissement : où l'immobilier s'intègre</a></li>
+            <li><a href="/guide/ordre-de-decaissement-retraite">Ordre de décaissement : quelle place pour l'immobilier</a></li>
           </ul>
 
           <h2 id="checklist">Les questions à se poser avant d'acheter</h2>
@@ -285,71 +284,72 @@ export default function GuidePilierImmobilierRetraite() {
           <h2 id="faq">Questions fréquentes</h2>
           <h3>L'immobilier est-il un bon placement pour la retraite ?</h3>
           <p>
-            Cela dépend de votre situation, de votre horizon et de votre capacité à absorber un
-            risque de vacance ou de baisse de valeur. Il peut compléter d'autres enveloppes, pas
-            les remplacer systématiquement.
+            Il peut l'être en complément d'autres placements, si vous avez du temps devant vous et de quoi
+            supporter quelques mois sans loyer ou une baisse de valeur. Il convient moins si votre
+            patrimoine se résume déjà à votre logement ou si vous risquez de devoir vendre vite.
           </p>
           <h3>Vaut-il mieux investir en direct ou en SCPI ?</h3>
           <p>
-            La location directe demande du temps et expose à un seul bien ; la SCPI mutualise
-            et délègue, mais le revenu n'est pas garanti. Voir{" "}
+            La location directe demande du temps et tout repose sur un seul bien. La SCPI répartit
+            l'argent entre plusieurs immeubles et s'occupe de la gestion, mais le revenu n'est pas
+            garanti. Voir{" "}
             <a href="/guide/scpi-preparer-sa-retraite">SCPI et retraite</a> et{" "}
             <a href="/guide/lmnp-ou-locatif-nu">LMNP ou locatif nu</a>.
           </p>
           <h3>Peut-on investir à crédit juste avant la retraite ?</h3>
           <p>
-            C'est possible, mais l'horizon de remboursement et la baisse de revenus à venir
-            doivent être pris en compte, comme l'examine{" "}
+            C'est possible, mais une partie du crédit se remboursera sur votre pension, donc avec des
+            revenus plus faibles. Nous faisons le calcul dans{" "}
             <a href="/guide/scpi-a-credit-ou-comptant">le guide sur la SCPI à crédit</a>.
           </p>
           <h3>Le LMNP est-il toujours avantageux ?</h3>
           <p>
-            Pas toujours : le régime fiscal à la revente, les risques de résidence gérée et les
-            règles récentes demandent un examen au cas par cas. Voir{" "}
+            Non. L'impôt à la revente, la solidité de l'exploitant en résidence gérée et les règles
+            récentes peuvent réduire son intérêt. Voir{" "}
             <a href="/guide/lmnp-reforme-amortissement-plus-value">LMNP : amortissement et plus-value</a>{" "}
             et <a href="/guide/lmnp-risques">LMNP : les risques</a>.
           </p>
           <h3>Immobilier ou assurance-vie : lequel choisir ?</h3>
           <p>
-            Les deux répondent à des besoins différents (revenu, liquidité, transmission) et se
-            combinent souvent. Notre comparaison{" "}
+            L'immobilier peut verser un revenu régulier, l'assurance-vie se récupère plus facilement, et
+            les deux ne se transmettent pas de la même façon. On les combine souvent. Notre
+            comparaison{" "}
             <a href="/guide/immobilier-locatif-ou-assurance-vie">immobilier locatif ou assurance-vie</a>{" "}
             en détaille les critères.
           </p>
           <h3>Quel rendement attendre d'un investissement locatif pour la retraite ?</h3>
           <p>
-            Aucun rendement n'est garanti. À titre d'ordre de grandeur ({HYPOTHESES_MAJ}), les
-            rendements bruts constatés vont d'environ {pct(RENDEMENTS.locatifDirect.min)} à{" "}
+            Aucun rendement n'est garanti. Les rendements bruts constatés ({HYPOTHESES_MAJ}) vont d'environ {pct(RENDEMENTS.locatifDirect.min)} à{" "}
             {pct(RENDEMENTS.lmnp.max)} selon la ville et le statut ; le rendement net, après
             vacance, travaux, charges et fiscalité, est sensiblement plus bas.
           </p>
           <h3>Faut-il rembourser son crédit avant de partir à la retraite ?</h3>
           <p>
-            Cela dépend du taux, de la baisse de revenus attendue et du reste du patrimoine. Une
-            mensualité maintenue avec une pension plus faible réduit la marge de manœuvre ; le{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> aide à estimer cet écart.
+            C'est plus confortable, car la même mensualité pèse plus lourd sur une pension que sur un
+            salaire. Avec un taux bas et une épargne suffisante, on peut toutefois préférer garder son
+            crédit. Le <a href="/simulateur-retraite">simulateur de retraite</a> aide à estimer la
+            baisse de revenus.
           </p>
           <h3>Que faire du bien locatif à la retraite ?</h3>
           <p>
-            Le conserver, le vendre, le donner ou le démembrer : chaque option a ses conséquences
-            fiscales et familiales, traitées dans{" "}
+            Vous pouvez le conserver, le vendre, le donner ou le démembrer. Les conséquences fiscales et
+            familiales de chaque choix sont détaillées dans{" "}
             <a href="/guide/immobilier-a-la-retraite-revenus-transmission">immobilier à la retraite</a>.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Notre avis</h2>
           <p>
-            L'immobilier n'est pas un raccourci vers la retraite, c'est un choix de véhicule, de
-            financement et de fiscalité qui doit s'insérer dans un patrimoine plus large. Il
-            demande de comparer, de chiffrer les coûts, d'anticiper la sortie et de rester lucide
-            sur la liquidité. Les articles ci-dessus détaillent chaque maillon.
+            L'immobilier a sa place dans une retraite s'il ne représente pas tout votre patrimoine, si vous
+            avez chiffré le revenu net avant d'acheter et si vous pouvez attendre pour revendre. Quand
+            l'une de ces conditions manque, un placement plus facile à récupérer vous rendra
+            probablement plus de services.
           </p>
           <p>
-            Pour situer l'immobilier dans l'ensemble de vos projets, le{" "}
-            <a href="/guide/preparer-sa-retraite-guide-complet">guide complet pour préparer sa retraite</a>{" "}
-            donne la carte d'ensemble, le{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> un premier ordre de
-            grandeur, et le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>{" "}
-            permet de poser vos données à plat.
+            Avant de chercher un bien, estimez vos besoins avec le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a> et parcourez le{" "}
+            <a href="/guide/preparer-sa-retraite-guide-complet">guide complet pour préparer sa retraite</a>.
+            Si vous préférez en parler avec nous, réservez un{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>.
           </p>
 
           <h2>Pour aller plus loin</h2>
@@ -389,7 +389,7 @@ export default function GuidePilierImmobilierRetraite() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Avant d'acheter pour la retraite, situez l'immobilier dans l'ensemble de votre patrimoine." />
+      <CtaBanner title="Un achat immobilier en vue pour votre retraite ?" />
     </>
   );
 }

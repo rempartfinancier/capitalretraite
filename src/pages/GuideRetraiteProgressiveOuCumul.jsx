@@ -99,10 +99,11 @@ export default function GuideRetraiteProgressiveOuCumul() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Comparaison · fin de carrière</span>
+          <span className="eyebrow">Fin de carrière</span>
           <h1>Retraite progressive ou cumul emploi-retraite : quelle différence à 60 ans ?</h1>
           <p className="sub">
-            Deux façons de toucher une pension en travaillant encore, deux logiques opposées. Mis à
+            Les deux permettent de toucher une pension en travaillant encore. La première se prend
+            avant la retraite, le second après. Mis à
             jour le {R.maj}.
           </p>
         </div>
@@ -112,12 +113,12 @@ export default function GuideRetraiteProgressiveOuCumul() {
           <div className="resume-executif">
             <p>
               <strong>L'essentiel :</strong> la retraite progressive se demande{" "}
-              <em>avant</em> la retraite : dès {R.ageRetraiteProgressive} ans, avec{" "}
+              <em>avant</em> la retraite. Dès {R.ageRetraiteProgressive} ans, avec{" "}
               {R.trimestresRetraiteProgressive} trimestres, vous travaillez entre{" "}
-              {R.quotiteMin} % et {R.quotiteMax} % d'un temps complet et recevez la fraction
-              complémentaire d'une pension provisoire, recalculée à l'arrêt définitif. Le cumul
-              emploi-retraite vient <em>après</em> : il suppose d'avoir pris sa retraite, donc en
-              général d'avoir atteint l'âge légal. Pour les pensions prenant effet à partir du 1er
+              {R.quotiteMin} % et {R.quotiteMax} % d'un temps complet et vous recevez en
+              complément une partie de votre pension, qui sera recalculée quand vous arrêterez pour
+              de bon. Le cumul emploi-retraite vient <em>après</em> : il faut avoir pris sa
+              retraite, donc en général avoir atteint l'âge légal. Pour les pensions prenant effet à partir du 1er
               janvier 2027, les revenus d'activité au-delà de {euros(R.seuilCumul2027)} par an
               réduisent la pension de {R.tauxReductionAuDela} % du dépassement jusqu'à{" "}
               {R.ageCumulLibre} ans.
@@ -125,27 +126,24 @@ export default function GuideRetraiteProgressiveOuCumul() {
           </div>
 
           <p>
-            À l'approche de la soixantaine, beaucoup de salariés veulent lever le pied sans tout
-            arrêter, et se heurtent à deux expressions qui semblent désigner la même chose :
-            « retraite progressive » et « cumul emploi-retraite ». La confusion coûte cher quand
-            elle conduit à demander sa retraite définitive trop tôt, ou à attendre un dispositif
+            Vous voulez lever le pied sans tout arrêter, et deux expressions reviennent :
+            « retraite progressive » et « cumul emploi-retraite ». À les confondre,
+            on risque de demander sa retraite définitive trop tôt, ou d'attendre un dispositif
             auquel on avait déjà droit.
           </p>
           <p>
-            Prenons une situation illustrative et composite, qui ne correspond à aucun cas réel :
-            Claire, née en 1966, cadre dans le secteur privé, a {R.ageRetraiteProgressive} ans en
-            2026 et un peu plus de {R.trimestresRetraiteProgressive} trimestres sur son relevé de
-            carrière. Elle voudrait travailler trois jours par semaine. Peut-elle déjà toucher
-            une partie de sa pension ? Doit-elle attendre son âge légal ? Que devient sa retraite
-            ensuite ?
+            Claire, personnage fictif, est cadre dans le secteur privé. Née en 1966, elle
+            a {R.ageRetraiteProgressive} ans en 2026 et un peu plus
+            de {R.trimestresRetraiteProgressive} trimestres sur son relevé de carrière. Elle
+            voudrait travailler trois jours par semaine. Peut-elle déjà toucher une partie de sa
+            pension, ou doit-elle attendre son âge légal ?
           </p>
           <p>
-            La retraite progressive est un aménagement de fin de carrière : un temps partiel
-            complété par une fraction de pension, la pension définitive restant à calculer. Le
-            cumul emploi-retraite est la situation d'un retraité qui retravaille : sa pension est
-            déjà liquidée, c'est-à-dire calculée et versée. Cet article compare les deux, critère
-            par critère, avec les règles en vigueur au {R.maj} et celles qui s'appliqueront aux
-            retraites prenant effet en 2027.
+            Avec la retraite progressive, elle passerait à temps partiel et toucherait une fraction de
+            sa pension, dont le montant définitif serait calculé plus tard. Le cumul concerne un
+            retraité qui retravaille : sa pension est déjà liquidée, c'est-à-dire calculée et
+            versée. Nous comparons les deux avec les règles en vigueur au {R.maj} et celles qui
+            s'appliqueront aux retraites prenant effet en 2027.
           </p>
 
           <div className="sommaire">
@@ -156,20 +154,20 @@ export default function GuideRetraiteProgressiveOuCumul() {
               <li><a href="#conditions-progressive">Quelles conditions pour une retraite progressive à 60 ans ?</a></li>
               <li><a href="#exemple">Combien touche-t-on en retraite progressive à 60 % ?</a></li>
               <li><a href="#cumul-2027">Cumul emploi-retraite : que changent les règles de 2027 ?</a></li>
-              <li><a href="#arbre">Comment s'orienter ? Trois questions à se poser</a></li>
+              <li><a href="#arbre">Trois questions pour savoir ce qui vous est ouvert</a></li>
               <li><a href="#erreurs">Quelles erreurs éviter ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Notre avis</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <h2 id="difference">Quelle est la différence entre retraite progressive et cumul emploi-retraite ?</h2>
           <p>
-            La différence tient au moment où la pension est calculée. En retraite progressive, la
-            pension n'est liquidée qu'à titre provisoire et sera recalculée à l'arrêt complet de
-            l'activité. En cumul emploi-retraite, la pension est déjà définitive : l'activité
-            reprise s'y ajoute, dans des limites qui dépendent de la date de départ et de l'âge.
+            Tout tient au moment où la pension est calculée. En retraite progressive, le calcul est
+            provisoire et sera refait à l'arrêt complet de l'activité. En cumul emploi-retraite, la
+            pension est déjà définitive. Le revenu d'activité s'y ajoute, dans des limites qui
+            dépendent de la date de départ et de l'âge.
           </p>
           <p>
             Le code de la sécurité sociale (article L. 161-22-1-5) décrit la retraite progressive
@@ -181,35 +179,31 @@ export default function GuideRetraiteProgressiveOuCumul() {
             inférieure au montant provisoire ».
           </p>
           <p>
-            Le cumul emploi-retraite suit l'ordre inverse. La même fiche F12842 le dit en une
-            phrase : toute activité poursuivie ou reprise <em>après</em> la retraite définitive
-            relève des règles du cumul emploi-retraite. Les deux dispositifs ne sont donc pas
-            concurrents au même instant : l'un précède la retraite, l'autre la suit. Notre guide
-            sur{" "}
+            Pour le cumul emploi-retraite, c'est l'inverse : selon la même fiche F12842, toute
+            activité poursuivie ou reprise <em>après</em> la retraite définitive relève de ses
+            règles. L'une précède la retraite, l'autre la suit. Le second dispositif est détaillé dans
+            notre guide sur{" "}
             <a href="/guide/cumul-emploi-retraite-comment-ca-marche">
               le fonctionnement du cumul emploi-retraite
-            </a>{" "}
-            détaille ce second dispositif ; la présente page se concentre sur ce qui les
-            distingue.
+            </a>
+            .
           </p>
           <div className="note">
             <p>
-              Conséquence pratique à {R.ageRetraiteProgressive} ans : pour un salarié qui ne
-              bénéficie d'aucun départ anticipé (carrière longue, par exemple), le cumul
-              emploi-retraite n'est pas encore accessible, puisqu'il faut d'abord avoir obtenu sa
-              retraite. Selon la fiche F14043 de Service-Public (vérifiée le 14 août 2026), l'âge
-              légal est par exemple de 63 ans et 3 mois pour une personne née en 1966. À cet âge
-              de la vie, la question « progressive ou cumul » est donc souvent, en réalité, une
-              question de calendrier : l'une maintenant, l'autre éventuellement plus tard.
+              À {R.ageRetraiteProgressive} ans, le cumul emploi-retraite n'est pas encore accessible,
+              sauf départ anticipé (carrière longue, par exemple), puisqu'il faut d'abord avoir
+              obtenu sa retraite. Claire, née en 1966, a un âge légal de 63 ans et 3 mois selon la
+              fiche F14043 de Service-Public (vérifiée le 14 août 2026). Elle peut demander la
+              retraite progressive maintenant, et penser au cumul plus tard.
             </p>
           </div>
 
           <h2 id="tableau">Retraite progressive ou cumul emploi-retraite : le tableau comparatif</h2>
           <p>
-            Le tableau ci-dessous résume les règles applicables aux salariés du secteur privé,
-            telles que les présentent Service-Public (fiches F12842 et F13243) et l'Assurance
-            retraite au {R.maj}. Pour le cumul, deux régimes coexistent selon la date d'effet de
-            la première pension.
+            Le tableau résume les règles des salariés du secteur privé, telles que les présentent
+            Service-Public (fiches F12842 et F13243) et l'Assurance retraite au {R.maj}. Pour le
+            cumul, les règles changent selon que la première pension prend effet avant ou après le
+            1er janvier 2027.
           </p>
           <div className="table-scroll">
             <table>
@@ -298,12 +292,12 @@ export default function GuideRetraiteProgressiveOuCumul() {
             <strong>Les trimestres.</strong> L'Assurance retraite indique que sont retenus les
             trimestres cotisés, assimilés (chômage, maladie), rachetés, validés dans d'autres
             régimes ou à l'étranger, ainsi que les majorations, pour enfants notamment. Le
-            décompte se fait sur l'ensemble des régimes de base : c'est une raison de plus de{" "}
+            décompte se fait sur l'ensemble des régimes de base. Quelques trimestres oubliés peuvent
+            vous faire passer sous le seuil : pensez à{" "}
             <a href="/guide/verifier-releve-de-carriere-retraite">
-              vérifier son relevé de carrière
+              vérifier votre relevé de carrière
             </a>{" "}
-            avant toute demande, puisque quelques trimestres oubliés peuvent faire passer sous le
-            seuil.
+            avant toute demande.
           </p>
           <p>
             <strong>Le temps de travail.</strong> La quotité s'apprécie par rapport à la durée
@@ -312,18 +306,16 @@ export default function GuideRetraiteProgressiveOuCumul() {
             un forfait de {R.forfaitJoursReference} jours.
           </p>
           <p>
-            <strong>L'accord de l'employeur.</strong> C'est le point sur lequel les présentations
-            divergent le plus, parce que la règle a changé. Une actualité de Service-Public de
-            juillet 2025 (A18399) rangeait encore l'accord de l'employeur parmi les conditions à
-            remplir, sans autre précision. Dans sa rédaction
-            actuelle, l'article L. 3123-4-1 du code du travail prévoit qu'à défaut de réponse
+            <strong>L'accord de l'employeur.</strong> Vous lirez des versions différentes, parce que
+            la règle a changé. Une actualité de Service-Public de juillet 2025 (A18399) rangeait
+            encore cet accord parmi les conditions à remplir, sans autre précision. Dans sa
+            rédaction actuelle, l'article L. 3123-4-1 du code du travail prévoit qu'à défaut de réponse
             écrite et motivée dans les {R.delaiReponseEmployeurMois} mois suivant la réception de
             la demande, l'accord est réputé acquis, et que le refus doit être justifié par
             l'incompatibilité de la durée de travail demandée avec l'activité économique de
             l'entreprise. La fiche F12842 décrit la même procédure : lettre recommandée avec
             accusé de réception, au moins {R.delaiReponseEmployeurMois} mois avant la date
-            souhaitée. L'employeur conserve donc la possibilité de refuser, à condition de
-            motiver ce refus ; un accord n'est pas un droit automatique.
+            souhaitée. L'employeur peut donc toujours refuser, à condition de motiver ce refus.
           </p>
           <p>
             <strong>Ce qui met fin au dispositif.</strong> La fiche F12842 indique que le
@@ -343,7 +335,7 @@ export default function GuideRetraiteProgressiveOuCumul() {
             <a href="/guide/retraite-fonctionnaires-completer">
               compléter sa retraite de fonctionnaire
             </a>{" "}
-            replace ce point dans l'ensemble du régime. Pour les indépendants, l'Assurance
+            présente le reste du régime. Pour les indépendants, l'Assurance
             retraite raisonne sur la baisse des revenus professionnels et non sur un temps de
             travail. Les chiffres de cette page concernent les salariés du secteur privé.
           </p>
@@ -352,18 +344,17 @@ export default function GuideRetraiteProgressiveOuCumul() {
           <p>
             Avec un temps partiel à {q} %, vous recevez {fractionPension(q)} % de votre retraite
             provisoire : la fraction versée est égale à 100 % moins la quotité de travail (fiche
-            F12842). Le montant en euros dépend donc de deux données personnelles : votre salaire
-            à temps partiel et la pension provisoire calculée par vos caisses.
+            F12842). Pour obtenir un montant en euros, il vous faut votre salaire à temps partiel et la
+            pension provisoire calculée par vos caisses.
           </p>
           <div className="note">
             <p>
-              Exemple purement illustratif, qui ne correspond à aucun cas réel. Hypothèses
-              posées : salaire brut à temps complet de {euros(E.salaireBrutMensuelTempsPlein)} par
+              Exemple fictif. Hypothèses : salaire brut à temps complet de {euros(E.salaireBrutMensuelTempsPlein)} par
               mois, réduit en proportion du temps de travail ; retraite provisoire entière (base
               et complémentaire) estimée par les caisses à {euros(E.pensionProvisoireMensuelle)}{" "}
-              bruts par mois. Ce second montant est une donnée d'entrée, pas un résultat : il ne
-              se déduit pas du salaire et varie fortement d'une carrière à l'autre. Les montants
-              sont bruts ; salaire et pension ne supportent pas les mêmes prélèvements.
+              bruts par mois. Nous avons posé ce second montant : il ne se déduit pas du salaire et
+              varie fortement d'une carrière à l'autre. Tout est en brut ; salaire et pension ne
+              supportent pas les mêmes prélèvements.
             </p>
           </div>
           <p>Le calcul, pour une quotité de {q} % :</p>
@@ -382,7 +373,7 @@ export default function GuideRetraiteProgressiveOuCumul() {
               {pct1(partDuSalaireInitial(q))} du salaire brut à temps complet de départ.
             </li>
           </ol>
-          <p>La même mécanique, pour les autres quotités autorisées :</p>
+          <p>Le même calcul, pour les autres temps de travail autorisés :</p>
           <div className="table-scroll">
             <table>
               <thead>
@@ -410,14 +401,16 @@ export default function GuideRetraiteProgressiveOuCumul() {
             </table>
           </div>
           <p>
-            Deux précisions empêchent de lire ce tableau trop vite. D'abord, la pension
-            provisoire est calculée « selon les droits acquis à la date de la demande » (fiche
-            F12842) ; les fiches consultées ne détaillent pas le taux retenu lorsque la durée
-            d'assurance requise pour le taux plein n'est pas encore atteinte. Ce point se vérifie
-            auprès de sa caisse ou avec le service « Mon estimation retraite », avant de
-            s'engager ; notre guide sur{" "}
-            <a href="/guide/surcote-decote-retraite">la décote et la surcote</a> explique ce que
-            ce taux change au montant d'une pension. Ensuite, côté complémentaire, la circulaire
+            Votre pension provisoire peut être plus faible que prévu si vous n'avez pas encore tous vos
+            trimestres. Elle est calculée « selon les droits acquis à la date de la demande » (fiche
+            F12842), mais les fiches consultées ne détaillent pas le taux retenu lorsque la durée
+            d'assurance requise pour le taux plein n'est pas encore atteinte. Demandez-le à votre
+            caisse ou utilisez le service « Mon estimation retraite » avant de vous engager. Notre
+            guide sur <a href="/guide/surcote-decote-retraite">la décote et la surcote</a> explique
+            ce que ce taux change au montant d'une pension.
+          </p>
+          <p>
+            La complémentaire peut elle aussi être réduite. La circulaire
             Agirc-Arrco 2025-14-SG-DRJ du 25 août 2025 indique que, lorsque le salarié ne réunit
             pas la durée d'assurance du taux plein au régime de base, la retraite complémentaire
             versée pendant la retraite progressive est affectée d'un « coefficient d'anticipation
@@ -432,11 +425,11 @@ export default function GuideRetraiteProgressiveOuCumul() {
             .
           </p>
           <p>
-            Reste la question des droits futurs. Travailler à {q} % signifie cotiser sur un
-            salaire réduit. Service-Public et l'Assurance retraite indiquent qu'il est possible de
-            cotiser sur la base d'un salaire à temps complet ; l'Assurance retraite précise que
-            cela suppose l'accord de l'employeur. Le coût de cette option et son effet sur la
-            pension définitive se chiffrent au cas par cas.
+            Pensez aussi à votre pension future : à {q} %, vous cotisez sur un salaire réduit.
+            Service-Public et l'Assurance retraite indiquent qu'il est possible de cotiser sur la
+            base d'un salaire à temps complet ; l'Assurance retraite précise que cela suppose
+            l'accord de l'employeur. Avant de le demander, faites chiffrer ce que cette option
+            vous coûterait chaque mois et ce qu'elle ajouterait à votre pension définitive.
           </p>
 
           <h2 id="cumul-2027">Cumul emploi-retraite : que changent les règles de 2027 ?</h2>
@@ -469,9 +462,9 @@ export default function GuideRetraiteProgressiveOuCumul() {
             </li>
           </ul>
           <p>
-            Application illustrative de cette règle à la deuxième situation, pour différents
-            niveaux de revenus d'activité bruts annuels (le dernier correspond au salaire à{" "}
-            {q} % de l'exemple précédent, soit {euros(revenuActiviteExemple)} par an) :
+            Dans la deuxième situation, le tableau montre ce que vous perdriez selon vos revenus
+            d'activité bruts annuels. Le dernier niveau correspond au salaire à {q} % de l'exemple
+            précédent, soit {euros(revenuActiviteExemple)} par an.
           </p>
           <div className="table-scroll">
             <table>
@@ -496,26 +489,27 @@ export default function GuideRetraiteProgressiveOuCumul() {
             </table>
           </div>
           <p>
-            Ce tableau applique la formule publiée, rien de plus ; les revenus bruts y servent
-            d'approximation de l'assiette réellement retenue. Le décret n° 2026-1017 en
-            précise les modalités : les revenus retenus pour un salarié sont ceux soumis à la
-            CSG, ils sont proratisés si l'activité ne couvre pas toute l'année civile, la
-            réduction ne peut pas dépasser le montant des pensions de la période, et elle est
-            retenue par fractions sur les douze mois suivants sans pouvoir réduire une échéance
-            de plus d'{R.limiteRetenueMensuelle}, le solde étant reporté. Elle s'impute d'abord
-            sur les pensions de base, puis sur les complémentaires. Certaines activités échappent
-            à la réduction ; la liste figure dans la fiche F13243.
+            Le calcul applique la formule publiée au revenu brut, ce qui reste une approximation. Le
+            décret n° 2026-1017 précise que les revenus retenus pour un salarié sont ceux soumis à
+            la CSG, et qu'ils sont proratisés si l'activité ne couvre pas toute l'année civile.
+          </p>
+          <p>
+            La réduction ne peut pas dépasser le montant des pensions de la période. Elle est
+            retenue par fractions sur les douze mois suivants, sans pouvoir réduire une échéance de
+            plus d'{R.limiteRetenueMensuelle}, le solde étant reporté. Elle s'impute d'abord sur les
+            pensions de base, puis sur les complémentaires. Certaines activités y échappent ; la
+            liste figure dans la fiche F13243.
           </p>
           <div className="note">
             <p>
-              Deux sources officielles ne sont pas alignées à la date de cette page. Le décret n°
+              Deux sources officielles se contredisent à la date de cette page. Le décret n°
               2026-1017 fixe le seuil à sept mille euros « pour l'année 2027 », revalorisé
               ensuite chaque 1er janvier comme le plafond de la sécurité sociale ; la page
               « Cumuler emploi et retraite » de l'Assurance retraite présente encore ce montant au
               conditionnel, comme un seuil à fixer par décret. Le décret publié au Journal officiel
               fait foi. Par ailleurs, le projet de loi de financement de la sécurité sociale pour
-              2027 n'est pas adopté au {R.maj} : rien n'interdit au législateur de retoucher ces
-              règles avant ou après leur entrée en vigueur.
+              2027 n'est pas adopté au {R.maj} : le législateur peut encore modifier ces règles, avant
+              ou après leur entrée en vigueur.
             </p>
           </div>
           <p>
@@ -530,12 +524,10 @@ export default function GuideRetraiteProgressiveOuCumul() {
             bruts par mois) ou le dernier salaire ; il ne crée aucun droit nouveau.
           </p>
 
-          <h2 id="arbre">Comment s'orienter ? Trois questions à se poser</h2>
+          <h2 id="arbre">Trois questions pour savoir ce qui vous est ouvert</h2>
           <p>
-            Trois questions suffisent à savoir quel dispositif est ouvert et sur quels critères
-            les comparer. Elles orientent vers les bons points à vérifier ; elles ne désignent
-            pas une solution, qui dépend de données que seuls vos relevés et vos caisses
-            détiennent.
+            Munissez-vous de votre relevé de carrière et de l'estimation de vos caisses pour y
+            répondre.
           </p>
           <ol>
             <li>
@@ -550,28 +542,28 @@ export default function GuideRetraiteProgressiveOuCumul() {
             <li>
               <strong>Votre pension est-elle arrivée au niveau que vous visez ?</strong>
               <br />
-              Si des trimestres manquent encore pour le taux plein, ou si vos dernières années
-              pèsent sur le calcul, le critère est l'acquisition de droits : la retraite
-              progressive laisse la pension ouverte à un recalcul, alors qu'une pension liquidée
-              ne bouge plus (hors nouveaux droits du cumul, limités comme indiqué plus haut). Si
-              la pension est déjà au niveau visé, ce critère pèse moins.
+              S'il vous manque des trimestres pour le taux plein, ou si vos dernières années pèsent
+              sur le calcul, la retraite progressive a un avantage : votre pension sera recalculée à
+              la fin. Une pension liquidée ne bouge plus, hors nouveaux droits du cumul, limités
+              comme indiqué plus haut. Si votre pension est déjà au niveau visé, ce point compte
+              moins.
             </li>
             <li>
               <strong>Quel volume d'activité, et chez qui ?</strong>
               <br />
-              La retraite progressive suppose un temps partiel encadré et la réponse de
-              l'employeur. Le cumul laisse libre le choix de l'activité, mais la date d'effet de
-              la pension décide de la règle : plafond ou taux plein avant le 1er janvier 2027,
+              La retraite progressive impose un temps partiel encadré, à négocier avec votre
+              employeur. Avec le cumul, vous choisissez librement votre activité, mais la règle
+              change selon la date d'effet de la pension : plafond ou taux plein avant le 1er janvier 2027,
               seuil de {euros(R.seuilCumul2027)} et réduction de {R.tauxReductionAuDela} % entre
-              l'âge légal et {R.ageCumulLibre} ans à partir de cette date. Une activité ponctuelle
-              et une activité à mi-temps ne conduisent pas au même résultat.
+              l'âge légal et {R.ageCumulLibre} ans à partir de cette date. Quelques missions dans
+              l'année peuvent rester sous ce seuil ; un mi-temps le dépasse vite.
             </li>
           </ol>
 
           <h2 id="erreurs">Quelles erreurs éviter ?</h2>
           <p>
-            Les erreurs les plus coûteuses viennent de la confusion entre les deux dispositifs,
-            parce qu'une retraite définitive ne se défait pas.
+            Méfiez-vous surtout des deux premières : on ne revient pas en arrière sur une retraite
+            définitive.
           </p>
           <ul>
             <li>
@@ -606,8 +598,8 @@ export default function GuideRetraiteProgressiveOuCumul() {
             </li>
             <li>
               <strong>Raisonner en brut sans regarder le net.</strong> Salaire et pension
-              s'additionnent dans le revenu imposable ; l'effet sur l'impôt dépend de chaque
-              foyer.
+              s'additionnent dans le revenu imposable. Calculez l'impôt de votre foyer avec les deux
+              avant de comparer.
             </li>
           </ul>
 
@@ -679,41 +671,36 @@ export default function GuideRetraiteProgressiveOuCumul() {
             détaille les courriers, le calendrier et les pièces à réunir.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Notre avis</h2>
           <p>
-            Retraite progressive et cumul emploi-retraite ne répondent pas à la même question.
-            La première aménage la fin de carrière et laisse la pension ouverte à un recalcul ;
-            le second ajoute une activité à une pension définitive. À{" "}
-            {R.ageRetraiteProgressive} ans, pour la plupart des salariés, seule la première est
-            accessible.
+            À {R.ageRetraiteProgressive} ans, si vous voulez travailler moins, regardez d'abord la
+            retraite progressive. C'est la seule des deux qui soit ouverte à la plupart des
+            salariés de cet âge, et votre pension sera recalculée à la fin. Sans elle, vous
+            risquez de passer plusieurs années à temps partiel en laissant de côté une fraction de
+            pension à laquelle vous aviez droit.
           </p>
           <p>
-            Ne pas faire cette distinction a un coût : une retraite liquidée trop tôt est
-            définitive, et les règles applicables aux pensions prenant effet en 2027 réduisent la
-            pension au-delà de {euros(R.seuilCumul2027)} de revenus annuels jusqu'à {R.ageCumulLibre}{" "}
-            ans. À l'inverse, ignorer la retraite progressive peut conduire à travailler à temps
-            partiel plusieurs années sans la fraction de pension à laquelle on avait droit.
+            Le cumul convient mieux à ceux dont la pension est déjà au niveau voulu. Entre l'âge
+            légal et {R.ageCumulLibre} ans, avec une pension prenant effet à partir de 2027,
+            comptez toutefois la réduction au-delà de {euros(R.seuilCumul2027)} de revenus
+            annuels. Et ne demandez pas votre retraite définitive avant d'avoir fait ce calcul.
           </p>
           <p>
-            La suite logique consiste à rassembler les trois données qui commandent tout le
-            reste : le nombre de trimestres validés, l'âge légal et l'âge du taux plein de votre
-            génération, et l'estimation de pension de vos caisses. Notre{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> donne un premier ordre de
-            grandeur de la pension et de l'écart avec le salaire, avant de solliciter les
-            estimations officielles.
+            Pour décider, réunissez trois informations : votre nombre de trimestres validés, l'âge
+            légal et l'âge du taux plein de votre génération, et l'estimation de pension de vos
+            caisses. En attendant cette estimation, notre{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a> donne une première idée de
+            la pension et de l'écart avec votre salaire.
           </p>
           <p>
-            Si vous souhaitez replacer cette transition dans une vue d'ensemble (pensions,
-            épargne déjà constituée, revenu visé pendant et après la période à temps partiel),
-            le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à poser ce
-            cadre général, relevé de carrière en main. Pour comprendre comment un capital déjà
-            constitué peut compléter une baisse de revenu, voir{" "}
-            <a href="/retraite-par-capitalisation">la retraite par capitalisation</a> ; selon
-            votre statut, des contenus dédiés existent dans{" "}
-            <a href="/salaries">l'espace salariés</a>,{" "}
-            <a href="/independants">l'espace indépendants</a> et{" "}
-            <a href="/professions-liberales">l'espace professions libérales</a>. Tout placement
-            comporte un risque de perte en capital.
+            Vous voulez aussi savoir quelle épargne utiliser pendant et après la période à temps
+            partiel ? Venez avec votre relevé de carrière au{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>. Notre guide de{" "}
+            <a href="/retraite-par-capitalisation">la retraite par capitalisation</a> explique
+            comment un capital peut compléter une baisse de revenu, avec un risque de perte sur
+            les placements. Nous avons aussi des pages pour les{" "}
+            <a href="/salaries">salariés</a>, les <a href="/independants">indépendants</a> et les{" "}
+            <a href="/professions-liberales">professions libérales</a>.
           </p>
 
           <h2 id="sources">Sources officielles</h2>
@@ -732,17 +719,15 @@ export default function GuideRetraiteProgressiveOuCumul() {
             <p>
               Cette analyse est générale et ne constitue pas un conseil personnalisé : seules vos
               caisses de retraite peuvent confirmer vos droits, votre date d'ouverture et le
-              montant de vos pensions. Les règles citées sont celles publiées au {R.maj} ; les
-              exemples chiffrés sont des illustrations pédagogiques en montants bruts, établies
-              sur des hypothèses affichées, qui ne préjugent ni de votre situation ni des règles
-              futures.
+              montant de vos pensions. Les règles citées sont celles publiées au {R.maj}, et les
+              exemples chiffrés sont en montants bruts.
             </p>
           </div>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Lever le pied avant la retraite se prépare relevé de carrière en main." />
+      <CtaBanner title="Envie de lever le pied avant la retraite ? Venez avec votre relevé de carrière." />
     </>
   );
 }

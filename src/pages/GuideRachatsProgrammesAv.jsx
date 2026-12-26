@@ -71,7 +71,7 @@ export default function GuideRachatsProgrammesAv() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Assurance-vie · revenu régulier</span>
+          <span className="eyebrow">Assurance-vie</span>
           <h1>Rachats programmés d'assurance-vie : mettre en place un revenu régulier à la retraite</h1>
           <p className="sub">
             Un virement automatique depuis votre contrat, comme un complément de pension. Mis à jour
@@ -83,32 +83,30 @@ export default function GuideRachatsProgrammesAv() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> le rachat programmé est un ordre permanent donné à
-              l'assureur : il prélève un montant (ou un pourcentage) sur le contrat à intervalles
-              réguliers — {R.frequencesCourantes.join(", ")} selon les contrats — et le verse sur
-              votre compte. Seule la part de gains de chaque rachat est imposée, pas le capital
-              restitué. Le revenu n'est pas garanti : il s'épuise si le rythme dépasse ce que le
-              contrat produit, et il réduit le capital transmis aux bénéficiaires.
+              <strong>L'essentiel :</strong> avec un rachat programmé, l'assureur prélève automatiquement un
+              montant (ou un pourcentage) sur votre contrat et le verse sur votre compte, à la fréquence
+              choisie ({R.frequencesCourantes.join(", ")} selon les contrats). Seule la part de
+              gains de chaque rachat est imposée, pas le capital restitué. Le revenu n'est pas
+              garanti : si vous retirez plus que ce que le contrat produit, il finit par s'épuiser.
+              Il réduit aussi le capital transmis aux bénéficiaires.
             </p>
           </div>
 
           <p>
-            Prenons une situation illustrative et composite, qui ne correspond à aucun cas réel :
-            Hélène, 64 ans, vient de prendre sa retraite. Elle détient un contrat d'assurance-vie de{" "}
+            Prenons un exemple composite, qui ne correspond à aucun cas réel. Hélène, 64 ans, vient de
+            prendre sa retraite. Elle détient un contrat d'assurance-vie de{" "}
             {euros(valeur)}, ouvert depuis plus de {duree} ans, dont les primes non remboursées
-            s'élèvent à {euros(primes)}. Sa pension couvre l'essentiel de ses dépenses, mais elle
-            souhaiterait un complément de {euros(mensuel)} par mois, sans avoir à y penser chaque
-            mois.
+            s'élèvent à {euros(primes)}. Sa pension couvre la plus grande partie de ses dépenses, mais
+            elle voudrait {euros(mensuel)} de plus par mois, sans avoir à y penser.
           </p>
           <p>
-            Le rachat programmé répond à ce besoin d'organisation. Il ne répond pas, en revanche, à la
-            question du bon niveau de retrait, ni à celle du bon support à vendre. Cet article
-            explique le mécanisme, les réglages à contrôler dans votre contrat et les pièges. La
-            fiscalité détaillée d'un rachat est traitée dans notre guide sur{" "}
+            Le rachat programmé fait exactement cela. Il ne vous dit pas, en revanche, combien retirer ni
+            quel support vendre. Cet article explique son fonctionnement, les réglages à contrôler dans
+            votre contrat et les pièges. Pour la fiscalité en détail, voyez notre guide sur{" "}
             <a href="/guide/rachat-partiel-assurance-vie-imposition">
               l'imposition d'un rachat partiel d'assurance-vie
             </a>{" "}
-            ; nous l'appliquons ici à un cas de revenu régulier.
+            ; nous l'appliquons ici à un revenu régulier.
           </p>
 
           <div className="sommaire">
@@ -118,11 +116,11 @@ export default function GuideRachatsProgrammesAv() {
               <li><a href="#mise-en-place">Comment mettre en place des rachats programmés ?</a></li>
               <li><a href="#supports">Quels supports vendre, et que devient le fonds en euros ?</a></li>
               <li><a href="#exemple">Combien d'impôt sur {euros(mensuel)} de rachat programmé par mois ?</a></li>
-              <li><a href="#acompte">Acompte et dispense d'acompte : que prévoit-on ?</a></li>
+              <li><a href="#acompte">Acompte et dispense d'acompte</a></li>
               <li><a href="#erreurs">Quelles erreurs éviter ?</a></li>
               <li><a href="#rente">Rachats programmés ou rente viagère ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Avant de programmer vos retraits</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
@@ -130,42 +128,38 @@ export default function GuideRachatsProgrammesAv() {
           <h2 id="principe">Qu'est-ce qu'un rachat programmé d'assurance-vie ?</h2>
           <p>
             Un rachat est le retrait d'une partie de l'épargne d'un contrat. Le rachat programmé
-            automatise ce retrait : vous fixez une fois pour toutes un montant, une fréquence et un
-            compte de destination, et l'assureur exécute l'ordre jusqu'à ce que vous le modifiiez
-            ou l'arrêtiez. Les fréquences couramment proposées sont les suivantes : mensuelle,
-            trimestrielle, semestrielle ou annuelle ; toutes ne sont pas offertes par chaque
-            contrat, et les conditions générales font foi.
+            l'automatise : vous fixez un montant, une fréquence et un compte de destination, et
+            l'assureur exécute l'ordre jusqu'à ce que vous le modifiiez ou l'arrêtiez. La fréquence
+            peut être mensuelle, trimestrielle, semestrielle ou annuelle. Chaque contrat ne les propose
+            pas toutes ; reportez-vous à ses conditions générales.
           </p>
           <p>
             Contrairement à une rente viagère, le contrat reste le vôtre : le capital demeure
-            disponible, transmissible, et vous gardez la main sur le montant. L'envers de cette
-            souplesse est que rien ne garantit que le revenu dure aussi longtemps que vous. Ce
-            compromis est détaillé dans notre comparaison{" "}
-            <a href="/guide/rente-viagere-ou-retraits-programmes">rente viagère ou retraits programmés</a>.
-            Le rachat programmé est l'une des briques de la phase de décaissement, présentée dans
-            notre page{" "}
-            <a href="/strategies/decumulation">stratégie de décumulation</a>, et se prête
-            particulièrement à l'<a href="/strategies/assurance-vie-retraite">assurance-vie comme
+            disponible, transmissible, et vous gardez la main sur le montant. En échange, rien ne
+            garantit que le revenu dure aussi longtemps que vous. Notre comparaison{" "}
+            <a href="/guide/rente-viagere-ou-retraits-programmes">rente viagère ou retraits programmés</a>{" "}
+            pèse les deux solutions. Pour la place de ces retraits parmi vos autres revenus, lisez aussi
+            notre page sur{" "}
+            <a href="/strategies/decumulation">la décumulation</a> et celle sur l'<a href="/strategies/assurance-vie-retraite">assurance-vie comme
             outil de retraite</a>.
           </p>
 
           <h2 id="mise-en-place">Comment mettre en place des rachats programmés ?</h2>
           <p>
-            La démarche est généralement simple, mais les options varient d'un assureur à l'autre.
-            Voici les points à régler, dans l'ordre.
+            La mise en place est généralement simple, mais les options varient d'un assureur à l'autre.
+            Réglez ces points dans l'ordre.
           </p>
           <ol>
             <li>
               <strong>Choisir entre un montant fixe et un pourcentage.</strong> Un montant fixe
               donne un revenu prévisible, mais il pèse davantage si la valeur du contrat baisse.
-              Un pourcentage de la valeur suit le contrat : le revenu varie, mais il se réduit
-              automatiquement quand le contrat recule. Tous les contrats ne proposent pas les deux
-              formules.
+              Avec un pourcentage, le revenu varie et se réduit automatiquement quand le contrat
+              recule. Tous les contrats ne proposent pas les deux formules.
             </li>
             <li>
-              <strong>Fixer la fréquence.</strong> Une fréquence plus élevée lisse le revenu ;
-              une fréquence plus faible réduit le nombre d'opérations. Le choix tient d'abord à
-              votre rythme de dépenses.
+              <strong>Fixer la fréquence.</strong> Des rachats fréquents lissent le revenu, des rachats
+              espacés réduisent le nombre d'opérations. Calez-vous d'abord sur votre rythme de
+              dépenses.
             </li>
             <li>
               <strong>Désigner les supports vendus</strong> (voir la section suivante) et le compte
@@ -173,24 +167,23 @@ export default function GuideRachatsProgrammesAv() {
             </li>
             <li>
               <strong>Vérifier les conditions du contrat</strong> : montant minimum par rachat,
-              éventuels frais, préavis de modification, possibilité de suspendre sans frais. Ces
-              éléments figurent dans les conditions générales ou la notice, ou se demandent à
-              l'assureur.
+              éventuels frais, préavis de modification, possibilité de suspendre sans frais. Vous les
+              trouverez dans les conditions générales ou la notice ; sinon, demandez à l'assureur.
             </li>
             <li>
-              <strong>Prévoir une revue régulière</strong>, au moins chaque année : valeur du
-              contrat, montant retiré, besoin réel. Un rachat programmé qui n'est jamais relu cesse
-              vite d'être adapté.
+              <strong>Prévoir une revue régulière</strong>, au moins chaque année, de la valeur du
+              contrat, du montant retiré et de vos besoins. Un réglage jamais relu cesse vite d'être
+              adapté.
             </li>
           </ol>
 
           <h2 id="supports">Quels supports vendre, et que devient le fonds en euros ?</h2>
           <p>
-            Quand le contrat est investi à la fois en fonds en euros et en unités de compte,
-            la question n'est pas seulement « combien retirer », mais aussi « sur quoi prélever ».
-            Selon les contrats, le rachat programmé peut être réparti au prorata des supports, ou
-            imputé sur un support désigné ; certains permettent de combiner l'ordre permanent avec
-            des arbitrages automatiques. Les conditions générales du contrat précisent les options disponibles.
+            Quand le contrat mêle fonds en euros et unités de compte, il faut aussi décider sur quoi
+            prélever. Selon les contrats, le rachat programmé peut être réparti au prorata des supports,
+            ou imputé sur un support désigné. Certains permettent d'y ajouter des arbitrages
+            automatiques, c'est-à-dire des transferts entre supports. Les conditions générales précisent
+            les options disponibles.
           </p>
           <ul>
             <li>
@@ -199,43 +192,39 @@ export default function GuideRachatsProgrammesAv() {
             </li>
             <li>
               <strong>Prélèvement sur le fonds en euros.</strong> Il évite de vendre des supports
-              en baisse, mais l'épuise plus vite ; le fonds en euros bénéficie d'une garantie du
-              capital par l'assureur, dont la portée dépend du contrat, et son rendement n'est pas
-              garanti d'une année sur l'autre.
+              en baisse, mais vide plus vite le fonds en euros. L'assureur garantit le capital de ce
+              fonds, avec une portée qui dépend du contrat ; son rendement, lui, n'est pas garanti
+              d'une année sur l'autre.
             </li>
             <li>
-              <strong>Poche de sécurité alimentée par arbitrage.</strong> Certains épargnants
-              conservent plusieurs années de retraits sur le fonds en euros et alimentent
-              périodiquement cette poche par arbitrage depuis les unités de compte. C'est une piste
-              de réflexion, pas une recommandation : les frais d'arbitrage éventuels, le risque de
-              perte en capital sur les unités de compte et la fiscalité à chaque rachat restent à
-              examiner cas par cas.
+              <strong>Réserve de sécurité réalimentée.</strong> Certains épargnants gardent plusieurs
+              années de retraits sur le fonds en euros et le regarnissent périodiquement en vendant
+              des unités de compte. Avant de les imiter, regardez les frais d'arbitrage éventuels, le
+              risque de perte en capital sur les unités de compte et la fiscalité à chaque rachat.
             </li>
           </ul>
           <p>
-            Cette organisation s'inscrit dans la question plus large de l'ordre dans lequel on
-            puise dans ses enveloppes, traitée dans notre guide sur{" "}
+            Si vous avez d'autres placements que ce contrat, commencez par vous demander dans quel ordre y
+            puiser : c'est l'objet de notre guide sur{" "}
             <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement à la retraite</a>.
           </p>
 
           <h2 id="exemple">Combien d'impôt sur {euros(mensuel)} de rachat programmé par mois ?</h2>
           <p>
-            Pour mesurer l'effet fiscal d'un rachat programmé, il faut appliquer au contrat la
-            règle de la part de gains, développée dans notre{" "}
+            Il faut d'abord calculer la part de gains, comme l'explique notre{" "}
             <a href="/guide/rachat-partiel-assurance-vie-imposition">guide sur le rachat partiel</a>
-            . Elle revient à ne taxer que la fraction du rachat qui correspond aux gains
+            . Seule est taxée la fraction du rachat qui correspond aux gains
             du contrat : <strong>rachat × (1 − primes non remboursées ÷ valeur du contrat)</strong>.
           </p>
           <div className="note">
             <p>
-              Exemple purement illustratif. Hypothèses : contrat ouvert depuis plus de {duree} ans,
+              Hypothèses de l'exemple : contrat ouvert depuis plus de {duree} ans,
               valeur de {euros(valeur)}, primes non remboursées de {euros(primes)}, toutes versées à
               compter du {AV_RACHAT.datePivotPrimes} ; {nbRachats} rachats mensuels de{" "}
               {euros(mensuel)} ; prélèvements sociaux à {pct(tauxPS)}, supposés non encore prélevés
-              sur ces gains ; contribuable sans autre produit d'assurance-vie dans l'année. En
-              réalité, la valeur du contrat varie avec les marchés et les rachats, ce qui fait
-              évoluer la part de gains d'un mois sur l'autre : l'exemple est volontairement
-              simplifié à valeur constante.
+              sur ces gains ; contribuable sans autre produit d'assurance-vie dans l'année. Nous
+              gardons une valeur constante pour simplifier. Dans la vie du contrat, elle varie avec
+              les marchés et les rachats, et la part de gains change d'un mois sur l'autre.
             </p>
           </div>
           <ol>
@@ -265,11 +254,10 @@ export default function GuideRachatsProgrammesAv() {
           </ol>
           <p>
             Le seuil de {euros(AV_RACHAT.seuilPrimesTauxReduit)} de primes non remboursées, qui
-            conditionne le taux d'impôt réduit, est ici dépassé ; il ne modifie pas ce résultat
-            puisque l'abattement absorbe tous les gains, mais il compte dès que les gains dépassent
-            l'abattement. Le détail est dans le guide sur le rachat partiel. Pour voir comment le
-            résultat évolue avec le niveau de retrait, voici la même mécanique pour d'autres
-            montants mensuels :
+            conditionne le taux d'impôt réduit, est ici dépassé. Cela ne change rien au résultat,
+            puisque l'abattement absorbe tous les gains, mais ce seuil compte dès que les gains
+            dépassent l'abattement (le détail est dans le guide sur le rachat partiel). Le tableau
+            reprend le même calcul pour d'autres montants mensuels :
           </p>
           <div className="table-scroll">
             <table>
@@ -303,57 +291,53 @@ export default function GuideRachatsProgrammesAv() {
             </table>
           </div>
           <p>
-            La dernière colonne de chaque côté indique la part des gains qui serait soumise à
-            l'impôt sur le revenu ; son taux (forfaitaire ou barème) se détermine selon l'ancienneté
-            du contrat, les primes et votre situation, comme l'explique le guide sur le rachat
-            partiel. Ces chiffres ne valent que pour l'exemple : un contrat dont les gains pèsent
-            davantage verrait la part imposable augmenter à retrait égal.
+            Les deux dernières colonnes donnent les gains qui seraient soumis à l'impôt sur le revenu. Le
+            taux, forfaitaire ou barème, dépend de l'ancienneté du contrat, des primes versées et de
+            votre choix à la déclaration. Si les gains pèsent davantage dans votre contrat que dans
+            l'exemple, la part imposable sera plus élevée à retrait égal.
           </p>
 
-          <h2 id="acompte">Acompte et dispense d'acompte : que prévoit-on ?</h2>
+          <h2 id="acompte">Acompte et dispense d'acompte</h2>
           <p>
-            À chaque rachat, l'assureur prélève les prélèvements sociaux et, en principe, un acompte
+            À chaque rachat, l'assureur retient les prélèvements sociaux et, en principe, un acompte
             d'impôt sur la part de gains. L'impôt définitif est calculé l'année suivante à partir de
-            la déclaration de revenus, et c'est à ce moment que l'abattement intervient. Pour un
-            revenu régulier, cela signifie que l'acompte prélevé chaque mois peut dépasser l'impôt
-            final et être restitué ensuite.
+            la déclaration de revenus, et l'abattement n'intervient qu'à ce moment. Avec un revenu
+            régulier, l'acompte prélevé chaque mois peut donc dépasser l'impôt final ; il vous est
+            alors restitué.
           </p>
           <p>
-            Il est possible de demander à être dispensé de l'acompte si le revenu fiscal de référence
+            Vous pouvez demander à être dispensé de l'acompte si le revenu fiscal de référence
             de l'avant-dernière année est inférieur à {euros(AV_RACHAT.rfrDispenseAcompteSeul)} pour
             une personne seule ou à {euros(AV_RACHAT.rfrDispenseAcompteCouple)} pour un couple soumis
             à imposition commune. La demande doit parvenir à l'assureur au plus tard le{" "}
             {AV_RACHAT.dateLimiteDemandeDispense} de l'année qui précède le rachat (fiche F22414 de
-            Service-Public). La dispense n'efface pas l'impôt : elle évite seulement de
-            l'avancer. Les conditions exactes se vérifient auprès de l'assureur et de l'administration
-            fiscale.
+            Service-Public). L'impôt reste dû : vous évitez seulement de l'avancer. Vérifiez les
+            conditions exactes auprès de l'assureur et de l'administration fiscale.
           </p>
 
           <h2 id="erreurs">Quelles erreurs éviter ?</h2>
           <ul>
             <li>
-              <strong>Un rythme trop élevé.</strong> Retirer chaque année une part importante de la
-              valeur du contrat — dans notre exemple, {pct1(tauxRetraitAnnuel(mensuel))} avec{" "}
-              {euros(mensuel)} par mois, et davantage avec des montants plus élevés — suppose que le
-              contrat produise assez pour compenser. Sinon, le capital s'érode, et d'autant plus
-              vite que les marchés reculent en début de période de retraits.
+              <strong>Retirer trop vite.</strong> Dans notre exemple, {euros(mensuel)} par mois
+              représentent {pct1(tauxRetraitAnnuel(mensuel))} de la valeur du contrat chaque année. Si
+              le contrat ne produit pas assez pour compenser, le capital s'érode, et d'autant plus vite
+              que les marchés reculent au début des retraits.
             </li>
             <li>
-              <strong>Un rachat qui vide le contrat sans le dire.</strong> Un ordre permanent à
-              montant fixe continue de s'exécuter tant que le contrat le permet ; quand la valeur
-              devient insuffisante, le comportement dépend du contrat (rachat du solde, blocage,
-              clôture). Il est prudent de savoir ce qui se passe, et de surveiller la valeur.
+              <strong>Vider le contrat sans s'en rendre compte.</strong> Un ordre à montant fixe continue
+              de s'exécuter tant que le contrat le permet. Quand la valeur devient insuffisante, la
+              suite dépend du contrat (rachat du solde, blocage, clôture). Renseignez-vous avant, et
+              surveillez la valeur.
             </li>
             <li>
-              <strong>Oublier la clause bénéficiaire.</strong> Les capitaux retirés ne seront pas
-              transmis ; ce qui reste dans le contrat l'est selon la clause. Un contrat qui se vide
-              progressivement change l'équation de la transmission, et la clause se relit à
-              chaque évolution de situation familiale.
+              <strong>Oublier la clause bénéficiaire.</strong> Elle ne transmet que ce qui reste sur le
+              contrat. Si celui-ci se vide peu à peu, vos bénéficiaires recevront moins : tenez-en
+              compte, et relisez la clause à chaque changement de situation familiale.
             </li>
             <li>
               <strong>Ignorer l'impôt prélevé en cours d'année.</strong> L'acompte et les
-              prélèvements sociaux réduisent le montant net reçu. Un virement de {euros(mensuel)}{" "}
-              brut ne se traduit pas par {euros(mensuel)} nets sur le compte.
+              prélèvements sociaux réduisent la somme reçue. Un rachat de {euros(mensuel)}{" "}
+              brut ne donne pas {euros(mensuel)} nets sur le compte.
             </li>
             <li>
               <strong>Croire que la part de gains reste fixe.</strong> Elle évolue avec la valeur du
@@ -368,14 +352,14 @@ export default function GuideRachatsProgrammesAv() {
 
           <h2 id="rente">Rachats programmés ou rente viagère ?</h2>
           <p>
-            Les deux produisent un revenu régulier, mais ne répondent pas au même risque. La rente
-            viagère garantit un revenu à vie en échange du capital ; le rachat programmé laisse le
-            capital disponible mais fait porter à l'épargnant le risque de marché et le risque de
-            longévité. Les arguments de chaque côté sont présentés dans notre guide sur{" "}
+            Les deux produisent un revenu régulier, mais ne couvrent pas le même risque. La rente
+            viagère garantit un revenu à vie en échange du capital. Le rachat programmé laisse le
+            capital disponible, mais c'est vous qui supportez les baisses de marché et le risque de
+            vivre plus longtemps que votre épargne. Les arguments de chaque côté sont dans notre guide{" "}
             <a href="/guide/rente-viagere-ou-retraits-programmes">rente viagère ou retraits programmés</a>{" "}
             et dans celui consacré aux{" "}
             <a href="/guide/inconvenients-rente-viagere">inconvénients de la rente viagère</a>. Pour
-            évaluer le niveau de retrait compatible avec la durée de vie que vous envisagez, notre
+            fixer un montant qui tienne dans la durée, notre
             guide <a href="/guide/combien-retirer-par-mois-capital-retraite">combien retirer par mois de son capital retraite</a>{" "}
             propose une méthode.
           </p>
@@ -403,8 +387,8 @@ export default function GuideRachatsProgrammesAv() {
           <p>
             Dans notre exemple simplifié, les gains de l'année ({euros(gainsAnnuels(mensuel))}) sont
             inférieurs à l'abattement de {euros(abattementSeul)} : pas d'impôt sur le revenu sur
-            cette part, mais {eurosPrecis(psAnnuels(mensuel))} de prélèvements sociaux. Votre situation
-            peut différer sensiblement.
+            cette part, mais {eurosPrecis(psAnnuels(mensuel))} de prélèvements sociaux. Le résultat change
+            avec la part de gains de votre contrat et vos autres rachats de l'année.
           </p>
           <h3>Qu'est-ce que la dispense d'acompte ?</h3>
           <p>
@@ -416,41 +400,40 @@ export default function GuideRachatsProgrammesAv() {
           </p>
           <h3>Que se passe-t-il quand le contrat est vide ?</h3>
           <p>
-            Cela dépend du contrat : le dernier rachat peut solder le contrat, qui est alors
-            clôturé. Le plus sûr est de lire les conditions générales avant de programmer des
-            montants élevés.
+            Cela dépend du contrat : le dernier rachat peut le solder, et il est alors clôturé. Lisez les
+            conditions générales avant de programmer des montants élevés.
           </p>
           <h3>Les rachats programmés réduisent-ils la somme transmise à mes héritiers ?</h3>
           <p>
             Oui : ce qui est retiré sort du contrat et n'est plus transmis par la clause
-            bénéficiaire. La stratégie de retrait et la stratégie de transmission se pensent
-            ensemble.
+            bénéficiaire. Si transmettre compte pour vous, décidez du montant à laisser avant de fixer
+            celui des retraits.
           </p>
           <h3>Vaut-il mieux retirer sur le fonds en euros ou sur les unités de compte ?</h3>
           <p>
-            Il n'existe pas de réponse unique. Chaque option a ses avantages et ses risques ; elle
-            dépend du contrat, de vos autres ressources et de votre tolérance à la baisse de valeur.
-            C'est un point à examiner cas par cas.
+            Le fonds en euros évite de vendre des unités de compte en baisse, mais il s'épuise plus vite.
+            Le prorata conserve la répartition d'origine, au risque de vendre au mauvais moment. Le
+            choix dépend des options du contrat, de vos autres ressources et des baisses de valeur que
+            vous acceptez.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Avant de programmer vos retraits</h2>
           <p>
-            Le rachat programmé est un outil d'organisation avant d'être une stratégie : il rend
-            régulier un revenu que l'on aurait sinon à retirer à la main. Il laisse le capital
-            disponible et transmissible, et son régime fiscal profite de l'abattement annuel après{" "}
-            {duree} ans de contrat. En contrepartie, le revenu n'est pas garanti, et le niveau de
-            retrait reste de la responsabilité de l'épargnant.
+            Le rachat programmé convient bien à qui veut un complément régulier sans céder son capital,
+            surtout sur un contrat de plus de {duree} ans, grâce à l'abattement annuel. Il convient
+            moins si vous cherchez un revenu garanti à vie : le niveau de retrait reste sous votre
+            responsabilité, et le contrat peut s'épuiser.
           </p>
           <p>
-            Avant de programmer, trois vérifications : la part de gains du contrat (pour évaluer
-            l'impôt), le rythme annuel rapporté à la valeur (pour juger de la durabilité) et les
-            règles du contrat (supports prélevés, frais, arrêt). Notre{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> permet d'estimer l'écart à
+            Avant de vous lancer, vérifiez la part de gains du contrat (pour évaluer
+            l'impôt), le total annuel des retraits rapporté à sa valeur (pour savoir s'il tiendra) et
+            ses règles (supports prélevés, frais, arrêt). Notre{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a> estime l'écart à
             combler entre pension et revenu visé, et le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à replacer ce
-            choix dans l'ensemble de votre patrimoine. La page{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet d'en parler avec
+            nous. La page{" "}
             <a href="/retraite-par-capitalisation">retraite par capitalisation</a> situe
-            l'assurance-vie parmi les autres enveloppes, et les espaces{" "}
+            l'assurance-vie parmi les autres placements, et les espaces{" "}
             <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
             <a href="/professions-liberales">professions libérales</a> détaillent la pension à
             laquelle ce revenu s'ajoute selon votre statut.
@@ -470,21 +453,20 @@ export default function GuideRachatsProgrammesAv() {
 
           <div className="note">
             <p>
-              Cette analyse est générale et ne constitue pas un conseil personnalisé. Le placement
-              en assurance-vie comporte un risque de perte en capital sur les unités de compte ; les
+              Cette analyse est générale et ne constitue pas un conseil personnalisé. L'assurance-vie
+              comporte un risque de perte en capital sur les unités de compte ; les
               performances passées ne préjugent pas des performances futures. Les règles fiscales
-              citées sont celles publiées en {R.maj} et peuvent évoluer ; les exemples chiffrés sont
-              des illustrations pédagogiques composites, établies sur des hypothèses affichées, qui
-              ne correspondent à aucun cas réel. Les modalités des rachats programmés dépendent de
-              chaque contrat : référez-vous à vos conditions générales et faites confirmer votre
-              situation fiscale.
+              citées sont celles publiées en {R.maj} et peuvent évoluer. Les exemples chiffrés sont
+              composites et ne correspondent à aucun cas réel. Les modalités des rachats programmés
+              dépendent de chaque contrat : référez-vous à vos conditions générales et faites confirmer
+              votre situation fiscale.
             </p>
           </div>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Un revenu régulier à la retraite se prépare contrat en main." />
+      <CtaBanner title="Quel revenu régulier tirer de votre assurance-vie ? Parlons-en." />
     </>
   );
 }

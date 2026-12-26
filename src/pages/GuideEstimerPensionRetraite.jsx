@@ -84,11 +84,11 @@ export default function GuideEstimerPensionRetraite() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Estimation · taux de remplacement</span>
+          <span className="eyebrow">Guide</span>
           <h1>Estimer sa pension de retraite et son taux de remplacement</h1>
           <p className="sub">
-            Retraite de base, points Agirc-Arrco, ratio pension/salaire : la méthode pour obtenir
-            un ordre de grandeur, puis une estimation officielle. Mis à jour le {A.maj}.
+            Comment calculer vous-même un premier montant, retraite de base et points Agirc-Arrco
+            compris, puis obtenir l'estimation officielle. Mis à jour le {A.maj}.
           </p>
         </div>
       </section>
@@ -96,29 +96,25 @@ export default function GuideEstimerPensionRetraite() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> une pension de salarié du privé se compose de deux
-              étages. La retraite de base vaut {A.tauxPleinRetraiteDeBase} % du salaire annuel
+              <strong>L'essentiel :</strong> une pension de salarié du privé additionne une
+              retraite de base et une complémentaire. La retraite de base vaut {A.tauxPleinRetraiteDeBase} % du salaire annuel
               moyen des {P.nombreMeilleuresAnnees} meilleures années, plafonné au plafond de la
               sécurité sociale, réduite si la carrière est incomplète. La complémentaire
               Agirc-Arrco se calcule en points. Le taux de remplacement, c'est-à-dire le rapport
-              entre pension et dernier salaire, baisse mécaniquement quand le salaire dépasse le
-              plafond : c'est pourquoi les cadres sont souvent les plus surpris. Seules vos
-              caisses peuvent fournir un montant officiel.
+              entre pension et dernier salaire, baisse quand le salaire dépasse le plafond, ce qui touche
+              surtout les cadres. Seules vos caisses peuvent fournir un montant officiel.
             </p>
           </div>
 
           <p>
-            Savoir combien l'on touchera à la retraite est la première question de toute
-            préparation. Prenons un cas illustratif et composite, sans lien avec une situation
-            réelle : Nadia, cadre dans le secteur privé, se demande si sa pension suffira à
-            maintenir son niveau de vie. Elle a entendu parler de « 50 % du salaire », de « 25
-            meilleures années » et de « points », sans savoir comment ces éléments s'assemblent.
+            Prenons un exemple fictif. Nadia, cadre dans le secteur privé, se demande si sa pension
+            suffira à maintenir son niveau de vie. Elle a entendu parler de « 50 % du salaire », de
+            « 25 meilleures années » et de « points », sans savoir comment tout cela s'additionne.
           </p>
           <p>
-            Cet article reconstitue la mécanique, étage par étage, avec des exemples calculés à
-            partir des paramètres 2026 du site. Il ne remplace pas votre relevé de carrière : les
-            chiffres obtenus sont des ordres de grandeur pédagogiques, pas une estimation de vos
-            droits.
+            Nous refaisons le calcul pas à pas, d'abord la retraite de base, puis la complémentaire,
+            avec les paramètres 2026 du site. Le résultat donne une idée du montant. Pour connaître
+            vos droits, il faut votre relevé de carrière.
           </p>
 
           <div className="sommaire">
@@ -131,7 +127,7 @@ export default function GuideEstimerPensionRetraite() {
               <li><a href="#limites">Quelles sont les limites d'un calcul maison ?</a></li>
               <li><a href="#estimation-officielle">Comment obtenir une estimation officielle ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Une fois la pension estimée</a></li>
               <li><a href="#aller-plus-loin">Pour aller plus loin</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
@@ -140,8 +136,8 @@ export default function GuideEstimerPensionRetraite() {
           <p>Pour un professionnel libéral, le calcul diffère selon la caisse : voir <Link to="/professions-liberales/pension-moyenne-taux-remplacement-liberaux">pension moyenne et taux de remplacement des libéraux</Link>.</p>
           <h2 id="formule-base">Comment se calcule la retraite de base du régime général ?</h2>
           <p>
-            La retraite de base d'un salarié du privé repose sur une formule en trois facteurs :
-            le salaire annuel moyen (SAM), le taux, et la proratisation par la durée d'assurance.
+            La retraite de base d'un salarié du privé multiplie trois éléments : le salaire annuel
+            moyen (SAM), le taux et la proratisation par la durée d'assurance.
           </p>
           <ul>
             <li>
@@ -163,17 +159,16 @@ export default function GuideEstimerPensionRetraite() {
           </ul>
           <p>
             Pension annuelle de base = SAM × taux × (trimestres validés ÷ durée requise).
-            Conséquence directe du plafonnement : la retraite de base ne peut pas dépasser{" "}
+            Comme les salaires sont plafonnés, la retraite de base ne peut pas dépasser{" "}
             {A.tauxPleinRetraiteDeBase} % du plafond, soit {euros(pensionBaseMaximale)} bruts par
-            an dans le cadre des paramètres 2026 retenus ici. Au-delà de ce niveau de salaire,
-            chaque euro gagné en plus ne produit plus de retraite de base.
+            an avec les paramètres 2026 retenus ici. La part du salaire qui dépasse le plafond ne
+            donne aucun droit supplémentaire à la retraite de base.
           </p>
           <p>
-            Les départs avant le taux plein ou après la durée requise ajoutent une décote ou une
-            surcote ({G.decoteParTrimestre.toLocaleString("fr-FR")} % par trimestre dans les
-            paramètres du site) ; leur calcul détaillé est traité dans notre guide{" "}
-            <a href="/guide/surcote-decote-retraite">surcote et décote</a>, que nous ne
-            reprenons pas ici.
+            Si vous partez avant le taux plein, une décote s'applique ; si vous continuez après la
+            durée requise, vous obtenez une surcote ({G.decoteParTrimestre.toLocaleString("fr-FR")} %
+            par trimestre dans les paramètres du site). Le calcul est détaillé dans notre guide{" "}
+            <a href="/guide/surcote-decote-retraite">surcote et décote</a>.
           </p>
 
           <h2 id="complementaire">Comment se calcule la retraite complémentaire Agirc-Arrco ?</h2>
@@ -186,9 +181,9 @@ export default function GuideEstimerPensionRetraite() {
             point ({nb(A.valeurServicePoint, 4)} € depuis le 1er novembre 2026).
           </p>
           <p>
-            Les cotisations dites d'équilibre n'ouvrent aucun point, ce qui explique que les
-            cotisations prélevées dépassent la cotisation de référence. Le détail pas à pas, avec
-            la grille de points pour différents salaires, figure dans notre guide sur{" "}
+            Vous cotisez plus que cette cotisation de référence, parce que les cotisations dites
+            d'équilibre ne donnent aucun point. Pour le détail et la grille de points par salaire,
+            voyez notre guide sur{" "}
             <a href="/guide/retraite-complementaire-agirc-arrco-cadres-calcul">
               la retraite complémentaire Agirc-Arrco des cadres
             </a>
@@ -198,8 +193,7 @@ export default function GuideEstimerPensionRetraite() {
           <h2 id="exemple">Quel taux de remplacement pour un non-cadre et pour un cadre ?</h2>
           <div className="note">
             <p>
-              Exemple purement illustratif, qui ne correspond à aucun cas réel. Hypothèses : un
-              salarié dont le salaire brut annuel reste constant en euros de 2026 pendant{" "}
+              Exemple fictif. Hypothèses : un salarié dont le salaire brut annuel reste constant en euros de 2026 pendant{" "}
               {anneesCarriere} ans ({trimestresComplets} trimestres), un départ au taux plein,
               les paramètres 2026 appliqués à toute la carrière (donc sans prise en compte de
               l'évolution future du point), ni points gratuits ni majorations. Montants bruts :
@@ -235,8 +229,7 @@ export default function GuideEstimerPensionRetraite() {
             </table>
           </div>
           <p>
-            Lecture du calcul pour le profil non-cadre ({euros(nonCadre)} par an, sous le
-            plafond) : retraite de base = {euros(nonCadre)} × {A.tauxPleinRetraiteDeBase} % ={" "}
+            Détail pour le profil non-cadre ({euros(nonCadre)} par an, sous le plafond) : retraite de base = {euros(nonCadre)} × {A.tauxPleinRetraiteDeBase} % ={" "}
             {euros(pensionBase(nonCadre, trimestresComplets))} ; points annuels ={" "}
             {euros(nonCadre)} × {nb(A.tauxCalculPointsT1)} % ÷ {eurosPrecis(A.valeurAchatPoint2026)}{" "}
             ≈ {nb(pointsAnnee(nonCadre), 2)}, soit environ{" "}
@@ -249,13 +242,12 @@ export default function GuideEstimerPensionRetraite() {
             {euros(cadre)}. La complémentaire compense en partie grâce à la tranche 2, mais le
             ratio final est plus faible : {pct1(tauxRemplacement(cadre, trimestresComplets))} du
             salaire contre {pct1(tauxRemplacement(nonCadre, trimestresComplets))} pour le
-            non-cadre. Plus le salaire s'éloigne du plafond, plus le taux de remplacement
-            diminue ; c'est un effet de structure, non une anomalie de votre dossier.
+            non-cadre. Plus le salaire dépasse le plafond, plus le taux de remplacement diminue :
+            c'est le résultat normal de la formule, même avec une carrière complète.
           </p>
           <p>
-            Ces ratios sont des ordres de grandeur sur une carrière stable. Une carrière avec
-            des salaires croissants, des interruptions ou plusieurs régimes donnera un résultat
-            différent, parfois sensiblement.
+            Ces taux valent pour une carrière stable. Avec des salaires croissants, des interruptions
+            ou plusieurs régimes, le résultat peut être sensiblement différent.
           </p>
 
           <h2 id="carriere-incomplete">Que change une carrière incomplète ?</h2>
@@ -263,8 +255,8 @@ export default function GuideEstimerPensionRetraite() {
             Avec {trimestresIncomplets} trimestres au lieu de {trimestresComplets}, le
             coefficient de proratisation de la retraite de base est de{" "}
             {trimestresIncomplets} ÷ {trimestresComplets} ≈ {nb(proratisation(trimestresIncomplets), 3)}.
-            Les points complémentaires, eux, ne s'acquièrent que sur les périodes cotisées, ce qui
-            réduit aussi le second étage. Pour le même salaire que le profil non-cadre :
+            Les points ne s'acquièrent que sur les périodes cotisées : la complémentaire baisse
+            donc aussi. Pour le même salaire que le profil non-cadre :
           </p>
           <ul>
             <li>
@@ -284,16 +276,16 @@ export default function GuideEstimerPensionRetraite() {
             L'exemple suppose un départ à l'âge du taux plein automatique ou sans décote. Un
             départ plus précoce avec des trimestres manquants ajoute une décote, et peut aussi
             entraîner une minoration de la complémentaire (voir{" "}
-            <a href="/guide/surcote-decote-retraite">notre guide dédié</a>). Combler des
-            trimestres manquants est parfois possible : le coût et l'intérêt du{" "}
+            <a href="/guide/surcote-decote-retraite">notre guide sur la décote</a>). Il est parfois
+            possible de combler les trimestres manquants : lisez ce que coûte le{" "}
             <a href="/guide/combien-coute-rachat-trimestres-retraite">rachat de trimestres</a>{" "}
-            font l'objet d'un autre article.
+            avant de vous décider.
           </p>
 
           <h2 id="limites">Quelles sont les limites d'un calcul maison ?</h2>
           <p>
-            Reconstituer sa pension à la main sert à comprendre, pas à décider. Plusieurs
-            éléments échappent au calcul simplifié :
+            Ce calcul aide à comprendre d'où vient votre pension. Pour fixer une date de départ, il ne
+            suffit pas, car il laisse de côté :
           </p>
           <ul>
             <li>
@@ -312,8 +304,8 @@ export default function GuideEstimerPensionRetraite() {
               périodes ;
             </li>
             <li>
-              le passage du brut au net, qui dépend de la situation fiscale et sociale du
-              retraité.
+              le passage du brut au net, qui dépend des impôts et des prélèvements sociaux de
+              chacun.
             </li>
           </ul>
           <p>
@@ -325,7 +317,7 @@ export default function GuideEstimerPensionRetraite() {
 
           <h2 id="estimation-officielle">Comment obtenir une estimation officielle ?</h2>
           <p>
-            La démarche passe par le portail interrégimes{" "}
+            Allez sur le portail commun à tous les régimes,{" "}
             <a href="https://www.info-retraite.fr" target="_blank" rel="noopener noreferrer">
               info-retraite.fr
             </a>
@@ -346,15 +338,14 @@ export default function GuideEstimerPensionRetraite() {
             <a href="/guide/verifier-releve-de-carriere-retraite">
               vérifier son relevé de carrière
             </a>{" "}
-            détaille la procédure de rectification. Pour une première projection chiffrée avant
-            de rassembler ces documents, notre{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> propose un ordre de
-            grandeur à partir d'hypothèses affichées et modifiables. Si l'écart entre pension
-            estimée et revenu souhaité est important, la{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> décrit les
-            enveloppes qui permettent de le combler, avec leurs risques. Les salariés trouveront
-            des repères complémentaires dans l'<a href="/salaries">espace salariés</a>, les
-            indépendants dans l'<a href="/independants">espace indépendants</a>.
+            explique comment faire corriger une erreur. Si vous n'avez pas encore ces documents, notre{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a> donne une première idée, avec
+            des hypothèses que vous pouvez modifier. Si l'écart entre la pension estimée et le revenu
+            souhaité est important, notre page sur la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> présente les
+            placements qui peuvent le combler, avec leurs risques. Voyez aussi
+            l'<a href="/salaries">espace salariés</a> ou
+            l'<a href="/independants">espace indépendants</a>.
           </p>
 
           <h2 id="faq">Questions fréquentes</h2>
@@ -367,8 +358,8 @@ export default function GuideEstimerPensionRetraite() {
           </p>
           <h3>Quel est le taux de remplacement moyen d'un retraité ?</h3>
           <p>
-            Il n'existe pas de chiffre unique : il dépend du niveau de salaire, de la carrière et
-            du régime. Dans nos exemples composites, il est de {pct1(tauxRemplacement(nonCadre, trimestresComplets))}{" "}
+            Il varie avec le niveau de salaire, la carrière et le régime. Dans nos exemples fictifs,
+            il est de {pct1(tauxRemplacement(nonCadre, trimestresComplets))}{" "}
             pour un salaire inférieur au plafond et de {pct1(tauxRemplacement(cadre, trimestresComplets))}{" "}
             pour un salaire de {euros(cadre)}, en brut et sur une carrière complète. Ce sont des
             illustrations, pas des moyennes statistiques.
@@ -400,29 +391,25 @@ export default function GuideEstimerPensionRetraite() {
           </p>
           <h3>Les trimestres manquants réduisent-ils aussi la complémentaire ?</h3>
           <p>
-            Les points s'acquièrent sur les périodes cotisées, donc une carrière courte en réduit
-            mécaniquement le nombre. Un départ avant {A.ageSansMinoration} ans sans durée
+            Oui, le plus souvent : les points s'acquièrent sur les périodes cotisées, donc une
+            carrière courte en donne moins. Un départ avant {A.ageSansMinoration} ans sans durée
             suffisante peut en outre entraîner une minoration de la complémentaire ; voir le
             détail dans nos guides sur la décote et sur la complémentaire.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Une fois la pension estimée</h2>
           <p>
-            Estimer sa pension consiste à assembler deux mécaniques distinctes : une formule
-            plafonnée et proratisée pour la base, un cumul de points pour la complémentaire. Le
-            taux de remplacement qui en résulte est plus élevé pour les salaires proches du
-            plafond que pour les salaires supérieurs, et il se dégrade vite quand la carrière est
-            incomplète.
+            Comparez l'estimation officielle au revenu que vous souhaitez à la retraite. La
+            différence vous donne le complément à financer, et donc l'effort d'épargne à prévoir. Si
+            votre salaire dépasse nettement le plafond ou si votre carrière est incomplète, faites ce
+            calcul tôt : c'est dans ces deux cas que la pension s'éloigne le plus du salaire.
           </p>
           <p>
-            La bonne séquence est simple : vérifier le relevé de carrière, obtenir l'estimation
-            officielle, puis mesurer l'écart avec le revenu souhaité. L'éventuel complément
-            d'épargne se dimensionne ensuite, au cas par cas, à partir de cet écart. Notre{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet de poser
-            ces éléments, et la page{" "}
-            <a href="/strategies/decumulation">stratégies de décumulation</a> présente les pistes
-            pour transformer l'épargne en revenus. Les placements comportent un risque de perte
-            en capital, et les performances passées ne préjugent pas des performances futures.
+            Nous pouvons regarder ces chiffres avec vous lors d'un{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>. La page sur la{" "}
+            <a href="/strategies/decumulation">décumulation</a> explique comment transformer une
+            épargne en revenus. Les placements comportent un risque de perte en capital, et les
+            performances passées ne préjugent pas des performances futures.
           </p>
 
           <h2 id="aller-plus-loin">Pour aller plus loin</h2>
@@ -459,7 +446,7 @@ export default function GuideEstimerPensionRetraite() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Connaître sa pension future, c'est savoir quel complément construire." />
+      <CtaBanner title="Votre pension suffira-t-elle ? Regardons les chiffres ensemble." />
     </>
   );
 }

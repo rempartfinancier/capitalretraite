@@ -77,12 +77,12 @@ export default function GuideOuvrirAssuranceVie() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · Assurance-vie</span>
+          <span className="eyebrow">Assurance-vie</span>
           <h1>Comment ouvrir une assurance-vie : les étapes, de A à Z</h1>
           <p className="sub">
-            Conditions, documents, versement minimum, frais à comparer, clause bénéficiaire et
-            délai de renonciation de {renonciation} jours : la démarche pas à pas. Mis à jour en{" "}
-            {V3_AVA_OUVRIR.maj}.
+            Les conditions, les documents à fournir, le versement minimum, les frais à
+            comparer, la clause bénéficiaire et les {renonciation} jours pour changer d'avis.
+            Mis à jour en {V3_AVA_OUVRIR.maj}.
           </p>
         </div>
       </section>
@@ -90,14 +90,14 @@ export default function GuideOuvrirAssuranceVie() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> ouvrir une assurance-vie prend en pratique quelques
-              minutes en ligne ou un rendez-vous en agence, mais les choix faits ce jour-là (type
-              de contrat, frais, mode de gestion, clause bénéficiaire) engagent souvent pour des
-              années. Le contrat s'ouvre en principe à partir de la majorité avec un versement initial de
-              l'ordre de {euros(minMin)} à {euros(minMax)} selon les contrats, quelques pièces
-              justificatives et un questionnaire sur votre profil. Vous disposez ensuite de{" "}
-              {renonciation} jours pour renoncer, et l'ancienneté fiscale ({duree} ans) court
-              dès la souscription.
+              <strong>L'essentiel :</strong> il suffit de quelques minutes en ligne ou d'un
+              rendez-vous en agence, d'un versement initial de l'ordre
+              de {euros(minMin)} à {euros(minMax)} selon les contrats, de quelques pièces
+              justificatives et d'un questionnaire sur votre profil. Le contrat s'ouvre en
+              principe à partir de la majorité. Prenez surtout le temps de comparer les frais,
+              de choisir le mode de gestion et de rédiger la clause bénéficiaire : ces choix
+              vous suivront souvent pendant des années. Vous avez ensuite {renonciation} jours
+              pour renoncer, et l'ancienneté fiscale ({duree} ans) court dès la souscription.
             </p>
           </div>
 
@@ -114,68 +114,63 @@ export default function GuideOuvrirAssuranceVie() {
               <li><a href="#clause">Pourquoi soigner la clause bénéficiaire dès l'ouverture ?</a></li>
               <li><a href="#renonciation">Quel délai de renonciation de {renonciation} jours ?</a></li>
               <li><a href="#pieges">Quels pièges éviter ?</a></li>
-              <li><a href="#tableau">Ouvrir maintenant ou attendre : quand ça vaut le coup</a></li>
+              <li><a href="#tableau">Ouvrir maintenant ou attendre ?</a></li>
               <li><a href="#checklist">Check-list avant de signer</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Les trois décisions à prendre avant de signer</a></li>
               <li><a href="#lire-aussi">Pour aller plus loin</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Imaginons Claire, 52 ans, cadre salariée, qui garde 30 000 € sur des comptes
-            rémunérés presque à zéro et entend parler d'assurance-vie par ses collègues. Elle ouvre
-            un onglet, tombe sur une dizaine de contrats aux noms similaires, et se demande
-            surtout par où commencer. Ce cas est un profil composite, sans lien avec une personne
-            réelle ; il illustre la question que ce guide traite : quelle est la démarche
-            concrète, dans quel ordre, et sur quoi faut-il être attentif avant de signer.
+            Prenons un cas fictif. Claire, 52 ans, cadre salariée, garde 30 000 € sur des
+            comptes rémunérés presque à zéro. Ses collègues lui parlent d'assurance-vie. Elle
+            cherche en ligne, tombe sur une dizaine de contrats aux noms similaires et ne sait
+            pas par où commencer.
           </p>
           <p>
-            Ce guide est une démarche d'action, pas un classement de contrats. Pour comparer le
-            marché, voyez{" "}
-            <a href="/guide/meilleure-assurance-vie-retraite">notre guide sur le choix d'un contrat</a>{" "}
-            ; pour le détail des coûts,{" "}
-            <a href="/guide/combien-coute-une-assurance-vie">celui sur le prix d'une assurance-vie</a>.
-            Ici, nous déroulons les étapes d'une souscription, en gardant à l'esprit qu'il s'agit
-            d'informations générales et non d'un conseil personnalisé.
+            Nous reprenons ici la souscription dans l'ordre, avec ce qu'il faut regarder avant
+            de signer. Pour comparer les contrats entre eux,
+            voyez <a href="/guide/meilleure-assurance-vie-retraite">notre guide sur le choix
+            d'un contrat</a>. Pour le détail des
+            coûts, <a href="/guide/combien-coute-une-assurance-vie">celui sur le prix d'une
+            assurance-vie</a>.
           </p>
 
           <h2 id="conditions">Qui peut ouvrir une assurance-vie et à quelles conditions ?</h2>
           <p>
-            Toute personne majeure et juridiquement capable peut ouvrir une assurance-vie, sans
-            condition de revenu ni de plafond de versement. Il n'y a pas d'âge maximum légal
-            pour souscrire, même si l'âge du souscripteur influence la fiscalité à la
-            transmission (voir notre page sur{" "}
-            <a href="/guide/assurance-vie-apres-70-ans-fiscalite-succession">l'assurance-vie après 70 ans</a>
-            ). Un mineur peut être titulaire dans certaines conditions, avec l'accord de son
-            représentant légal ; une personne sous tutelle ou curatelle suit des règles
-            particulières, à voir avec l'assureur.
+            Toute personne majeure et juridiquement capable peut ouvrir une assurance-vie,
+            sans condition de revenu ni plafond de versement. La loi ne fixe pas d'âge
+            maximum, mais l'âge auquel vous versez joue sur la fiscalité à la transmission
+            (voir notre page
+            sur <a href="/guide/assurance-vie-apres-70-ans-fiscalite-succession">l'assurance-vie
+            après 70 ans</a>). Un mineur peut être titulaire dans certaines conditions, avec
+            l'accord de son représentant légal. Une personne sous tutelle ou curatelle suit
+            des règles particulières, à voir avec l'assureur.
           </p>
           <p>
             La plupart des contrats grand public sont proposés aux résidents fiscaux français.
-            Un résident hors de France, ou un contrat souscrit dans un autre pays de l'Union
-            européenne, relève de conditions différentes. Pour un contrat de droit luxembourgeois,
-            le cadre et la fiscalité sont distincts de ceux d'un contrat français : le site
-            partenaire du réseau{" "}
-            <a href="https://assurancevie.lu" target="_blank" rel="noopener noreferrer">assurancevie.lu</a>{" "}
-            lui est consacré (lien vers un site partenaire du réseau), et nous le présentons de
-            façon neutre dans{" "}
-            <a href="/guide/assurance-vie-luxembourgeoise">notre guide sur l'assurance-vie luxembourgeoise</a>.
+            Si vous résidez hors de France, ou si le contrat est souscrit dans un autre pays
+            de l'Union européenne, les conditions sont différentes. Pour un contrat de droit
+            luxembourgeois, le cadre et la fiscalité sont distincts de ceux d'un contrat
+            français : lisez <a href="/guide/assurance-vie-luxembourgeoise">notre guide sur
+            l'assurance-vie luxembourgeoise</a>, ou le
+            site <a href="https://assurancevie.lu" target="_blank" rel="noopener noreferrer">assurancevie.lu</a>,
+            qui lui est consacré (lien vers un site partenaire du réseau).
           </p>
 
           <h2 id="etapes">Quelles sont les étapes pour ouvrir une assurance-vie ?</h2>
           <p>
-            Ouvrir une assurance-vie suit toujours le même enchaînement, que le contrat soit
-            souscrit en agence, chez un courtier ou en ligne : définir son besoin, choisir le
-            contrat, remplir le dossier, signer, verser, puis vérifier les documents reçus.
+            En agence, chez un courtier ou en ligne, l'ordre est toujours le même.
           </p>
           <ol>
             <li>
-              <strong>Définir l'objectif et l'horizon.</strong> Compléter la retraite, préparer
-              une transmission, garder une épargne disponible : l'objectif détermine la part de
-              fonds en euros, la tolérance à la fluctuation et le niveau de frais acceptable.
-              Comptez en années, pas en mois : l'ancienneté de {duree} ans est un repère fiscal.
+              <strong>Définir l'objectif et l'horizon.</strong> Compléter la retraite,
+              préparer une transmission, garder une épargne disponible : votre objectif
+              détermine la part de fonds en euros, les baisses que vous pouvez accepter et le
+              niveau de frais raisonnable. Raisonnez sur plusieurs années, l'ancienneté
+              de {duree} ans étant un repère fiscal.
             </li>
             <li>
               <strong>Choisir un distributeur et un contrat.</strong> Banque, assureur, courtier
@@ -184,10 +179,10 @@ export default function GuideOuvrirAssuranceVie() {
               d'informations clés avant de vous engager.
             </li>
             <li>
-              <strong>Répondre au questionnaire de profil.</strong> Connaissance des marchés,
-              situation financière, objectifs, tolérance au risque : ces réponses servent à
-              vérifier l'adéquation du contrat à votre situation. Répondez sincèrement ; il ne
-              s'agit pas d'un examen.
+              <strong>Répondre au questionnaire de profil.</strong> Il porte sur votre
+              connaissance des marchés, votre situation financière, vos objectifs et votre
+              tolérance au risque. Vos réponses servent à vérifier que le contrat vous
+              convient : répondez sincèrement.
             </li>
             <li>
               <strong>Fournir les pièces justificatives</strong> (voir plus bas) et déclarer votre
@@ -198,8 +193,8 @@ export default function GuideOuvrirAssuranceVie() {
               fonds en euros et d'unités de compte, gestion libre ou pilotée.
             </li>
             <li>
-              <strong>Rédiger la clause bénéficiaire.</strong> Elle est modifiable, mais mieux vaut
-              ne pas la laisser vide ni standard par défaut sans l'avoir lue.
+              <strong>Rédiger la clause bénéficiaire.</strong> Vous pourrez la modifier, mais
+              ne la laissez pas vide, et n'acceptez pas la clause standard sans l'avoir lue.
             </li>
             <li>
               <strong>Signer et effectuer le premier versement.</strong> La signature est souvent
@@ -213,16 +208,16 @@ export default function GuideOuvrirAssuranceVie() {
             </li>
           </ol>
           <p>
-            Compter de quelques jours à quelques semaines entre la demande et la mise en place
-            effective du contrat est courant, surtout si des pièces manquent ou si le premier
-            versement est un chèque. Ces délais varient selon les établissements.
+            Entre la demande et l'ouverture effective, il s'écoule couramment de quelques
+            jours à quelques semaines, surtout si des pièces manquent ou si le premier
+            versement est un chèque.
           </p>
 
           <h2 id="documents">Quels documents fournir pour ouvrir une assurance-vie ?</h2>
           <p>
-            Les pièces demandées relèvent des obligations de connaissance du client : l'assureur
-            doit vérifier votre identité, votre domicile et, au-delà de certains montants,
-            l'origine des fonds.
+            L'assureur est tenu de bien connaître ses clients. Il doit vérifier votre
+            identité, votre domicile et, au-delà de certains montants, l'origine des fonds.
+            Préparez :
           </p>
           <ul>
             <li>Une pièce d'identité en cours de validité (carte d'identité ou passeport).</li>
@@ -239,33 +234,31 @@ export default function GuideOuvrirAssuranceVie() {
             <li>Les coordonnées de la ou des personnes que vous désignez comme bénéficiaires.</li>
           </ul>
           <p>
-            Ces exigences sont les mêmes pour un contrat de petit montant et pour un contrat
-            plus important ; seul le niveau de justification de l'origine des fonds varie.
+            La liste est la même quel que soit le montant. Seul le niveau de justification de
+            l'origine des fonds varie.
           </p>
 
           <h2 id="minimum">Quel versement minimum pour ouvrir un contrat d'assurance-vie ?</h2>
           <p>
-            Le versement initial minimum se situe, selon les contrats, de l'ordre de{" "}
-            {euros(minMin)} à {euros(minMax)} ; certains contrats en ligne l'abaissent, certains
-            contrats de gestion plus sur-mesure le relèvent. Ce montant est fixé par chaque
-            assureur dans ses conditions générales : vérifiez-le dans la notice, il peut
-            évoluer.
+            Le versement initial minimum est de l'ordre
+            de {euros(minMin)} à {euros(minMax)} selon les contrats. Certains contrats en
+            ligne l'abaissent, certains contrats de gestion plus sur-mesure le relèvent.
+            Chaque assureur le fixe dans ses conditions générales et peut le faire évoluer :
+            vérifiez-le dans la notice.
           </p>
           <p>
-            Deux nuances utiles. D'abord, un faible minimum à l'ouverture ne dit rien du coût du
-            contrat : regardez les frais. Ensuite, ouvrir tôt avec un petit versement permet de
-            faire courir l'ancienneté fiscale ({duree} ans), sans engager une grosse somme dans un
-            contrat que l'on n'a pas encore comparé aux autres. Ce raisonnement ne vaut que si le
-            contrat choisi reste adapté à long terme : on ne change pas d'assureur facilement
-            sans perdre cette ancienneté (voir{" "}
-            <a href="/guide/transferer-assurance-vie-sans-perdre-anteriorite">notre guide sur le transfert</a>
-            ).
+            Un faible minimum à l'ouverture ne dit rien du coût du contrat. Il permet en
+            revanche de faire courir tôt l'ancienneté fiscale ({duree} ans) sans engager une
+            grosse somme. Encore faut-il que le contrat vous convienne à long terme, car on ne
+            change pas d'assureur facilement sans perdre cette ancienneté
+            (voir <a href="/guide/transferer-assurance-vie-sans-perdre-anteriorite">notre
+            guide sur le transfert</a>).
           </p>
 
           <h2 id="choix">Comment choisir son contrat et comparer les frais ?</h2>
           <p>
-            Quatre familles de frais composent le coût d'une assurance-vie, et le tableau des
-            frais d'entrée ne suffit pas à comparer : il faut les additionner.
+            Une assurance-vie comporte quatre familles de frais. Les frais d'entrée ne
+            suffisent pas pour comparer deux contrats : additionnez tout.
           </p>
           <div className="table-scroll">
             <table>
@@ -314,19 +307,17 @@ export default function GuideOuvrirAssuranceVie() {
             </table>
           </div>
           <p>
-            Ces fourchettes sont des ordres de grandeur issus de grilles tarifaires publiques,
-            à vérifier contrat par contrat : seule la notice du contrat fait foi. Au-delà des
-            frais, comparez la solidité de l'assureur, la gamme de supports, la qualité du fonds
-            en euros (rendement net de frais, ne le comparez que sur plusieurs années) et la
-            possibilité de racheter à tout moment, sans pénalité de sortie.
+            Ces fourchettes viennent de grilles tarifaires publiques. Pour un contrat donné,
+            seule la notice fait foi. Comparez aussi la solidité de l'assureur, la gamme de
+            supports, le rendement du fonds en euros (net de frais et sur plusieurs années) et
+            la possibilité de racheter à tout moment sans pénalité de sortie.
           </p>
 
           <h2 id="exemple">Que changent les frais sur {euros(versement)} versés ?</h2>
           <p>
-            Les frais ne se voient pas, mais ils se cumulent d'année en année. Sur{" "}
-            {euros(versement)} versés une seule fois, avec un encours supposé constant pour
-            simplifier (sans gain ni perte), les ordres de grandeur ci-dessus donnent, pour un
-            exemple illustratif sur {annees} ans :
+            Prenons {euros(versement)} versés une seule fois et laissés {annees} ans. Pour
+            simplifier, nous supposons un encours constant, sans gain ni perte. Avec les
+            fourchettes ci-dessus, on obtient :
           </p>
           <div className="table-scroll">
             <table>
@@ -359,56 +350,50 @@ export default function GuideOuvrirAssuranceVie() {
             </table>
           </div>
           <p>
-            L'écart se compte en milliers d'euros sur la durée, sans qu'aucun des deux ne soit
-            « bon » ou « mauvais » en soi : un contrat plus cher peut offrir un conseil ou un
-            service que l'on valorise. Mais ce coût mérite d'être décidé en connaissance de
-            cause. Cet exemple est une illustration pédagogique, pas une prévision de
-            rendement : les unités de compte peuvent perdre de la valeur et les performances
-            passées ne préjugent pas des performances futures.
+            L'écart se compte en milliers d'euros. Un contrat plus cher peut se défendre s'il
+            vous apporte un conseil ou un service que vous utilisez vraiment. Sinon, vous
+            payez ces frais pour rien. L'exemple isole l'effet des frais et ne prévoit aucun
+            rendement : les unités de compte peuvent perdre de la valeur.
           </p>
 
           <h2 id="gestion">Gestion libre ou gestion pilotée ?</h2>
           <p>
             En gestion libre, vous choisissez vous-même la répartition entre fonds en euros et
-            unités de compte et vous l'ajustez ; en gestion pilotée, vous confiez cette
-            répartition à un gérant selon un profil de risque (prudent, équilibré, dynamique),
-            moyennant des frais de mandat supplémentaires, de l'ordre de{" "}
-            {pct(FRAIS_TYPES.gestionPiloteeSurcout.min)} à{" "}
-            {pct(FRAIS_TYPES.gestionPiloteeSurcout.max)} par an en plus des frais des fonds. Aucun des
-            deux modes ne supprime le risque de perte en capital sur les unités de compte.
+            unités de compte, et vous l'ajustez. Cela demande d'y consacrer du temps. En
+            gestion pilotée, vous déléguez cette répartition à un gérant selon un profil de
+            risque (prudent, équilibré, dynamique). Il vous en coûte des frais de mandat, de
+            l'ordre
+            de {pct(FRAIS_TYPES.gestionPiloteeSurcout.min)} à {pct(FRAIS_TYPES.gestionPiloteeSurcout.max)} par
+            an en plus des frais des fonds.
           </p>
           <p>
-            La gestion pilotée peut convenir à qui veut déléguer, la gestion libre à qui accepte
-            d'y consacrer du temps. Notre comparatif{" "}
-            <a href="/guide/gestion-pilotee-ou-gestion-libre">gestion pilotée ou gestion libre</a>{" "}
-            détaille cette décision, et{" "}
-            <a href="/guide/risques-assurance-vie">le guide sur les risques de l'assurance-vie</a>{" "}
-            rappelle ce que l'on peut perdre.
+            Dans les deux cas, vous pouvez perdre une partie du capital placé en unités de
+            compte. Notre comparatif <a href="/guide/gestion-pilotee-ou-gestion-libre">gestion
+            pilotée ou gestion libre</a> vous aide à choisir,
+            et <a href="/guide/risques-assurance-vie">le guide sur les risques de
+            l'assurance-vie</a> détaille ce que l'on peut perdre.
           </p>
 
           <h2 id="clause">Pourquoi soigner la clause bénéficiaire dès l'ouverture ?</h2>
           <p>
-            La clause bénéficiaire désigne qui recevra le capital en cas de décès. C'est
-            l'élément du contrat dont les conséquences sont les plus lourdes en cas d'oubli : une
-            clause absente, obsolète ou ambiguë peut conduire à un résultat contraire à vos
-            souhaits. Vous pouvez la modifier librement tant que le bénéficiaire n'a pas
-            accepté, mais vérifiez-la dès l'ouverture, puis à chaque événement de vie. Le guide{" "}
-            <a href="/guide/clause-beneficiaire-assurance-vie-comment-la-rediger">
-              comment rédiger la clause bénéficiaire
-            </a>{" "}
-            en détaille les formulations et les pièges.
+            La clause bénéficiaire désigne qui recevra le capital à votre décès. C'est la
+            ligne du contrat dont l'oubli coûte le plus cher : absente, obsolète ou ambiguë,
+            elle peut conduire à un résultat contraire à vos souhaits. Vérifiez-la dès
+            l'ouverture, puis à chaque événement de vie. Vous pouvez la modifier librement
+            tant que le bénéficiaire n'a pas accepté. Pour les formulations et les pièges,
+            lisez <a href="/guide/clause-beneficiaire-assurance-vie-comment-la-rediger">comment
+            rédiger la clause bénéficiaire</a>.
           </p>
 
           <h2 id="renonciation">Quel délai de renonciation de {renonciation} jours ?</h2>
           <p>
-            Après la souscription, vous disposez en principe de {renonciation} jours calendaires
-            pour renoncer au contrat, sans motif ni pénalité, par lettre recommandée adressée à
-            l'assureur ou au courtier selon les modalités prévues dans la notice (Code des
-            assurances, art. L132-5-1). L'assureur doit alors vous rembourser les sommes
-            versées. Le délai court à compter de la date à laquelle vous êtes informé de la
-            conclusion du contrat ; les conditions précises figurent dans votre notice. Si vous
-            doutez après avoir signé, ne laissez pas passer ce délai, et relisez la notice
-            avant de décider.
+            Après la souscription, vous disposez en principe de {renonciation} jours
+            calendaires pour renoncer au contrat, sans motif ni pénalité, par lettre
+            recommandée adressée à l'assureur ou au courtier selon les modalités prévues dans
+            la notice (Code des assurances, art. L132-5-1). L'assureur doit alors vous
+            rembourser les sommes versées. Le délai court à partir du jour où vous êtes
+            informé que le contrat est conclu. Si vous avez un doute après avoir signé,
+            relisez la notice tout de suite.
           </p>
 
           <h2 id="pieges">Quels pièges éviter à l'ouverture ?</h2>
@@ -418,8 +403,8 @@ export default function GuideOuvrirAssuranceVie() {
               fonds en euros ne garantit rien pour l'avenir, et il se lit net de frais.
             </li>
             <li>
-              <strong>Ignorer les frais d'entrée et de gestion.</strong> Ils pèsent plus que la
-              plupart des écarts de performance sur longue durée.
+              <strong>Ignorer les frais d'entrée et de gestion.</strong> Sur longue durée, ils
+              pèsent plus que la plupart des écarts de performance.
             </li>
             <li>
               <strong>Laisser la clause standard sans la lire</strong>, ou omettre de la mettre à
@@ -441,12 +426,13 @@ export default function GuideOuvrirAssuranceVie() {
               ).
             </li>
             <li>
-              <strong>Oublier que changer d'assureur fait perdre l'ancienneté.</strong> Le point
-              de départ des {duree} ans est la date de souscription du contrat, pas la vôtre.
+              <strong>Oublier que changer d'assureur fait perdre
+              l'ancienneté.</strong> Les {duree} ans se comptent à partir de la souscription
+              de chaque contrat.
             </li>
           </ul>
 
-          <h2 id="tableau">Ouvrir maintenant ou attendre : quand ça vaut le coup</h2>
+          <h2 id="tableau">Ouvrir maintenant ou attendre ?</h2>
           <div className="table-scroll">
             <table>
               <thead>
@@ -469,7 +455,7 @@ export default function GuideOuvrirAssuranceVie() {
                   <td>Votre situation familiale est complexe : mieux vaut un avis notarial avant de rédiger</td>
                 </tr>
                 <tr>
-                  <td>Vous complétez un PER ou un PEA pour diversifier vos enveloppes</td>
+                  <td>Vous avez déjà un PER ou un PEA et voulez une épargne qui obéit à d'autres règles</td>
                   <td>Vous n'avez pas encore d'épargne de précaution disponible</td>
                 </tr>
               </tbody>
@@ -492,41 +478,41 @@ export default function GuideOuvrirAssuranceVie() {
 
           <h3>Comment ouvrir une assurance-vie en ligne ?</h3>
           <p>
-            En ligne, la démarche suit les mêmes étapes qu'en agence : création d'un espace
-            client, questionnaire de profil, envoi des pièces justificatives, signature
-            électronique, puis premier versement par virement. Elle prend en général peu de
-            temps, mais le contrat n'est actif qu'une fois le dossier validé et les fonds reçus.
+            Les étapes sont les mêmes qu'en agence : création d'un espace client,
+            questionnaire de profil, envoi des pièces justificatives, signature électronique,
+            puis premier versement par virement. Cela prend en général peu de temps, mais le
+            contrat n'est actif qu'une fois le dossier validé et les fonds reçus.
           </p>
 
           <h3>Quel est le montant minimum pour ouvrir une assurance-vie ?</h3>
           <p>
-            Il se situe, selon les contrats, de l'ordre de {euros(minMin)} à {euros(minMax)} ;
-            il est précisé dans la notice du contrat et peut évoluer. Un faible minimum ne
-            signifie pas de faibles frais : comparez-les séparément.
+            De l'ordre de {euros(minMin)} à {euros(minMax)} selon les contrats. Le montant
+            figure dans la notice et peut évoluer. Un faible minimum ne signifie pas de
+            faibles frais : comparez-les séparément.
           </p>
 
           <h3>Faut-il aller en agence ou passer par un courtier ?</h3>
           <p>
-            Cela dépend du besoin de conseil. L'agence ou le conseiller peut accompagner mais
-            les frais sont souvent plus élevés ; un courtier ou un contrat en ligne propose
-            parfois des frais plus bas avec moins d'accompagnement. Dans tous les cas, c'est
-            vous qui signez et le contrat engage vos choix.
+            Si vous voulez être accompagné, l'agence ou le conseiller peut vous aider, avec
+            des frais souvent plus élevés. Si vous êtes à l'aise seul, un courtier ou un
+            contrat en ligne propose parfois des frais plus bas, avec moins d'accompagnement.
+            Dans tous les cas, c'est vous qui signez.
           </p>
 
           <h3>Peut-on ouvrir une assurance-vie à plusieurs ?</h3>
           <p>
-            Un contrat individuel est ouvert au nom d'une seule personne. Un contrat peut être
-            souscrit conjointement par deux personnes, notamment des conjoints, avec un
-            dénouement qui obéit à des règles particulières ; les modalités dépendent du contrat
-            et de la situation de chacun, et il peut être utile de prendre l'avis d'un notaire.
+            Un contrat individuel est ouvert au nom d'une seule personne. Deux personnes,
+            notamment des conjoints, peuvent aussi souscrire ensemble. Le dénouement obéit
+            alors à des règles particulières, qui dépendent du contrat et de votre régime
+            matrimonial : prenez l'avis d'un notaire.
           </p>
 
           <h3>Peut-on ouvrir plusieurs assurances-vie ?</h3>
           <p>
             Oui, rien ne l'interdit, et c'est parfois utile pour répartir les risques entre
-            assureurs. Chaque contrat a toutefois ses propres frais et sa propre comptabilité.
-            L'abattement annuel de {euros(abattementSeul)} ou {euros(abattementCouple)} après{" "}
-            {duree} ans s'apprécie, lui, tous contrats confondus.
+            assureurs. Chaque contrat garde ses propres frais. L'abattement annuel
+            de {euros(abattementSeul)} ou {euros(abattementCouple)} après {duree} ans, lui,
+            vaut pour tous vos contrats réunis.
           </p>
 
           <h3>Que se passe-t-il si je change d'avis après avoir signé ?</h3>
@@ -538,13 +524,13 @@ export default function GuideOuvrirAssuranceVie() {
 
           <h3>L'assurance-vie convient-elle à la retraite ?</h3>
           <p>
-            Elle fait partie des enveloppes couramment utilisées pour compléter ses revenus ou
-            préparer sa transmission, mais elle n'est ni la seule ni toujours la mieux adaptée.
-            Selon votre âge et votre situation fiscale, un PER ou un PEA peut mieux répondre à
-            certains besoins ; voyez notre comparatif{" "}
-            <a href="/guide/per-ou-assurance-vie-selon-age-et-tmi">PER ou assurance-vie selon l'âge et la tranche</a>{" "}
-            et notre guide sur{" "}
-            <a href="/guide/assurance-vie-a-60-ans-ou-a-la-retraite">l'assurance-vie à 60 ans ou à la retraite</a>.
+            Oui, si vous voulez compléter vos revenus en gardant l'argent disponible, ou
+            préparer votre transmission. Selon votre âge et votre tranche d'imposition, un PER
+            ou un PEA peut mieux répondre à certains besoins. Voyez notre
+            comparatif <a href="/guide/per-ou-assurance-vie-selon-age-et-tmi">PER ou
+            assurance-vie selon l'âge et la tranche</a> et notre guide
+            sur <a href="/guide/assurance-vie-a-60-ans-ou-a-la-retraite">l'assurance-vie à 60
+            ans ou à la retraite</a>.
           </p>
 
           <h3>Quelle est la fiscalité d'une assurance-vie ouverte pour la retraite ?</h3>
@@ -556,24 +542,23 @@ export default function GuideOuvrirAssuranceVie() {
             d'évoluer).
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Les trois décisions à prendre avant de signer</h2>
           <p>
-            Ouvrir une assurance-vie est simple ; bien l'ouvrir demande de poser trois décisions
-            avant de signer : un contrat dont on connaît les frais totaux, un mode de gestion
-            qu'on peut tenir, et une clause bénéficiaire lue et à jour. Les frais et le choix de
-            l'assureur sont ceux qui coûtent le plus cher à corriger, car changer de contrat
-            fait en principe repartir l'ancienneté fiscale de zéro.
+            Choisissez un contrat dont vous connaissez les frais totaux, un mode de gestion
+            que vous pourrez tenir et une clause bénéficiaire que vous avez lue. Les frais et
+            l'assureur sont les choix les plus coûteux à corriger, car changer de contrat fait
+            en principe repartir l'ancienneté fiscale de zéro.
           </p>
           <p>
-            Une assurance-vie peut compléter vos autres enveloppes sans les remplacer : la
-            comparaison avec un PER (voir{" "}
-            <a href="/guide/ouvrir-un-per-etapes-documents-delais">notre guide sur l'ouverture d'un PER</a>
-            ) ou un PEA se fait selon votre horizon, votre fiscalité et votre besoin de
-            disponibilité. Pour situer l'assurance-vie dans une stratégie d'ensemble, voyez{" "}
-            <a href="/strategies/assurance-vie-retraite">notre page sur l'assurance-vie pour la retraite</a>{" "}
-            et <a href="/guide/preparer-sa-retraite-guide-complet">le guide complet pour préparer sa retraite</a>.
-            Vous pouvez aussi tester vos hypothèses avec notre{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a>.
+            L'assurance-vie peut compléter un PER ou un PEA. Si votre impôt est élevé et que
+            vous pouvez bloquer l'argent jusqu'à la retraite, regardez
+            aussi <a href="/guide/ouvrir-un-per-etapes-documents-delais">comment ouvrir un
+            PER</a>. Pour la vue d'ensemble,
+            voyez <a href="/strategies/assurance-vie-retraite">notre page sur l'assurance-vie
+            pour la retraite</a> et <a href="/guide/preparer-sa-retraite-guide-complet">le
+            guide complet pour préparer sa retraite</a>.
+            Notre <a href="/simulateur-retraite">simulateur de retraite</a> vous permet de
+            tester vos propres hypothèses.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
@@ -587,10 +572,9 @@ export default function GuideOuvrirAssuranceVie() {
             <li><a href="/bilan-retraite">Bilan retraite gratuit de 15 minutes</a></li>
           </ul>
           <p>
-            Selon votre statut, les espaces <a href="/salaries">salariés</a>,{" "}
-            <a href="/independants">indépendants</a> et{" "}
-            <a href="/professions-liberales">professions libérales</a> situent l'assurance-vie dans
-            votre préparation de retraite.
+            Nos autres guides sont classés par
+            statut : <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et <a href="/professions-liberales">professions
+            libérales</a>.
           </p>
 
           <h2 id="sources">Sources officielles</h2>
@@ -607,11 +591,10 @@ export default function GuideOuvrirAssuranceVie() {
 
           <div className="note">
             <p>
-              Cette analyse est générale et ne constitue pas un conseil personnalisé : seuls les
-              documents contractuels de l'assureur font foi. Les règles et ordres de grandeur
-              cités sont ceux en vigueur en {V3_AVA_OUVRIR.maj} et peuvent évoluer. Le profil
-              de Claire et les chiffres de l'exemple sont des illustrations pédagogiques. Les
-              supports en unités de compte présentent un risque de perte en capital ; les
+              Cette analyse est générale et ne constitue pas un conseil personnalisé : seuls
+              les documents contractuels de l'assureur font foi. Les règles et ordres de
+              grandeur cités sont ceux en vigueur en {V3_AVA_OUVRIR.maj} et peuvent évoluer.
+              Les supports en unités de compte présentent un risque de perte en capital ; les
               performances passées ne préjugent pas des performances futures.
             </p>
           </div>
@@ -619,7 +602,7 @@ export default function GuideOuvrirAssuranceVie() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Ouvrir un contrat se fait en une heure. Le choisir mérite un cadre." />
+      <CtaBanner title="Vous hésitez entre plusieurs contrats ? Comparons-les ensemble." />
     </>
   );
 }

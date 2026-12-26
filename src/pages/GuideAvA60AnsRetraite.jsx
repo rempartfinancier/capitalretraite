@@ -110,11 +110,11 @@ export default function GuideAvA60AnsRetraite() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · Assurance-vie et retraite</span>
+          <span className="eyebrow">Assurance-vie</span>
           <h1>Assurance-vie à 60 ans ou à la retraite : ouvrir, garder ou racheter ?</h1>
           <p className="sub">
-            Horizon, liquidité, fiscalité avant et après {duree} ans, transmission, frais : la
-            démarche pas à pas et un exemple chiffré. Mis à jour en {maj}.
+            Ce que coûte un retrait avant et après {duree} ans, ce que recevront vos proches, les
+            frais à vérifier et les étapes à suivre. Mis à jour en {maj}.
           </p>
         </div>
       </section>
@@ -123,14 +123,13 @@ export default function GuideAvA60AnsRetraite() {
           <div className="resume-executif">
             <p>
               <strong>L'essentiel :</strong> à {ageOuv} ans ou à la retraite, l'assurance-vie reste
-              un outil utile, mais la bonne question n'est plus « quel rendement ? » : c'est « à
-              quelle date aurai-je besoin de cet argent, et que se passera-t-il pour mes
-              proches ? ». Un contrat ouvert à {ageOuv} ans atteint {duree} ans à {ageAu8Ans} ans :
-              dans l'exemple de ce guide, le même rachat de {euros(rachat)} coûte{" "}
-              {eur(totalAvant)} d'impôt et de prélèvements avant {duree} ans, et {eur(totalApres)}{" "}
-              après. Et pour un contrat alimenté avant {agePivot} ans, chaque bénéficiaire profite
-              d'un abattement de {euros(abattement990I)} sur le capital transmis. Ces repères
-              n'ont de sens qu'avec vos propres dates et montants.
+              utile, surtout pour l'argent dont vous n'aurez pas besoin avant {duree} ans et pour
+              celui que vous destinez à vos proches. Un contrat ouvert à {ageOuv} ans atteint{" "}
+              {duree} ans à {ageAu8Ans} ans. Dans l'exemple de ce guide, le même rachat
+              de {euros(rachat)} coûte {eur(totalAvant)} d'impôt et de prélèvements avant {duree}{" "}
+              ans, et {eur(totalApres)} après. Pour les sommes versées avant {agePivot} ans, chaque
+              bénéficiaire profite d'un abattement de {euros(abattement990I)} sur le capital
+              transmis.
             </p>
           </div>
 
@@ -141,71 +140,67 @@ export default function GuideAvA60AnsRetraite() {
               <li><a href="#decision">Ouvrir, garder, racheter ou alimenter : comment trancher ?</a></li>
               <li><a href="#horizon">Fonds en euros ou unités de compte : que change l'horizon ?</a></li>
               <li><a href="#fiscalite">Quelle fiscalité avant et après {duree} ans ? Un exemple chiffré</a></li>
-              <li><a href="#transmission">Et la transmission : pourquoi le cap des {agePivot} ans compte</a></li>
+              <li><a href="#transmission">Transmission : pourquoi le cap des {agePivot} ans compte</a></li>
               <li><a href="#frais">Quels frais regarder avant de signer ?</a></li>
-              <li><a href="#etapes">Quelle démarche suivre, étape par étape ?</a></li>
+              <li><a href="#etapes">Les étapes, de l'inventaire à la revue annuelle</a></li>
               <li><a href="#documents">Quels documents et quels délais prévoir ?</a></li>
               <li><a href="#checklist">Check-list avant de signer</a></li>
-              <li><a href="#tableau">Quand ça vaut le coup, quand éviter</a></li>
+              <li><a href="#tableau">Quand l'ouvrir, quand s'abstenir</a></li>
               <li><a href="#pieges">Quels pièges éviter ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Ce que nous en pensons</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Prenons un cas composite, sans lien avec une personne réelle : un couple de {ageOuv}{" "}
-            ans qui vient de vendre un bien et dispose de {euros(versement)} disponibles. Ils
-            songent à partir à la retraite dans quelques années, ont déjà un contrat ouvert il y a
-            longtemps, et hésitent : en ouvrir un second, alimenter l'ancien, ou tout laisser sur
-            un compte courant « par prudence » ? Chacune de ces options a un coût caché ou un
-            bénéfice que les brochures ne détaillent pas.
+            Prenons un cas fictif. Un couple de {ageOuv} ans vient de vendre un bien et dispose
+            de {euros(versement)}. La retraite est prévue dans quelques années, et un contrat ouvert
+            il y a longtemps dort dans un dossier. Faut-il en ouvrir un second, alimenter l'ancien,
+            ou tout laisser sur un compte courant « par prudence » ? Chaque option a un coût ou un
+            avantage que les brochures ne détaillent pas.
           </p>
           <p>
-            Ce guide traite la décision et la démarche. Il ne dit pas dans quel support investir :
-            sur ce point,{" "}
+            Ce guide vous aide à prendre cette décision et à la mettre en œuvre. Pour choisir les
+            supports, lisez{" "}
             <a href="/guide/assurance-vie-fonds-euros-ou-uc-a-55-ans">
               notre guide fonds en euros ou unités de compte à 55 ans
-            </a>{" "}
-            détaille le raisonnement par poche d'épargne. Il ne refait pas non plus le calcul d'un
-            rachat partiel, que{" "}
+            </a>
+            , qui raisonne somme par somme. Le calcul d'un retrait est détaillé dans{" "}
             <a href="/guide/rachat-partiel-assurance-vie-imposition">
-              le guide dédié
-            </a>{" "}
-            explique en détail.
+              le guide du rachat partiel
+            </a>
+            .
           </p>
 
           <h2 id="interet">Est-il encore intéressant d'ouvrir une assurance-vie à {ageOuv} ans ?</h2>
           <p>
-            Oui dans bien des situations, car l'assurance-vie combine trois propriétés que peu
-            d'enveloppes réunissent : une épargne disponible à tout moment (le contrat peut être
-            racheté en totalité ou en partie), une fiscalité qui s'allège avec l'ancienneté du
-            contrat, et un cadre de transmission spécifique en cas de décès. Elle n'a toutefois
-            rien de magique : ses supports en unités de compte exposent à une perte en capital, et
-            les frais rognent le résultat année après année.
+            Oui, dans bien des situations. Votre argent reste disponible à tout moment, car le contrat
+            peut être racheté en totalité ou en partie. L'impôt s'allège avec l'ancienneté du contrat,
+            et le capital se transmet selon des règles particulières en cas de décès. Peu de
+            placements réunissent ces trois avantages. En face, les supports en unités de compte
+            exposent à une perte en capital, et les frais rognent le résultat année après année.
           </p>
           <p>
-            L'argument de l'âge est souvent mal posé. Ouvrir à {ageOuv} ans ne « rate » pas le coche :
-            l'horloge fiscale démarre à l'ouverture et non à l'âge de l'assuré. Un contrat ouvert
-            aujourd'hui sera fiscalement mûr dans {duree} ans, soit à {ageAu8Ans} ans, c'est-à-dire
-            en pleine retraite, à un moment où l'on commence souvent à puiser dans son épargne. La
-            vraie question est plutôt : cette somme servira-t-elle dans moins de {duree} ans ? Si
-            oui, le régime de faveur ne jouera pas pour elle, et d'autres solutions de liquidité
-            méritent d'être comparées.
+            À {ageOuv} ans, il n'est pas trop tard : le délai fiscal court à partir de l'ouverture du
+            contrat, quel que soit l'âge de l'assuré. Un contrat ouvert aujourd'hui aura ses {duree}{" "}
+            ans quand vous en aurez {ageAu8Ans}, en pleine retraite, au moment où l'on commence
+            souvent à puiser dans son épargne. Demandez-vous surtout si cette somme servira
+            avant. Si oui, elle ne profitera pas du régime de faveur, et vous avez intérêt à
+            regarder d'autres placements disponibles.
           </p>
 
           <h2 id="decision">Ouvrir, garder, racheter ou alimenter : comment trancher ?</h2>
           <p>
-            Quatre gestes sont possibles, et le bon dépend de l'ancienneté du contrat existant, de
-            la date probable des retraits et de la place des proches dans le dossier.
+            Le choix dépend de l'ancienneté de votre contrat actuel, de la date probable des retraits
+            et de ce que vous voulez laisser à vos proches.
           </p>
           <div className="table-scroll">
             <table>
               <thead>
                 <tr>
                   <th>Votre situation</th>
-                  <th>Geste à étudier en premier</th>
+                  <th>À étudier en premier</th>
                   <th>Point de vigilance</th>
                 </tr>
               </thead>
@@ -262,24 +257,23 @@ export default function GuideAvA60AnsRetraite() {
             </table>
           </div>
           <p>
-            Ce tableau est une grille de lecture, pas une prescription : la décision se prend cas
-            par cas, après avoir regardé l'ensemble de votre patrimoine.
+            Regardez aussi le reste de votre patrimoine avant de choisir : ce que vous avez déjà sur
+            vos livrets, un PER ou un PEA peut changer la réponse.
           </p>
 
           <h2 id="horizon">Fonds en euros ou unités de compte : que change l'horizon ?</h2>
           <p>
-            Plus la date des retraits est proche, moins la part de supports exposés aux marchés est
-            défendable, et inversement. Le fonds en euros garantit en principe le capital (hors
-            frais de gestion, et dans la limite de la solidité de l'assureur) ; les unités de
-            compte, elles, ne garantissent rien : leur valeur fluctue et la perte en capital est
-            possible. Les performances passées ne préjugent pas des performances futures.
+            Plus la date des retraits est proche, moins il est raisonnable d'exposer l'argent aux
+            marchés. Le fonds en euros garantit en principe le capital (hors frais de gestion, et
+            dans la limite de la solidité de l'assureur). Les unités de compte ne garantissent rien :
+            leur valeur monte et descend, et vous pouvez perdre une partie du capital.
           </p>
           <div className="table-scroll">
             <table>
               <thead>
                 <tr>
                   <th>Date probable des retraits</th>
-                  <th>Piste de réflexion</th>
+                  <th>Ce qui se défend</th>
                 </tr>
               </thead>
               <tbody>
@@ -308,11 +302,11 @@ export default function GuideAvA60AnsRetraite() {
             </table>
           </div>
           <p>
-            À la retraite, on ne raisonne plus sur un seul horizon : une partie du capital servira
-            dans {h1} ans, une autre dans vingt ans, une autre n'est destinée qu'à la transmission.
-            Découper le contrat en poches, plutôt qu'en un portefeuille unique, rend le choix de
-            supports plus lisible. La gestion pilotée peut simplifier cette tâche, mais son
-            surcoût est à comparer aux frais de gestion libre (voir{" "}
+            À la retraite, tout l'argent ne sert pas au même moment. Une partie sera dépensée
+            dans {h1} ans, une autre dans vingt ans, une autre ira aux enfants. Séparez ces sommes
+            sur le papier, puis choisissez les supports de chacune : c'est plus simple que de
+            chercher une répartition unique. La gestion pilotée peut s'en charger, à condition de
+            comparer son surcoût aux frais de la gestion libre (voir{" "}
             <a href="/guide/gestion-pilotee-ou-gestion-libre">gestion pilotée ou gestion libre</a>
             ).
           </p>
@@ -331,7 +325,7 @@ export default function GuideAvA60AnsRetraite() {
             <p>
               Exemple illustratif, sans lien avec un cas réel : un contrat ouvert avec{" "}
               {euros(versement)} de primes vaut {euros(valeurContrat)}, soit {euros(gainsContrat)} de
-              gains (hypothèse de calcul, pas un rendement attendu). Le titulaire, seul, rachète{" "}
+              gains (hypothèse de calcul). Le titulaire, seul, rachète{" "}
               {euros(rachat)}. Ce rachat contient {euros(rachat)} × {euros(gainsContrat)} ÷{" "}
               {euros(valeurContrat)} = {eur(gainsDuRachat)} de gains ({pct(partGainsPct)} du
               rachat) et {eur(capitalDuRachat)} de capital non imposé. Aucun prélèvement social
@@ -378,19 +372,19 @@ export default function GuideAvA60AnsRetraite() {
             </table>
           </div>
           <p>
-            L'écart est de {eur(ecart)} sur ce retrait : réel, mais plus modeste que ne le laisse
-            croire l'idée reçue d'une assurance-vie « exonérée après {duree} ans ». Les
-            prélèvements sociaux restent dus, et l'avantage fiscal ne se joue vraiment que sur les
-            retraits répétés ou volumineux. Pour reproduire le calcul avec vos chiffres, suivez{" "}
+            L'écart est de {eur(ecart)} sur ce retrait. C'est moins que ce que laisse croire l'idée
+            d'une assurance-vie « exonérée après {duree} ans » : les prélèvements sociaux restent
+            dus, et l'avantage fiscal ne pèse vraiment que sur des retraits répétés ou importants.
+            Pour reproduire le calcul avec vos chiffres, suivez{" "}
             <a href="/guide/rachat-partiel-assurance-vie-imposition">le guide du rachat partiel</a>
-            ; pour la suite de la vie du contrat,{" "}
+            . La sortie en rente est traitée dans{" "}
             <a href="/guide/assurance-vie-apres-8-ans-fiscalite-et-rente">
-              le guide après {duree} ans
-            </a>{" "}
-            traite la sortie en rente.
+              le guide de l'assurance-vie après {duree} ans
+            </a>
+            .
           </p>
 
-          <h2 id="transmission">Et la transmission : pourquoi le cap des {agePivot} ans compte</h2>
+          <h2 id="transmission">Transmission : pourquoi le cap des {agePivot} ans compte</h2>
           <p>
             Pour les primes versées avant les {agePivot} ans du souscripteur, le capital transmis
             à chaque bénéficiaire désigné est taxé selon l'article 990 I du Code général des impôts,
@@ -403,15 +397,14 @@ export default function GuideAvA60AnsRetraite() {
             détaille.
           </p>
           <p>
-            Concrètement, à {ageOuv} ans, il reste environ {agePivot - ageOuv} ans pour verser les
-            primes qui profiteront du régime le plus favorable. Cela ne signifie pas qu'il faut
-            verser en hâte : un versement qui prive de liquidités utiles serait une mauvaise
-            affaire. Cela justifie en revanche de ne pas reporter indéfiniment la décision, et
-            de relire dès maintenant la clause bénéficiaire (voir{" "}
+            À {ageOuv} ans, il vous reste environ {agePivot - ageOuv} ans pour verser les primes qui
+            profiteront du régime le plus favorable. Rien ne presse au point de vous priver d'argent
+            utile, mais ne repoussez pas la décision indéfiniment. Relisez dès maintenant votre
+            clause bénéficiaire (voir{" "}
             <a href="/guide/clause-beneficiaire-assurance-vie-comment-la-rediger">
               comment la rédiger
             </a>
-            ). Selon les cas, une donation peut être comparée à ce dispositif :{" "}
+            ). Si vous voulez aider vos enfants de votre vivant, comparez aussi avec une donation :{" "}
             <a href="/guide/donation-ou-assurance-vie-transmission">
               donation ou assurance-vie
             </a>
@@ -422,8 +415,8 @@ export default function GuideAvA60AnsRetraite() {
           <p>
             Quatre lignes de frais comptent : les frais d'entrée sur chaque versement, les frais de
             gestion annuels du contrat, les frais propres aux supports choisis, et les éventuels
-            frais d'arbitrage. Les ordres de grandeur constatés (à vérifier contrat par contrat)
-            appliqués à {euros(versement)} donnent :
+            frais d'arbitrage. Sur {euros(versement)}, les deux premières représentent, selon les
+            fourchettes de marché :
           </p>
           <div className="table-scroll">
             <table>
@@ -455,10 +448,9 @@ export default function GuideAvA60AnsRetraite() {
             </table>
           </div>
           <p>
-            Ces montants ne comprennent pas les frais courants des supports, qui peuvent être
-            sensiblement plus lourds que les frais de contrat. Sur {h2} ans, quelques dixièmes de
-            point d'écart représentent plusieurs milliers d'euros : c'est le poste que l'on peut le
-            plus facilement réduire. Voir aussi{" "}
+            Il faut y ajouter les frais courants des supports, qui peuvent être sensiblement plus
+            lourds que ceux du contrat. Sur {h2} ans, quelques dixièmes de point d'écart représentent
+            plusieurs milliers d'euros, et c'est le poste le plus facile à réduire. Voir aussi{" "}
             <a href="/guide/combien-coute-une-assurance-vie">le coût d'une assurance-vie</a> et{" "}
             <a href="/guide/meilleure-assurance-vie-retraite">
               les critères de choix d'un contrat pour la retraite
@@ -466,7 +458,7 @@ export default function GuideAvA60AnsRetraite() {
             .
           </p>
 
-          <h2 id="etapes">Quelle démarche suivre, étape par étape ?</h2>
+          <h2 id="etapes">Les étapes, de l'inventaire à la revue annuelle</h2>
           <ol>
             <li>
               <strong>Dresser l'inventaire.</strong> Listez vos contrats existants : date de
@@ -478,14 +470,12 @@ export default function GuideAvA60AnsRetraite() {
               moins de {h1} ans, entre {h1} et {h2} ans, plus tard, ou jamais (transmission).
             </li>
             <li>
-              <strong>Garder un matelas de liquidités.</strong> Avant tout versement, conservez
-              hors contrat une réserve pour les imprévus ; l'assurance-vie n'est pas un compte
-              courant.
+              <strong>Garder une réserve.</strong> Avant tout versement, conservez hors contrat de quoi
+              faire face aux imprévus : un rachat prend plusieurs jours.
             </li>
             <li>
-              <strong>Choisir le geste.</strong> Alimenter un contrat ancien, en ouvrir un nouveau,
-              racheter ou ne rien faire : consultez le tableau de décision ci-dessus et simulez
-              l'impôt d'un éventuel rachat.
+              <strong>Décider.</strong> Alimenter un contrat ancien, en ouvrir un nouveau, racheter ou
+              ne rien faire : reprenez le tableau ci-dessus et simulez l'impôt d'un éventuel rachat.
             </li>
             <li>
               <strong>Comparer deux ou trois offres.</strong> Frais, supports, qualité du service,
@@ -499,8 +489,8 @@ export default function GuideAvA60AnsRetraite() {
               soin.
             </li>
             <li>
-              <strong>Programmer une revue annuelle.</strong> Une fois par an, comparez la
-              répartition par poche à vos besoins et vérifiez que la clause reste d'actualité.
+              <strong>Relire le contrat chaque année.</strong> Comparez la répartition à vos besoins et
+              vérifiez que la clause reste d'actualité.
             </li>
           </ol>
 
@@ -511,14 +501,14 @@ export default function GuideAvA60AnsRetraite() {
             situation (patrimoine, profession, origine des fonds) et, pour un versement important,
             un justificatif de l'origine des fonds. La mise en place demande de quelques jours à
             quelques semaines selon que la souscription est en ligne ou en agence ; le premier
-            versement est ensuite investi selon les délais de l'assureur. Pour un rachat, comptez la
-            demande, la validation par l'assureur puis le virement : prévoyez plusieurs jours
-            ouvrés, davantage si des unités de compte doivent être vendues.
+            versement est ensuite investi selon les délais de l'assureur. Un rachat passe par votre
+            demande, la validation de l'assureur, puis le virement. Prévoyez plusieurs jours ouvrés,
+            davantage si des unités de compte doivent être vendues.
           </p>
 
           <h2 id="checklist">Check-list avant de signer</h2>
           <ul>
-            <li>Un matelas de liquidités est conservé hors contrat.</li>
+            <li>Une réserve pour les imprévus est conservée hors contrat.</li>
             <li>La date probable des retraits a été fixée, somme par somme.</li>
             <li>Les frais d'entrée, de gestion et des supports ont été chiffrés pour {euros(versement)} (ou votre montant).</li>
             <li>Le plafond de {euros(fgap)} par assureur est respecté, ou le dépassement assumé.</li>
@@ -527,13 +517,13 @@ export default function GuideAvA60AnsRetraite() {
             <li>Le risque de perte en capital sur les unités de compte a été lu et compris.</li>
           </ul>
 
-          <h2 id="tableau">Quand ça vaut le coup, quand éviter</h2>
+          <h2 id="tableau">Quand l'ouvrir, quand s'abstenir</h2>
           <div className="table-scroll">
             <table>
               <thead>
                 <tr>
-                  <th>L'assurance-vie à {ageOuv} ans vaut le coup si…</th>
-                  <th>Mieux vaut y réfléchir à deux fois si…</th>
+                  <th>L'assurance-vie à {ageOuv} ans a du sens si…</th>
+                  <th>Mieux vaut s'abstenir ou attendre si…</th>
                 </tr>
               </thead>
               <tbody>
@@ -597,10 +587,10 @@ export default function GuideAvA60AnsRetraite() {
 
           <h3>Faut-il ouvrir une assurance-vie à la retraite ?</h3>
           <p>
-            Cela dépend du besoin : disponibilité, transmission, complément de revenus. Si vous
-            disposez déjà d'un contrat ancien et de bonnes conditions, alimenter celui-ci évite de
-            repartir de zéro. Sinon, en ouvrir un permet de lancer l'horloge fiscale, à condition
-            de ne pas y placer d'argent dont vous aurez besoin à court terme.
+            Si vous avez déjà un contrat ancien avec de bonnes conditions, alimentez-le plutôt :
+            vous ne repartez pas de zéro. Sinon, en ouvrir un fait démarrer le délai de {duree} ans
+            et prépare la transmission ou un complément de revenus. N'y placez pas l'argent dont vous
+            aurez besoin à court terme.
           </p>
 
           <h3>Quel montant maximum peut-on verser sur une assurance-vie ?</h3>
@@ -614,25 +604,24 @@ export default function GuideAvA60AnsRetraite() {
 
           <h3>Que devient mon assurance-vie si je ne fais rien à la retraite ?</h3>
           <p>
-            Elle continue de vivre. Ses gains restent capitalisés, sans impôt tant que vous ne
-            rachetez pas (hors prélèvements sociaux annuels sur les fonds en euros). Il vaut mieux
-            relire vos supports et votre clause bénéficiaire que laisser le contrat en pilote
-            automatique pendant dix ans.
+            Le contrat continue. Les gains s'y accumulent, sans impôt tant que vous ne rachetez pas
+            (hors prélèvements sociaux annuels sur les fonds en euros). Relisez tout de même vos
+            supports et votre clause bénéficiaire une fois par an, car vos besoins et votre famille
+            peuvent changer.
           </p>
 
           <h3>Vaut-il mieux garder ou racheter son assurance-vie à la retraite ?</h3>
           <p>
-            Garder évite de payer l'impôt sur les gains et préserve l'ancienneté ; racheter apporte
-            de la liquidité. Un rachat partiel, mesuré et réparti sur plusieurs années civiles,
-            permet de profiter plusieurs fois de l'abattement annuel. Le choix dépend de vos
-            besoins, pas d'une règle universelle.
+            Si vous n'avez pas besoin de l'argent, gardez : vous ne payez pas l'impôt sur les gains et
+            vous conservez l'ancienneté. Si vous en avez besoin, un rachat partiel réparti sur
+            plusieurs années civiles permet de profiter plusieurs fois de l'abattement annuel.
           </p>
 
           <h3>L'assurance-vie est-elle meilleure que le PER à 60 ans ?</h3>
           <p>
-            Elles ne servent pas le même objectif. Le PER déduit les versements du revenu
-            imposable mais bloque l'épargne jusqu'à la retraite (sauf cas de déblocage), tandis que
-            l'assurance-vie reste disponible. Notre guide{" "}
+            Les deux ne servent pas au même usage. Les versements sur un PER se déduisent du revenu
+            imposable, mais l'épargne est bloquée jusqu'à la retraite (sauf cas de déblocage).
+            L'assurance-vie reste disponible. Notre guide{" "}
             <a href="/guide/per-ou-assurance-vie-selon-age-et-tmi">
               PER ou assurance-vie selon l'âge et la TMI
             </a>{" "}
@@ -648,17 +637,15 @@ export default function GuideAvA60AnsRetraite() {
             ans, voir le guide dédié.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Ce que nous en pensons</h2>
           <p>
-            À {ageOuv} ans, l'assurance-vie demande moins de talent qu'une bonne organisation :
-            savoir quand chaque somme servira, choisir un contrat aux frais maîtrisés, rédiger une
-            clause à jour, et garder des liquidités ailleurs. Le calcul fiscal, lui, est moins
-            spectaculaire qu'on le dit : dans notre exemple, la différence entre un rachat avant et
-            après {duree} ans tient à {eur(ecart)}, car les prélèvements sociaux pèsent dans les
-            deux cas.
+            À {ageOuv} ans, la fiscalité ne devrait pas décider seule. Dans notre exemple, attendre
+            les {duree} ans fait gagner {eur(ecart)} sur un retrait de {euros(rachat)}. Les frais du
+            contrat, la date à laquelle vous aurez besoin de l'argent et une clause bénéficiaire à
+            jour comptent au moins autant.
           </p>
           <p>
-            Si vous hésitez encore, trois pistes selon votre point de départ :{" "}
+            Selon votre point de départ, vous pouvez lire{" "}
             <a href="/guide/comment-ouvrir-une-assurance-vie-etapes">
               ouvrir un contrat, étape par étape
             </a>
@@ -666,11 +653,10 @@ export default function GuideAvA60AnsRetraite() {
             <a href="/strategies/assurance-vie-retraite">
               la vue d'ensemble de l'assurance-vie pour la retraite
             </a>{" "}
-            ou le{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> pour situer l'épargne dans
-            votre trajectoire. Pour un regard extérieur sur l'ensemble de votre situation, le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à poser le
-            cadre avant toute décision.
+            ou utiliser le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a> pour estimer ce qu'il vous
+            manquera. Si vous préférez en parler, le{" "}
+            <a href="/bilan-retraite">bilan retraite</a> est gratuit et dure 15 minutes.
           </p>
 
           <h2 id="aller-plus-loin">Pour aller plus loin</h2>
@@ -711,17 +697,16 @@ export default function GuideAvA60AnsRetraite() {
 
           <div className="note">
             <p>
-              Cette analyse est générale et ne constitue pas un conseil personnalisé : la décision
-              se prend cas par cas, au vu de votre situation. Les règles et taux cités sont ceux en
-              vigueur en novembre 2026 et peuvent évoluer. L'exemple chiffré est une illustration
-              pédagogique sans lien avec un cas réel ; la part de gains retenue est une hypothèse de
-              calcul et non un rendement attendu. Les supports en unités de compte d'un contrat
+              Cette analyse est générale et ne constitue pas un conseil personnalisé. Les règles et
+              taux cités sont ceux en vigueur en novembre 2026 et peuvent évoluer. Dans l'exemple
+              chiffré, la part de gains retenue est une hypothèse de calcul et non un rendement
+              attendu. Les supports en unités de compte d'un contrat
               d'assurance-vie présentent un risque de perte en capital ; les performances passées ne
               préjugent pas des performances futures.
             </p>
           </div>
           <p>
-            Pour prolonger cette lecture : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a> et les espaces dédiés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+            Voir aussi le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a> et nos guides pour les <a href="/salaries">salariés</a>, les <a href="/independants">indépendants</a> et les <a href="/professions-liberales">professions libérales</a>.
           </p>
           <AuthorBox />
           <RiskNotice />

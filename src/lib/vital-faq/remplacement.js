@@ -41,22 +41,22 @@ export const FAQ = [
   },
   {
     q: "Pourquoi le taux de remplacement baisse-t-il selon le COR ?",
-    a: `Dans le scénario de référence du COR (juin 2026), la pension moyenne rapportée au revenu d'activité passe de ${dec(T25)} % en 2025 à ${dec(T70)} % en 2070. Cette projection repose sur des hypothèses, notamment sur l'indexation des pensions et la croissance des salaires, et peut évoluer.`,
+    a: `Dans le scénario de référence du COR (juin 2026), la pension moyenne rapportée au revenu d'activité passe de ${dec(T25)} % en 2025 à ${dec(T70)} % en 2070. Les pensions suivent surtout les prix, alors que les salaires progressent avec la productivité. Cette projection change si les hypothèses changent.`,
   },
   {
     q: "Taux de remplacement et pension réelle : quelle différence ?",
-    a: `Le taux est une moyenne, la pension dépend de votre carrière : salaires, durée d'assurance, régimes, primes. Un taux moyen de ${dec(T25)} % ne dit pas ce que vous toucherez. Seuls le relevé de carrière et l'estimation de votre pension sur info-retraite.fr donnent un ordre de grandeur personnel.`,
+    a: `Le taux est une moyenne, la pension dépend de votre carrière : salaires, durée d'assurance, régimes, primes. Un taux moyen de ${dec(T25)} % ne dit pas ce que vous toucherez. Pour un chiffre personnel, consultez votre relevé de carrière et l'estimation de votre pension sur info-retraite.fr.`,
   },
   {
     q: "Comment calculer l'écart entre ma future pension et mon revenu actuel ?",
-    a: `Estimez votre pension sur info-retraite.fr, puis retranchez-la du revenu que vous souhaitez maintenir. Exemple illustratif : sur ${fr(REV)} € par mois, viser ${CIBLE} % et recevoir ${dec(T70)} % laisse ${fr(CAS_REF.c70.ecart)} € par mois à combler.`,
+    a: `Estimez votre pension sur info-retraite.fr, puis retranchez-la du revenu que vous souhaitez garder. Par exemple, sur ${fr(REV)} € par mois, viser ${CIBLE} % et recevoir ${dec(T70)} % laisse ${fr(CAS_REF.c70.ecart)} € par mois à combler.`,
   },
   {
     q: "Quel capital faut-il pour combler cet écart ?",
-    a: `Dans l'exemple illustratif de ${fr(CAS_REF.c70.ecart)} € par mois pendant ${DUREE} ans, il faut environ ${fr(CAS_REF.c70.capitaux[1])} € à l'âge de départ avec un rendement réel de ${dec(med)} % par an, et ${fr(CAS_REF.c70.capitaux[0])} € à 0 % : sans promesse de rendement.`,
+    a: `Pour ${fr(CAS_REF.c70.ecart)} € par mois pendant ${DUREE} ans, il faut environ ${fr(CAS_REF.c70.capitaux[1])} € à l'âge de départ avec un rendement réel de ${dec(med)} % par an, et ${fr(CAS_REF.c70.capitaux[0])} € à 0 %. Aucun de ces rendements n'est garanti.`,
   },
   {
     q: "Quel effort d'épargne mensuel cet écart représente-t-il ?",
-    a: `Pour constituer ${fr(CAS_REF.c70.capitaux[1])} € en ${H} ans à ${dec(med)} % de rendement réel, l'exemple suppose environ ${fr(VERS_REF)} € par mois, en euros constants. Ce calcul est illustratif : rendement, frais, fiscalité et durée réels seront différents.`,
+    a: `Pour constituer ${fr(CAS_REF.c70.capitaux[1])} € en ${H} ans à ${dec(med)} % de rendement réel, il faut verser environ ${fr(VERS_REF)} € par mois, en euros constants. Le rendement, les frais, la fiscalité et la durée que vous connaîtrez seront différents.`,
   },
 ];

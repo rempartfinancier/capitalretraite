@@ -133,12 +133,11 @@ export default function GuideInvestir200000Retraite() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · Construire son capital retraite</span>
+          <span className="eyebrow">Épargne retraite</span>
           <h1>Investir {euros(capital)} pour la retraite : diversifier et protéger</h1>
           <p className="sub">
-            Garanties par établissement, plusieurs enveloppes, ordre de remplissage, immobilier ou
-            financier, fiscalité de sortie et transmission, sans promesse de rendement. Mis à jour
-            en {maj}.
+            Entre combien d'établissements répartir la somme, quel placement remplir en premier,
+            combien d'impôt à la sortie et ce que recevront vos enfants. Mis à jour en {maj}.
           </p>
         </div>
       </section>
@@ -146,25 +145,24 @@ export default function GuideInvestir200000Retraite() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> à {euros(capital)}, la question change de nature : il
-              ne s'agit plus seulement de choisir un produit, mais de ne pas tout concentrer. Les
+              <strong>L'essentiel :</strong> ne placez pas {euros(capital)} au même endroit. Les
               garanties légales sont plafonnées par établissement : {euros(fgdr)} pour les dépôts
-              bancaires, {euros(fgap)} par assureur pour l'assurance-vie. Placés sur un seul
+              bancaires, {euros(fgap)} par assureur pour l'assurance-vie. Sur un seul
               contrat, {euros(capital)} ne seraient couverts qu'à hauteur de {pct(partFgapUnSeulContrat)} par
-              le fonds de garantie des assurances (sous réserve de son champ d'application). Une
-              démarche en cinq temps tient la route : réserve, plafond PER, PEA, assurance-vie
-              répartie, puis immobilier en poche limitée, avec un regard sur la sortie et la
-              transmission. Aucune répartition n'est une recommandation.
+              le fonds de garantie des assurances (sous réserve de son champ d'application). L'ordre
+              qui nous paraît logique : une réserve, le PER dans la limite du plafond
+              et si votre tranche d'imposition est élevée, le PEA, une assurance-vie répartie entre
+              assureurs, puis un peu d'immobilier.
             </p>
           </div>
 
           <div className="sommaire">
             <strong>Sommaire</strong>
             <ol>
-              <li><a href="#garanties">Que couvrent les garanties, et pourquoi diversifier les établissements ?</a></li>
+              <li><a href="#garanties">Que couvrent les garanties légales ?</a></li>
               <li><a href="#etapes">Comment investir {euros(capital)}, étape par étape ?</a></li>
-              <li><a href="#ordre">Dans quel ordre remplir les enveloppes ?</a></li>
-              <li><a href="#repartition">Une répartition illustrative sur {euros(capital)}</a></li>
+              <li><a href="#ordre">Par quel placement commencer ?</a></li>
+              <li><a href="#repartition">Un exemple de répartition sur {euros(capital)}</a></li>
               <li><a href="#immo">Immobilier ou financier : que comparer ?</a></li>
               <li><a href="#sortie">Quelle fiscalité à la sortie ? Un exemple calculé</a></li>
               <li><a href="#transmission">Et la transmission ?</a></li>
@@ -172,35 +170,33 @@ export default function GuideInvestir200000Retraite() {
               <li><a href="#tableau">Quand ça vaut le coup, quand éviter</a></li>
               <li><a href="#pieges">Pièges fréquents</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Avant de décider</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Prenons un cas composite, sans lien avec une personne réelle : un couple de{" "}
-            {H.age} ans, deux enfants, dont les revenus cumulés placent le foyer dans la tranche
-            de {pct(H.tmi)} (hypothèse), vend un bien locatif et dispose de {euros(capital)} sur un
-            compte courant. La banque propose un contrat d'assurance-vie maison pour la totalité,
-            un ami évoque la SCPI, un article vante le PER. Aucune de ces propositions ne
-            regarde l'ensemble : plafonds de garantie, calendrier fiscal, sortie, transmission.
+            Notre exemple est inventé. Un couple de {H.age} ans, deux enfants, imposé dans la tranche
+            de {pct(H.tmi)}, vient de vendre un bien locatif et a {euros(capital)} sur un
+            compte courant. La banque propose de tout mettre sur son assurance-vie maison, un ami
+            parle de SCPI, un article vante le PER. Personne ne leur a parlé des plafonds de
+            garantie, de l'impôt à la sortie ni de ce que recevront les enfants.
           </p>
           <p>
-            Ce guide est complémentaire de celui sur{" "}
-            <a href="/guide/investir-100000-euros-pour-la-retraite">100 000 €</a> : ici, l'accent
-            est mis sur la diversification des établissements, l'ordre de remplissage des
-            enveloppes et la sortie. Pour une somme plus modeste, voir{" "}
+            C'est de cela que nous parlons ici. Pour une somme plus modeste, lisez plutôt{" "}
+            <a href="/guide/investir-100000-euros-pour-la-retraite">le guide sur 100 000 €</a>, qui
+            compare trois âges, ou{" "}
             <a href="/guide/investir-50000-euros-pour-la-retraite">le guide sur 50 000 €</a>.
           </p>
 
-          <h2 id="garanties">Que couvrent les garanties, et pourquoi diversifier les établissements ?</h2>
+          <h2 id="garanties">Que couvrent les garanties légales ?</h2>
           <p>
-            Deux mécanismes distincts existent. La garantie des dépôts bancaires protège les
-            comptes et livrets dans la limite de {euros(fgdr)} par déposant et par établissement.
-            Le fonds de garantie des assurances de personnes protège les contrats d'assurance-vie
-            dans la limite de {euros(fgap)} par assuré et par assureur, tous contrats confondus
-            chez cet assureur (plafonds publiés par les deux fonds, cités en sources). Ils ne
-            couvrent pas la baisse des marchés, seulement la défaillance de l'établissement.
+            La garantie des dépôts bancaires protège les comptes et livrets dans la limite
+            de {euros(fgdr)} par déposant et par établissement. Pour l'assurance-vie, c'est le fonds
+            de garantie des assurances de personnes qui intervient, dans la limite
+            de {euros(fgap)} par assuré et par assureur, tous contrats confondus chez cet assureur
+            (plafonds publiés par les deux fonds, cités en sources). Les deux jouent quand
+            l'établissement fait défaut. Ils ne couvrent pas la baisse des marchés.
           </p>
           <div className="table-scroll">
             <table>
@@ -223,7 +219,7 @@ export default function GuideInvestir200000Retraite() {
                   <td>{pct(partFgdrUnSeulCompte)}</td>
                 </tr>
                 <tr>
-                  <td>Poche assurance-vie de {euros(rep.av)}, répartie sur {H.nombreAssureursAv} assureurs</td>
+                  <td>{euros(rep.av)} en assurance-vie, répartis sur {H.nombreAssureursAv} assureurs</td>
                   <td>{euros(parAssureur)} par assureur, sous le plafond de {euros(fgap)}</td>
                   <td>intégralement dans le plafond</td>
                 </tr>
@@ -236,27 +232,27 @@ export default function GuideInvestir200000Retraite() {
             </table>
           </div>
           <p>
-            La répartition entre plusieurs assureurs a un coût en temps et parfois en frais
-            (plusieurs contrats à suivre), et le risque de défaillance reste faible en pratique :
-            la décision se pèse. Pour les modalités, voir{" "}
+            Le risque de défaillance reste faible en pratique, et suivre plusieurs contrats prend du
+            temps, parfois des frais. Pour les {euros(rep.av)} de notre
+            exemple, {H.nombreAssureursAv} assureurs suffisent. Pour les modalités, voir{" "}
             <a href="/guide/assurance-vie-garantie-repartir-plusieurs-contrats">
               notre guide sur la garantie et la répartition entre contrats
             </a>
-            . Certains contrats étrangers reposent sur un autre mécanisme de protection, voir{" "}
+            . Certains contrats étrangers reposent sur un autre mécanisme de protection : voir{" "}
             <a href="/guide/assurance-vie-luxembourgeoise">l'assurance-vie luxembourgeoise</a>.
           </p>
 
           <h2 id="etapes">Comment investir {euros(capital)}, étape par étape ?</h2>
           <ol>
             <li>
-              <strong>Constituer la réserve et fixer le projet</strong> : mois de dépenses, achat
-              prévu, aide à des enfants ; ce qui servira à court terme n'est pas de l'épargne
-              retraite.
+              <strong>Mettre de côté la réserve et l'argent des projets proches.</strong> Quelques
+              mois de dépenses, un achat prévu, une aide à des enfants : ce qui servira à court terme
+              n'est pas de l'épargne retraite.
             </li>
             <li>
               <strong>Estimer le besoin à la retraite</strong> avec{" "}
               <a href="/simulateur-retraite">le simulateur de retraite</a>, pour savoir quel
-              complément est visé.
+              complément vous cherchez.
             </li>
             <li>
               <strong>Lire les plafonds disponibles</strong> : PER (avis d'impôt) et PEA.
@@ -266,8 +262,8 @@ export default function GuideInvestir200000Retraite() {
               plafonds de garantie.
             </li>
             <li>
-              <strong>Ouvrir et alimenter</strong> les enveloppes, en échelonnant les versements
-              exposés aux marchés.
+              <strong>Ouvrir les contrats et verser</strong>, en échelonnant les versements exposés
+              aux marchés.
             </li>
             <li>
               <strong>Désigner les bénéficiaires</strong> de chaque assurance-vie.
@@ -277,33 +273,35 @@ export default function GuideInvestir200000Retraite() {
             </li>
           </ol>
 
-          <h2 id="ordre">Dans quel ordre remplir les enveloppes ?</h2>
+          <h2 id="ordre">Par quel placement commencer ?</h2>
           <p>
-            Il n'existe pas d'ordre universel, mais une logique de priorité se dégage : on remplit
-            d'abord ce qui a un plafond ou un avantage lié au calendrier, puis ce qui est sans
-            plafond.
+            Après la réserve, commencez par les placements qui ont un plafond ou un avantage lié au
+            calendrier. Ceux qui n'ont pas de plafond peuvent attendre.
           </p>
           <ol>
             <li>
-              <strong>La réserve</strong> : disponible, placée sur des supports sans exposition aux marchés financiers (livrets réglementés, par exemple, dans la limite de leurs plafonds).
+              <strong>La réserve</strong>, disponible à tout moment et sans exposition aux marchés
+              financiers (livrets réglementés, par exemple, dans la limite de leurs plafonds).
             </li>
             <li>
-              <strong>Le PER, si la TMI est élevée et le plafond disponible</strong> : le plafond
-              est annuel et propre à chaque conjoint, donc le temps joue. Pour le conjoint qui verse,
+              <strong>Le PER, si la TMI est élevée et le plafond disponible.</strong> Le plafond
+              est annuel et propre à chaque conjoint : mieux vaut s'y prendre tôt. Pour le conjoint
+              qui verse,
               avec {euros(H.revenuNetImposable)} de salaire net imposable, le plafond est de{" "}
               {euros(plafondPer)} (minimum {euros(plancherPer)}) : {euros(rep.per)} se déduisent sur {anneesPer} ans.
             </li>
             <li>
               <strong>Le PEA</strong>, qui a un plafond de versements de {euros(plafondPea)} et
-              dont l'avantage dépend de l'ancienneté de {dureePea} ans : l'ouvrir tôt compte.
+              dont l'avantage fiscal demande {dureePea} ans d'ancienneté. Mieux vaut l'ouvrir tôt.
             </li>
             <li>
-              <strong>L'assurance-vie</strong>, sans plafond, souple et utile à la transmission ;
-              son seuil de {dureeAv} ans compte à partir de l'ouverture.
+              <strong>L'assurance-vie</strong>, sans plafond, avec un argent qui reste accessible et
+              des avantages pour la transmission. Son seuil de {dureeAv} ans se compte à partir de
+              l'ouverture.
             </li>
             <li>
-              <strong>L'immobilier</strong>, en poche limitée si le reste du patrimoine est
-              liquide.
+              <strong>L'immobilier</strong>, pour une part limitée, si vous pouvez récupérer le reste
+              facilement.
             </li>
           </ol>
           <p>
@@ -311,19 +309,18 @@ export default function GuideInvestir200000Retraite() {
             <a href="/guide/per-ou-assurance-vie-selon-age-et-tmi">notre guide dédié</a>.
           </p>
 
-          <h2 id="repartition">Une répartition illustrative sur {euros(capital)}</h2>
+          <h2 id="repartition">Un exemple de répartition sur {euros(capital)}</h2>
           <div className="note">
             <p>
-              Illustration composite, ni recommandation ni projection : aucun rendement n'est
-              supposé, et chaque enveloppe peut perdre de la valeur. La réserve est le reliquat de la
-              somme.
+              Cet exemple n'est pas une recommandation. Aucun rendement n'est supposé, et chacun de
+              ces placements peut perdre de la valeur. La réserve est ce qui reste de la somme.
             </p>
           </div>
           <div className="table-scroll">
             <table>
               <thead>
                 <tr>
-                  <th>Poche</th>
+                  <th>Placement</th>
                   <th>Montant</th>
                   <th>Part</th>
                   <th>Commentaire</th>
@@ -361,24 +358,23 @@ export default function GuideInvestir200000Retraite() {
                   <td>Immobilier (SCPI)</td>
                   <td>{euros(rep.immo)}</td>
                   <td>{poids(rep.immo)}</td>
-                  <td>poche limitée, horizon long, frais d'entrée élevés</td>
+                  <td>part limitée, horizon long, frais d'entrée élevés</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p>
-            Cette répartition place {euros(rep.per)} sur le PER, qui ne se versent pas en une
-            fois : l'année du versement, une partie de la somme attend sur un support disponible, ce
-            qui retarde l'investissement du solde. À {H.age} ans, un PER ouvert maintenant sert
-            surtout si la TMI de sortie est inférieure à celle d'entrée ; sinon, l'avantage tend vers
-            zéro.
+            Les {euros(rep.per)} destinés au PER ne se versent pas en une fois. Une partie attend donc
+            sur un support disponible, ce qui retarde son investissement. À {H.age} ans, un PER ouvert
+            maintenant sert surtout si la TMI de sortie est inférieure à celle d'entrée. Si elle est
+            la même, l'avantage tend vers zéro.
           </p>
 
           <h2 id="immo">Immobilier ou financier : que comparer ?</h2>
           <p>
-            Les deux ne s'opposent pas, mais ne jouent pas le même rôle : l'immobilier ajoute de
-            la diversification et des revenus potentiels, le financier de la liquidité. Voici le
-            coût d'entrée pour {euros(m)} placés.
+            Vous pouvez avoir les deux. L'immobilier diversifie et peut rapporter des loyers ; les
+            placements financiers se revendent plus vite. La première différence se voit à l'achat,
+            ici pour {euros(m)} placés.
           </p>
           <div className="table-scroll">
             <table>
@@ -409,14 +405,14 @@ export default function GuideInvestir200000Retraite() {
             </table>
           </div>
           <p>
-            Lecture : le coût d'entrée de l'immobilier est nettement supérieur à celui d'un
-            ETF en PEA, mais il ne dit rien des rendements ou des risques, qui diffèrent. L'ETF
-            ajoute des frais courants annuels de {pct(etf.min)} à {pct(etf.max)} ; l'immobilier de
-            gestion, de vacance et de travaux. Un seul bien de {euros(m)} représenterait déjà{" "}
-            {pct(pcImmoUnBien)} du capital : la concentration est le vrai sujet. Voir{" "}
+            L'immobilier coûte nettement plus cher à l'entrée qu'un ETF en PEA. Cela ne dit rien des
+            rendements ni des risques, qui diffèrent. Il faut aussi compter, chaque année, des frais
+            courants de {pct(etf.min)} à {pct(etf.max)} pour l'ETF, et pour l'immobilier la gestion,
+            la vacance et les travaux. Surtout, un seul bien de {euros(m)} représenterait déjà{" "}
+            {pct(pcImmoUnBien)} du capital. Voir{" "}
             <a href="/guide/immobilier-et-retraite-guide-complet">le guide complet immobilier et retraite</a>,{" "}
-            <a href="/guide/scpi-assurance-vie-ou-per">SCPI en assurance-vie ou en PER</a> et, à titre
-            d'information, l'analyse dédiée aux SCPI du site partenaire du réseau{" "}
+            <a href="/guide/scpi-assurance-vie-ou-per">SCPI en assurance-vie ou en PER</a> et
+            l'analyse dédiée aux SCPI du site partenaire du réseau{" "}
             <a href="https://scpirentable.fr" target="_blank" rel="noopener">
               scpirentable.fr
             </a>
@@ -432,7 +428,7 @@ export default function GuideInvestir200000Retraite() {
             <table>
               <thead>
                 <tr>
-                  <th>Enveloppe</th>
+                  <th>Placement</th>
                   <th>Calcul</th>
                   <th>Impôt et prélèvements</th>
                 </tr>
@@ -470,11 +466,14 @@ export default function GuideInvestir200000Retraite() {
             </table>
           </div>
           <p>
-            Le PER paraît le plus lourd à la sortie parce que ses versements ont été déduits à
-            l'entrée : la comparaison se fait sur l'ensemble de la vie du plan, pas sur la seule
-            sortie. L'immobilier locatif relève d'une autre logique : revenus fonciers au barème,
-            majorés de prélèvements sociaux de {pct(FISCALITE.prelevementsSociaux.immobilier)}, et
-            plus-value à la revente. Les modalités du PER sont détaillées dans{" "}
+            Le PER est le plus taxé à la sortie parce que ses versements ont été déduits à l'entrée.
+            Pour le comparer aux autres, tenez compte de l'économie d'impôt obtenue au moment de
+            verser.
+          </p>
+          <p>
+            L'immobilier locatif est imposé autrement : les revenus fonciers passent au barème,
+            avec {pct(FISCALITE.prelevementsSociaux.immobilier)} de prélèvements sociaux en plus, et
+            la plus-value suit ses propres règles à la revente. Les modalités du PER sont détaillées dans{" "}
             <a href="/guide/fiscalite-sortie-per">la fiscalité de sortie du PER</a>, et l'ordre
             de retrait dans{" "}
             <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a>. Les taux
@@ -483,32 +482,38 @@ export default function GuideInvestir200000Retraite() {
 
           <h2 id="transmission">Et la transmission ?</h2>
           <p>
-            L'assurance-vie est l'enveloppe la plus utilisée pour transmettre : pour les primes
-            versées avant 70 ans, un abattement de {euros(abattAv)} s'applique par bénéficiaire. Pour{" "}
-            {H.nombreEnfants} enfants, cela représente {euros(capaciteAv)}, bien au-delà de la poche
-            de {euros(rep.av)} de l'illustration. La donation offre un autre levier : un abattement
+            L'assurance-vie est le placement le plus utilisé pour transmettre. Pour les primes
+            versées avant 70 ans, un abattement de {euros(abattAv)} s'applique par bénéficiaire. Avec{" "}
+            {H.nombreEnfants} enfants, cela représente {euros(capaciteAv)}, bien plus que
+            les {euros(rep.av)} de notre exemple.
+          </p>
+          <p>
+            Vous pouvez aussi donner de votre vivant : l'abattement est
             de {euros(TRANSMISSION.abattementDonationParEnfant)} par parent et par enfant, renouvelable
             tous les {TRANSMISSION.renouvellementDonationAnnees} ans, soit {euros(capaciteDonation)} pour{" "}
             {H.nombreEnfants} enfants et un parent. Le PEA, lui, est clôturé au décès et réintégré
             à la succession. Voir{" "}
             <a href="/guide/donation-ou-assurance-vie-transmission">donation ou assurance-vie</a> et{" "}
             <a href="/guide/epargne-retraite-en-couple-et-transmission">l'épargne retraite en couple</a>.
-            Les règles dépendent de la situation familiale : à examiner cas par cas.
+            Le résultat dépend de votre situation familiale, à commencer par le nombre d'enfants.
           </p>
 
           <h2 id="documents">Documents, délais et check-list</h2>
           <p>
             Pour {euros(capital)}, l'organisme demande un justificatif d'origine des fonds (acte de
-            vente, attestation notariale). Comptez de quelques jours à quelques semaines par
-            enveloppe, et plus si un bien immobilier est concerné.
+            vente, attestation notariale). Chaque ouverture prend de quelques jours à quelques
+            semaines, et plus si un bien immobilier est concerné.
+          </p>
+          <p>
+            Avant de signer, vérifiez que :
           </p>
           <ul>
-            <li>La réserve et le projet de court terme sont isolés de l'épargne retraite.</li>
-            <li>Aucun établissement ne détient plus que son plafond de garantie sans que ce soit un choix assumé.</li>
-            <li>Le plafond PER et le plafond PEA ont été lus avant de décider.</li>
-            <li>Les frais de chaque enveloppe sont chiffrés pour la somme réellement placée.</li>
-            <li>Les clauses bénéficiaires sont rédigées pour chaque contrat.</li>
-            <li>L'immobilier ne dépasse pas la part qu'on accepterait de voir immobilisée.</li>
+            <li>la réserve et l'argent des projets proches sont à part de l'épargne retraite ;</li>
+            <li>aucun établissement ne détient plus que son plafond de garantie, ou alors vous l'avez décidé en connaissance de cause ;</li>
+            <li>vous connaissez votre plafond PER et votre plafond PEA ;</li>
+            <li>les frais de chaque contrat sont chiffrés pour la somme réellement placée ;</li>
+            <li>la clause bénéficiaire est rédigée pour chaque contrat ;</li>
+            <li>l'immobilier ne dépasse pas la part que vous accepteriez de voir bloquée.</li>
           </ul>
 
           <h2 id="tableau">Quand ça vaut le coup, quand éviter</h2>
@@ -516,7 +521,7 @@ export default function GuideInvestir200000Retraite() {
             <table>
               <thead>
                 <tr>
-                  <th>Cette démarche vaut le coup si…</th>
+                  <th>Investir ainsi vaut le coup si…</th>
                   <th>Mieux vaut éviter ou différer si…</th>
                 </tr>
               </thead>
@@ -531,10 +536,10 @@ export default function GuideInvestir200000Retraite() {
                 </tr>
                 <tr>
                   <td>l'horizon dépasse {dureePea} à {dureeAv} ans pour PEA et assurance-vie</td>
-                  <td>un projet, comme un achat, mobilisera la somme à court terme</td>
+                  <td>vous aurez besoin de la somme à court terme, pour un achat par exemple</td>
                 </tr>
                 <tr>
-                  <td>l'immobilier reste une poche parmi d'autres</td>
+                  <td>l'immobilier reste un placement parmi d'autres</td>
                   <td>un seul bien ou une seule SCPI concentrerait le capital</td>
                 </tr>
                 <tr>
@@ -548,26 +553,27 @@ export default function GuideInvestir200000Retraite() {
           <h2 id="pieges">Pièges fréquents</h2>
           <ul>
             <li>
-              <strong>Tout placer chez un seul établissement</strong> par commodité : les garanties
-              sont plafonnées.
+              <strong>Tout placer chez un seul établissement</strong> par commodité, alors que les
+              garanties sont plafonnées.
             </li>
             <li>
-              <strong>Confondre garantie et rendement :</strong> la garantie ne couvre pas les
+              <strong>Se croire protégé d'une baisse.</strong> La garantie légale ne couvre pas les
               baisses de marché.
             </li>
             <li>
               <strong>Verser le PER en une fois</strong> sans regarder le plafond annuel.
             </li>
             <li>
-              <strong>Surpondérer l'immobilier</strong> après une vente : le capital devient
-              illiquide.
+              <strong>Remettre trop d'argent dans l'immobilier</strong> après une vente. Le capital
+              devient difficile à récupérer.
             </li>
             <li>
-              <strong>Négliger la clause bénéficiaire :</strong> elle conditionne la transmission.
+              <strong>Négliger la clause bénéficiaire.</strong> C'est elle qui désigne qui recevra
+              l'argent.
             </li>
             <li>
-              <strong>Payer des frais élevés sans les chiffrer</strong> : ils pèsent davantage sur
-              un capital qui reste investi longtemps.
+              <strong>Payer des frais élevés sans les chiffrer.</strong> Plus le capital reste
+              investi longtemps, plus ils pèsent.
             </li>
           </ul>
 
@@ -575,39 +581,40 @@ export default function GuideInvestir200000Retraite() {
 
           <h3>Comment investir 200 000 euros pour sa retraite ?</h3>
           <p>
-            Isolez d'abord la réserve et les projets de court terme, lisez vos plafonds PER et
-            PEA, répartissez le reste entre plusieurs enveloppes et plusieurs établissements, puis
-            ajoutez une poche immobilière limitée si votre patrimoine reste liquide. Il n'existe
-            pas de répartition type.
+            Mettez d'abord à part la réserve et l'argent des projets proches. Vérifiez vos plafonds
+            PER et PEA, puis répartissez le reste entre plusieurs placements et plusieurs
+            établissements. Ajoutez un peu d'immobilier si le reste de votre argent est facile à
+            récupérer.
           </p>
 
           <h3>Dans quoi investir 200 000 euros ?</h3>
           <p>
-            Dans plusieurs enveloppes plutôt qu'une seule : PER selon la TMI, PEA pour
-            l'horizon long, assurance-vie pour la souplesse et la transmission, immobilier en poche
-            limitée. Le bon dosage dépend de votre âge et de votre tolérance au risque.
+            Dans plusieurs placements : le PER si votre TMI est élevée, le PEA pour le long terme,
+            l'assurance-vie pour garder l'argent accessible et transmettre, l'immobilier pour une
+            part limitée. Le dosage dépend de votre âge et des baisses que vous pouvez supporter.
           </p>
 
           <h3>Que faire de 200 000 euros pour la retraite à 60 ans ?</h3>
           <p>
-            À l'approche du départ, la liquidité prend du poids et l'horizon des enveloppes
-            compte : une assurance-vie ouverte maintenant atteint {dureeAv} ans plus tard qu'un
-            contrat ancien. Consultez aussi{" "}
+            À l'approche du départ, gardez une plus grande part disponible. Si vous avez déjà une
+            assurance-vie, regardez sa date d'ouverture : elle atteindra ses {dureeAv} ans avant un
+            contrat ouvert aujourd'hui. Consultez aussi{" "}
             <a href="/guide/assurance-vie-a-60-ans-ou-a-la-retraite">l'assurance-vie à 60 ans</a>.
           </p>
 
           <h3>Investir 200 000 euros en bourse : est-ce raisonnable ?</h3>
           <p>
-            Une part en actions peut se justifier sur un horizon long, mais en placer la totalité
-            expose à des baisses importantes. Le PEA est limité à {euros(plafondPea)} de versements :
-            au-delà, assurance-vie ou compte-titres.
+            Une part en actions peut se justifier sur un horizon long, mais tout y placer expose à
+            des baisses importantes. Le PEA est limité à {euros(plafondPea)} de versements. Au-delà,
+            il reste l'assurance-vie ou le compte-titres.
           </p>
 
           <h3>Investir 200 000 euros dans l'immobilier : bonne idée pour la retraite ?</h3>
           <p>
-            L'immobilier peut compléter les revenus, mais la totalité sur un seul bien concentre le
-            risque, avec des frais d'entrée et une liquidité faible. Voir{" "}
-            <a href="/strategies/immobilier-retraite">la stratégie immobilier et retraite</a>.
+            Pour une partie, pourquoi pas : l'immobilier peut compléter les revenus. Mettre la
+            totalité dans un seul bien concentre le risque, avec des frais d'entrée et une revente
+            lente. Voir{" "}
+            <a href="/strategies/immobilier-retraite">notre page sur l'immobilier et la retraite</a>.
           </p>
 
           <h3>Les 200 000 euros sont-ils garantis ?</h3>
@@ -619,47 +626,45 @@ export default function GuideInvestir200000Retraite() {
 
           <h3>Faut-il répartir sur plusieurs assurances-vie ?</h3>
           <p>
-            C'est une piste pour rester sous le plafond de garantie par assureur, au prix d'un suivi
-            accru et de frais éventuels. À {euros(rep.av)} de poche, {assureursNecessaires} assureurs
-            suffisent pour rester sous {euros(fgap)} chacun (reste hors plafond avec un seul :{" "}
-            {euros(resteAvant)}).
+            Oui, si vous voulez rester sous le plafond de garantie par assureur et acceptez de suivre
+            plusieurs contrats, avec des frais éventuels. Pour {euros(rep.av)}, {assureursNecessaires}{" "}
+            assureurs suffisent à rester sous {euros(fgap)} chacun. Avec un seul,{" "}
+            {euros(resteAvant)} dépasseraient le plafond.
           </p>
 
           <h3>Peut-on transmettre 200 000 euros à ses enfants sans impôt ?</h3>
           <p>
-            Cela dépend de l'enveloppe et du mode de transmission. En donation en ligne directe,
-            l'abattement est de {euros(TRANSMISSION.abattementDonationParEnfant)} par parent et par
+            C'est possible dans la limite des abattements. En donation en ligne directe, l'abattement
+            est de {euros(TRANSMISSION.abattementDonationParEnfant)} par parent et par
             enfant, renouvelable tous les {TRANSMISSION.renouvellementDonationAnnees} ans ; en
             assurance-vie, un abattement de {euros(TRANSMISSION.abattementSuccessionAvParBeneficiaire)}{" "}
             par bénéficiaire s'applique aux primes versées avant 70 ans (barèmes en vigueur en {maj}).
-            Au-delà, des droits peuvent être dus : la simulation relève d'un notaire ou d'un
+            Au-delà, des droits peuvent être dus : faites faire la simulation par un notaire ou un
             conseiller.
           </p>
 
           <h3>Faut-il verser une partie des 200 000 euros sur un PER ?</h3>
           <p>
-            Seulement si la déduction est utile à votre tranche d'imposition et si le plafond
-            disponible la permet : l'avantage est un report d'impôt, car les sommes déduites sont
-            imposées à la sortie et bloquées jusqu'à la retraite, sauf cas de déblocage anticipé.
+            Seulement si la déduction est utile à votre tranche d'imposition et si votre plafond le
+            permet. L'impôt est reporté : les sommes déduites sont imposées à la sortie. Elles sont
+            aussi bloquées jusqu'à la retraite, sauf cas de déblocage anticipé.
             Voir <a href="/guide/faut-il-ouvrir-un-per">faut-il ouvrir un PER ?</a>
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Avant de décider</h2>
           <p>
-            Avec {euros(capital)}, la diversification est d'abord une affaire d'établissements et
-            d'enveloppes : la réserve isolée, le PER dans la limite du plafond, le PEA tôt, l'assurance-vie
-            répartie, l'immobilier en poche limitée. La sortie et la transmission se préparent dès
-            l'entrée, parce que les enveloppes n'ont ni la même fiscalité ni le même sort au décès.
+            Pensez à la sortie et à la transmission dès l'ouverture des contrats : un PER, un PEA et
+            une assurance-vie ne sont pas imposés de la même façon et n'ont pas le même sort au décès.
           </p>
           <p>
-            Pour la vue d'ensemble, voir{" "}
+            Si vous n'avez pas encore estimé votre future pension, commencez par{" "}
             <a href="/guide/preparer-sa-retraite-guide-complet">le guide complet pour préparer sa
-            retraite</a>. Pour confronter ces pistes à votre situation, le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à poser le
-            cadre avant de décider.
+            retraite</a>. Si la somme est déjà sur votre compte, nous pouvons regarder ensemble la
+            répartition pendant un{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>.
           </p>
 
-          <h2 id="aller-plus-loin">Pour aller plus loin</h2>
+          <h2 id="aller-plus-loin">À lire aussi</h2>
           <ul>
             <li><a href="/guide/investir-100000-euros-pour-la-retraite">Investir 100 000 € pour la retraite</a></li>
             <li><a href="/guide/meilleure-enveloppe-retraite">Quelle enveloppe pour sa retraite : comparatif</a></li>
@@ -682,19 +687,17 @@ export default function GuideInvestir200000Retraite() {
 
           <div className="note">
             <p>
-              Cette analyse est générale et ne constitue pas un conseil personnalisé : elle se
-              limite à une piste de réflexion à examiner cas par cas. Les plafonds de garantie,
-              taux et règles cités sont ceux en vigueur en {maj} et peuvent évoluer. Le cas est un
-              composite pédagogique, sans lien avec une situation réelle, et aucun rendement n'est
-              promis. Tout investissement comporte un risque de perte en capital ; les performances
-              passées ne préjugent pas des performances futures.
+              Cette analyse est générale et ne constitue pas un conseil personnalisé : nous ne
+              connaissons ni vos revenus, ni vos contrats, ni vos projets. Les plafonds de garantie,
+              taux et règles cités sont ceux en vigueur en {maj} et peuvent évoluer. Tout
+              investissement comporte un risque de perte en capital ; les performances passées ne
+              préjugent pas des performances futures.
             </p>
           </div>
           <p>
-            Pour situer ces choix dans une démarche globale, consultez la page{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>, puis estimez
-            votre besoin avec le <a href="/simulateur-retraite">simulateur retraite</a>. Selon votre
-            statut, les règles et plafonds diffèrent : voir nos espaces{" "}
+            La page <a href="/retraite-par-capitalisation">retraite par capitalisation</a> présente
+            l'ensemble du sujet, et le <a href="/simulateur-retraite">simulateur retraite</a> estime
+            votre besoin. Les règles et plafonds changent avec le statut : voir nos espaces{" "}
             <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
             <a href="/professions-liberales">professions libérales</a>.
           </p>
@@ -702,7 +705,7 @@ export default function GuideInvestir200000Retraite() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="À 200 000 €, la répartition se décide selon vos plafonds, votre horizon et votre transmission." />
+      <CtaBanner title="200 000 € à placer pour la retraite ? Parlons de la répartition." />
     </>
   );
 }

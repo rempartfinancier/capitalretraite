@@ -1,6 +1,6 @@
 // FAQ de la page « Droits à la retraite futurs : incertitudes et vérifications ».
 // Les chiffres viennent de hypotheses.js ; le même tableau alimente la FAQ visible et le JSON-LD.
-import { V5_COR, V5_LOI, V5_DANGER_COR_VARIANTES, V8_INCERTITUDE_ILLUSTRATION, euros, pct } from "../../components/hypotheses.js";
+import { V5_COR, V5_LOI, V8_INCERTITUDE_ILLUSTRATION, euros, pct } from "../../components/hypotheses.js";
 import { valeurReelle } from "../capitalisation-calculs.js";
 
 const [PROD_BAS, PROD_REF, PROD_HAUT] = V5_COR.scenariosProductivite;
@@ -20,7 +20,7 @@ export const FAQ = [
   },
   {
     q: "L'âge de départ à la retraite peut-il encore changer ?",
-    a: `Oui, il a déjà été modifié par plusieurs lois. Selon la loi de financement de la sécurité sociale pour 2026 (article ${V5_LOI.lfss2026Article}), la montée en charge de la réforme de 2023 est suspendue jusqu'au 1er janvier 2028. Le COR retient un âge moyen de départ de ${V5_COR.ageDepartMoyen[2025].toLocaleString("fr-FR")} ans en 2025, puis ${V5_COR.ageDepartMoyen.apres2040.toLocaleString("fr-FR")} ans à partir des années 2040.`,
+    a: `Oui, plusieurs lois l'ont déjà modifié. Selon la loi de financement de la sécurité sociale pour 2026 (article ${V5_LOI.lfss2026Article}), la montée en charge de la réforme de 2023 est suspendue jusqu'au 1er janvier 2028. Le COR retient un âge moyen de départ de ${V5_COR.ageDepartMoyen[2025].toLocaleString("fr-FR")} ans en 2025, puis ${V5_COR.ageDepartMoyen.apres2040.toLocaleString("fr-FR")} ans à partir des années 2040.`,
   },
   {
     q: "Que sont les scénarios du COR ?",
@@ -28,11 +28,11 @@ export const FAQ = [
   },
   {
     q: "Les projections du COR sont-elles fiables ?",
-    a: `Ce sont des projections conditionnelles, pas des prévisions. Le déficit projeté pour 2070 est passé de ${V5_COR.coR2025Solde2070PtPib.toLocaleString("fr-FR")} point de PIB (rapport de juin 2025) à ${V5_COR.soldeProjetePtPib[2070].toLocaleString("fr-FR")} points (juin 2026), notamment à cause de nouvelles hypothèses démographiques. Elles évoluent à chaque rapport.`,
+    a: `Elles sont sérieuses, mais elles ne valent que si leurs hypothèses se réalisent. Le déficit projeté pour 2070 est passé de ${V5_COR.coR2025Solde2070PtPib.toLocaleString("fr-FR")} point de PIB (rapport de juin 2025) à ${V5_COR.soldeProjetePtPib[2070].toLocaleString("fr-FR")} points (juin 2026), notamment à cause de nouvelles hypothèses démographiques.`,
   },
   {
     q: "Que se passe-t-il si les pensions sont moins revalorisées que l'inflation ?",
-    a: `Le pouvoir d'achat diminue progressivement. Si une pension de ${euros(1000)} est revalorisée chaque année ${SOUS} point sous l'inflation, elle ne vaut plus que ${euros(VALEUR_SOUS_INDEXATION)} d'aujourd'hui après ${ANNEES} ans. Hypothèse illustrative : la règle d'indexation est fixée par la loi et peut changer.`,
+    a: `Vous perdez du pouvoir d'achat, un peu chaque année. Si une pension de ${euros(1000)} est revalorisée chaque année ${SOUS} point sous l'inflation, elle ne vaut plus que ${euros(VALEUR_SOUS_INDEXATION)} d'aujourd'hui après ${ANNEES} ans. C'est une hypothèse de calcul : la règle d'indexation est fixée par la loi et peut changer.`,
   },
   {
     q: "Comment vérifier ma carrière sur info-retraite.fr ?",
@@ -40,6 +40,6 @@ export const FAQ = [
   },
   {
     q: "Faut-il épargner pour compenser l'incertitude sur ses droits ?",
-    a: "Une épargne personnelle ajoute une source de revenu qui ne dépend pas des règles de retraite, mais elle expose à d'autres risques : marché, inflation, frais, longévité. Elle ne remplace pas la pension. Cela dépend de votre situation : un bilan retraite permet d'en discuter sans engagement.",
+    a: "C'est utile si une pension un peu plus faible que prévu ne couvrait plus vos dépenses. L'épargne ajoute un revenu qui ne dépend pas des règles de retraite, avec d'autres risques : marché, inflation, frais, longévité. Elle ne remplace pas la pension. Commencez par une réserve disponible et par l'estimation de vos droits.",
   },
 ];

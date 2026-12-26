@@ -94,35 +94,35 @@ const psAv = FISCALITE.prelevementsSociaux.assuranceVie;
 export const FAQ = [
   {
     q: "Quels sont les inconvénients de la retraite par capitalisation ?",
-    a: `Les principaux sont le risque de marché (le capital peut baisser), le risque de séquence juste avant le départ, l'inflation, la longévité (le capital peut s'épuiser), les frais, l'illiquidité de certaines enveloppes comme le PER, la fiscalité qui change et l'absence de mutualisation : l'épargnant porte seul tous ces risques. Le tableau de ce guide indique, pour chacun, une parade et sa limite.`,
+    a: `Le capital peut baisser, et une chute juste avant le départ pèse plus que les autres. L'inflation et les frais le grignotent, il peut s'épuiser si vous vivez longtemps, et l'argent d'un PER est bloqué. La fiscalité peut aussi changer. L'épargnant porte seul tous ces risques, sans mutualisation. Le tableau de ce guide indique, pour chacun, comment le réduire et jusqu'où.`,
   },
   {
     q: "Quels sont les risques de la retraite par capitalisation ?",
-    a: `Le risque central est que le capital disponible au départ soit plus faible que prévu, ou qu'il dure moins longtemps que la retraite. Dans notre exemple de ${euros(vers)} par mois pendant ${an} ans, le capital va de ${euros(sensib[0].cap)} à ${euros(sensib[2].cap)} selon le rendement brut supposé (${pct(sensib[0].brut)} à ${pct(sensib[2].brut)}) : l'écart est un risque, pas une prévision.`,
+    a: `Le capital disponible au départ peut être plus faible que prévu, ou durer moins longtemps que la retraite. Dans notre exemple de ${euros(vers)} par mois pendant ${an} ans, il va de ${euros(sensib[0].cap)} à ${euros(sensib[2].cap)} selon le rendement brut supposé (${pct(sensib[0].brut)} à ${pct(sensib[2].brut)}).`,
   },
   {
     q: "Peut-on perdre de l'argent avec la retraite par capitalisation ?",
-    a: `Oui. Les supports en actions et en immobilier peuvent baisser, y compris l'année du départ, et les supports garantis en capital peuvent perdre en pouvoir d'achat : avec ${pct(infl)} d'inflation par an, ${euros(capNet)} n'achètent plus que ${euros(capReel)} de biens d'aujourd'hui au bout de ${an} ans. Une perte totale est improbable sur un portefeuille diversifié, mais une perte en capital temporaire ou durable est possible.`,
+    a: `Oui. Les placements en actions et en immobilier peuvent baisser, y compris l'année du départ. Les supports garantis en capital peuvent perdre en pouvoir d'achat : avec ${pct(infl)} d'inflation par an, ${euros(capNet)} n'achètent plus que ${euros(capReel)} de biens d'aujourd'hui au bout de ${an} ans. Une perte totale est improbable sur un portefeuille diversifié, une perte partielle, temporaire ou durable, reste possible.`,
   },
   {
     q: "Le blocage du PER est-il un inconvénient de la capitalisation ?",
-    a: `Pour l'essentiel oui : le PER est conçu pour une sortie à l'âge de la retraite, avec des déblocages anticipés limités aux cas prévus par la loi (achat de la résidence principale, accidents de la vie comme l'invalidité, le décès du conjoint ou le surendettement). Ce n'est pas un compte disponible à tout moment, ce qui est un avantage de discipline et un inconvénient de souplesse.`,
+    a: `Oui, si vous risquez d'avoir besoin de l'argent. Le PER est conçu pour une sortie à l'âge de la retraite, avec des déblocages anticipés limités aux cas prévus par la loi (achat de la résidence principale, accidents de la vie comme l'invalidité, le décès du conjoint ou le surendettement). Le blocage aide en revanche à ne pas toucher à son épargne.`,
   },
   {
     q: "La retraite par capitalisation protège-t-elle de l'inflation ?",
-    a: `Pas automatiquement. Un support en actions ou immobilier peut suivre l'inflation à long terme sans garantie, un support garanti en capital peut la subir. Avec ${pct(infl)} d'inflation annuelle (hypothèse d'école), un capital de ${euros(capNet)} perd ${euros(pertePouvoir)} de pouvoir d'achat en ${an} ans. C'est pourquoi on compare toujours un rendement net de frais et d'inflation.`,
+    a: `Pas automatiquement. Un placement en actions ou en immobilier peut suivre l'inflation à long terme, sans garantie ; un support garanti en capital peut la subir. Avec ${pct(infl)} d'inflation annuelle (hypothèse), un capital de ${euros(capNet)} perd ${euros(pertePouvoir)} de pouvoir d'achat en ${an} ans. Comparez donc toujours des rendements nets de frais et d'inflation.`,
   },
   {
     q: "Que se passe-t-il si je vis plus longtemps que mon capital ?",
-    a: `C'est le risque de longévité : le capital s'épuise si les retraits dépassent ce qu'il peut soutenir. Avec ${euros(capNet)} placés à ${pct(tauxRetraite)}, la rente mensuelle soutenable passe de ${euros(rente25)} sur ${longevite[0].duree} ans à ${euros(rente35)} sur ${longevite[longevite.length - 1].duree} ans. Une rente viagère couvre ce risque, au prix de la perte de liquidité sur la partie convertie.`,
+    a: `Le capital s'épuise et il ne reste que vos pensions. Avec ${euros(capNet)} placés à ${pct(tauxRetraite)}, la rente mensuelle soutenable passe de ${euros(rente25)} sur ${longevite[0].duree} ans à ${euros(rente35)} sur ${longevite[longevite.length - 1].duree} ans. Une rente viagère couvre ce risque de longévité, mais vous ne disposez plus librement de la partie convertie.`,
   },
   {
     q: "Quel est l'effet des frais sur un plan de retraite par capitalisation ?",
-    a: `Les frais s'appliquent chaque année sur l'encours, donc leur effet se cumule. Pour ${euros(vers)} par mois pendant ${an} ans à ${pct(brut)} brut, des frais annuels de ${pct(fraisBas.frais)} laissent ${euros(fraisBas.cap)} contre ${euros(fraisHaut.cap)} avec ${pct(fraisHaut.frais)} : ${euros(fraisBas.cap - fraisHaut.cap)} d'écart pour le même effort d'épargne, avant impôt.`,
+    a: `Les frais sont prélevés chaque année sur l'encours, donc leur effet se cumule. Pour ${euros(vers)} par mois pendant ${an} ans à ${pct(brut)} brut, il reste ${euros(fraisBas.cap)} avec des frais annuels de ${pct(fraisBas.frais)}, contre ${euros(fraisHaut.cap)} avec ${pct(fraisHaut.frais)} : ${euros(fraisBas.cap - fraisHaut.cap)} d'écart pour le même effort d'épargne, avant impôt.`,
   },
   {
     q: "La retraite par capitalisation est-elle réservée à ceux qui ont de gros revenus ?",
-    a: `Elle est d'autant plus accessible que la capacité d'épargne est élevée et précoce. Pour viser ${euros(e1000.rente)} par mois pendant ${dureeRetraite} ans, il faut un capital de ${euros(e1000.capCible)} : environ ${euros(e1000.v20)} par mois pendant ${an} ans, ou ${euros(e1000.v30)} pendant 30 ans, selon nos hypothèses. C'est un effort inégalement supportable.`,
+    a: `Non, mais elle profite davantage à ceux qui épargnent tôt et beaucoup. Pour viser ${euros(e1000.rente)} par mois pendant ${dureeRetraite} ans, il faut un capital de ${euros(e1000.capCible)} : environ ${euros(e1000.v20)} par mois pendant ${an} ans, ou ${euros(e1000.v30)} pendant 30 ans, selon nos hypothèses. Beaucoup de foyers ne peuvent pas fournir cet effort.`,
   },
 ];
 
@@ -139,11 +139,11 @@ export default function GuideInconvenientsCapitalisation() {
       />
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide · Retraite par capitalisation · Limites et risques</span>
+          <span className="eyebrow">Guide</span>
           <h1>Inconvénients et risques de la retraite par capitalisation</h1>
           <p className="sub">
-            Ce que les promoteurs ne disent pas, ce que les détracteurs exagèrent : dix risques
-            passés en revue, avec un exemple chiffré, les parades possibles et leurs limites.
+            Dix risques passés en revue, avec un exemple chiffré, les moyens de les réduire et leurs
+            limites.
           </p>
           <DatesPage publie={H.publie} modifie={H.modifie} />
         </div>
@@ -154,21 +154,19 @@ export default function GuideInconvenientsCapitalisation() {
             la retraite par capitalisation fait porter à l'épargnant seul le risque de marché, de
             séquence, d'inflation, de longévité, de frais et de changement fiscal. Pour{" "}
             {euros(vers)} par mois pendant {an} ans, le capital va de {euros(sensib[0].cap)} à{" "}
-            {euros(sensib[2].cap)} selon le rendement supposé. Chaque risque a une parade, aucune
-            n'est totale.
+            {euros(sensib[2].cap)} selon le rendement supposé. On peut réduire chacun de ces risques,
+            sans en supprimer aucun.
           </EnBref>
 
           <p>
-            Prenons un cas composite, sans lien avec une personne réelle : un cadre de 50 ans
-            lit partout que « la capitalisation, c'est l'avenir » et, ailleurs, que « c'est un
-            pari dangereux ». Les deux discours omettent l'essentiel. La capitalisation n'est ni
-            miraculeuse ni risquée par nature : elle déplace les risques de la collectivité vers
-            l'épargnant. Ce guide les liste, les chiffre quand c'est possible, et indique pour
+            Vous avez sans doute lu que « la capitalisation, c'est l'avenir » et, ailleurs, que
+            « c'est un pari dangereux ». Dans les faits, elle déplace les risques de la collectivité
+            vers l'épargnant. Ce guide les liste, les chiffre quand c'est possible, et indique pour
             chacun ce qui peut l'atténuer et jusqu'où. Pour la vue d'ensemble, voir{" "}
             <a href="/guide/retraite-par-capitalisation-guide-complet">
               le guide complet de la retraite par capitalisation
             </a>{" "}
-            et <a href="/retraite-par-capitalisation">la page dédiée à la capitalisation</a>.
+            et <a href="/retraite-par-capitalisation">tous nos guides sur la capitalisation</a>.
           </p>
 
           <Sommaire
@@ -180,21 +178,21 @@ export default function GuideInconvenientsCapitalisation() {
               ["frais", "Combien les frais retirent-ils sur 20 ans ?"],
               ["illiquidite", "Un PER est-il bloqué, et la fiscalité peut-elle changer ?"],
               ["acces", "La capitalisation est-elle accessible à tous ?"],
-              ["verites", "Que taisent les promoteurs, qu'exagèrent les détracteurs ?"],
+              ["verites", "Que valent les arguments pour et contre ?"],
               ["inadapte", "Pour qui la capitalisation est-elle inadaptée ?"],
               ["inconnu", "Que ne savons-nous pas ?"],
-              ["erreurs", "Quelles erreurs éviter, et avec quelle check-list ?"],
+              ["erreurs", "Quelles erreurs éviter ?"],
               ["faq", "Questions fréquentes"],
-              ["synthese", "Que retenir de notre analyse ?"],
+              ["synthese", "Ce que nous retenons"],
             ]}
           />
 
           <h2 id="inconvenients">Quels sont les inconvénients de la retraite par capitalisation ?</h2>
           <Reponse>
-            Ils tiennent à un point : l'épargnant est seul. Il porte le risque de marché, de
-            séquence, d'inflation et de longévité, paie des frais, subit une liquidité parfois
-            limitée et une fiscalité modifiable, sans mutualisation avec les autres. Chaque
-            risque peut être réduit, jamais supprimé : le tableau ci-dessous les résume.
+            L'épargnant est seul. Il porte le risque de marché, de séquence, d'inflation et de
+            longévité, paie des frais, ne peut pas toujours récupérer son argent et dépend d'une
+            fiscalité modifiable, sans mutualisation avec les autres. Chaque risque peut être
+            réduit, aucun ne disparaît complètement.
           </Reponse>
           <Definition terme="Retraite par capitalisation">
             mode de financement de la retraite dans lequel chacun constitue, par ses versements
@@ -234,25 +232,25 @@ export default function GuideInconvenientsCapitalisation() {
                 "Frais",
                 "L'épargnant, chaque année",
                 "Comparer les frais totaux, supports peu coûteux",
-                "Les frais bas existent mais demandent de les chercher et de gérer soi-même",
+                "Il faut chercher les contrats à frais bas, et souvent gérer soi-même",
               ],
               [
                 "Illiquidité (PER, immobilier, SCPI)",
                 "L'épargnant (argent non disponible)",
-                "Garder une épargne de précaution hors enveloppe retraite",
-                "Une épargne de précaution ne rapporte presque rien : c'est un coût d'opportunité",
+                "Garder une épargne de précaution hors placements retraite",
+                "Une épargne de précaution ne rapporte presque rien",
               ],
               [
                 "Fiscalité mouvante",
                 "L'épargnant (règles qui changent)",
-                "Répartir entre enveloppes de fiscalité différente",
+                "Répartir entre des placements imposés différemment",
                 "Aucune répartition ne protège d'un changement général de règles",
               ],
               [
                 "Comportement (vendre en panique, attendre trop)",
                 "L'épargnant (lui-même)",
                 "Plan automatique, règles écrites à l'avance",
-                "Une règle écrite n'est respectée que si on la respecte dans la tempête",
+                "Il faut encore s'y tenir le jour où les marchés chutent",
               ],
               [
                 "Inégalité d'accès (capacité d'épargne)",
@@ -269,10 +267,9 @@ export default function GuideInconvenientsCapitalisation() {
             ]}
           />
           <p>
-            Cette liste n'est pas un argument contre la capitalisation : la retraite par
-            répartition porte d'autres risques (démographiques, réglementaires, de niveau des
-            pensions) que traitent d'autres guides. Elle sert à répondre à une question simple :
-            qu'est-ce que je prends en charge si j'épargne moi-même pour ma retraite ?
+            La retraite par répartition porte d'autres risques (démographiques, réglementaires, de
+            niveau des pensions), que nous traitons dans d'autres guides. La liste ci-dessus montre ce
+            que vous prenez en charge si vous épargnez vous-même pour votre retraite.
           </p>
 
           <h2 id="marche">Peut-on perdre de l'argent (risque de marché et de séquence) ?</h2>
@@ -283,9 +280,9 @@ export default function GuideInconvenientsCapitalisation() {
             constitution, car le capital est alors à son maximum.
           </Reponse>
           <p>
-            Reprenons le plan de référence : {euros(vers)} par mois pendant {an} ans, soit{" "}
+            Le plan de référence de ce guide : {euros(vers)} par mois pendant {an} ans, soit{" "}
             {euros(verse)} versés, avec {pct(brut)} de rendement brut et {pct(fraisBase)} de
-            frais annuels, soit {pct(net)} net (hypothèses d'école, pas une prévision). Le
+            frais annuels, donc {pct(net)} net. Ces taux sont des hypothèses. Le
             capital obtenu est de {euros(capNet)}. Faisons varier seulement le rendement brut.
           </p>
           <Tableau
@@ -300,43 +297,43 @@ export default function GuideInconvenientsCapitalisation() {
             ])}
           />
           <p>
-            Ce tableau n'est pas une projection : il montre qu'avec le même effort, le résultat
-            varie de {euros(sensib[2].cap - sensib[0].cap)} entre le scénario le plus sombre et le
-            plus favorable. Le risque de séquence s'ajoute à cet écart : il est détaillé, avec
+            Pour le même effort, le résultat varie
+            de {euros(sensib[2].cap - sensib[0].cap)} entre le scénario le plus sombre et le
+            plus favorable. Le risque de séquence s'ajoute à cet écart : nous le détaillons, avec
             des baisses hypothétiques chiffrées, dans{" "}
             <a href="/guide/krach-avant-la-retraite-que-faire">notre guide sur le krach juste avant la retraite</a>
-            . Sur les supports eux-mêmes, voir{" "}
+            . Sur les placements eux-mêmes, voir{" "}
             <a href="/guide/risques-assurance-vie">les risques de l'assurance-vie</a> et{" "}
             <a href="/guide/inconvenients-du-pea">les inconvénients du PEA</a>.
           </p>
           <ARetenir
             points={[
-              "Le risque de marché se gère par l'horizon et la diversification, il ne disparaît pas.",
-              "Le risque de séquence est maximal autour du départ : c'est le moment où une partie du capital gagne à être sécurisée.",
-              "Un support garanti en capital écarte la perte nominale, pas la perte de pouvoir d'achat.",
+              "Un horizon long et une bonne diversification réduisent le risque de marché, sans le supprimer.",
+              "Le risque de séquence est maximal autour du départ : mieux vaut alors sécuriser une partie du capital.",
+              "Un support garanti en capital évite la perte en euros, mais pas la perte de pouvoir d'achat.",
             ]}
           />
 
           <h2 id="inflation">L'inflation grignote-t-elle le capital ?</h2>
           <Reponse>
-            Oui, mécaniquement, si le rendement ne la dépasse pas. Avec {pct(infl)} d'inflation
-            par an, hypothèse d'école, {euros(capNet)} dans {an} ans achèteraient autant que{" "}
-            {euros(capReel)} aujourd'hui : un capital qui paraît solide perd {euros(pertePouvoir)}{" "}
-            de pouvoir d'achat sans qu'aucune ligne de relevé ne baisse.
+            Oui, si le rendement ne la dépasse pas. Avec {pct(infl)} d'inflation
+            par an (hypothèse), {euros(capNet)} dans {an} ans achèteraient autant que{" "}
+            {euros(capReel)} aujourd'hui. Le capital perd {euros(pertePouvoir)}{" "}
+            de pouvoir d'achat sans qu'aucune ligne de votre relevé ne baisse.
           </Reponse>
           <p>
             L'inflation agit aussi après le départ : une rente fixe perd de sa valeur chaque
-            année, ce que détaille{" "}
+            année, comme l'explique{" "}
             <a href="/guide/inconvenients-rente-viagere">le guide sur les inconvénients de la rente viagère</a>.
-            L'INSEE publie l'indice des prix à la consommation, source de référence pour suivre
-            l'évolution réelle. Retenez la règle : on compare toujours un rendement net de frais
-            ET d'inflation.
+            L'INSEE publie l'indice des prix à la consommation, qui permet de suivre l'évolution
+            réelle. Quand vous comparez deux placements, regardez toujours leur rendement net de
+            frais et d'inflation.
           </p>
 
           <h2 id="longevite">Que se passe-t-il si l'on vit plus longtemps que son capital ?</h2>
           <Reponse>
-            C'est le risque de longévité : le capital s'épuise si les retraits dépassent ce qu'il
-            peut soutenir. À capital égal, plus la retraite dure, plus la rente mensuelle
+            Le capital s'épuise si les retraits dépassent ce qu'il peut soutenir : c'est le risque
+            de longévité. À capital égal, plus la retraite dure, plus la rente mensuelle
             soutenable baisse : de {euros(rente25)} sur {longevite[0].duree} ans à {euros(rente35)}{" "}
             sur {longevite[longevite.length - 1].duree} ans pour {euros(capNet)} placés à{" "}
             {pct(tauxRetraite)}.
@@ -353,20 +350,19 @@ export default function GuideInconvenientsCapitalisation() {
           <p>
             Passer de {longevite[0].duree} à {longevite[longevite.length - 1].duree} ans de
             retraite réduit la rente soutenable de {fmt(baisseRente)} %. Personne ne sait à
-            l'avance combien de temps il vivra : c'est exactement le risque que mutualise un
-            régime obligatoire ou une rente viagère, et que la capitalisation individuelle laisse
-            à l'épargnant. Dans la pratique, on prévoit une marge sur la durée, ou on convertit
-            une partie en rente, au prix d'une moindre souplesse. Pour fixer le niveau de
-            retraits, voir{" "}
+            l'avance combien de temps il vivra. Un régime obligatoire ou une rente viagère mutualise
+            ce risque ; la capitalisation individuelle le laisse à l'épargnant. En pratique, on
+            prévoit une marge sur la durée, ou on convertit une partie du capital en rente, en
+            acceptant d'en disposer moins librement. Pour fixer le niveau de retraits, voir{" "}
             <a href="/guide/combien-retirer-par-mois-capital-retraite">combien retirer par mois de son capital retraite</a>{" "}
             et <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a>.
           </p>
 
           <h2 id="frais">Combien les frais retirent-ils sur 20 ans ?</h2>
           <Reponse>
-            Les frais se prélèvent chaque année sur l'encours : leur effet se compose comme un
+            Les frais sont prélevés chaque année sur l'encours, et leur effet se cumule comme un
             rendement négatif. Pour {euros(vers)} par mois pendant {an} ans, passer de{" "}
-            {pct(fraisBas.frais)} à {pct(fraisHaut.frais)} de frais annuels fait passer le
+            {pct(fraisBas.frais)} à {pct(fraisHaut.frais)} de frais annuels fait tomber le
             capital de {euros(fraisBas.cap)} à {euros(fraisHaut.cap)} avant impôt.
           </Reponse>
           <Tableau
@@ -380,36 +376,34 @@ export default function GuideInconvenientsCapitalisation() {
             ])}
           />
           <p>
-            Ces chiffres supposent que les frais sont tout compris (contrat, supports,
-            arbitrages) ; l'écart de rendement brut qu'un support actif devrait obtenir pour les
-            compenser est une question à part, traitée dans{" "}
+            Ces chiffres supposent des frais tout compris (contrat, supports, arbitrages). Reste à
+            savoir si un fonds actif rapporte assez pour justifier les siens : nous en parlons dans{" "}
             <a href="/guide/combien-coute-une-retraite-par-capitalisation">notre guide sur le coût d'une retraite par capitalisation</a>{" "}
             et <a href="/guide/etf-ou-fonds-actifs">notre comparatif ETF et fonds actifs</a>. Un
-            conseil rémunéré en fait partie : il se compare à ce qu'il apporte, au cas par cas.
+            conseil rémunéré fait partie de ces frais : il se compare à ce qu'il apporte, au cas par cas.
           </p>
 
           <h2 id="illiquidite">Un PER est-il bloqué, et la fiscalité peut-elle changer ?</h2>
           <Reponse>
             Un PER est bloqué jusqu'à la retraite, sauf cas de déblocage prévus par la loi
             (achat de la résidence principale, invalidité, décès du conjoint, surendettement,
-            notamment). Cette contrainte protège de la tentation de dépenser, mais prive de
-            souplesse. Quant à la fiscalité, elle a déjà changé : elle peut encore le faire.
+            notamment). Ce blocage évite de dépenser son épargne trop tôt, mais il prive de
+            souplesse. Quant à la fiscalité, elle a déjà changé et peut encore le faire.
           </Reponse>
           <p>
-            Deux inconvénients se cumulent. D'abord l'illiquidité : l'argent versé sur un PER,
-            comme celui investi en immobilier direct ou en SCPI, n'est pas disponible à tout
-            moment ni à prix garanti. Une épargne de précaution séparée est donc un préalable,
-            pas une option. Ensuite, l'instabilité des règles : selon nos hypothèses de {maj},
+            L'argent versé sur un PER, comme celui investi en immobilier direct ou en SCPI, n'est pas
+            disponible à tout moment ni à prix garanti. Constituez donc d'abord une épargne de
+            précaution séparée. Les règles bougent aussi : selon nos hypothèses de {maj},
             les prélèvements sociaux sur les gains du PER, du PEA et du compte-titres sont passés
             à {pct(psPer)} en 2026, tandis que l'assurance-vie reste à {pct(psAv)}. Les modalités d'application à chaque type de PER (assurantiel ou compte-titres) sont à vérifier auprès de votre gestionnaire.
-            Un avantage fiscal annoncé à l'entrée ne dit rien de la fiscalité de la sortie dans
-            vingt ans. Pour arbitrer, voir{" "}
+            Un avantage fiscal annoncé à l'entrée ne dit rien de l'impôt à la sortie dans
+            vingt ans. Avant de vous décider, voir{" "}
             <a href="/guide/faut-il-ouvrir-un-per">faut-il ouvrir un PER ?</a>.
           </p>
 
           <h2 id="acces">La capitalisation est-elle accessible à tous ?</h2>
           <Reponse>
-            Pas également. Elle récompense les foyers qui épargnent tôt et beaucoup. Pour viser{" "}
+            Non, pas également. Elle récompense les foyers qui épargnent tôt et beaucoup. Pour viser{" "}
             {euros(e1000.rente)} par mois pendant {dureeRetraite} ans, il faut un capital de{" "}
             {euros(e1000.capCible)} : environ {euros(e1000.v20)} par mois pendant {an} ans, ou{" "}
             {euros(e1000.v30)} pendant 30 ans, selon nos hypothèses.
@@ -436,29 +430,27 @@ export default function GuideInconvenientsCapitalisation() {
           <p>
             Pour une rente de {euros(e1000.rente)}, disposer de 30 ans au lieu de {an} réduit
             l'effort mensuel de {euros(e1000.v20)} à {euros(e1000.v30)}. Mais tous les foyers ne
-            peuvent ni commencer tôt ni épargner autant : c'est un inconvénient social autant que
-            financier, la capitalisation reproduisant les écarts de revenu et d'âge de départ.
-            Elle s'ajoute aux régimes obligatoires plutôt qu'elle ne les remplace.
+            peuvent ni commencer tôt ni épargner autant, et la capitalisation reproduit les écarts de
+            revenu et d'âge de départ. Elle s'ajoute aux régimes obligatoires, sans les remplacer.
           </p>
           <p>
-            S'ajoutent deux autres limites. Le risque comportemental : vendre en pleine baisse,
-            interrompre les versements, courir derrière la dernière performance. Il se réduit avec
-            un plan automatique et des règles écrites, pas à zéro. Et l'absence de mutualisation :
-            personne ne compense vos mauvaises années, et personne ne partage votre longévité. Pour
-            la construction pas à pas d'un plan, voir{" "}
+            Il faut aussi compter avec soi-même : on peut vendre en pleine baisse, interrompre les
+            versements ou courir après la dernière performance. Un plan automatique et des règles
+            écrites réduisent ce risque sans l'annuler. Enfin, personne ne compense vos mauvaises
+            années ni ne partage le risque que vous viviez longtemps. Pour construire votre plan,
+            voir{" "}
             <a href="/guide/combien-epargner-par-mois-pour-la-retraite-selon-age">combien épargner par mois selon l'âge</a>.
           </p>
 
-          <h2 id="verites">Que taisent les promoteurs, qu'exagèrent les détracteurs ?</h2>
+          <h2 id="verites">Que valent les arguments pour et contre ?</h2>
           <Reponse>
-            Les promoteurs taisent que le rendement n'est pas garanti, que les frais se cumulent
-            et que le risque est individuel. Les détracteurs exagèrent quand ils présentent la
-            capitalisation comme un pari ou un casino : un portefeuille diversifié, détenu
-            longtemps et à frais maîtrisés, ne relève pas du pari, même s'il reste exposé à un
-            risque de perte en capital.
+            Ceux qui vendent la capitalisation oublient souvent de dire que le rendement n'est pas
+            garanti, que les frais se cumulent et que le risque est individuel. Ses détracteurs
+            exagèrent quand ils parlent de casino : un portefeuille diversifié, détenu longtemps
+            et à frais maîtrisés, n'est pas un pari, même s'il peut perdre en capital.
           </Reponse>
           <Tableau
-            legende="Deux discours, deux omissions"
+            legende="Six affirmations courantes, vérifiées"
             colonnes={["Affirmation courante", "Ce qui est vrai", "Ce qui est omis ou exagéré"]}
             lignes={[
               [
@@ -474,7 +466,7 @@ export default function GuideInconvenientsCapitalisation() {
               [
                 "« La capitalisation est un casino »",
                 "Le risque de perte en capital existe",
-                "Un portefeuille diversifié sur longue durée n'est pas un pari ; le risque se gère",
+                "Un portefeuille diversifié sur longue durée n'est pas un pari ; le risque se réduit",
               ],
               [
                 "« Capitaliser, c'est échapper aux risques de la répartition »",
@@ -496,16 +488,16 @@ export default function GuideInconvenientsCapitalisation() {
 
           <h2 id="inadapte">Pour qui la capitalisation est-elle inadaptée ?</h2>
           <Reponse>
-            Elle est inadaptée seule, sans épargne de précaution, sans horizon d'au moins une
-            dizaine d'années, ou quand l'effort d'épargne met en difficulté le budget courant.
-            Elle l'est aussi quand l'épargnant ne supporte pas de voir son capital baisser : le
-            risque comportemental devient alors le premier risque.
+            Elle ne convient pas si vous n'avez pas d'épargne de précaution, si votre horizon est
+            inférieur à une dizaine d'années ou si l'effort d'épargne met en difficulté le budget
+            courant. Évitez-la aussi si vous ne supportez pas de voir votre capital baisser : vous
+            risqueriez de vendre au pire moment.
           </Reponse>
           <PourQui
             titrePour="Quand la capitalisation a du sens"
             titrePasPour="Quand l'éviter ou attendre"
             pour={[
-              "Une épargne de précaution est déjà constituée, hors enveloppe retraite.",
+              "Une épargne de précaution est déjà constituée, hors placements retraite.",
               "L'horizon dépasse dix ans, avec une tolérance réelle aux baisses.",
               "Elle complète des régimes obligatoires déjà estimés (relevé de carrière consulté).",
               "L'effort mensuel reste soutenable sans fragiliser le budget.",
@@ -518,59 +510,57 @@ export default function GuideInconvenientsCapitalisation() {
             ]}
           />
           <p>
-            Cette grille est une piste de réflexion, pas un conseil : la même situation peut
-            appeler des réponses différentes selon le foyer. L'estimation de ses droits sur
-            info-retraite.fr est la première étape, avant de dimensionner un effort d'épargne.
+            Avant de fixer un effort d'épargne, commencez par estimer vos droits sur
+            info-retraite.fr. Deux foyers aux revenus identiques peuvent arriver à des réponses
+            différentes selon leurs pensions, leur épargne déjà constituée et leur date de départ.
           </p>
 
           <h2 id="inconnu">Que ne savons-nous pas ?</h2>
           <ul>
-            <li>Les rendements des vingt prochaines années : les scénarios de ce guide sont des sensibilités.</li>
+            <li>Les rendements des vingt prochaines années : nos scénarios montrent seulement ce que change une hypothèse.</li>
             <li>L'inflation future, et donc le rendement réel que vous obtiendrez.</li>
-            <li>Votre durée de vie, donc la durée réelle de décaissement.</li>
+            <li>Votre durée de vie, donc la durée réelle des retraits.</li>
             <li>Les règles fiscales de la sortie dans dix ou vingt ans.</li>
-            <li>Votre comportement en cas de forte baisse, que vous ne connaîtrez qu'en la vivant.</li>
+            <li>Votre réaction en cas de forte baisse, que vous ne connaîtrez qu'en la vivant.</li>
           </ul>
 
-          <h2 id="erreurs">Quelles erreurs éviter, et avec quelle check-list ?</h2>
+          <h2 id="erreurs">Quelles erreurs éviter ?</h2>
           <Reponse>
-            Les erreurs les plus fréquentes sont d'investir sans réserve de liquidité, de juger un
-            produit sur son seul avantage fiscal, d'ignorer les frais totaux, de tout exposer aux
-            actions à l'approche du départ et de vendre en panique. La check-list ci-dessous les
-            évite par des règles posées à l'avance.
+            Les erreurs les plus fréquentes : investir sans épargne de précaution, juger un
+            produit sur son seul avantage fiscal, ignorer les frais totaux, garder tout son capital
+            en actions à l'approche du départ et vendre en panique. Les sept règles ci-dessous,
+            fixées à l'avance, aident à les éviter.
           </Reponse>
           <ol>
-            <li>Estimer ses droits obligatoires sur info-retraite.fr avant de dimensionner l'épargne.</li>
-            <li>Constituer une épargne de précaution hors enveloppe retraite.</li>
+            <li>Estimer ses droits obligatoires sur info-retraite.fr avant de fixer un montant d'épargne.</li>
+            <li>Constituer une épargne de précaution hors placements retraite.</li>
             <li>Additionner tous les frais (contrat, supports, arbitrages, conseil) en pourcentage annuel.</li>
-            <li>Choisir une répartition cohérente avec l'horizon, et la réduire progressivement près du départ.</li>
+            <li>Choisir une répartition cohérente avec l'horizon, et réduire progressivement le risque près du départ.</li>
             <li>Écrire à l'avance la règle en cas de forte baisse (ne pas vendre, ne pas arrêter les versements).</li>
-            <li>Vérifier chaque année l'écart entre le plan et la réalité, et ajuster.</li>
+            <li>Comparer chaque année le plan et la réalité, et ajuster.</li>
             <li>Prévoir la sortie (rente, retraits, ordre de décaissement) avant d'entrer.</li>
           </ol>
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Que retenir de notre analyse ?</h2>
+          <h2 id="synthese">Ce que nous retenons</h2>
           <p>
-            La retraite par capitalisation est un outil, avec un coût caché : la solitude du
-            risque. Marché, séquence, inflation, longévité, frais, liquidité, fiscalité et
-            comportement pèsent sur l'épargnant, sans mutualisation. Dans notre exemple de{" "}
-            {euros(vers)} par mois, le capital varie de {euros(sensib[0].cap)} à{" "}
-            {euros(sensib[2].cap)} selon le rendement, et {euros(capNet)} perdent{" "}
-            {euros(pertePouvoir)} de pouvoir d'achat en {an} ans à {pct(infl)} d'inflation. Chaque
-            risque a une parade ; aucune ne dispense de regarder les autres.
+            La capitalisation complète utilement une pension quand on a une réserve de côté, plus de dix
+            ans devant soi et des frais bas. Vous en portez seul le risque, et l'écart peut être large :
+            dans notre exemple de {euros(vers)} par mois, le capital varie
+            de {euros(sensib[0].cap)} à {euros(sensib[2].cap)} selon le rendement.
           </p>
           <p>
-            Pour confronter ces limites à votre situation, le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> pose le cadre avant
-            de décider, et le <a href="/simulateur-retraite">simulateur de retraite</a> permet de
-            tester d'autres hypothèses que les nôtres. Les contraintes diffèrent selon le statut : voir les espaces <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et <a href="/professions-liberales">professions libérales</a>. </p>
+            Vous pouvez tester vos propres hypothèses avec le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a>, ou nous poser vos questions lors
+            du <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>. Les contraintes
+            changent aussi avec le statut : voir les espaces <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et <a href="/professions-liberales">professions libérales</a>.
+          </p>
 
           <LiensConnexes
             liens={[
               ["/guide/retraite-par-capitalisation-guide-complet", "Retraite par capitalisation : le guide complet"],
-              ["/retraite-par-capitalisation", "Retraite par capitalisation : la page de référence"],
+              ["/retraite-par-capitalisation", "Retraite par capitalisation : tous les guides"],
               ["/guide/krach-avant-la-retraite-que-faire", "Krach juste avant la retraite : que se passe-t-il et que faire ?"],
               ["/guide/combien-coute-une-retraite-par-capitalisation", "Combien coûte une retraite par capitalisation ?"],
               ["/guide/risques-assurance-vie", "Les risques de l'assurance-vie"],
@@ -595,11 +585,10 @@ export default function GuideInconvenientsCapitalisation() {
 
           <div className="note">
             <p>
-              Cette analyse est générale et ne constitue pas un conseil personnalisé : elle se
-              limite à une piste de réflexion à examiner cas par cas. Les règles, plafonds et taux
-              cités sont ceux retenus en {maj} et peuvent évoluer. Les exemples sont des
-              composites pédagogiques, sans lien avec un cas réel ; les rendements et frais sont
-              des hypothèses d'école, non des prévisions. Tout investissement comporte un risque
+              Cette analyse est générale et ne constitue pas un conseil personnalisé. Les règles,
+              plafonds et taux cités sont ceux retenus en {maj} et peuvent évoluer. Les exemples ne
+              correspondent à aucun cas réel ; les rendements et frais sont
+              des hypothèses, non des prévisions. Tout investissement comporte un risque
               de perte en capital ; les performances passées ne préjugent pas des performances
               futures. Ce site est édité par EXP Capital, cabinet de conseil en gestion de
               patrimoine (CIF) : un accompagnement peut être rémunéré (honoraires et/ou commissions
@@ -611,7 +600,7 @@ export default function GuideInconvenientsCapitalisation() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Avant de capitaliser, regardons ensemble vos risques et votre marge de manœuvre." />
+      <CtaBanner title="Vous hésitez à capitaliser ? Parlons-en." />
     </>
   );
 }

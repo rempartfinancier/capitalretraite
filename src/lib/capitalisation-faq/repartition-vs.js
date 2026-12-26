@@ -5,15 +5,15 @@ const n1 = (n) => n.toLocaleString("fr-FR", { maximumFractionDigits: 1 });
 export const FAQ = [
   {
     q: "Quelle est la différence entre retraite par répartition et retraite par capitalisation ?",
-    a: "Dans la retraite par répartition, les cotisations des actifs financent les pensions versées la même année. Dans la retraite par capitalisation, chacun épargne, le capital est investi, puis converti en capital ou en rente. La première dépend surtout de la démographie et des règles collectives, la seconde des marchés, des frais et de la durée de vie.",
+    a: "Dans la retraite par répartition, les cotisations des actifs financent les pensions versées la même année. Dans la retraite par capitalisation, chacun épargne et investit pour lui-même, puis récupère un capital ou une rente. La première dépend surtout de la démographie et des règles collectives, la seconde des marchés, des frais et de la durée de vie.",
   },
   {
     q: "Quel système de retraite est le plus rentable ?",
-    a: "Aucun ne l'est de façon certaine. Le rendement implicite de la répartition dépend de l'évolution de la masse salariale, celui de la capitalisation des marchés financiers, nets de frais et d'inflation. Les deux varient selon les périodes. Comparer deux systèmes sur un seul chiffre est trompeur : les risques portés ne sont pas les mêmes.",
+    a: "Aucun ne l'est de façon certaine. Le rendement implicite de la répartition suit l'évolution de la masse salariale, celui de la capitalisation dépend des marchés financiers, une fois déduits les frais et l'inflation. Les deux varient selon les périodes, et un seul chiffre ne suffit pas à les départager, car les risques ne sont pas les mêmes.",
   },
   {
     q: "Pourquoi certains sont-ils contre la retraite par capitalisation ?",
-    a: "Les critiques portent surtout sur le risque de marché supporté par l'épargnant, les frais, les inégalités de capacité d'épargne et le coût de la transition : pendant que les actifs épargnent, les pensions en cours doivent continuer d'être payées. Les partisans mettent en avant la diversification des risques. Les deux lectures reposent sur des hypothèses discutées.",
+    a: "Les critiques portent surtout sur le risque de marché supporté par l'épargnant, les frais, les inégalités de capacité d'épargne et le coût de la transition : pendant que les actifs épargnent, les pensions en cours doivent continuer d'être payées. Ses partisans répondent qu'elle répartit les risques. Les hypothèses des deux camps sont discutées.",
   },
   {
     q: "Agirc-Arrco : répartition ou capitalisation ?",
@@ -21,7 +21,7 @@ export const FAQ = [
   },
   {
     q: "Qu'est-ce que le « double paiement » lors d'un passage à la capitalisation ?",
-    a: "Si un pays voulait basculer vers la capitalisation, les actifs devraient continuer à financer les pensions des retraités actuels tout en épargnant pour leur propre retraite. Cette période de charge double s'appelle la transition. Son coût et sa durée dépendent du calendrier, de l'ampleur du changement et des financements retenus.",
+    a: "Si un pays voulait basculer vers la capitalisation, les actifs devraient continuer à financer les pensions des retraités actuels tout en épargnant pour leur propre retraite. Le coût et la durée de cette transition dépendent du calendrier, de l'ampleur du changement et des financements retenus.",
   },
   {
     q: "La France a-t-elle déjà une part de capitalisation dans sa retraite ?",
@@ -29,10 +29,10 @@ export const FAQ = [
   },
   {
     q: "Peut-on cumuler répartition et capitalisation ?",
-    a: "Oui, et c'est déjà le cas de nombreux actifs : retraite de base et complémentaire par répartition, plus éventuellement un PER, une assurance-vie ou une épargne salariale. Combiner les deux répartit les risques sur des mécanismes différents. La part à consacrer à l'épargne dépend de la situation de chacun.",
+    a: "Oui, et c'est déjà le cas de nombreux actifs : retraite de base et complémentaire par répartition, plus éventuellement un PER, une assurance-vie ou une épargne salariale. Combiner les deux répartit les risques. La part à consacrer à l'épargne dépend de votre âge, de votre budget et de la pension que vous pouvez attendre.",
   },
   {
     q: "Quels sont les avantages de la retraite par capitalisation ?",
-    a: "Elle permet de constituer un patrimoine personnel, souvent transmissible, de répartir les risques entre plusieurs mécanismes et de choisir en partie son niveau d'effort et sa sortie (capital, rente, retraits). Ces avantages ont des contreparties : le capital n'est pas garanti, les frais pèsent sur la durée et le résultat dépend de la capacité d'épargne de chacun. Pour les pays qui s'appuient davantage sur elle, voir le guide consacré à l'étranger.",
+    a: "Elle constitue un patrimoine personnel, souvent transmissible, et laisse choisir en partie le montant épargné et la forme de sortie (capital, rente, retraits). Elle évite aussi de dépendre d'un seul système. En contrepartie, le capital n'est pas garanti, les frais pèsent sur la durée et le résultat dépend de la capacité d'épargne de chacun.",
   },
 ];

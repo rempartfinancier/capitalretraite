@@ -42,7 +42,7 @@ export default function GuideSecuriserCapitalRetraite() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide · Protéger son épargne · Avant la retraite</span>
+          <span className="eyebrow">Guide</span>
           <h1>Sécuriser son capital avant la retraite : le glissement progressif</h1>
           <p className="sub">
             Publié le {V.maj} · mis à jour le {V.maj}
@@ -56,20 +56,20 @@ export default function GuideSecuriserCapitalRetraite() {
             le glissement progressif consiste à réduire peu à peu la part d'actions d'un capital à l'approche du départ.
             Dans notre exemple de {euros(E.capital)}, une baisse de {pct(E.baissePct)} des actions coûte {pct(offensif.perte)} du
             capital avec {pct(offensif.part)} en actions, {pct(milieu.perte)} avec {pct(milieu.part)} et {pct(prudent.perte)} avec{" "}
-            {pct(prudent.part)}. En contrepartie, le rendement attendu baisse et l'inflation reste un risque. Aucune répartition
-            n'est recommandée ici : elle dépend de chaque situation.
+            {pct(prudent.part)}. En contrepartie, le rendement attendu baisse et l'inflation reste un risque. La bonne part
+            d'actions dépend de vos autres revenus, de vos dépenses et de la date du départ.
           </EnBref>
 
           <p>
-            Quelques années avant le départ, le capital constitué pèse lourd et le temps pour compenser une baisse diminue.
-            Beaucoup d'épargnants cherchent alors à « sécuriser », sans toujours savoir ce que cela change vraiment. Ce guide
-            explique le principe du glissement progressif, chiffre l'effet d'une baisse selon la part en actions, et pose
-            aussi le prix de la prudence. Les scénarios détaillés d'un krach sont dans notre guide{" "}
-            <a href="/guide/krach-avant-la-retraite-que-faire">krach juste avant la retraite : que faire</a>, et la question
-            fonds en euros ou unités de compte est traitée dans{" "}
+            Quelques années avant le départ, votre capital est important et il vous reste peu de temps pour rattraper une baisse.
+            Sécuriser paraît alors évident, mais la prudence a aussi un prix. Nous chiffrons les deux : ce que coûte une baisse
+            selon la part en actions, et ce que vous abandonnez en réduisant cette part. Si les marchés ont déjà chuté, lisez plutôt{" "}
+            <a href="/guide/krach-avant-la-retraite-que-faire">krach juste avant la retraite : que faire</a>. Pour choisir entre
+            les supports d'un contrat, voyez{" "}
             <a href="/guide/assurance-vie-fonds-euros-ou-uc-a-55-ans">assurance-vie : fonds en euros ou UC à 55 ans</a>.
-            Ce guide fait partie de l'espace <a href="/proteger-son-epargne">protéger son épargne</a> ; le cadre général
-            figure dans le <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet de la retraite par capitalisation</a>.
+            Nos autres guides sur le sujet sont réunis dans{" "}
+            <a href="/proteger-son-epargne">protéger son épargne</a>, et les bases dans le{" "}
+            <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet de la retraite par capitalisation</a>.
           </p>
 
           <Sommaire
@@ -78,14 +78,14 @@ export default function GuideSecuriserCapitalRetraite() {
               ["sequence", "Pourquoi le risque est-il le plus fort juste avant la retraite ?"],
               ["effet", "Que change la part en actions face à une baisse ?"],
               ["prix", "Combien coûte la prudence ?"],
-              ["inflation", "Et l'inflation dans tout cela ?"],
+              ["inflation", "Un capital sécurisé est-il protégé de l'inflation ?"],
               ["reserve", "Une réserve de retraits aide-t-elle ?"],
               ["quand", "Quand commencer à sécuriser ?"],
-              ["marge", "Reporter le départ ou cumuler emploi et retraite : une autre marge de manœuvre ?"],
-              ["pour-qui", "Pour qui, et dans quels cas moins ?"],
+              ["marge", "Peut-on aussi reporter le départ ou cumuler emploi et retraite ?"],
+              ["pour-qui", "Quand sécuriser a du sens, et quand moins"],
               ["erreurs", "Erreurs fréquentes et limites"],
               ["faq", "Questions fréquentes"],
-              ["synthese", "Notre analyse, en synthèse"],
+              ["synthese", "Notre avis"],
             ]}
           />
 
@@ -96,14 +96,13 @@ export default function GuideSecuriserCapitalRetraite() {
             Il réduit l'exposition aux marchés au moment où une baisse serait le plus difficile à rattraper, sans l'éliminer.
           </Reponse>
           <Definition terme="Désensibilisation">
-            réduction progressive de la part du capital exposée aux marchés d'actions avant une échéance, par arbitrages
-            successifs plutôt qu'en une seule fois.
+            réduction progressive de la part du capital exposée aux marchés d'actions avant une échéance, en plusieurs
+            arbitrages (des transferts d'un support à l'autre) étalés dans le temps.
           </Definition>
           <p>
             Certains contrats et plans d'épargne retraite le proposent de façon automatique sous le nom de gestion à
-            horizon ; il peut aussi se faire à la main. Il faut distinguer deux choses : la protection contre une perte de
-            marché, qui relève de ce guide, et la protection contre la défaillance d'un établissement, qui relève des
-            plafonds de garantie présentés dans nos guides sur la{" "}
+            horizon ; vous pouvez aussi le faire vous-même. Ce guide traite des pertes de marché. La défaillance d'une banque ou d'un
+            assureur est un autre risque, couvert dans la limite de plafonds que nous expliquons dans nos guides sur la{" "}
             <a href="/guide/garantie-assurance-vie-fgap-faillite-assureur">garantie de l'assurance-vie</a> et la{" "}
             <a href="/guide/garantie-des-depots-100000-euros-fgdr-banque-faillite">garantie des dépôts</a>.
           </p>
@@ -112,13 +111,13 @@ export default function GuideSecuriserCapitalRetraite() {
           <Reponse>
             Pendant la phase d'épargne, une baisse peut être compensée par les versements suivants, achetés à bas prix.
             Au départ, le capital est au plus haut et les retraits commencent : vendre pendant la baisse fige la perte.
-            C'est le risque de séquence des rendements, qui dépend de l'ordre des années plus que de leur moyenne.
+            Ce risque de séquence des rendements dépend de l'ordre des années plus que de leur moyenne.
           </Reponse>
           <p>
             Une perte demande un gain plus grand pour être effacée : après une baisse de {pct(E.baissePct)}, il faut environ{" "}
-            {pct(Math.round((1 / (1 - E.baissePct / 100) - 1) * 100))} de hausse pour revenir au point de départ. Plus la
-            perte est importante au moment de commencer les retraits, plus il est difficile de la compenser. L'effet
-            chiffré, avec deux séquences de rendements de même moyenne, est détaillé dans le guide{" "}
+            {pct(Math.round((1 / (1 - E.baissePct / 100) - 1) * 100))} de hausse pour revenir au point de départ. Si vous
+            retirez de l'argent en même temps, le rattrapage devient encore plus difficile. Nous comparons deux séquences de
+            rendements de même moyenne dans le guide{" "}
             <a href="/guide/krach-avant-la-retraite-que-faire">krach juste avant la retraite</a> et dans l'analyse des{" "}
             <a href="/guide/risques-retraite-par-capitalisation-inflation-krach-longevite">risques de la retraite par capitalisation</a>.
           </p>
@@ -127,8 +126,8 @@ export default function GuideSecuriserCapitalRetraite() {
           <Reponse>
             Elle change l'ampleur de la perte. Sur {euros(E.capital)}, une baisse de {pct(E.baissePct)} des actions retire{" "}
             {euros(offensif.perteEuros)} avec {pct(offensif.part)} en actions, {euros(milieu.perteEuros)} avec{" "}
-            {pct(milieu.part)} et {euros(prudent.perteEuros)} avec {pct(prudent.part)}, si le reste du capital est supposé
-            stable. Les montants sont illustratifs.
+            {pct(milieu.part)} et {euros(prudent.perteEuros)} avec {pct(prudent.part)}, en supposant que le reste du
+            capital ne bouge pas.
           </Reponse>
           <Tableau
             legende={`Effet d'une baisse de ${pct(E.baissePct)} des actions sur un capital de ${euros(E.capital)}, selon la part en actions (le reste est supposé stable)`}
@@ -142,17 +141,16 @@ export default function GuideSecuriserCapitalRetraite() {
             ])}
           />
           <p>
-            <strong>Hypothèses affichées.</strong> Capital de {euros(E.capital)}, poche hors actions supposée stable
-            (aucune baisse), baisse de {pct(E.baissePct)} appliquée une fois aux seules actions. Ce n'est ni une
-            prévision ni un événement historique : une baisse plus forte, ou une baisse des supports « stables », reste
-            possible. Sur un fonds en euros, la garantie du capital tient à la solvabilité de l'assureur et aux plafonds
+            <strong>Hypothèses.</strong> Capital de {euros(E.capital)}, partie hors actions supposée stable
+            (aucune baisse), baisse de {pct(E.baissePct)} appliquée une fois aux seules actions. Une baisse plus forte reste
+            possible, tout comme une baisse des supports dits « stables ». Sur un fonds en euros, la garantie du capital tient à la solvabilité de l'assureur et aux plafonds
             de garantie ; une unité de compte n'en offre aucune.
           </p>
 
           <h2 id="prix">Combien coûte la prudence ?</h2>
           <Reponse>
             Réduire la part d'actions limite la perte en cas de baisse, mais abaisse aussi le rendement attendu en cas de
-            hausse : c'est le coût d'opportunité. Avec nos hypothèses, {euros(E.capital)} laissent {euros(prudent.reel)} après{" "}
+            hausse, ce qu'on appelle le coût d'opportunité. Avec nos hypothèses, {euros(E.capital)} laissent {euros(prudent.reel)} après{" "}
             {HORIZON} ans avec {pct(prudent.part)} en actions, contre {euros(offensif.reel)} avec {pct(offensif.part)}, en euros d'aujourd'hui.
           </Reponse>
           <Tableau
@@ -168,18 +166,17 @@ export default function GuideSecuriserCapitalRetraite() {
           <p>
             <strong>Hypothèses.</strong> Rendement réel (après inflation) de {pct(E.rendementReelActions)} par an pour les
             actions et de {pct(E.rendementReelEuros)} pour les supports en euros, constants, sans frais détaillés ni
-            rééquilibrage. Ces taux sont des paramètres d'illustration, pas des promesses : les actions peuvent faire
-            moins bien que les supports prudents sur une période donnée, et inversement. L'écart de{" "}
-            {euros(offensif.reel - prudent.reel)} ne se réalise que si les hypothèses se vérifient, ce qui n'est jamais
-            acquis. Pour mesurer l'effet des frais sur la même durée, voir{" "}
+            rééquilibrage. Nous avons choisi ces taux pour le calcul et rien ne les garantit. Sur une période donnée, les actions
+            peuvent faire moins bien que les supports prudents, et l'écart de{" "}
+            {euros(offensif.reel - prudent.reel)} peut alors disparaître ou s'inverser. Les frais comptent aussi : voir{" "}
             <a href="/guide/frais-de-gestion-effet-sur-20-ans-epargne-retraite">frais de gestion : effet sur 20 ans</a>.
           </p>
 
-          <h2 id="inflation">Et l'inflation dans tout cela ?</h2>
+          <h2 id="inflation">Un capital sécurisé est-il protégé de l'inflation ?</h2>
           <Reponse>
-            Sécuriser un capital ne le protège pas de l'inflation : un support prudent dont le rendement est inférieur à
+            Non. Un support prudent dont le rendement est inférieur à
             la hausse des prix perd du pouvoir d'achat. Avec {pct(INFL)} d'inflation annuelle constante, {euros(E.capital)}{" "}
-            ne valent plus que {euros(CALC.valeurInflation)} d'aujourd'hui après {HORIZON} ans.
+            qui ne rapporteraient rien ne vaudraient plus que {euros(CALC.valeurInflation)} d'aujourd'hui après {HORIZON} ans.
           </Reponse>
           <p>
             Le chiffre de {pct(INFL)} est le glissement annuel de novembre 2026, résultat provisoire de l'INSEE (définitif
@@ -192,47 +189,46 @@ export default function GuideSecuriserCapitalRetraite() {
 
           <h2 id="reserve">Une réserve de retraits aide-t-elle ?</h2>
           <Reponse>
-            Elle peut aider, en complément du glissement : garder sur un support stable quelques années de retraits vise
-            à éviter de vendre des actions en pleine baisse. Pour {euros(RETRAIT)} retirés chaque année, prévoir{" "}
+            Oui, en complément du glissement. Quelques années de retraits gardées sur un support stable peuvent vous
+            éviter de vendre des actions en pleine baisse. Pour {euros(RETRAIT)} retirés chaque année, prévoir{" "}
             {V6_KRACH.anneesReserveGrille[0]} à {V6_KRACH.anneesReserveGrille[V6_KRACH.anneesReserveGrille.length - 1]} ans
             de réserve revient à immobiliser de {euros(RESERVES[0].montant)} à{" "}
             {euros(RESERVES[RESERVES.length - 1].montant)}.
           </Reponse>
           <p>
-            Le tableau détaillé (montant et part du capital selon le nombre d'années couvertes) et la combinaison avec des
-            retraits flexibles figurent dans le guide{" "}
+            Une réserve vous fait gagner du temps, sans supprimer le risque. Plus elle est grande, moins votre capital est exposé aux
+            marchés, avec le coût d'opportunité vu plus haut. Le montant à prévoir selon le nombre d'années couvertes, et la façon
+            de moduler vos retraits, sont détaillés dans{" "}
             <a href="/guide/krach-avant-la-retraite-que-faire">krach avant la retraite : réserve de liquidité et parades</a>.
-            La réserve ne supprime pas le risque : elle gagne du temps. Plus elle est grande, plus la part du capital
-            exposée au marché diminue, avec le coût d'opportunité vu plus haut. Une réserve peut être logée sur des
-            supports différents (livrets, fonds en euros) dont les plafonds de garantie sont décrits dans nos guides sur
+            Vous pouvez la placer sur des livrets ou un fonds en euros. Vérifiez alors les plafonds de
             la <a href="/guide/garantie-des-depots-100000-euros-fgdr-banque-faillite">garantie des dépôts</a> et la{" "}
             <a href="/guide/garantie-assurance-vie-fgap-faillite-assureur">garantie de l'assurance-vie</a>.
           </p>
 
           <h2 id="quand">Quand commencer à sécuriser ?</h2>
           <Reponse>
-            Il n'existe pas de date légale ni d'âge idéal. Plus le capital est important par rapport au revenu futur et plus
-            le départ est proche, plus le risque de séquence compte. Commencer très tôt coûte du rendement attendu ; commencer
-            au dernier moment laisse le capital exposé à une baisse tardive.
+            Plusieurs années avant le départ, sans qu'il existe d'âge idéal. Avancez la date si votre capital doit fournir une
+            grande partie de vos revenus. Commencer très tôt coûte du rendement attendu ; attendre le dernier moment laisse tout le
+            capital exposé à une baisse tardive.
           </Reponse>
           <ul>
             <li><strong>Plusieurs années avant le départ :</strong> faire le point sur la part en actions et sur les besoins de revenu.</li>
-            <li><strong>Par étapes :</strong> arbitrer en plusieurs fois plutôt qu'en une seule date, pour éviter de fixer le calendrier sur un seul jour de marché.</li>
+            <li><strong>Par étapes :</strong> vendre en plusieurs fois, pour ne pas tout jouer sur le cours d'un seul jour.</li>
             <li><strong>Au départ :</strong> décider de la réserve de retraits et du mode de sortie (capital, retraits ou rente).</li>
             <li><strong>Chaque année :</strong> réexaminer le plan, les frais et les règles applicables.</li>
           </ul>
           <p>
-            Selon votre situation, d'autres éléments pèsent : autres revenus à la retraite, capacité à réduire ses
-            dépenses, taille du capital, horizon de transmission. Le{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> permet de tester ces hypothèses, et le guide{" "}
-            <a href="/guide/rente-viagere-ou-retraits-programmes">rente viagère ou retraits programmés</a> aide à
-            comprendre le choix du mode de sortie. Pour une vue d'ensemble de la phase de préparation, voir{" "}
+            Vous pouvez garder davantage d'actions si vous avez d'autres revenus à la retraite, si vous pouvez réduire vos dépenses
+            en cas de coup dur ou si une partie du capital est destinée à vos héritiers. Testez ces hypothèses dans le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a>. Pour la forme de sortie, voyez{" "}
+            <a href="/guide/rente-viagere-ou-retraits-programmes">rente viagère ou retraits programmés</a>. Si vous avez encore
+            du temps devant vous, commencez par{" "}
             <a href="/guide/preparer-sa-retraite-a-50-ans">préparer sa retraite à 50 ans</a>.
           </p>
 
-          <h2 id="marge">Reporter le départ ou cumuler emploi et retraite : une autre marge de manœuvre ?</h2>
+          <h2 id="marge">Peut-on aussi reporter le départ ou cumuler emploi et retraite ?</h2>
           <Reponse>
-            Oui, à titre d'option. Reporter de quelques mois le départ peut laisser au capital le temps de se redresser,
+            Oui. Reporter de quelques mois le départ peut laisser au capital le temps de se redresser,
             sans certitude, et réduit la durée des retraits. Le cumul emploi-retraite ou la retraite progressive permettent aussi de
             retarder les retraits sur le capital, sous conditions et dans le respect des règles du régime.
           </Reponse>
@@ -246,28 +242,28 @@ export default function GuideSecuriserCapitalRetraite() {
             et <a href="/guide/cumul-emploi-retraite-comment-ca-marche">cumul emploi-retraite : comment ça marche</a>.
           </p>
 
-          <h2 id="pour-qui">Pour qui, et dans quels cas moins ?</h2>
+          <h2 id="pour-qui">Quand sécuriser a du sens, et quand moins</h2>
           <PourQui
             pour={[
-              "Le départ est proche et le capital financera une part importante du revenu futur.",
-              "Une forte baisse serait difficile à supporter, financièrement ou psychologiquement.",
-              "Les autres revenus (pensions, loyers) couvrent mal un revenu réduit.",
-              "Un plan écrit existe, avec des étapes et une réserve de retraits définies à l'avance.",
+              "Votre départ est proche et le capital financera une part importante de vos revenus.",
+              "Vous supporteriez mal une forte baisse, financièrement ou psychologiquement.",
+              "Vos autres revenus (pensions, loyers) ne suffiraient pas à couvrir vos dépenses.",
+              "Vous avez fixé à l'avance les étapes et la réserve de retraits.",
             ]}
             pasPour={[
-              "Le capital n'est qu'un complément et le départ est lointain : sécuriser tôt coûte du rendement attendu.",
-              "L'épargne sert aussi à transmettre, sur un horizon long, avec une capacité réelle à supporter la baisse.",
-              "Tout est basculé en une seule fois, après une baisse, sous le coup de l'émotion.",
-              "Le choix n'a pas été confronté à l'inflation, aux frais et à la fiscalité du contrat.",
+              "Votre capital n'est qu'un complément et le départ est lointain : sécuriser tôt coûte du rendement attendu.",
+              "Votre épargne est surtout destinée à être transmise, dans longtemps, et vous pouvez supporter une baisse.",
+              "Vous vous apprêtez à tout vendre d'un coup après une baisse, sous le coup de l'émotion.",
+              "Vous n'avez pas encore regardé l'effet de l'inflation, des frais et de la fiscalité du contrat.",
             ]}
           />
 
-          <h2 id="erreurs">Quelles erreurs éviter, et quelles sont les limites de cette approche ?</h2>
+          <h2 id="erreurs">Erreurs fréquentes et limites</h2>
           <h3>Erreurs fréquentes</h3>
           <ul>
             <li>Tout sécuriser d'un coup, au pire moment, après une baisse déjà subie.</li>
             <li>Confondre « capital garanti » et « sans risque » : la garantie du capital dépend de l'assureur et de ses limites, et ne couvre ni l'inflation ni une défaillance au-delà des plafonds.</li>
-            <li>Ignorer les frais et la fiscalité des arbitrages dans un contrat, qui peuvent varier selon l'enveloppe.</li>
+            <li>Ignorer les frais et la fiscalité des arbitrages, qui peuvent varier d'un contrat à l'autre.</li>
             <li>Oublier l'inflation : un capital stable en euros n'est pas stable en pouvoir d'achat.</li>
             <li>Garder tout le capital sur un seul établissement ou un seul assureur sans regarder les plafonds de garantie (voir <a href="/guide/diversifier-son-epargne-combien-de-contrats-quelle-repartition">diversifier son épargne</a>).</li>
           </ul>
@@ -276,41 +272,41 @@ export default function GuideSecuriserCapitalRetraite() {
             <li>Les exemples reposent sur des hypothèses simples (poche stable, rendements constants) qui ne se vérifieront pas à l'identique.</li>
             <li>Une baisse peut aussi toucher les supports réputés prudents, notamment en cas de hausse brutale des taux.</li>
             <li>Les règles fiscales et celles des contrats peuvent changer : voir <a href="/guide/risques-fiscaux-reglementaires-epargne-taxe-blocage-assurance-vie">ce qui peut changer, ce qui protège</a>.</li>
-            <li>Aucune méthode ne dispense d'examiner sa situation personnelle.</li>
+            <li>Le calcul ne tient pas compte de vos autres revenus, de vos impôts ni de vos dépenses.</li>
           </ul>
 
           <ARetenir
             points={[
               `Une baisse de ${pct(E.baissePct)} des actions coûte de ${pct(prudent.perte)} à ${pct(offensif.perte)} du capital selon la part en actions (${pct(prudent.part)} à ${pct(offensif.part)}), dans notre exemple.`,
               "Sécuriser réduit le risque de séquence mais a un coût : un rendement attendu plus faible.",
-              "L'inflation et le plafond de garantie par établissement restent des risques à part entière.",
-              "Le calendrier se prépare par étapes, avec une réserve de retraits et, selon la situation, un report ou un cumul.",
+              "L'inflation et les plafonds de garantie par établissement restent à surveiller.",
+              "Procédez par étapes, avec une réserve de retraits et, si besoin, un départ reporté ou un cumul emploi-retraite.",
             ]}
           />
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Notre avis</h2>
           <p>
-            Sécuriser son capital avant la retraite revient à arbitrer entre deux risques : subir une baisse au mauvais
-            moment, ou renoncer à une partie du rendement attendu et rester exposé à l'inflation. Le glissement progressif
-            permet d'étaler cet arbitrage dans le temps ; la réserve de retraits et la flexibilité du calendrier de
-            départ peuvent le rendre plus supportable. Aucun niveau n'est bon pour tous, et aucune
-            répartition ne met à l'abri d'une perte en capital. Les situations varient selon le statut :
+            Si votre capital doit payer une bonne partie de vos dépenses, réduisez les actions par étapes et gardez quelques
+            années de retraits à l'abri des marchés. N'allez pas pour autant jusqu'à tout mettre en fonds en euros sans y
+            réfléchir : votre retraite peut durer longtemps et l'inflation continuera de jouer. Si votre pension couvre déjà
+            la plupart de vos besoins, vous avez moins de raisons de vous presser. Aucune répartition ne met à l'abri d'une
+            perte en capital. Le niveau de la pension varie beaucoup selon le statut :
             voir les espaces <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
             <a href="/professions-liberales">professions libérales</a>.
           </p>
           <p>
-            Pour chiffrer votre propre calendrier de sécurisation, le{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> donne un ordre de grandeur ; le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet, si vous le souhaitez, d'en parler. Pour compléter la démarche, voir aussi la{" "}
-            <a href="/guide/mon-epargne-est-elle-protegee-checklist">check-list sur la protection de l'épargne</a> et le{" "}
-            <a href="/retraite-par-capitalisation">hub retraite par capitalisation</a>.
+            Faites une première estimation dans le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a>, ou parlons-en lors d'un{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>. Pensez aussi à passer vos contrats en revue avec la{" "}
+            <a href="/guide/mon-epargne-est-elle-protegee-checklist">check-list sur la protection de l'épargne</a>. Tous nos guides
+            sont classés sur la page <a href="/retraite-par-capitalisation">retraite par capitalisation</a>.
           </p>
 
           <LiensConnexes
             liens={[
-              ["/proteger-son-epargne", "Protéger son épargne : le hub"],
+              ["/proteger-son-epargne", "Protéger son épargne : tous nos guides"],
               ["/guide/krach-avant-la-retraite-que-faire", "Krach juste avant la retraite : que faire"],
               ["/guide/assurance-vie-fonds-euros-ou-uc-a-55-ans", "Assurance-vie : fonds en euros ou UC à 55 ans"],
               ["/guide/proteger-son-epargne-de-l-inflation", "Protéger son épargne de l'inflation"],
@@ -330,9 +326,8 @@ export default function GuideSecuriserCapitalRetraite() {
           <div className="note">
             <p>
               Cette analyse est générale et ne constitue pas un conseil personnalisé : elle ne tient pas compte de votre
-              situation, de vos objectifs ni de votre tolérance au risque. Les exemples chiffrés sont des illustrations
-              pédagogiques sur hypothèses affichées, sans lien avec un cas réel ; ils ne préjugent pas des résultats futurs.
-              Les rendements passés ne préjugent pas des rendements futurs, et tout placement comporte un risque de perte
+              situation, de vos objectifs ni de votre tolérance au risque. Les exemples chiffrés sont fictifs et reposent sur les
+              hypothèses affichées. Les rendements passés ne préjugent pas des rendements futurs, et tout placement comporte un risque de perte
               en capital. Les garanties citées ont des plafonds et des conditions. Les règles citées sont celles connues au{" "}
               {V.maj} et susceptibles d'évoluer.
             </p>

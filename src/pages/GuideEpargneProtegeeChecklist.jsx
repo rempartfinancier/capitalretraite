@@ -79,7 +79,7 @@ export default function GuideEpargneProtegeeChecklist() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide · Protéger son épargne · Check-list</span>
+          <span className="eyebrow">Protéger son épargne</span>
           <h1>Mon épargne est-elle protégée ? La check-list en 12 points</h1>
           <p className="sub">
             Publié le {V.maj} · mis à jour le {V.maj}
@@ -90,23 +90,16 @@ export default function GuideEpargneProtegeeChecklist() {
       <section className="section">
         <div className="container prose">
           <EnBref>
-            une épargne est protégée à trois niveaux différents : les garanties publiques en cas de défaillance
-            d'un établissement ({euros(V.depotsPlafond)} pour les dépôts, {euros(V.titresPlafond)} pour les titres,{" "}
-            {euros(V.fgapPlafond)} pour l'assurance-vie, selon les sites du FGDR et du FGAP consultés en décembre
-            2026), les règles de chaque contrat, et vos propres choix de répartition. Aucune de ces garanties ne
-            couvre une baisse de marché. Cette liste en 12 points aide à repérer, établissement par
-            établissement, ce qui est couvert et ce qui ne l'est pas.
+            si un établissement fait défaut, des fonds de garantie couvrent {euros(V.depotsPlafond)} de dépôts, {euros(V.titresPlafond)} de titres et{" "}
+{euros(V.fgapPlafond)} d'assurance-vie, selon les sites du FGDR et du FGAP consultés en décembre 2026. Ces plafonds valent par personne et par établissement. Aucun ne couvre une baisse de marché. Les 12 points ci-dessous vous aident à repérer ce qui est couvert chez vous, et ce qui ne l'est pas.
           </EnBref>
 
           <p>
-            Beaucoup d'épargnants ne savent pas quelle structure détient réellement leur argent, ni quel plafond
-            s'applique. La défaillance d'une banque, d'un assureur ou d'un courtier est un événement rare et encadré,
-            mais ses conséquences dépendent de la nature de l'établissement et du placement. Cette check-list est
-            un outil de repérage, sans conseil personnalisé. Elle prolonge le{" "}
-            <a href="/proteger-son-epargne">hub « Protéger son épargne »</a> et s'inscrit dans la démarche de la{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> (voir le{" "}
-            <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet</a>). Règles connues au{" "}
-            {V.maj} et susceptibles d'évoluer.
+            Prenez vos derniers relevés : le nom de l'établissement qui détient votre argent n'est pas toujours celui que vous croyez, et c'est lui qui détermine le plafond. Une assurance-vie souscrite à la banque, par exemple, dépend d'un assureur. La défaillance d'une banque, d'un assureur ou d'un courtier est rare et encadrée, mais ses conséquences changent selon l'établissement et le placement. Nos autres guides sur le sujet sont dans l'espace{" "}
+<a href="/proteger-son-epargne">Protéger son épargne</a>. Pour l'épargne retraite en général, voyez les pages{" "}
+<a href="/retraite-par-capitalisation">retraite par capitalisation</a> et leur{" "}
+<a href="/guide/retraite-par-capitalisation-guide-complet">guide complet</a>. Les règles citées sont celles connues au{" "}
+{V.maj}.
           </p>
 
           <Sommaire
@@ -118,46 +111,36 @@ export default function GuideEpargneProtegeeChecklist() {
               ["exemple", "Quelle part de mes dépôts serait couverte selon leur répartition ?"],
               ["non-dit", "Que ne dit pas cette check-list ?"],
               ["faq", "Questions fréquentes"],
-              ["synthese", "Notre analyse, en synthèse"],
+              ["synthese", "Et ensuite ?"],
             ]}
           />
 
           <h2 id="garanties">Quelles garanties s'appliquent à chaque établissement ?</h2>
           <Reponse>
-            Chaque établissement relève d'un mécanisme précis : le FGDR pour les dépôts et les titres, le FGAP
-            pour l'assurance-vie, chacun avec son plafond, son délai et ses exclusions. Le plafond s'apprécie par
-            client et par établissement (ou par assureur). Six points à vérifier d'abord pour savoir lequel
-            s'applique à chaque somme.
+            Le FGDR couvre les dépôts et les titres, le FGAP couvre l'assurance-vie. Chacun a son plafond, son délai et ses exclusions, et le plafond se calcule par client et par établissement (ou par assureur). Les six premiers points servent à savoir quelle garantie s'applique à chacune de vos sommes.
           </Reponse>
 
           <h3>1. Quel est l'établissement qui détient chaque somme, et où est son siège ?</h3>
           <p>
-            Dressez la liste de vos comptes, contrats et portefeuilles avec, pour chacun, le nom de la banque,
-            de l'assureur ou du courtier. Une banque ou un assureur dont le siège est dans un autre pays de
+            Listez vos comptes, contrats et portefeuilles, avec pour chacun le nom de la banque, de l'assureur ou du courtier. Une banque ou un assureur dont le siège est dans un autre pays de
             l'Union européenne relève en principe des protections prévues par son pays d'origine.{" "}
             {/* À VÉRIFIER : courtier étranger, garantie du pays du siège, contrat par contrat. */}
-            Pour un courtier étranger, la garantie dépend aussi du pays du siège : elle se vérifie contrat par
-            contrat. Côté assurance-vie, le FGAP écarte de son champ les compagnies établies dans un autre
-            État de l'UE. Sur ce point, voir aussi{" "}
+            Pour un courtier étranger, la garantie dépend aussi du pays du siège et se vérifie contrat par contrat. En assurance-vie, le FGAP ne couvre pas les compagnies établies dans un autre État de l'UE ; voyez notre guide sur{" "}
             <a href="/guide/assurance-vie-luxembourgeoise">l'assurance-vie luxembourgeoise</a>.
           </p>
 
           <h3>2. Les dépôts : le plafond de {euros(V.depotsPlafond)} est-il respecté, banque par banque ?</h3>
           <p>
             Le FGDR garantit les dépôts jusqu'à {euros(V.depotsPlafond)} par client et par établissement
-            : comptes courants, livrets (Livret A, LDDS, LEP), comptes à terme, CEL, PEL. Tous vos comptes dans un
-            même établissement s'additionnent. L'assurance-vie n'en fait pas partie. Le détail figure dans notre
-            guide sur la{" "}
+            : comptes courants, livrets (Livret A, LDDS, LEP), comptes à terme, CEL, PEL. Tous vos comptes dans un même établissement s'additionnent. L'assurance-vie n'entre pas dans ce total. Les règles complètes sont dans notre guide sur la{" "}
             <a href="/guide/garantie-des-depots-100000-euros-fgdr-banque-faillite">garantie des dépôts</a>.
           </p>
 
           <h3>3. Comptes joints et dépôts temporaires : lesquels s'appliquent ?</h3>
           <p>
-            Vérifiez deux cas particuliers. Un compte joint est partagé à parts égales entre cotitulaires, sauf
-            clause contraire, et chaque part rejoint les dépôts personnels de son titulaire. Une somme exceptionnelle
+            Un compte joint est partagé à parts égales entre cotitulaires, sauf clause contraire, et chaque part rejoint les dépôts personnels de son titulaire. Une somme exceptionnelle
             arrivée depuis moins de {V.depotsTemporairesMois} mois (vente, succession, capital de départ en retraite) relève le
-            plafond, jusqu'à {euros(V.depotsTemporairesMax)} de plus par événement, mais pour un temps seulement. Les
-            règles détaillées sont dans le guide dépôts, sections{" "}
+            plafond, jusqu'à {euros(V.depotsTemporairesMax)} de plus par événement, mais pour un temps seulement. Voyez, dans le guide sur les dépôts, les sections{" "}
             <a href="/guide/garantie-des-depots-100000-euros-fgdr-banque-faillite#joint">compte joint</a> et{" "}
             <a href="/guide/garantie-des-depots-100000-euros-fgdr-banque-faillite#temporaires">dépôts temporaires</a>.
           </p>
@@ -170,8 +153,7 @@ export default function GuideEpargneProtegeeChecklist() {
             bilan de l'établissement, selon l'AMF. Les espèces du compte-titres sont garanties jusqu'à{" "}
             {euros(V.titresEspecesEntrepriseInvestissement)} chez une entreprise d'investissement ; chez une
             banque, elles comptent dans le plafond des dépôts. {/* À VÉRIFIER : PEA-PME et PER compte-titres, même logique que le PEA, non confirmée nommément par les sources lues. */}
-            Pour un PEA-PME ou un PER investi en compte-titres, le même raisonnement peut s'appliquer ; il se
-            vérifie auprès de l'établissement. Voir la{" "}
+            Le même raisonnement peut s'appliquer à un PEA-PME ou à un PER investi en compte-titres : demandez confirmation à l'établissement. Pour en savoir plus :{" "}
             <a href="/guide/garantie-des-titres-pea-compte-titres-faillite-courtier">garantie des titres</a> et{" "}
             <a href="/guide/pea-banque-ou-courtier">PEA : banque ou courtier</a>.
           </p>
@@ -180,10 +162,8 @@ export default function GuideEpargneProtegeeChecklist() {
           <p>
             Le FGAP intervient jusqu'à {euros(V.fgapPlafond)} par personne et par assureur défaillant, tous contrats
             confondus, selon son site consulté en décembre 2026. Ce plafond est relevé à {euros(V.fgapPlafondRentes)} pour
-            certaines rentes d'incapacité, d'invalidité et de décès seulement : il ne vaut pas pour l'ensemble des
-            contrats. L'indemnisation se calcule sur la valeur de rachat. {/* À VÉRIFIER : couverture du PER assurantiel par le FGAP, non confirmée par la FAQ du FGAP. */}
-            Pour un PER assurantiel, la couverture n'est pas confirmée par les sources consultées : renseignez-vous
-            auprès de l'assureur. Voir la{" "}
+            certaines rentes d'incapacité, d'invalidité et de décès seulement. L'indemnisation se calcule sur la valeur de rachat. {/* À VÉRIFIER : couverture du PER assurantiel par le FGAP, non confirmée par la FAQ du FGAP. */}
+            Pour un PER assurantiel, les sources que nous avons consultées ne confirment pas la couverture : posez la question à l'assureur. À lire :{" "}
             <a href="/guide/garantie-assurance-vie-fgap-faillite-assureur">garantie de l'assurance-vie</a> et{" "}
             <a href="/guide/assurance-vie-garantie-repartir-plusieurs-contrats">répartir sur plusieurs contrats</a>.
           </p>
@@ -192,17 +172,12 @@ export default function GuideEpargneProtegeeChecklist() {
           <p>
             Selon les sites officiels consultés en décembre 2026 : {V.depotsDelaiJoursOuvrables} jours ouvrables
             pour les dépôts, {V.titresDelaiMois} mois pour les titres une fois le montant dû établi, {V.fgapDelaiMois} mois pour le FGAP, qui
-            verse au liquidateur après réception de sa demande. Ce sont des délais annoncés. Ils supposent
-            que la procédure ait été déclenchée par les autorités, ce qui laisse une période d'indisponibilité à
-            anticiper dans votre trésorerie.
+            verse au liquidateur après réception de sa demande. Ces délais ne courent qu'une fois la procédure déclenchée par les autorités. Gardez donc de quoi payer vos dépenses dans un autre établissement pendant l'attente.
           </p>
 
           <h2 id="tableau">Que devient mon argent si ma banque, mon assureur ou mon courtier est défaillant ?</h2>
           <Reponse>
-            Cela dépend du type de somme : dépôts, titres ou assurance-vie n'ont ni le même organisme, ni le même
-            plafond, ni le même délai. Le tableau ci-dessous les rassemble selon les sites du FGDR et du FGAP
-            consultés en décembre 2026. Un plafond dépassé n'est pas indemnisé, et une baisse de marché ne l'est
-            jamais.
+            Vous êtes indemnisé jusqu'à un plafond qui change selon qu'il s'agit de dépôts, de titres ou d'assurance-vie. L'organisme et le délai changent aussi. Ce qui dépasse le plafond n'est pas indemnisé, et une baisse de marché ne l'est jamais. Le tableau reprend les règles affichées par le FGDR et le FGAP.
           </Reponse>
           <Tableau
             colonnes={["Situation", "Plafond", "Organisme", "Délai", "Ce qui n'est pas couvert"]}
@@ -213,8 +188,7 @@ export default function GuideEpargneProtegeeChecklist() {
           <h2 id="limites">Quels risques les garanties ne couvrent-elles pas ?</h2>
           <Reponse>
             Les garanties ne jouent qu'en cas de défaillance d'un établissement. Elles ne couvrent ni la baisse des
-            marchés, ni l'inflation, ni un changement fiscal, ni le blocage d'un contrat ou d'un support. Ces
-            risques-là se gèrent par la répartition, l'horizon et la liquidité, sans jamais disparaître.
+            marchés, ni l'inflation, ni un changement fiscal, ni le blocage d'un contrat ou d'un support. Pour limiter ces risques, on joue sur la répartition, la durée de placement et la part d'argent disponible, sans pouvoir les supprimer.
           </Reponse>
 
           <h3>7. Quelles pertes ne sont jamais garanties ?</h3>
@@ -222,69 +196,58 @@ export default function GuideEpargneProtegeeChecklist() {
             Une garantie de dépôts ou de titres couvre la restitution des sommes, pas leur valeur de marché. Sur une
             assurance-vie, le capital du fonds en euros est garanti par l'assureur, alors que sur les unités de
             compte, seul le nombre de parts l'est : la valeur peut baisser. Les UC pesaient{" "}
-            {pct(V.ucPartProvisions2025)} des provisions mathématiques fin 2025, selon France Assureurs. Pour
-            comprendre où se loge le risque, voir{" "}
+            {pct(V.ucPartProvisions2025)} des provisions mathématiques fin 2025, selon France Assureurs. Notre comparatif explique où se trouve le risque :{" "}
             <a href="/guide/fonds-euros-ou-unites-de-compte-ou-est-le-risque">fonds en euros ou unités de compte</a>.
           </p>
 
           <h3>8. Mon argent est-il disponible quand j'en aurai besoin ?</h3>
           <p>
-            Disponibilité et protection sont deux sujets distincts. Un PER est en principe bloqué jusqu'à la retraite,
+            Un placement garanti peut très bien être indisponible. Un PER est en principe bloqué jusqu'à la retraite,
             des parts de SCPI ne se revendent pas à volonté, et une assurance-vie peut voir ses rachats encadrés dans
             des circonstances exceptionnelles. {/* À VÉRIFIER : durée exacte du blocage prévu par la loi Sapin 2 (CMF L. 631-2-1), non confirmée en source primaire ; « aucune décision à ce jour » issu d'une source secondaire. */}
-            Ce dernier cas renvoie à la loi Sapin 2 de 2016, jamais appliquée à notre connaissance : qui décide,
-            pour combien de temps et avec quels recours est expliqué dans{" "}
+            Ce dernier cas est prévu par la loi Sapin 2 de 2016, jamais appliquée à notre connaissance. Nous expliquons qui décide, pour combien de temps et avec quels recours dans{" "}
             <a href="/guide/risques-fiscaux-reglementaires-epargne-taxe-blocage-assurance-vie">nouvelle taxe, blocage de l'assurance-vie : ce qui peut changer</a>.
           </p>
 
           <h3>9. Quel effet l'inflation a-t-elle sur le pouvoir d'achat ?</h3>
           <p>
-            Comparez le rendement de chaque support à la hausse des prix. Les prix ont augmenté de{" "}
+            Comparez le rendement de chaque support à la hausse des prix. Ceux-ci ont augmenté de{" "}
             {pct(V.inflation.novembre2026Provisoire)} sur un an en novembre 2026 (estimation provisoire de l'INSEE),
             après {pct(V.inflation.octobre2026)} en octobre, {pct(V.inflation[2025])} en moyenne en 2025 et{" "}
-            {pct(V.inflation[2024])} en 2024. Face à ce chiffre, le Livret A à {pct(V.livretATaux)} (jusqu'au 31
-            janvier 2027) affiche un rendement réel négatif sur un an ; les fonds en euros ont servi{" "}
-            {pct(V.fondsEurosRendement2025)} en moyenne en 2025 selon l'ACPR, net de frais de gestion et avant
-            impôts, ce qui ne dit rien des taux futurs. Détails dans le guide{" "}
+            {pct(V.inflation[2024])} en 2024. Avec un taux de {pct(V.livretATaux)} (jusqu'au 31 janvier 2027), le Livret A fait donc perdre du pouvoir d'achat sur un an. Les fonds en euros ont servi{" "}
+            {pct(V.fondsEurosRendement2025)} en moyenne en 2025 selon l'ACPR, net de frais de gestion et avant impôts, sans que cela préjuge des taux futurs. Voyez{" "}
             <a href="/guide/proteger-son-epargne-de-l-inflation">protéger son épargne de l'inflation</a>.
           </p>
 
           <h3>10. Quelle fiscalité s'applique, et peut-elle changer ?</h3>
           <p>
-            Notez, pour chaque enveloppe, le taux qui s'applique aujourd'hui : {pct(PS.assuranceVie)} de
+            Notez, pour chaque placement, le taux qui s'applique aujourd'hui : {pct(PS.assuranceVie)} de
             prélèvements sociaux sur les gains d'assurance-vie, {pct(PS.cto)} sur la plupart des autres revenus du
-            capital. Une loi de finances peut modifier ces règles, en principe pour l'avenir. Pour la suite,{" "}
-            {V.plf2027Statut} : nous ne présumons pas de son contenu final. Voir la{" "}
-            <a href="/guide/fiscalite-retraite-par-capitalisation-per-assurance-vie-pea">fiscalité par enveloppe</a>
-            {" "}et, pour le contexte, les{" "}
+            capital. Une loi de finances peut modifier ces règles, en principe pour l'avenir. À ce jour,{" "}
+{V.plf2027Statut}, et nous ne présumons pas de son contenu final. Pour comparer les impôts placement par placement, voyez la{" "}
+<a href="/guide/fiscalite-retraite-par-capitalisation-per-assurance-vie-pea">fiscalité du PER, de l'assurance-vie et du PEA</a>
+{" "}; pour ce qui pourrait changer, les{" "}
             <a href="/guide/risques-fiscaux-reglementaires-epargne-taxe-blocage-assurance-vie">risques fiscaux et réglementaires</a>.
           </p>
 
           <h2 id="structure">Clause bénéficiaire et concentration : que vérifier ?</h2>
           <Reponse>
-            Deux vérifications portent sur la structure de l'épargne : la clause bénéficiaire, qui désigne qui reçoit
-            le capital d'une assurance-vie au décès, et la concentration, c'est-à-dire la part de votre épargne
-            placée sur un même établissement, support ou marché. Ni l'une ni l'autre n'est couverte par une garantie
-            publique.
+            Relisez d'abord votre clause bénéficiaire, qui dit qui recevra le capital de l'assurance-vie à votre décès. Regardez ensuite la concentration : quelle part de votre épargne se trouve dans un même établissement, sur un même support ou un même marché ? Aucune garantie publique ne couvre ces deux risques.
           </Reponse>
 
           <h3>11. Ma clause bénéficiaire est-elle à jour ?</h3>
           <p>
-            La clause désigne le ou les bénéficiaires du capital en cas de décès. Elle se relit après un mariage,
-            une naissance, un divorce ou un décès. Une clause obsolète ne relève d'aucune garantie : seule sa mise à
-            jour la corrige. Le plafond du FGAP s'apprécie par personne, y compris côté bénéficiaire. Voir{" "}
+            Relisez-la après un mariage, une naissance, un divorce ou un décès. Tant que vous ne la modifiez pas, une clause périmée peut désigner quelqu'un que vous n'auriez plus choisi. À savoir aussi : le plafond du FGAP s'apprécie par personne, y compris côté bénéficiaire. Notre guide explique{" "}
             <a href="/guide/clause-beneficiaire-assurance-vie-comment-la-rediger">comment rédiger sa clause bénéficiaire</a>.
           </p>
 
           <h3>12. Mon épargne est-elle concentrée ?</h3>
           <p>
-            Regardez la répartition par établissement, par assureur, par type de support et par marché. Plusieurs
-            établissements distincts offrent plusieurs plafonds de garantie, sans réduire les risques de marché ni
-            d'inflation. Chaque contrat supplémentaire a aussi ses frais, sa fiscalité et son suivi. Voir{" "}
+            Regardez la répartition par établissement, par assureur, par type de support et par marché. Avec plusieurs établissements distincts, vous avez plusieurs plafonds de garantie, mais les risques de marché et d'inflation restent les mêmes. Chaque contrat supplémentaire a aussi ses frais, sa fiscalité et son suivi. À lire :{" "}
             <a href="/guide/diversifier-son-epargne-combien-de-contrats-quelle-repartition">
               diversifier son épargne : combien de contrats, quelle répartition
             </a>
-            . La section suivante en donne l'ordre de grandeur.
+            .
           </p>
 
           <h2 id="exemple">Quelle part de mes dépôts serait couverte selon leur répartition ?</h2>
@@ -292,58 +255,49 @@ export default function GuideEpargneProtegeeChecklist() {
             Pour un patrimoine de {euros(EX.patrimoine)} placé uniquement en dépôts bancaires, la part couverte
             par le FGDR varie de {euros(somme(scenarios[0][1]) - nonCouvert(scenarios[0][1]))} à{" "}
             {euros(somme(scenarios[2][1]) - nonCouvert(scenarios[2][1]))} selon qu'il est réparti sur un, deux
-            ou trois établissements, dépôts seuls, sans dépôt temporaire. Illustration du principe « un plafond par établissement », pas une recommandation.
+            ou trois établissements, sans dépôt temporaire. Le calcul applique simplement un plafond par établissement.
           </Reponse>
           <p>
             Le calcul détaillé, avec ses hypothèses et la comparaison avec le plafond du FGAP, figure dans le guide{" "}
             <a href="/guide/diversifier-son-epargne-combien-de-contrats-quelle-repartition#exemple">diversifier son
             épargne : l'exemple chiffré par établissement</a> ; le guide{" "}
             <a href="/guide/garantie-des-depots-100000-euros-fgdr-banque-faillite#exemple">garantie des dépôts</a> le
-            décline pour les seuls comptes et livrets. Des établissements d'un même groupe peuvent ne former qu'une
-            seule entité agréée : cela se vérifie.
+            refait pour les seuls comptes et livrets. Attention aux banques d'un même groupe : elles peuvent ne former qu'une seule entité agréée, donc un seul plafond. Vérifiez-le avant de répartir.
           </p>
 
           <h2 id="non-dit">Que ne dit pas cette check-list ?</h2>
           <Reponse>
-            C'est un outil de repérage, pas un conseil : elle ne prédit aucune défaillance, ne choisit ni répartition
-            ni établissement à votre place et ne présume pas des lois à venir. Les montants cités restent à confirmer
-            sur les sites du FGDR et du FGAP et dans vos propres contrats.
+            Elle ne vous dit pas quel établissement choisir ni comment répartir votre argent, parce qu'elle ignore ce que vous possédez et à quelle date vous en aurez besoin. Avant de déplacer une somme importante, confirmez les montants sur les sites du FGDR et du FGAP et dans vos contrats.
           </Reponse>
           <ul>
             <li>Elle ne prédit aucune défaillance : ces événements sont rares et encadrés, sans qu'on puisse les exclure.</li>
-            <li>Elle ne tient pas compte de votre situation, de vos objectifs, ni de votre tolérance au risque.</li>
-            <li>Elle ne dit pas quelle répartition ou quel établissement choisir : aucune recommandation de produit.</li>
-            <li>Elle ne remplace ni les sites officiels du FGDR et du FGAP, ni votre contrat, ni un professionnel agréé.</li>
-            <li>Elle n'a pas de date d'entrée en vigueur des montants : les sites officiels n'en affichent pas, d'où la mention « consultés en décembre 2026 ».</li>
-            <li>Elle ne présume pas du contenu des futures lois de finances ni de l'inflation à venir.</li>
+<li>Elle ne remplace ni votre contrat, ni un professionnel agréé.</li>
+<li>Elle ne donne pas la date d'entrée en vigueur des montants : les sites officiels n'en affichent pas, d'où la mention « consultés en décembre 2026 ».</li>
+<li>Elle ne présume pas du contenu des futures lois de finances ni de l'inflation à venir.</li>
           </ul>
           <ARetenir
             points={[
-              "Un plafond de garantie s'applique par établissement, jamais « par patrimoine ».",
+              "Un plafond de garantie s'applique par établissement, quel que soit le total de votre patrimoine.",
               "Dépôts, titres et assurance-vie relèvent de mécanismes distincts, aux plafonds et délais différents.",
               "Aucune garantie ne couvre une baisse de marché ni l'inflation.",
-              "Les règles changent : vérifier sur les sites officiels avant toute décision.",
+              "Les règles changent : vérifiez-les sur les sites officiels avant de déplacer votre argent.",
             ]}
           />
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
-          <p>
-            Cette check-list sert à savoir qui détient quoi, sous quelle garantie, dans quelles limites et avec quels
-            délais. Elle montre aussi que la protection contre la défaillance d'un établissement, celle qui est
-            encadrée par des fonds de garantie, n'est qu'une partie du sujet : liquidité, inflation, fiscalité et
-            marchés pèsent souvent davantage sur la valeur de l'épargne. Pour situer ces points dans votre démarche
-            de retraite, vous pouvez tester vos hypothèses dans le <a href="/simulateur-retraite">simulateur de retraite</a>{" "}
-            ou, si vous le souhaitez, en discuter lors du <a href="/bilan-retraite">bilan retraite de 15 minutes</a>.
-            En cas de krach proche du départ, voir aussi{" "}
-            <a href="/guide/krach-avant-la-retraite-que-faire">krach avant la retraite : que faire</a>, et{" "}
-            <a href="/guide/securiser-son-capital-avant-la-retraite-glissement-progressif">le glissement progressif</a>.
+          <h2 id="synthese">Et ensuite ?</h2>
+<p>
+Une fois la liste remplie, regardez d'abord les sommes qui dépassent un plafond, puis le reste. Pour la plupart des épargnes, l'inflation, l'impôt, les marchés et l'argent bloqué pèsent souvent plus que le risque de voir un établissement disparaître. Si vous approchez du départ, lisez{" "}
+<a href="/guide/krach-avant-la-retraite-que-faire">krach avant la retraite : que faire</a> et{" "}
+<a href="/guide/securiser-son-capital-avant-la-retraite-glissement-progressif">comment sécuriser son capital progressivement</a>.
+Le <a href="/simulateur-retraite">simulateur de retraite</a> vous permet de tester vos hypothèses, et vous pouvez nous en parler lors du{" "}
+<a href="/bilan-retraite">bilan retraite de 15 minutes</a>.
           </p>
 
           <LiensConnexes
             liens={[
-              ["/proteger-son-epargne", "Protéger son épargne : le hub"],
+              ["/proteger-son-epargne", "Protéger son épargne : tous les guides"],
               ["/guide/garantie-des-depots-100000-euros-fgdr-banque-faillite", "Garantie des dépôts : 100 000 € par banque"],
               ["/guide/garantie-assurance-vie-fgap-faillite-assureur", "Assurance-vie : faillite de l'assureur (FGAP)"],
               ["/guide/garantie-des-titres-pea-compte-titres-faillite-courtier", "Garantie des titres : PEA, compte-titres et courtier"],
@@ -368,7 +322,7 @@ export default function GuideEpargneProtegeeChecklist() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Faire le point sur la protection de votre épargne : un point de départ pour votre bilan retraite." />
+      <CtaBanner title="Faire le point sur la protection de votre épargne" />
     </>
   );
 }

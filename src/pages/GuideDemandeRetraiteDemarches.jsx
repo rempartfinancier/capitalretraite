@@ -67,11 +67,11 @@ export default function GuideDemandeRetraiteDemarches() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · Démarches de départ</span>
+          <span className="eyebrow">Guide pratique</span>
           <h1>Demande de retraite : démarches et calendrier, mois par mois</h1>
           <p className="sub">
-            Quand déposer sa demande, quels documents réunir, à partir de quand la pension est
-            versée, et comment organiser l'épargne privée en parallèle. Mis à jour le{" "}
+            Quand déposer votre demande, quels documents réunir, quand arrive la première pension et
+            quoi faire de votre épargne pendant ce temps. Mis à jour le{" "}
             {D.maj}.
           </p>
         </div>
@@ -81,14 +81,13 @@ export default function GuideDemandeRetraiteDemarches() {
           <div className="resume-executif">
             <p>
               <strong>L'essentiel :</strong> la demande de retraite se fait en ligne, en une seule
-              fois, depuis votre compte sur info-retraite.fr : elle est transmise à vos régimes
-              de base et complémentaires. Service-public.gouv.fr conseille de la déposer au moins{" "}
+              fois, depuis votre compte sur info-retraite.fr, qui la transmet à vos régimes de base
+              et complémentaires. Service-public.gouv.fr conseille de la déposer au moins{" "}
               {delaiConseille} mois avant la date de départ souhaitée (les délais des caisses sont en
-              général de {delaiMin} à {delaiMax} mois).
-              Le point de départ de la pension est le premier jour d'un mois, et les pensions sont
-              le plus souvent versées à terme échu : il faut donc prévoir un mois ou deux de
-              trésorerie entre le dernier salaire et le premier versement. Le travail commence
-              bien plus tôt, avec la vérification du relevé de carrière.
+              général de {delaiMin} à {delaiMax} mois). La pension démarre le premier jour d'un
+              mois et se paie le plus souvent à terme échu : prévoyez un mois ou deux de trésorerie
+              entre le dernier salaire et le premier versement. Et vérifiez votre relevé de
+              carrière bien avant, environ deux ans avant le départ.
             </p>
           </div>
 
@@ -105,36 +104,33 @@ export default function GuideDemandeRetraiteDemarches() {
               <li><a href="#pieges">Quels pièges éviter ?</a></li>
               <li><a href="#quand">Départ immédiat ou différé : comment choisir ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Préparer votre épargne en même temps</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Imaginons une salariée de 62 ans, que nous appellerons Hélène (cas composite, sans lien
-            avec une situation réelle). Elle sait qu'elle veut partir à l'automne, mais elle ne sait
-            ni quand faire sa demande, ni auprès de qui, ni ce qui se passera entre son dernier
-            bulletin de paie et la première pension. Elle craint surtout d'oublier une étape qui
-            retarderait le versement.
+            Hélène, personnage fictif, est salariée et a 62 ans. Elle veut partir à l'automne, mais ne
+            sait pas quand faire sa demande, ni auprès de qui. Elle se demande de quoi elle vivra
+            entre son dernier bulletin de paie et sa première pension, et craint d'oublier une
+            étape qui retarderait le versement.
           </p>
           <p>
-            Ce guide décrit les démarches dans l'ordre où on les rencontre, pour un salarié du
-            secteur privé affilié au régime général et à l'Agirc-Arrco. Les autres statuts
-            (fonctionnaires, indépendants, professions libérales, agriculteurs) ont des caisses
-            différentes, mais le principe de la demande unique en ligne s'applique à la plupart
-            des régimes. Il ne traite ni du montant de la pension, vu dans nos guides sur{" "}
+            Nous décrivons les démarches dans l'ordre, pour un salarié du secteur privé affilié au
+            régime général et à l'Agirc-Arrco. Les fonctionnaires, indépendants, professions
+            libérales et agriculteurs ont d'autres caisses, mais la demande unique en ligne
+            fonctionne pour la plupart des régimes. Si vous en êtes encore à vous demander combien
+            vous toucherez ou quand partir, commencez par{" "}
             <a href="/guide/estimer-sa-pension-retraite-taux-de-remplacement">l'estimation de la pension</a>{" "}
-            et sur <a href="/guide/age-de-depart-retraite-trimestres-duree-assurance">l'âge de départ et les trimestres</a>,
-            ni de la décision de partir ou non.
+            et par <a href="/guide/age-de-depart-retraite-trimestres-duree-assurance">l'âge de départ et les trimestres</a>.
           </p>
 
           <h2 id="calendrier">Quel calendrier suivre avant le départ ?</h2>
           <p>
-            Le calendrier le plus sûr s'étale sur environ deux ans : la vérification du relevé de
-            carrière demande du temps, alors que la demande elle-même se dépose quelques mois avant
-            le départ. Les échéances ci-dessous s'appuient sur un départ au {departTexte}, à titre
-            d'illustration ; seul le délai de dépôt vient d'une source officielle, les autres étapes
-            sont des repères pratiques.
+            Commencez environ deux ans avant : faire corriger un relevé de carrière prend du temps,
+            alors que la demande elle-même se dépose quelques mois avant le départ. Le tableau prend
+            l'exemple d'un départ au {departTexte}. Seul le délai de dépôt vient d'une source
+            officielle ; les autres échéances sont des repères pratiques.
           </p>
           <div className="table-scroll">
             <table>
@@ -196,10 +192,9 @@ export default function GuideDemandeRetraiteDemarches() {
             </table>
           </div>
           <p>
-            Le délai de dépôt est une recommandation, pas un couperet : service-public.gouv.fr
-            conseille au moins {delaiConseille} mois et précise que les délais sont en général de{" "}
-            {delaiMin} à {delaiMax} mois avant le départ (fiche F13941). Vérifiez la consigne exacte
-            dans votre espace personnel avant de fixer votre propre échéance.
+            Ce délai de dépôt est une recommandation de service-public.gouv.fr (fiche F13941) : si vous
+            le dépassez, vous ne perdez pas votre droit au départ, mais le premier versement peut
+            prendre du retard. La consigne exacte figure dans votre espace personnel.
           </p>
 
           <h2 id="etapes">Comment faire sa demande de retraite, étape par étape ?</h2>
@@ -215,10 +210,9 @@ export default function GuideDemandeRetraiteDemarches() {
               général par FranceConnect ou par un identifiant de l'espace personnel d'un régime.
             </li>
             <li>
-              <strong>Vérifier le relevé de carrière.</strong> Une période oubliée à ce stade
-              coûte du temps plus tard : notre guide sur{" "}
-              <a href="/guide/verifier-releve-de-carriere-retraite">la vérification du relevé de carrière</a>{" "}
-              détaille la procédure de correction.
+              <strong>Vérifier le relevé de carrière.</strong> Une période oubliée se corrige
+              mieux avant la demande qu'après. La procédure est décrite dans notre guide sur{" "}
+              <a href="/guide/verifier-releve-de-carriere-retraite">la vérification du relevé de carrière</a>.
             </li>
             <li>
               <strong>Utiliser l'outil « Mes justificatifs ».</strong> Il dresse la liste des
@@ -239,7 +233,7 @@ export default function GuideDemandeRetraiteDemarches() {
             </li>
             <li>
               <strong>Suivre le dossier.</strong> Les caisses peuvent demander des pièces
-              supplémentaires ; une réponse rapide évite un décalage du premier paiement.
+              supplémentaires. Répondez vite pour ne pas retarder le premier paiement.
             </li>
             <li>
               <strong>Contrôler les notifications.</strong> Chaque régime envoie la sienne :
@@ -251,10 +245,10 @@ export default function GuideDemandeRetraiteDemarches() {
           <p>
             Non, dans la plupart des cas : le service en ligne permet de faire une seule demande
             auprès de tous vos régimes de base et complémentaire (service-public.gouv.fr, F13941).
-            Les cas particuliers existent : certains régimes demandent des pièces spécifiques, et
-            les personnes dont la carrière relève de régimes à l'étranger doivent souvent contacter
-            les organismes concernés. Pour savoir qui vous paiera, la fiche F2504 de
-            service-public.gouv.fr explique comment identifier ses caisses.
+            Certains régimes réclament toutefois des pièces spécifiques, et si vous avez travaillé à
+            l'étranger, il faut souvent contacter les organismes concernés. Vous ne savez plus à
+            quelles caisses vous avez cotisé ? La fiche F2504 de service-public.gouv.fr explique
+            comment les retrouver.
           </p>
           <div className="table-scroll">
             <table>
@@ -289,15 +283,14 @@ export default function GuideDemandeRetraiteDemarches() {
           </div>
           <p>
             Si vous avez cotisé à plusieurs régimes, la retraite est calculée régime par régime
-            (fiche F31666). Chaque caisse a ses propres règles ; la demande unique évite surtout
-            d'avoir à répéter les informations, pas de vérifier chaque notification.
+            (fiche F31666). La demande unique vous évite de répéter les mêmes informations, mais il
+            reste à contrôler la notification de chaque caisse.
           </p>
 
           <h2 id="documents">Quels documents préparer ?</h2>
           <p>
-            La liste exacte dépend de votre situation : l'outil « Mes justificatifs » du portail la
-            génère. Voici les pièces qui reviennent le plus souvent, à rassembler avant de déposer
-            la demande.
+            L'outil « Mes justificatifs » du portail établit la liste exacte selon votre carrière et
+            votre famille. Les pièces les plus souvent demandées sont les suivantes.
           </p>
           <ul>
             <li>Pièce d'identité en cours de validité, et livret de famille si nécessaire.</li>
@@ -319,38 +312,37 @@ export default function GuideDemandeRetraiteDemarches() {
             </li>
           </ul>
           <p>
-            Beaucoup de documents sont déjà connus des caisses ; ne joignez que ce que la
-            plateforme réclame, mais gardez les autres sous la main au cas où.
+            Les caisses ont déjà beaucoup de ces documents. Ne joignez que ce que la plateforme
+            réclame, et gardez les autres sous la main.
           </p>
 
           <h2 id="date-effet">Quelle date d'effet et quand tombe le premier versement ?</h2>
           <p>
             La pension prend effet le premier jour du mois choisi, et les pensions de la plupart des
             régimes sont payées à terme échu, c'est-à-dire à la fin de la période pour laquelle elles
-            sont dues (service-public.gouv.fr, F13941). Concrètement, la pension du premier mois
+            sont dues (service-public.gouv.fr, F13941). La pension du premier mois
             arrive à la fin de ce mois ou au début du suivant, selon le calendrier du régime. Si
             aucune date n'est indiquée dans la demande, le départ est fixé au premier jour du mois
             qui suit sa réception (F13941).
           </p>
           <p>
-            Deux conséquences pratiques. D'abord, votre dernier salaire et la première pension ne se
-            suivent pas immédiatement : le délai varie selon les caisses, et le versement initial
-            peut être décalé si le dossier est incomplet. Ensuite, un régime peut payer en retard
-            par rapport à l'autre : la retraite de base et la complémentaire ont chacune leur
-            propre calendrier de paiement.
+            Il y aura donc un trou entre votre dernier salaire et votre première pension. Sa durée
+            varie selon les caisses, et s'allonge si le dossier est incomplet. La retraite de base
+            et la complémentaire ont aussi chacune leur calendrier : l'une peut arriver avant
+            l'autre.
           </p>
 
           <h2 id="epargne">Que faire de son épargne privée au moment du départ ?</h2>
           <p>
-            La demande de retraite ouvre aussi le moment de décider quelle épargne privée mobiliser,
-            dans quel ordre et à quel rythme. Ces démarches se mènent en parallèle, auprès des
-            établissements gestionnaires, et suivent leurs propres délais.
+            C'est le moment de décider quels placements utiliser, dans quel ordre et à quel rythme.
+            La demande de retraite n'y change rien : il faut s'adresser à chaque établissement, qui
+            a ses propres délais.
           </p>
           <ul>
             <li>
               <strong>PER :</strong> la liquidation (capital, rente ou mixte) se demande à
               l'assureur ou au gestionnaire, avec justificatif de départ à la retraite. La fiscalité
-              dépend des versements déduits ou non :{" "}
+              change selon que vos versements ont été déduits ou non. Voir{" "}
               <a href="/guide/liquider-son-per-a-la-retraite-demarche">notre guide sur la liquidation du PER</a>{" "}
               et celui sur <a href="/guide/fiscalite-sortie-per">la fiscalité de sortie</a>.
             </li>
@@ -362,23 +354,22 @@ export default function GuideDemandeRetraiteDemarches() {
             <li>
               <strong>Ordre des retraits :</strong> notre guide sur{" "}
               <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a> donne les
-              critères pour choisir l'enveloppe à entamer en premier.
+              critères pour choisir le placement à entamer en premier.
             </li>
           </ul>
 
           <h2 id="exemple">Exemple chiffré : un départ au {departTexte}</h2>
           <div className="note">
             <p>
-              Les montants ci-dessous sont des hypothèses d'illustration, sans lien avec un cas
-              réel. Ils ne constituent ni une prévision ni un conseil personnalisé.
+              Exemple fictif. Remplacez les dépenses mensuelles par les vôtres pour refaire le calcul.
             </p>
           </div>
           <p>
             Hélène prévoit un départ au {departTexte}. Elle dépose sa demande en{" "}
             {moisAvant(delaiMax)}, soit {delaiMax} mois avant, et au plus tard en{" "}
             {moisAvant(delaiConseille)} pour respecter le délai conseillé de {delaiConseille} mois. Ses dépenses courantes s'élèvent à {euros(D.depensesMensuellesExemple)} par
-            mois. Par prudence, elle prévoit de couvrir {D.moisSansRevenuExemple} mois sans revenu,
-            le temps que le premier versement arrive après son dernier salaire.
+            mois. Par prudence, elle met de côté de quoi vivre {D.moisSansRevenuExemple} mois sans
+            revenu, en attendant le premier versement.
           </p>
           <div className="table-scroll">
             <table>
@@ -401,11 +392,10 @@ export default function GuideDemandeRetraiteDemarches() {
             </table>
           </div>
           <p>
-            Cette réserve est un repère de prudence, pas une règle : le délai réel dépend des
-            caisses, de la complétude du dossier et de l'éventuel solde de congés ou indemnité de
-            départ (à vérifier auprès de l'employeur). L'intérêt de la calculer est de ne pas
-            avoir à racheter en urgence un contrat d'assurance-vie ou à débloquer un PER dans de
-            mauvaises conditions.
+            Il vous en faudra peut-être moins : tout dépend du délai des caisses, d'un dossier complet
+            ou non, et du solde de congés ou de l'indemnité de départ que versera l'employeur. Avec
+            cette somme de côté, vous n'aurez pas à racheter en urgence un contrat d'assurance-vie
+            ou à débloquer un PER dans de mauvaises conditions.
           </p>
 
           <h2 id="pieges">Quels pièges éviter ?</h2>
@@ -429,12 +419,12 @@ export default function GuideDemandeRetraiteDemarches() {
               <a href="/guide/combien-coute-rachat-trimestres-retraite">le rachat de trimestres</a>.
             </li>
             <li>
-              <strong>Ne pas anticiper la trésorerie.</strong> Le décalage entre dernier salaire et
-              première pension se prépare en amont.
+              <strong>Partir sans trésorerie.</strong> Mettez de côté de quoi tenir entre le dernier
+              salaire et la première pension.
             </li>
             <li>
-              <strong>Lancer la liquidation de l'épargne privée sans plan.</strong> Une sortie en
-              capital mal calibrée peut relever votre tranche d'imposition l'année du départ.
+              <strong>Sortir son épargne d'un coup.</strong> Un gros retrait en capital peut relever
+              votre tranche d'imposition l'année du départ.
             </li>
           </ul>
 
@@ -484,8 +474,7 @@ export default function GuideDemandeRetraiteDemarches() {
           <p>
             Service-public.gouv.fr conseille de la faire au moins {delaiConseille} mois avant la date
             de départ souhaitée ; les délais sont en général de {delaiMin} à {delaiMax} mois. Ce délai
-            est indicatif : le dépôt trop tardif retarde
-            surtout le premier versement. Vérifiez la consigne dans votre espace personnel.
+            est indicatif : un dépôt trop tardif retarde surtout le premier versement.
           </p>
 
           <h3>Comment faire sa demande de retraite en ligne ?</h3>
@@ -541,30 +530,26 @@ export default function GuideDemandeRetraiteDemarches() {
           <h3>Que se passe-t-il si ma demande est déposée trop tard ?</h3>
           <p>
             Le départ n'est pas refusé, mais le premier versement peut être décalé le temps que
-            les caisses instruisent le dossier. Les pensions ne sont en principe pas perdues, mais
-            une trésorerie de transition évite de devoir racheter une assurance-vie ou débloquer
-            un PER dans de mauvaises conditions.
+            les caisses instruisent le dossier. Les pensions ne sont en principe pas perdues.
+            Prévoyez simplement une réserve d'argent plus large pour attendre.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Préparer votre épargne en même temps</h2>
           <p>
-            La demande de retraite est une formalité simple, mais elle s'inscrit dans un calendrier
-            qui, lui, ne l'est pas : un relevé de carrière à vérifier longtemps avant, un préavis à
-            respecter, un dépôt quelques mois avant le départ, et un décalage de trésorerie au
-            moment du premier versement. L'essentiel du travail se joue donc en amont du dépôt.
+            La demande elle-même est simple. Ce qui prend du temps, c'est de corriger un relevé
+            de carrière, de respecter un préavis et de décider dans quel ordre utiliser votre
+            épargne. Profitez des mois qui précèdent le dépôt pour régler ces points, y compris
+            l'impôt que vous paierez sur chaque retrait.
           </p>
           <p>
-            En parallèle, la retraite d'un épargnant se décide aussi côté privé : quelle enveloppe
-            entamer, à quel rythme, avec quelle fiscalité. Le{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> aide à situer l'écart entre la
-            pension attendue et le niveau de vie souhaité, et{" "}
-            <a href="/guide/preparer-sa-retraite-guide-complet">notre guide complet pour préparer sa retraite</a>{" "}
-            replace chaque étape dans une stratégie d'ensemble.
+            Le <a href="/simulateur-retraite">simulateur de retraite</a> vous donne l'écart entre
+            la pension attendue et le revenu que vous souhaitez. Pour les autres étapes, lisez{" "}
+            <a href="/guide/preparer-sa-retraite-guide-complet">notre guide complet pour préparer sa retraite</a>.
           </p>
           <p>
-            Si vous souhaitez caler votre calendrier de départ avec votre épargne existante, le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet de poser ce
-            cadre avant de déposer la demande.
+            Vous voulez caler votre date de départ avec votre épargne ? Nous pouvons en parler
+            avant le dépôt de la demande, lors d'un{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
@@ -594,17 +579,15 @@ export default function GuideDemandeRetraiteDemarches() {
               Cette analyse est générale et ne constitue pas un conseil personnalisé : votre caisse
               de retraite est seule compétente pour fixer vos droits et vos délais. Les règles
               citées sont celles en vigueur en novembre 2026 et peuvent évoluer ; les délais de
-              dépôt et la liste des pièces sont à confirmer sur votre espace personnel. Le cas
-              chiffré est une illustration pédagogique. Les placements en unités de compte
-              présentent un risque de perte en capital ; les performances passées ne préjugent pas
-              des performances futures.
+              dépôt et la liste des pièces sont à confirmer sur votre espace personnel. Les
+              placements en unités de compte présentent un risque de perte en capital.
             </p>
           </div>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="La demande de retraite se dépose en ligne. L'épargne qui l'accompagne se prépare avant." />
+      <CtaBanner title="Votre départ approche ? Voyons quoi faire de votre épargne." />
     </>
   );
 }

@@ -63,11 +63,11 @@ export default function GuideVendreResidencePrincipale() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide de décision · Immobilier et décumulation</span>
+          <span className="eyebrow">Immobilier</span>
           <h1>Vendre sa résidence principale pour compléter sa retraite : le guide</h1>
           <p className="sub">
-            Plus-value exonérée, vendre et louer ou racheter plus petit, frais, que faire du
-            capital, succession et dimension humaine. Mis à jour en {maj}.
+            Ce qu'il vous restera après les frais, selon que vous louez ou rachetez plus petit, et ce
+            que vous pouvez faire du capital. Mis à jour en {maj}.
           </p>
         </div>
       </section>
@@ -78,8 +78,7 @@ export default function GuideVendreResidencePrincipale() {
               <strong>L'essentiel :</strong> la plus-value sur la vente de votre résidence principale
               est en principe exonérée d'impôt sur le revenu et de prélèvements sociaux (CGI,
               art. 150 U, II-1°), si le logement est bien votre résidence principale au jour de la
-              vente. Ce qui coûte, ce sont les frais, pas
-              l'impôt. Dans l'exemple de cette page, vendre {euros(V.prixVente)} et racheter{" "}
+              vente. Ce sont les frais qui coûtent. Dans l'exemple de cette page, vendre {euros(V.prixVente)} et racheter{" "}
               {euros(V.prixRachat)} libère {euros(capitalA)} après {euros(fraisTotauxA)} de frais
               ({pctFr(fraisPctPrixVente)} du prix de vente) ; vendre et louer libère {euros(capitalB)}, mais le
               loyer ({euros(loyerAnnuel)} par an) absorbe à peu près tout ce qu'un retrait de{" "}
@@ -89,14 +88,13 @@ export default function GuideVendreResidencePrincipale() {
 
           <p>
             Prenons Claudine et Michel, 67 et 69 ans, dans leur maison de famille de {euros(V.prixVente)}
-            dont les enfants sont partis. Retraités, ils trouvent la maison grande, coûteuse à
-            chauffer, et se demandent si elle ne pourrait pas financer leur retraite. Ce couple
-            composite, sans lien avec un cas réel, pose la bonne question : la vente complète-t-elle
-            réellement la pension, et à quel prix, financier et personnel ?
+            {" "}dont les enfants sont partis. Retraités, ils trouvent la maison trop grande, coûteuse à
+            chauffer, et se demandent si elle ne pourrait pas financer leur retraite. Le couple est
+            fictif ; refaites le même calcul avec vos propres chiffres.
           </p>
           <p>
-            Ce guide traite la <strong>décision de vendre sa résidence principale</strong>. Pour la
-            gestion d'un bien locatif (CSG, loyers, plus-value) voir{" "}
+            Nous parlons ici de la <strong>vente de la résidence principale</strong>. Pour un bien
+            que vous louez (CSG, loyers, plus-value), voir{" "}
             <a href="/guide/immobilier-a-la-retraite-revenus-transmission">
               immobilier à la retraite : revenus et transmission
             </a>
@@ -117,12 +115,12 @@ export default function GuideVendreResidencePrincipale() {
               <li><a href="#exemple">Exemple chiffré : deux scénarios</a></li>
               <li><a href="#capital">Que faire du capital libéré ?</a></li>
               <li><a href="#succession">Quels effets sur la succession ?</a></li>
-              <li><a href="#psy">Quelle dimension personnelle ?</a></li>
+              <li><a href="#psy">Quitter une maison de famille</a></li>
               <li><a href="#checklist">Check-list avant de mettre en vente</a></li>
               <li><a href="#pieges">Quels pièges éviter ?</a></li>
               <li><a href="#tableau">Quand ça vaut le coup, quand éviter</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Notre avis</a></li>
               <li><a href="#lire-aussi">Pour aller plus loin</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
@@ -166,10 +164,10 @@ export default function GuideVendreResidencePrincipale() {
             </li>
           </ul>
           <p>
-            Hors résidence principale, le régime est tout autre (taux, abattements selon la durée de
-            détention, surtaxe) : voir la fiche F10864 de Service-Public. Ces règles se vérifient
-            avant toute vente auprès de l'administration fiscale ou du notaire, qui calcule
-            l'éventuelle imposition à la signature.
+            Pour les autres biens, les règles sont tout autres (taux, abattements selon la durée de
+            détention, surtaxe) : voir la fiche F10864 de Service-Public. Avant de vendre, faites
+            confirmer l'exonération par l'administration fiscale ou par le notaire, qui calcule
+            l'éventuel impôt à la signature.
           </p>
 
           <h2 id="options">Vendre et louer, racheter plus petit ou rester : que comparer ?</h2>
@@ -247,8 +245,8 @@ export default function GuideVendreResidencePrincipale() {
               l'acte, et le notaire solde les éventuels crédits ou hypothèques.
             </li>
             <li>
-              <strong>Affectez le capital</strong> avant de le recevoir : enveloppes, répartition,
-              clause bénéficiaire (voir plus bas).
+              <strong>Décidez où ira le capital</strong> avant de le recevoir : quels placements, dans
+              quelles proportions, avec quelle clause bénéficiaire (voir plus bas).
             </li>
           </ol>
 
@@ -265,15 +263,15 @@ export default function GuideVendreResidencePrincipale() {
             <li>
               {/* À VÉRIFIER : taux de frais d'acquisition dans l'ancien (droits départementaux relevés dans de nombreux départements depuis 2025) */}
               <strong>Frais d'acquisition du nouveau bien</strong> : environ {pctFr(V.fraisNotaireAnciennePct)} du
-              prix dans l'ancien (ordre de grandeur, variable selon le département et le bien).
+              prix dans l'ancien, variable selon le département et le bien.
             </li>
             <li>
               <strong>Déménagement, remise en état, double charge</strong> pendant la transition.
             </li>
             <li>
               <strong>Délais</strong> : plusieurs mois en pratique entre la mise en vente, le compromis
-              et l'acte ; ils varient selon le marché local. Anticipez notamment la date de
-              libération du logement.
+              et l'acte, selon le marché local. Pensez à la date à laquelle vous devrez quitter le
+              logement.
             </li>
           </ul>
 
@@ -348,26 +346,26 @@ export default function GuideVendreResidencePrincipale() {
             </table>
           </div>
           <p>
-            Lecture : les frais cumulés du premier scénario ({euros(fraisAgence)} +{" "}
+            En rachetant plus petit, les frais cumulés ({euros(fraisAgence)} +{" "}
             {euros(fraisNotaire)} + {euros(V.diagnosticsDemenagement)} = {euros(fraisTotauxA)}) représentent{" "}
-            {pctFr(fraisPctPrixVente)} du prix de vente : changer de logement coûte cher, quelle que
-            soit la fiscalité. Dans le second, le loyer annuel de {euros(loyerAnnuel)} équivaut à{" "}
+            {pctFr(fraisPctPrixVente)} du prix de vente, alors même qu'aucun impôt n'est dû. En louant, le loyer annuel de {euros(loyerAnnuel)} équivaut à{" "}
             {pctFr(loyerSurCapital)} du capital libéré, contre {tauxRepere} % pour le repère de retrait : le
-            capital finance essentiellement le logement, et peu le complément de pension. Le loyer
-            n'est pas figé (il peut être revalorisé), alors que la charge d'un logement acheté
-            est plus stable. Ce tableau ne donne pas de vainqueur : il montre quel arbitrage
-            chacun finance.
+            capital sert presque entièrement à payer le logement, et la pension n'est guère
+            complétée. Le loyer peut en plus être revalorisé, alors que les charges d'un logement
+            acheté sont plus stables. Avec ces chiffres, c'est donc le rachat qui complète la
+            retraite. Pour que la location y parvienne, il faudrait un loyer nettement plus bas par
+            rapport au capital libéré.
           </p>
 
           <h2 id="capital">Que faire du capital libéré ?</h2>
           <p>
-            Le capital n'est pas un revenu : il se place, puis se consomme ou se transmet. Les
-            pistes habituelles, à comparer sur votre situation :
+            Gardez d'abord de quoi faire face aux imprévus. Pour le reste, tout dépend de la date à
+            laquelle vous en aurez besoin et des pertes que vous pouvez supporter.
           </p>
           <ul>
             <li>
-              <strong>Assurance-vie</strong> : souple, avec rachats programmés et un cadre de
-              transmission (abattement de {euros(abatt990)} par bénéficiaire pour les primes versées
+              <strong>Assurance-vie</strong> : vous pouvez programmer des retraits réguliers, et la
+              transmission a ses propres règles (abattement de {euros(abatt990)} par bénéficiaire pour les primes versées
               avant 70 ans, hors clause particulière ; régime fiscal de l'article 990 I du CGI). Les gains sont soumis à {pctFr(psAv)} de prélèvements
               sociaux, plus l'impôt selon l'ancienneté. Voir{" "}
               <a href="/guide/assurance-vie-a-60-ans-ou-a-la-retraite">assurance-vie à 60 ans ou à la retraite</a>{" "}
@@ -388,22 +386,23 @@ export default function GuideVendreResidencePrincipale() {
               <a href="/guide/rente-viagere-ou-retraits-programmes">rente viagère ou retraits programmés</a>.
             </li>
             <li>
-              <strong>Immobilier de rendement</strong> (SCPI, par exemple) : ce n'est pas un
-              revenu garanti, et il suppose d'accepter risque et liquidité limitée ; voir{" "}
+              <strong>Immobilier de rendement</strong> (SCPI, par exemple) : le revenu n'est pas
+              garanti, le capital non plus, et les parts peuvent être longues à revendre ; voir{" "}
               <a href="/guide/scpi-preparer-sa-retraite">SCPI et retraite</a>.
             </li>
           </ul>
           <p>
-            L'ordre d'utilisation des enveloppes pendant la retraite est traité dans{" "}
-            <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a> ; la
-            vue d'ensemble dans la <a href="/strategies/decumulation">stratégie de décumulation</a>.
+            Pour savoir dans quel placement puiser en premier, lisez{" "}
+            <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a>, puis notre
+            guide des retraits à la retraite, la{" "}
+            <a href="/strategies/decumulation">stratégie de décumulation</a>.
           </p>
 
           <h2 id="succession">Quels effets sur la succession ?</h2>
           <ul>
             <li>
               <strong>Le bien devient du capital</strong> : plus simple à partager entre héritiers,
-              mais soumis à votre gestion et aux règles de chaque enveloppe.
+              mais à gérer, et transmis selon les règles de chaque placement.
             </li>
             <li>
               <strong>L'assurance-vie ouvre une transmission hors succession</strong> dans les
@@ -423,21 +422,21 @@ export default function GuideVendreResidencePrincipale() {
             </li>
           </ul>
 
-          <h2 id="psy">Quelle dimension personnelle ?</h2>
+          <h2 id="psy">Quitter une maison de famille</h2>
           <p>
-            Une maison de famille n'est pas qu'un actif : vendre, c'est aussi quitter un quartier,
-            des voisins, parfois un jardin et des souvenirs. Les arbitrages qui se discutent à plusieurs :
+            Vendre, c'est aussi quitter un quartier, des voisins, parfois un jardin et des
+            souvenirs. Parlez-en à deux, puis avec vos enfants, en vous demandant :
           </p>
           <ul>
-            <li>Rester proche de la famille, des soins et des services (commerces, transports).</li>
-            <li>Adapter le logement au vieillissement (plain-pied, ascenseur) plutôt que le quitter.</li>
-            <li>Avoir un « plan B » si le nouveau logement ne convient pas : un déménagement
-              ne se défait pas.</li>
-            <li>Associer les enfants pour éviter des incompréhensions ultérieures.</li>
+            <li>si vous resterez près de la famille, des soins et des services (commerces, transports) ;</li>
+            <li>si des travaux d'adaptation (plain-pied, ascenseur) ne suffiraient pas pour rester ;</li>
+            <li>ce que vous ferez si le nouveau logement ne convient pas, car on ne récupère pas une
+              maison vendue ;</li>
+            <li>ce que vos enfants en pensent, pour éviter des incompréhensions plus tard.</li>
           </ul>
           <p>
-            Il n'y a pas de bonne réponse générale : le but est d'éviter une décision prise
-            sous la pression financière, et de la prendre en connaissance du coût réel.
+            Prenez cette décision tant que rien ne vous presse. Sous la pression financière, on vend
+            moins bien et on choisit mal son logement suivant.
           </p>
 
           <h2 id="checklist">Check-list avant de mettre en vente</h2>
@@ -446,15 +445,15 @@ export default function GuideVendreResidencePrincipale() {
             <li>J'ai comparé louer, racheter plus petit, rester (avec travaux d'adaptation).</li>
             <li>Les frais cumulés (agence, notaire, déménagement) sont calculés, pas estimés « à vue ».</li>
             <li>L'exonération de plus-value est vérifiée avec le notaire (résidence principale à la date de vente).</li>
-            <li>Le capital a une destination (enveloppes, clause bénéficiaire) avant d'être reçu.</li>
+            <li>Je sais où placer le capital avant de le recevoir, et la clause bénéficiaire est prête.</li>
             <li>Mes proches sont informés et ma décision est prise sans urgence.</li>
           </ul>
 
           <h2 id="pieges">Quels pièges éviter ?</h2>
           <ul>
             <li>
-              <strong>Oublier les frais d'un nouvel achat</strong> : la plus-value est exonérée,
-              mais ces frais, eux, sont bien réels.
+              <strong>Oublier les frais d'un nouvel achat</strong> : la plus-value est exonérée, mais
+              les frais d'acquisition restent à payer.
             </li>
             <li>
               <strong>Vendre sans solution de logement durable</strong> : un loyer qui monte ou un
@@ -483,7 +482,7 @@ export default function GuideVendreResidencePrincipale() {
             <table>
               <thead>
                 <tr>
-                  <th>Piste de réflexion</th>
+                  <th>Solution</th>
                   <th>Peut avoir du sens si…</th>
                   <th>À éviter si…</th>
                 </tr>
@@ -511,9 +510,9 @@ export default function GuideVendreResidencePrincipale() {
           <h2 id="faq">Questions fréquentes</h2>
           <h3>Vendre sa résidence principale pour compléter sa retraite : est-ce une bonne idée ?</h3>
           <p>
-            Cela dépend de ce que vous faites ensuite du logement et du capital. La vente libère
-            de l'épargne, mais coûte en frais et déplace la question du logement. Comparez toujours
-            les trois options avant de décider.
+            Oui, si vous rachetez nettement moins cher ou si votre futur loyer est faible par rapport
+            au capital libéré. Non, si l'écart de prix est mince : les frais absorbent le gain.
+            Comparez toujours les trois options (louer, racheter, rester) avant de décider.
           </p>
           <h3>Y a-t-il un impôt sur la vente de la résidence principale ?</h3>
           <p>
@@ -524,9 +523,10 @@ export default function GuideVendreResidencePrincipale() {
           </p>
           <h3>Vaut-il mieux vendre et louer ou racheter plus petit ?</h3>
           <p>
-            Dans l'exemple de cette page, la première option libère {euros(capitalB)} mais le loyer absorbe le
-            repère de retrait ; la seconde libère {euros(capitalA)} avec {euros(fraisTotauxA)} de frais.
-            Aucune n'est meilleure par principe.
+            Dans l'exemple de cette page, louer libère {euros(capitalB)}, mais le loyer absorbe le
+            repère de retrait ; racheter libère {euros(capitalA)} avec {euros(fraisTotauxA)} de frais,
+            et laisse un complément de revenu. Le résultat change avec le niveau du loyer et le prix
+            du logement racheté.
           </p>
           <h3>Quels frais prévoir pour vendre sa maison ?</h3>
           <p>
@@ -535,9 +535,9 @@ export default function GuideVendreResidencePrincipale() {
           </p>
           <h3>Que faire de l'argent de la vente de sa résidence principale ?</h3>
           <p>
-            Réserve de précaution, assurance-vie, PEA, éventuellement rente : en fonction de votre
-            horizon et de votre tolérance au risque. Voir la section dédiée et l'ordre de
-            décaissement.
+            Commencez par une réserve de précaution. Le reste peut aller en assurance-vie, en PEA,
+            éventuellement en rente, selon la date où vous en aurez besoin et le risque que vous
+            acceptez. Le détail est plus haut, dans « Que faire du capital libéré ? ».
           </p>
           <h3>Peut-on vendre sa résidence principale et rester dedans ?</h3>
           <p>
@@ -549,32 +549,31 @@ export default function GuideVendreResidencePrincipale() {
           </p>
           <h3>Que devient la succession si j'ai vendu mon logement ?</h3>
           <p>
-            Elle porte sur le capital et ses placements. Une assurance-vie avec une clause à jour
-            permet de transmettre dans un cadre fiscal spécifique ; l'abattement lié à la
+            Vos héritiers reçoivent le capital et ses placements. Une assurance-vie avec une clause à
+            jour a sa propre fiscalité de transmission. L'abattement lié à la
             résidence principale ne s'applique plus au bien vendu.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Notre avis</h2>
           <p>
-            Vendre sa résidence principale ne pose pas un problème d'impôt, puisque la plus-value
-            est en principe exonérée, mais un problème d'arbitrage : le logement coûte, et changer de logement coûte aussi.
-            Dans l'exemple, {pctFr(fraisPctPrixVente)} du prix de vente partent en frais dans le
-            scénario du rachat, et le loyer annuel équivaut à {pctFr(loyerSurCapital)} du capital libéré dans le scénario
-            locatif. La décision se juge donc sur le net libéré, les dépenses de logement qui
-            suivent, et ce que vous voulez transmettre. Elle se prend aussi sur des critères qui
-            ne se chiffrent pas.
+            Si vous vendez pour compléter vos revenus, racheter plus petit est en général le choix à
+            étudier en premier : vous restez propriétaire et le capital libéré sert vraiment de
+            complément, même après {pctFr(fraisPctPrixVente)} de frais dans notre exemple. Louer se
+            défend si le capital est important et le loyer modéré. Regardez trois choses : ce qui vous
+            reste après les frais, ce que votre logement coûtera chaque année, et ce que vous voulez
+            transmettre. Et si vous n'avez pas envie de partir, rester est une bonne raison à elle seule,
+            tant que les charges et les travaux restent dans vos moyens.
           </p>
           <p>
-            Pour replacer cette décision dans votre budget et votre patrimoine, le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à poser le
-            cadre général ; la <a href="/strategies/immobilier-retraite">page stratégie immobilier</a>{" "}
-            en donne la vue d'ensemble. La page sur la{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> replace le
-            capital libéré dans une logique de revenus complémentaires, et les espaces{" "}
-            <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
-            <a href="/professions-liberales">professions libérales</a> détaillent les besoins
-            propres à chaque statut. Tout capital placé reste exposé à un risque de perte, selon
-            les supports choisis.
+            Vous pouvez faire ce calcul avec nous lors d'un{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>. La{" "}
+            <a href="/strategies/immobilier-retraite">page stratégie immobilier</a>{" "}
+            compare les différentes façons d'utiliser la pierre pour la retraite, et la page sur la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> les placements
+            capables de produire un revenu. Pour estimer votre pension, partez de l'espace qui
+            correspond à votre métier : <a href="/salaries">salariés</a>,{" "}
+            <a href="/independants">indépendants</a> ou{" "}
+            <a href="/professions-liberales">professions libérales</a>.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
@@ -600,11 +599,10 @@ export default function GuideVendreResidencePrincipale() {
 
           <div className="note">
             <p>
-              Cette analyse est générale et ne constitue pas un conseil personnalisé : elle se
-              limite à une piste de réflexion à examiner cas par cas, avec un notaire. Les règles
-              citées sont celles publiées en {maj} et peuvent évoluer. Les exemples chiffrés sont
-              des illustrations composites, sans lien avec un cas réel ; le repère de retrait n'est
-              ni un rendement ni une promesse. Les placements en unités de compte ou sur les marchés
+              Cette analyse est générale et ne constitue pas un conseil personnalisé : examinez votre
+              cas avec un notaire. Les règles citées sont celles publiées en {maj} et peuvent
+              évoluer. Les exemples chiffrés sont fictifs ; le repère de retrait n'est ni un
+              rendement ni une promesse. Les placements en unités de compte ou sur les marchés
               présentent un risque de perte en capital, et les performances passées ne préjugent pas
               des performances futures.
             </p>
@@ -613,7 +611,7 @@ export default function GuideVendreResidencePrincipale() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Vendre le logement familial se décide avec un budget de retraite chiffré." />
+      <CtaBanner title="Avant de vendre la maison, chiffrons votre budget de retraite" />
     </>
   );
 }

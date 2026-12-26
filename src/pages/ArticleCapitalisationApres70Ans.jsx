@@ -2,14 +2,14 @@ import Article, { Table } from "../components/ArticleKit.jsx";
 import { FAQ } from "../lib/articles-comp-faq-capi.js";
 
 const toc = [
-  ["difference", "La différence qui change tout : le décès"],
+  ["difference", "Ce qui se passe au décès"],
   ["cas-enfants", "Cas n° 1 : une veuve de 72 ans, deux enfants, 300 000 €"],
   ["cas-concubin", "Cas n° 2 : un partenaire non marié"],
-  ["donation", "La donation : le vrai levier de la capitalisation"],
-  ["rachats", "Et pendant la vie : la fiscalité des rachats"],
+  ["donation", "Donner son contrat de capitalisation de son vivant"],
+  ["rachats", "La fiscalité des rachats"],
   ["societe", "Cas n° 3 : la trésorerie d'une société"],
   ["pieges", "Six erreurs à éviter"],
-  ["decision", "Capitalisation, assurance-vie ou les deux : la grille de décision"],
+  ["decision", "Capitalisation, assurance-vie ou les deux : que choisir ?"],
   ["actualite", "Actualité 2026 et points à vérifier"],
 ];
 
@@ -22,11 +22,11 @@ export default function ArticleCapitalisationApres70Ans() {
       ctaTitle="Capitalisation ou assurance-vie pour votre transmission ? Chiffrons votre cas."
       resume={
         <p>
-          <strong>L'essentiel :</strong> le contrat de capitalisation ne se dénoue pas au décès : sa valeur entre
-          dans la succession. Dans notre cas chiffré (veuve de 72 ans, 300 000 €, deux enfants), la transmission au
+          <strong>L'essentiel :</strong> au décès, le contrat de capitalisation entre dans la succession, alors que
+          l'assurance-vie suit ses propres règles. Dans notre cas chiffré (veuve de 72 ans, 300 000 €, deux enfants), la transmission au
           décès coûte environ 16 400 € de droits en capitalisation, contre environ 500 € en assurance-vie après 70
-          ans et 0 € en assurance-vie avant 70 ans. La capitalisation reprend l'avantage par la donation de la
-          nue-propriété de son vivant (environ 500 € de droits dans le même cas), ou quand le souscripteur est une
+          ans et 0 € en assurance-vie avant 70 ans. La capitalisation redevient intéressante si vous donnez la
+          nue-propriété de votre vivant (environ 500 € de droits dans le même cas), ou si le souscripteur est une
           société. Pour un partenaire non marié, l'écart avec une assurance-vie alimentée avant 70 ans approche 150 000 €. Chiffres fictifs, barèmes à
           vérifier.
         </p>
@@ -35,15 +35,15 @@ export default function ArticleCapitalisationApres70Ans() {
       <>
         <p>
           Vous avez 65, 72 ou 78 ans, un capital de 200 000 à 500 000 €, et vous voulez que votre épargne
-          serve d'abord votre retraite, puis vos proches. Un conseiller vous parle de contrat de capitalisation,
-          « l'outil de transmission qui ne dépend pas de la clause bénéficiaire ». Un autre vous dit que
-          l'assurance-vie reste imbattable. Les deux ont raison, selon la situation, et l'écart se chiffre en
-          dizaines de milliers d'euros.
+          serve d'abord votre retraite, puis vos proches. On vous propose un contrat de capitalisation,
+          qui ne dépend pas d'une clause bénéficiaire, ou bien une assurance-vie, réputée imbattable. Le bon choix
+          tient à l'âge auquel vous avez versé, à la personne à qui vous transmettez et à votre envie de donner de
+          votre vivant. L'écart se chiffre en dizaines de milliers d'euros.
         </p>
         <p>
           Notre <a href="/guide/comment-choisir-son-contrat-de-capitalisation">guide d'achat du contrat de
-          capitalisation</a> explique ce qu'est le contrat, comment le choisir et le souscrire. Cet article le
-          confronte à l'assurance-vie sur un seul terrain, la transmission après 70 ans, avec des calculs de droits.
+          capitalisation</a> explique ce qu'est le contrat, comment le choisir et le souscrire. Ici, nous le
+          comparons à l'assurance-vie sur un seul point, la transmission après 70 ans, calculs de droits à l'appui.
           Pour le cadre général, voyez aussi <a href="/guide/assurance-vie-apres-70-ans-fiscalite-succession">assurance-vie
           après 70 ans</a> et <a href="/guide/donation-ou-assurance-vie-transmission">donation ou assurance-vie</a>.
           Mis à jour le 22 décembre 2026.
@@ -51,7 +51,7 @@ export default function ArticleCapitalisationApres70Ans() {
       </>
 
       <div>
-        <h2 id="difference">La différence qui change tout : le décès</h2>
+        <h2 id="difference">Ce qui se passe au décès</h2>
         <p>
           L'assurance-vie se dénoue au décès de l'assuré : le capital est versé aux bénéficiaires désignés hors
           succession, selon un régime fiscal spécifique. Pour les primes versées avant 70 ans, chaque bénéficiaire
@@ -62,10 +62,10 @@ export default function ArticleCapitalisationApres70Ans() {
         </p>
         <p>
           Le contrat de capitalisation, lui, n'est pas dénoué au décès : il continue et fait partie du patrimoine
-          du défunt. Sa valeur est donc incluse dans l'actif successoral, gains compris, et taxée selon le barème
-          des droits de succession de la parenté. Les héritiers peuvent le poursuivre en gardant la date d'ouverture
-          d'origine. Cette règle explique deux phénomènes opposés : la capitalisation est pénalisante quand on compte
-          sur le décès pour transmettre, et utile quand on veut transmettre de son vivant ou conserver la maîtrise.
+          du défunt. Sa valeur, gains compris, s'ajoute à la succession et supporte les droits prévus pour le lien de
+          parenté. Les héritiers peuvent le poursuivre en gardant la date d'ouverture d'origine. Attendre le décès
+          pour transmettre un contrat de capitalisation coûte donc cher. Il est utile, en revanche, à qui veut
+          transmettre de son vivant ou garder la maîtrise de son épargne.
         </p>
       </div>
 
@@ -87,7 +87,7 @@ export default function ArticleCapitalisationApres70Ans() {
           ]}
         />
         <p>
-          Lecture : à 72 ans, laisser un contrat de capitalisation se transmettre au décès coûte plus de trente fois
+          À 72 ans, laisser un contrat de capitalisation se transmettre au décès coûte plus de trente fois
           plus cher que l'assurance-vie ou que la donation en nue-propriété. Le calcul suppose que les deux enfants
           n'ont rien reçu d'autre ni consommé leur abattement : si le patrimoine total est plus élevé, les tranches
           à 20 % puis 30 % s'appliquent et l'écart augmente. À l'inverse, si Mme B. avait versé ses primes avant ses
@@ -112,47 +112,47 @@ export default function ArticleCapitalisationApres70Ans() {
           ]}
         />
         <p>
-          Pour un concubin, la capitalisation est le pire choix pour transmettre : l'écart avec l'assurance-vie avant 70 ans approche 150 000 €. Si vous avez dépassé 70 ans, la bonne question devient : la
-          donation est-elle possible ? Un don de somme d'argent à un tiers est lui aussi taxé à 60 %, mais le mariage
-          ou le Pacs, qui exonèrent, méritent d'être discutés avec un notaire. Notre page{" "}
+          Pour un concubin, la capitalisation est le pire choix des trois : l'écart avec l'assurance-vie avant 70 ans
+          approche 150 000 €. Après 70 ans, la donation n'arrange rien, puisqu'un don de somme d'argent à un tiers est
+          lui aussi taxé à 60 %. Parlez plutôt du mariage ou du Pacs, qui exonèrent, avec un notaire. Notre page{" "}
           <a href="/guide/epargne-retraite-en-couple-et-transmission">épargne retraite en couple et transmission</a>{" "}
           développe ces situations.
         </p>
       </div>
 
       <div>
-        <h2 id="donation">La donation : le vrai levier de la capitalisation</h2>
+        <h2 id="donation">Donner son contrat de capitalisation de son vivant</h2>
         <p>
           Le contrat de capitalisation peut se donner de son vivant : le donataire en devient le titulaire et garde
           la date d'ouverture, donc l'ancienneté fiscale. La donation de la nue-propriété, avec réserve d'usufruit,
-          est la formule la plus utilisée : vous conservez les revenus et la gestion (sous réserve de l'accord du
-          donataire pour les actes importants, à prévoir dans l'acte), vos enfants reçoivent la nue-propriété à une
-          valeur réduite par le barème de l'article 669 du CGI. À 72 ans, l'usufruit vaut 30 % et la
+          est la formule la plus utilisée. Vous conservez les revenus et la gestion (sous réserve de l'accord du
+          donataire pour les actes importants, à prévoir dans l'acte). Vos enfants reçoivent la nue-propriété, dont la
+          valeur taxable est réduite par le barème de l'article 669 du CGI. À 72 ans, l'usufruit vaut 30 % et la
           nue-propriété 70 %. À 65 ans, la nue-propriété vaut 60 % et la base taxable baisse encore.
         </p>
         <p>
-          Trois avantages. L'abattement de 100 000 € par parent et par enfant se renouvelle tous les quinze ans.
-          Les droits portent sur la valeur de la nue-propriété à la date de la donation, et l'extinction de
-          l'usufruit au décès n'entraîne aucune taxation supplémentaire. Et le contrat conserve sa date d'ouverture.
-          Trois limites : la donation est en principe irrévocable ; certains assureurs refusent la nue-propriété ou
-          imposent des conditions ; et vos rachats futurs demandent l'accord du nu-propriétaire selon les termes de
-          l'acte, avec la question du quasi-usufruit, à régler chez le notaire. Notre page sur le{" "}
+          L'abattement de 100 000 € par parent et par enfant se renouvelle tous les quinze ans. Les droits portent sur
+          la valeur de la nue-propriété à la date de la donation, et l'extinction de l'usufruit au décès n'entraîne
+          aucune taxation supplémentaire. La donation est en revanche irrévocable en principe, et certains assureurs
+          refusent la nue-propriété ou imposent des conditions : interrogez le vôtre avant de prendre rendez-vous.
+          Vos rachats futurs demanderont aussi l'accord du nu-propriétaire selon les termes de l'acte, avec la
+          question du quasi-usufruit à régler chez le notaire. Notre page sur le{" "}
           <a href="/guide/demembrement-nue-propriete-retraite">démembrement et la retraite</a> détaille les
-          mécanismes ; l'enjeu juridique de la donation d'un contrat est à valider contrat par contrat.
+          mécanismes.
         </p>
         <p>
-          Un exemple pratique : Mme B. donne à ses deux enfants la nue-propriété de son contrat de 300 000 € et
+          Reprenons notre exemple. Mme B. donne à ses deux enfants la nue-propriété de son contrat de 300 000 € et
           conserve l'usufruit. Elle continue de décider des supports avec leur accord, perçoit les revenus et peut
           racheter une partie du capital pour ses besoins, dans les limites fixées par l'acte. Au décès, l'usufruit
           s'éteint et les enfants récupèrent la pleine propriété sans nouvelle taxation. Si la valeur du contrat a
-          doublé entre-temps, cette plus-value n'est pas retaxée : c'est l'avantage d'avoir figé la base de calcul
-          à la date de la donation. Elle n'est utile qu'à condition que Mme B. n'ait pas besoin de la pleine
-          propriété du capital : un projet de dépense importante ou une dépendance future doit être anticipé avant.
+          doublé entre-temps, cette plus-value n'est pas retaxée, puisque la base de calcul a été figée à la date de
+          la donation. L'opération ne convient que si Mme B. peut se passer de la pleine propriété du capital. Une
+          grosse dépense prévue ou une dépendance future se prévoient avant de signer.
         </p>
       </div>
 
       <div>
-        <h2 id="rachats">Et pendant la vie : la fiscalité des rachats</h2>
+        <h2 id="rachats">La fiscalité des rachats</h2>
         <p>
           Pour une personne physique, les rachats d'un contrat de capitalisation sont imposés comme ceux d'une
           assurance-vie : abattement annuel de 4 600 € (9 200 € pour un couple) après huit ans, taux de 7,5 % si les
@@ -162,8 +162,8 @@ export default function ArticleCapitalisationApres70Ans() {
           coûte environ 2 619 € à une personne seule. Les gains ne sont pas taxés tant que vous ne rachetez pas.
         </p>
         <p>
-          La différence vient de la date et des intervenants : le contrat peut être donné, nanti, ou détenu en
-          indivision, alors qu'une assurance-vie reste attachée à l'assuré. Sur la fiscalité générale, voyez{" "}
+          Le contrat de capitalisation peut en revanche être donné, nanti ou détenu en indivision, alors qu'une
+          assurance-vie reste attachée à l'assuré. Sur la fiscalité générale, voyez{" "}
           <a href="/guide/fiscalite-retraite-par-capitalisation-per-assurance-vie-pea">la fiscalité de la retraite
           par capitalisation</a>.
         </p>
@@ -174,8 +174,8 @@ export default function ArticleCapitalisationApres70Ans() {
         <p>
           Une société (SCI à l'IS, holding, société d'exercice) ne peut pas souscrire d'assurance-vie, mais peut détenir un contrat de capitalisation pour placer sa trésorerie excédentaire, sous réserve d'acceptation par l'assureur, qui réserve souvent cette souscription aux sociétés patrimoniales. Les produits s'inscrivent
           alors au résultat imposable à l'impôt sur les sociétés, avec des règles spécifiques d'évaluation à la
-          clôture. Le sujet relève de l'expert-comptable et du commissaire aux comptes. Nous le mentionnons parce que
-          beaucoup de dirigeants retraités et de professions libérales passent par une société : voir{" "}
+          clôture. Parlez-en d'abord à votre expert-comptable et, le cas échéant, à votre commissaire aux comptes.
+          Le cas concerne surtout les dirigeants retraités et les professions libérales qui passent par une société : voir{" "}
           <a href="/guide/capitalisation-retraite-fonctionnaires-independants-cadres">capitalisation pour
           indépendants, cadres et fonctionnaires</a>.
         </p>
@@ -193,12 +193,12 @@ export default function ArticleCapitalisationApres70Ans() {
             152 500 €, celles après 70 ans seulement 30 500 € globaux.
           </li>
           <li>
-            <strong>Transmettre à un concubin sans protection.</strong> Droits de 60 % en capitalisation ; assurance-vie
-            avant 70 ans à privilégier, mariage ou Pacs à examiner.
+            <strong>Transmettre à un concubin sans protection.</strong> Les droits sont de 60 % en capitalisation. Privilégiez
+            l'assurance-vie avant 70 ans, et examinez le mariage ou le Pacs.
           </li>
           <li>
-            <strong>Donner sans clause adaptée.</strong> Prévoir clause de retour, réserve d'usufruit, gestion des rachats
-            avec le notaire.
+            <strong>Donner sans clause adaptée.</strong> Prévoyez avec le notaire la clause de retour, la réserve
+            d'usufruit et la gestion des rachats.
           </li>
           <li>
             <strong>Ignorer les frais.</strong> Un contrat de capitalisation bancaire peut cumuler plus de 2 % de frais
@@ -214,19 +214,19 @@ export default function ArticleCapitalisationApres70Ans() {
       </div>
 
       <div>
-        <h2 id="decision">Capitalisation, assurance-vie ou les deux : la grille de décision</h2>
+        <h2 id="decision">Capitalisation, assurance-vie ou les deux : que choisir ?</h2>
         <Table
           head={["Votre situation", "Outil le plus adapté", "Pourquoi"]}
           rows={[
             ["Primes versées avant 70 ans, bénéficiaires proches", "Assurance-vie", "Abattement de 152 500 € par bénéficiaire"],
             ["Primes après 70 ans, enfants", "Assurance-vie, complétée de donations", "Gains exonérés, abattement de 30 500 €"],
-            ["Volonté de donner de son vivant et de garder les revenus", "Capitalisation en nue-propriété", "Valeur réduite, ancienneté conservée"],
+            ["Vous voulez donner de votre vivant et garder les revenus", "Capitalisation en nue-propriété", "Valeur réduite, ancienneté conservée"],
             ["Partenaire non marié", "Assurance-vie avant 70 ans, mariage ou Pacs à examiner", "Droits de 60 % sinon"],
             ["Société ou holding", "Capitalisation", "L'assurance-vie n'est pas ouverte aux personnes morales"],
           ]}
         />
         <p>
-          Pour aller plus loin sur le choix global, lisez{" "}
+          Sur le choix du placement en général, lisez{" "}
           <a href="/guide/meilleure-enveloppe-retraite">la meilleure enveloppe pour la retraite</a> et la{" "}
           <a href="/guide/clause-beneficiaire-assurance-vie-comment-la-rediger">rédaction de la clause
           bénéficiaire</a>.
@@ -236,26 +236,25 @@ export default function ArticleCapitalisationApres70Ans() {
       <div>
         <h2 id="actualite">Actualité 2026 et points à vérifier</h2>
         <p>
-          Nous n'avons relevé, à la date de rédaction, aucune modification des abattements de succession de 100 000 €
-          par enfant ni des abattements d'assurance-vie de 152 500 € et 30 500 € ; les débats budgétaires rappellent
-          toutefois que ces montants peuvent évoluer. Les prélèvements sociaux de l'assurance-vie et du contrat de
-          capitalisation sont restés à 17,2 %, alors que la plupart des autres revenus de placement passent à 18,6 % en 2026. À vérifier avant toute décision : barème des droits, valeur de l'usufruit, abattements,
-          taux de prélèvements sociaux et conditions de donation de l'assureur choisi.
+          À la date de rédaction, nous n'avons relevé aucune modification des abattements de succession de 100 000 €
+          par enfant ni des abattements d'assurance-vie de 152 500 € et 30 500 €. Les débats budgétaires peuvent
+          toutefois les faire évoluer. Les prélèvements sociaux de l'assurance-vie et du contrat de
+          capitalisation sont restés à 17,2 %, alors que la plupart des autres revenus de placement passent à 18,6 % en 2026. Avant toute décision, vérifiez le barème des droits, la valeur de l'usufruit, les abattements,
+          le taux des prélèvements sociaux et les conditions de donation de l'assureur choisi.
         </p>
       </div>
 
       <div>
-        <h2 id="conclusion">Ce qu'il faut retenir</h2>
+        <h2 id="conclusion">Par où commencer</h2>
         <p>
-          <strong>Retenir.</strong> La capitalisation ne se dénoue pas au décès : elle se transmet par la succession ou
-          par la donation. <strong>Réfléchir.</strong> Calculez les droits dans chaque scénario avec l'âge de vos primes, vos
-          bénéficiaires et votre souhait de garder le contrôle. <strong>Réagir.</strong> Si vous détenez déjà une
-          capitalisation après 70 ans, étudiez la donation de la nue-propriété avec un notaire. <strong>Répondre.</strong>{" "}
-          Choisissez la capitalisation pour une raison précise (donation, société, maîtrise), jamais par défaut.
+          Relevez l'âge auquel vous avez versé vos primes, la liste de vos bénéficiaires et ce que vous avez déjà
+          donné, puis calculez les droits dans chaque scénario. Si vous détenez déjà un contrat de capitalisation après
+          70 ans, étudiez la donation de la nue-propriété avec un notaire. Pour en ouvrir un, ayez une raison précise :
+          une donation, une société, ou la maîtrise du contrat. Sans elle, prenez plutôt une assurance-vie.
         </p>
         <p>
           Pour faire chiffrer votre situation familiale et vos contrats, <a href="/bilan-retraite">réservez un
-          rendez-vous gratuit de quinze minutes</a>. Nous travaillons avec votre notaire ; nous ne le remplaçons pas.
+          rendez-vous gratuit de quinze minutes</a>. Votre notaire reste indispensable pour la donation.
           Voyez aussi <a href="/guide/retraite-par-capitalisation-en-france-quelles-enveloppes">les enveloppes de la
           retraite par capitalisation en France</a>.
         </p>

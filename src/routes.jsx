@@ -341,7 +341,7 @@ const baseRoutesMeta = [
   },
   {
     path: "/guide/lmnp-risques",
-    title: "LMNP : les risques que l'on vous cache",
+    title: "LMNP : les risques à connaître avant d'acheter",
     description:
       "Amortissement, réforme fiscale, dépendance à l'exploitant en résidence gérée : les risques du statut LMNP que les argumentaires de vente passent sous silence.",
     breadcrumb: [

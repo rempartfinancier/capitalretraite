@@ -93,13 +93,13 @@ export default function GuideTransfererAssuranceVie() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> en règle générale, on ne peut pas transférer une
-              assurance-vie d'un assureur à un autre en gardant son antériorité fiscale : pour
-              changer de compagnie, il faut racheter le contrat (avec la fiscalité des gains),
-              puis en ouvrir un nouveau, dont l'ancienneté de {duree} ans repart de zéro. Des
-              transferts prévus par la loi existent, mais au sein du même assureur (transfert
-              « Fourgous », transfert vers un contrat plus récent). Avant toute décision, comparez
-              le coût de la sortie au gain attendu du changement.
+              <strong>L'essentiel :</strong> en règle générale, non. On ne peut pas transférer une
+              assurance-vie d'un assureur à un autre en gardant son antériorité fiscale. Pour
+              changer de compagnie, il faut racheter le contrat, payer l'impôt sur les gains,
+              puis en ouvrir un nouveau, dont l'ancienneté de {duree} ans repart de zéro. La loi
+              permet en revanche certains transferts chez le même assureur (transfert
+              « Fourgous », transfert vers un contrat plus récent). Avant de partir, comparez
+              le coût de la sortie à ce que le nouveau contrat vous fera gagner.
             </p>
           </div>
 
@@ -116,26 +116,24 @@ export default function GuideTransfererAssuranceVie() {
               <li><a href="#tableau">Changer de contrat : quand ça vaut le coup, quand éviter</a></li>
               <li><a href="#pieges">Quels pièges éviter ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Garder, transférer ou racheter : notre avis</a></li>
               <li><a href="#lire-aussi">Pour aller plus loin</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Prenons Marc, 58 ans, qui détient depuis dix ans un contrat bancaire dont les frais
-            lui paraissent élevés et dont le fonds en euros rapporte peu. Il a repéré un contrat
-            en ligne moins cher et se demande s'il peut y « transférer » son épargne, comme on
-            change d'opérateur téléphonique. Profil composite, sans lien avec une personne
-            réelle : sa question est celle de nombreux épargnants. La réponse tient en une
-            phrase gênante : changer d'assureur n'est pas un simple déménagement, car le contrat
-            lui-même, avec sa date de souscription, ne se déplace pas.
+            Prenons Marc, 58 ans, un profil composite sans lien avec une personne réelle. Il
+            détient depuis dix ans un contrat bancaire dont les frais lui paraissent élevés et
+            dont le fonds en euros rapporte peu. Il a repéré un contrat en ligne moins cher et
+            voudrait y « transférer » son épargne, comme on change d'opérateur téléphonique.
+            Mauvaise nouvelle : son contrat, avec sa date de souscription, ne se déplace pas chez
+            un autre assureur.
           </p>
           <p>
-            Ce guide présente ce que dit la règle générale, les transferts prévus par la loi,
-            puis les alternatives pratiques. Les règles évoluent et chaque contrat a ses
-            conditions : vérifiez auprès de votre assureur et, pour une situation importante,
-            avec un professionnel.
+            Il lui reste plusieurs solutions, dont certaines ne coûtent pas d'impôt. Nous les
+            passons en revue après avoir rappelé la règle. Chaque contrat ayant ses conditions,
+            vérifiez les vôtres auprès de l'assureur avant d'agir.
           </p>
 
           <h2 id="possible">Peut-on transférer une assurance-vie vers un autre assureur ?</h2>
@@ -147,10 +145,9 @@ export default function GuideTransfererAssuranceVie() {
             assureur. Les transferts organisés par la loi se font au sein d'un même assureur.
           </p>
           <p>
-            Cette règle étant sensible, nous la formulons avec prudence : les textes évoluent
-            (la loi Pacte a modifié le régime des transferts) et les assureurs appliquent leurs
-            propres conditions. Vérifiez donc le point précis qui vous concerne dans l'article
-            125-0 A du code général des impôts, sur Légifrance, et auprès de votre assureur.
+            Les textes évoluent (la loi Pacte a modifié le régime des transferts) et les assureurs
+            appliquent leurs propres conditions. Le texte de référence est l'article 125-0 A du
+            code général des impôts, consultable sur Légifrance.
           </p>
 
           <h2 id="anteriorite">Pourquoi l'antériorité fiscale compte-t-elle ?</h2>
@@ -164,17 +161,17 @@ export default function GuideTransfererAssuranceVie() {
             taxés à {pct(tauxIR)} (taux forfaitaire), sans abattement.
           </p>
           <p>
-            Cette ancienneté est un capital en soi, d'autant plus utile que l'on envisage des
+            Cette ancienneté a donc de la valeur, surtout si vous envisagez des
             retraits réguliers (voir notre guide sur le{" "}
             <a href="/guide/rachat-partiel-assurance-vie-imposition">rachat partiel d'assurance-vie</a>
-            ). Elle ne doit toutefois pas conduire à garder à tout prix un contrat dont les frais
+            ). Elle ne justifie pas pour autant de garder à tout prix un contrat dont les frais
             coûtent cher chaque année.
           </p>
 
           <h2 id="memeassureur">Quels transferts restent possibles chez le même assureur ?</h2>
           <p>
-            Trois mécanismes permettent d'améliorer un contrat sans repartir de zéro, tous au
-            sein de la même compagnie :
+            Vous pouvez améliorer votre contrat sans repartir de zéro de trois façons, toutes
+            chez le même assureur :
           </p>
           <ul>
             <li>
@@ -199,17 +196,16 @@ export default function GuideTransfererAssuranceVie() {
             </li>
           </ul>
           <p>
-            Ces mécanismes ne règlent pas tous les cas. Si le problème est la solidité de
-            l'assureur ou la qualité de son fonds en euros, rester chez lui ne résout pas
-            grand-chose, et il faut regarder la sortie.
+            Si vous doutez de la solidité de l'assureur ou de la qualité de son fonds en euros,
+            rester chez lui ne résout pas grand-chose. Il faut alors étudier la sortie.
           </p>
 
           <h2 id="etapes">Comment procéder pour changer de contrat ? Étapes</h2>
           <ol>
             <li>
-              <strong>Faire le diagnostic.</strong> Notez la date de souscription, la valeur de
-              rachat, les versements non remboursés (donc les gains), les frais courants et le
-              rendement net du fonds en euros des dernières années.
+              <strong>Relever les données du contrat.</strong> Notez la date de souscription, la
+              valeur de rachat, les versements non remboursés (donc les gains), les frais courants
+              et le rendement net du fonds en euros des dernières années.
             </li>
             <li>
               <strong>Demander une simulation fiscale à l'assureur.</strong> Elle donne le montant
@@ -240,11 +236,11 @@ export default function GuideTransfererAssuranceVie() {
 
           <h2 id="exemple">Que coûte un rachat total pour changer de contrat ? Exemple chiffré</h2>
           <p>
-            Reprenons un exemple illustratif : un contrat de {euros(valeur)} pour{" "}
+            Prenons un contrat de {euros(valeur)} pour{" "}
             {euros(primes)} de versements non remboursés, donc {euros(gains)} de gains (
-            {pct(partGains)} de la valeur), racheté en totalité par une personne seule, avec des
-            versements tous postérieurs au {AV_RACHAT.datePivotPrimes} et sans prélèvements
-            sociaux déjà acquittés (hypothèse de simplification). Les prélèvements sociaux
+            {pct(partGains)} de la valeur). Une personne seule le rachète en totalité. Pour
+            simplifier, tous les versements sont postérieurs au {AV_RACHAT.datePivotPrimes} et
+            aucun prélèvement social n'a déjà été acquitté. Les prélèvements sociaux
             ({pct(tauxPS)}) pèsent {eur(psTotal)} dans les deux cas.
           </p>
           <div className="table-scroll">
@@ -291,27 +287,26 @@ export default function GuideTransfererAssuranceVie() {
             </table>
           </div>
           <p>
-            Le coût du changement se mesure donc en milliers d'euros : {eur(totalApres)} à{" "}
-            {eur(totalAvant)} ici, auxquels s'ajoute la perte de l'antériorité du contrat
-            racheté. Pour que l'opération soit rentable, l'économie de frais ou la meilleure
-            qualité du nouveau contrat doit couvrir ce coût sur la durée. Ce calcul est
-            indicatif : il ne tient pas compte d'éventuelles pénalités de rachat, de
-            prélèvements sociaux déjà acquittés sur le fonds en euros (qui réduisent la base),
-            ni de vos autres revenus.
+            Changer coûte ici de {eur(totalApres)} à{" "}
+            {eur(totalAvant)} d'impôt, auxquels s'ajoute la perte de l'antériorité du contrat
+            racheté. L'opération n'est rentable que si l'économie de frais ou la meilleure
+            qualité du nouveau contrat couvre ce coût sur la durée. Le calcul laisse de côté
+            d'éventuelles pénalités de rachat, les prélèvements sociaux déjà acquittés sur le
+            fonds en euros (qui réduisent la base) et vos autres revenus.
           </p>
 
           <h2 id="alternatives">Quelles alternatives à la clôture ?</h2>
           <ul>
             <li>
-              <strong>Garder le contrat sans l'alimenter.</strong> Le contrat conserve son
-              ancienneté et ses gains continuent de courir ; on ouvre un second contrat pour les
-              nouveaux versements. Les frais de gestion annuels continuent toutefois, à mettre
-              en regard de leur montant.
+              <strong>Garder le contrat sans l'alimenter.</strong> Il conserve son
+              ancienneté et reste investi ; vous ouvrez un second contrat pour les
+              nouveaux versements. Vérifiez que les frais de gestion annuels de l'ancien, qui
+              continuent de courir, restent supportables.
             </li>
             <li>
-              <strong>Arbitrer au sein du contrat.</strong> Si le problème vient des supports,
-              l'arbitrage vers des unités de compte moins chères est parfois possible sans
-              clôture, avec des frais d'arbitrage éventuels.
+              <strong>Changer de supports dans le même contrat.</strong> Il est parfois possible
+              de passer à des unités de compte moins chères sans rien clôturer, avec des frais
+              d'arbitrage éventuels.
             </li>
             <li>
               <strong>Un transfert Fourgous ou « Pacte » chez le même assureur</strong> si le
@@ -332,18 +327,18 @@ export default function GuideTransfererAssuranceVie() {
 
           <h2 id="frais">Frais de clôture, de transfert et délais</h2>
           <p>
-            Beaucoup de contrats ne prélèvent pas de frais de sortie sur un rachat, mais ce
-            n'est pas universel : certains contrats prévoient des frais de transfert ou de
-            clôture, notamment pour un transfert Fourgous ou Pacte. Ces frais sont fixés par la
-            notice du contrat et peuvent varier fortement d'un assureur à l'autre : vérifiez dans
-            la notice s'ils sont encadrés. Demandez-les par écrit avant de lancer la demande.
+            Beaucoup de contrats ne prélèvent pas de frais de sortie sur un rachat. Certains
+            prévoient toutefois des frais de transfert ou de
+            clôture, notamment pour un transfert Fourgous ou Pacte. Leur montant est fixé par la
+            notice du contrat et peut varier fortement d'un assureur à l'autre : vérifiez
+            s'ils sont encadrés, et demandez-les par écrit avant de lancer l'opération.
           </p>
           <p>
-            Côté délais, le règlement d'un rachat prend en général quelques jours à quelques
-            semaines, selon les pièces et les supports à vendre. Pendant cette période, la
-            somme n'est pas investie : en cas de marchés agités, ce délai est un risque en
-            soi (le prix de vente des unités de compte est fixé à la date de traitement, qui
-            peut différer de celle de votre demande).
+            Le règlement d'un rachat prend en général quelques jours à quelques
+            semaines, selon les pièces et les supports à vendre. Pendant ce temps, votre argent
+            n'est pas investi. Si les marchés bougent, vous en supportez l'effet : le prix de vente
+            des unités de compte est fixé à la date de traitement, qui peut différer de celle de
+            votre demande.
           </p>
 
           <h2 id="tableau">Changer de contrat : quand ça vaut le coup, quand éviter</h2>
@@ -424,7 +419,7 @@ export default function GuideTransfererAssuranceVie() {
 
           <h3>Y a-t-il des frais de clôture sur une assurance-vie ?</h3>
           <p>
-            Cela dépend du contrat. Beaucoup n'en prévoient pas pour un rachat, mais certains
+            Beaucoup de contrats n'en prévoient pas pour un rachat, mais certains
             facturent un transfert. Les frais sont indiqués dans la notice et dans la grille
             tarifaire de l'assureur : demandez-les avant toute décision.
           </p>
@@ -439,10 +434,9 @@ export default function GuideTransfererAssuranceVie() {
 
           <h3>Vaut-il mieux garder un vieux contrat ou en ouvrir un nouveau ?</h3>
           <p>
-            Il n'y a pas de règle générale. Un contrat ancien conserve son avantage fiscal ;
-            un nouveau peut offrir de meilleurs frais. Une solution fréquente consiste à
-            conserver l'ancien sans nouveaux versements et à alimenter le nouveau, à condition
-            que les frais de l'ancien restent supportables.
+            Tout se joue entre l'avantage fiscal de l'ancien et les frais du nouveau. Une solution
+            fréquente consiste à conserver l'ancien sans nouveaux versements et à alimenter le
+            nouveau, à condition que les frais de l'ancien restent supportables.
           </p>
 
           <h3>Que se passe-t-il pour la clause bénéficiaire en cas de changement de contrat ?</h3>
@@ -459,30 +453,28 @@ export default function GuideTransfererAssuranceVie() {
             de la fiche F22414 de Service-Public.gouv.fr.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Garder, transférer ou racheter : notre avis</h2>
           <p>
-            Changer d'assurance-vie est rarement un « transfert » au sens courant : c'est
-            presque toujours un rachat suivi d'une nouvelle souscription, avec un coût fiscal
-            et la perte de l'antériorité. L'exemple de ce guide montre que ce coût se compte en
-            milliers d'euros pour {euros(gains)} de gains. La décision se prend donc en comparant
-            ce coût aux économies de frais attendues sur la durée, et en examinant d'abord les
-            solutions moins radicales : arbitrage, transfert chez le même assureur, ou
-            conservation du contrat sans nouveaux versements.
+            Regardez d'abord ce qui ne coûte pas d'impôt : changer de supports, demander un
+            transfert chez le même assureur, ou garder le contrat sans y verser et en ouvrir un
+            autre à côté. Le rachat total ne vient qu'ensuite. Il se défend sur un contrat récent,
+            avec peu de gains et des frais nettement trop élevés. Avec {euros(gains)} de gains
+            comme dans notre exemple, il coûte déjà plusieurs milliers d'euros.
           </p>
           <p>
-            Pour approfondir : l'angle des frais est traité dans{" "}
+            Pour juger les frais du vôtre, lisez{" "}
             <a href="/guide/combien-coute-une-assurance-vie">notre guide sur le prix d'une assurance-vie</a>{" "}
             et{" "}
-            <a href="/guide/pourquoi-votre-assurance-vie-rapporte-peu">celui sur les contrats qui rapportent peu</a>
-            ; pour un contrat de droit luxembourgeois, voyez{" "}
-            <a href="/guide/assurance-vie-luxembourgeoise">notre présentation neutre</a> et le
+            <a href="/guide/pourquoi-votre-assurance-vie-rapporte-peu">celui sur les contrats qui rapportent peu</a>.
+            Si l'on vous propose un contrat de droit luxembourgeois, voyez{" "}
+            <a href="/guide/assurance-vie-luxembourgeoise">à qui il s'adresse</a> et le
             site partenaire du réseau{" "}
             <a href="https://assurancevie.lu" target="_blank" rel="noopener noreferrer">assurancevie.lu</a>.
-            Pour situer l'assurance-vie parmi les autres enveloppes, consultez notre page sur la{" "}
+            Pour comparer l'assurance-vie aux autres placements, consultez notre page sur la{" "}
             <a href="/retraite-par-capitalisation">retraite par capitalisation</a> et testez
-            votre situation avec le <a href="/simulateur-retraite">simulateur retraite</a>. Le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet de replacer
-            cette décision dans l'ensemble de votre stratégie.
+            vos chiffres avec le <a href="/simulateur-retraite">simulateur retraite</a>. Vous pouvez
+            aussi nous soumettre la question lors du{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
@@ -510,17 +502,16 @@ export default function GuideTransfererAssuranceVie() {
             <p>
               Cette analyse est générale et ne constitue pas un conseil personnalisé : seuls les
               documents de l'assureur et votre avis d'impôt font foi. Les règles de transfert
-              évoluent et dépendent de chaque contrat ; elles sont citées ici en l'état du
-              droit en {V3_AVA_TRANSFERT.maj}. Le profil de Marc et les montants sont des
-              illustrations pédagogiques. Les supports en unités de compte présentent un risque
-              de perte en capital.
+              sont citées en l'état du droit en {V3_AVA_TRANSFERT.maj}. Le profil de Marc et les
+              montants servent d'illustration. Les supports en unités de compte présentent un
+              risque de perte en capital.
             </p>
           </div>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Changer de contrat coûte cher quand on s'y prend sans cadre." />
+      <CtaBanner title="Garder votre contrat ou en changer ? Faisons le calcul ensemble." />
     </>
   );
 }

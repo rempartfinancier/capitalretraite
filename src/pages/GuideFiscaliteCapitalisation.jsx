@@ -117,10 +117,10 @@ export default function GuideFiscaliteCapitalisation() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide · Fiscalité des enveloppes de retraite</span>
+          <span className="eyebrow">Fiscalité</span>
           <h1>Fiscalité de la retraite par capitalisation : PER, assurance-vie, PEA</h1>
           <p className="sub">
-            Publié le {V5_MAJ} · mis à jour le {V5_MAJ}. Ce que chaque enveloppe vous fait payer à
+            Publié le {V5_MAJ} · mis à jour le {V5_MAJ}. Ce que chaque placement vous fait payer à
             l'entrée, pendant la détention et à la sortie, avec des exemples calculés.
           </p>
         </div>
@@ -129,9 +129,9 @@ export default function GuideFiscaliteCapitalisation() {
       <section className="section">
         <div className="container prose">
           <EnBref>
-            la fiscalité d'une enveloppe de retraite par capitalisation se lit en trois temps :
-            l'entrée (seul le PER ouvre une déduction du revenu imposable), la détention (les gains
-            restent en général dans l'enveloppe, sans impôt immédiat) et la sortie (barème, taux
+            l'impôt se joue à trois moments : au versement (seul le PER ouvre une déduction du revenu
+            imposable), pendant la détention (en général rien à payer tant que les gains restent
+            placés) et à la sortie (barème, taux
             forfaitaire de {pct(pfu)} ou prélèvements sociaux seuls). Selon les barèmes de décembre
             2026, les prélèvements sociaux sont de {pct(PS.per)} sur le PER, le PEA et le
             compte-titres, mais de {pct(PS.assuranceVie)} sur les rachats d'assurance-vie. Pour un
@@ -139,21 +139,19 @@ export default function GuideFiscaliteCapitalisation() {
             {euros(ctoNet)} (compte-titres) à {euros(avNet)} (assurance-vie de plus de{" "}
             {AV_RACHAT.dureeTauxReduitAnnees} ans) hors PER ; le PER laisse {euros(perNet)} dans
             notre exemple, pour un effort net de {euros(efforts)} grâce à {euros(economieEntree)}{" "}
-            d'économie à l'entrée. La fourchette complète, PER compris, va donc de {euros(perNet)} à{" "}
-            {euros(avNet)}, mais les efforts consentis ne sont pas les mêmes.
+            d'économie à l'entrée.
           </EnBref>
 
           <p>
             Deux épargnants mettent chacun {euros(versement)} de côté pour la retraite, l'un sur un
-            PER, l'autre sur une assurance-vie. Vingt ans plus tard, ils retirent la même somme.
-            Pourtant, ils ne gardent pas le même montant : l'un a économisé de l'impôt au départ
-            et en paie à l'arrivée, l'autre l'inverse. Ce guide met ces écarts en chiffres, avec des
-            hypothèses affichées, pour que la fiscalité éclaire le choix d'une enveloppe sans le
-            dicter. Il complète notre{" "}
+            PER, l'autre sur une assurance-vie. Vingt ans plus tard, ils retirent la même somme et ne
+            gardent pourtant pas le même montant. Le premier a économisé de l'impôt au départ et en
+            paie davantage à l'arrivée. Le second n'a rien déduit et sort avec moins d'impôt. Nous
+            chiffrons ici ces écarts, placement par placement. Pour le cadre général, voyez notre{" "}
             <a href="/guide/retraite-par-capitalisation-guide-complet">
               guide complet de la retraite par capitalisation
             </a>
-            , qui présente le cadre général, et la page{" "}
+            {" "}et la page{" "}
             <a href="/retraite-par-capitalisation">retraite par capitalisation</a>. Les règles
             propres à chaque statut sont reprises dans les espaces{" "}
             <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
@@ -162,30 +160,30 @@ export default function GuideFiscaliteCapitalisation() {
 
           <Sommaire
             items={[
-              ["trois-temps", "Pourquoi lire la fiscalité en trois temps ?"],
-              ["comparatif", "Que paie-t-on sur chaque enveloppe ?"],
+              ["trois-temps", "Entrée, détention, sortie : quand paie-t-on l'impôt ?"],
+              ["comparatif", "Que paie-t-on sur chaque placement ?"],
               ["exemple", "Que reste-t-il en poche pour 10 000 € versés ?"],
               ["ps", "18,6 % ou 17,2 % : quel taux de prélèvements sociaux ?"],
               ["piege-per", "Le PER est-il vraiment défiscalisant ?"],
               ["plafond", "Combien peut-on déduire, et que devient le plafond non utilisé ?"],
               ["rente-capital", "Rente ou capital : quelle différence d'impôt ?"],
-              ["transmission", "Et la transmission ?"],
-              ["erreurs", "Quelles erreurs fiscales reviennent le plus ?"],
+              ["transmission", "L'impôt en cas de transmission"],
+              ["erreurs", "Les erreurs fiscales fréquentes"],
               ["incertitudes", "Ce que nous ne savons pas"],
               ["faq", "Questions fréquentes"],
-              ["synthese", "Notre analyse, en synthèse"],
+              ["synthese", "Notre avis"],
             ]}
           />
 
-          <h2 id="trois-temps">Pourquoi lire la fiscalité en trois temps ?</h2>
+          <h2 id="trois-temps">Entrée, détention, sortie : quand paie-t-on l'impôt ?</h2>
           <Reponse>
-            Parce qu'une même enveloppe peut être avantageuse à un moment et coûteuse à un autre.
-            Le PER allège l'impôt à l'entrée et le prélève à la sortie ; l'assurance-vie et le PEA
-            ne donnent rien à l'entrée mais ménagent la sortie. Comparer un seul moment fausse le
-            choix : il faut additionner les trois.
+            Le PER allège l'impôt au moment du versement et le prélève à la sortie. L'assurance-vie
+            et le PEA ne donnent rien à l'entrée, mais sont moins taxés quand vous retirez l'argent.
+            Si vous ne regardez qu'un seul moment, vous risquez de mal choisir : additionnez ce que
+            vous paierez aux trois.
           </Reponse>
           <Definition terme="Fiscalité en trois temps">
-            méthode de lecture qui sépare l'impôt dû lors du versement (entrée), celui qui frappe
+            façon de compter qui sépare l'impôt dû lors du versement (entrée), celui qui frappe
             les gains tant que l'argent reste placé (détention) et celui qui s'applique lors du
             retrait ou de la rente (sortie).
           </Definition>
@@ -210,25 +208,25 @@ export default function GuideFiscaliteCapitalisation() {
             </li>
           </ol>
           <p>
-            Cette lecture reprend l'esprit de notre guide sur la{" "}
-            <a href="/guide/fiscalite-sortie-per">fiscalité de sortie du PER</a>, étendu aux autres
-            enveloppes. Pour la place de chaque enveloppe dans le système français, voir le guide{" "}
+            Pour le PER seul, notre guide sur la{" "}
+            <a href="/guide/fiscalite-sortie-per">fiscalité de sortie du PER</a> va plus loin. Pour
+            savoir quels placements existent et à qui ils s'adressent, voir{" "}
             <a href="/guide/retraite-par-capitalisation-en-france-quelles-enveloppes">
               retraite par capitalisation en France : quelles enveloppes ?
             </a>
           </p>
 
-          <h2 id="comparatif">Que paie-t-on sur chaque enveloppe ?</h2>
+          <h2 id="comparatif">Que paie-t-on sur chaque placement ?</h2>
           <Reponse>
-            Chaque enveloppe a son propre régime : déduction possible à l'entrée pour le PER ;
-            abattement et taux réduit après {AV_RACHAT.dureeTauxReduitAnnees} ans pour
-            l'assurance-vie ; exonération d'impôt sur le revenu après {FISCALITE.peaExonerationIRApres}{" "}
-            ans pour le PEA ; taux forfaitaire de {pct(pfu)} plus prélèvements sociaux pour le
-            compte-titres. L'immobilier locatif relève d'un régime distinct.
+            Le PER peut ouvrir une déduction à l'entrée. L'assurance-vie bénéficie d'un abattement et
+            d'un taux réduit après {AV_RACHAT.dureeTauxReduitAnnees} ans, le PEA d'une exonération
+            d'impôt sur le revenu après {FISCALITE.peaExonerationIRApres} ans. Le compte-titres
+            supporte un taux forfaitaire de {pct(pfu)} plus les prélèvements sociaux. L'immobilier
+            locatif relève d'un régime distinct.
           </Reponse>
           <Tableau
-            legende={`Fiscalité comparée des enveloppes de retraite, barèmes de ${V5_MAJ.replace("1er ", "")}`}
-            colonnes={["Enveloppe", "À l'entrée", "Pendant la détention", "À la sortie"]}
+            legende={`Fiscalité comparée des placements pour la retraite, barèmes de ${V5_MAJ.replace("1er ", "")}`}
+            colonnes={["Placement", "À l'entrée", "Pendant la détention", "À la sortie"]}
             lignes={[
               [
                 "PER",
@@ -263,26 +261,23 @@ export default function GuideFiscaliteCapitalisation() {
             ]}
           />
           <p>
-            Ce tableau est volontairement synthétique : chaque case a ses exceptions (primes
-            versées avant le 27 septembre 2017, ancien PEA, PER non déduit, régime d'imposition des
-            revenus fonciers ou de la location meublée…). Le détail figure dans les guides spécialisés cités plus bas. Pour
-            comparer les enveloppes sur d'autres critères que l'impôt (frais, liquidité, risques),
-            voir{" "}
+            Presque chaque case a ses exceptions : primes versées avant le 27 septembre 2017, ancien
+            PEA, PER non déduit, régime d'imposition des revenus fonciers ou de la location meublée…
+            Vous les trouverez dans les guides spécialisés cités plus bas. Pour comparer aussi les
+            frais, la liquidité et les risques, voir{" "}
             <a href="/guide/per-vs-assurance-vie-retraite">PER ou assurance-vie pour la retraite</a>{" "}
             et <a href="/guide/pea-ou-per-pour-la-retraite">PEA ou PER pour la retraite</a>.
           </p>
 
           <h2 id="exemple">Que reste-t-il en poche pour 10 000 € versés ?</h2>
           <Reponse>
-            Dans l'exemple ci-dessous, pour {euros(versement)} versés et {euros(gains)} de gains
-            supposés, le net après impôt et prélèvements sociaux va, hors PER, de {euros(ctoNet)}{" "}
-            sur un compte-titres à {euros(avNet)} sur une assurance-vie de plus de{" "}
-            {AV_RACHAT.dureeTauxReduitAnnees} ans. Le PER laisse {euros(perNet)} pour un effort net
+            Avec {euros(gains)} de gains supposés, il reste de {euros(ctoNet)} sur un compte-titres à{" "}
+            {euros(avNet)} sur une assurance-vie de plus de {AV_RACHAT.dureeTauxReduitAnnees} ans. Le PER laisse {euros(perNet)} pour un effort net
             de {euros(efforts)}, grâce à {euros(economieEntree)} d'économie à l'entrée à{" "}
             {pct(tmiEntree)} de tranche marginale d'imposition (TMI).
           </Reponse>
           <p>
-            <strong>Hypothèses de l'exemple (illustratif, sans lien avec un cas réel).</strong>{" "}
+            <strong>Hypothèses de cet exemple fictif.</strong>{" "}
             Versement unique de {euros(versement)} ; gains de {euros(gains)} à la sortie (hypothèse
             de calcul, non un rendement attendu) ; retrait total en une fois ; tranche marginale
             d'imposition de {pct(tmiEntree)} à l'entrée et de {pct(tmiSortie)} à la sortie du PER ;
@@ -293,8 +288,8 @@ export default function GuideFiscaliteCapitalisation() {
           </p>
           <ConventionCalcul />
           <Tableau
-            legende={`Même versement de ${euros(versement)} et ${euros(gains)} de gains, selon l'enveloppe`}
-            colonnes={["Enveloppe", "Impôt sur le revenu", "Prélèvements sociaux", "Net en poche", "À noter"]}
+            legende={`Même versement de ${euros(versement)} et ${euros(gains)} de gains, selon le placement`}
+            colonnes={["Placement", "Impôt sur le revenu", "Prélèvements sociaux", "Net en poche", "À noter"]}
             lignes={[
               [
                 "PER (capital, versements déduits)",
@@ -334,12 +329,11 @@ export default function GuideFiscaliteCapitalisation() {
             ]}
           />
           <p>
-            <strong>Comment lire ce tableau.</strong> Dans cet exemple, avec une TMI qui passe de{" "}
-            {pct(tmiEntree)} à {pct(tmiSortie)}, le PER laisse {euros(perNet)} pour un effort net de{" "}
-            {euros(efforts)} : l'effet de la déduction y dépasse l'écart entre les enveloppes sur
-            les gains. Ce résultat repose sur une hypothèse forte, une TMI qui baisse à la retraite
-            (voir plus bas) ; avec une TMI identique à l'entrée et à la sortie, cet avantage
-            disparaît, et l'argent reste indisponible. L'assurance-vie de plus de{" "}
+            <strong>Comment lire ce tableau.</strong> Ici, la TMI passe de {pct(tmiEntree)} à{" "}
+            {pct(tmiSortie)} et le PER laisse {euros(perNet)} pour un effort net de{" "}
+            {euros(efforts)}. La déduction compte alors plus que les différences de taxation des
+            gains. Mais tout repose sur la baisse de la TMI à la retraite (voir plus bas). Si elle
+            reste la même, l'avantage disparaît, et l'argent aura quand même été bloqué. L'assurance-vie de plus de{" "}
             {AV_RACHAT.dureeTauxReduitAnnees} ans et le PEA laissent respectivement {euros(avNet)}{" "}
             et {euros(peaNet)} pour un effort de {euros(versement)}, sans blocage.
           </p>
@@ -348,12 +342,12 @@ export default function GuideFiscaliteCapitalisation() {
             retirés dans l'année au lieu de {euros(gains)}, l'abattement de{" "}
             {euros(FISCALITE.avAbattementAnnuelSeul)} laisse {euros(avBaseIRGros)} soumis à{" "}
             {pct(FISCALITE.avTauxReduitApres8Ans)}, soit {euros(avIRGros)} d'impôt, auxquels
-            s'ajoutent {euros(avPSGros)} de prélèvements sociaux. L'abattement joue donc surtout
-            pour des retraits étalés. Le détail des rachats partiels est dans notre guide sur le{" "}
+            s'ajoutent {euros(avPSGros)} de prélèvements sociaux. Pour profiter de l'abattement
+            chaque année, mieux vaut donc étaler les retraits. Voir à ce sujet notre guide sur le{" "}
             <a href="/guide/rachat-partiel-assurance-vie-imposition">
               rachat partiel d'assurance-vie et son imposition
             </a>
-            , et celui des contrats anciens dans{" "}
+            {" "}et, pour les contrats anciens,{" "}
             <a href="/guide/assurance-vie-apres-8-ans-fiscalite-et-rente">
               assurance-vie après 8 ans : fiscalité et rente
             </a>
@@ -361,9 +355,8 @@ export default function GuideFiscaliteCapitalisation() {
           </p>
           <div className="note">
             <p>
-              Ces montants sont des illustrations pédagogiques ({V5_MAJ}) : aucune enveloppe ne
-              garantit {euros(gains)} de gains, et les supports en unités de compte présentent un
-              risque de perte en capital. Les calculs ignorent les frais, l'inflation, les autres
+              Aucun placement ne garantit {euros(gains)} de gains, et les supports en unités de compte
+              présentent un risque de perte en capital. Les calculs ({V5_MAJ}) ignorent les frais, l'inflation, les autres
               revenus du foyer et la contribution éventuelle sur les hauts revenus, et supposent
               que les prélèvements sociaux n'ont pas déjà été prélevés chaque année.
             </p>
@@ -383,7 +376,7 @@ export default function GuideFiscaliteCapitalisation() {
             presque partout. Depuis le 1er janvier 2026, le taux a été porté à {pct(PS.per)} pour
             les revenus du capital de droit commun, mais le texte exclut l'assurance-vie, les revenus
             fonciers et les plus-values immobilières, qui restent à {pct(PS.assuranceVie)}. La
-            location meublée (LMNP) n'est pas exclue et passe à {pct(IMMO.lmnp.psMeuble)}. Concrètement, sur {euros(gains)}{" "}
+            location meublée (LMNP) n'est pas exclue et passe à {pct(IMMO.lmnp.psMeuble)}. Sur {euros(gains)}{" "}
             de gains, la différence est de{" "}
             {euros(((PS.per - PS.assuranceVie) * gains) / 100)}. Des taux historiques peuvent subsister
             pour certains gains anciens (par exemple sur des fonds en euros) : le taux exact se
@@ -403,20 +396,19 @@ export default function GuideFiscaliteCapitalisation() {
             >
               F34982
             </a>{" "}
-            donne le même taux sur les gains). C'est un point qui a déjà changé, et qui peut encore changer.
+            donne le même taux sur les gains).
           </p>
 
           <h2 id="piege-per">Le PER est-il vraiment défiscalisant ?</h2>
           <Reponse>
-            Pas toujours : le PER reporte l'impôt, il ne le supprime pas. Ce que vous déduisez
-            aujourd'hui, vous l'ajouterez à votre revenu imposable à la sortie. Le gain tient à
-            l'écart entre la tranche marginale d'aujourd'hui et celle de la retraite, plus le
-            différé. Si l'écart est faible, l'avantage fond.
+            Pas toujours, car le PER reporte l'impôt sans le supprimer. Ce que vous déduisez
+            aujourd'hui, vous l'ajouterez à votre revenu imposable à la sortie. Vous y gagnez si votre
+            tranche marginale est plus basse à la retraite, et parce que l'impôt est payé plus tard.
+            Si l'écart est faible, l'avantage fond.
           </Reponse>
           <p>
-            Le raisonnement est mécanique : sur un versement de {euros(versement)}, l'économie à
-            l'entrée vaut {euros(versement)} × TMI d'entrée, l'impôt à la sortie vaut{" "}
-            {euros(versement)} × TMI de sortie. Le solde sur la part « versements » est donc{" "}
+            Sur un versement de {euros(versement)}, vous économisez {euros(versement)} × TMI d'entrée,
+            puis vous payez {euros(versement)} × TMI de sortie. Le solde sur la part « versements » est donc{" "}
             {euros(versement)} × (TMI d'entrée − TMI de sortie).
           </p>
           <Tableau
@@ -427,33 +419,33 @@ export default function GuideFiscaliteCapitalisation() {
               pct(s),
               euros(solde),
               solde > 0
-                ? "Avantage réel, sous réserve que la TMI baisse effectivement"
+                ? "Avantageux, si la TMI baisse effectivement"
                 : "Neutre sur les versements ; reste le traitement des gains et le différé",
             ])}
           />
           <p>
-            Trois conséquences pratiques. Si vous n'êtes pas imposable ou dans la première tranche,
-            la déduction a peu ou pas de valeur. Si vous attendez une retraite confortable
-            (revenus locatifs, autres pensions), votre TMI pourrait ne pas baisser. Enfin, un
-            retrait en capital unique remonte parfois d'une tranche : étaler la sortie ou choisir
-            la rente peut changer le résultat. Pour une lecture par âge et tranche, voir{" "}
+            Si vous n'êtes pas imposable, ou si vous l'êtes dans la première tranche, la déduction a
+            peu ou pas de valeur. Si vous attendez une retraite confortable (revenus locatifs, autres
+            pensions), votre TMI pourrait ne pas baisser. Pensez aussi à la façon de sortir : un retrait
+            unique en capital peut vous faire monter d'une tranche, et l'étaler ou choisir la rente
+            change parfois le résultat. Pour comparer selon votre âge et votre tranche, voir{" "}
             <a href="/guide/per-ou-assurance-vie-selon-age-et-tmi">
               PER ou assurance-vie selon l'âge et la TMI
             </a>
-            . Le PER a aussi d'autres coûts : frais de gestion (
-            <a href="/guide/combien-coute-un-per">combien coûte un PER</a>) et blocage jusqu'à la
-            retraite sauf cas de déblocage anticipé.
+            . N'oubliez pas les frais de gestion (
+            <a href="/guide/combien-coute-un-per">combien coûte un PER</a>), ni le blocage jusqu'à la
+            retraite, sauf cas de déblocage anticipé.
           </p>
           <PourQui
             pour={[
-              "Contribuables dans une tranche d'imposition élevée aujourd'hui, avec une baisse attendue à la retraite",
-              "Épargnants qui acceptent un blocage jusqu'à la retraite",
-              "Foyers qui peuvent utiliser pleinement leur plafond de déduction",
+              "Votre tranche d'imposition est élevée aujourd'hui et devrait baisser à la retraite",
+              "Vous acceptez que l'argent soit bloqué jusqu'à la retraite",
+              "Vous pouvez utiliser pleinement votre plafond de déduction",
             ]}
             pasPour={[
-              "Foyers non imposables ou dans la première tranche",
-              "Épargnants qui pourraient avoir besoin de l'argent avant la retraite",
-              "Retraites futures avec des revenus élevés qui maintiendraient la TMI",
+              "Vous n'êtes pas imposable, ou vous êtes dans la première tranche",
+              "Vous pourriez avoir besoin de l'argent avant la retraite",
+              "Vos revenus resteront élevés à la retraite et votre TMI ne baissera pas",
             ]}
           />
 
@@ -470,7 +462,7 @@ export default function GuideFiscaliteCapitalisation() {
             le plancher est de {euros(plancher)} et le plafond maximal de {euros(plafondMax)} pour
             des versements en 2026. Le salaire net imposable est d'abord ramené au revenu net de
             frais par l'abattement de {pct(PER_PLAFOND.tauxAbattementFraisProfessionnels)}. Deux
-            profils composites, sans lien avec un cas réel :
+            profils fictifs :
           </p>
           <ul>
             <li>
@@ -504,18 +496,17 @@ export default function GuideFiscaliteCapitalisation() {
             points={[
               `Le PER est le seul de ces produits à ouvrir une déduction à l'entrée, plafonnée à ${PER_PLAFOND.tauxRevenusActivite} % des revenus d'activité (plancher et plafond selon le PASS).`,
               "Cette déduction est un report d'impôt : elle vaut surtout si la TMI baisse à la retraite.",
-              `L'assurance-vie après ${AV_RACHAT.dureeTauxReduitAnnees} ans et le PEA après ${FISCALITE.peaExonerationIRApres} ans ménagent la sortie, sans blocage.`,
+              `L'assurance-vie après ${AV_RACHAT.dureeTauxReduitAnnees} ans et le PEA après ${FISCALITE.peaExonerationIRApres} ans sont peu taxés à la sortie, sans blocage.`,
               `Les prélèvements sociaux sont de ${pct(PS.per)} (PER, PEA, compte-titres) ou de ${pct(PS.assuranceVie)} (assurance-vie) selon les barèmes de décembre 2026.`,
             ]}
           />
 
           <h2 id="rente-capital">Rente ou capital : quelle différence d'impôt ?</h2>
           <Reponse>
-            Un capital est imposé l'année du retrait, avec le risque de passer dans une tranche
-            supérieure ; une rente viagère l'est chaque année, en s'étalant. La rente d'un PER issue de
-            versements déduits suit le régime des pensions ; celle issue de versements non déduits,
-            comme celle d'une assurance-vie à titre onéreux, n'est imposée que sur une fraction,
-            fixée selon l'âge au premier versement.
+            Un capital est imposé l'année du retrait, au risque de changer de tranche. Une rente l'est
+            chaque année : comme une pension si elle vient de versements déduits sur un PER, sur une
+            fraction fixée selon l'âge au premier versement si elle vient de versements non déduits ou
+            d'une assurance-vie.
           </Reponse>
           <p>
             Pour une assurance-vie transformée en rente viagère à titre onéreux, la fraction
@@ -527,7 +518,7 @@ export default function GuideFiscaliteCapitalisation() {
             lignes={RENTE_VIAGERE.fractionImposableRvto.map((f) => [f.libelle, pct(f.partImposable)])}
           />
           <p>
-            Exemple composite : une rente de {euros(renteAnnuelleExemple)} par an entrée à{" "}
+            Exemple : une rente de {euros(renteAnnuelleExemple)} par an entrée à{" "}
             {RENTE_VIAGERE.ageConversionIllustratif} ans est imposable sur {pct(fraction65.partImposable)},
             soit {euros(renteImposable)}. À {pct(RENTE_VIAGERE.tauxMarginalIllustratif)} de TMI,
             l'impôt sur le revenu annuel est de {euros(renteImpotIR)}. Les prélèvements sociaux
@@ -536,8 +527,7 @@ export default function GuideFiscaliteCapitalisation() {
             fraction est fixée une fois pour toutes. Pour la rente d'un PER, tout dépend de la
             nature des versements : déduits, ils suivent le régime des pensions (avec son abattement
             et ses prélèvements sociaux spécifiques) ; non déduits, ils suivent le régime des
-            rentes viagères à titre onéreux. La fiscalité exacte est présentée dans
-            notre guide sur la{" "}
+            rentes viagères à titre onéreux. Pour le détail, voyez notre guide sur la{" "}
             <a href="/guide/fiscalite-rente-viagere-titre-onereux">
               fiscalité de la rente viagère à titre onéreux
             </a>{" "}
@@ -545,24 +535,24 @@ export default function GuideFiscaliteCapitalisation() {
             <a href="/guide/fiscalite-sortie-per">fiscalité de sortie du PER</a>.
           </p>
           <p>
-            Le choix ne se fait pas qu'à l'impôt : la rente protège contre le risque de longévité
-            mais l'argent n'est plus disponible ; le capital laisse la main (et permet de
-            transmettre), mais expose au risque de marché. Voir{" "}
+            L'impôt ne suffit pas pour choisir. La rente est versée aussi longtemps que vous vivez,
+            mais l'argent n'est plus disponible. Avec un capital, vous gardez la main et pouvez
+            transmettre, en restant exposé au risque de marché. Voir{" "}
             <a href="/guide/rente-viagere-ou-retraits-programmes">rente viagère ou retraits programmés</a>.
           </p>
 
-          <h2 id="transmission">Et la transmission ?</h2>
+          <h2 id="transmission">L'impôt en cas de transmission</h2>
           <Reponse>
-            La fiscalité à la transmission diffère aussi selon l'enveloppe. L'assurance-vie bénéficie
-            d'un cadre spécifique : {euros(TRANSMISSION.abattementSuccessionAvParBeneficiaire)} par
-            bénéficiaire pour les primes versées avant 70 ans. PEA et compte-titres entrent dans la
-            succession ; le PER suit des règles propres selon sa nature et l'âge au décès.
+            L'assurance-vie bénéficie d'un cadre à part au décès, avec un abattement de{" "}
+            {euros(TRANSMISSION.abattementSuccessionAvParBeneficiaire)} par bénéficiaire pour les
+            primes versées avant 70 ans. Le PEA et le compte-titres entrent dans la succession. Le PER
+            suit des règles propres, selon sa nature et l'âge au décès.
           </Reponse>
           <p>
             Pour les primes versées après 70 ans, l'abattement de{" "}
             {euros(TRANSMISSION.abattementSuccessionAvApres70Collectif)} est collectif, tous
-            bénéficiaires confondus. Ces repères ne remplacent pas l'étude de la clause
-            bénéficiaire et de la situation familiale : voir{" "}
+            bénéficiaires confondus. Encore faut-il que la clause bénéficiaire corresponde à votre
+            situation familiale : voir{" "}
             <a href="/guide/donation-ou-assurance-vie-transmission">
               donation ou assurance-vie pour transmettre
             </a>{" "}
@@ -573,12 +563,12 @@ export default function GuideFiscaliteCapitalisation() {
             .
           </p>
 
-          <h2 id="erreurs">Quelles erreurs fiscales reviennent le plus ?</h2>
+          <h2 id="erreurs">Les erreurs fiscales fréquentes</h2>
           <Reponse>
-            Les plus fréquentes : croire que le PER « fait économiser » l'impôt sans tenir compte de
-            la sortie, retirer sur une assurance-vie avant l'échéance des huit ans, oublier les
-            prélèvements sociaux, ou raisonner sur les barèmes d'une année sans penser qu'ils
-            changent. Elles sont toutes évitables.
+            La première est de croire que le PER « fait économiser » l'impôt, sans compter celui de la
+            sortie. On voit aussi des retraits d'assurance-vie faits avant les huit ans, des calculs
+            qui oublient les prélèvements sociaux, et des plans bâtis sur les barèmes d'une seule
+            année alors qu'ils changent.
           </Reponse>
           <ol>
             <li>
@@ -587,7 +577,7 @@ export default function GuideFiscaliteCapitalisation() {
             </li>
             <li>
               <strong>Oublier le plafond disponible.</strong> Le versement au-delà du plafond n'est
-              pas déductible ; il peut être utile de consulter son avis d'imposition.
+              pas déductible. Votre avis d'imposition peut vous aider à le vérifier.
             </li>
             <li>
               <strong>Retirer sur un contrat trop jeune.</strong> Avant {AV_RACHAT.dureeTauxReduitAnnees}{" "}
@@ -595,14 +585,14 @@ export default function GuideFiscaliteCapitalisation() {
             </li>
             <li>
               <strong>Confondre les deux taux de prélèvements sociaux.</strong> {pct(PS.per)} ou{" "}
-              {pct(PS.assuranceVie)} selon l'enveloppe, jamais le même chiffre partout.
+              {pct(PS.assuranceVie)} selon le placement.
             </li>
             <li>
               <strong>Tout sortir en une fois d'un PER.</strong> Un retrait unique concentre
               l'imposition sur une année ; étaler ou panacher peut limiter la montée de tranche.
             </li>
             <li>
-              <strong>Choisir une enveloppe pour sa seule fiscalité.</strong> Les frais, la
+              <strong>Choisir un placement pour sa seule fiscalité.</strong> Les frais, la
               liquidité et les supports comptent autant : un avantage fiscal ne compense pas des
               frais élevés ou une allocation inadaptée.
             </li>
@@ -612,31 +602,31 @@ export default function GuideFiscaliteCapitalisation() {
           <Reponse>
             Nous ne savons pas quels seront les barèmes, plafonds et taux de prélèvements sociaux
             dans vingt ans, ni quelle sera votre tranche à la retraite. Les chiffres de ce guide
-            sont ceux de décembre 2026 ; ils servent à comprendre un mécanisme, pas à prévoir un
-            résultat.
+            sont ceux de décembre 2026. Refaites le calcul quand vos revenus changent, et de nouveau
+            à l'approche du départ.
           </Reponse>
           <p>
             Le taux de prélèvements sociaux a changé en 2026, les plafonds du PER sont révisés
             chaque année et l'âge limite de déduction a été modifié récemment. Le régime fiscal de
-            chaque enveloppe a connu plusieurs réformes depuis vingt ans ; rien n'indique qu'il
-            soit définitivement stabilisé. Nous ne chiffrons pas les cas particuliers (contrats
+            chaque placement a connu plusieurs réformes depuis vingt ans, et rien n'indique que ce
+            soit fini. Nous ne chiffrons pas les cas particuliers (contrats
             anciens, primes antérieures à 2017, non-résidents, hauts revenus) : ils méritent une
             analyse individuelle.
           </p>
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Notre avis</h2>
           <p>
-            La fiscalité n'est pas le seul critère d'une enveloppe de retraite, mais elle peut
-            peser plusieurs milliers d'euros sur le capital final. Le PER est utile quand la TMI
-            baisse à la retraite et que le blocage est acceptable ; l'assurance-vie et le PEA
-            offrent une sortie plus douce et une disponibilité que le PER n'a pas ; le
-            compte-titres sert de complément sans plafond. Beaucoup de foyers combinent ces
-            enveloppes, selon leur tranche, leur horizon et leur besoin de liquidité. Le bon
-            arbitrage dépend de chiffres propres à chacun : revenus actuels et futurs, plafond
-            disponible, ancienneté des contrats, projet de transmission. Pour les calculer sur votre
-            situation, le{" "}
+            Selon le placement, l'impôt peut changer votre capital final de plusieurs milliers
+            d'euros. Le PER vaut la peine si votre TMI baisse à la retraite et si le blocage ne vous
+            gêne pas. Non imposable ou dans la première tranche, regardez plutôt l'assurance-vie et le
+            PEA, qui restent disponibles et sont moins taxés à la sortie. Le compte-titres vient en
+            complément, puisqu'il n'a pas de plafond.
+          </p>
+          <p>
+            Rien n'interdit de les combiner. Pour décider des montants, il vous faut vos revenus
+            actuels et futurs, votre plafond disponible et l'ancienneté de vos contrats. Le{" "}
             <a href="/simulateur-retraite">simulateur de retraite</a> donne un premier ordre de
             grandeur, et un <a href="/bilan-retraite">bilan retraite</a> permet d'en discuter.
           </p>
@@ -658,8 +648,7 @@ export default function GuideFiscaliteCapitalisation() {
           <div className="note">
             <p>
               Cette analyse est générale et ne constitue pas un conseil personnalisé : elle ne tient
-              pas compte de votre situation, de vos objectifs ni de votre tolérance au risque. Les
-              exemples chiffrés sont des illustrations pédagogiques sur hypothèses affichées. Tout
+              pas compte de votre situation, de vos objectifs ni de votre tolérance au risque. Tout
               placement comporte un risque de perte en capital, et les règles fiscales citées sont
               celles de décembre 2026, susceptibles d'évoluer.
             </p>
@@ -668,7 +657,7 @@ export default function GuideFiscaliteCapitalisation() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Votre fiscalité de retraite se calcule avec vos chiffres, pas avec des moyennes." />
+      <CtaBanner title="Calculer l'impôt de votre retraite avec vos propres chiffres" />
     </>
   );
 }

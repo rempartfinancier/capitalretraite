@@ -58,11 +58,11 @@ export default function GuideAgeDepartTrimestres() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Repères · âge et durée d'assurance</span>
+          <span className="eyebrow">Guide</span>
           <h1>Âge de départ à la retraite, trimestres et durée d'assurance : les repères</h1>
           <p className="sub">
-            À quel âge partir, combien de trimestres il faut, et ce qui compte vraiment dans le
-            décompte. Mis à jour le {R.maj}.
+            À quel âge vous pouvez partir, combien de trimestres il vous faut et lesquels sont
+            comptés. Mis à jour le {R.maj}.
           </p>
         </div>
       </section>
@@ -70,30 +70,28 @@ export default function GuideAgeDepartTrimestres() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> deux repères commandent la date de départ. L'âge
-              légal, qui dépend de la génération (de 62 ans et 9 mois à 64 ans pour les
-              générations 1964 et suivantes), et la durée d'assurance requise (
-              {dureeRequise} trimestres, soit {dureeAnnees} ans, pour les générations nées à partir
-              de 1966). Partir à l'âge légal sans la durée requise entraîne une décote, qui
-              disparaît automatiquement à {G.ageTauxPleinAutomatique} ans. Les trimestres ne
-              viennent pas uniquement du travail : certaines périodes et les enfants comptent
-              aussi.
+              <strong>L'essentiel :</strong> votre date de départ dépend de deux choses. D'abord l'âge
+              légal, fixé selon l'année de naissance : de 62 ans et 9 mois à 64 ans pour les
+              générations 1964 et suivantes. Ensuite la durée d'assurance : {dureeRequise}{" "}
+              trimestres, soit {dureeAnnees} ans, pour les générations nées à partir de 1966. Si
+              vous partez à l'âge légal sans cette durée, votre pension subit une décote. À{" "}
+              {G.ageTauxPleinAutomatique} ans, il n'y a plus de décote, quel que soit le nombre de
+              trimestres. Le chômage indemnisé, la maladie et les enfants peuvent aussi en
+              donner.
             </p>
           </div>
 
           <p>
-            Prenons une situation illustrative et composite, sans lien avec un cas réel : Marc,
-            né en 1968, a commencé à travailler à la fin de ses études, a connu une période de
-            chômage indemnisé et a un enfant. Il lit tantôt « 64 ans », tantôt « 172 trimestres »,
-            tantôt « 67 ans », et ne sait pas lequel de ces chiffres s'applique à lui, ni dans
-            quel ordre.
+            Marc, personnage fictif, est né en 1968. Il a commencé à travailler à la fin de ses
+            études, a connu une période de chômage indemnisé et a un enfant. Il lit tantôt
+            « 64 ans », tantôt « 172 trimestres », tantôt « 67 ans », sans savoir lequel de ces
+            chiffres vaut pour lui.
           </p>
           <p>
-            Cet article remet ces notions à plat : l'âge légal selon la génération, la durée
-            requise, l'âge du taux plein automatique, les différentes catégories de trimestres.
-            Il ne détaille ni le calcul de la décote et de la surcote, ni le rachat de
-            trimestres, ni la vérification du relevé : ces sujets ont leurs propres guides, vers
-            lesquels il renvoie.
+            Nous reprenons ici chaque repère : l'âge légal selon la génération, la durée requise,
+            l'âge du taux plein automatique et les catégories de trimestres. Le calcul de la
+            décote et de la surcote, le rachat de trimestres et la vérification du relevé ont
+            chacun leur guide, avec un lien au bon endroit.
           </p>
 
           <div className="sommaire">
@@ -104,9 +102,9 @@ export default function GuideAgeDepartTrimestres() {
               <li><a href="#age-taux-plein">À quel âge le taux plein est-il automatique ?</a></li>
               <li><a href="#trimestres">Quels trimestres comptent : cotisés, assimilés, majorations ?</a></li>
               <li><a href="#exemple">Exemple : décompter les trimestres d'une carrière type</a></li>
-              <li><a href="#carriere-longue">Et la carrière longue ?</a></li>
+              <li><a href="#carriere-longue">Partir plus tôt grâce à une carrière longue</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Avant de décider</a></li>
               <li><a href="#aller-plus-loin">Pour aller plus loin</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
@@ -114,9 +112,9 @@ export default function GuideAgeDepartTrimestres() {
 
           <h2 id="age-legal">Quel est l'âge légal de départ selon votre génération ?</h2>
           <p>
-            L'âge légal est l'âge à partir duquel on peut demander sa retraite, hors dispositifs
-            de départ anticipé. Il augmente progressivement selon l'année de naissance. Le tableau
-            reprend les repères de la fiche F14043 de Service-Public (vérifiée le 14 août 2026) :
+            C'est l'âge à partir duquel vous pouvez demander votre retraite, sauf départ anticipé. Il
+            augmente avec l'année de naissance, comme le montre ce tableau tiré de la fiche F14043
+            de Service-Public (vérifiée le 14 août 2026).
           </p>
           <div className="table-scroll">
             <table>
@@ -139,62 +137,59 @@ export default function GuideAgeDepartTrimestres() {
           <p>
             Ces âges concernent les salariés du privé affiliés au régime général. Les
             fonctionnaires, certains régimes spéciaux et les situations de carrière longue,
-            d'invalidité ou d'incapacité obéissent à d'autres règles : notre guide sur{" "}
-            <a href="/guide/retraite-fonctionnaires-completer">la retraite des fonctionnaires</a>{" "}
-            en situe quelques-unes.
+            d'invalidité ou d'incapacité suivent d'autres règles. Celles de la fonction publique sont
+            présentées dans notre guide sur{" "}
+            <a href="/guide/retraite-fonctionnaires-completer">la retraite des fonctionnaires</a>.
           </p>
 
           <h2 id="duree">Combien de trimestres faut-il pour le taux plein ?</h2>
           <p>
-            La durée d'assurance requise pour obtenir le taux plein sans décote est de{" "}
-            {dureeRequise} trimestres, soit {dureeAnnees} ans, pour les générations nées à partir
-            de 1966. Pour les générations plus anciennes, elle augmente par paliers selon l'année
-            de naissance ; la valeur applicable à votre cas figure sur votre relevé de carrière
-            et sur le simulateur officiel.
+            Il faut {dureeRequise} trimestres, soit {dureeAnnees} ans, pour les générations nées à
+            partir de 1966. Pour les plus anciennes, la durée augmente par paliers selon l'année
+            de naissance. Celle qui vous concerne figure sur votre relevé de carrière et sur le
+            simulateur officiel.
           </p>
           <p>
-            Cette durée est une condition pour éviter la décote, pas pour partir : l'âge légal
-            ouvre le droit de demander sa retraite. Avec moins de trimestres, la pension est
-            proratisée et peut être minorée. Le mécanisme est détaillé dans notre guide{" "}
-            <a href="/guide/surcote-decote-retraite">surcote et décote</a>, qui chiffre les
-            effets de {G.decoteParTrimestre.toLocaleString("fr-FR")} % par trimestre manquant
-            (dans la limite de {G.decotePlafondTrimestres} trimestres) ou de surcote au-delà.
+            Vous pouvez partir sans l'avoir atteinte, dès l'âge légal. Mais avec moins de
+            trimestres, la pension est calculée au prorata et peut en plus être minorée
+            de {G.decoteParTrimestre.toLocaleString("fr-FR")} % par trimestre manquant, dans la
+            limite de {G.decotePlafondTrimestres} trimestres. Le calcul complet, y compris la
+            surcote quand on dépasse la durée, est dans notre guide{" "}
+            <a href="/guide/surcote-decote-retraite">surcote et décote</a>.
           </p>
 
           <h2 id="age-taux-plein">À quel âge le taux plein est-il automatique ?</h2>
           <p>
-            Quelle que soit la durée d'assurance, la décote du régime général disparaît à{" "}
-            {G.ageTauxPleinAutomatique} ans, âge du taux plein automatique. De même, la retraite
-            complémentaire Agirc-Arrco est versée sans minoration, quelle que soit la durée,
-            à partir de {A.ageSansMinoration} ans. Ces deux repères sont des plafonds d'attente :
-            nul n'a à patienter au-delà pour obtenir le taux plein.
+            À {G.ageTauxPleinAutomatique} ans, la décote du régime général disparaît, quelle que soit
+            la durée d'assurance. La retraite complémentaire Agirc-Arrco est elle aussi versée
+            sans minoration à partir de {A.ageSansMinoration} ans. Personne n'a besoin d'attendre
+            plus longtemps pour obtenir le taux plein.
           </p>
           <div className="note">
             <p>
-              Attention à ne pas confondre les trois âges : l'âge légal (ouverture du droit),
-              l'âge auquel on a la durée requise (condition du taux plein) et l'âge du taux plein
-              automatique. Une personne née en 1968 peut, par exemple, demander sa retraite à 63
-              ans et 9 mois, mais l'obtenir à taux plein sans condition de durée seulement à{" "}
-              {G.ageTauxPleinAutomatique} ans.
+              Trois âges se confondent facilement : l'âge légal, celui où vous réunissez la durée
+              requise et celui du taux plein automatique. Pour Marc, né en 1968, la retraite peut
+              être demandée à 63 ans et 9 mois. Sans la durée requise, il lui faudrait attendre{" "}
+              {G.ageTauxPleinAutomatique} ans pour l'obtenir à taux plein.
             </p>
           </div>
 
           <h2 id="trimestres">Quels trimestres comptent : cotisés, assimilés, majorations ?</h2>
           <p>
-            Le relevé de carrière distingue plusieurs catégories de trimestres. Toutes ne
-            comptent pas de la même façon pour tous les dispositifs.
+            Le relevé de carrière distingue plusieurs catégories de trimestres, qui n'ont pas toutes
+            la même valeur, notamment pour un départ anticipé.
           </p>
           <ul>
             <li>
               <strong>Les trimestres cotisés</strong> sont validés par vos salaires : un trimestre
               s'obtient avec une rémunération équivalente à {P.heuresSmicParTrimestre} heures de
-              Smic, dans la limite de {P.trimestresMaxParAn} trimestres par an. Une année très
-              partielle peut donc ne pas valider quatre trimestres.
+              Smic, dans la limite de {P.trimestresMaxParAn} par an. Si vous avez peu travaillé une
+              année, elle peut en valider moins de quatre.
             </li>
             <li>
-              <strong>Les trimestres assimilés</strong> correspondent à des périodes non
-              cotisées mais reconnues : chômage indemnisé, maladie, maternité, invalidité,
-              service national, notamment. Ils comptent dans la durée d'assurance, mais pas
+              <strong>Les trimestres assimilés</strong> correspondent à des périodes sans
+              cotisation que la retraite reconnaît quand même, comme le chômage indemnisé, la
+              maladie, la maternité, l'invalidité ou le service national. Ils comptent dans la durée d'assurance, mais pas
               toujours dans la durée « cotisée » exigée pour une carrière longue.
             </li>
             <li>
@@ -210,22 +205,22 @@ export default function GuideAgeDepartTrimestres() {
             </li>
           </ul>
           <p>
-            Les années à l'étranger ou dans plusieurs régimes ne s'additionnent pas toujours de
-            façon intuitive. La seule référence fiable est le relevé de carrière, que notre guide{" "}
+            Si vous avez travaillé à l'étranger ou cotisé à plusieurs régimes, ne faites pas
+            l'addition vous-même : partez du relevé de carrière. Notre guide{" "}
             <a href="/guide/verifier-releve-de-carriere-retraite">
               vérifier son relevé de carrière
             </a>{" "}
-            explique à lire et à corriger.
+            explique comment le lire et le faire corriger.
           </p>
 
           <h2 id="exemple">Exemple : décompter les trimestres d'une carrière type</h2>
           <div className="note">
             <p>
-              Exemple purement illustratif, qui ne correspond à aucun cas réel. Hypothèses :{" "}
+              Exemple fictif. Hypothèses :{" "}
               {X.anneesCotisees} années d'activité à {P.trimestresMaxParAn} trimestres,{" "}
               {X.trimestresAssimiles} trimestres assimilés, {X.nombreEnfants} enfant avec
-              l'ensemble des majorations ci-dessus. Les majorations dépendent en pratique de la
-              situation familiale ; elles sont ici supposées acquises en totalité.
+              l'ensemble des majorations ci-dessus. En pratique, leur nombre dépend de la répartition
+              entre les parents.
             </p>
           </div>
           <div className="table-scroll">
@@ -266,13 +261,12 @@ export default function GuideAgeDepartTrimestres() {
           </div>
           {trimestresManquants > 0 ? (
             <p>
-              Il manquerait {trimestresManquants} trimestre{trimestresManquants > 1 ? "s" : ""} :
-              un départ à l'âge légal s'accompagnerait d'une décote d'environ{" "}
+              Il manquerait {trimestresManquants} trimestre{trimestresManquants > 1 ? "s" : ""}. Un
+              départ à l'âge légal entraînerait une décote d'environ{" "}
               {trimestresDecoteRetenus} × {nb(G.decoteParTrimestre)} % ={" "}
-              {nb(decoteTotale)} points de taux, sur une base de calcul qui reste à confirmer par
-              la caisse. Les options pour réduire cet écart (travailler quelques trimestres de
-              plus, rachat, départ à {G.ageTauxPleinAutomatique} ans) sont comparées dans nos
-              guides sur{" "}
+              {nb(decoteTotale)} points de taux, à faire confirmer par la caisse. Pour réduire cet
+              écart, on peut travailler quelques trimestres de plus, en racheter ou partir
+              à {G.ageTauxPleinAutomatique} ans : voyez nos guides sur{" "}
               <a href="/guide/surcote-decote-retraite">la décote</a> et sur{" "}
               <a href="/guide/combien-coute-rachat-trimestres-retraite">le rachat de trimestres</a>.
             </p>
@@ -285,20 +279,19 @@ export default function GuideAgeDepartTrimestres() {
             </p>
           )}
 
-          <h2 id="carriere-longue">Et la carrière longue ?</h2>
+          <h2 id="carriere-longue">Partir plus tôt grâce à une carrière longue</h2>
           <p>
-            Le dispositif « carrière longue » permet, sous conditions, de partir avant l'âge
-            légal lorsqu'on a commencé à travailler très jeune et validé une durée suffisante de
-            trimestres cotisés (et non simplement assimilés). Les seuils d'âge de début
-            d'activité, de départ et de durée varient selon l'année de naissance et sont fixés
-            par la réglementation ; nous ne les reproduisons pas ici faute de pouvoir garantir
-            leur actualité. La fiche F14043 de Service-Public et l'estimation de votre caisse
-            indiquent si vous êtes concerné. Dans tous les cas, la demande de carrière longue se
-            fait avant la liquidation, et l'accord de la caisse est nécessaire.
+            Si vous avez commencé à travailler très jeune, le dispositif « carrière longue »
+            permet, sous conditions, de partir avant l'âge légal. Il faut une durée suffisante de
+            trimestres cotisés : les trimestres simplement assimilés ne suffisent pas. Les âges de
+            début d'activité et de départ, comme la durée exigée, varient selon l'année de
+            naissance. Comme ces seuils évoluent, nous ne les recopions pas ici : la
+            fiche F14043 de Service-Public et l'estimation de votre caisse vous diront si vous
+            êtes concerné. Faites la demande avant de liquider votre retraite, car l'accord de la
+            caisse est nécessaire.
           </p>
           <p>
-            Pour poursuivre une activité en fin de carrière sans tout arrêter, voir aussi notre
-            comparaison de{" "}
+            Si vous préférez réduire votre activité sans tout arrêter, lisez notre comparaison de{" "}
             <a href="/guide/retraite-progressive-ou-cumul-emploi-retraite">
               la retraite progressive et du cumul emploi-retraite
             </a>
@@ -331,17 +324,16 @@ export default function GuideAgeDepartTrimestres() {
           </p>
           <h3>Les enfants donnent-ils des trimestres ?</h3>
           <p>
-            Oui, sous conditions : des majorations de durée d'assurance sont prévues au titre de
-            la maternité et de l'éducation, jusqu'à {P.majorationEnfantTrimestres.maternite} puis{" "}
-            {P.majorationEnfantTrimestres.education} trimestres par enfant. Leur attribution
-            dépend de la situation et de la répartition entre les parents ; elle se lit sur le
-            relevé de carrière.
+            Oui, sous conditions : jusqu'à {P.majorationEnfantTrimestres.maternite} trimestres par
+            enfant pour la maternité, et jusqu'à {P.majorationEnfantTrimestres.education} pour
+            l'éducation. Le nombre obtenu dépend de la répartition entre les parents ; il figure
+            sur le relevé de carrière.
           </p>
           <h3>Peut-on partir à l'âge légal sans avoir tous ses trimestres ?</h3>
           <p>
             Oui, mais avec une décote sur la retraite de base, et parfois une minoration de la
-            complémentaire avant {A.ageSansMinoration} ans. L'effet exact se chiffre cas par
-            cas avec l'estimation de la caisse.
+            complémentaire avant {A.ageSansMinoration} ans. L'estimation de la caisse donne le montant
+            exact.
           </p>
           <h3>Où connaître son nombre de trimestres ?</h3>
           <p>
@@ -350,21 +342,19 @@ export default function GuideAgeDepartTrimestres() {
             concernée.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Avant de décider</h2>
           <p>
-            Trois repères, trois fonctions : l'âge légal ouvre le droit, la durée requise évite la
-            décote, l'âge du taux plein automatique la supprime. Les trimestres se décomptent par
-            catégories, et ce décompte ne s'improvise pas : c'est le relevé de carrière qui fait
-            foi.
+            Commencez par votre relevé de carrière : c'est lui qui fait foi, et un ou deux
+            trimestres oubliés peuvent décaler la date du taux plein. Une fois votre nombre
+            de trimestres établi, vous pourrez comparer trois possibilités : travailler plus
+            longtemps, racheter des trimestres ou épargner davantage.
           </p>
           <p>
-            Avant d'arbitrer entre travailler plus longtemps, racheter des trimestres ou
-            épargner davantage, une étape s'impose : connaître sa situation exacte. Notre{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> et le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> aident à
-            replacer ces repères dans une vue d'ensemble. Les placements comportent un risque de
-            perte en capital, et les performances passées ne préjugent pas des performances
-            futures.
+            Le <a href="/simulateur-retraite">simulateur de retraite</a> vous donnera une première
+            idée de ce qui manquera. Le{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à en discuter
+            avec nous. Si vous choisissez d'épargner, gardez en tête qu'un placement peut perdre
+            de la valeur.
           </p>
 
           <h2 id="aller-plus-loin">Pour aller plus loin</h2>
@@ -391,19 +381,17 @@ export default function GuideAgeDepartTrimestres() {
             <p>
               Cette analyse est générale et ne constitue pas un conseil personnalisé : seules vos
               caisses de retraite peuvent confirmer votre âge de départ, vos trimestres et vos
-              droits. Les règles citées sont celles publiées en novembre 2026 ; l'exemple chiffré
-              est une illustration pédagogique établie sur des hypothèses affichées, qui ne
-              préjuge ni de votre situation ni des règles futures.
+              droits. Les règles citées sont celles publiées en novembre 2026.
             </p>
           </div>
           <p>
-            Pour prolonger cette lecture : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a> et l'<a href="/salaries">espace salariés</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+            À lire aussi : le <a href="/retraite-par-capitalisation">guide de la retraite par capitalisation</a> et l'<a href="/salaries">espace salariés</a>.
           </p>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Connaître son âge de départ et ses trimestres, c'est le point de départ de tout plan." />
+      <CtaBanner title="Vous connaissez votre âge de départ et vos trimestres ? Parlons de la suite." />
     </>
   );
 }

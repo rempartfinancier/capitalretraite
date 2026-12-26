@@ -60,11 +60,11 @@ export default function GuideRenteViagereCalcul() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Décumulation · rente viagère</span>
+          <span className="eyebrow">Rente viagère</span>
           <h1>Rente viagère : comment est calculé le montant ? Le taux de conversion</h1>
           <p className="sub">
-            Une rente, c'est un capital multiplié par un taux. Reste à comprendre ce qui fait varier
-            ce taux. Mis à jour en {R.maj}.
+            Le montant est un capital multiplié par un taux. Nous expliquons ce qui fait varier ce taux
+            et comment comparer deux offres. Mis à jour en {R.maj}.
           </p>
         </div>
       </section>
@@ -72,34 +72,31 @@ export default function GuideRenteViagereCalcul() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> le montant d'une rente viagère se calcule par une
-              formule simple : <em>capital converti × taux de conversion</em>. Le taux dépend de
+              <strong>L'essentiel :</strong> rente annuelle ={" "}
+              <em>capital converti × taux de conversion</em>. Le taux dépend de
               l'âge au moment de la conversion, des tables de mortalité, du taux technique, des
-              frais du contrat et des options choisies. À titre d'ordre de grandeur, les barèmes
-              à {R.ageConversionIllustratif} ans sans option se situent autour de {T.min} % à{" "}
+              frais du contrat et des options choisies. À {R.ageConversionIllustratif} ans et sans
+              option, les barèmes vont d'environ {T.min} % à{" "}
               {T.max} % (ordre de grandeur, à confirmer auprès de l'assureur). Sur {euros(CAPITAL)}, cela donne de{" "}
               {euros(renteAnnuelle(CAPITAL, T.min))} à {euros(renteAnnuelle(CAPITAL, T.max))} par
-              an. Une rente non indexée perd mécaniquement du pouvoir d'achat avec le temps.
+              an. Si la rente n'est pas indexée, l'inflation réduit son pouvoir d'achat au fil des ans.
             </p>
           </div>
 
           <p>
-            Martine, 64 ans, retraitée composite et illustrative qui ne correspond à aucun cas
-            réel, a reçu deux courriers de deux assureurs. L'un lui propose une rente de{" "}
+            Imaginons Martine, une retraitée fictive de 64 ans, qui reçoit les courriers de deux
+            assureurs. L'un lui propose une rente de{" "}
             {euros(renteAnnuelle(CAPITAL, T.min))} par an pour un capital de {euros(CAPITAL)}, l'autre
             {" "}
-            {euros(renteAnnuelle(CAPITAL, T.max))}. Même capital, même âge, des montants qui ne
-            sont pas comparables tels quels : l'un prévoit peut-être une réversion, l'autre non ;
-            l'un indexe la rente, l'autre pas ; les frais ne sont pas les mêmes.
+            {euros(renteAnnuelle(CAPITAL, T.max))}. La seconde offre paraît meilleure, mais on ne peut
+            pas encore le dire. Il se peut que la première prévoie une réversion ou une indexation, et
+            que les frais diffèrent.
           </p>
           <p>
-            Cet article explique comment lire ces chiffres : la mécanique du calcul, les facteurs
-            qui font bouger le taux, le nombre d'années nécessaires pour « récupérer » son capital,
-            l'érosion d'une rente non indexée, et une méthode pour comparer deux offres. Les
-            inconvénients et les limites de la rente, notamment son caractère irréversible, sont
-            traités dans notre guide sur{" "}
+            Ce guide vous donne de quoi lire ces chiffres et comparer des offres entre elles.
+            Avant de signer, lisez aussi{" "}
             <a href="/guide/inconvenients-rente-viagere">les inconvénients de la rente viagère</a> :
-            nous ne les reprenons pas ici.
+            la conversion est irréversible.
           </p>
 
           <div className="sommaire">
@@ -112,39 +109,37 @@ export default function GuideRenteViagereCalcul() {
               <li><a href="#erosion">Que devient une rente non indexée au fil des années ?</a></li>
               <li><a href="#comparer">Comment comparer deux offres de rente ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Que demander à l'assureur ?</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <h2 id="formule">Comment calcule-t-on le montant d'une rente viagère ?</h2>
           <p>
-            Le calcul tient en une ligne : rente annuelle = capital converti × taux de conversion.
-            Un taux de {T.defaut} % appliqué à {euros(CAPITAL)} donne {euros(rente)} par an, soit{" "}
+            On multiplie le capital converti par le taux de conversion. Un taux de {T.defaut} % appliqué à {euros(CAPITAL)} donne {euros(rente)} par an, soit{" "}
             {eurosPrecis(renteMensuelle(CAPITAL, T.defaut))} par mois. Le capital est le montant
             que vous transformez en rente ; le taux est fixé par l'assureur au jour de la
             conversion, selon un barème propre à chaque contrat.
           </p>
           <p>
-            Ce taux n'est pas un rendement. Il mélange deux choses : la restitution progressive du
-            capital et une rémunération de ce capital, le tout réparti sur une durée inconnue, celle
-            de votre vie. L'assureur mutualise ce risque entre tous les crédirentiers : ceux qui
-            vivent longtemps sont en partie financés par ceux qui vivent moins longtemps. C'est ce
-            qui rend possible une rente garantie à vie, et c'est aussi ce qui explique qu'un décès
-            précoce n'est pas compensé, sauf option prévue au contrat.
+            Ne confondez pas ce taux avec un rendement. Une partie de chaque versement vous rend votre
+            propre capital, l'autre le rémunère, et le tout est réparti sur une durée inconnue, celle
+            de votre vie. L'assureur mutualise ce risque entre tous les rentiers : ceux qui vivent
+            longtemps sont en partie financés par ceux qui vivent moins longtemps. C'est ainsi qu'il
+            peut garantir une rente à vie. C'est aussi pour cela qu'un décès précoce n'est pas
+            compensé, sauf option prévue au contrat.
           </p>
           <div className="note">
             <p>
-              Les taux de cette page sont des ordres de grandeur pédagogiques à {R.ageConversionIllustratif}{" "}
-              ans, sans option de réversion. Les barèmes réels varient selon l'assureur, le contrat,
-              l'âge et les options : seule l'offre chiffrée que vous recevez fait foi.
+              Les taux de cette page sont des ordres de grandeur à {R.ageConversionIllustratif}{" "}
+              ans, sans option de réversion. Seule l'offre chiffrée que vous recevez fait foi.
             </p>
           </div>
 
           <h2 id="facteurs">Qu'est-ce qui fait varier le taux de conversion ?</h2>
           <p>
-            Plusieurs paramètres entrent dans le barème. Les comprendre permet de savoir pourquoi
-            deux offres affichent des montants différents pour un même capital.
+            Cinq éléments entrent dans le barème et expliquent que deux offres affichent des montants
+            différents pour un même capital.
           </p>
           <ul>
             <li>
@@ -168,9 +163,9 @@ export default function GuideRenteViagereCalcul() {
               conversion.
             </li>
             <li>
-              <strong>Les frais.</strong> Frais de gestion de la rente, frais à la conversion,
-              marge de l'assureur : ils réduisent le taux net. Ils figurent dans les conditions
-              générales et se demandent par écrit.
+              <strong>Les frais.</strong> Les frais de gestion de la rente, les frais à la conversion et la
+              marge de l'assureur réduisent le taux net. Cherchez-les dans les conditions
+              générales et demandez-les par écrit.
             </li>
             <li>
               <strong>Les options.</strong> Réversion au profit d'un conjoint, annuités garanties
@@ -178,14 +173,14 @@ export default function GuideRenteViagereCalcul() {
               indexation de la rente : chacune a un coût, qui se traduit par un taux de départ plus
               bas. Notre guide sur{" "}
               <a href="/guide/inconvenients-rente-viagere">les inconvénients de la rente viagère</a>{" "}
-              compare ces options sous l'angle de leurs limites.
+              compare ces options.
             </li>
           </ul>
 
           <h2 id="exemple">Quelle rente pour {euros(CAPITAL)} converti à {R.ageConversionIllustratif} ans ?</h2>
           <p>
             Prenons un capital de {euros(CAPITAL)} converti à {R.ageConversionIllustratif} ans, sans
-            réversion. Trois taux illustrent la fourchette des barèmes évoqués plus haut :
+            réversion, avec trois taux pris dans la fourchette :
           </p>
           <div className="table-scroll">
             <table>
@@ -212,8 +207,8 @@ export default function GuideRenteViagereCalcul() {
           <p>
             Ces montants sont bruts, avant impôt et prélèvements sociaux. Entre le taux bas et le
             taux haut, l'écart est de {euros(renteAnnuelle(CAPITAL, T.max) - renteAnnuelle(CAPITAL, T.min))}{" "}
-            par an pour le même capital : c'est dire l'importance de faire chiffrer plusieurs offres.
-            Le traitement fiscal de la rente est détaillé dans notre guide sur{" "}
+            par an pour le même capital, et il dure toute la vie. Faites donc chiffrer plusieurs offres.
+            Pour l'impôt à déduire, voir notre guide sur{" "}
             <a href="/guide/fiscalite-rente-viagere-titre-onereux">
               la fiscalité de la rente viagère à titre onéreux
             </a>
@@ -222,11 +217,11 @@ export default function GuideRenteViagereCalcul() {
 
           <h2 id="annees">En combien d'années récupère-t-on son capital ?</h2>
           <p>
-            Un repère simple : en divisant 100 par le taux de conversion, on obtient le nombre
+            Divisez 100 par le taux de conversion : vous obtenez le nombre
             d'années de rente nécessaires pour percevoir un total égal au capital converti. À{" "}
             {pct1(T.defaut)}, il faut 100 ÷ {T.defaut} = {nombre1(anneesRecuperation(T.defaut))} ans.
             Ce calcul est « non actualisé » : il ignore l'inflation et le rendement que le capital
-            aurait pu produire ailleurs. Il donne un ordre de grandeur, pas une valeur économique.
+            aurait pu produire ailleurs.
           </p>
           <div className="table-scroll">
             <table>
@@ -253,19 +248,18 @@ export default function GuideRenteViagereCalcul() {
             d'environ {D.esperanceVie65.femmes} ans pour les femmes et {D.esperanceVie65.hommes} ans
             pour les hommes (INSEE, données 2023-2024). Avec le taux central, le seuil
             des {nombre1(anneesRecuperation(T.defaut))} ans se situe entre ces deux repères : en
-            moyenne, une femme le dépasse et un homme s'en approche. Ce sont des moyennes : une
-            personne en particulier peut vivre bien moins ou bien plus longtemps, et c'est
-            précisément le risque que la rente mutualise. Ce n'est donc pas un « point mort » à
-            atteindre, mais un moyen de mesurer ce que l'on échange : la disponibilité du capital
-            contre un revenu garanti à vie.
+            moyenne, une femme le dépasse et un homme s'en approche. Vous pouvez vivre bien moins ou
+            bien plus longtemps, et la rente sert justement à couvrir cette incertitude. Prenez donc
+            ce seuil comme une mesure de ce que vous échangez : un capital disponible contre un
+            revenu garanti à vie.
           </p>
 
           <h2 id="erosion">Que devient une rente non indexée au fil des années ?</h2>
           <p>
             Une rente non indexée est versée pour le même montant nominal jusqu'au bout. Son pouvoir
             d'achat, lui, baisse avec la hausse des prix : après n années, il vaut 1 ÷ (1 + i)
-            <sup>n</sup>, où i est le taux d'inflation annuel moyen. Avec une inflation illustrative
-            de {pct1(INFLATION)} par an (hypothèse, non une prévision), la rente de {euros(rente)}{" "}
+            <sup>n</sup>, où i est le taux d'inflation annuel moyen. Avec une inflation supposée
+            de {pct1(INFLATION)} par an, la rente de {euros(rente)}{" "}
             par an à taux central évolue ainsi :
           </p>
           <div className="table-scroll">
@@ -290,24 +284,22 @@ export default function GuideRenteViagereCalcul() {
           </div>
           <p>
             Au bout de {horizonCentral} ans, la même somme nominale n'achète plus que{" "}
-            {pct1(pouvoirAchat(horizonCentral) * 100)} de ce qu'elle achetait au départ. Cette
-            érosion n'a rien d'une certitude : le rythme réel de l'inflation est inconnu. Mais elle
-            explique pourquoi certains contrats proposent une rente indexée, avec un taux de départ
-            plus bas, et pourquoi l'indexation est une option à chiffrer plutôt qu'à écarter ou
-            retenir par principe.
+            {pct1(pouvoirAchat(horizonCentral) * 100)} de ce qu'elle achetait au départ. Personne ne
+            connaît le rythme réel de l'inflation à venir, et l'érosion peut être plus ou moins forte
+            que dans ce tableau. Certains contrats proposent une rente indexée, avec un taux de départ
+            plus bas. Faites chiffrer cette option avant de l'écarter ou de la retenir.
           </p>
 
           <h2 id="comparer">Comment comparer deux offres de rente ?</h2>
           <p>
-            Comparer deux taux bruts revient souvent à comparer des produits différents. Voici une
-            grille de lecture, à appliquer offre par offre. Elle sert à poser les bonnes questions,
-            non à désigner la meilleure offre, ce qui dépend de votre situation.
+            Deux taux bruts recouvrent souvent des produits différents. Vérifiez ces cinq points sur
+            chaque offre avant de les comparer.
           </p>
           <ol>
             <li>
-              <strong>À options égales.</strong> Même capital, même âge, même réversion, mêmes
-              annuités garanties, même indexation. Sans cela, l'écart reflète les options, pas la
-              qualité de l'offre.
+              <strong>Les options.</strong> Demandez le même capital, le même âge, la même réversion, les
+              mêmes annuités garanties et la même indexation. Sinon, l'écart vient peut-être
+              seulement des options.
             </li>
             <li>
               <strong>Le montant net de frais.</strong> Demandez le détail des frais de conversion
@@ -319,25 +311,23 @@ export default function GuideRenteViagereCalcul() {
               dépend de l'horizon retenu, comme le montre le tableau d'érosion ci-dessus.
             </li>
             <li>
-              <strong>La solidité de l'assureur et la nature du contrat.</strong> Se renseigner
+              <strong>La solidité de l'assureur et la nature du contrat.</strong> Renseignez-vous
               sur l'organisme, ses garanties et les conditions générales avant de signer.
             </li>
             <li>
-              <strong>La part du patrimoine concernée.</strong> Convertir tout ou partie du
-              capital ne produit pas le même arbitrage. Notre comparatif{" "}
+              <strong>La part du capital convertie.</strong> Rien ne vous oblige à tout convertir : ce que
+              vous gardez reste disponible. Notre comparatif{" "}
               <a href="/guide/rente-viagere-ou-retraits-programmes">rente viagère ou retraits programmés</a>{" "}
-              met en regard les deux logiques, et la page{" "}
-              <a href="/strategies/decumulation">décumulation</a> replace ce choix dans l'ordre global
-              des sorties.
+              aide à fixer le partage, et la page{" "}
+              <a href="/strategies/decumulation">décumulation</a> explique dans quel ordre puiser dans
+              ses placements.
             </li>
           </ol>
           <p>
-            Pour situer la rente dans l'ensemble de vos revenus, on peut partir d'un premier ordre de
-            grandeur avec le <a href="/simulateur-retraite">simulateur de retraite</a>, puis faire
-            chiffrer les offres réelles. La rente n'est qu'une des façons de transformer un capital en
-            revenu : la page <a href="/retraite-par-capitalisation">retraite par capitalisation</a>{" "}
-            présente l'ensemble de la démarche, sans garantie de résultat et avec un risque de perte
-            en capital pour la phase de constitution.
+            Le <a href="/simulateur-retraite">simulateur de retraite</a> vous donne une première idée du
+            revenu à compléter, avant de demander des offres. Si vous n'avez pas encore constitué ce
+            capital, la page <a href="/retraite-par-capitalisation">retraite par capitalisation</a>{" "}
+            explique comment l'épargner, avec un risque de perte en capital pendant cette phase.
           </p>
 
           <h2 id="faq">Questions fréquentes</h2>
@@ -349,16 +339,16 @@ export default function GuideRenteViagereCalcul() {
           </p>
           <h3>Quel est le taux de conversion d'une rente viagère à 65 ans ?</h3>
           <p>
-            À titre d'ordre de grandeur, les barèmes à {R.ageConversionIllustratif} ans sans option se
-            situent entre {pct1(T.min)} et {pct1(T.max)}, selon l'assureur, le contrat et les options
-            (estimation, {R.maj}). Ce n'est pas un taux garanti : seule l'offre chiffrée vous engage.
+            Sans option, les barèmes à {R.ageConversionIllustratif} ans se
+            situent entre {pct1(T.min)} et {pct1(T.max)} environ, selon l'assureur et le contrat
+            (estimation, {R.maj}). Le taux exact est celui de l'offre chiffrée que vous recevez.
           </p>
           <h3>La rente d'une femme est-elle différente de celle d'un homme ?</h3>
           <p>
-            Plus pour les contrats conclus depuis le 21 décembre 2012 : la réglementation interdit
+            Non, pour les contrats conclus depuis le 21 décembre 2012 : la réglementation interdit
             de différencier tarifs et prestations selon le sexe (Code des assurances, art. L. 111-7).
             À capital, âge et options égaux, le barème est le même. Des contrats plus anciens peuvent
-            encore appliquer des barèmes distincts ; c'est à faire confirmer sur l'offre.
+            encore appliquer des barèmes distincts : demandez-le à l'assureur.
           </p>
           <h3>La réversion fait-elle baisser la rente ?</h3>
           <p>
@@ -370,42 +360,39 @@ export default function GuideRenteViagereCalcul() {
           <p>
             Pas systématiquement. Beaucoup de rentes sont servies pour un montant nominal fixe ;
             l'indexation, lorsqu'elle existe, est une option prévue au contrat, avec un taux de
-            départ plus bas. Pour mesurer ce que l'absence d'indexation change, voir la section sur
-            l'érosion.
+            départ plus bas. Le tableau d'érosion, plus haut, montre ce que l'absence d'indexation
+            change sur la durée.
           </p>
           <h3>Au bout de combien de temps récupère-t-on son capital en rente viagère ?</h3>
           <p>
-            La division 100 ÷ taux donne un repère non actualisé : {nombre1(anneesRecuperation(T.defaut))}{" "}
-            ans à {pct1(T.defaut)}. Ce calcul ne tient compte ni de l'inflation ni du rendement
-            alternatif du capital ; il ne dit pas si la rente est « rentable », seulement combien
-            d'années il faut pour recevoir l'équivalent du capital converti.
+            Il faut {nombre1(anneesRecuperation(T.defaut))}{" "}
+            ans à {pct1(T.defaut)} (100 ÷ taux). Ce calcul ne tient compte ni de l'inflation ni de ce
+            que le capital aurait rapporté ailleurs. Il ne suffit donc pas pour dire si la rente est
+            « rentable ».
           </p>
           <h3>Peut-on obtenir une rente plus élevée en attendant ?</h3>
           <p>
             Convertir plus tard donne en général un taux plus élevé, puisque la durée de versement
-            attendue est plus courte. Cela suppose toutefois de disposer d'autres revenus entre-temps
-            et ne préjuge pas des taux d'intérêt futurs, qui influencent le barème. Voir aussi{" "}
+            attendue est plus courte. Il vous faut d'autres revenus entre-temps, et les taux d'intérêt,
+            qui influencent le barème, peuvent baisser d'ici là. Voir aussi{" "}
             <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a>.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Que demander à l'assureur ?</h2>
           <p>
-            Le calcul d'une rente est simple ; ce qui est difficile, c'est de comparer des offres qui
-            ne contiennent pas les mêmes options. Le taux de conversion résume l'âge, la mortalité,
-            le taux technique, les frais et les options. Ramené à {nombre1(anneesRecuperation(T.defaut))}{" "}
-            ans d'équivalence au taux central, il montre que la rente échange une disponibilité
-            contre un revenu viager, avec une érosion réelle si elle n'est pas indexée.
+            Demandez à plusieurs assureurs une offre écrite pour le même capital, avec les mêmes
+            options, le détail des frais et le taux technique. Faites chiffrer la rente avec et sans
+            indexation, puis avec et sans réversion si vous êtes en couple. Vous verrez alors le prix
+            de chaque option, et vous pourrez choisir la part du capital à convertir selon les
+            dépenses que cette rente doit couvrir.
           </p>
           <p>
-            La démarche prudente consiste à demander plusieurs offres à options identiques, à lire
-            les frais, et à décider de la part du capital convertie en fonction de vos besoins et de
-            votre horizon. Pour poser cette réflexion à plat avec vos chiffres, le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> en offre le cadre.
-            Les limites de la rente sont à lire dans{" "}
-            <a href="/guide/inconvenients-rente-viagere">notre guide dédié</a>. Selon votre statut,
-            les espaces <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a>{" "}
-            et <a href="/professions-liberales">professions libérales</a> précisent les revenus de
-            remplacement à compléter.
+            Vous voulez en parler avec vos chiffres sous les yeux ? Le{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> est fait pour cela.
+            Et si vous ne savez pas encore quelle pension vous toucherez, commencez par les pages
+            consacrées aux <a href="/salaries">salariés</a>, aux{" "}
+            <a href="/independants">indépendants</a> et aux{" "}
+            <a href="/professions-liberales">professions libérales</a>.
           </p>
 
           <h2 id="sources">Sources officielles</h2>
@@ -423,17 +410,15 @@ export default function GuideRenteViagereCalcul() {
           <div className="note">
             <p>
               Cette analyse est générale et ne constitue pas un conseil personnalisé. Les taux, les
-              espérances de vie et les montants cités sont des ordres de grandeur pédagogiques, à
-              vérifier auprès de l'assureur ; les exemples sont des illustrations composites, établies
-              sur des hypothèses affichées, qui ne préjugent ni d'un rendement ni de votre situation.
-              L'inflation retenue est une hypothèse, non une prévision.
+              espérances de vie et les montants cités sont des ordres de grandeur. Les exemples sont
+              fictifs et reposent sur les hypothèses affichées, y compris pour l'inflation.
             </p>
           </div>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Comparer des offres de rente se fait avec vos chiffres, pas avec un taux moyen." />
+      <CtaBanner title="Vous avez reçu une offre de rente ? Regardons-la ensemble." />
     </>
   );
 }

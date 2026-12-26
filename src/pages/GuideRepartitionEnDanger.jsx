@@ -79,10 +79,10 @@ const SOMMAIRE = [
   ["ratio", "Quel est le ratio cotisants/retraités ?"],
   ["loi", "Que dit la loi aujourd'hui sur l'âge de départ ?"],
   ["certain", "Ce qui est certain, probable, incertain"],
-  ["leviers", "Quels leviers existent pour équilibrer le système ?"],
+  ["leviers", "Comment rééquilibrer le système ?"],
   ["2050", "Peut-on compter sur sa retraite en 2040 ou en 2050 ?"],
-  ["agir", "Que faire concrètement, sans dramatiser ?"],
-  ["exemple", "Exemple illustratif chiffré"],
+  ["agir", "Que faire de votre côté ?"],
+["exemple", `Exemple : ajouter ${euros(COMPLEMENT)} par mois à sa pension`],
   ["erreurs", "Erreurs fréquentes"],
   ["faq", "Questions fréquentes"],
 ];
@@ -92,11 +92,10 @@ export default function GuideRepartitionEnDanger() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Retraite par répartition · ce que disent les chiffres</span>
+          <span className="eyebrow">Retraite par répartition</span>
           <h1>La retraite par répartition est-elle en danger ? Ce que dit le COR</h1>
           <p className="sub">
-            Publié le 1er décembre 2026 · mis à jour le {V5_MAJ}. Les projections officielles, leurs
-            hypothèses, leurs incertitudes, et ce que chacun peut faire sans dramatiser.
+            Publié le 1er décembre 2026 · mis à jour le {V5_MAJ}. Les projections officielles, les hypothèses sur lesquelles elles reposent, et ce que vous pouvez faire de votre côté.
           </p>
         </div>
       </section>
@@ -106,27 +105,18 @@ export default function GuideRepartitionEnDanger() {
             selon le Conseil d'orientation des retraites (rapport de {COR.millesime}), le système de
             retraite affiche un solde de {n1(COR.soldeSysteme2025MdEur)} Md€ en 2025 ({pts(COR.soldeSysteme2025PtPib)}),
             projeté à {n1(COR.soldeProjetePtPib[2045])} point de PIB en 2045 et {n1(COR.soldeProjetePtPib[2070])} points
-            en 2070 dans le scénario de référence. Le COR projette donc un besoin de financement
-            croissant, pas l'arrêt du système : les pensions sont financées aujourd'hui, et les
-            règles (cotisations, âge de départ, indexation, ressources) peuvent évoluer.
+            en 2070 dans le scénario de référence. Le besoin de financement augmente donc, mais aucun scénario ne prévoit l'arrêt du système. Les pensions sont financées aujourd'hui, et les règles (cotisations, âge de départ, indexation, ressources) peuvent évoluer.
           </EnBref>
 
           <p>
-            « Aurai-je une retraite ? » est une question légitime, souvent posée avec inquiétude, et
-            les réponses entendues vont de « tout va bien » à « tout va s'écrouler ». Cette page
-            s'en tient à une source : le COR, organisme public chargé de suivre et de projeter les
-            retraites, complété par la DREES et la loi en vigueur. Elle distingue ce qui est
-            constaté, ce qui est projeté, et ce qui dépend de décisions futures.
+            « Aurai-je une retraite ? » Selon la personne à qui vous posez la question, tout va bien ou tout va s'écrouler. Nous nous en tenons ici aux chiffres du COR, l'organisme public chargé de suivre et de projeter les retraites, complétés par ceux de la DREES et par la loi en vigueur. Nous signalons à chaque fois ce qui est constaté, ce qui est projeté et ce qui dépend de décisions futures.
           </p>
 
           <Sommaire items={SOMMAIRE} />
 
           <h2 id="reponse">La retraite par répartition est-elle en danger ?</h2>
           <Reponse>
-            Aujourd'hui, les pensions sont versées et le déficit est limité. Le COR projette un
-            besoin de financement qui se creuse à long terme, dans tous ses scénarios. Il ne projette
-            pas de disparition : les paramètres du système peuvent être ajustés par la loi. La
-            réponse est donc nuancée, et dépend des choix collectifs.
+            Le COR ne projette pas sa disparition, mais un manque d'argent à long terme. Aujourd'hui, les pensions sont versées et le déficit est limité. Dans tous les scénarios, le besoin de financement se creuse ensuite. La loi peut modifier les règles du système, et la suite dépend donc de choix collectifs.
           </Reponse>
           <Definition terme="Retraite par répartition">
             système dans lequel les cotisations des actifs financent les pensions des retraités de
@@ -136,10 +126,10 @@ export default function GuideRepartitionEnDanger() {
           <Definition terme="COR (Conseil d'orientation des retraites)">
             instance publique qui publie chaque année, en juin, un rapport sur la situation et les
             perspectives du système de retraite français. Ses chiffres sont des{" "}
-            <em>projections</em> fondées sur des hypothèses, pas des prévisions.
+            <em>projections</em> : ils montrent ce qui se passerait si certaines hypothèses se réalisaient.
           </Definition>
           <p>
-            Pour comparer ce mécanisme à la capitalisation, voir{" "}
+            Pour comparer ce mécanisme à la capitalisation, lisez{" "}
             <a href="/guide/capitalisation-ou-repartition-differences-risques">
               capitalisation ou répartition : différences et risques
             </a>
@@ -154,10 +144,9 @@ export default function GuideRepartitionEnDanger() {
             en 2030, {n1(COR.soldeProjetePtPib[2045])} en 2045 et {n1(COR.soldeProjetePtPib[2070])} en 2070.
           </Reponse>
           <p>
-            Le rapport est publié le 11 juin 2026. Il intègre la loi du 14 avril 2023 et la
+            Le rapport a été publié le 11 juin 2026. Il intègre la loi du 14 avril 2023 et la
             suspension décidée par la loi de financement de la sécurité sociale (LFSS) pour 2026.
-            Ses hypothèses de référence : fécondité de 1,45 enfant par femme dès 2028, solde
-            migratoire de +150 000 par an, chômage de 7,0 % et productivité horaire du travail de{" "}
+            Son scénario de référence suppose une fécondité de 1,45 enfant par femme dès 2028, un solde migratoire de +150 000 par an, un chômage de 7,0 % et une productivité horaire du travail en hausse de{" "}
             {n1(COR.scenariosProductivite[1])} % par an à long terme.
           </p>
           <Tableau
@@ -174,27 +163,22 @@ export default function GuideRepartitionEnDanger() {
             ]}
           />
           <p>
-            Le « niveau de vie relatif » compare le niveau de vie des retraités à celui de
-            l'ensemble de la population. Les écarts à long terme viennent notamment du fait que, dans
-            ces projections, les pensions progressent moins vite que les revenus d'activité : la
-            pension moyenne augmente d'environ 0,2 % par an en euros constants, contre 0,7 % pour le
+            Le « niveau de vie relatif » compare le niveau de vie des retraités à celui de l'ensemble de la population. S'il baisse à long terme, c'est notamment parce que les pensions progressent moins vite que les revenus d'activité dans ces projections : la pension moyenne augmente d'environ 0,2 % par an en euros constants, contre 0,7 % pour le
             revenu d'activité moyen, selon le COR.
           </p>
           <p>
-            Une comparaison utile : dans son rapport de juin 2025, le COR projetait un solde de{" "}
+            D'un rapport à l'autre, le chiffre peut beaucoup bouger. En juin 2025, le COR projetait un solde de{" "}
             {n1(COR.coR2025Solde2070PtPib)} points de PIB en 2070 ; celui de 2026 projette{" "}
             {n1(COR.soldeProjetePtPib[2070])}. Cet écart tient surtout, selon le COR, à la révision de la
             fécondité (1,45 enfant par femme au lieu de 1,8) et à de nouvelles hypothèses de
             revalorisation du point Agirc-Arrco à partir de 2038 ; le rapport de 2026 intègre aussi
-            la suspension décidée par la LFSS 2026. Cela montre combien ces projections dépendent de leurs hypothèses.
+            la suspension décidée par la LFSS 2026.
           </p>
 
           <h2 id="scenarios">Quels sont les trois scénarios du COR ?</h2>
           <Reponse>
             Le COR fait varier la productivité horaire du travail : {n1(COR.scenariosProductivite[0])} %,{" "}
-            {n1(COR.scenariosProductivite[1])} % (référence) ou {n1(COR.scenariosProductivite[2])} % par an. Plus la
-            productivité est élevée, moins le besoin de financement est important en 2070. Mais le
-            système reste en besoin de financement dans les trois cas.
+            {n1(COR.scenariosProductivite[1])} % (référence) ou {n1(COR.scenariosProductivite[2])} % par an. Plus la productivité progresse, plus le besoin de financement de 2070 se réduit. Il ne disparaît dans aucun des trois cas.
           </Reponse>
           <Tableau
             legende={`Sensibilité à la productivité horaire, projection pour 2070 (COR, ${COR.millesime})`}
@@ -206,14 +190,12 @@ export default function GuideRepartitionEnDanger() {
             ]}
           />
           <p>
-            Ces scénarios encadrent l'incertitude sur un seul paramètre. D'autres incertitudes
-            existent : la fécondité, les migrations, le chômage, l'espérance de vie. Une période de
-            croissance plus forte ou plus faible que prévu peut déplacer ces résultats.
+            Un seul paramètre varie ici. La fécondité, les migrations, le chômage et l'espérance de vie peuvent eux aussi s'écarter des hypothèses et déplacer ces résultats.
           </p>
 
           <h2 id="ratio">Quel est le ratio cotisants/retraités ?</h2>
           <Reponse>
-            Il n'y a pas un seul ratio, mais deux définitions. Le ratio démographique du COR compare
+            Deux ratios différents circulent sous ce nom. Le ratio démographique du COR compare
             les 20-64 ans aux 65 ans et plus. Le rapport entre cotisants et retraités effectifs
             compare des personnes réellement en emploi et réellement retraitées. Le second est plus
             bas que le premier.
@@ -235,11 +217,7 @@ export default function GuideRepartitionEnDanger() {
             ]}
           />
           <p>
-            Retenez surtout la tendance : sous les deux définitions, le nombre d'actifs rapporté au
-            nombre de retraités diminue. D'où les débats sur l'âge, les cotisations ou le niveau des
-            pensions. Cette baisse ne dit pas, à elle seule, quel sera le niveau des retraites :
-            celui-ci dépend aussi de la productivité, des salaires et des règles de calcul. Quand un
-            article cite « un ratio », vérifiez la définition utilisée avant de comparer.
+            Quelle que soit la définition, il y a de moins en moins d'actifs pour chaque retraité, d'où les débats sur l'âge, les cotisations ou le niveau des pensions. Cette baisse ne suffit pas à prévoir le niveau des retraites, qui dépend aussi de la productivité, des salaires et des règles de calcul. Quand un article cite « un ratio », regardez de quelle définition il parle avant de comparer.
           </p>
 
           <h2 id="loi">Que dit la loi aujourd'hui sur l'âge de départ ?</h2>
@@ -251,20 +229,16 @@ export default function GuideRepartitionEnDanger() {
           </Reponse>
           <p>
             Selon la DREES (édition 2026), l'âge conjoncturel de départ effectif s'établissait à{" "}
-            {V5_LOI.ageEffectifFin2024} fin 2024 : l'âge légal n'est pas l'âge moyen de départ,
-            qui dépend aussi de la durée d'assurance, des carrières longues et des situations
-            individuelles. Pour le détail pas à pas, voir{" "}
+            {V5_LOI.ageEffectifFin2024} fin 2024. Il diffère de l'âge légal parce qu'il dépend aussi de la durée d'assurance, des carrières longues et du parcours de chacun. Pour calculer le vôtre, voyez{" "}
             <a href="/guide/age-de-depart-retraite-trimestres-duree-assurance">
               âge de départ, trimestres et durée d'assurance
             </a>
-            . La loi peut évoluer : les paramètres cités sont ceux connus au {V5_MAJ}.
+            . Les paramètres cités sont ceux connus au {V5_MAJ}.
           </p>
 
           <h2 id="certain">Ce qui est certain, probable, incertain</h2>
           <Reponse>
-            Est établi ce qui a déjà eu lieu (solde 2025, âge de départ constaté). Est probable la
-            tendance démographique de long terme. Est incertain tout ce qui dépend de la
-            croissance, des salaires et surtout des décisions futures sur les règles de retraite.
+            On connaît ce qui a déjà eu lieu, comme le solde de 2025 ou l'âge de départ constaté. La tendance démographique de long terme est probable. Tout ce qui dépend de la croissance, des salaires et surtout des décisions futures sur les règles de retraite reste incertain.
           </Reponse>
           <Tableau
             colonnes={["Niveau de certitude", "Éléments", "Pourquoi"]}
@@ -292,22 +266,18 @@ export default function GuideRepartitionEnDanger() {
             ]}
           />
           <p>
-            Le COR le précise dans ses rapports : ses chiffres sont des projections conditionnelles
-            à des hypothèses, non des prévisions. Un écart de {n1(ecartProductivitePoints)} point de productivité annuelle déplace le
+            Le COR précise lui-même dans ses rapports que ses chiffres ne sont pas des prévisions. Un écart de {n1(ecartProductivitePoints)} point de productivité annuelle déplace le
             solde 2070 d'environ {n1(Math.abs(ecartProductivite))} point de PIB (de {n1(COR.soldeProjetePtPib[2070])} à{" "}
             {n1(COR.soldeProjete2070Variantes.productivite04)} ou {n1(COR.soldeProjete2070Variantes.productivite10)}), selon le COR.
           </p>
 
-          <h2 id="leviers">Quels leviers existent pour équilibrer le système ?</h2>
+          <h2 id="leviers">Comment rééquilibrer le système ?</h2>
           <Reponse>
-            Un système par répartition peut être rééquilibré en agissant sur quatre grandes
-            familles de leviers : les cotisations, l'âge ou la durée, l'indexation ou le niveau des
-            pensions, et les ressources complémentaires. Chacun a des effets et des contreparties
-            différents, et le choix relève des décisions collectives.
+            On peut agir sur quatre choses : les cotisations, l'âge ou la durée d'assurance, l'indexation ou le niveau des pensions, et les ressources complémentaires. Chaque option fait porter l'effort à des personnes différentes : actifs, employeurs, retraités ou contribuables. Le choix relève des décisions collectives.
           </Reponse>
           <Tableau
-            legende="Les leviers, présentés sans en recommander aucun"
-            colonnes={["Levier", "Effet attendu", "Contrepartie"]}
+            legende="Les quatre options, sans ordre de préférence"
+colonnes={["Option", "Effet attendu", "Contrepartie"]}
             lignes={[
               ["Cotisations", "Augmente les ressources du système", "Réduit les revenus nets d'activité ou pèse sur le coût du travail"],
               ["Âge d'ouverture des droits ou durée d'assurance", "Augmente le nombre de cotisants et réduit la durée des pensions", "Effort inégal selon les métiers, la santé et l'emploi des seniors"],
@@ -316,9 +286,7 @@ export default function GuideRepartitionEnDanger() {
             ]}
           />
           <p>
-            Ces leviers sont connus et déjà utilisés dans l'histoire des réformes françaises. Ce
-            guide ne prend pas position sur leur choix : il rappelle que les paramètres du système ne
-            sont pas figés, et que les projections actuelles ne préjugent pas des règles de demain.
+            Les réformes françaises ont déjà utilisé ces options. Nous ne prenons pas position entre elles. Retenez que les projections sont calculées avec les règles d'aujourd'hui, et que ces règles peuvent changer.
           </p>
 
           <h2 id="2050">Peut-on compter sur sa retraite en 2040 ou en 2050 ?</h2>
@@ -326,69 +294,54 @@ export default function GuideRepartitionEnDanger() {
             Aucun scénario du COR ne prévoit l'arrêt du versement des pensions ; leur niveau exact en
             2040 ou 2050 n'est pas connu. Le COR projette une pension moyenne en baisse relative par rapport aux
             revenus d'activité, de {n1(COR.pensionRelativeRevenuActivitePct[2025])} % en 2025 à{" "}
-            {n1(COR.pensionRelativeRevenuActivitePct[2070])} % en 2070. Votre situation personnelle
-            reste déterminante.
+            {n1(COR.pensionRelativeRevenuActivitePct[2070])} % en 2070. Votre carrière et votre âge de départ compteront beaucoup.
           </Reponse>
           <p>
-            Les questions sur la retraite en 2040 ou en 2050 appellent la même précision :
-            les horizons du COR vont jusqu'en 2070 et reposent sur la loi actuelle. Pour 2040, le
-            COR projette un âge conjoncturel moyen de départ de {n1(COR.ageDepartMoyen.apres2040)} ans,
-            atteint à partir des années 2040. Pour 2050, on ne peut qu'indiquer la tendance : les
+            Les projections du COR vont jusqu'en 2070 et reposent sur la loi actuelle. Pour 2040, il projette un âge conjoncturel moyen de départ de {n1(COR.ageDepartMoyen.apres2040)} ans,
+            atteint à partir des années 2040. Pour 2050, seule la tendance est connue : les
             pensions progresseraient moins vite que les salaires, et le niveau de vie relatif des
             retraités baisserait, de {n1(COR.niveauDeVieRelatifRetraitesPct[2023])} % en 2023 à{" "}
             {n1(COR.niveauDeVieRelatifRetraitesPct[2070])} % en 2070 dans le scénario de référence
-            (environ {Math.round(ecartNiveauVie)} points). Cela ne signifie pas une baisse du montant nominal
-            des pensions, mais une évolution du niveau relatif.
+            (environ {Math.round(ecartNiveauVie)} points). Les pensions en euros ne baisseraient pas pour autant : les retraités seraient moins à l'aise par comparaison avec le reste de la population.
           </p>
           <p>
-            Votre propre trajectoire dépend de facteurs que le COR ne peut pas connaître : durée de
-            carrière, salaires, périodes d'interruption, statut. C'est pourquoi la meilleure
-            information est individuelle : le relevé de carrière et l'estimation de pension sur
-            info-retraite.fr.
+            Le COR ne connaît ni votre durée de carrière, ni vos salaires, ni vos interruptions, ni votre statut. Pour vous, le relevé de carrière et l'estimation de pension sur info-retraite.fr sont donc plus utiles que ces moyennes.
           </p>
 
-          <h2 id="agir">Que faire concrètement, sans dramatiser ?</h2>
+          <h2 id="agir">Que faire de votre côté ?</h2>
           <Reponse>
-            Quatre gestes simples : vérifier son relevé de carrière, obtenir une estimation de sa
-            pension, chiffrer l'écart avec son revenu actuel, puis, si besoin, envisager une épargne
-            complémentaire proportionnée. Aucun n'est obligatoire, tous réduisent l'incertitude.
+            Commencez par vérifier votre relevé de carrière et demandez une estimation de votre pension. Chiffrez ensuite l'écart avec votre revenu actuel. S'il est trop grand pour vos dépenses prévues, envisagez une épargne complémentaire d'un montant que vous pourrez tenir. Dans cet ordre, vous n'épargnez pas à l'aveugle.
           </Reponse>
           <ol>
             <li>
-              Consulter son relevé de carrière et corriger les oublis (voir{" "}
+              Consultez votre relevé de carrière et faites corriger les oublis (voir{" "}
               <a href="/guide/verifier-releve-de-carriere-retraite">vérifier son relevé de carrière</a>).
             </li>
             <li>
-              Demander une estimation sur info-retraite.fr et lire son taux de remplacement (voir{" "}
+              Demandez une estimation sur info-retraite.fr et regardez votre taux de remplacement (voir{" "}
               <a href="/guide/estimer-sa-pension-retraite-taux-de-remplacement">estimer sa pension</a>).
             </li>
             <li>
-              Chiffrer l'écart entre revenu actuel et pension estimée, puis le capital qu'il
-              faudrait pour le compenser (voir{" "}
+              Chiffrez l'écart entre votre revenu actuel et la pension estimée, puis le capital qu'il faudrait pour le compenser (voir{" "}
               <a href="/guide/capital-retraite-objectif-et-construction">construire un capital retraite</a>).
             </li>
             <li>
-              Si une épargne est envisagée, comparer les enveloppes, leurs frais et leur fiscalité
-              (voir <a href="/guide/per-vs-assurance-vie-retraite">PER ou assurance-vie</a>), puis
-              tester des montants dans le <a href="/simulateur-retraite">simulateur de retraite</a>.
+              Si vous décidez d'épargner, comparez les placements, leurs frais et leur fiscalité (voir <a href="/guide/per-vs-assurance-vie-retraite">PER ou assurance-vie</a>), puis testez des montants dans le <a href="/simulateur-retraite">simulateur de retraite</a>.
             </li>
           </ol>
           <ARetenir
             points={[
               `Selon le COR (${COR.millesime}), le solde est de ${n1(COR.soldeSysteme2025MdEur)} Md€ en 2025 et le besoin de financement se creuse à long terme dans tous les scénarios.`,
-              "Le COR ne projette pas l'arrêt du système : il projette un besoin de financement, que les règles peuvent corriger.",
+              "Aucun scénario du COR ne projette l'arrêt du système. Le besoin de financement peut être corrigé par les règles.",
               "Le « ratio cotisants/retraités » a deux définitions : vérifiez laquelle est utilisée.",
               "La suspension de la réforme de 2023 par la LFSS 2026 montre que les paramètres évoluent.",
-              "La meilleure information est individuelle : relevé de carrière et estimation de pension.",
+              "Pour votre cas, fiez-vous à votre relevé de carrière et à votre estimation de pension.",
             ]}
           />
 
-          <h2 id="exemple">Exemple illustratif chiffré : compléter modestement sa pension</h2>
+          <h2 id="exemple">Exemple : ajouter {euros(COMPLEMENT)} par mois à sa pension</h2>
           <Reponse>
-            À titre d'illustration, pour obtenir {euros(COMPLEMENT)} par mois pendant {DUREE} ans à
-            partir de {AGE_DEPART} ans, il faut un capital qui varie fortement selon le rendement réel.
-            Commencer à {AGE_DEBUT} ans laisse {ANNEES_EPARGNE} ans pour l'épargner par versements
-            réguliers.
+            Pour obtenir {euros(COMPLEMENT)} par mois pendant {DUREE} ans à partir de {AGE_DEPART} ans, il faudrait épargner de {euros(versementMin)} à {euros(versementMax)} par mois en commençant à {AGE_DEBUT} ans, soit pendant {ANNEES_EPARGNE} ans. Le montant dépend du rendement réel de vos placements, que personne ne peut garantir.
           </Reponse>
           <div className="note">
             <p>
@@ -398,8 +351,7 @@ export default function GuideRepartitionEnDanger() {
               mensuels constants pendant {ANNEES_EPARGNE} ans ; rendement réel net de frais et
               d'inflation constant, de {n1(V5_SCENARIOS.defavorable.rendementReelPct)} %,{" "}
               {n1(V5_SCENARIOS.median.rendementReelPct)} % ou {n1(V5_SCENARIOS.favorable.rendementReelPct)} %
-              selon le scénario ; avant fiscalité. Ces scénarios
-              ne sont ni des prévisions ni des promesses.
+              selon le scénario ; avant fiscalité.
             </p>
           </div>
           <Tableau
@@ -408,12 +360,8 @@ export default function GuideRepartitionEnDanger() {
             lignes={lignesExemple}
           />
           <p>
-            L'écart entre scénarios est le risque propre à la capitalisation : l'effort à fournir
-            varie de {euros(versementMin)} à {euros(versementMax)} par mois, soit environ{" "}
-            {n1(rapportEffort)} fois plus. Il illustre pourquoi il
-            peut être utile de tester l'effort dans plusieurs scénarios, y compris défavorable, et de
-            le réviser régulièrement. Pour d'autres
-            âges et revenus, voir{" "}
+            Dans le scénario défavorable, l'effort à fournir est environ{" "}
+{n1(rapportEffort)} fois plus élevé que dans le scénario favorable. C'est le risque propre à la capitalisation. Faites le calcul avec un rendement faible avant de fixer votre versement, puis révisez-le régulièrement. Pour d'autres âges et revenus, voyez{" "}
             <a href="/guide/combien-capitaliser-pour-sa-retraite-selon-age-et-revenu">
               combien capitaliser selon l'âge et le revenu
             </a>
@@ -423,7 +371,7 @@ export default function GuideRepartitionEnDanger() {
           <h2 id="pour-qui">Pour qui cette page est-elle utile ?</h2>
           <PourQui
             pour={[
-              "Vous voulez des chiffres sourcés plutôt que des slogans sur l'avenir des retraites.",
+              "Vous voulez des chiffres sourcés sur l'avenir des retraites.",
               "Vous vous interrogez sur votre retraite en 2040 ou 2050 et cherchez des repères.",
               "Vous hésitez à épargner en complément et voulez comprendre le contexte.",
             ]}
@@ -437,8 +385,7 @@ export default function GuideRepartitionEnDanger() {
           <h2 id="erreurs">Erreurs fréquentes</h2>
           <ul>
             <li>
-              <strong>Prendre une projection pour une prévision</strong> : le COR décrit des
-              trajectoires conditionnelles à des hypothèses et à la loi actuelle.
+              <strong>Prendre une projection pour une prévision</strong> : les trajectoires du COR changent si les hypothèses ou la loi changent.
             </li>
             <li>
               <strong>Citer un ratio sans sa définition</strong> : le ratio démographique et le
@@ -453,33 +400,23 @@ export default function GuideRepartitionEnDanger() {
               durée d'assurance et de la situation de chacun.
             </li>
             <li>
-              <strong>Surréagir en épargnant massivement</strong> sans connaître ses droits : une
-              épargne complémentaire se dimensionne après estimation de la pension.
+              <strong>Épargner massivement par inquiétude</strong> sans connaître ses droits : demandez d'abord une estimation de votre pension, puis fixez le montant.
             </li>
           </ul>
 
           <h2 id="incertitudes">Ce que nous ne savons pas</h2>
           <p>
             Nous ne savons pas quelles réformes seront décidées, ni quelle sera la croissance des
-            trente prochaines années. Le COR actualise ses projections chaque année, en juin, et les
-            chiffres peuvent changer : le déficit projeté pour 2070 est passé de{" "}
+            trente prochaines années. Le COR actualise ses projections chaque année, en juin, et l'écart peut être important : le déficit projeté pour 2070 est passé de{" "}
             {n1(COR.coR2025Solde2070PtPib)} à {n1(COR.soldeProjetePtPib[2070])} points de PIB entre les
             rapports de 2025 et de 2026. Les chiffres de cette page sont datés ({V5_MAJ}).
           </p>
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
-          <p>
-            La réponse honnête à la question-titre est nuancée. Le système est financé aujourd'hui,
-            avec un déficit limité ; le COR projette un besoin de financement qui augmente avec le
-            temps, quel que soit le scénario de productivité ; et rien dans ces projections n'est
-            écrit à l'avance, puisque les règles peuvent changer par plusieurs leviers. Pour un
-            futur retraité, la posture utile n'est ni l'alarme ni l'indifférence : connaître ses
-            droits, estimer l'écart avec son revenu actuel, puis décider, selon sa situation, d'une
-            épargne complémentaire proportionnée et diversifiée. Cette épargne, investie, comporte un risque de perte
-            en capital et aucun rendement n'est garanti. Un échange avec un conseiller peut aider à
-            structurer cette démarche.
+          <h2 id="synthese">Notre avis</h2>
+<p>
+Comptez sur une pension, mais prévoyez qu'elle progresse moins vite que les salaires. Si l'estimation d'info-retraite.fr couvre vos dépenses prévues avec de la marge, rien ne presse. Si elle ne les couvre pas, une épargne régulière et diversifiée peut combler une partie de l'écart. Investie, elle comporte un risque de perte en capital et aucun rendement n'est garanti. Un conseiller peut vous aider à fixer le montant et à choisir les placements.
           </p>
 
           <LiensConnexes

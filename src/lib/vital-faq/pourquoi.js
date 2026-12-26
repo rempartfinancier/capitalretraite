@@ -75,11 +75,11 @@ const sol = V5_COR.soldeProjete2070Variantes;
 export const FAQ = [
   {
     q: "Pourquoi faut-il compléter sa retraite par capitalisation ?",
-    a: `Ce n'est pas une obligation, mais la pension de répartition pourrait représenter une part moindre du revenu d'activité : selon le COR (rapport de juin 2026), la pension moyenne passerait de ${pct(rel2025)} à ${pct(rel2070)} du revenu d'activité moyen entre 2025 et 2070. Une épargne personnelle peut compléter, sans garantie de résultat.`,
+    a: `Parce que la pension de répartition pourrait représenter une part plus faible du revenu d'activité. Selon le COR (rapport de juin 2026), la pension moyenne passerait de ${pct(rel2025)} à ${pct(rel2070)} du revenu d'activité moyen entre 2025 et 2070. Une épargne personnelle peut combler l'écart, sans obligation ni garantie de résultat.`,
   },
   {
     q: "La retraite par répartition va-t-elle disparaître ?",
-    a: `Le COR ne projette pas sa disparition : ses scénarios la maintiennent jusqu'en 2070, avec un besoin de financement de ${dec(Math.abs(V5_COR.soldeProjetePtPib[2070]))} points de PIB en référence (de ${dec(Math.abs(sol.productivite10))} à ${dec(Math.abs(sol.productivite04))} selon la productivité). Les règles peuvent évoluer par plusieurs leviers : cotisations, âge, indexation, ressources.`,
+    a: `Aucun scénario du COR ne le prévoit. Ses projections la maintiennent jusqu'en 2070, avec un besoin de financement de ${dec(Math.abs(V5_COR.soldeProjetePtPib[2070]))} points de PIB en référence (de ${dec(Math.abs(sol.productivite10))} à ${dec(Math.abs(sol.productivite04))} selon la productivité). Les règles, elles, peuvent changer : cotisations, âge, indexation, ressources.`,
   },
   {
     q: "Combien y a-t-il de cotisants pour un retraité en France ?",
@@ -87,11 +87,11 @@ export const FAQ = [
   },
   {
     q: "Quel est le taux de remplacement de la retraite en France ?",
-    a: `Selon l'OCDE (Pensions at a Glance 2025), il est de ${pct(fr.remplacementNetPct)} net pour un salarié au salaire moyen en carrière complète, contre ${pct(V5_PAYS.moyenneOcdeRemplacementNetPct)} en moyenne OCDE. C'est un cas type, pas une pension réelle : une carrière incomplète ou un salaire plus élevé donnent d'autres résultats.`,
+    a: `Selon l'OCDE (Pensions at a Glance 2025), il est de ${pct(fr.remplacementNetPct)} net pour un salarié au salaire moyen en carrière complète, contre ${pct(V5_PAYS.moyenneOcdeRemplacementNetPct)} en moyenne OCDE. Ce chiffre correspond à un cas type : une carrière incomplète ou un salaire plus élevé donnent d'autres résultats.`,
   },
   {
     q: "Combien faut-il épargner pour compléter sa pension ?",
-    a: `Pour ${euros(ECART)} de plus par mois pendant ${DUREE} ans, il faut environ ${euros(capMedian)} à 65 ans dans le scénario médian (rendement réel de ${pct(M.rendementReelPct)}), soit environ ${euros(scenarios[1].versement)} par mois pendant ${H_ARRIVEE} ans. Exemple illustratif en euros constants, hors impôts, sans garantie.`,
+    a: `Pour ${euros(ECART)} de plus par mois pendant ${DUREE} ans, il faut environ ${euros(capMedian)} à 65 ans dans le scénario médian (rendement réel de ${pct(M.rendementReelPct)}), soit environ ${euros(scenarios[1].versement)} par mois pendant ${H_ARRIVEE} ans. Ce calcul est en euros constants, hors impôts et sans garantie.`,
   },
   {
     q: "L'inflation peut-elle réduire ma retraite ?",
@@ -99,6 +99,6 @@ export const FAQ = [
   },
   {
     q: "À quel âge commencer à épargner pour la retraite ?",
-    a: `À rendement égal, plus la durée d'épargne est longue, plus l'effort mensuel est faible. Pour viser le même capital de ${euros(capMedian)} (scénario médian, euros constants), il faut environ ${euros(horizons[2].versement)} par mois sur ${H_TOT} ans, ${euros(horizons[1].versement)} sur ${H_ARRIVEE} ans, ${euros(horizons[0].versement)} sur ${H_TARD} ans. Illustration, sans garantie.`,
+    a: `Le plus tôt possible, une fois votre réserve de précaution constituée : l'effort mensuel est plus faible. Pour viser le même capital de ${euros(capMedian)} (scénario médian, euros constants), il faut environ ${euros(horizons[2].versement)} par mois sur ${H_TOT} ans, ${euros(horizons[1].versement)} sur ${H_ARRIVEE} ans, ${euros(horizons[0].versement)} sur ${H_TARD} ans, sans garantie.`,
   },
 ];

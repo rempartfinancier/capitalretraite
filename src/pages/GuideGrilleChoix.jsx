@@ -96,11 +96,11 @@ export const FAQ = [
   },
   {
     q: "Comment choisir un courtier pour son PEA ?",
-    a: `Regardez le courtage par ordre (de ${p1(peaB.courtagePct)} à ${p1(peaH.courtagePct)} % dans nos grilles types), les droits de garde, les frais de transfert sortant (plafonnés), l'univers d'ETF éligibles, la protection des titres et le sérieux de l'établissement. Vérifiez son agrément sur les registres officiels avant d'ouvrir.`,
+    a: `Comparez d'abord les coûts : courtage par ordre (de ${p1(peaB.courtagePct)} à ${p1(peaH.courtagePct)} % dans nos grilles types), droits de garde, frais de transfert sortant (plafonnés). Regardez ensuite le choix d'ETF éligibles, la protection des titres et le sérieux de l'établissement. Vérifiez son agrément sur les registres officiels avant d'ouvrir.`,
   },
   {
     q: "Comment choisir une SCPI ?",
-    a: `Comparez les frais de souscription (de l'ordre de ${p1(scpiE.min)} à ${p1(scpiE.max)} % des fonds versés), le taux de distribution par rapport à la fourchette observée de ${p1(sc.min)} à ${p1(sc.max)} %, le taux d'occupation, la diversification, l'endettement et la liquidité des parts. Ces ordres de grandeur sont à vérifier ; aucun revenu n'est garanti.`,
+    a: `Comparez les frais de souscription (de l'ordre de ${p1(scpiE.min)} à ${p1(scpiE.max)} % des fonds versés), le taux de distribution par rapport à la fourchette observée de ${p1(sc.min)} à ${p1(sc.max)} %, le taux d'occupation, la diversification, l'endettement et la liquidité des parts. Aucun revenu n'est garanti.`,
   },
   {
     q: "Où trouver les frais réels d'un contrat ou d'un courtier ?",
@@ -112,7 +112,7 @@ export const FAQ = [
   },
   {
     q: "Une note sur 100 suffit-elle pour choisir ?",
-    a: "Non. Une note résume des critères pondérés, elle ne dit rien de la performance future, de votre tranche d'imposition ni de votre horizon. Elle sert à écarter les offres chères ou opaques et à comparer sur la même base ; la décision finale se prend selon votre situation, cas par cas.",
+    a: "Non. Elle ne dit rien de la performance future, de votre tranche d'imposition ni de votre horizon. Elle sert à écarter les offres chères ou opaques et à comparer sur la même base. Une fois ce tri fait, choisissez selon votre impôt et la date à laquelle vous aurez besoin de l'argent.",
   },
 ];
 
@@ -123,7 +123,7 @@ export default function GuideGrilleChoix() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · Choisir son enveloppe</span>
+          <span className="eyebrow">Guide pratique</span>
           <h1>Comment choisir un PER, une assurance-vie, un courtier PEA, une SCPI : grille de notation</h1>
           <p className="sub">
             Une grille de 100 points par instrument, des seuils rouge, orange et vert, deux exemples
@@ -144,21 +144,20 @@ export default function GuideGrilleChoix() {
           />
 
           <EnBref>
-            pour choisir sans classement de produits, notez chaque offre sur 100 points avec les
-            mêmes critères pondérés : frais, étendue des supports, souplesse de sortie, solidité,
-            clarté des documents. Dans notre exemple fictif, deux contrats d'assurance-vie obtiennent {fmt(A.total, 1)} et{" "}
+            notez chaque offre sur 100 points, avec les mêmes critères et les mêmes poids : frais, étendue
+            des supports, souplesse de sortie, solidité, clarté des documents. Dans notre exemple fictif, deux contrats d'assurance-vie obtiennent {fmt(A.total, 1)} et{" "}
             {fmt(Bc.total, 1)} points, soit un écart de frais d'environ {euros(ecartFrais)} sur {G.dureeAnnees} ans pour{" "}
             {euros(G.versementMensuel)} par mois.
           </EnBref>
 
           <p>
             « Quel est le meilleur PER ? » n'a pas de réponse universelle (voir{" "}
-            <a href="/guide/quel-est-le-meilleur-per">pourquoi nous ne publions pas de classement</a>) :
-            en revanche, chacun peut apprendre à noter une offre. Cette page unifie les critères
-            des guides voisins en une grille chiffrée commune, à remplir avec les documents de
-            l'offre. Elle décrit des critères, jamais des produits ; le contexte global est dans le{" "}
+            <a href="/guide/quel-est-le-meilleur-per">pourquoi nous ne publions pas de classement</a>).
+            Vous pouvez en revanche noter vous-même une offre, documents en main. Cette page réunit
+            dans une seule grille chiffrée les critères de nos autres guides. Elle ne cite aucun
+            produit. Pour le contexte, lisez le{" "}
             <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet de la retraite par capitalisation</a>{" "}
-            et sur le <a href="/retraite-par-capitalisation">hub dédié</a>.
+            ou parcourez <a href="/retraite-par-capitalisation">tous nos guides sur la retraite par capitalisation</a>.
           </p>
 
           <Sommaire
@@ -181,15 +180,15 @@ export default function GuideGrilleChoix() {
 
           <h2 id="principe">Comment fonctionne la grille de 100 points ?</h2>
           <Reponse>
-            Chaque instrument est noté sur 100 points répartis entre des critères pondérés. Un critère
-            vert rapporte la totalité de ses points, orange la moitié, rouge zéro. Les seuils sont
-            exprimés par rapport aux fourchettes de frais et de rendement de nos hypothèses de {B.maj},
-            qui sont des ordres de grandeur, à confronter contrat par contrat.
+            Chaque placement est noté sur 100 points, répartis entre des critères plus ou moins lourds. Un
+            critère vert rapporte tous ses points, un orange la moitié, un rouge zéro. Les seuils
+            viennent des fourchettes de frais et de rendement de nos hypothèses de {B.maj}. Ce sont
+            des ordres de grandeur, à confronter à chaque contrat.
           </Reponse>
           <Definition terme="Grille de notation">
-            outil de comparaison qui attribue à chaque critère un poids sur 100, un lieu où trouver
-            l'information et des seuils. Elle mesure la qualité d'une offre au regard de critères
-            affichés ; elle ne prédit aucun rendement.
+            un outil de comparaison qui donne à chaque critère un poids sur 100, des seuils et l'endroit où
+            trouver l'information. Elle mesure la qualité d'une offre selon des critères affichés et ne
+            prédit aucun rendement.
           </Definition>
           <ol>
             <li>Rassemblez les documents officiels de l'offre (voir la colonne « où trouver »).</li>
@@ -198,7 +197,7 @@ export default function GuideGrilleChoix() {
             <li>Comparez deux ou trois offres sur la même grille, avec les mêmes hypothèses.</li>
           </ol>
           <p>
-            Pour mesurer l'effet réel des frais sur le capital, voir{" "}
+            Pour voir ce que les frais retirent au capital avec le temps, lisez{" "}
             <a href="/guide/frais-de-gestion-effet-sur-20-ans-epargne-retraite">l'effet des frais sur vingt ans</a>.
           </p>
 
@@ -206,10 +205,11 @@ export default function GuideGrilleChoix() {
           <Reponse>
             Pour un PER, les frais pèsent 40 points sur 100 (versement, gestion, supports), la gestion
             pilotée 10, la souplesse de sortie et la transférabilité 25, la clarté documentaire 10, la
-            solidité de l'émetteur 5 et l'adéquation fiscale 10. Un PER peut être bien noté et inadapté à votre TMI.
+            solidité de l'émetteur 5 et l'adéquation fiscale 10. Un PER peut être bien noté et ne pas
+            convenir à votre TMI.
           </Reponse>
           <Tableau
-            legende={`Grille PER (100 points) — seuils en % : ${aOrdre}`}
+            legende={`Grille PER (100 points), seuils en % (${aOrdre})`}
             colonnes={["Critère", "Pts", "Où trouver", "Rouge", "Orange", "Vert"]}
             lignes={[
               ["Frais sur versements", 10, "Notice, grille tarifaire", `plus de ${p1(bq.entree.min)} %`, `jusqu'à ${p1(bq.entree.min)} %`, `${p1(net.entree.max)} %`],
@@ -224,7 +224,7 @@ export default function GuideGrilleChoix() {
             ]}
           />
           <p>
-            Pour le coût complet d'un PER, voir <a href="/guide/combien-coute-un-per">combien coûte un PER</a>
+            Pour aller au-delà de la note, voyez <a href="/guide/combien-coute-un-per">combien coûte un PER</a>
             {" "}et <a href="/guide/avis-per-retraite-ce-que-disent-les-chiffres">ce que disent les chiffres sur le PER</a>.
           </p>
 
@@ -236,7 +236,7 @@ export default function GuideGrilleChoix() {
             plus lourd, car ils s'appliquent chaque année à tout l'encours.
           </Reponse>
           <Tableau
-            legende={`Grille assurance-vie (100 points) — seuils en % : ${aOrdre}`}
+            legende={`Grille assurance-vie (100 points), seuils en % (${aOrdre})`}
             colonnes={["Critère", "Pts", "Où trouver", "Rouge", "Orange", "Vert"]}
             lignes={[
               ["Frais d'entrée sur versements", poidsNum.entree, "Notice, grille tarifaire", `plus de ${p1(seuils.entree.orange)} %`, `plus de ${p1(seuils.entree.vert)} % et jusqu'à ${p1(seuils.entree.orange)} %`, `${p1(seuils.entree.vert)} %`],
@@ -250,7 +250,7 @@ export default function GuideGrilleChoix() {
             ]}
           />
           <p>
-            Pour le détail par type de contrat, voir <a href="/guide/meilleure-assurance-vie-retraite">notre comparatif d'assurance-vie par profil</a>,{" "}
+            Pour le détail par type de contrat, voyez <a href="/guide/meilleure-assurance-vie-retraite">notre comparatif d'assurance-vie par profil</a>,{" "}
             <a href="/guide/combien-coute-une-assurance-vie">combien coûte une assurance-vie</a> et{" "}
             <a href="/guide/avis-assurance-vie-retraite-ce-que-disent-les-chiffres">ce que disent les chiffres</a>.
           </p>
@@ -263,7 +263,7 @@ export default function GuideGrilleChoix() {
             clarté tarifaire et le service 10.
           </Reponse>
           <Tableau
-            legende={`Grille courtier / PEA (100 points) — seuils : ${aOrdre}`}
+            legende={`Grille courtier / PEA (100 points), seuils (${aOrdre})`}
             colonnes={["Critère", "Pts", "Où trouver", "Rouge", "Orange", "Vert"]}
             lignes={[
               ["Courtage par ordre", 20, "Grille tarifaire publique", `plus de ${p1(peaH.courtagePct)} %`, `de ${p1(peaB.courtagePct)} à ${p1(peaH.courtagePct)} %`, `${p1(peaB.courtagePct)} % ou moins`],
@@ -277,8 +277,9 @@ export default function GuideGrilleChoix() {
             ]}
           />
           <p>
-            Le PEA se plafonne à {euros(ENVELOPPES_NOV2026.peaPlafondVersements)} de versements : les frais
-            proportionnels comptent donc davantage que les frais fixes à mesure que le plan grossit. Voir{" "}
+            Les versements sur un PEA sont plafonnés à {euros(ENVELOPPES_NOV2026.peaPlafondVersements)}. À mesure
+            que le plan grossit, les frais proportionnels comptent davantage que les frais fixes. À lire
+            avant de choisir :{" "}
             <a href="/guide/pea-banque-ou-courtier">PEA : banque ou courtier</a>,{" "}
             <a href="/guide/pea-en-ligne-comment-choisir-pour-la-retraite">PEA en ligne pour la retraite</a> et{" "}
             <a href="/guide/etf-ou-fonds-actifs">ETF ou fonds actifs</a>.
@@ -292,7 +293,7 @@ export default function GuideGrilleChoix() {
             capital n'est garanti, quelle que soit la note.
           </Reponse>
           <Tableau
-            legende={`Grille SCPI (100 points) — seuils : ${aOrdre}`}
+            legende={`Grille SCPI (100 points), seuils (${aOrdre})`}
             colonnes={["Critère", "Pts", "Où trouver", "Rouge", "Orange", "Vert"]}
             lignes={[
               ["Frais de souscription", 15, "Note d'information", `plus de ${p1(scpiE.max)} % ou non détaillés`, `de ${p1(scpiE.min)} à ${p1(scpiE.max)} %`, `${p1(scpiE.min)} % ou moins, gestion lisible`],
@@ -307,7 +308,7 @@ export default function GuideGrilleChoix() {
             ]}
           />
           <p>
-            Voir <a href="/guide/comment-choisir-une-scpi-checklist">la check-list pour choisir une SCPI</a>,{" "}
+            Sur le même sujet : <a href="/guide/comment-choisir-une-scpi-checklist">la check-list pour choisir une SCPI</a>,{" "}
             <a href="/guide/scpi-preparer-sa-retraite">les SCPI pour la retraite</a> et{" "}
             <a href="/guide/avis-fonds-euros-etf-monde-scpi-retraite">ce que disent les chiffres sur fonds euros, ETF et SCPI</a>.
           </p>
@@ -333,18 +334,19 @@ export default function GuideGrilleChoix() {
             <strong>Effet sur le capital :</strong> avec {euros(G.versementMensuel)} par mois pendant {G.dureeAnnees} ans et un rendement
             brut illustratif de {p1(B.rendementBrutIllustratif)} % par an (hypothèse d'école, ni prévision ni garantie),
             des frais d'entrée de {p1(G.contratA.entreePct)} % et des frais annuels totaux de {p1(fraisTotA)} % (contrat A) retirent de l'ordre de {euros(coutA)} au capital final,
-            contre {euros(coutB)} pour {p1(G.contratB.entreePct)} % d'entrée et {p1(fraisTotB)} % par an (contrat B) : un écart d'environ {euros(ecartFrais)}. Le contrat A n'est pas « mauvais » pour autant :
-            sa solidité ou un service que vous valorisez peuvent justifier un surcoût, c'est précisément ce que la grille rend visible.
+            contre {euros(coutB)} pour {p1(G.contratB.entreePct)} % d'entrée et {p1(fraisTotB)} % par an (contrat B) : un écart d'environ {euros(ecartFrais)}. Le contrat A peut rester défendable si
+            sa solidité ou un service auquel vous tenez justifient ce surcoût. La grille vous permet au
+            moins de savoir combien vous les payez.
           </p>
           <p>
-            Lecture : les {fmt(Bc.total - A.total, 1)} points d'écart proviennent surtout des trois critères de frais ({fmt(A.num[0] + A.num[1] + A.num[2], 1)} points
+            Les {fmt(Bc.total - A.total, 1)} points d'écart proviennent surtout des trois critères de frais ({fmt(A.num[0] + A.num[1] + A.num[2], 1)} points
             pour A contre {fmt(Bc.num[0] + Bc.num[1] + Bc.num[2], 1)} pour B sur 45 possibles). Le contrat B perd des points sur l'étendue
-            des supports et les options de sortie : une note élevée n'est pas un 20/20 partout.
+            des supports et les options de sortie : même le mieux noté des deux a des faiblesses.
           </p>
 
           <ARetenir
             points={[
-              "Une grille s'applique à des critères mesurables ; elle ne prédit aucun rendement.",
+              "La grille note ce qui se mesure aujourd'hui. Elle ne prédit aucun rendement.",
               "Les frais récurrents des supports pèsent plus lourd que les frais d'entrée sur longue durée.",
               "Comparez toujours sur la même grille, avec le même profil de risque et le même horizon.",
               "Un document manquant est un signal : demandez-le par écrit avant de signer.",
@@ -360,10 +362,10 @@ export default function GuideGrilleChoix() {
           </Reponse>
           <ul>
             <li>« Rendement garanti » ou « sans risque » sur un support de marché ou immobilier.</li>
-            <li>Offre « limitée dans le temps » ou « dernière place » : un bon contrat n'a pas d'urgence.</li>
-            <li>Argument fiscal seul : la déduction d'un PER est un report, pas un gain (voir <a href="/guide/pea-ou-assurance-vie">PEA ou assurance-vie</a>).</li>
+            <li>Offre « limitée dans le temps » ou « dernière place » : un bon contrat sera encore là la semaine prochaine.</li>
+            <li>Argument fiscal seul : la déduction d'un PER reporte l'impôt à la sortie (voir <a href="/guide/pea-ou-assurance-vie">PEA ou assurance-vie</a>).</li>
             <li>Frais présentés « à partir de » ou en euros par mois, sans taux annuel sur l'encours.</li>
-            <li>Classements de « meilleurs » produits sans méthode ni date ni mention de rémunération.</li>
+            <li>Classements des « meilleurs » produits sans méthode, sans date et sans mention de rémunération.</li>
           </ul>
 
           <h2 id="verifier">Que vérifier sur l'ORIAS et l'AMF avant de signer ?</h2>
@@ -381,8 +383,8 @@ export default function GuideGrilleChoix() {
 
           <h2 id="fiche">Quelle fiche remplir pour comparer deux offres ?</h2>
           <Reponse>
-            Reportez pour chaque offre le type d'instrument, chaque donnée de frais, la couleur
-            attribuée, le total sur 100 et les documents consultés. Deux offres évaluées avec la même fiche, le même jour, sont comparables ; sinon, la note est trompeuse.
+            Reportez pour chaque offre le type de placement, chaque donnée de frais, la couleur attribuée, le
+            total sur 100 et les documents consultés. Remplissez toutes les fiches le même jour et de la même façon, sinon la comparaison est trompeuse.
           </Reponse>
           <Tableau
             legende="Fiche de notation à recopier (une colonne par offre comparée)"
@@ -419,8 +421,8 @@ export default function GuideGrilleChoix() {
           <h2 id="methode">Quelle méthode, et quelles limites ?</h2>
           <Reponse>
             Les pondérations sont le choix éditorial de l'auteur, fondé sur le poids des frais récurrents
-            sur longue durée et sur la qualité des documents ; elles ne sont pas une norme. Les
-            seuils proviennent de fourchettes de frais de nos hypothèses de {B.maj}. La grille ignore
+            sur longue durée et sur la qualité des documents. Elles n'ont rien d'une norme. Les seuils
+            viennent des fourchettes de frais de nos hypothèses de {B.maj}. La grille ignore
             volontairement les avis et notes de satisfaction des clients.
           </Reponse>
           <ul>
@@ -443,27 +445,28 @@ export default function GuideGrilleChoix() {
 
           <h2 id="synthese">Que retenir de notre analyse ?</h2>
           <p>
-            Choisir sans classement est possible : on note des critères, pas des marques. Les frais
-            récurrents et la clarté des documents pèsent le plus, parce qu'ils s'appliquent chaque année
-            et se vérifient avant de signer. Un contrat noté {fmt(Bc.total, 1)} plutôt que {fmt(A.total, 1)} sur nos exemples
-            fictifs économise de l'ordre de {euros(ecartFrais)} de frais sur {G.dureeAnnees} ans, mais la
-            note ne dit rien de votre TMI ni de votre horizon : ces deux paramètres décident de
-            l'enveloppe, la grille décide de l'offre. Pour assembler les enveloppes, voir la{" "}
+            Vous pouvez choisir sans classement, en notant des critères plutôt que des marques. Les frais
+            récurrents et la clarté des documents pèsent le plus : les uns s'appliquent chaque année,
+            l'autre se vérifie avant de signer. Dans nos exemples fictifs, le contrat noté {fmt(Bc.total, 1)} coûte
+            environ {euros(ecartFrais)} de frais de moins sur {G.dureeAnnees} ans que celui
+            noté {fmt(A.total, 1)}. Commencez toutefois par votre TMI
+            et votre horizon : ils décident s'il vous faut un PER, une assurance-vie, un PEA ou une
+            SCPI. La grille sert ensuite à choisir l'offre. Pour en combiner plusieurs, voyez la{" "}
             <a href="/guide/meilleures-facons-de-capitaliser-pour-sa-retraite-selon-son-profil">page par profil</a>.
           </p>
           <p>
             Une fois deux ou trois offres notées, le{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> permet de situer l'effort d'épargne
-            à prévoir, et le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> d'en discuter
-            si vous le souhaitez, sans engagement. Selon votre statut, les contraintes diffèrent : voir
-            les espaces <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a> permet d'estimer l'effort d'épargne
+            à prévoir. Vous pouvez aussi en discuter lors du{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>, sans engagement. Les
+            contraintes changent selon votre statut : voyez les espaces <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
             <a href="/professions-liberales">professions libérales</a>.
           </p>
 
           <LiensConnexes
             liens={[
               ["/guide/retraite-par-capitalisation-guide-complet", "Retraite par capitalisation : le guide complet"],
-              ["/retraite-par-capitalisation", "Hub retraite par capitalisation"],
+              ["/retraite-par-capitalisation", "Tous les guides sur la retraite par capitalisation"],
               ["/guide/meilleures-facons-de-capitaliser-pour-sa-retraite-selon-son-profil", "Meilleures façons de capitaliser selon son profil"],
               ["/guide/per-assurance-vie-pea-scpi-capitaliser-matrice-de-decision", "Matrice de décision PER, assurance-vie, PEA, SCPI"],
               ["/guide/combien-coute-une-retraite-par-capitalisation", "Combien coûte une retraite par capitalisation ?"],

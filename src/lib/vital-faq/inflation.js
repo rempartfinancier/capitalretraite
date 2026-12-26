@@ -48,7 +48,7 @@ export const FAQ = [
   },
   {
     q: `Combien valent ${euros(GRAND)} dans ${DUREE} ans avec ${pct(INFL)} d'inflation ?`,
-    a: `Avec une inflation constante de ${pct(INFL)} par an, ${euros(GRAND)} versés dans ${DUREE} ans n'achètent que ce que ${euros(valeurFinale)} achètent aujourd'hui, soit une perte d'environ ${pct(Math.round(pertePct))} de pouvoir d'achat. Ce calcul est une illustration arithmétique, pas une prévision d'inflation.`,
+    a: `Avec une inflation constante de ${pct(INFL)} par an, ${euros(GRAND)} versés dans ${DUREE} ans n'achètent que ce que ${euros(valeurFinale)} achètent aujourd'hui, soit une perte d'environ ${pct(Math.round(pertePct))} de pouvoir d'achat. L'inflation réelle variera d'une année à l'autre.`,
   },
   {
     q: "Les pensions de retraite suivent-elles l'inflation ?",
@@ -56,18 +56,18 @@ export const FAQ = [
   },
   {
     q: "Une rente viagère est-elle indexée sur l'inflation ?",
-    a: "En général non : une rente viagère est le plus souvent fixe, et son pouvoir d'achat diminue donc d'année en année. Des rentes revalorisées existent, mais elles démarrent à un niveau plus bas. Les conditions se lisent dans chaque contrat, avant la souscription.",
+    a: "En général non : une rente viagère est le plus souvent fixe, et son pouvoir d'achat diminue donc d'année en année. Des rentes revalorisées existent, mais elles démarrent à un niveau plus bas. Lisez les conditions du contrat avant de souscrire.",
   },
   {
     q: "Le fonds en euros protège-t-il de l'inflation ?",
-    a: `Il garantit le capital en euros, pas son pouvoir d'achat. En 2025, le rendement moyen des fonds en euros, net de frais de gestion et avant impôts, était de ${pct(V7_PROTEGER.fondsEurosRendement2025)} selon l'ACPR, contre ${pct(V5_RISQUES.inflationAnnuelleFrancePct[2025])} d'inflation moyenne. Cet écart n'est pas garanti d'une année à l'autre.`,
+    a: `Pas toujours. Il garantit le capital en euros, mais son pouvoir d'achat peut baisser. En 2025, le rendement moyen des fonds en euros, net de frais de gestion et avant impôts, était de ${pct(V7_PROTEGER.fondsEurosRendement2025)} selon l'ACPR, contre ${pct(V5_RISQUES.inflationAnnuelleFrancePct[2025])} d'inflation moyenne. Cet écart n'est pas garanti d'une année à l'autre.`,
   },
   {
     q: "Que change un point d'inflation de plus sur 25 ans ?",
-    a: `Beaucoup : à ${pct(INFL + 1)} d'inflation au lieu de ${pct(INFL)}, ${euros(GRAND)} dans ${DUREE} ans n'achètent plus que ${euros(valeurPlus1)} d'aujourd'hui, contre ${euros(valeurFinale)}. Pour un même rendement nominal, le capital nécessaire à un revenu constant en pouvoir d'achat augmente donc nettement.`,
+    a: `L'effet est important : à ${pct(INFL + 1)} d'inflation au lieu de ${pct(INFL)}, ${euros(GRAND)} dans ${DUREE} ans n'achètent plus que ${euros(valeurPlus1)} d'aujourd'hui, contre ${euros(valeurFinale)}. Pour un même rendement nominal, le capital nécessaire à un revenu constant en pouvoir d'achat augmente donc nettement.`,
   },
   {
     q: "Comment limiter l'effet de l'inflation sur sa retraite ?",
-    a: "Aucune méthode n'élimine l'effet de l'inflation. On peut diversifier vers des actifs dont la valeur ou les revenus suivent les prix à long terme, prévoir des retraits revalorisés, envisager une rente indexée pour une partie du capital, et épargner davantage. Chaque réponse a un coût et des limites.",
+    a: "Vous pouvez diversifier vers des actifs dont la valeur ou les revenus suivent les prix à long terme, prévoir des retraits revalorisés, envisager une rente indexée pour une partie du capital, et épargner davantage. Aucune de ces solutions n'élimine l'effet de l'inflation, et chacune a un coût.",
   },
 ];
