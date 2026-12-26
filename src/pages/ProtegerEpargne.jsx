@@ -43,7 +43,7 @@ const RISQUES = [
     titre: "Ma banque fait faillite",
     texte: [
       `Les dépôts (comptes, livrets) sont garantis par le FGDR jusqu'à ${euros(V.depotsPlafond)} par client et par établissement, avec une indemnisation sous ${V.depotsDelaiJoursOuvrables} jours ouvrables à compter de l'indisponibilité.`,
-      "Les comptes joints, les dépôts temporaires et les banques étrangères obéissent à des règles particulières. Le solde au-delà du plafond n'est pas garanti.",
+      "Au-delà du plafond, le solde n'est pas garanti. Les comptes joints, les dépôts temporaires et les banques étrangères suivent des règles particulières.",
     ],
     liens: [G_DEPOTS, G_CHECKLIST],
   },
@@ -69,8 +69,8 @@ const RISQUES = [
     id: "marches",
     titre: "Les marchés s'effondrent",
     texte: [
-      "Aucun fonds de garantie ne couvre une baisse de valeur : le risque de marché est porté par l'épargnant. Sur une assurance-vie, le capital du fonds en euros est garanti par l'assureur, dans la limite de sa solvabilité ; celui des unités de compte ne l'est pas.",
-      `Le rendement moyen des fonds en euros 2025 est de ${pct(V.fondsEurosRendement2025)} selon l'ACPR, net de frais de gestion et avant impôts : un constat passé, pas un taux futur.`,
+      "Aucun fonds de garantie ne couvre une baisse de valeur : la perte est pour vous. Sur une assurance-vie, le capital du fonds en euros est garanti par l'assureur, dans la limite de sa solvabilité ; celui des unités de compte ne l'est pas.",
+      `Le rendement moyen des fonds en euros 2025 est de ${pct(V.fondsEurosRendement2025)} selon l'ACPR, net de frais de gestion et avant impôts. Il ne dit rien des années suivantes.`,
     ],
     liens: [G_FONDS, "/guide/krach-avant-la-retraite-que-faire", "/guide/risques-retraite-par-capitalisation-inflation-krach-longevite"],
   },
@@ -79,7 +79,7 @@ const RISQUES = [
     titre: "L'inflation grignote mon épargne",
     texte: [
       `Selon l'INSEE, l'inflation a été de ${pct(V.inflation[2025])} en moyenne en 2025, de ${pct(V.inflation.octobre2026)} sur un an en octobre 2026 et de ${pct(V.inflation.novembre2026Provisoire)} en novembre 2026 (résultat provisoire).`,
-      `Le Livret A rémunère ${pct(V.livretATaux)} jusqu'au 31 janvier 2027 : aucun support ne garantit un rendement supérieur à l'inflation.`,
+      `Le Livret A rémunère ${pct(V.livretATaux)} jusqu'au 31 janvier 2027. Aucun support ne garantit un rendement supérieur à l'inflation.`,
     ],
     liens: [G_INFLATION, "/guide/frais-de-gestion-effet-sur-20-ans-epargne-retraite"],
   },
@@ -97,8 +97,8 @@ const RISQUES = [
     id: "retraite",
     titre: "La retraite approche et je crains une baisse",
     texte: [
-      "Une baisse des marchés proche du départ pèse davantage, car il reste moins de temps pour la compenser et des retraits peuvent commencer.",
-      "Les approches courantes consistent à réduire progressivement la part exposée aux marchés et à garder une réserve de liquidités : elles réduisent le risque sans le supprimer.",
+      "Une baisse juste avant le départ fait plus mal : il reste peu de temps pour la compenser, et vous commencez peut-être déjà à retirer de l'argent.",
+      "On peut réduire peu à peu la part exposée aux marchés et garder une réserve disponible. Le risque diminue, sans disparaître.",
     ],
     liens: [G_SECURISER, "/guide/krach-avant-la-retraite-que-faire", "/guide/assurance-vie-fonds-euros-ou-uc-a-55-ans"],
   },
@@ -115,25 +115,25 @@ const ENVELOPPES = [
   {
     id: "av",
     titre: "Assurance-vie",
-    texte: "Garantie du FGAP, fonds en euros ou unités de compte, clause bénéficiaire, règles fiscales évolutives.",
+    texte: "La garantie du FGAP joue si l'assureur fait défaut. Le reste dépend de ce que contient le contrat, fonds en euros ou unités de compte, et de règles fiscales qui peuvent changer.",
     liens: [G_AV, G_FONDS, "/guide/risques-assurance-vie", "/strategies/assurance-vie-retraite"],
   },
   {
     id: "pea",
     titre: "PEA et compte-titres",
-    texte: "Garantie des titres du FGDR en cas de défaillance de l'établissement ; le risque de marché reste à la charge de l'épargnant.",
+    texte: "La garantie des titres du FGDR joue si l'établissement fait défaut. Les baisses de marché restent à votre charge.",
     liens: [G_TITRES, "/guide/pea-banque-ou-courtier", "/guide/inconvenients-du-pea", "/strategies/pea-retraite"],
   },
   {
     id: "per",
     titre: "PER",
-    texte: "Capital en principe bloqué jusqu'à la retraite : la liquidité compte autant que la garantie. Le traitement par le FGAP d'un PER assurantiel n'est pas confirmé par les sources consultées.",
+    texte: "Le capital est en principe bloqué jusqu'à la retraite : n'y mettez que l'argent dont vous pouvez vous passer. Le traitement par le FGAP d'un PER assurantiel n'est pas confirmé par les sources consultées.",
     liens: ["/strategies/per", "/guide/per-vs-assurance-vie-retraite"],
   },
   {
     id: "immobilier",
     titre: "Immobilier et SCPI",
-    texte: "Pas de fonds de garantie du capital : risques de marché, de vacance locative et de liquidité propres à chaque véhicule.",
+    texte: "Aucun fonds ne garantit le capital. Les prix peuvent baisser, un logement rester vide et la revente prendre du temps, plus ou moins selon qu'il s'agit d'un bien ou de parts de SCPI.",
     liens: ["/guide/scpi-preparer-sa-retraite", "/guide/lmnp-risques", "/strategies/immobilier-retraite"],
   },
 ];
@@ -146,13 +146,13 @@ const lignesGaranties = [
 ];
 
 const PARCOURS = [
-  ["/retraite-par-capitalisation", "Le hub retraite par capitalisation : la démarche, étape par étape."],
-  ["/guide/retraite-par-capitalisation-guide-complet", "Le guide complet : définitions, enveloppes, coûts et limites."],
-  ["/guide/risques-retraite-par-capitalisation-inflation-krach-longevite", "Les risques de la retraite par capitalisation : inflation, krach, longévité."],
-  ["/guide/krach-avant-la-retraite-que-faire", "Krach avant la retraite : ce qui joue sur le résultat."],
-  ["/guide/risques-assurance-vie", "Les risques de l'assurance-vie, en clair."],
-  ["/simulateur-retraite", "Le simulateur retraite : ordre de grandeur, hypothèses affichées."],
-  ["/bilan-retraite", "Le bilan retraite : un échange de 15 minutes pour situer votre dispositif."],
+  ["/retraite-par-capitalisation", "tous nos guides, étape par étape."],
+  ["/guide/retraite-par-capitalisation-guide-complet", "définitions, placements possibles, coûts et limites."],
+  ["/guide/risques-retraite-par-capitalisation-inflation-krach-longevite", "ce qui peut réduire votre capital ou l'épuiser trop tôt."],
+  ["/guide/krach-avant-la-retraite-que-faire", "l'effet d'une baisse selon le moment où elle arrive."],
+  ["/guide/risques-assurance-vie", "ce qui est garanti dans le contrat et ce qui ne l'est pas."],
+  ["/simulateur-retraite", "une première estimation, avec des hypothèses que vous pouvez modifier."],
+  ["/bilan-retraite", "15 minutes d'échange pour faire le point sur ce que vous avez déjà."],
 ];
 
 const sources = [V.sources.fgdrAccueil, V.sources.fgapAccueil, V.sources.amfEpargnants, V.sources.inseeInflation, V.sources.spAv, V.sources.legifrance];
@@ -162,15 +162,14 @@ export default function ProtegerEpargne() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Hub — protéger son épargne</span>
+          <span className="eyebrow">Protéger son épargne</span>
           <h1>Protéger son épargne : garanties, risques et réflexes utiles</h1>
           <p className="sub">
-            Banque, assureur, courtier, marchés, inflation, impôts : ce qui protège votre épargne, jusqu'où, et
-            les guides pour aller plus loin. Règles connues au {V.maj} et susceptibles d'évoluer.
+            Que se passe-t-il si votre banque, votre assureur ou votre courtier fait faillite ? Ce qui est garanti, jusqu'à quel montant, et ce qui ne l'est pas. Règles connues au {V.maj} et susceptibles d'évoluer.
           </p>
-          <nav className="hub-sommaire" aria-label="Sommaire du hub">
-            <a href="#risques">Par peur ou par risque</a>
-            <a href="#enveloppes">Par enveloppe</a>
+          <nav className="hub-sommaire" aria-label="Sommaire de la page">
+            <a href="#risques">Par risque</a>
+            <a href="#enveloppes">Par placement</a>
             <a href="#garanties">Tableau des garanties</a>
             <a href="#retraite">Protection et retraite</a>
             <a href="#faq">Questions fréquentes</a>
@@ -184,22 +183,18 @@ export default function ProtegerEpargne() {
             trois mécanismes distincts protègent l'épargne en cas de défaillance d'un établissement : le FGDR pour
             les dépôts ({euros(V.depotsPlafond)}) et les titres ({euros(V.titresPlafond)}), le FGAP pour
             l'assurance-vie ({euros(V.fgapPlafond)}), selon leurs sites consultés en décembre 2026. Aucun ne couvre
-            une baisse de marché, l'inflation ou un changement de règles. Cette page oriente vers les guides selon
-            la crainte ou l'enveloppe.
+            une baisse de marché, l'inflation ou un changement de règles.
           </EnBref>
           <p>
-            Les défaillances d'établissements sont rares et encadrées, mais leurs conséquences dépendent de la
-            nature du placement. D'autres risques pèsent davantage au quotidien : marchés, inflation, liquidité,
-            règles fiscales. Ce hub les distingue sans les dramatiser et ne formule aucun conseil personnalisé. Pour
-            une vue d'ensemble pas à pas, commencez par la{" "}
+            Les faillites d'établissements financiers sont rares et encadrées. Votre épargne court plus souvent d'autres risques : une baisse des marchés, l'inflation, un argent bloqué au mauvais moment ou un changement de fiscalité. Pour vérifier vos propres contrats point par point, commencez par la{" "}
             <Link to={G_CHECKLIST}>{libelle(G_CHECKLIST)}</Link>.
           </p>
           <Sommaire
             items={[
-              ["risques", "Par peur ou par risque : où chercher la réponse ?"],
-              ["enveloppes", "Par enveloppe : qu'est-ce qui change entre comptes, assurance-vie, PEA, PER et immobilier ?"],
+              ["risques", "Quel risque vous inquiète ?"],
+              ["enveloppes", "Ce qui protège chaque placement : comptes, assurance-vie, PEA, PER, immobilier"],
               ["garanties", "Quels plafonds et quels délais pour chaque garantie ?"],
-              ["retraite", "Comment relier protection et retraite par capitalisation ?"],
+              ["retraite", "Protéger l'épargne destinée à la retraite"],
               ["faq", "Questions fréquentes"],
             ]}
           />
@@ -208,9 +203,9 @@ export default function ProtegerEpargne() {
 
       <section className="section section-ivoire" id="risques">
         <div className="container">
-          <h2>Par peur ou par risque : où chercher la réponse ?</h2>
+          <h2>Quel risque vous inquiète ?</h2>
           <p style={{ maxWidth: "640px" }}>
-            Chaque inquiétude renvoie à un mécanisme précis, avec ses plafonds, ses délais et ses limites.
+            Les garanties, leurs plafonds et leurs limites changent d'un cas à l'autre.
           </p>
           <div className="card-grid">
             {RISQUES.map((r) => (
@@ -228,7 +223,7 @@ export default function ProtegerEpargne() {
 
       <section className="section" id="enveloppes">
         <div className="container">
-          <h2>Par enveloppe : qu'est-ce qui change selon le support ?</h2>
+          <h2>Ce qui protège chaque placement</h2>
           <div className="card-grid">
             {ENVELOPPES.map((e) => (
               <div key={e.id} className="card" id={`enveloppe-${e.id}`}>
@@ -239,7 +234,7 @@ export default function ProtegerEpargne() {
             ))}
           </div>
           <p style={{ marginTop: "1.2rem" }}>
-            Pour répartir entre contrats et établissements, voir{" "}
+            Pour répartir votre épargne entre plusieurs contrats et établissements, voyez{" "}
             <Link to={G_DIVERS}>{libelle(G_DIVERS)}</Link>.
           </p>
         </div>
@@ -256,7 +251,7 @@ export default function ProtegerEpargne() {
           <p>
             Le plafond de {euros(V.fgapPlafondRentes)} du FGAP ne concerne que certaines rentes d'incapacité,
             d'invalidité et de décès : il ne s'applique pas à l'assurance-vie en général. Les délais indiqués sont
-            ceux annoncés par les fonds, chacun avec son point de départ. Pour le détail établissement par établissement, voir la{" "}
+            ceux annoncés par les fonds, chacun avec son point de départ. Pour faire le tour de vos établissements un par un, prenez la{" "}
             <Link to={G_CHECKLIST}>check-list en 12 points</Link>.
           </p>
         </div>
@@ -264,11 +259,11 @@ export default function ProtegerEpargne() {
 
       <section className="section" id="retraite">
         <div className="container prose">
-          <h2>Comment relier protection et retraite par capitalisation ?</h2>
+          <h2>Protéger l'épargne destinée à la retraite</h2>
           <p>
-            Constituer un capital pour la retraite expose à des risques que les garanties ne couvrent pas :
-            marchés, inflation, longévité, règles fiscales. La protection se pense donc avec la démarche
-            d'ensemble. Voir aussi{" "}
+            Quand on épargne pour la retraite, les plus gros risques échappent aux garanties : une
+            baisse des marchés, l'inflation, une vie plus longue que prévu, un changement de règles
+            fiscales. Répartir son épargne et réduire la part risquée à l'approche du départ limite une partie de ces risques. Voyez{" "}
             <Link to={G_SECURISER}>{libelle(G_SECURISER)}</Link>.
           </p>
           <ul>
@@ -287,9 +282,7 @@ export default function ProtegerEpargne() {
             <p>
               Cette page est générale et ne constitue pas un conseil personnalisé : elle ne tient pas compte de
               votre situation, de vos objectifs ni de votre tolérance au risque. Les garanties citées sont
-              plafonnées et soumises à conditions, tout placement comporte un risque de perte en capital, et les
-              rendements passés ne préjugent pas des rendements futurs. Les règles citées sont celles connues au{" "}
-              {V.maj} et susceptibles d'évoluer.
+              plafonnées et soumises à conditions. Les règles sont celles connues au {V.maj}.
             </p>
           </div>
           <AuthorBox />
@@ -299,7 +292,7 @@ export default function ProtegerEpargne() {
 
       <BlocLiberaux />
 
-      <CtaBanner title="Faire le point sur la protection de votre épargne : un point de départ pour votre bilan retraite." />
+      <CtaBanner title="Votre épargne est-elle bien protégée ? Faites le point avec nous." />
     </>
   );
 }

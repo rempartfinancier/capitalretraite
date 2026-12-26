@@ -25,11 +25,11 @@ function ListeLiens({ liens }) {
 }
 
 const BRIQUES = [
-  ["/strategies/per", "PER", "Déduction à l'entrée, capital bloqué jusqu'à la retraite."],
-  ["/strategies/assurance-vie-retraite", "Assurance-vie", "Souplesse et transmission, fiscalité adoucie après 8 ans."],
-  ["/strategies/pea-retraite", "PEA", "Actions sur longue durée, sortie exonérée d'impôt sur le revenu après 5 ans (prélèvements sociaux dus)."],
-  ["/strategies/immobilier-retraite", "Immobilier", "SCPI, LMNP, démembrement : des revenus, avec leurs risques."],
-  ["/strategies/decumulation", "Décumulation", "Transformer le capital en revenus sans l'épuiser."],
+  ["/strategies/per", "PER", "Les versements peuvent être déduits du revenu imposable, mais le capital est bloqué jusqu'à la retraite."],
+  ["/strategies/assurance-vie-retraite", "Assurance-vie", "L'argent reste disponible, l'impôt s'allège après 8 ans et la transmission suit des règles à part."],
+  ["/strategies/pea-retraite", "PEA", "Des actions sur longue durée, et une sortie exonérée d'impôt sur le revenu après 5 ans (prélèvements sociaux dus)."],
+  ["/strategies/immobilier-retraite", "Immobilier", "SCPI, LMNP, démembrement : des loyers possibles, avec des frais, des périodes vides et une revente parfois lente."],
+  ["/strategies/decumulation", "Décumulation", "Tirer un revenu de son capital sans l'épuiser trop tôt."],
 ];
 
 export default function RetraiteCapitalisation() {
@@ -37,14 +37,12 @@ export default function RetraiteCapitalisation() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Hub — retraite par capitalisation</span>
+          <span className="eyebrow">Retraite par capitalisation</span>
           <h1>Retraite par capitalisation : la démarche, étape par étape</h1>
           <p className="sub">
-            Construire un capital pour compléter sa pension, c'est une suite de décisions : mesurer
-            l'écart, choisir ses enveloppes, mettre en place, puis décaisser. Chaque étape renvoie
-            aux guides utiles. Mise à jour : {SITE_MAJ}.
+            Mesurer ce qui manquera à votre pension, choisir où épargner, ouvrir les contrats, puis en tirer un revenu : tous nos guides, rangés dans l'ordre où les questions se posent. Mise à jour : {SITE_MAJ}.
           </p>
-          <nav className="hub-sommaire" aria-label="Sommaire du hub">
+          <nav className="hub-sommaire" aria-label="Sommaire de la page">
             {ETAPES_HUB.map((e) => (
               <a key={e.id} href={`#${e.id}`}>
                 {e.num}. {e.titre.split(":")[0].split(" — ")[0]}
@@ -57,20 +55,18 @@ export default function RetraiteCapitalisation() {
 
       <section className="section">
         <div className="container prose">
-          <h2>La capitalisation complète la répartition, elle ne la remplace pas</h2>
+          <h2>Une épargne qui complète la pension</h2>
           <p>
             En France, les régimes obligatoires fonctionnent par répartition : les cotisations
             d'aujourd'hui financent les pensions d'aujourd'hui. Une <strong>retraite par
             capitalisation</strong> consiste à se constituer, par ses propres versements, un capital
-            qui sera transformé en revenus à la retraite. Les deux se combinent : la répartition
-            fournit la base, la capitalisation finance l'écart que vous souhaitez couvrir.
+            qui sera transformé en revenus à la retraite. Elle ne remplace pas la répartition, qui
+            fournit la base : elle finance l'écart que vous souhaitez couvrir.
           </p>
           <p>
-            Ce site ne prédit rien sur l'avenir des régimes et ne promet aucun rendement. Il explique
-            les mécanismes, les coûts et les risques, pour que vous puissiez décider en connaissance
-            de cause. Pour la vue d'ensemble,{" "}
-            <Link to={PILIER}>le guide complet de la retraite par capitalisation</Link> pose les
-            définitions et les limites.
+            Nous ne prédisons rien sur l'avenir des régimes et ne promettons aucun rendement. Nos guides expliquent le fonctionnement, les coûts et les risques de chaque solution. Pour
+            commencer par les bases, lisez{" "}
+            <Link to={PILIER}>le guide complet de la retraite par capitalisation</Link>.
           </p>
         </div>
         <div className="container">
@@ -80,23 +76,22 @@ export default function RetraiteCapitalisation() {
 
       <section className="section section-ivoire">
         <div className="container">
-          <h2>Les cinq briques d'une retraite par capitalisation</h2>
+          <h2>Les cinq stratégies d'une retraite par capitalisation</h2>
           <p style={{ maxWidth: "640px" }}>
-            Aucune brique n'est bonne ou mauvaise en soi : tout dépend de votre âge, de votre tranche
-            d'imposition, de votre horizon et de votre besoin de liquidité.
+            Votre âge, votre tranche d'imposition, la date de votre départ et l'argent que vous devez pouvoir récupérer rapidement orientent le choix. On en combine souvent plusieurs.
           </p>
           <div className="card-grid">
             {BRIQUES.map(([to, nom, texte], i) => (
               <Link key={to} to={to} className="card">
-                <span className="card-kicker">Brique {i + 1}</span>
+                <span className="card-kicker">Stratégie {i + 1}</span>
                 <h3>{nom}</h3>
                 <p>{texte}</p>
-                <span className="card-more">Lire la page →</span>
+                <span className="card-more">Lire la page</span>
               </Link>
             ))}
           </div>
           <p style={{ marginTop: "1.2rem" }}>
-            <Link to="/strategies">Voir le panorama des briques →</Link>
+            <Link to="/strategies">Comparer les cinq stratégies</Link>
           </p>
         </div>
       </section>
@@ -121,8 +116,7 @@ export default function RetraiteCapitalisation() {
         <div className="container">
           <h2>Les guides selon votre profil</h2>
           <p style={{ maxWidth: "640px" }}>
-            Un même objectif ne se finance pas de la même façon selon le statut et l'âge. Choisissez
-            la situation la plus proche de la vôtre.
+            Un jeune fonctionnaire et un indépendant proche du départ n'ont ni la même pension à attendre, ni le même temps pour la compléter. Choisissez la situation la plus proche de la vôtre.
           </p>
           <div className="card-grid">
             {PROFILS_HUB.map((p) => (
@@ -147,20 +141,17 @@ export default function RetraiteCapitalisation() {
           <h2>Passer à l'action</h2>
           <ul>
             <li>
-              <Link to="/simulateur-retraite">Simulateur retraite</Link> : ordre de grandeur de
-              l'écart et de l'effort d'épargne, hypothèses affichées.
+              <Link to="/simulateur-retraite">Simulateur retraite</Link> : une estimation de l'écart et
+              de l'effort d'épargne, avec les hypothèses affichées.
             </li>
             <li>
-              <Link to="/bilan-retraite">Bilan retraite capitalisation</Link> : un échange de 15
-              minutes pour situer votre dispositif actuel.
+              <Link to="/bilan-retraite">Bilan retraite capitalisation</Link> : 15 minutes d'échange pour faire le point sur ce que vous avez déjà.
             </li>
             <li>
-              <Link to="/accompagnement-retraite-capitalisation">Accompagnement</Link> : les étapes,
-              les livrables, ce qui est inclus et ce qui ne l'est pas.
+              <Link to="/accompagnement-retraite-capitalisation">Accompagnement</Link> : les étapes, les documents remis, ce qui est inclus et ce qui ne l'est pas.
             </li>
             <li>
-              <Link to="/pour-qui-retraite-capitalisation">Pour qui, pour qui pas</Link> : savoir si
-              la démarche est adaptée à votre situation.
+              <Link to="/pour-qui-retraite-capitalisation">Pour qui, pour qui pas</Link> : dans quels cas épargner pour la retraite a du sens, et dans quels cas cela peut attendre.
             </li>
           </ul>
 
@@ -174,7 +165,7 @@ export default function RetraiteCapitalisation() {
             ))}
           </div>
 
-          <h2>Qui édite ce site, et comment il travaille</h2>
+          <h2>Qui édite ce site</h2>
           <ConfianceBloc />
           <AuthorBox />
           <RiskNotice />
@@ -183,7 +174,7 @@ export default function RetraiteCapitalisation() {
 
       <BlocLiberaux />
 
-      <CtaBanner title="Situer votre démarche : le bilan retraite, sans engagement." />
+      <CtaBanner title="Où en êtes-vous ? Faites le point en 15 minutes, sans engagement." />
     </>
   );
 }

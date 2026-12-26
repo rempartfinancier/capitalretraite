@@ -16,47 +16,47 @@ const categories = [
       {
         to: "/guide/preparer-sa-retraite-guide-complet",
         title: "Préparer sa retraite : le guide complet",
-        text: "Sept étapes, de vos droits à la transmission, avec tous les guides par étape.",
+        text: "De vos droits à la transmission, les sept étapes à suivre, avec les guides utiles à chacune.",
       },
       {
         to: "/guide/estimer-sa-pension-retraite-taux-de-remplacement",
         title: "Estimer sa pension de retraite et son taux de remplacement",
-        text: "Retraite de base, points Agirc-Arrco, taux de remplacement : la méthode pour estimer sa pension.",
+        text: "Additionner la retraite de base et les points Agirc-Arrco, puis comparer le total à votre dernier revenu.",
       },
       {
         to: "/guide/preparer-sa-retraite-a-40-ans",
         title: "Préparer sa retraite à 40 ans : le plan d'action",
-        text: "Un plan d'action en six étapes pour préparer sa retraite à 40 ans, de la lecture du relevé de carrière au choix des enveloppes.",
+        text: "Un plan d'action en six étapes, de la lecture du relevé de carrière au choix des placements.",
       },
       {
         to: "/guide/preparer-sa-retraite-a-50-ans",
         title: "Préparer sa retraite à 50 ans : rattraper et sécuriser",
-        text: "Bilan des trimestres, rattrapage et sécurisation progressive : que faire à 50 ans avec 14 ans devant soi.",
+        text: "Avec 14 ans devant soi, on peut encore rattraper du retard. Faire le bilan de ses trimestres, verser plus, puis réduire le risque peu à peu.",
       },
       {
         to: "/guide/epargne-retraite-en-couple-et-transmission",
         title: "Épargne retraite en couple et transmission",
-        text: "Répartir PER et assurance-vie à deux, clause bénéficiaire, réversion et transmission.",
+        text: "Qui verse sur le PER, qui sur l'assurance-vie ? La répartition à deux, la clause bénéficiaire et la réversion.",
       },
       {
         to: "/guide/meilleure-enveloppe-retraite",
         title: "Quelle est la meilleure enveloppe pour préparer sa retraite ?",
-        text: "Notre classement par objectif — consommer, transmettre, garder la main — plutôt qu'un vainqueur unique.",
+        text: "Vivre de son épargne, la transmettre ou la garder disponible : notre classement change selon l'objectif.",
       },
       {
         to: "/guide/combien-faut-il-epargner-pour-la-retraite",
         title: "Combien faut-il vraiment épargner pour la retraite ?",
-        text: "Taux de remplacement, niveau de vie cible : une réponse structurée, sans chiffre magique.",
+        text: "Partir du niveau de vie que vous voulez garder, puis calculer ce que la pension n'en couvrira pas.",
       },
       {
         to: "/guide/combien-coute-un-conseiller-en-gestion-de-patrimoine",
         title: "Combien coûte un conseiller en gestion de patrimoine ?",
-        text: "Rétrocessions, honoraires, conflits d'intérêts : la question que la profession esquive.",
+        text: "Honoraires, rétrocessions, conflits d'intérêts : comment un conseiller est payé, et par qui.",
       },
       {
         to: "/guide/conseiller-ou-gerer-seul-sa-retraite",
         title: "Faut-il un conseiller en gestion de patrimoine, ou peut-on tout gérer seul ?",
-        text: "Ce qu'on peut vraiment faire seul aujourd'hui, et ce qui devient difficile sans accompagnement.",
+        text: "Ce que l'on fait très bien seul aujourd'hui, et ce qui devient difficile sans aide.",
       },
       {
         to: "/guide/combien-epargner-par-mois-pour-la-retraite-selon-age",
@@ -66,12 +66,12 @@ const categories = [
       {
         to: "/guide/capital-retraite-objectif-et-construction",
         title: "Capital retraite : quel objectif viser et comment le construire",
-        text: "De l'objectif de revenu au capital à réunir : la grille de lecture et les enveloppes pour le construire.",
+        text: "Passer du revenu souhaité au capital à réunir, puis choisir les placements pour le constituer.",
       },
       {
         to: "/guide/investir-100000-euros-pour-la-retraite",
         title: "Investir 100 000 € pour la retraite : démarche selon l'âge",
-        text: "Sept étapes et trois profils composites (45, 55, 62 ans) pour répartir 100 000 € entre PER, AV, PEA et immobilier.",
+        text: "Comment répartir 100 000 € entre PER, assurance-vie, PEA et immobilier : sept étapes et trois profils composites (45, 55 et 62 ans).",
       },
     ],
   },
@@ -82,12 +82,12 @@ const categories = [
       {
         to: "/guide/retraite-par-capitalisation-guide-complet",
         title: "Retraite par capitalisation : le guide complet",
-        text: "Définition, enveloppes en France, pays étrangers, risques, fiscalité et plan d'action : la référence sur la capitalisation.",
+        text: "Comment ça marche, quels placements existent en France, ce que font les autres pays, les risques, l'impôt et un plan d'action.",
       },
       {
         to: "/guide/capitalisation-ou-repartition-differences-risques",
         title: "Capitalisation ou répartition : différences, rendement, risques",
-        text: "Qui paie, qui porte quel risque, quel rendement : les deux logiques comparées sans parti pris.",
+        text: "Qui paie, qui porte le risque et quel rendement attendre dans chacun des deux systèmes.",
       },
       {
         to: "/guide/retraite-par-capitalisation-en-france-quelles-enveloppes",
@@ -97,12 +97,12 @@ const categories = [
       {
         to: "/guide/retraite-par-capitalisation-pays-etrangers-enseignements",
         title: "Retraite par capitalisation à l'étranger : pays et enseignements",
-        text: "Pays-Bas, Danemark, Suède, Royaume-Uni, Australie, Chili : données OCDE et enseignements prudents.",
+        text: "Pays-Bas, Danemark, Suède, Royaume-Uni, Australie, Chili : ce que montrent les données de l'OCDE, et ce qu'on ne peut pas en déduire.",
       },
       {
         to: "/guide/retraite-par-repartition-est-elle-en-danger-ce-que-dit-le-cor",
         title: "La retraite par répartition est-elle en danger ? Ce que dit le COR",
-        text: "Ce que projette le COR, ce qui est certain, ce qui ne l'est pas, et ce que chacun peut faire sans dramatiser.",
+        text: "Ce que projette le COR, ce qui est certain, ce qui ne l'est pas, et ce que vous pouvez faire de votre côté.",
       },
       {
         to: "/guide/combien-capitaliser-pour-sa-retraite-selon-age-et-revenu",
@@ -112,93 +112,93 @@ const categories = [
       {
         to: "/guide/risques-retraite-par-capitalisation-inflation-krach-longevite",
         title: "Risques de la retraite par capitalisation : inflation, krach, longévité",
-        text: "Inflation, krach, ordre des rendements, longévité, frais, règles : chaque risque, son ordre de grandeur, ses parades.",
+        text: "Inflation, krach, ordre des rendements, longévité, frais, règles : combien chaque risque peut coûter, et comment le limiter.",
       },
       {
         to: "/guide/fiscalite-retraite-par-capitalisation-per-assurance-vie-pea",
         title: "Fiscalité de la retraite par capitalisation : PER, assurance-vie, PEA",
-        text: "Entrée, détention, sortie : la fiscalité comparée du PER, de l'assurance-vie et du PEA, exemples calculés.",
+        text: "L'impôt au versement, pendant la détention et à la sortie, comparé pour les trois placements avec des exemples calculés.",
       },
       {
         to: "/guide/capitalisation-retraite-fonctionnaires-independants-cadres",
         title: "Capitaliser sa retraite : fonctionnaires, indépendants, cadres",
-        text: "RAFP, PER, anciens contrats Madelin, Agirc-Arrco : compléter sa retraite selon son statut, avec cas chiffrés.",
+        text: "RAFP, PER, anciens contrats Madelin, Agirc-Arrco : compléter sa retraite selon son statut, avec des cas chiffrés.",
       },
       {
         to: "/guide/construire-sa-retraite-par-capitalisation-plan-pas-a-pas",
         title: "Construire sa retraite par capitalisation : plan pas à pas",
-        text: "Objectif, enveloppes, ETF, SCPI, LMNP, couple : un plan en étapes, avec erreurs fréquentes et check-list.",
+        text: "De l'objectif au choix des ETF, SCPI ou LMNP, seul ou en couple : un plan en étapes, les erreurs fréquentes et une check-list.",
       },
     ],
   },
   {
     id: "comparatifs",
-    name: "Comparatifs entre enveloppes",
+    name: "Comparatifs entre placements",
     items: [
       {
         to: "/guide/completer-sa-retraite-sans-per",
         title: "Compléter sa retraite sans PER : les alternatives",
-        text: "AV, PEA, immobilier, épargne salariale, surcote : un comparatif qualitatif des alternatives au PER.",
+        text: "Assurance-vie, PEA, immobilier, épargne salariale, surcote : ce que valent les autres solutions.",
       },
       {
         to: "/guide/per-vs-assurance-vie-retraite",
         title: "PER ou assurance-vie pour la retraite : le vrai comparatif",
-        text: "Fiscalité à l'entrée vs à la sortie, liquidité, succession : sans réponse toute faite.",
+        text: "Payer moins d'impôt au versement ou à la sortie, récupérer son argent, transmettre : les deux contrats comparés point par point.",
       },
       {
         to: "/guide/pea-ou-per-pour-la-retraite",
         title: "PEA ou PER pour préparer sa retraite ?",
-        text: "Deux enveloppes que tout oppose : consommer de son vivant, ou transmettre.",
+        text: "L'un sert surtout à consommer de son vivant, l'autre à transmettre. Lequel ouvrir, ou remplir en premier.",
       },
       {
         to: "/guide/pea-ou-assurance-vie",
         title: "PEA ou assurance-vie : lequel choisir pour la retraite ?",
-        text: "La machine à capitaliser en actions contre le couteau suisse patrimonial.",
+        text: "Le PEA pour investir en actions, l'assurance-vie pour presque tout le reste. Comment choisir, et quand garder les deux.",
       },
       {
         to: "/guide/etf-ou-fonds-actifs",
         title: "ETF ou fonds de gestion active : le vrai match",
-        text: "Le débat sans caricature — ni culte de l'indiciel, ni défense corporatiste des fonds chargés.",
+        text: "Les frais et les performances des deux familles de fonds, avec les limites de chacune.",
       },
       {
         to: "/guide/immobilier-locatif-ou-assurance-vie",
         title: "Immobilier locatif ou assurance-vie pour préparer sa retraite ?",
-        text: "Effet de levier du crédit contre polyvalence fiscale : deux logiques de constitution de capital.",
+        text: "Acheter à crédit et encaisser des loyers, ou verser sur un contrat plus souple : deux façons de se constituer un capital.",
       },
       {
         to: "/guide/per-ou-immobilier-locatif",
         title: "PER ou immobilier locatif : lequel privilégier pour transmettre ?",
-        text: "Deux façons de protéger sa famille — l'abattement successoral du PER face au démembrement immobilier.",
+        text: "Protéger sa famille avec l'abattement successoral du PER ou avec le démembrement d'un bien immobilier.",
       },
       {
         to: "/guide/gestion-pilotee-ou-gestion-libre",
         title: "Gestion pilotée ou gestion libre : que choisir ?",
-        text: "Sur un PER ou une assurance-vie, déléguer les choix d'investissement ou les garder en main.",
+        text: "Sur un PER ou une assurance-vie, laisser quelqu'un choisir les fonds à votre place ou le faire vous-même.",
       },
       {
         to: "/guide/donation-ou-assurance-vie-transmission",
         title: "Donation ou assurance-vie : comment transmettre à ses enfants ?",
-        text: "Deux logiques de transmission différentes, souvent complémentaires plutôt que concurrentes.",
+        text: "Donner maintenant ou transmettre à son décès : les deux se combinent souvent.",
       },
       {
         to: "/guide/per-ou-assurance-vie-selon-age-et-tmi",
         title: "PER ou assurance-vie : le choix selon l'âge et la TMI",
-        text: "Âge, tranche marginale, horizon : l'économie d'impôt du PER comparée à la fiscalité de l'assurance-vie, chiffres à l'appui.",
+        text: "L'économie d'impôt du PER comparée à la fiscalité de l'assurance-vie, selon l'âge et la tranche marginale, avec les calculs.",
       },
       {
         to: "/guide/rachat-de-trimestres-ou-per-que-choisir",
         title: "Rachat de trimestres ou PER : que choisir ?",
-        text: "Pension viagère ou capital ? Les critères pour arbitrer entre rachat de trimestres et PER, chiffres à l'appui.",
+        text: "Une pension plus élevée à vie, ou un capital à soi : comment choisir, avec les calculs.",
       },
       {
         to: "/guide/investir-50000-euros-pour-la-retraite",
         title: "Investir 50 000 € pour la retraite",
-        text: "Réserve, plafond PER, PEA, assurance-vie ou SCPI : la démarche pour 50 000 €, avec trois profils chiffrés.",
+        text: "Garder une réserve, puis répartir 50 000 € entre PER, PEA, assurance-vie ou SCPI. Trois profils chiffrés.",
       },
       {
         to: "/guide/investir-200000-euros-pour-la-retraite",
         title: "Investir 200 000 € pour la retraite",
-        text: "Garanties, ordre de remplissage des enveloppes, immobilier ou financier, sortie et transmission pour 200 000 €.",
+        text: "Plafonds de garantie, ordre des versements, part d'immobilier, sortie et transmission pour 200 000 €.",
       },
     ],
   },
@@ -219,17 +219,17 @@ const categories = [
       {
         to: "/guide/faut-il-ouvrir-un-per",
         title: "Faut-il ouvrir un PER ? Les cas où la réponse est non",
-        text: "Le PER n'est pas la solution magique pour la retraite — voici quand l'ouvrir est une erreur.",
+        text: "Impôt faible, besoin d'argent avant la retraite : les situations où ouvrir un PER est une erreur.",
       },
       {
         to: "/guide/per-bancaire-frais-gestion-horizon",
         title: "PER bancaire : frais, gestion à horizon, supports maison",
-        text: "Ce qu'il faut vérifier sur votre PER actuel avant de le juger.",
+        text: "Ce qu'il faut vérifier sur votre PER actuel avant de décider de le garder ou de le transférer.",
       },
       {
         to: "/guide/combien-coute-un-per",
         title: "Combien coûte un PER, vraiment ?",
-        text: "La grille des frais poste par poste, du versement à la sortie.",
+        text: "Tous les frais, un par un, du versement à la sortie.",
       },
       {
         to: "/guide/plafond-per-versement-avant-31-decembre-2026",
@@ -239,32 +239,32 @@ const categories = [
       {
         to: "/guide/quel-est-le-meilleur-per",
         title: "Quel est le meilleur PER ?",
-        text: "Guide d'achat : huit critères, profils types, alternatives, frais et étapes pour choisir son contrat.",
+        text: "Huit critères pour choisir son contrat, des profils types, les frais, les alternatives et les étapes.",
       },
       {
         to: "/guide/fiscalite-sortie-per",
         title: "Fiscalité de sortie du PER : capital ou rente ?",
-        text: "Impôt sur le revenu, prélèvements sociaux, fractionnement : un sujet technique rendu lisible.",
+        text: "Impôt sur le revenu, prélèvements sociaux, sortie en une ou plusieurs fois : ce que vous paierez dans chaque cas.",
       },
       {
         to: "/guide/deblocage-anticipe-per",
         title: "Déblocage anticipé du PER : les 6 cas et leur fiscalité",
-        text: "Accidents de la vie ou achat de la résidence principale : deux régimes fiscaux très différents, et deux pièges coûteux.",
+        text: "Accident de la vie ou achat de la résidence principale : l'impôt n'est pas du tout le même. Et deux pièges coûteux.",
       },
       {
         to: "/guide/a-quel-age-commencer-per",
         title: "À quel âge ouvrir un PER ?",
-        text: "Le plus tôt possible — mais pas pour tout le monde. Pourquoi il n'est pas trop tard à 50 ans.",
+        text: "Le plus tôt possible, mais pas pour tout le monde. Et pourquoi il n'est pas trop tard à 50 ans.",
       },
       {
         to: "/guide/ouvrir-un-per-etapes-documents-delais",
         title: "Ouvrir un PER : étapes, documents, délais, frais",
-        text: "Ouvrir un PER : conditions, pièces, délais et frais, du formulaire en ligne au premier versement.",
+        text: "Les conditions, les pièces à fournir et les délais, du formulaire en ligne au premier versement.",
       },
       {
         to: "/guide/transferer-son-per-frais-demarche",
         title: "Transférer son PER : frais, délais, démarche",
-        text: "Changer de PER sans le casser : frais plafonnés, délais, ce qui est conservé, PERP et Madelin inclus.",
+        text: "Changer de contrat en gardant ses droits : frais plafonnés, délais et cas des anciens PERP et Madelin.",
       },
       {
         to: "/guide/declarer-versements-per-impots-case-6ns",
@@ -274,7 +274,7 @@ const categories = [
       {
         to: "/guide/liquider-son-per-a-la-retraite-demarche",
         title: "Liquider son PER à la retraite : démarche",
-        text: "Sortir de son PER à la retraite : demande, options de sortie et impôt selon l'origine des versements.",
+        text: "Comment faire la demande, quelles sorties choisir et quel impôt payer selon l'origine des versements.",
       },
       {
         to: "/guide/debloquer-pee-perco-depart-retraite",
@@ -305,7 +305,7 @@ const categories = [
       {
         to: "/guide/comment-choisir-son-contrat-de-capitalisation",
         title: "Contrat de capitalisation : comment le choisir ?",
-        text: "Guide d'achat : critères de choix, différences avec l'assurance-vie, coût réel, donation, succession, souscription.",
+        text: "En quoi il diffère de l'assurance-vie, ce qu'il coûte, comment le donner ou le transmettre, et comment le choisir.",
       },
       {
         to: "/guide/choisir-intermediaire-assurance-vie-luxembourgeoise",
@@ -315,32 +315,32 @@ const categories = [
       {
         to: "/guide/assurance-vie-fonds-euros-ou-uc-a-55-ans",
         title: "Assurance-vie à 55 ans : fonds euros ou UC ?",
-        text: "À 55 ans, raisonner par horizon plutôt que de choisir entre fonds euros et UC.",
+        text: "À 55 ans, la réponse dépend de la date à laquelle vous aurez besoin de chaque somme.",
       },
       {
         to: "/guide/pourquoi-votre-assurance-vie-rapporte-peu",
         title: "Pourquoi votre assurance-vie rapporte si peu",
-        text: "Fonds euros, frais, gestion pilotée : les mécanismes qui rognent le rendement — et comment auditer le vôtre.",
+        text: "Fonds euros, frais, gestion pilotée : ce qui réduit le rendement, et comment vérifier votre propre contrat.",
       },
       {
         to: "/guide/risques-assurance-vie",
         title: "Les risques réels de l'assurance-vie",
-        text: "Créance sur l'assureur, loi Sapin 2, unités de compte : sans tabou ni catastrophisme.",
+        text: "Votre argent est une créance sur l'assureur, la loi Sapin 2 peut limiter les retraits, les unités de compte peuvent baisser. Ce que cela change pour vous.",
       },
       {
         to: "/guide/combien-coute-une-assurance-vie",
         title: "Combien coûte une assurance-vie ?",
-        text: "La grille poste par poste : entrée, gestion, supports, arbitrage, gestion pilotée.",
+        text: "Entrée, gestion, supports, arbitrage, gestion pilotée : tous les frais, un par un.",
       },
       {
         to: "/guide/meilleure-assurance-vie-retraite",
         title: "Quelle est la meilleure assurance-vie pour la retraite ?",
-        text: "Le comparatif par profil : tout faire seul, ou être accompagné.",
+        text: "Quel type de contrat choisir si vous gérez seul, et si vous préférez être accompagné.",
       },
       {
         to: "/guide/assurance-vie-luxembourgeoise",
         title: "Assurance-vie luxembourgeoise : pour qui ?",
-        text: "Triangle de sécurité, neutralité fiscale : ce que ça change vraiment, et pour quels patrimoines.",
+        text: "Triangle de sécurité, neutralité fiscale : à quoi cela sert, et à partir de quel patrimoine.",
       },
       {
         to: "/guide/assurance-vie-apres-8-ans-fiscalite-et-rente",
@@ -350,27 +350,27 @@ const categories = [
       {
         to: "/guide/comment-ouvrir-une-assurance-vie-etapes",
         title: "Comment ouvrir une assurance-vie : étapes, documents, frais",
-        text: "Les étapes d'une souscription : documents, frais, clause, renonciation.",
+        text: "Les documents à fournir, les frais, la clause bénéficiaire et le délai de renonciation.",
       },
       {
         to: "/guide/transferer-assurance-vie-sans-perdre-anteriorite",
         title: "Transférer son assurance-vie sans perdre l'antériorité ?",
-        text: "Peut-on changer d'assureur sans perdre l'antériorité ? Coût et alternatives.",
+        text: "Dans quels cas on peut changer de contrat en gardant sa date d'ouverture, ce que cela coûte, et que faire sinon.",
       },
       {
         to: "/guide/clause-beneficiaire-assurance-vie-comment-la-rediger",
         title: "Clause bénéficiaire d'assurance-vie : comment la rédiger",
-        text: "Rédiger sa clause : types, ordre, mineur, fiscalité du capital transmis.",
+        text: "Quelle formule choisir, dans quel ordre nommer les bénéficiaires, que prévoir pour un mineur, et l'impôt sur le capital transmis.",
       },
       {
         to: "/guide/assurance-vie-garantie-repartir-plusieurs-contrats",
         title: "Assurance-vie : garantie et répartition entre contrats",
-        text: "FGAP, garantie des dépôts, répartir 100 000 € entre contrats : l'essentiel.",
+        text: "Ce que couvrent le FGAP et la garantie des dépôts, et comment répartir 100 000 € entre plusieurs contrats.",
       },
       {
         to: "/guide/assurance-vie-a-60-ans-ou-a-la-retraite",
         title: "Assurance-vie à 60 ans : ouvrir, garder ou racheter ?",
-        text: "Ouvrir, garder, racheter ou alimenter : la décision et la démarche à 60 ans, avec un exemple chiffré avant et après 8 ans.",
+        text: "Que faire de son contrat à 60 ans, avec un exemple chiffré avant et après 8 ans.",
       },
       {
         to: "/guide/assurance-vie-apres-70-ans-fiscalite-succession",
@@ -401,22 +401,22 @@ const categories = [
       {
         to: "/guide/pea-banque-ou-courtier",
         title: "PEA : banque ou courtier en ligne ?",
-        text: "Le même PEA peut coûter plusieurs fois plus cher selon l'établissement.",
+        text: "Le même PEA peut coûter plusieurs fois plus cher d'un établissement à l'autre.",
       },
       {
         to: "/guide/inconvenients-du-pea",
         title: "Les inconvénients du PEA",
-        text: "Plafond, rigidité, succession : pourquoi il reste central dans une stratégie retraite malgré tout.",
+        text: "Un plafond, des règles rigides, rien de prévu pour la succession : ses défauts, et pourquoi il reste utile pour la retraite.",
       },
       {
         to: "/guide/pea-en-ligne-comment-choisir-pour-la-retraite",
         title: "PEA en ligne : comment choisir et l'utiliser pour la retraite",
-        text: "Critères de choix, frais à comparer, étapes d'ouverture et rôle du PEA pour préparer la retraite.",
+        text: "Les frais à comparer, les étapes d'ouverture et la place du PEA dans une épargne retraite.",
       },
       {
         to: "/guide/transferer-son-pea-procedure-frais",
         title: "Transférer son PEA : procédure, délais et frais à comparer",
-        text: "PEA : comment changer d'établissement sans perdre l'ancienneté, avec les frais et un calcul.",
+        text: "Changer d'établissement sans perdre l'ancienneté du plan, avec les frais et un calcul.",
       },
       {
         to: "/guide/sortir-du-pea-a-la-retraite-retrait-rente",
@@ -442,32 +442,32 @@ const categories = [
       {
         to: "/guide/immobilier-et-retraite-guide-complet",
         title: "Immobilier et retraite : le guide complet",
-        text: "Véhicule, financement, fiscalité, risques et retraite : le cluster immobilier en une carte.",
+        text: "SCPI, location, démembrement : comment acheter, financer, payer l'impôt et limiter les risques.",
       },
       {
         to: "/guide/lmnp-risques",
         title: "LMNP : les risques que l'on vous cache",
-        text: "Amortissement, réforme fiscale, dépendance à l'exploitant : au-delà de l'argument de vente.",
+        text: "L'amortissement, la réforme fiscale et la dépendance à l'exploitant, dont l'argumentaire de vente parle peu.",
       },
       {
         to: "/guide/lmnp-ou-locatif-nu",
         title: "LMNP ou locatif nu : lequel choisir pour la retraite ?",
-        text: "Deux régimes fiscaux, deux niveaux de gestion — le comparatif sans jargon.",
+        text: "L'impôt et le temps de gestion ne sont pas les mêmes. Les deux locations comparées.",
       },
       {
         to: "/guide/combien-coute-un-investissement-locatif",
         title: "Combien coûte réellement un investissement locatif ?",
-        text: "Notaire, gestion, vacance, fiscalité : le rendement brut n'est jamais le rendement net.",
+        text: "Notaire, gestion, mois sans locataire, impôt : tout ce qui sépare le rendement brut du rendement net.",
       },
       {
         to: "/guide/cinq-erreurs-investissement-locatif-retraite",
         title: "Les 5 erreurs les plus coûteuses de l'investissement locatif retraite",
-        text: "Les fausses boussoles qui plombent un projet immobilier — et comment les éviter.",
+        text: "Cinq mauvais raisonnements qui font rater un achat locatif, et comment les éviter.",
       },
       {
         to: "/guide/scpi-preparer-sa-retraite",
         title: "SCPI et retraite : revenus, frais et risques de liquidité",
-        text: "Taux de distribution 2025, parts en attente de retrait, huit questions à poser avant de souscrire.",
+        text: "Taux de distribution 2025, parts en attente de retrait et huit questions à poser avant de souscrire.",
       },
       {
         to: "/guide/scpi-a-credit-ou-comptant",
@@ -477,7 +477,7 @@ const categories = [
       {
         to: "/guide/scpi-assurance-vie-ou-per",
         title: "SCPI en direct, en assurance-vie ou dans un PER ?",
-        text: "Fiscalité, frais du contrat, liquidité et transmission selon l'enveloppe qui détient les parts.",
+        text: "L'impôt, les frais, la revente et la transmission changent selon l'endroit où vous détenez les parts.",
       },
       {
         to: "/guide/scpi-fiscalite-revenus-plus-values",
@@ -487,7 +487,7 @@ const categories = [
       {
         to: "/guide/lmnp-residence-geree-retraite",
         title: "LMNP en résidence gérée : senior, EHPAD, étudiante",
-        text: "Bail commercial, loyers, exploitant : ce que vaut ce revenu pour la retraite.",
+        text: "Bail commercial, loyers, exploitant : peut-on compter sur ce revenu à la retraite ?",
       },
       {
         to: "/guide/lmnp-reforme-amortissement-plus-value",
@@ -502,17 +502,17 @@ const categories = [
       {
         to: "/guide/immobilier-a-la-retraite-revenus-transmission",
         title: "Immobilier à la retraite : revenus, vente et transmission",
-        text: "Loyers et CSG des pensions, plus-value, viager, donation : garder, déléguer, vendre ou transmettre.",
+        text: "Garder, faire gérer, vendre, céder en viager ou donner : ce que chaque choix change pour les loyers, l'impôt et la famille.",
       },
       {
         to: "/guide/scpi-ou-lmnp-pour-completer-sa-retraite",
         title: "SCPI ou LMNP pour compléter sa retraite : comment choisir ?",
-        text: "SCPI ou LMNP : les critères pour décider, risques et fiscalité, exemple chiffré.",
+        text: "Comment décider entre les deux, avec leurs risques, leur fiscalité et un exemple chiffré.",
       },
       {
         to: "/guide/comment-choisir-une-scpi-checklist",
         title: "Comment choisir une SCPI : la check-list avant de souscrire",
-        text: "Guide d'achat : dix points à vérifier, profils, direct, assurance-vie ou PER, alternatives, coût réel, souscription.",
+        text: "Dix points à vérifier, le coût réel, et le choix entre détention directe, assurance-vie et PER.",
       },
       {
         to: "/guide/revenus-locatifs-et-retraite-cumul-impots-cotisations",
@@ -527,7 +527,7 @@ const categories = [
       {
         to: "/guide/scpi-demembrement-temporaire-retraite",
         title: "SCPI en démembrement temporaire avant la retraite",
-        text: "Décote, pas de revenus pendant la durée, reconstitution de la pleine propriété, risques : exemple chiffré neutre.",
+        text: "Des parts achetées moins cher, sans revenus pendant quelques années, avant d'en retrouver la pleine propriété. Risques et exemple chiffré.",
       },
     ],
   },
@@ -538,17 +538,17 @@ const categories = [
       {
         to: "/guide/inconvenients-rente-viagere",
         title: "Rente viagère : les inconvénients qu'on ne vous dit jamais",
-        text: "Aliénation définitive du capital, taux figé : ce qu'implique vraiment ce choix irréversible.",
+        text: "Le capital est cédé définitivement et le taux est figé. Ce qu'il faut savoir avant un choix irréversible.",
       },
       {
         to: "/guide/rente-viagere-ou-retraits-programmes",
         title: "Rente viagère ou retraits programmés : comment choisir ?",
-        text: "Sécurité du revenu à vie contre capital transmissible — simulateur à l'appui.",
+        text: "Un revenu garanti à vie, ou un capital que l'on garde et que l'on peut transmettre. Avec un simulateur.",
       },
       {
         to: "/guide/ordre-de-decaissement-retraite",
         title: "L'ordre de décaissement : l'erreur qui coûte cher à la retraite",
-        text: "Par quelle enveloppe commencer quand vient le moment de consommer son capital.",
+        text: "Quel compte vider en premier quand on commence à vivre de son capital.",
       },
       {
         to: "/guide/rachat-partiel-assurance-vie-imposition",
@@ -558,7 +558,7 @@ const categories = [
       {
         to: "/guide/combien-retirer-par-mois-capital-retraite",
         title: "Combien retirer par mois d'un capital retraite ?",
-        text: "Règle des 4 %, taux de retrait et risque de séquence : un rythme de retrait se teste, il ne se décrète pas.",
+        text: "La règle des 4 %, ses limites, et ce qui arrive quand les marchés baissent dès les premiers retraits.",
       },
       {
         to: "/guide/capital-necessaire-completer-pension-retraite-65-ans",
@@ -578,12 +578,12 @@ const categories = [
       {
         to: "/guide/rachats-programmes-assurance-vie-retraite",
         title: "Rachats programmés d'assurance-vie : se verser un revenu régulier",
-        text: "Fréquence, montant, supports vendus, fiscalité : comment mettre en place et piloter des rachats programmés.",
+        text: "Choisir le montant, la fréquence et les supports vendus, puis ajuster au fil des années. Avec la fiscalité.",
       },
       {
         to: "/guide/a-quel-age-recuperer-son-capital-retraite",
         title: "À quel âge peut-on récupérer son capital retraite ?",
-        text: "Calendrier par enveloppe (PER, assurance-vie, PEA) et démarches : quand et comment sortir son capital.",
+        text: "PER, assurance-vie, PEA : à partir de quand l'argent est récupérable, et comment le demander.",
       },
       {
         to: "/guide/vendre-sa-residence-principale-completer-retraite",
@@ -604,7 +604,7 @@ const categories = [
       {
         to: "/guide/age-de-depart-retraite-trimestres-duree-assurance",
         title: "Âge de départ retraite, trimestres et durée d'assurance",
-        text: "Âge légal, durée d'assurance, trimestres comptés : les repères pour dater son départ.",
+        text: "L'âge légal, le nombre de trimestres exigé et ceux qui comptent, pour savoir quand vous pourrez partir.",
       },
       {
         to: "/guide/retraite-complementaire-agirc-arrco-cadres-calcul",
@@ -614,17 +614,17 @@ const categories = [
       {
         to: "/guide/verifier-releve-de-carriere-retraite",
         title: "Relevé de carrière : comment le vérifier et corriger les erreurs",
-        text: "Le document qui conditionne tout le reste — et les six périodes où les oublis se concentrent.",
+        text: "Votre pension est calculée à partir de ce document. Les six périodes où l'on trouve le plus d'oublis.",
       },
       {
         to: "/guide/combien-coute-rachat-trimestres-retraite",
         title: "Combien coûte le rachat de trimestres pour la retraite ?",
-        text: "Ce qui détermine le prix d'un trimestre racheté, et quand l'opération est vraiment rentable.",
+        text: "Ce qui fait le prix d'un trimestre racheté, et dans quels cas l'opération est rentable.",
       },
       {
         to: "/guide/cumul-emploi-retraite-comment-ca-marche",
         title: "Cumul emploi-retraite : comment ça marche ?",
-        text: "Cumul intégral ou plafonné, droits à la retraite : les règles expliquées simplement.",
+        text: "Cumul intégral ou plafonné, et ce que cela change pour vos droits à la retraite.",
       },
       {
         to: "/guide/retraite-progressive-ou-cumul-emploi-retraite",
@@ -634,22 +634,22 @@ const categories = [
       {
         to: "/guide/surcote-decote-retraite",
         title: "Surcote ou décote : comment ça se calcule ?",
-        text: "1,25 % par trimestre, dans un sens ou dans l'autre — un mécanisme à anticiper, pas à subir.",
+        text: "1,25 % par trimestre, en plus ou en moins : comment calculer l'effet sur votre pension.",
       },
       {
         to: "/guide/demande-de-retraite-demarches-calendrier",
         title: "Demande de retraite : démarches et calendrier mois par mois",
-        text: "Quand déposer sa demande de retraite, quels documents, premier versement : le calendrier mois par mois.",
+        text: "Quand déposer sa demande, avec quels documents, et quand arrive le premier versement.",
       },
       {
         to: "/guide/retraite-anticipee-carriere-longue-conditions",
         title: "Retraite anticipée carrière longue : conditions et démarche",
-        text: "Carrière longue : conditions de début d'activité, attestation, pièges et effet sur l'épargne à constituer.",
+        text: "Les conditions de début d'activité, l'attestation, les pièges et l'effet sur l'épargne à constituer.",
       },
       {
         to: "/guide/pension-de-reversion-conditions-demarche",
         title: "Pension de réversion : conditions, plafond et démarche",
-        text: "Pension de réversion : qui y a droit, taux, plafond de ressources, démarche et exemple chiffré.",
+        text: "Qui y a droit, à quel taux, avec quel plafond de ressources, et comment la demander. Exemple chiffré.",
       },
       {
         to: "/guide/csg-retraite-taux-selon-revenu-fiscal",
@@ -690,17 +690,17 @@ const categories = [
       {
         to: "/guide/retraite-cadre-ou-fonctionnaire-comparaison",
         title: "Retraite de cadre ou de fonctionnaire : le calcul comparé",
-        text: "Deux logiques de calcul comparées, avec un exemple chiffré et le besoin d'épargne qui en découle.",
+        text: "Les deux calculs côte à côte sur un exemple chiffré, et l'épargne à prévoir dans chaque cas.",
       },
       {
         to: "/guide/retraite-independants-per-ou-madelin",
         title: "Retraite des indépendants : PER ou contrat Madelin ?",
-        text: "Ce qui a changé depuis la loi PACTE, et ce qu'il reste des anciens contrats Madelin.",
+        text: "Ce que la loi PACTE a changé, et que faire d'un ancien contrat Madelin.",
       },
       {
         to: "/guide/retraite-fonctionnaires-completer",
         title: "Retraite des fonctionnaires : comment la compléter ?",
-        text: "Calcul sur les 6 derniers mois, RAFP : ce qui distingue la fonction publique du régime général.",
+        text: "Pension calculée sur les 6 derniers mois, RAFP : les règles propres à la fonction publique, et comment compléter.",
       },
       {
         to: "/guide/declarer-pension-de-retraite-impots-abattement",
@@ -715,7 +715,7 @@ const categories = [
       {
         to: "/guide/retraite-a-l-etranger-pension-impot-demarches",
         title: "Retraite à l'étranger : pension, impôts, démarches",
-        text: "Pension versée à l'étranger : démarches, certificat d'existence, CSG, santé et résidence fiscale, sans promesse chiffrée.",
+        text: "Toucher sa pension hors de France : démarches, certificat d'existence, CSG, santé et résidence fiscale.",
       },
       {
         to: "/guide/retraite-frontalier-demande-pensions-plusieurs-pays",
@@ -726,37 +726,37 @@ const categories = [
   },
   {
     id: "capitalisation-questions",
-    name: "Capitalisation : coûts, risques, comparatifs, avis",
+    name: "Coûts, risques et avis",
     items: [
       {
         to: "/guide/combien-coute-une-retraite-par-capitalisation",
         title: "Combien coûte une retraite par capitalisation ?",
-        text: "Frais par enveloppe, deux montages chiffrés sur 20 ans, coût du conseil, fiscalité de sortie et coûts cachés.",
+        text: "Les frais de chaque placement, deux exemples chiffrés sur 20 ans, le coût du conseil et l'impôt à la sortie.",
       },
       {
         to: "/guide/frais-de-gestion-effet-sur-20-ans-epargne-retraite",
         title: "Frais de gestion : leur effet sur 20 ans",
-        text: "Grille de capital final selon les frais et l'horizon, part absorbée, règle du point de frais et lecture d'un relevé.",
+        text: "Combien il vous reste selon les frais et la durée, et comment les repérer sur un relevé.",
       },
       {
         to: "/guide/sept-erreurs-plan-capitalisation-retraite",
         title: "Les 7 erreurs d'un plan de capitalisation retraite",
-        text: "Sept erreurs, leur mécanisme, un coût chiffré quand il est calculable, la parade et une check-list d'auto-audit.",
+        text: "Pourquoi on les commet, ce qu'elles coûtent quand on peut le chiffrer, et une check-list pour vérifier votre propre plan.",
       },
       {
         to: "/guide/inconvenients-retraite-par-capitalisation",
         title: "Inconvénients de la retraite par capitalisation",
-        text: "Dix risques de la capitalisation individuelle, chiffrés, avec parades et limites : ce que les promoteurs taisent.",
+        text: "Dix risques à connaître, chiffrés, avec les moyens de les réduire et leurs limites.",
       },
       {
         to: "/guide/krach-avant-la-retraite-que-faire",
         title: "Krach avant la retraite : que faire ?",
-        text: "Trois baisses hypothétiques, trois moments : effet sur le capital et la rente, effet de séquence, parades et check-list.",
+        text: "Trois baisses hypothétiques à trois moments différents : l'effet sur le capital et la rente, et comment s'en protéger.",
       },
       {
         to: "/guide/per-assurance-vie-pea-scpi-capitaliser-matrice-de-decision",
         title: "PER, assurance-vie, PEA, SCPI : la matrice de décision",
-        text: "Dix critères, un arbre en cinq étapes et quatre cas chiffrés pour répartir son épargne entre PER, assurance-vie, PEA et SCPI.",
+        text: "Dix critères, un arbre de décision en cinq étapes et quatre cas chiffrés pour répartir son épargne.",
       },
       {
         to: "/guide/capitalisation-individuelle-collective-fonds-de-pension",
@@ -771,38 +771,38 @@ const categories = [
       {
         to: "/guide/avis-per-retraite-ce-que-disent-les-chiffres",
         title: "Avis sur le PER pour la retraite",
-        text: "Avis PER retraite : biais des avis en ligne, grille de notation en 5 critères, chiffres d'adoption, limites.",
+        text: "Pourquoi se méfier des avis en ligne, combien de gens ont un PER, et notre notation sur 5 critères.",
       },
       {
         to: "/guide/avis-assurance-vie-retraite-ce-que-disent-les-chiffres",
         title: "Avis sur l'assurance-vie pour la retraite",
-        text: "Avis assurance-vie retraite : grille de notation en 5 critères, fiscalité après 8 ans, transmission, limites.",
+        text: "Notre notation sur 5 critères, la fiscalité après 8 ans, la transmission et les limites du contrat.",
       },
       {
         to: "/guide/avis-fonds-euros-etf-monde-scpi-retraite",
         title: "Avis fonds en euros, ETF monde et SCPI",
-        text: "Avis fonds en euros, ETF monde, SCPI : grille de notation en 5 critères, ordres de grandeur, frais et risques.",
+        text: "Les trois placements notés sur 5 critères, avec des repères de rendement, les frais et les risques.",
       },
       {
         to: "/guide/meilleures-facons-de-capitaliser-pour-sa-retraite-selon-son-profil",
         title: "Meilleures façons de capitaliser pour sa retraite selon son profil",
-        text: "Cinq profils composites chiffrés, des enveloppes (pas des produits), un ordre de priorité et les limites de la méthode.",
+        text: "Cinq profils composites chiffrés, avec un ordre de priorité entre placements et les limites de la méthode.",
       },
       {
         to: "/guide/choisir-per-assurance-vie-courtier-pea-scpi-grille-de-notation",
         title: "Choisir un PER, une assurance-vie, un courtier PEA, une SCPI : la grille",
-        text: "Une grille de 100 points par instrument, des seuils rouge/orange/vert, deux exemples fictifs et une fiche à remplir.",
+        text: "Une note sur 100 points pour chaque placement, des seuils rouge/orange/vert, deux exemples fictifs et une fiche à remplir.",
       },
     ],
   },
   {
     id: "capitalisation-vitale",
-    name: "Pourquoi capitaliser : une retraite par capitalisation devenue vitale",
+    name: "Pourquoi capitaliser",
     items: [
       {
         to: "/guide/pourquoi-la-retraite-par-capitalisation-est-devenue-vitale",
         title: "Pourquoi la retraite par capitalisation est devenue vitale",
-        text: "Les six raisons chiffrées de compléter sa pension : vieillissement, ratio, taux de remplacement, réformes, inflation, longévité.",
+        text: "Vieillissement, ratio de cotisants, taux de remplacement, réformes, inflation, longévité : six raisons chiffrées de compléter sa pension.",
       },
       {
         to: "/guide/ratio-cotisants-retraites-vieillissement-ce-que-cela-change",
@@ -817,7 +817,7 @@ const categories = [
       {
         to: "/guide/reformes-des-retraites-depuis-1993-ce-qui-a-change",
         title: "Réformes des retraites depuis 1993 : ce qui a changé",
-        text: "Chronologie 1993-2026 des réformes, ce qu'elles ont changé, et pourquoi le cadre peut encore évoluer.",
+        text: "La chronologie de 1993 à 2026, ce que chaque réforme a changé, et pourquoi les règles peuvent encore bouger.",
       },
       {
         to: "/guide/droits-a-la-retraite-futurs-incertitude-que-verifier",
@@ -827,22 +827,22 @@ const categories = [
       {
         to: "/guide/inflation-et-retraite-pension-capital-pouvoir-d-achat",
         title: "Inflation et retraite : pension, capital et pouvoir d'achat",
-        text: "À 2 % d'inflation, 1 000 € perdent environ 40 % de leur pouvoir d'achat en 25 ans : pensions, capital, parades.",
+        text: "À 2 % d'inflation, 1 000 € perdent environ 40 % de leur pouvoir d'achat en 25 ans. L'effet sur la pension et sur le capital, et que faire.",
       },
       {
         to: "/guide/esperance-de-vie-retraite-longue-comment-la-financer",
         title: "Espérance de vie et retraite : financer 25 à 30 ans de pension",
-        text: "23,9 ans (hommes) et 27,9 ans (femmes) à vivre à 60 ans : ce que la longévité implique pour financer sa retraite.",
+        text: "À 60 ans, il reste en moyenne 23,9 ans à vivre aux hommes et 27,9 ans aux femmes. Comment financer une retraite aussi longue.",
       },
       {
         to: "/guide/repartition-et-capitalisation-complementaires-quelle-part",
         title: "Répartition et capitalisation : complémentaires, quelle part ?",
-        text: "Deux piliers aux risques différents : leurs rôles complémentaires et des exemples de répartition des revenus.",
+        text: "Les deux systèmes ne courent pas les mêmes risques. Comment les combiner, avec des exemples de revenus.",
       },
       {
         to: "/guide/retraite-par-capitalisation-que-faire-selon-son-age",
         title: "Retraite par capitalisation : que faire à 30, 40, 50, 60 ans",
-        text: "À 30, 40, 50, 55 ou 60 ans : horizon, effort mensuel, enveloppes et check-list, avec exemples chiffrés.",
+        text: "À 30, 40, 50, 55 ou 60 ans : combien épargner par mois, sur quels placements, avec des exemples chiffrés.",
       },
     ],
   },
@@ -853,52 +853,52 @@ const categories = [
       {
         to: "/proteger-son-epargne",
         title: "Protéger son épargne : garanties, risques et réflexes utiles",
-        text: "Banque, assureur, courtier, krach, inflation, impôts : garanties, limites et guides pour protéger son épargne.",
+        text: "Faillite d'une banque ou d'un assureur, krach, inflation, impôts : ce qui est garanti, jusqu'où, et ce qui ne l'est pas.",
       },
       {
         to: "/guide/garantie-des-depots-100000-euros-fgdr-banque-faillite",
         title: "Garantie des dépôts : 100 000 € par banque, et si elle fait faillite ?",
-        text: "Plafond de 100 000 € par client et par banque, comptes joints, délai, ce qui est couvert ou non : le point sur le FGDR.",
+        text: "Un plafond de 100 000 € par client et par banque : le cas des comptes joints, le délai, ce qui est couvert et ce qui ne l'est pas.",
       },
       {
         to: "/guide/garantie-assurance-vie-fgap-faillite-assureur",
         title: "Assurance-vie : que se passe-t-il si l'assureur fait faillite ?",
-        text: "Si l'assureur fait faillite : qui paie, plafond FGAP par personne et par assureur, exemple chiffré, UC et contrats européens.",
+        text: "Qui paie, jusqu'à quel plafond par personne et par assureur, et le cas des unités de compte et des contrats européens.",
       },
       {
         to: "/guide/garantie-des-titres-pea-compte-titres-faillite-courtier",
         title: "Garantie des titres : PEA, compte-titres et faillite du courtier",
-        text: "Titres hors bilan du courtier, garantie de 70 000 €, espèces, PEA et compte-titres : ce que couvre (et ne couvre pas) le FGDR.",
+        text: "Vos titres ne figurent pas au bilan du courtier. Quand la garantie de 70 000 € du FGDR joue, et ce qu'elle ne couvre pas.",
       },
       {
         to: "/guide/fonds-euros-ou-unites-de-compte-ou-est-le-risque",
         title: "Fonds en euros ou unités de compte : où est vraiment le risque ?",
-        text: "Qui garantit quoi sur fonds euros, UC et euro-croissance : risque assureur, perte en capital, pouvoir d'achat.",
+        text: "Qui garantit quoi sur les fonds euros, les unités de compte et l'euro-croissance, et ce que vous pouvez perdre.",
       },
       {
         to: "/guide/proteger-son-epargne-de-l-inflation",
         title: "Protéger son épargne de l'inflation : ce qui joue sur le pouvoir d'achat",
-        text: "Rendement réel, 100 000 € sur 20 ans à 1, 2 et 3 % d'inflation : ce que livrets, fonds euros, actions et immobilier peuvent faire.",
+        text: "Ce que deviennent 100 000 € en 20 ans à 1, 2 et 3 % d'inflation, et ce que livrets, fonds euros, actions et immobilier peuvent y faire.",
       },
       {
         to: "/guide/diversifier-son-epargne-combien-de-contrats-quelle-repartition",
         title: "Diversifier son épargne : combien de contrats, quelle répartition ?",
-        text: "Plusieurs contrats, plusieurs établissements : plafonds de garantie, coûts, répartition et cas d'école chiffrés.",
+        text: "Combien de contrats et d'établissements, à quel coût, pour rester sous les plafonds de garantie. Exemples chiffrés.",
       },
       {
         to: "/guide/risques-fiscaux-reglementaires-epargne-taxe-blocage-assurance-vie",
         title: "Nouvelle taxe, blocage de l'assurance-vie : ce qui peut changer, ce qui protège",
-        text: "Nouvelle taxe, blocage de l'assurance-vie (loi Sapin 2) : ce qui est en vigueur, ce qui est projet, ce qui protège.",
+        text: "Ce que permet déjà la loi Sapin 2, ce qui n'est qu'à l'état de projet, et comment limiter les conséquences.",
       },
       {
         to: "/guide/securiser-son-capital-avant-la-retraite-glissement-progressif",
         title: "Sécuriser son capital avant la retraite : le glissement progressif",
-        text: "Glissement progressif avant la retraite : effet d'une baisse selon la part en actions, coût de la prudence, inflation.",
+        text: "Réduire la part en actions année après année : ce que cela évite en cas de baisse, et ce que cela coûte.",
       },
       {
         to: "/guide/mon-epargne-est-elle-protegee-checklist",
         title: "Mon épargne est-elle protégée ? La check-list en 12 points",
-        text: "12 points pour vérifier plafonds, délais et exclusions de vos garanties, banque par banque, assureur par assureur.",
+        text: "12 points pour vérifier plafonds, délais et exclusions, banque par banque et assureur par assureur.",
       },
     ],
   },
@@ -931,43 +931,43 @@ const featured = [
     to: "/guide/retraite-par-capitalisation-guide-complet",
     badge: "Capitalisation",
     title: "Retraite par capitalisation : le guide complet",
-    text: "Définition, enveloppes en France, pays étrangers, risques, fiscalité et plan d'action, sources officielles à l'appui.",
+    text: "Comment ça marche, quels placements existent en France, ce que font les autres pays, les risques, l'impôt et un plan d'action.",
   },
   {
     to: "/guide/meilleure-enveloppe-retraite",
     badge: "Vue d'ensemble",
     title: "Quelle est la meilleure enveloppe pour préparer sa retraite ?",
-    text: "Notre classement par objectif — consommer, transmettre, garder la main — plutôt qu'un vainqueur unique.",
+    text: "Vivre de son épargne, la transmettre ou la garder disponible : notre classement change selon l'objectif.",
   },
   {
     to: "/guide/faut-il-ouvrir-un-per",
     badge: "PER",
     title: "Faut-il ouvrir un PER ? Les cas où la réponse est non",
-    text: "Le PER n'est pas la solution magique pour la retraite — voici quand l'ouvrir est une erreur.",
+    text: "Impôt faible, besoin d'argent avant la retraite : les situations où ouvrir un PER est une erreur.",
   },
   {
     to: "/guide/pourquoi-votre-assurance-vie-rapporte-peu",
     badge: "Assurance-vie",
     title: "Pourquoi votre assurance-vie rapporte si peu",
-    text: "Fonds euros, frais, gestion pilotée : les mécanismes qui rognent le rendement — et comment auditer le vôtre.",
+    text: "Fonds euros, frais, gestion pilotée : ce qui réduit le rendement, et comment vérifier votre propre contrat.",
   },
   {
     to: "/guide/pea-banque-ou-courtier",
     badge: "PEA",
     title: "PEA : banque ou courtier en ligne ?",
-    text: "Le même PEA peut coûter plusieurs fois plus cher selon l'établissement.",
+    text: "Le même PEA peut coûter plusieurs fois plus cher d'un établissement à l'autre.",
   },
   {
     to: "/guide/combien-coute-un-investissement-locatif",
     badge: "Immobilier",
     title: "Combien coûte réellement un investissement locatif ?",
-    text: "Notaire, gestion, vacance, fiscalité : le rendement brut n'est jamais le rendement net.",
+    text: "Notaire, gestion, mois sans locataire, impôt : tout ce qui sépare le rendement brut du rendement net.",
   },
   {
     to: "/guide/ordre-de-decaissement-retraite",
     badge: "Décumulation",
     title: "L'ordre de décaissement : l'erreur qui coûte cher à la retraite",
-    text: "Par quelle enveloppe commencer quand vient le moment de consommer son capital.",
+    text: "Quel compte vider en premier quand on commence à vivre de son capital.",
   },
 ];
 
@@ -996,8 +996,8 @@ export default function Guides() {
           <span className="eyebrow">Bibliothèque</span>
           <h1>Tous nos guides retraite</h1>
           <p className="sub">
-            {categories.reduce((n, c) => n + c.items.length, 0)} guides pratiques, classés par
-            enveloppe et par question — sans jargon, avec des chiffres datés et sourcés.
+            {categories.reduce((n, c) => n + c.items.length, 0)} guides, classés par placement
+            et par question. Les chiffres sont datés et leurs sources citées.
           </p>
         </div>
       </section>
@@ -1020,11 +1020,10 @@ export default function Guides() {
       <section className="section">
         <div className="container prose">
           <p>
-            Commencez par les articles à la une ci-dessous, ou cliquez sur une enveloppe dans le
-            menu pour aller directement à la section qui vous intéresse. Si vous préférez une vue
-            d'ensemble par stratégie plutôt que par question, notre page{" "}
-            <Link to="/strategies">5 stratégies pour construire votre capital retraite</Link>{" "}
-            est le meilleur point de départ.
+            Si vous découvrez le sujet, commencez par les articles à la une. Sinon, le menu mène
+            directement à la section qui vous intéresse. Pour comparer d'abord les placements entre
+            eux, voyez{" "}
+            <Link to="/strategies">5 stratégies pour construire votre capital retraite</Link>.
           </p>
         </div>
 
@@ -1036,7 +1035,7 @@ export default function Guides() {
                 <span className="featured-badge">{item.badge}</span>
                 <h3>{item.title}</h3>
                 <p>{item.text}</p>
-                <span className="card-more">Lire le guide →</span>
+                <span className="card-more">Lire le guide</span>
               </Link>
             ))}
           </div>
@@ -1050,7 +1049,7 @@ export default function Guides() {
                 <Link key={item.to} to={item.to} className="card">
                   <h3>{item.title}</h3>
                   <p>{item.text}</p>
-                  <span className="card-more">Lire le guide →</span>
+                  <span className="card-more">Lire le guide</span>
                 </Link>
               ))}
             </div>
@@ -1060,7 +1059,7 @@ export default function Guides() {
 
       <BlocLiberaux />
 
-      <CtaBanner title="Vous ne trouvez pas la réponse à votre question ? Parlons-en directement." />
+      <CtaBanner title="Vous ne trouvez pas la réponse à votre question ? Posez-la-nous." />
     </>
   );
 }

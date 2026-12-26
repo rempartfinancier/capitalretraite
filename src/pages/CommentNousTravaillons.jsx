@@ -7,11 +7,10 @@ export default function CommentNousTravaillons() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Transparence</span>
+          <span className="eyebrow">Le cabinet</span>
           <h1>Comment nous travaillons</h1>
           <p className="sub">
-            Méthode, rémunération, cadre réglementaire : ce que vous devez savoir
-            avant de faire confiance à un conseiller, et à ce site.
+            Notre méthode, notre rémunération et le cadre légal dans lequel nous exerçons.
           </p>
         </div>
       </section>
@@ -20,37 +19,35 @@ export default function CommentNousTravaillons() {
         <div className="container prose">
           <h2>Notre méthode</h2>
           <p>
-            Le site suit un parcours en trois temps : comprendre, comparer, agir. Les pages
-            pédagogiques expliquent la{" "}
-            <Link to="/retraite-par-capitalisation">retraite par capitalisation</Link> comme un
-            complément de la retraite par répartition, jamais comme son remplacement. Les
-            comparatifs exposent les contreparties de chaque enveloppe. L'accompagnement ne vient
-            qu'ensuite.
+            Vous pouvez utiliser ce site sans jamais nous appeler. Les guides expliquent la{" "}
+            <Link to="/retraite-par-capitalisation">retraite par capitalisation</Link>, qui complète
+            la pension par répartition, et les comparatifs montrent les défauts de chaque placement
+            autant que ses avantages.
           </p>
-          <p>Quand nous travaillons avec vous, la méthode reste la même :</p>
+          <p>Si vous nous confiez votre dossier, nous procédons dans cet ordre :</p>
           <ol>
-            <li>vérifier les faits, à commencer par le relevé de carrière ;</li>
-            <li>chiffrer un objectif avec des hypothèses prudentes et explicites ;</li>
+            <li>vérifier les faits, en commençant par votre relevé de carrière ;</li>
+            <li>chiffrer un objectif, avec des hypothèses prudentes que vous pouvez discuter ;</li>
             <li>comparer plusieurs solutions, y compris ne rien changer ;</li>
             <li>mettre en place ce que vous avez décidé ;</li>
-            <li>suivre dans le temps et préparer la sortie en revenus.</li>
+            <li>faire le point régulièrement et préparer les retraits.</li>
           </ol>
           <p>
-            Le détail de ces étapes figure dans la page{" "}
-            <Link to="/accompagnement-retraite-capitalisation">accompagnement</Link>.
+            La page{" "}
+            <Link to="/accompagnement-retraite-capitalisation">accompagnement</Link> détaille ces
+            étapes.
           </p>
 
           <h2>Plusieurs solutions comparées</h2>
           <p>
-            Notre objectif est de présenter des solutions adaptées à votre situation, pas d'écouler
-            une gamme. Il n'existe aucune solution universelle : le meilleur choix dépend de votre
-            âge, de votre fiscalité, de votre patrimoine existant et de votre besoin de liquidité.
-            Il peut aussi consister à ne rien souscrire, ou à privilégier un autre levier, comme
-            racheter des trimestres ou prolonger son activité. Le guide{" "}
+            Le bon choix dépend de votre âge, de votre impôt, de ce que vous possédez déjà et du
+            moment où vous aurez besoin de l'argent. La réponse peut être de ne rien souscrire du
+            tout. Il vaut parfois mieux racheter des trimestres ou travailler un peu plus longtemps :
+            voyez notre comparaison{" "}
             <Link to="/guide/rachat-de-trimestres-ou-per-que-choisir">
               rachat de trimestres ou PER
-            </Link>{" "}
-            en donne un exemple.
+            </Link>
+            .
           </p>
 
           <h2>Rémunération et conflits d'intérêts</h2>
@@ -95,7 +92,7 @@ export default function CommentNousTravaillons() {
             sont décrits par écrit avant tout engagement. Vous pouvez poser la question à tout
             moment, y compris avant le premier échange.
           </p>
-          <p>Deux guides vous aident à juger par vous-même :</p>
+          <p>À lire sur le sujet :</p>
           <ul>
             <li>
               <Link to="/guide/combien-coute-un-conseiller-en-gestion-de-patrimoine">
@@ -133,39 +130,37 @@ export default function CommentNousTravaillons() {
             la <Link to="/confidentialite">politique de confidentialité</Link>.
           </p>
 
-          <h2>Des contenus pédagogiques, pas du conseil personnalisé</h2>
+          <h2>Ce que vaut l'information publiée ici</h2>
           <p>
-            Les pages du site sont des contenus d'information générale. Elles ne constituent ni une
-            recommandation personnalisée, ni une offre de souscription. Elles proposent des pistes
-            de réflexion que seule l'analyse de votre situation permet de transformer en conseil.
-            Tout investissement comporte des risques : perte partielle ou totale du capital,
-            inflation, longévité, illiquidité, frais, évolution de la fiscalité.
+            Les pages du site donnent une information générale. Elles ne constituent ni une
+            recommandation personnalisée, ni une offre de souscription : nous ne connaissons ni vos
+            revenus, ni vos contrats, ni vos projets quand vous nous lisez. Tout investissement
+            comporte des risques : perte partielle ou totale du capital, inflation, longévité,
+            illiquidité, frais, évolution de la fiscalité.
           </p>
 
           <h2>Sources et mises à jour</h2>
           <p>
-            Les contenus s'appuient sur les textes officiels et sur les publications des organismes
-            de référence. Les hypothèses chiffrées utilisées par le site et par le simulateur sont
-            centralisées dans un fichier unique, datées et présentées comme des ordres de grandeur. Leur
-            dernière révision remonte à <strong>{HYPOTHESES_MAJ}</strong>. Elles servent à illustrer
-            un raisonnement, jamais à promettre un résultat.
+            Nous travaillons à partir des textes officiels et des publications des organismes de
+            référence. Les hypothèses chiffrées du site et du simulateur sont tenues à jour au même
+            endroit et datées. Leur dernière révision remonte à <strong>{HYPOTHESES_MAJ}</strong>.
+            Elles servent à illustrer un calcul et ne préjugent pas de ce que donnera votre épargne.
           </p>
           <p>
-            Pour estimer l'effet d'hypothèses différentes, utilisez le{" "}
-            <Link to="/simulateur-retraite">simulateur retraite</Link>, dont chaque paramètre est
-            modifiable. Les règles fiscales et sociales évoluent : un contenu ancien doit toujours
-            être recoupé avec la source officielle.
+            Vous pouvez modifier chaque paramètre du{" "}
+            <Link to="/simulateur-retraite">simulateur retraite</Link> pour voir ce que cela change.
+            Les règles fiscales et sociales bougent chaque année : si une page a quelques mois,
+            recoupez-la avec la source officielle.
           </p>
 
-          <h2>Un écosystème : Le Rempart Financier</h2>
+          <h2>Le Rempart Financier</h2>
           <p>
-            Ce site mentionne, pour l'écosystème dans lequel il s'inscrit, le cabinet de conseil
-            patrimonial global{" "}
+            Capital Retraite ne traite que de la retraite par capitalisation. Le reste du
+            patrimoine relève du cabinet de conseil patrimonial global{" "}
             <a href="https://rempartfinancier.fr" target="_blank" rel="noopener noreferrer">
               Le Rempart Financier
             </a>
-            . Capital Retraite se concentre sur un sujet précis : construire sa retraite par
-            capitalisation, en complément de la retraite par répartition.
+            .
           </p>
 
           <h2>Pour aller plus loin</h2>

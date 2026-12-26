@@ -20,10 +20,7 @@ export default function Independants() {
           <span className="eyebrow">Indépendants</span>
           <h1>Retraite des indépendants : régimes, PER, Madelin et épargne</h1>
           <p className="sub">
-            Artisans, commerçants, micro-entrepreneurs, gérants majoritaires, dirigeants
-            assimilés salariés : chaque statut a son régime, ses cotisations et ses règles. Cet
-            espace rassemble des guides par statut, des guides communs et des comparatifs pour
-            préparer sa retraite en complétant ses pensions par la capitalisation.
+            Artisan, commerçant, micro-entrepreneur, gérant majoritaire ou dirigeant assimilé salarié : votre statut décide de votre régime, de vos cotisations et, au bout du compte, de votre pension. Commencez par le guide qui correspond au vôtre.
           </p>
         </div>
       </section>
@@ -34,31 +31,29 @@ export default function Independants() {
             la retraite d'un indépendant dépend de son statut : régime des indépendants pour un
             travailleur non salarié, régime général pour un dirigeant assimilé salarié. Le montant
             de la pension dépend des revenus déclarés, de la durée d'activité et du statut choisi.
-            L'épargne retraite (PER, assurance-vie, immobilier) peut compléter ces droits, avec
-            des avantages et des contreparties qu'il faut mesurer avant de choisir.
+            Un PER, une assurance-vie ou de l'immobilier peuvent compléter ces droits. Chacun a ses défauts : argent bloqué sur le PER, perte possible sur les supports investis en Bourse, revente parfois lente pour l'immobilier.
           </EnBref>
 
-          <h2>Après les libéraux, un accompagnement étendu aux indépendants</h2>
+          <h2>Des libéraux aux autres indépendants</h2>
           <p>
-            Notre cœur de métier historique reste l'accompagnement des{" "}
-            <Link to="/professions-liberales">professions libérales</Link>. Après les libéraux,
-            notre accompagnement s'étend aux autres travailleurs indépendants : artisans,
-            commerçants, micro-entrepreneurs et dirigeants de société, puis aux <Link to="/salaries">salariés</Link>. Ils partagent avec les
-            libéraux des revenus variables, l'absence d'employeur pour cotiser à leur place et,
-            souvent, une entreprise dont la cession entre dans la réflexion de fin de carrière.
+            Les <Link to="/professions-liberales">professions libérales</Link> restent notre cœur de
+            métier historique. Après les libéraux, notre accompagnement s'est étendu aux autres
+            travailleurs indépendants (artisans, commerçants, micro-entrepreneurs et dirigeants de
+            société), puis aux <Link to="/salaries">salariés</Link>. Comme les libéraux, les
+            indépendants ont des revenus variables, aucun employeur pour cotiser à leur place et,
+            souvent, une entreprise à céder en fin de carrière.
           </p>
           <p>
-            Ces contenus sont pédagogiques et généraux. Ils ne promettent aucun rendement et ne
-            constituent pas un conseil personnalisé. Pour une vue d'ensemble de la démarche, voyez
-            la page <Link to="/retraite-par-capitalisation">retraite par capitalisation</Link> ; pour
-            chiffrer votre besoin, utilisez le{" "}
+            Pour comprendre comment se construit une épargne retraite, voyez la page{" "}
+            <Link to="/retraite-par-capitalisation">retraite par capitalisation</Link>. Pour chiffrer
+            votre besoin, utilisez le{" "}
             <Link to="/simulateur-retraite">simulateur retraite</Link>.
           </p>
 
           <h2>Statuts et sujets couverts</h2>
           <p>
             Artisans, commerçants, micro-entrepreneurs, gérants majoritaires de SARL ou d'EURL,
-            présidents de SASU ou de SAS, conjoints collaborateurs ; et, pour tous, le régime des
+            présidents de SASU ou de SAS, conjoints collaborateurs. D'autres guides valent pour tous : le régime des
             indépendants, le PER et le Madelin, la déduction fiscale, le rachat de trimestres, la
             cession d'entreprise, le cumul emploi-retraite et la rémunération du dirigeant.
           </p>
@@ -76,7 +71,7 @@ export default function Independants() {
                       <span className="featured-badge">{IND_TYPES[e.type] || "Guide"}</span>
                       <h3>{e.label}</h3>
                       <p>{e.resume}</p>
-                      <span className="card-more">Lire →</span>
+                      <span className="card-more">Lire</span>
                     </Link>
                   ))}
                 </div>
@@ -89,9 +84,8 @@ export default function Independants() {
             Rassemblez d'abord votre relevé de carrière et vos relevés de points auprès de votre
             régime, puis estimez votre pension (
             <Link to="/guide/estimer-sa-pension-retraite-taux-de-remplacement">méthode d'estimation</Link>
-            ). L'écart avec le revenu souhaité fixe l'effort d'épargne à envisager. Un{" "}
-            <Link to="/bilan-retraite">bilan retraite gratuit de 15 minutes</Link> permet d'en
-            discuter.
+            ). La différence avec le revenu que vous souhaitez vous dira combien épargner. Si vous voulez en
+            parler, le <Link to="/bilan-retraite">bilan retraite de 15 minutes</Link> est gratuit.
           </p>
 
           <FaqSection items={FAQ_IND_HUB} />
@@ -100,7 +94,7 @@ export default function Independants() {
         </div>
       </section>
 
-      <CtaBanner title="Un échange de 15 minutes pour situer votre retraite d'indépendant." />
+      <CtaBanner title="Indépendant, où en est votre retraite ? Parlons-en 15 minutes." />
     </>
   );
 }

@@ -57,13 +57,13 @@ export default function SimulateurRetraiteLiberal() {
 
   return (
     <>
-      <EnTetePL h1={meta.h1} sub="Un outil pédagogique pour situer, en fourchette, l'écart entre votre revenu actuel et votre retraite estimée, puis l'effort d'épargne mensuel qui pourrait le combler, selon vos propres hypothèses." />
+      <EnTetePL h1={meta.h1} sub="Entrez votre revenu et le taux de remplacement annoncé par votre caisse. Le simulateur calcule ce qu'il vous manquera chaque mois à la retraite et ce qu'il faudrait épargner d'ici là." />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            Cette simulation pédagogique est non contractuelle et ne constitue pas un conseil en investissement. Elle donne des ordres de grandeur sous des hypothèses que vous choisissez : ni le taux de remplacement ni le rendement saisis ne sont des prévisions, et tout placement comporte un risque de perte en capital.
+            Cette simulation pédagogique est non contractuelle et ne constitue pas un conseil en investissement. Vous choisissez les hypothèses, elle en tire une fourchette. Ni le taux de remplacement ni le rendement saisis ne sont des prévisions, et tout placement comporte un risque de perte en capital.
           </EnBref>
-          <Sommaire items={[["simulateur", "Le simulateur"], ["resultat", "Votre fourchette"], ["fonctionnement", "Comment fonctionne ce simulateur ?"], ["lecture", "Comment lire la fourchette obtenue ?"], ["hypotheses", "Hypothèses retenues"], ["faq", "Questions fréquentes"], ["sources", "Sources"]]} />
+          <Sommaire items={[["simulateur", "Le simulateur"], ["resultat", "Votre fourchette"], ["fonctionnement", "Comment le calcul est fait"], ["lecture", "Lire la fourchette"], ["hypotheses", "Hypothèses retenues"], ["faq", "Questions fréquentes"], ["sources", "Sources"]]} />
 
           <h2 id="simulateur">Le simulateur</h2>
           <form className="sim-form" onSubmit={(e) => e.preventDefault()} aria-label="Simulateur de retraite pour professionnel libéral">
@@ -73,15 +73,15 @@ export default function SimulateurRetraiteLiberal() {
                 <select id={idCaisse} value={caisse} onChange={(e) => setCaisse(e.target.value)}>
                   <option value="">Choisir (ou saisir un taux ci-dessous)</option>
                   {PL_S23.caisses.map((c) => (
-                    <option key={c.sigle} value={c.sigle}>{c.sigle} — {c.professions}</option>
+                    <option key={c.sigle} value={c.sigle}>{c.sigle} : {c.professions}</option>
                   ))}
                 </select>
               </span>
-              <small>Seul un repère sourcé existe pour la CARMF (cas type du COR). Pour les autres caisses, saisissez le taux de votre estimation officielle.</small>
+              <small>Nous n'avons de repère sourcé que pour la CARMF (cas type du COR). Pour les autres caisses, saisissez le taux de votre estimation officielle.</small>
             </div>
             {repere ? (
               <p className="note" role="status">
-                Repère retenu pour la CARMF : taux de remplacement net de {pc(repere.basPct)} à {pc(repere.hautPct)} ({repere.source}). Il s'agit d'un cas type, pas de votre situation.
+                Repère retenu pour la CARMF : taux de remplacement net de {pc(repere.basPct)} à {pc(repere.hautPct)} ({repere.source}). C'est un cas type, votre carrière peut donner un autre résultat.
               </p>
             ) : (
               <Champ label="Taux de remplacement estimé (%)" suffixe="%" min={0} max={100} step={0.5} value={trLibre} onChange={setTrLibre}
@@ -91,16 +91,16 @@ export default function SimulateurRetraiteLiberal() {
             <Champ label="Votre âge" suffixe="ans" min={18} max={80} value={f.age} onChange={maj("age")} aide="Entre 18 et 80 ans." erreur={err("age")} />
             <Champ label="Âge de départ envisagé" suffixe="ans" min={50} max={80} value={f.ageDepart} onChange={maj("ageDepart")} aide="Au moins égal à votre âge actuel." erreur={err("ageDepart")} />
             <Champ label="Épargne existante dédiée à la retraite (€)" suffixe="€" min={0} step={1000} value={f.epargne} onChange={maj("epargne")} aide="Indiquez 0 si vous n'en avez pas." erreur={err("epargne")} />
-            <Champ label="Rendement annuel hypothétique (%)" suffixe="%" min={-5} max={15} step={0.5} value={f.rendement} onChange={maj("rendement")} aide="Hypothèse de calcul que vous choisissez, jamais une prévision. Testez aussi une valeur prudente." erreur={err("rendement")} />
+            <Champ label="Rendement annuel hypothétique (%)" suffixe="%" min={-5} max={15} step={0.5} value={f.rendement} onChange={maj("rendement")} aide="C'est vous qui choisissez. Testez aussi une valeur prudente." erreur={err("rendement")} />
             <Champ label="Inflation annuelle hypothétique (%)" suffixe="%" min={-2} max={15} step={0.5} value={f.inflation} onChange={maj("inflation")} aide="Les résultats sont exprimés en euros d'aujourd'hui." erreur={err("inflation")} />
-            <Champ label="Niveau de revenu à maintenir (% du revenu net)" suffixe="%" min={1} max={120} value={f.objectif} onChange={maj("objectif")} aide="Objectif personnel, pas une norme." erreur={err("objectif")} />
+            <Champ label="Niveau de revenu à maintenir (% du revenu net)" suffixe="%" min={1} max={120} value={f.objectif} onChange={maj("objectif")} aide="À fixer selon le train de vie que vous voulez garder." erreur={err("objectif")} />
             <Champ label="Durée de la retraite à financer (années)" suffixe="ans" min={5} max={45} value={f.duree} onChange={maj("duree")} aide="Entre 5 et 45 ans." erreur={err("duree")} />
           </form>
 
           <h2 id="resultat">Votre fourchette</h2>
           <div aria-live="polite" role="region" aria-label="Résultat de la simulation">
             {!tr && <p>Choisissez la CARMF ou saisissez un taux de remplacement estimé pour afficher le résultat. Tant que ce taux manque, aucun chiffre n'est avancé.</p>}
-            {tr && r && !r.ok && <p>Certaines valeurs saisies sont à corriger (champs signalés ci-dessus) : le calcul est suspendu.</p>}
+            {tr && r && !r.ok && <p>Certaines valeurs sont à corriger dans les champs signalés ci-dessus. Le calcul reprendra ensuite.</p>}
             {tr && r?.ok && (
               <>
                 <ul>
@@ -115,35 +115,35 @@ export default function SimulateurRetraiteLiberal() {
                   )}
                 </ul>
                 <p>
-                  La borne basse combine la pension la plus élevée et un rendement supérieur de {C.ecartRendementPts} point à votre hypothèse ; la borne haute, la pension la plus faible et un rendement inférieur de {C.ecartRendementPts} point. Résultat en euros d'aujourd'hui, avant impôts et prélèvements sociaux sur l'épargne, hors frais. <strong>Estimation pédagogique, non contractuelle : ce n'est ni une prévision ni une garantie.</strong>
+                  Le bas de la fourchette suppose la pension la plus élevée et un rendement supérieur de {C.ecartRendementPts} point à votre hypothèse ; le haut, la pension la plus faible et un rendement inférieur de {C.ecartRendementPts} point. Les montants sont en euros d'aujourd'hui, avant impôts et prélèvements sociaux sur l'épargne, hors frais. <strong>Estimation pédagogique, non contractuelle : ce n'est ni une prévision ni une garantie.</strong>
                 </p>
               </>
             )}
           </div>
 
-          <h2 id="fonctionnement">Comment fonctionne ce simulateur ?</h2>
+          <h2 id="fonctionnement">Comment le calcul est fait</h2>
           <Reponse>
-            Le simulateur applique un taux de remplacement à votre revenu pour estimer la pension, la compare au revenu que vous souhaitez conserver, puis calcule le capital qui financerait cet écart et le versement mensuel pour le constituer. Chaque résultat est une fourchette, calculée en euros constants avec vos hypothèses de rendement et d'inflation.</Reponse>
+            Votre revenu multiplié par le taux de remplacement donne la pension. Le simulateur la compare au revenu que vous voulez garder, calcule le capital capable de financer la différence, puis le versement mensuel pour le réunir. Tout est en euros constants, avec vos hypothèses de rendement et d'inflation, et sous forme de fourchette.</Reponse>
           <p>
-            Pour comprendre le taux de remplacement, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />. Pour les règles de chaque régime, voir <LienPL slug="cotisations-retraite-liberaux-regimes" /> et <LienPL slug="comparatif-caisses-retraite-liberaux" />. Pour un tour d'horizon général de la capitalisation, le <Link to="/simulateur-retraite">simulateur général du site</Link> propose une autre approche. Les autres outils et guides de l'espace sont réunis dans le <Link to="/professions-liberales">hub des professions libérales</Link>, et le <Link to="/bilan-retraite">bilan retraite</Link> permet de confronter ces ordres de grandeur à vos relevés.
+            Le taux de remplacement est expliqué dans <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />, et les règles de chaque régime dans <LienPL slug="cotisations-retraite-liberaux-regimes" /> et <LienPL slug="comparatif-caisses-retraite-liberaux" />. Le <Link to="/simulateur-retraite">simulateur général du site</Link> procède autrement, avec un score et des scénarios. Vous trouverez les autres outils et guides dans l'<Link to="/professions-liberales">espace des professions libérales</Link>. Pour reprendre ces chiffres avec vos relevés, il y a le <Link to="/bilan-retraite">bilan retraite</Link>.
           </p>
 
-          <h2 id="lecture">Comment lire la fourchette obtenue ?</h2>
+          <h2 id="lecture">Lire la fourchette</h2>
           <Reponse>
-            La fourchette traduit l'incertitude sur la pension et sur les rendements : ses bornes ne sont pas des scénarios « pessimiste » et « optimiste » garantis, et la réalité peut en sortir. Un effort d'épargne affiché n'est pas une recommandation : il suppose des versements réguliers, un rendement non garanti et un risque de perte en capital.</Reponse>
+            Plus la fourchette est large, plus le résultat dépend de la pension et du rendement, que personne ne connaît d'avance. La réalité peut tomber en dehors des deux bornes. L'effort d'épargne affiché n'est pas une recommandation : il suppose des versements réguliers et un rendement qui n'est pas garanti, avec un risque de perte en capital.</Reponse>
           <p>
-            Selon l'enveloppe choisie, les frais, la fiscalité et la disponibilité des fonds diffèrent : voir <LienPL slug="per-madelin-liberaux" /> et <LienPL slug="comparatif-per-assurance-vie-scpi-liberaux" />. Pour confronter ces ordres de grandeur à votre situation, un <LienPL slug="offre-bilan-retraite-professions-liberales">bilan retraite pour professionnel libéral</LienPL> permet d'examiner votre dossier.
+            Il reste à choisir où verser cette épargne. Les frais, l'impôt et la disponibilité de l'argent ne sont pas les mêmes d'un placement à l'autre : voyez <LienPL slug="per-madelin-liberaux" /> et <LienPL slug="comparatif-per-assurance-vie-scpi-liberaux" />. Pour un calcul fondé sur vos vrais relevés, nous proposons un <LienPL slug="offre-bilan-retraite-professions-liberales">bilan retraite pour professionnel libéral</LienPL>.
           </p>
 
           <h2 id="hypotheses">Hypothèses retenues</h2>
           <ul>
-            <li>Taux de remplacement : cas type de médecin du COR pour la CARMF ; pour toute autre caisse, valeur saisie par vos soins, avec une marge de ± {C.margeTauxLibrePts} points.</li>
-            <li>Rendement : choisi par vous, variation de ± {C.ecartRendementPts} point pour la fourchette ; le rendement réel est déduit de l'inflation saisie.</li>
-            <li>Versements mensuels constants en euros d'aujourd'hui, effectués en fin de mois, jusqu'à l'âge de départ ; capital épuisé à la fin de la durée de retraite indiquée.</li>
-            <li>Valeurs préremplies (revenu de {euros(d.revenuNetMensuel)} net par mois, {d.age} ans, départ à {d.ageDepart} ans, rendement de {d.rendementPct} %, inflation de {d.inflationPct} %, objectif de {d.objectifPct} % du revenu, {d.dureeRetraiteAns} ans de retraite) : simples exemples pédagogiques à remplacer par les vôtres. Elles ne sont ni des prévisions ni des recommandations, et le rendement prérempli en particulier ne doit jamais être lu comme un rendement attendu.</li>
-            <li>Calcul : modèle simplifié, où les intérêts de l'épargne existante sont composés une fois par an et où les versements mensuels sont supposés réalisés en fin de mois.</li>
-            <li>Repère CARMF : il reprend un cas type du COR (génération 1960, médecin) ; il décrit ce cas type et non la situation de chaque médecin, dont la pension dépend de sa carrière et de ses revenus.</li>
-            <li>Ne sont pas pris en compte : frais, impôts et prélèvements sociaux, évolution de la valeur des points, trimestres manquants, majorations, réversion, autres revenus du foyer.</li>
+            <li>Taux de remplacement : pour la CARMF, cas type de médecin du COR ; pour toute autre caisse, la valeur que vous saisissez, avec une marge de ± {C.margeTauxLibrePts} points.</li>
+            <li>Rendement : celui que vous choisissez, à ± {C.ecartRendementPts} point pour la fourchette ; l'inflation saisie en est déduite.</li>
+            <li>Versements mensuels constants en euros d'aujourd'hui, en fin de mois, jusqu'à l'âge de départ. Le capital est épuisé à la fin de la durée de retraite indiquée.</li>
+            <li>Valeurs préremplies : revenu de {euros(d.revenuNetMensuel)} net par mois, {d.age} ans, départ à {d.ageDepart} ans, rendement de {d.rendementPct} %, inflation de {d.inflationPct} %, objectif de {d.objectifPct} % du revenu, {d.dureeRetraiteAns} ans de retraite. Ce sont des exemples, à remplacer par vos chiffres. Le rendement prérempli, en particulier, n'est pas un rendement attendu.</li>
+            <li>Modèle simplifié : les intérêts de l'épargne existante sont composés une fois par an.</li>
+            <li>Repère CARMF : cas type du COR (génération 1960, médecin). La pension d'un médecin donné dépend de sa carrière et de ses revenus.</li>
+            <li>Le calcul laisse de côté les frais, les impôts et prélèvements sociaux, l'évolution de la valeur des points, les trimestres manquants, les majorations, la réversion et les autres revenus du foyer.</li>
           </ul>
 
           <EncadreConformitePL>
@@ -166,7 +166,7 @@ export default function SimulateurRetraiteLiberal() {
           <AuthorBox />
         </div>
       </section>
-      <CtaBanner title="Un échange de 15 minutes pour situer votre retraite de professionnel libéral." />
+      <CtaBanner title="Ce résultat vous surprend ? Comparons-le à vos relevés de caisse en 15 minutes." />
     </>
   );
 }

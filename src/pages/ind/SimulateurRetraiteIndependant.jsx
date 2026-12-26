@@ -82,13 +82,13 @@ export default function SimulateurRetraiteIndependant() {
 
   return (
     <>
-      <EnTeteInd h1={meta.h1} sub="Un outil pédagogique pour situer, en fourchette, l'écart entre votre revenu actuel et votre retraite estimée selon votre statut, puis l'effort d'épargne mensuel qui pourrait le combler, selon vos propres hypothèses." />
+      <EnTeteInd h1={meta.h1} sub="Artisan, commerçant, micro-entrepreneur, gérant ou président de SASU : choisissez votre statut, entrez votre revenu, et voyez quelle pension en attendre et combien épargner pour garder votre niveau de vie." />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            Cette simulation pédagogique est non contractuelle et ne constitue pas un conseil en investissement. Faute de taux de remplacement officiel pour les indépendants non libéraux, la pension est estimée par les formules des régimes (paramètres 2026, revenu constant sur la carrière), ou à partir du taux que vous saisissez. Rien n'est une prévision, et tout placement comporte un risque de perte en capital.
+            Cette simulation pédagogique est non contractuelle et ne constitue pas un conseil en investissement. Il n'existe pas de taux de remplacement officiel pour les indépendants non libéraux. La pension est donc calculée avec les formules des régimes (paramètres 2026, revenu constant sur la carrière), ou avec le taux que vous saisissez. Rien n'est une prévision, et tout placement comporte un risque de perte en capital.
           </EnBref>
-          <Sommaire items={[["simulateur", "Le simulateur"], ["resultat", "Votre fourchette"], ["estimation", "Comment la pension est-elle estimée ?"], ["statuts", "Que change le statut dans le calcul ?"], ["lecture", "Comment lire la fourchette obtenue ?"], ["limites", "Que ne prend pas en compte ce simulateur ?"], ["ecart", "Que faire d'un écart constaté ?"], ["hypotheses", "Hypothèses retenues"], ["faq", "Questions fréquentes"], ["sources", "Sources"]]} />
+          <Sommaire items={[["simulateur", "Le simulateur"], ["resultat", "Votre fourchette"], ["estimation", "D'où vient la pension affichée"], ["statuts", "Ce que le statut change au calcul"], ["lecture", "Que vaut la fourchette ?"], ["limites", "Ce que le simulateur ne sait pas de vous"], ["ecart", "Vous constatez un écart : que faire ?"], ["hypotheses", "Hypothèses retenues"], ["faq", "Questions fréquentes"], ["sources", "Sources"]]} />
 
           <h2 id="simulateur">Le simulateur</h2>
           <form className="sim-form" onSubmit={(e) => e.preventDefault()} aria-label="Simulateur de retraite pour indépendant">
@@ -99,7 +99,7 @@ export default function SimulateurRetraiteIndependant() {
                   {STATUTS.map(([v, l]) => <option key={v} value={v}>{l}</option>)}
                 </select>
               </span>
-              <small>Le statut détermine le régime de retraite et la formule d'estimation.</small>
+              <small>Il détermine votre régime de retraite et la formule appliquée.</small>
             </div>
             {statut === "micro" && (
               <div className="sim-champ">
@@ -132,16 +132,16 @@ export default function SimulateurRetraiteIndependant() {
             <Champ label="Votre âge" suffixe="ans" min={18} max={80} value={f.age} onChange={maj("age")} aide="Entre 18 et 80 ans." erreur={err("age")} />
             <Champ label="Âge de départ envisagé" suffixe="ans" min={50} max={80} value={f.ageDepart} onChange={maj("ageDepart")} aide="Au moins égal à votre âge actuel." erreur={err("ageDepart")} />
             <Champ label="Épargne existante dédiée à la retraite (€)" suffixe="€" min={0} step={1000} value={f.epargne} onChange={maj("epargne")} aide="Indiquez 0 si vous n'en avez pas." erreur={err("epargne")} />
-            <Champ label="Rendement annuel hypothétique (%)" suffixe="%" min={-5} max={15} step={0.5} value={f.rendement} onChange={maj("rendement")} aide="Hypothèse de calcul que vous choisissez, jamais une prévision. Testez aussi une valeur prudente." erreur={err("rendement")} />
+            <Champ label="Rendement annuel hypothétique (%)" suffixe="%" min={-5} max={15} step={0.5} value={f.rendement} onChange={maj("rendement")} aide="Une hypothèse à faire varier. Essayez aussi une valeur prudente." erreur={err("rendement")} />
             <Champ label="Inflation annuelle hypothétique (%)" suffixe="%" min={-2} max={15} step={0.5} value={f.inflation} onChange={maj("inflation")} aide="Les résultats sont exprimés en euros d'aujourd'hui." erreur={err("inflation")} />
-            <Champ label="Niveau de revenu à maintenir (% du revenu de référence)" suffixe="%" min={1} max={120} value={f.objectif} onChange={maj("objectif")} aide="Objectif personnel, pas une norme." erreur={err("objectif")} />
+            <Champ label="Niveau de revenu à maintenir (% du revenu de référence)" suffixe="%" min={1} max={120} value={f.objectif} onChange={maj("objectif")} aide="La part de votre revenu actuel que vous voulez conserver." erreur={err("objectif")} />
             <Champ label="Durée de la retraite à financer (années)" suffixe="ans" min={5} max={45} value={f.duree} onChange={maj("duree")} aide="Entre 5 et 45 ans." erreur={err("duree")} />
           </form>
 
           <h2 id="resultat">Votre fourchette</h2>
           <div aria-live="polite" role="region" aria-label="Résultat de la simulation">
             {libreManquant && <p>Saisissez un taux de remplacement compris entre 0 et 100 % pour afficher le résultat. Tant que ce taux manque, aucun chiffre n'est avancé.</p>}
-            {!r.ok && !libreManquant && <p>Certaines valeurs saisies sont à corriger (champs signalés ci-dessus) : le calcul est suspendu.</p>}
+            {!r.ok && !libreManquant && <p>Certaines valeurs sont à corriger dans les champs signalés ci-dessus. Le calcul reprendra ensuite.</p>}
             {r.ok && (
               <>
                 <ul>
@@ -162,58 +162,58 @@ export default function SimulateurRetraiteIndependant() {
                   )}
                 </ul>
                 <p>
-                  La borne basse combine la pension la plus élevée et un rendement supérieur de {PL_S30.ecartRendementPts} point à votre hypothèse ; la borne haute, la pension la plus faible et un rendement inférieur de {PL_S30.ecartRendementPts} point. Résultat en euros d'aujourd'hui, pension brute avant prélèvements sociaux et impôt, avant fiscalité et frais de l'épargne. {r.source === "formule" && "L'estimation par formule suppose un revenu constant et une carrière à taux plein : elle peut s'écarter sensiblement d'une carrière réelle. "}<strong>Estimation pédagogique, non contractuelle : ce n'est ni une prévision ni une garantie.</strong>
+                  La borne basse suppose la pension la plus élevée et un rendement supérieur de {PL_S30.ecartRendementPts} point à votre hypothèse ; la borne haute, la pension la plus faible et un rendement inférieur de {PL_S30.ecartRendementPts} point. Les montants sont en euros d'aujourd'hui. La pension est brute, avant prélèvements sociaux et impôt, et l'épargne est comptée avant fiscalité et frais. {r.source === "formule" && "L'estimation par formule suppose un revenu constant et une carrière à taux plein : elle peut s'écarter sensiblement d'une carrière réelle. "}<strong>Estimation pédagogique, non contractuelle : ce n'est ni une prévision ni une garantie.</strong>
                 </p>
               </>
             )}
           </div>
 
-          <h2 id="estimation">Comment la pension est-elle estimée ?</h2>
+          <h2 id="estimation">D'où vient la pension affichée</h2>
           <Reponse>
-            Le simulateur applique les formules des régimes aux paramètres 2026 : pension de base égale à {PARAMS.tauxPleinPct} % du revenu annuel moyen plafonné, proratisée sur {PARAMS.dureeRequise} trimestres, plus les points de retraite complémentaire acquis chaque année. Le taux de remplacement est le rapport entre cette pension brute et votre revenu, sans décote ni surcote.</Reponse>
+            La retraite de base vaut {PARAMS.tauxPleinPct} % du revenu annuel moyen plafonné, au prorata des trimestres sur {PARAMS.dureeRequise}. S'y ajoutent les points de retraite complémentaire acquis chaque année. Les paramètres sont ceux de 2026. Le taux de remplacement divise cette pension brute par votre revenu, sans décote ni surcote.</Reponse>
           <Definition terme="Taux de remplacement">Rapport entre la pension perçue à la retraite et le revenu d'activité d'avant, exprimé en pourcentage ; ici, pension brute estimée sur revenu professionnel de référence.</Definition>
           <p>
-            Aucun taux de remplacement officiel n'existe pour les artisans, commerçants et micro-entrepreneurs : le COR ne publie pas de cas type pour ces statuts (repères de pension moyenne dans <LienInd slug="pension-moyenne-taux-remplacement-independants" />). Le calcul de l'exemple pédagogique de cette page repose sur un revenu annuel de {euros(IND_S18.exempleRevenuAnnuel)} maintenu {C.defauts.annees} ans : ce n'est pas un cas moyen. Avec un revenu constant sur une carrière complète, le taux obtenu par formule peut ressortir plus élevé que les pensions observées, car les carrières réelles comportent des années de revenu faible, des interruptions et des trimestres manquants : lisez-le comme un ordre de grandeur haut, à confronter à votre relevé de carrière. Le fonctionnement des deux étages de retraite est détaillé dans <LienInd slug="regime-ssi-base-complementaire-independants" />.
+            Le COR ne publie pas de cas type pour les artisans, les commerçants et les micro-entrepreneurs, et il n'existe donc aucun taux de remplacement officiel pour eux (des repères de pension moyenne figurent dans <LienInd slug="pension-moyenne-taux-remplacement-independants" />). L'exemple prérempli prend un revenu annuel de {euros(IND_S18.exempleRevenuAnnuel)} maintenu {C.defauts.annees} ans : ce n'est pas un cas moyen. Le taux obtenu peut être plus élevé que les pensions observées, car une carrière réelle compte des années de revenu faible, des interruptions et des trimestres manquants. Lisez-le comme une estimation haute et comparez-le à votre relevé de carrière. Le fonctionnement des deux étages de retraite est détaillé dans <LienInd slug="regime-ssi-base-complementaire-independants" />.
           </p>
 
-          <h2 id="statuts">Que change le statut dans le calcul ?</h2>
+          <h2 id="statuts">Ce que le statut change au calcul</h2>
           <Reponse>
-            Artisans, commerçants et gérants majoritaires relèvent de la même formule : retraite de base et retraite complémentaire des indépendants, calculées sur le revenu cotisé. Le micro-entrepreneur est calculé à partir du chiffre d'affaires et de la part du forfait affectée à la retraite. Le dirigeant assimilé salarié relève du régime général et de l'Agirc-Arrco, sur sa seule rémunération.</Reponse>
+            Artisans, commerçants et gérants majoritaires partagent la même formule, base et complémentaire des indépendants, sur le revenu cotisé. Pour un micro-entrepreneur, on part du chiffre d'affaires et de la part du forfait qui va à la retraite. Un dirigeant assimilé salarié dépend du régime général et de l'Agirc-Arrco, sur sa seule rémunération.</Reponse>
           <p>
-            Ces différences, et leurs effets sur le coût des cotisations, sont comparées dans <LienInd slug="comparatif-statuts-retraite-independants" />. Le simulateur n'en déduit aucun classement : à droits égaux, le coût des cotisations diffère d'un statut à l'autre, ce que l'outil ne mesure pas.
+            N'en concluez pas qu'un statut est meilleur qu'un autre. À droits égaux, les cotisations ne coûtent pas la même chose, et l'outil ne le mesure pas. La comparaison complète se trouve dans <LienInd slug="comparatif-statuts-retraite-independants" />.
           </p>
 
-          <h2 id="lecture">Comment lire la fourchette obtenue ?</h2>
+          <h2 id="lecture">Que vaut la fourchette ?</h2>
           <Reponse>
-            La fourchette traduit l'incertitude sur la pension et sur les rendements : une marge de {PL_S30.margeTauxLibrePts} points sur le taux de remplacement, {PL_S30.ecartRendementPts} point sur le rendement. Ses bornes ne sont pas des scénarios garantis. Un effort d'épargne affiché n'est pas une recommandation : il suppose un rendement non garanti et un risque de perte en capital.</Reponse>
+            Elle applique une marge de {PL_S30.margeTauxLibrePts} points au taux de remplacement et de {PL_S30.ecartRendementPts} point au rendement. Votre résultat réel peut en sortir, dans un sens comme dans l'autre. L'effort d'épargne affiché n'est pas une recommandation : il suppose un rendement non garanti et un risque de perte en capital.</Reponse>
           <p>
-            Selon l'enveloppe choisie, les frais, la fiscalité et la disponibilité des fonds diffèrent : voir <LienInd slug="per-madelin-tns-independants" /> et <LienInd slug="comparatif-per-assurance-vie-scpi-independants" />.
+            Un PER, une assurance-vie et des SCPI n'ont ni les mêmes frais, ni la même fiscalité, ni la même disponibilité : voyez <LienInd slug="per-madelin-tns-independants" /> et <LienInd slug="comparatif-per-assurance-vie-scpi-independants" />.
           </p>
 
-          <h2 id="limites">Que ne prend pas en compte ce simulateur ?</h2>
+          <h2 id="limites">Ce que le simulateur ne sait pas de vous</h2>
           <Reponse>
-            Le simulateur ignore votre relevé de carrière réel : variations de revenu, trimestres issus d'autres régimes, majorations pour enfants, décote ou surcote, rachat de trimestres, réversion, évolution de la valeur du point et autres revenus du foyer. Il suppose un revenu constant sur la carrière. L'estimation de votre régime, via Info-retraite, reste la référence pour votre pension.</Reponse>
+            Il ne connaît pas votre relevé de carrière : revenus en dents de scie, trimestres d'autres régimes, majorations pour enfants, décote ou surcote, rachat de trimestres. Il ignore aussi la réversion, l'évolution de la valeur du point et les autres revenus du foyer. L'estimation de votre régime, sur Info-retraite, reste la référence.</Reponse>
 
-          <h2 id="ecart">Que faire d'un écart constaté ?</h2>
+          <h2 id="ecart">Vous constatez un écart : que faire ?</h2>
           <Reponse>
-            Un écart ne dicte aucune décision. Selon la situation, il peut conduire à vérifier ses droits, à examiner un rachat de trimestres, la déduction fiscale des versements ou des enveloppes d'épargne dont les frais, la fiscalité et la disponibilité diffèrent. Chacune comporte des risques et des contreparties à comparer avant tout choix.</Reponse>
+            Commencez par vérifier vos droits sur votre relevé. Selon ce que vous y trouvez, regardez ensuite un rachat de trimestres, la déduction fiscale des versements ou une épargne complémentaire. Chaque solution a ses frais, sa fiscalité, ses risques et ses délais pour récupérer l'argent : comparez-les avant de vous engager.</Reponse>
           <p>
-            Pour confronter ces ordres de grandeur à votre dossier, un <LienInd slug="offre-bilan-retraite-independants">bilan retraite pour indépendant</LienInd> permet d'examiner votre situation. Le hub <Link to="/independants">retraite des indépendants</Link>, le <Link to="/bilan-retraite">bilan retraite</Link>, le <Link to="/simulateur-retraite">simulateur général du site</Link> et le guide <Link to="/guide/estimer-sa-pension-retraite-taux-de-remplacement">pour estimer sa pension</Link> proposent d'autres angles. La marge de ± {PL_S30.margeTauxLibrePts} points et l'écart de {PL_S30.ecartRendementPts} point de rendement sont des conventions pédagogiques, non sourcées par un organisme officiel.
+            Un <LienInd slug="offre-bilan-retraite-independants">bilan retraite pour indépendant</LienInd> refait ce calcul avec votre vrai parcours ; la page <Link to="/bilan-retraite">bilan retraite</Link> explique comment prendre rendez-vous. Vous pouvez aussi continuer seul, avec l'espace <Link to="/independants">retraite des indépendants</Link>, le <Link to="/simulateur-retraite">simulateur général du site</Link> et le guide <Link to="/guide/estimer-sa-pension-retraite-taux-de-remplacement">pour estimer sa pension</Link>. La marge de ± {PL_S30.margeTauxLibrePts} points et l'écart de {PL_S30.ecartRendementPts} point de rendement sont des choix de notre part, aucun organisme officiel ne les publie.
           </p>
 
           <h2 id="hypotheses">Hypothèses retenues</h2>
           <ul>
             <li>Paramètres {C.annee} : taux plein de {PARAMS.tauxPleinPct} %, durée requise de {PARAMS.dureeRequise} trimestres, revenu annuel moyen plafonné à {euros(PARAMS.plafondRam)} (PASS), valeur de service du point RCI de {String(PARAMS.valeurServicePointRci).replace(".", ",")} € ; Agirc-Arrco : valeur de service du point de {String(AGIRC_ARRCO.valeurServicePoint).replace(".", ",")} €.</li>
-            <li>Valeurs 2026 du point de retraite complémentaire à actualiser à chaque revalorisation. Revenu constant, en euros d'aujourd'hui, pendant le nombre d'années indiqué ; un trimestre validé par tranche de {euros(PARAMS.revenuTrimestre)} de revenu annuel, dans la limite de {PARAMS.trimestresMaxAn} par an ; liquidation supposée au taux plein.</li>
-            <li>Taux de remplacement : estimé ou saisi, avec une marge de ± {PL_S30.margeTauxLibrePts} points ; rendement choisi par vous, variation de ± {PL_S30.ecartRendementPts} point, rendement réel déduit de l'inflation saisie.</li>
-            <li>Versements mensuels constants en euros d'aujourd'hui, en fin de mois, jusqu'à l'âge de départ ; capital épuisé à la fin de la durée de retraite indiquée.</li>
+            <li>Le revenu est constant, en euros d'aujourd'hui, pendant le nombre d'années indiqué. Un trimestre est validé par tranche de {euros(PARAMS.revenuTrimestre)} de revenu annuel, dans la limite de {PARAMS.trimestresMaxAn} par an, et le départ est supposé au taux plein. Les valeurs 2026 du point de retraite complémentaire sont à actualiser à chaque revalorisation.</li>
+            <li>Taux de remplacement estimé ou saisi, avec une marge de ± {PL_S30.margeTauxLibrePts} points. Rendement choisi par vous, à ± {PL_S30.ecartRendementPts} point, inflation déduite.</li>
+            <li>Versements mensuels constants en euros d'aujourd'hui, en fin de mois, jusqu'à l'âge de départ. Le capital est épuisé à la fin de la durée de retraite indiquée.</li>
             <li>Non pris en compte : frais, impôts et prélèvements sociaux, évolution de la valeur des points, trimestres manquants, majorations, réversion, autres revenus du foyer.</li>
           </ul>
 
           <ARetenir points={[
-            "Aucun taux de remplacement officiel n'existe pour ces statuts : le simulateur l'estime par formule, ou utilise celui que vous saisissez.",
-            "Le résultat est une fourchette pédagogique, en euros d'aujourd'hui, jamais une prévision ni une garantie.",
-            "L'estimation officielle de votre régime (Info-retraite) fait foi pour votre pension ; tout placement comporte un risque de perte en capital.",
+            "Vérifiez d'abord le revenu à saisir : chiffre d'affaires pour un micro-entrepreneur, salaire brut pour un président de SASU, revenu cotisé pour les autres.",
+            "Avec un revenu constant sur toute la carrière, le résultat est plutôt optimiste.",
+            "Pour votre pension, c'est l'estimation officielle d'Info-retraite qui fait foi.",
           ]} />
           <EncadreConformiteInd>
             Simulation pédagogique, non contractuelle, qui ne constitue pas un conseil en investissement ni une recommandation personnalisée. Les résultats dépendent d'hypothèses que vous choisissez et ne sont ni des prévisions ni des garanties. Tout placement comporte un risque de perte partielle ou totale du capital, et les performances passées ne préjugent pas des performances futures. Pour votre pension, l'estimation de votre régime fait foi.
@@ -237,7 +237,7 @@ export default function SimulateurRetraiteIndependant() {
           <AuthorBox />
         </div>
       </section>
-      <CtaBanner title="Un échange de 15 minutes pour situer votre retraite d'indépendant." />
+      <CtaBanner title="Votre parcours est plus compliqué qu'un revenu constant ? Parlons-en 15 minutes." />
     </>
   );
 }

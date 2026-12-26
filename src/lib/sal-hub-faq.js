@@ -7,11 +7,11 @@ export const FAQ_SAL_HUB = [
   },
   {
     q: "Quelle différence entre un cadre et un non-cadre pour la retraite ?",
-    a: "La retraite de base suit les mêmes règles. La différence vient surtout de la complémentaire : les cadres cotisent sur une part de salaire plus élevée, de sorte que la retraite complémentaire pèse davantage dans leur pension totale. L'écart avec le dernier revenu, en pourcentage, dépend du niveau de salaire, de la carrière et des primes. Nos guides détaillent les deux situations.",
+    a: "La retraite de base suit les mêmes règles. La différence vient surtout de la complémentaire : les cadres cotisent sur une part de salaire plus élevée, de sorte que la retraite complémentaire pèse davantage dans leur pension totale. L'écart avec le dernier revenu, en pourcentage, dépend du niveau de salaire, de la carrière et des primes.",
   },
   {
     q: "Qu'est-ce que le PER collectif et en quoi diffère-t-il du PER individuel ?",
-    a: "Le PER collectif est mis en place par l'entreprise, qui peut l'alimenter par l'intéressement, la participation et un abondement. Le PER individuel est ouvert librement par le salarié, qui choisit son contrat. Les deux relèvent du même cadre légal de l'épargne retraite, avec des règles de versement, de déblocage et de fiscalité à comparer avant tout choix.",
+    a: "Le PER collectif est mis en place par l'entreprise, qui peut l'alimenter par l'intéressement, la participation et un abondement. Le PER individuel est ouvert librement par le salarié, qui choisit son contrat. Tous deux suivent le même cadre légal de l'épargne retraite. Comparez les règles de versement, de déblocage et d'imposition avant de choisir.",
   },
   {
     q: "Que devient mon épargne salariale quand je quitte mon entreprise ?",
@@ -19,7 +19,7 @@ export const FAQ_SAL_HUB = [
   },
   {
     q: "Un salarié a-t-il intérêt à épargner en plus de ses pensions ?",
-    a: "Cela dépend de l'écart entre la pension estimée et le revenu souhaité, de l'horizon de départ, de la fiscalité personnelle et de la tolérance au risque. Épargner comporte des contreparties : blocage, frais, fluctuation de la valeur et perte en capital possible. Estimez d'abord la pension à partir du relevé de carrière, puis mesurez l'écart.",
+    a: "Oui, si la pension estimée est nettement inférieure au revenu souhaité et qu'il reste assez d'années avant le départ. Estimez-la d'abord à partir de votre relevé de carrière. Le choix du placement tient ensuite à votre tranche d'imposition et au risque accepté : l'argent peut être bloqué, les frais s'accumulent et une perte en capital est possible.",
   },
   {
     q: "Cet espace délivre-t-il un conseil personnalisé ?",

@@ -13,9 +13,9 @@ export const ETAPES_HUB = [
   {
     id: "comprendre",
     num: 1,
-    titre: "Comprendre ce que la répartition couvre — et ce qu'elle ne couvre pas",
+    titre: "Comprendre ce que la pension couvrira",
     intro:
-      "Avant d'épargner, on lit sa carrière, on estime sa pension et on mesure l'écart avec le niveau de vie visé. C'est cet écart, et non une peur, qui fixe l'objectif de la capitalisation.",
+      "Avant d'épargner, vérifiez votre relevé de carrière et estimez votre pension. L'écart avec le niveau de vie que vous visez donne la somme à financer vous-même.",
     liens: [
       "/guide/preparer-sa-retraite-guide-complet",
       "/guide/estimer-sa-pension-retraite-taux-de-remplacement",
@@ -45,9 +45,9 @@ export const ETAPES_HUB = [
   {
     id: "mesurer",
     num: 2,
-    titre: "Chiffrer l'objectif : capital, effort mensuel, horizon",
+    titre: "Chiffrer l'objectif : capital, effort mensuel, durée",
     intro:
-      "Combien viser, combien mettre de côté chaque mois et sur combien d'années : des ordres de grandeur avec hypothèses affichées, jamais une promesse.",
+      "Quel capital viser, combien mettre de côté chaque mois et pendant combien d'années. Les hypothèses de calcul sont affichées, et les montants restent des estimations.",
     liens: [
       "/simulateur-retraite",
       "/guide/combien-faut-il-epargner-pour-la-retraite",
@@ -64,9 +64,9 @@ export const ETAPES_HUB = [
   {
     id: "comparer",
     num: 3,
-    titre: "Comparer les briques : PER, assurance-vie, PEA, immobilier",
+    titre: "Comparer les placements : PER, assurance-vie, PEA, immobilier",
     intro:
-      "Chaque enveloppe répond à un besoin différent (fiscalité, liquidité, transmission, risque). Les comparatifs ci-dessous mettent les contreparties à côté des avantages.",
+      "Payer moins d'impôt, garder son argent disponible, transmettre, limiter le risque : aucun placement ne fait tout à la fois. Ces comparatifs donnent aussi les défauts de chacun.",
     liens: [
       "/strategies",
       "/guide/meilleure-enveloppe-retraite",
@@ -101,9 +101,9 @@ export const ETAPES_HUB = [
   {
     id: "couts-risques",
     num: 4,
-    titre: "Regarder les coûts et les risques en face",
+    titre: "Vérifier les coûts et les risques",
     intro:
-      "Frais, supports, fiscalité, liquidité, perte en capital : ce qui réduit le résultat net d'une retraite par capitalisation, et comment auditer un contrat existant.",
+      "Frais, impôt, argent bloqué, perte en capital : ce qui réduit la somme que vous toucherez, et comment vérifier un contrat déjà ouvert.",
     liens: [
       "/guide-audit-assurance-vie",
       "/guide/pourquoi-votre-assurance-vie-rapporte-peu",
@@ -155,7 +155,7 @@ export const ETAPES_HUB = [
     num: 5,
     titre: "Mettre en place : ouvrir, transférer, alimenter",
     intro:
-      "Les démarches concrètes, enveloppe par enveloppe : pièces, délais, frais, déclaration fiscale.",
+      "Les démarches contrat par contrat : pièces à fournir, délais, frais, déclaration fiscale.",
     liens: [
       "/guide/ouvrir-un-per-etapes-documents-delais",
       "/guide/transferer-son-per-frais-demarche",
@@ -183,7 +183,7 @@ export const ETAPES_HUB = [
     num: 6,
     titre: "Décaisser : transformer un capital en revenus",
     intro:
-      "Construire un capital et en tirer un revenu durable sont deux disciplines : ordre des retraits, rente ou retraits programmés, fiscalité de sortie.",
+      "Quel compte vider en premier, rente ou retraits programmés, combien d'impôt à la sortie : les choix à faire pour que le capital dure.",
     liens: [
       "/strategies/decumulation",
       "/guide/ordre-de-decaissement-retraite",
@@ -211,7 +211,7 @@ export const ETAPES_HUB = [
     num: 7,
     titre: "Partir : démarches, impôts et activité en retraite",
     intro:
-      "Le jour du départ : demande de pension, déclaration, prélèvements, cumul emploi-retraite, retraite progressive.",
+      "Demander sa pension, la déclarer, comprendre les prélèvements, et continuer à travailler un peu si on le souhaite (cumul emploi-retraite, retraite progressive).",
     liens: [
       "/guide/demande-de-retraite-demarches-calendrier",
       "/guide/declarer-pension-de-retraite-impots-abattement",
@@ -228,7 +228,7 @@ export const ETAPES_HUB = [
     num: 8,
     titre: "Protéger son conjoint et transmettre",
     intro:
-      "Réversion, clause bénéficiaire, donation, assurance-vie après 70 ans : organiser ce qui reste.",
+      "Réversion, clause bénéficiaire, donation, assurance-vie après 70 ans : ce que touchera votre conjoint et ce qui reviendra à vos enfants.",
     liens: [
       "/guide/epargne-retraite-en-couple-et-transmission",
       "/guide/pension-de-reversion-conditions-demarche",
@@ -242,7 +242,7 @@ export const PROFILS_HUB = [
   {
     id: "cadre",
     titre: "Cadre du privé",
-    texte: "Pension du régime général et Agirc-Arrco souvent inférieure au dernier salaire, TMI élevée, épargne salariale à mobiliser.",
+    texte: "Pension de base et Agirc-Arrco sont souvent inférieures au dernier salaire. Avec une TMI élevée, la déduction du PER pèse davantage, et l'épargne salariale peut servir.",
     liens: [
       "/guide/retraite-complementaire-agirc-arrco-cadres-calcul",
       "/guide/retraite-cadre-ou-fonctionnaire-comparaison",
@@ -254,7 +254,7 @@ export const PROFILS_HUB = [
   {
     id: "fonctionnaire",
     titre: "Fonctionnaire",
-    texte: "Pension calculée sur le traitement indiciaire hors primes : l'écart se creuse quand la part de primes est élevée.",
+    texte: "La pension est calculée sur le traitement indiciaire, hors primes. Plus vos primes sont élevées, plus l'écart se creuse.",
     liens: [
       "/guide/retraite-fonctionnaires-completer",
       "/guide/retraite-cadre-ou-fonctionnaire-comparaison",
@@ -266,7 +266,7 @@ export const PROFILS_HUB = [
   {
     id: "independant",
     titre: "Indépendant",
-    texte: "Régimes obligatoires propres aux indépendants et revenus parfois irréguliers : la part à financer soi-même est à mesurer avec soin.",
+    texte: "Des régimes obligatoires à part et des revenus parfois irréguliers : commencez par mesurer ce que vos cotisations vous donneront.",
     liens: [
       "/guide/retraite-independants-per-ou-madelin",
       "/guide/combien-faut-il-epargner-pour-la-retraite",
@@ -286,8 +286,8 @@ export const PROFILS_HUB = [
   },
   {
     id: "30-40",
-    titre: "30-40 ans : le temps pour allié",
-    texte: "Horizon de 25 à 35 ans : l'effort mensuel est plus léger et les frais pèsent plus longtemps.",
+    titre: "30-40 ans : commencer tôt",
+    texte: "Avec 25 à 35 ans devant vous, l'effort mensuel est plus léger. Les frais, eux, pèsent plus longtemps.",
     liens: [
       "/guide/preparer-sa-retraite-a-40-ans",
       "/guide/combien-epargner-par-mois-pour-la-retraite-selon-age",
@@ -298,7 +298,7 @@ export const PROFILS_HUB = [
   {
     id: "50-60",
     titre: "50-60 ans : rattraper et sécuriser",
-    texte: "Horizon plus court : on arbitre entre rattrapage, protection du capital et préparation de la sortie.",
+    texte: "Il reste moins de temps : il faut à la fois rattraper le retard, protéger le capital déjà constitué et préparer la sortie.",
     liens: [
       "/guide/preparer-sa-retraite-a-50-ans",
       "/guide/assurance-vie-fonds-euros-ou-uc-a-55-ans",
@@ -312,7 +312,7 @@ export const PROFILS_HUB = [
   {
     id: "etranger",
     titre: "Carrière à l'étranger ou frontalière",
-    texte: "Plusieurs pays, plusieurs pensions, fiscalité à coordonner.",
+    texte: "Plusieurs pays, donc plusieurs pensions à demander et des impôts à coordonner.",
     liens: [
       "/guide/retraite-a-l-etranger-pension-impot-demarches",
       "/guide/retraite-frontalier-demande-pensions-plusieurs-pays",
@@ -325,22 +325,22 @@ export const PROFILS_HUB = [
 export const FAQ_HUB = [
   {
     q: "Qu'est-ce qu'une retraite par capitalisation ?",
-    a: "C'est un revenu futur financé par une épargne que vous constituez vous-même puis transformez en revenus au moment de la retraite, par exemple via un PER, une assurance-vie ou un PEA. Elle diffère de la répartition, où les cotisations actuelles financent les pensions actuelles.",
+    a: "Vous épargnez pendant votre vie active, par exemple sur un PER, une assurance-vie ou un PEA, puis vous transformez cette épargne en revenus à la retraite. Dans la répartition, au contraire, les cotisations d'aujourd'hui financent les pensions d'aujourd'hui.",
   },
   {
     q: "La capitalisation remplace-t-elle la retraite par répartition ?",
-    a: "Non : pour un salarié ou un fonctionnaire en France, les régimes obligatoires restent la base de la pension. Une démarche par capitalisation vient les compléter, avec un objectif de revenu supplémentaire qui dépend de l'effort d'épargne, de l'horizon et des marchés.",
+    a: "Non. Pour un salarié ou un fonctionnaire en France, les régimes obligatoires restent la base de la pension. L'épargne personnelle s'y ajoute. Le revenu qu'elle procurera dépend des sommes versées, du nombre d'années et des marchés.",
   },
   {
     q: "Par où commencer ?",
-    a: "Par le relevé de carrière et l'estimation de la pension, pour mesurer l'écart avec le revenu visé. Ensuite on fixe un objectif et un horizon, on compare les enveloppes, puis on met en place un versement régulier. Le simulateur du site permet de chiffrer ces ordres de grandeur.",
+    a: "Par votre relevé de carrière et l'estimation de votre pension, pour mesurer l'écart avec le revenu visé. Fixez ensuite un objectif et une date, comparez les placements, puis mettez en place un versement régulier. Le simulateur du site donne une première estimation des montants.",
   },
   {
     q: "Quels sont les risques d'une retraite par capitalisation ?",
-    a: "Perte en capital sur les supports non garantis, variations de marché au moment de la sortie, inflation, frais qui réduisent le rendement net, durée de vie plus longue que prévu, blocage de l'épargne selon l'enveloppe et évolution possible des règles fiscales.",
+    a: "Vous pouvez perdre du capital sur les supports non garantis, surtout si les marchés baissent au moment de la sortie. L'inflation et les frais réduisent le rendement net. Il faut aussi compter avec une vie plus longue que prévu, le blocage de l'épargne sur certains contrats et l'évolution possible des règles fiscales.",
   },
   {
     q: "Peut-on construire un capital retraite à 50 ans ?",
-    a: "Oui, avec un horizon plus court et donc un effort mensuel plus élevé pour un même objectif. Les guides « préparer sa retraite à 50 ans » et « rachat de trimestres ou PER » comparent les leviers disponibles, y compris travailler un peu plus longtemps.",
+    a: "Oui, avec un horizon plus court et donc un effort mensuel plus élevé pour un même objectif. Les guides « préparer sa retraite à 50 ans » et « rachat de trimestres ou PER » comparent les solutions possibles, y compris travailler un peu plus longtemps.",
   },
 ];

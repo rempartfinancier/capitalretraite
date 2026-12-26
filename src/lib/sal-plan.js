@@ -32,9 +32,9 @@ export const SAL_TYPES = {
 };
 
 export const SAL_FAMILLES = [
-  { id: "situation", titre: "Votre situation de salarié", intro: "Cadre, non-cadre, carrière à temps partiel ou hachée, CDD et intérim, cadre dirigeant, salarié proche de la retraite, contrat d'entreprise de type article 83 : chaque situation a ses droits et ses leviers d'épargne." },
+  { id: "situation", titre: "Votre situation de salarié", intro: "Cadre, non-cadre, carrière à temps partiel ou hachée, CDD et intérim, cadre dirigeant, salarié proche de la retraite, contrat d'entreprise de type article 83 : chaque situation a ses droits et ses possibilités d'épargne." },
   { id: "transverse", titre: "Les sujets communs à tous les salariés", intro: "Régime général et Agirc-Arrco, PER individuel, PER collectif et épargne salariale, déduction fiscale, rachat de trimestres, carrière longue, cumul emploi-retraite, calendrier de préparation, réformes, pension moyenne et simulateur." },
-  { id: "comparatif", titre: "Comparer", intro: "Des tableaux pour comparer les formes de PER et les enveloppes d'épargne, avec leurs limites." },
+  { id: "comparatif", titre: "Comparer", intro: "Des tableaux pour comparer les formes de PER et les autres placements, avec leurs limites." },
   { id: "offre", titre: "Se faire accompagner", intro: "Les accompagnements proposés par EXP Capital aux salariés : bilan retraite, audit des contrats, préparation du départ." },
 ];
 
