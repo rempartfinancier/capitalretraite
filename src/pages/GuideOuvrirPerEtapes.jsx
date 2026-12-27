@@ -67,11 +67,10 @@ export default function GuideOuvrirPerEtapes() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · PER</span>
+          <span className="eyebrow">Guide PER</span>
           <h1>Ouvrir un PER : étapes, documents, délais et pièges</h1>
           <p className="sub">
-            En ligne, à 60 ans ou à la retraite : la démarche pas à pas, les pièces à fournir, les
-            frais d'entrée et les erreurs à éviter. Mis à jour en {maj}.
+            En ligne, à 60 ans ou à la retraite : les étapes, les pièces à fournir, les frais d'entrée et les erreurs à éviter. Mis à jour en {maj}.
           </p>
         </div>
       </section>
@@ -81,12 +80,8 @@ export default function GuideOuvrirPerEtapes() {
             <p>
               <strong>L'essentiel :</strong> ouvrir un plan d'épargne retraite (PER) se fait en une
               semaine ou deux, le plus souvent en ligne, avec une pièce d'identité, un justificatif
-              de domicile, un RIB et un questionnaire de profil investisseur. Le choix qui compte
-              n'est pas la paperasse, mais le type de PER (assurantiel ou compte-titres), les frais
-              d'entrée et de gestion, et la certitude de ne pas avoir besoin de l'argent avant la
-              retraite. Exemple illustratif : {euros(V)} versés avec une TMI de {pct(tmi)} génèrent
-              environ {euros(economie)} d'économie d'impôt, mais cet avantage se paie plus tard
-              par une imposition à la sortie.
+              de domicile, un RIB et un questionnaire de profil investisseur. La paperasse est simple. Prenez plutôt le temps de choisir le type de PER (assurantiel ou compte-titres), de comparer les frais d'entrée et de gestion, et de vous assurer que vous n'aurez pas besoin de l'argent avant la retraite. Par exemple, {euros(V)} versés avec une TMI de {pct(tmi)} génèrent
+              environ {euros(economie)} d'économie d'impôt, mais vous serez imposé à la sortie.
             </p>
           </div>
 
@@ -103,35 +98,25 @@ export default function GuideOuvrirPerEtapes() {
               <li><a href="#pieges">Quels pièges éviter à l'ouverture ?</a></li>
               <li><a href="#checklist">Check-list avant de signer</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">En résumé</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Beaucoup de gens décident d'ouvrir un PER un soir de décembre, devant le simulateur
-            d'une banque, sans avoir lu une seule ligne des conditions générales. Le bouton « souscrire »
-            est à deux clics, la réduction d'impôt s'affiche en gros, et les questions pratiques
-            (où va l'argent, quand peut-on le récupérer, combien cela coûte) arrivent après la
-            signature. Ce guide inverse l'ordre : il décrit la démarche, puis les choix à faire
-            avant de la lancer.
+            Beaucoup de PER s'ouvrent un soir de décembre, devant le simulateur d'une banque. La réduction d'impôt s'affiche en gros, et les questions pratiques (où va l'argent, quand peut-on le récupérer, combien cela coûte) arrivent après la signature. Mieux vaut les poser avant.
           </p>
           <p>
-            Prenons un profil illustratif, sans lien avec un cas réel : un salarié de 52 ans,
+            Prenons un cas fictif : un salarié de 52 ans,
             imposé dans la tranche à {pct(tmi)}, qui veut ouvrir un PER avant la fin de l'année.
             Il hésite entre le PER de sa banque et une offre en ligne, ne sait pas quelles pièces
-            préparer et se demande s'il pourra récupérer l'argent en cas de coup dur. Ce guide
-            répond à ces trois questions ; pour savoir <em>si</em> le PER est adapté à votre
-            situation, voyez d'abord{" "}
+            préparer et se demande s'il pourra récupérer l'argent en cas de coup dur. Pour savoir <em>si</em> le PER vous convient, voyez d'abord{" "}
             <a href="/guide/faut-il-ouvrir-un-per">notre guide « Faut-il ouvrir un PER ? »</a>.
           </p>
 
           <h2 id="conditions">Quelles conditions pour ouvrir un PER, et à quel âge ?</h2>
           <p>
-            Il n'existe pas de condition d'âge minimal « de retraite » pour ouvrir un PER : toute
-            personne, salariée, indépendante, fonctionnaire ou sans emploi, peut en
-            ouvrir un, et chacun peut en détenir plusieurs. Il n'y a pas non plus d'âge maximal
-            d'ouverture, mais les versements volontaires cessent d'être déductibles à partir de{" "}
+            Salarié, indépendant, fonctionnaire ou sans emploi : tout le monde peut ouvrir un PER, et même en détenir plusieurs. Il n'y a pas non plus d'âge maximal, mais les versements volontaires cessent d'être déductibles à partir de{" "}
             {ageFinDeduction} ans depuis le 1er janvier 2026 (voir{" "}
             <a href="/guide/plafond-per-versement-avant-31-decembre-2026">
               notre guide sur le plafond de déduction
@@ -195,9 +180,7 @@ export default function GuideOuvrirPerEtapes() {
             </table>
           </div>
           <p>
-            Aucune de ces colonnes ne dit quel PER est « le meilleur » : cela dépend de votre
-            horizon, de votre tolérance aux pertes et des frais réels. Pour comparer des critères
-            plutôt que des noms, voyez{" "}
+            L'assurantiel convient si vous voulez une part garantie, le compte-titres si vous acceptez des pertes temporaires et avez du temps devant vous. Dans les deux cas, regardez les frais réels. Les critères sont détaillés dans{" "}
             <a href="/guide/quel-est-le-meilleur-per">notre guide sur le choix d'un PER</a>.
           </p>
 
@@ -221,8 +204,7 @@ export default function GuideOuvrirPerEtapes() {
             </li>
             <li>
               <strong>Répondre au questionnaire de profil investisseur</strong> (connaissance des
-              marchés, tolérance au risque, horizon). Répondez sincèrement : le questionnaire
-              vous protège d'abord.
+              marchés, tolérance au risque, horizon). Répondez sincèrement : il sert à vous éviter un placement trop risqué pour vous.
             </li>
             <li>
               <strong>Téléverser les pièces</strong> (voir la liste plus bas) et signer
@@ -268,8 +250,7 @@ export default function GuideOuvrirPerEtapes() {
 
           <h2 id="delais">Combien de temps faut-il pour ouvrir un PER ?</h2>
           <p>
-            Aucun délai légal d'ouverture n'est fixé : il dépend de l'organisme. Comptez en
-            pratique quelques jours à quelques semaines, le temps de vérifier les pièces, de
+            La loi ne fixe pas de délai. Comptez quelques jours à quelques semaines, le temps de vérifier les pièces, de
             valider la conformité et de recevoir le premier virement. Si le versement doit être
             déduit de l'année en cours, ne vous y prenez pas à la dernière semaine de
             décembre : c'est la date d'encaissement du versement, et non celle de la demande,
@@ -286,7 +267,7 @@ export default function GuideOuvrirPerEtapes() {
             {pct(FRAIS_TYPES.contratInternet.entree.max)} sur certaines offres en ligne jusqu'à{" "}
             {pct(FRAIS_TYPES.contratBancaireTraditionnel.entree.min)} à{" "}
             {pct(FRAIS_TYPES.contratBancaireTraditionnel.entree.max)} dans les réseaux bancaires
-            traditionnels (ordres de grandeur, à vérifier contrat par contrat). Le versement
+            traditionnels (ordres de grandeur). Le versement
             initial minimum est lui aussi propre à chaque offre : certains acceptent des
             montants modestes avec versements programmés. Pour la structure complète des
             coûts, voir{" "}
@@ -294,7 +275,7 @@ export default function GuideOuvrirPerEtapes() {
           </p>
           <div className="note">
             <p>
-              Exemple illustratif, sans lien avec une offre réelle : pour un versement initial de{" "}
+              Exemple fictif : un versement initial de{" "}
               {euros(V)}, une TMI de {pct(tmi)}.
             </p>
           </div>
@@ -338,11 +319,9 @@ export default function GuideOuvrirPerEtapes() {
           </div>
           <p>
             Les frais d'entrée de {pct(fraisEntreeHaute)} coûtent {euros(fraisHaute)} ici, soit{" "}
-            {pct(r2((fraisHaute / economie) * 100))} de l'économie d'impôt. L'économie
-            d'impôt n'est pas un gain : elle est compensée par l'imposition des versements
-            déduits à la sortie, comme le détaille{" "}
+            {pct(r2((fraisHaute / economie) * 100))} de l'économie d'impôt. Et cette économie sera en partie reprise, puisque les versements déduits sont imposés à la sortie, comme l'explique{" "}
             <a href="/guide/fiscalite-sortie-per">notre guide sur la fiscalité de la sortie</a>.
-            Elle est donc à comparer à votre TMI à la retraite, pas à zéro.
+            Vous y gagnez si votre TMI à la retraite est plus basse qu'aujourd'hui.
           </p>
 
           <h2 id="cas">Ouvrir un PER à 60 ans ou à la retraite : est-ce utile ?</h2>
@@ -350,15 +329,13 @@ export default function GuideOuvrirPerEtapes() {
             Ouvrir un PER à 60 ans reste possible, avec un horizon de blocage court, souvent de
             quatre à six ans. L'avantage dépend alors surtout de votre TMI actuelle comparée à
             celle que vous aurez à la retraite : si elle est élevée aujourd'hui et plus faible
-            demain, la déduction a du sens ; sinon, d'autres enveloppes comme l'assurance-vie
-            conservent plus de souplesse. Notre{" "}
+            demain, la déduction a du sens ; sinon, l'assurance-vie laisse plus de souplesse. Notre{" "}
             <a href="/guide/per-ou-assurance-vie-selon-age-et-tmi">comparaison PER ou assurance-vie selon l'âge et la TMI</a>{" "}
-            donne la grille de lecture.
+            donne les repères par tranche.
           </p>
           <p>
             Une fois à la retraite, vous pouvez toujours ouvrir un PER, mais le plafond de
-            déduction se réduit en général au plancher, faute de revenus d'activité. L'intérêt
-            tient alors à des cas précis : une TMI élevée liée à des revenus fonciers, des
+            déduction se réduit en général au plancher, faute de revenus d'activité. Il reste alors quelques cas où c'est intéressant : une TMI élevée liée à des revenus fonciers, des
             dividendes ou un cumul emploi-retraite, ou un versement exceptionnel (indemnité,
             vente). Le déblocage avant la sortie reste très encadré : voyez{" "}
             <a href="/guide/deblocage-anticipe-per">les cas de déblocage anticipé</a>.
@@ -403,7 +380,7 @@ export default function GuideOuvrirPerEtapes() {
             <li>Ai-je les pièces demandées et un virement possible depuis un compte à mon nom ?</li>
           </ol>
 
-          <h2 id="quand">Quand ouvrir un PER vaut-il le coup, et quand éviter ?</h2>
+          <h2 id="quand">Quand ouvrir un PER, et quand s'abstenir ?</h2>
           <div className="table-scroll">
             <table>
               <thead>
@@ -437,10 +414,7 @@ export default function GuideOuvrirPerEtapes() {
 
           <h3>Comment ouvrir un PER en ligne ?</h3>
           <p>
-            Il suffit de choisir une offre, de remplir le formulaire d'ouverture, de répondre au
-            questionnaire de profil, de téléverser vos pièces, de signer électroniquement et
-            d'effectuer un premier virement. L'ensemble prend en général moins d'une heure si
-            les documents sont prêts.
+            Choisissez une offre, remplissez le formulaire d'ouverture, répondez au questionnaire de profil, téléversez vos pièces, signez électroniquement et faites un premier virement. Avec les documents sous la main, cela prend en général moins d'une heure.
           </p>
 
           <h3>Peut-on ouvrir un PER à 60 ans ?</h3>
@@ -453,8 +427,7 @@ export default function GuideOuvrirPerEtapes() {
           <h3>Peut-on ouvrir un PER à la retraite ?</h3>
           <p>
             Oui, mais le plafond de déduction se limite en général au plancher de{" "}
-            {euros(plancher)} pour 2026, faute de revenus d'activité. Cela peut rester pertinent
-            en cas de TMI élevée ou de versement exceptionnel, au cas par cas.
+            {euros(plancher)} pour 2026, faute de revenus d'activité. Cela reste intéressant si votre TMI est élevée ou si vous avez une somme exceptionnelle à verser.
           </p>
 
           <h3>Quels documents faut-il pour ouvrir un PER ?</h3>
@@ -475,15 +448,13 @@ export default function GuideOuvrirPerEtapes() {
           <p>
             Ils vont de {pct(FRAIS_TYPES.contratInternet.entree.max)} sur certaines offres en
             ligne à {pct(FRAIS_TYPES.contratBancaireTraditionnel.entree.max)} dans certains
-            réseaux traditionnels, hors frais de gestion annuels (ordres de grandeur, à
-            vérifier).
+            réseaux traditionnels, hors frais de gestion annuels.
           </p>
 
           <h3>PER assurantiel ou PER compte-titres : lequel choisir ?</h3>
           <p>
             L'assurantiel permet un fonds en euros, le compte-titres donne accès à des titres et
-            des ETF sans garantie. Le choix dépend de votre tolérance au risque et de votre
-            horizon.
+            des ETF sans garantie. Le premier convient aux profils prudents, le second à ceux qui ont du temps et supportent les baisses.
           </p>
 
           <h3>Peut-on récupérer l'argent d'un PER avant la retraite ?</h3>
@@ -501,26 +472,20 @@ export default function GuideOuvrirPerEtapes() {
             imposées à la sortie selon le barème de l'époque, qui peut être moins favorable.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">En résumé</h2>
           <p>
-            Ouvrir un PER est administrativement simple et, justement pour cela, souvent fait
-            trop vite. La bonne séquence est : vérifier que l'argent peut rester bloqué, comparer
-            la TMI d'aujourd'hui à celle de la retraite, choisir un type de PER cohérent avec son
-            profil, puis comparer les frais. Dans l'exemple de ce guide, {euros(fraisHaute)} de
+            Un PER s'ouvre facilement, et souvent trop vite. Vérifiez d'abord que votre argent peut rester bloqué. Comparez ensuite votre TMI d'aujourd'hui à celle de la retraite, choisissez le type de PER, puis regardez les frais. Dans l'exemple de ce guide, {euros(fraisHaute)} de
             frais d'entrée sur {euros(V)} n'annulent pas l'économie d'impôt de {euros(economie)},
             mais ils s'ajoutent à des frais de gestion qui se paient chaque année.
           </p>
           <p>
-            Pour poursuivre : si vous détenez déjà un PER chez un autre organisme,{" "}
+            Si vous détenez déjà un PER chez un autre organisme,{" "}
             <a href="/guide/transferer-son-per-frais-demarche">le guide sur le transfert</a>{" "}
             explique comment changer sans perdre vos droits ; pour planifier la sortie,{" "}
-            <a href="/guide/liquider-son-per-a-la-retraite-demarche">celui sur la liquidation</a>{" "}
-            décrit la démarche. Une vue d'ensemble du dispositif figure sur{" "}
+            <a href="/guide/liquider-son-per-a-la-retraite-demarche">celui sur la liquidation</a>{" "} vous guidera. Pour la vue d'ensemble, voyez{" "}
             <a href="/strategies/per">notre page stratégie PER</a>, et le{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> aide à situer l'effort
-            d'épargne. Pour poser le cadre global avec un interlocuteur,{" "}
-            <a href="/bilan-retraite">le bilan retraite gratuit de 15 minutes</a> est un point de
-            départ.
+            <a href="/simulateur-retraite">simulateur de retraite</a> chiffre l'effort d'épargne. Et pour en parler avec quelqu'un,{" "}
+            <a href="/bilan-retraite">le bilan retraite gratuit de 15 minutes</a> est là pour cela.
           </p>
 
           <h2 id="aller-plus-loin">Pour aller plus loin</h2>
@@ -566,7 +531,7 @@ export default function GuideOuvrirPerEtapes() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Ouvrir un PER est simple. Savoir s'il vous convient demande un vrai point d'ensemble." />
+      <CtaBanner title="Vous hésitez à ouvrir un PER ? Parlons-en." />
     </>
   );
 }

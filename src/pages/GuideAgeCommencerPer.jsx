@@ -5,12 +5,10 @@ export default function GuideAgeCommencerPer() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide — réponse franche</span>
-          <h1>À quel âge ouvrir un PER ? Le plus tôt possible — mais pas n'importe comment</h1>
+          <span className="eyebrow">Guide PER</span>
+          <h1>À quel âge ouvrir un PER ? Tôt, mais pas avant tout le reste</h1>
           <p className="sub">
-            Ce n'est pas nécessairement « trop tard » à 50 ans : la déduction fiscale y est souvent
-            plus sensible qu'en début de carrière, mais le capital reste bloqué et non garanti.
-            Repères, conditions et limites.
+            À 50 ans, il n'est pas trop tard : la déduction fiscale y rapporte souvent plus qu'en début de carrière. Mais l'argent reste bloqué, et le capital n'est pas garanti.
           </p>
         </div>
       </section>
@@ -19,15 +17,7 @@ export default function GuideAgeCommencerPer() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> il n'y a pas d'âge « trop tard » pour ouvrir un PER —
-              y compris passé 50 ou 60 ans, à condition que la tranche marginale d'imposition
-              actuelle rende la déduction significative et qu'une épargne de précaution soit déjà
-              constituée, puisque les sommes versées restent bloquées jusqu'au départ à la
-              retraite (sauf cas de déblocage anticipé). Avant 35 ans, le PER vient généralement
-              après ces fondations. Entre 50 et 60 ans, il devient souvent particulièrement
-              pertinent. Au-delà de 60 ans, l'ouverture reste possible mais se calcule au cas par
-              cas. Dans tous les cas, la question qui compte n'est pas l'âge en tant que tel, mais
-              le triplet TMI actuelle / TMI anticipée à la retraite / besoin de liquidité.
+              <strong>L'essentiel :</strong> vous pouvez ouvrir un PER à tout âge, y compris après 50 ou 60 ans. Deux conditions comptent davantage : une tranche marginale d'imposition (TMI) assez haute pour que la déduction en vaille la peine, et une épargne de précaution déjà constituée, puisque l'argent est bloqué jusqu'à la retraite sauf cas de déblocage anticipé. Avant 35 ans, mieux vaut généralement commencer par cette épargne. Entre 50 et 60 ans, le PER devient souvent particulièrement intéressant. Après 60 ans, c'est encore possible, mais le calcul se fait au cas par cas.
             </p>
           </div>
 
@@ -36,74 +26,52 @@ export default function GuideAgeCommencerPer() {
             Le plus tôt possible <em>dès que deux conditions sont réunies</em> : une tranche
             marginale d'imposition qui rend la déduction significative (30 % et au-delà, la
             question se pose sérieusement), et une épargne de précaution déjà constituée, car les
-            sommes versées seront bloquées. Avant cela, un PER ouvert « pour faire bien » est
-            souvent un PEA ou une assurance-vie qui s'ignore.
+            sommes versées seront bloquées. Tant que ces deux conditions ne sont pas remplies, un PEA ou une assurance-vie vous rendra souvent de meilleurs services.
           </p>
 
-          <h2>Pourquoi le temps joue double</h2>
+          <h2>Ce que l'on gagne à commencer tôt</h2>
           <p>
-            Ouvrir tôt cumule deux effets : davantage d'années de capitalisation, et davantage
-            d'années de déduction fiscale — chaque exercice fiscal apporte son plafond de
-            déduction, et les plafonds non utilisés des trois années précédentes restent
-            mobilisables. Commencer à 40 ans plutôt qu'à 50, c'est dix plafonds annuels de plus,
-            indépendamment de toute performance des marchés. Pour savoir ce que vaut précisément
-            ce plafond et jusqu'à quand il se reporte,{" "}
+            Votre argent est placé plus longtemps, et vous disposez de plus d'années de déduction : chacune apporte son plafond, et ceux que vous n'avez pas utilisés les trois années précédentes restent disponibles. Commencer à 40 ans plutôt qu'à 50 vous donne dix plafonds annuels de plus, quoi que fassent les marchés. Pour connaître le montant de ce plafond et sa durée de report,{" "}
             <a href="/guide/plafond-per-versement-avant-31-decembre-2026">
               notre guide sur le plafond du PER et les versements de fin d'année
             </a>{" "}
             détaille le calcul et la ligne à lire sur l'avis d'impôt.
           </p>
 
-          <h2>Déconstruisons le « c'est trop tard à 50 ans »</h2>
+          <h2>Pourquoi 50 ans n'est pas trop tard</h2>
           <p>
-            C'est l'idée reçue la plus coûteuse sur le sujet, et elle est fausse pour trois raisons :
+            Beaucoup d'épargnants renoncent en pensant avoir raté le coche. Trois raisons de refaire le calcul :
           </p>
           <ul>
             <li>
-              <strong>Cela peut souvent correspondre à l'âge de la TMI la plus élevée de la
-              carrière.</strong> Entre 50 et 62 ans, les revenus atteignent fréquemment leur
-              sommet — enfants partis, carrière au plateau — même si ce n'est ni systématique ni
-              universel : cela dépend entièrement de votre propre trajectoire de revenus, pas d'un
-              seuil d'âge générique. Quand c'est le cas, chaque euro versé est déduit à la tranche
-              la plus haute de toute votre vie professionnelle : mécaniquement, c'est là que la
-              déduction rapporte le plus.
+              <strong>Votre TMI est peut-être à son plus haut.</strong> Entre 50 et 62 ans, les revenus atteignent fréquemment leur sommet. Ce n'est ni systématique ni universel : regardez votre propre trajectoire de revenus. Mais si c'est votre cas, chaque euro versé est déduit à la tranche la plus haute de votre vie professionnelle, et c'est là que la déduction rapporte le plus.
             </li>
             <li>
               <strong>L'horizon n'est pas si court.</strong> Un PER ouvert à 52 ans peut vivre 12
-              ans avant la retraite, puis continuer à se valoriser pendant la phase de sortie
-              fractionnée — soit potentiellement 20 ans d'existence.
+              ans avant la retraite, puis rester investi pendant que vous retirez l'argent par fractions. Cela peut faire 20 ans en tout.
             </li>
             <li>
-              <strong>Le blocage devient un faux problème.</strong> À 55 ans, l'échéance de
-              déblocage est proche : la contrainte de liquidité, principal défaut du PER, s'efface
-              d'elle-même.
+              <strong>Le blocage pèse moins.</strong> Le principal défaut du PER est de bloquer l'argent jusqu'à la retraite. À 55 ans, cette date est proche.
             </li>
           </ul>
 
-          <h2>Les nuances qui comptent</h2>
-          <h3>À TMI 11 %, l'urgence n'existe pas</h3>
+          <h2>Trois cas où il faut y regarder à deux fois</h2>
+          <h3>À TMI 11 %, rien ne presse</h3>
           <p>
-            La déduction rapporte peu, et la fiscalité de sortie peut la neutraliser. À ce niveau
-            d'imposition, d'autres enveloppes offrent plus de souplesse pour un résultat net
-            comparable — le PER redeviendra pertinent si vos revenus progressent.
+            La déduction rapporte peu, et la fiscalité de sortie peut la neutraliser. À ce niveau d'imposition, une assurance-vie ou un PEA vous laisse plus de liberté pour un résultat net comparable. Vous reviendrez au PER si vos revenus progressent.
           </p>
           <h3>Très tôt (moins de 35 ans) : oui, mais après le reste</h3>
           <p>
-            Épargne de précaution, projet immobilier, PEA pour prendre date : le PER vient
-            généralement après ces fondations, sauf TMI déjà élevée.
+            L'épargne de précaution, le projet immobilier et l'ouverture d'un PEA pour prendre date passent généralement avant, sauf si votre TMI est déjà élevée.
           </p>
           <h3>Très tard (au-delà de 60 ans) : au cas par cas</h3>
           <p>
-            Verser à 61 ans pour déduire, puis sortir de manière fractionnée à partir de 64, peut
-            rester pertinent à TMI élevée — mais la fenêtre se calcule finement, notamment au
-            regard de la fiscalité de sortie.
+            Verser à 61 ans pour déduire, puis sortir de manière fractionnée à partir de 64, peut rester intéressant à TMI élevée. La fenêtre est courte : comparez l'impôt économisé à l'entrée et celui que vous paierez à la sortie avant de verser.
           </p>
 
-          <h2>Le PER selon votre tranche d'âge, en un coup d'œil</h2>
+          <h2>Le PER selon votre tranche d'âge</h2>
           <p>
-            Cette synthèse reprend, tranche par tranche, ce qui vient d'être détaillé plus haut —
-            à lire comme une grille de repères, pas comme un verdict définitif : votre TMI et votre
-            besoin de liquidité pèsent toujours plus que votre âge en tant que tel.
+            Ce sont des repères : votre TMI et votre besoin d'argent disponible pèsent toujours plus que votre âge.
           </p>
           <div className="table-scroll">
             <table>
@@ -141,10 +109,7 @@ export default function GuideAgeCommencerPer() {
                 <tr>
                   <td>50-60 ans</td>
                   <td>
-                    Peut souvent correspondre au pic de TMI de la carrière ; l'horizon avant et
-                    pendant la retraite reste substantiel (potentiellement 20 ans en comptant la
-                    phase de sortie fractionnée) ; le blocage devient un faux problème à mesure que
-                    l'échéance de déblocage approche
+                    TMI souvent au plus haut de la carrière ; encore du temps devant soi (potentiellement 20 ans en comptant la sortie fractionnée) ; un blocage de plus en plus court
                   </td>
                   <td>
                     Moins d'années restantes pour lisser d'éventuels à-coups de marché avant la
@@ -155,41 +120,30 @@ export default function GuideAgeCommencerPer() {
                 <tr>
                   <td>Plus de 60 ans</td>
                   <td>
-                    Reste possible et parfois pertinent : verser pour déduire, puis sortir de
-                    manière fractionnée quelques années plus tard
+                    Verser pour déduire, puis sortir de manière fractionnée quelques années plus tard
                   </td>
                   <td>
-                    Fenêtre de calcul plus étroite ; la fiscalité de sortie doit être vérifiée
-                    finement avant de verser ; pertinent surtout à TMI élevée
+                    Peu de temps entre l'entrée et la sortie ; fiscalité de sortie à chiffrer avant de verser ; intéressant surtout à TMI élevée
                   </td>
-                  <td>À évaluer au cas par cas, avec un calcul dédié</td>
+                  <td>Au cas par cas, calcul à l'appui</td>
                 </tr>
               </tbody>
             </table>
           </div>
 
-          <h2>La vraie question n'est pas l'âge</h2>
+          <h2>Les trois critères à regarder avant l'âge</h2>
           <p>
-            C'est le triplet TMI actuelle / TMI anticipée à la retraite / besoin de liquidité. Un
-            PER se justifie quand la première est élevée, la deuxième plus faible, et la troisième
-            couverte par ailleurs. À 38, 50 ou 58 ans, ce raisonnement ne change pas — seuls vos
-            paramètres changent.
+            Regardez votre TMI actuelle, celle que vous attendez à la retraite et votre besoin d'argent disponible. Un PER se justifie quand la première est élevée, la deuxième plus faible, et que vous avez de quoi faire face aux imprévus ailleurs. Le raisonnement est le même à 38, 50 ou 58 ans.
           </p>
 
           <div className="note">
-            Piste de réflexion : si vous avez plus de 45 ans, une TMI d'au moins 30 % et pas encore
-            de PER, le sujet mérite au minimum un calcul sérieux. C'est typiquement l'objet d'un
-            bilan de 15 minutes.
+            Si vous avez plus de 45 ans, une TMI d'au moins 30 % et pas encore de PER, faites le calcul. Nous pouvons en parler lors d'un bilan de 15 minutes.
           </div>
 
           <h2 id="faq">Questions fréquentes</h2>
           <h3>Puis-je ouvrir un PER après 60 ans ?</h3>
           <p>
-            Oui, rien ne l'interdit. La question n'est pas de savoir si c'est possible, mais si
-            c'est pertinent dans votre cas : cela dépend surtout de votre TMI actuelle, du nombre
-            d'années restantes avant la liquidation de vos droits, et de la fiscalité de sortie
-            applicable au moment où vous récupérerez les sommes. Un calcul dédié est recommandé
-            plutôt qu'une décision par défaut.
+            Oui, rien ne l'interdit. L'intérêt dépend surtout de votre TMI actuelle, du nombre d'années restantes avant la retraite et de la fiscalité au moment où vous récupérerez l'argent. Chiffrez les trois avant de verser.
           </p>
           <h3>Le PER est-il bloqué jusqu'à quel âge ?</h3>
           <p>
@@ -198,55 +152,38 @@ export default function GuideAgeCommencerPer() {
             principale, invalidité, décès du conjoint, surendettement, expiration des droits au
             chômage, cessation d'activité non salariée à la suite d'une liquidation judiciaire),
             que détaille notre guide{" "}
-            <a href="/guide/deblocage-anticipe-per">déblocage anticipé du PER</a>. Plus le PER est
-            ouvert tard, plus cette échéance de déblocage se rapproche mécaniquement.
+            <a href="/guide/deblocage-anticipe-per">déblocage anticipé du PER</a>. Plus vous l'ouvrez tard, plus le blocage est court.
           </p>
           <h3>Est-il trop tard à 55 ans pour ouvrir un PER ?</h3>
           <p>
-            Non. À 55 ans, l'horizon avant la retraite reste généralement suffisant pour profiter
-            de plusieurs années de déduction fiscale, et l'échéance de déblocage est suffisamment
-            proche pour que la contrainte de liquidité pèse peu. C'est souvent, au contraire, l'un
-            des moments où le calcul est le plus favorable — à condition que la TMI actuelle
-            justifie la déduction.
+            Non. Il vous reste généralement plusieurs années de déduction, et la retraite est assez proche pour que le blocage pèse peu. C'est souvent l'un des moments où le calcul est le plus favorable, à condition que votre TMI actuelle justifie la déduction.
           </p>
           <h3>Faut-il attendre d'avoir une TMI élevée pour ouvrir un PER ?</h3>
           <p>
-            Pas nécessairement attendre, mais c'est un facteur déterminant : à TMI faible (autour
-            de 11 %), la déduction rapporte peu et d'autres enveloppes offrent davantage de
-            souplesse pour un résultat comparable. Le PER redevient pertinent dès que la TMI
-            progresse, quel que soit l'âge auquel cela se produit.
+            C'est le plus souvent préférable. À TMI faible (autour de 11 %), la déduction rapporte peu, et une assurance-vie ou un PEA donne un résultat comparable avec plus de souplesse. Le PER devient intéressant quand votre TMI monte, quel que soit votre âge à ce moment-là.
           </p>
           <h3>Un PER ouvert tardivement a-t-il le temps de produire des intérêts ?</h3>
           <p>
-            Oui : au-delà de la phase de versement, un PER continue généralement à se valoriser
-            pendant la phase de sortie, surtout si celle-ci est fractionnée sur plusieurs années
-            plutôt que soldée en une fois. La durée totale de vie du contrat dépasse donc souvent
-            le seul nombre d'années avant le départ à la retraite.
+            L'argent reste investi pendant la phase de sortie, surtout si vous le retirez en plusieurs années plutôt qu'en une fois. Le contrat vit donc souvent plus longtemps que les seules années qui vous séparent de la retraite. Sa valeur peut monter comme baisser selon les supports choisis.
           </p>
           <h3>Puis-je ouvrir plusieurs PER à des âges différents ?</h3>
           <p>
-            Oui, rien n'empêche de détenir plusieurs PER (individuel, voire d'anciens PER
-            d'entreprise transférés), et il est possible d'en ouvrir un nouveau à tout âge tant que
-            les conditions de versement et de plafond sont respectées. La consolidation ou non de
-            ces contrats se raisonne au cas par cas.
+            Oui. Vous pouvez détenir plusieurs PER (individuel, voire d'anciens PER d'entreprise transférés) et en ouvrir un nouveau à tout âge, dans le respect des plafonds de déduction. Avant de les regrouper, comparez leurs frais et leurs supports.
           </p>
           <h3>À quel âge dois-je commencer à réfléchir à la sortie du PER, plutôt qu'à son ouverture ?</h3>
           <p>
-            Dès que le départ à la retraite se rapproche à quelques années, généralement. La
-            question de la sortie (capital, rente, ou sortie fractionnée) a des conséquences
-            fiscales différentes selon l'option choisie et mérite d'être anticipée avant la date de
-            liquidation, pas seulement au moment d'y arriver.
+            Quelques années avant le départ. Capital, rente ou sortie fractionnée n'ont pas les mêmes conséquences fiscales, et mieux vaut avoir choisi avant de demander la liquidation.
           </p>
 
           <p>
-            Pour prolonger cette lecture : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a>, le <a href="/simulateur-retraite">simulateur de retraite</a> pour chiffrer un ordre de grandeur selon vos propres hypothèses, le <a href="/bilan-retraite">bilan retraite</a> pour faire le point sur votre situation et les espaces dédiés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+            À lire ensuite : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a>, le <a href="/simulateur-retraite">simulateur de retraite</a> pour chiffrer un ordre de grandeur selon vos propres hypothèses, le <a href="/bilan-retraite">bilan retraite</a> pour faire le point sur votre situation et les espaces dédiés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
           </p>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
 
-      <CtaBanner title="Le PER a-t-il (encore, ou déjà) du sens pour vous ?" />
+      <CtaBanner title="Le PER vous convient-il à votre âge ?" />
     </>
   );
 }

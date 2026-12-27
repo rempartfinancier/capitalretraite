@@ -49,7 +49,7 @@ export default function GuideDeblocageAnticipePer() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Le PER n'est pas totalement bloqué</span>
+          <span className="eyebrow">Guide PER</span>
           <h1>Déblocage anticipé du PER : les 6 cas, la fiscalité et les pièges</h1>
         </div>
       </section>
@@ -60,32 +60,15 @@ export default function GuideDeblocageAnticipePer() {
               <strong>L'essentiel :</strong> la loi prévoit six situations dans lesquelles un PER
               peut être débloqué avant la retraite. Cinq sont des accidents de la vie (décès du
               conjoint ou du partenaire de Pacs, invalidité, surendettement, fin des droits au
-              chômage, liquidation judiciaire d'une activité non salariée) : dans ces cas, le
-              capital sort sans impôt sur le revenu, seuls les gains supportent les prélèvements
-              sociaux. La sixième est un projet, pas un accident : l'achat de la résidence
-              principale — et c'est le seul cas où la facture fiscale peut être lourde, puisque les
-              versements déduits à l'entrée sont réintégrés à votre revenu imposable l'année du
-              retrait, en plus de l'imposition des gains. Deux points sont systématiquement mal
-              compris : les versements obligatoires d'un PER d'entreprise ne sont jamais
-              débloquables pour un achat immobilier, et un déblocage pour résidence principale mal
-              calé peut faire bondir votre tranche marginale l'année du retrait.
+              chômage, liquidation judiciaire d'une activité non salariée) : le capital sort alors sans impôt sur le revenu, et seuls les gains supportent les prélèvements sociaux. La sixième est l'achat de la résidence principale, et c'est la seule qui peut coûter cher : les versements déduits à l'entrée reviennent dans votre revenu imposable l'année du retrait, en plus de l'impôt sur les gains, et peuvent vous faire changer de tranche. À savoir aussi : les versements obligatoires d'un PER d'entreprise ne sont jamais débloquables pour un achat immobilier.
             </p>
           </div>
 
           <p>
-            « Mon argent est bloqué jusqu'à la retraite » : c'est la première objection au PER (plan
-            d'épargne retraite, l'enveloppe créée par la loi Pacte), et c'est aussi la formulation la
-            plus imprécise qui circule à son sujet. Le blocage existe bien, il est la contrepartie
-            structurelle de la déduction fiscale à l'entrée — mais il comporte six soupapes prévues
-            par le législateur, à l'article L224-4 du Code monétaire et financier.
+            « Mon argent est bloqué jusqu'à la retraite. » C'est la première objection au PER (plan d'épargne retraite, créé par la loi Pacte), et elle n'est vraie qu'en partie. Le blocage est la contrepartie de la déduction fiscale, mais l'article L224-4 du Code monétaire et financier prévoit six exceptions.
           </p>
           <p>
-            Notre analyse : connaître ces six cas ne suffit pas. Ce qui décide réellement de
-            l'opportunité d'un déblocage, c'est ce qui arrive ensuite sur votre avis d'imposition, et
-            là, les six cas ne se ressemblent pas du tout. Cinq relèvent d'un traitement volontairement
-            clément. Le sixième — celui que les épargnants envisagent le plus souvent de leur plein
-            gré — est le seul qui peut coûter cher. Cet article détaille les deux régimes, puis les
-            pièges de calendrier que nous voyons revenir le plus souvent.
+            Avant de demander un déblocage, regardez surtout l'impôt que vous paierez ensuite. Cinq cas bénéficient d'un traitement clément. Le sixième, celui que les épargnants envisagent le plus souvent de leur plein gré, est le seul qui peut coûter cher. Le calendrier compte aussi, et nous y revenons plus bas.
           </p>
 
           <div className="sommaire">
@@ -94,19 +77,18 @@ export default function GuideDeblocageAnticipePer() {
               <li><a href="#tableau">Les 6 cas et leur fiscalité, en un tableau</a></li>
               <li><a href="#accidents">Les 5 accidents de la vie : une sortie protégée</a></li>
               <li><a href="#residence">L'achat de la résidence principale : le cas à part</a></li>
-              <li><a href="#compartiments">Le piège n° 1 : tous les compartiments ne se débloquent pas</a></li>
-              <li><a href="#tmi">Le piège n° 2 : le retrait qui fait monter votre tranche</a></li>
-              <li><a href="#demarches">Les démarches concrètes et les délais</a></li>
-              <li><a href="#anticiper">Ce que cela change avant même d'ouvrir un PER</a></li>
+              <li><a href="#compartiments">Premier piège : tous les compartiments ne se débloquent pas</a></li>
+              <li><a href="#tmi">Second piège : le retrait qui fait monter votre tranche</a></li>
+              <li><a href="#demarches">Les démarches et les délais</a></li>
+              <li><a href="#anticiper">Ce qu'il faut en déduire avant d'ouvrir un PER</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">À vérifier avant de débloquer</a></li>
             </ol>
           </div>
 
           <h2 id="tableau">Les 6 cas de déblocage anticipé et leur fiscalité, en un tableau</h2>
           <p>
-            Le tableau ci-dessous résume la logique d'ensemble. Deux régimes coexistent, et la
-            colonne « capital » est celle qui fait la différence de facture.
+            Deux régimes coexistent. La différence se lit dans la colonne « capital ».
           </p>
           <div className="table-scroll">
             <table>
@@ -131,53 +113,38 @@ export default function GuideDeblocageAnticipePer() {
             </table>
           </div>
           <p>
-            Une septième situation existe, souvent oubliée parce qu'elle ne relève pas du même
-            mécanisme : le décès du titulaire lui-même. Le plan est alors dénoué au profit des
-            bénéficiaires désignés, avec ses propres règles fiscales — nous y revenons plus bas.
+            Le décès du titulaire est un cas à part. Le plan est alors dénoué au profit des bénéficiaires désignés, avec ses propres règles fiscales, que nous détaillons dans les questions fréquentes.
           </p>
 
-          <h2 id="accidents">Les 5 accidents de la vie : une sortie volontairement protégée</h2>
+          <h2 id="accidents">Les 5 accidents de la vie : une sortie protégée</h2>
           <p>
             Décès du conjoint ou du partenaire de Pacs, invalidité (celle du titulaire, de son
             conjoint ou partenaire de Pacs, ou d'un enfant), situation de surendettement, expiration
             des droits à l'assurance chômage, cessation d'une activité non salariée à la suite d'une
-            liquidation judiciaire : ces cinq situations partagent une même logique. Le législateur a
-            fait le choix de ne pas ajouter une facture fiscale à une situation déjà dégradée.
+            liquidation judiciaire : dans ces cinq situations, le législateur a voulu éviter d'ajouter un impôt à un coup dur.
           </p>
           <p>
-            Concrètement, les sommes correspondant à vos versements sortent sans être réintégrées à
+            Les sommes correspondant à vos versements sortent sans être réintégrées à
             votre revenu imposable, y compris si ces versements avaient été déduits à l'entrée. Les
             gains accumulés, eux, échappent à l'impôt sur le revenu mais restent soumis aux
             prélèvements sociaux, au taux applicable au PER, soit{" "}
-            {pct(FISCALITE.prelevementsSociaux.per)} (barème {HYPOTHESES_MAJ} —{" "}
-            {FISCALITE.prelevementsSociaux.source}).
+            {pct(FISCALITE.prelevementsSociaux.per)} (barème {HYPOTHESES_MAJ} ;{" "}
+{FISCALITE.prelevementsSociaux.source}).
           </p>
           <div className="note">
             <p>
-              Ce que cela révèle sur la nature du PER : l'enveloppe présentée comme un simple
-              placement de défiscalisation retraite est aussi, dans notre analyse, un filet de
-              sécurité familial. Le cas du décès du conjoint le montre bien — il ouvre un droit de
-              retrait immédiat et fiscalement protégé au conjoint survivant, au moment précis où la
-              trésorerie du foyer est la plus tendue. Cette dimension de protection rejoint celle
-              que nous décrivons dans notre guide{" "}
-              <a href="/guide/faut-il-ouvrir-un-per">faut-il ouvrir un PER</a>, où l'angle
-              transmission pèse souvent plus lourd que l'argument fiscal mis en avant à la vente.
+              On vend le PER pour la déduction, mais il protège aussi la famille. Au décès de son conjoint, le survivant peut retirer l'argent de son propre plan tout de suite, sans impôt sur le revenu, au moment où la trésorerie du foyer est la plus tendue. Nous développons ce point dans notre guide{" "}
+              <a href="/guide/faut-il-ouvrir-un-per">faut-il ouvrir un PER</a>.
             </p>
           </div>
           <p>
-            Une nuance importante sur l'invalidité : elle doit correspondre aux 2ᵉ ou 3ᵉ catégories
+            L'invalidité doit correspondre aux 2ᵉ ou 3ᵉ catégories
             de la Sécurité sociale, c'est-à-dire une invalidité empêchant l'exercice d'une activité
-            professionnelle. Une invalidité de 1ʳᵉ catégorie n'ouvre pas ce droit. Le périmètre
-            familial est en revanche large, puisqu'il couvre aussi les enfants — un point rarement
-            mis en avant.
+            professionnelle. Une invalidité de 1ʳᵉ catégorie n'ouvre pas ce droit. En revanche, l'invalidité d'un enfant est aussi couverte, ce que l'on sait peu.
           </p>
           <p>
-            Trois autres nuances sont fréquemment mal comprises. D'abord, le décès n'ouvre ce droit
-            que pour le conjoint marié ou le partenaire de Pacs : un concubin, même après de
-            nombreuses années de vie commune, n'y a pas droit. Ensuite, le cas « chômage » ne se
-            déclenche pas dès la perte d'un emploi, mais seulement une fois les droits à l'assurance
-            chômage entièrement épuisés — une confusion fréquente qui conduit certains épargnants à
-            solliciter un déblocage trop tôt, et à essuyer un refus du gestionnaire. Enfin, seule une
+            Trois autres points prêtent souvent à confusion. Le décès n'ouvre ce droit qu'au conjoint marié ou au partenaire de Pacs : un concubin, même après de
+            nombreuses années de vie commune, n'y a pas droit. Le cas « chômage » suppose que vos droits à l'assurance chômage soient entièrement épuisés ; si vous demandez dès la perte de votre emploi, le gestionnaire refusera. Enfin, seule une
             liquidation judiciaire de l'activité non salariée ouvre ce droit ; une procédure de
             sauvegarde ou de redressement judiciaire, tant qu'elle n'a pas abouti à une liquidation,
             ne le permet pas.
@@ -185,49 +152,34 @@ export default function GuideDeblocageAnticipePer() {
 
           <h2 id="residence">L'achat de la résidence principale : le seul cas où la facture peut être lourde</h2>
           <p>
-            Le sixième cas est d'une autre nature : ce n'est pas un accident subi, c'est un projet
-            choisi. Et le traitement fiscal s'aligne sur cette différence. Les versements déduits à
+            Un achat immobilier se choisit, et le fisc n'a pas prévu la même clémence. Les versements déduits à
             l'entrée sont réintégrés à votre revenu imposable l'année du retrait, imposés au barème
             progressif ; les gains sont imposés au prélèvement forfaitaire unique, soit{" "}
             {pct(FISCALITE.pfuIR)} d'impôt sur le revenu et{" "}
-            {pct(FISCALITE.prelevementsSociaux.per)} de prélèvements sociaux, {pct(pfuGlobalPer)} au
-            total (barème {HYPOTHESES_MAJ}, à vérifier avant toute décision, les taux étant révisés
-            à chaque loi de finances ou de financement de la Sécurité sociale).
+            {pct(FISCALITE.prelevementsSociaux.per)} de prélèvements sociaux, {pct(pfuGlobalPer)} au total (barème {HYPOTHESES_MAJ}).
           </p>
           <p>
-            Contrairement à une idée répandue, la loi n'impose pas d'être primo-accédant : un
-            propriétaire qui change de résidence principale peut également mobiliser ce cas de
-            déblocage. En revanche, trois limites sont strictes. Le bien doit devenir votre
-            résidence principale — ni résidence secondaire, ni investissement locatif. Les fonds
-            servent à financer l'acquisition, pas à rembourser un crédit déjà en place sur un bien
-            que vous détenez. Et le déblocage ne se répète pas indéfiniment : les contrats prévoient
+            Vous n'avez pas besoin d'être primo-accédant : un propriétaire qui change de résidence principale peut aussi débloquer son PER. Trois limites sont strictes, en revanche. Le bien doit devenir votre résidence principale, ce qui exclut la résidence secondaire et l'investissement locatif. L'argent doit financer l'acquisition ; il ne peut pas servir à rembourser un crédit en cours sur un bien que vous détenez. Et l'opération ne se répète pas : les contrats prévoient
             généralement une seule opération de ce type par plan, un point à faire confirmer par
             écrit à votre assureur avant d'engager quoi que ce soit.
           </p>
           <p>
-            Si votre projet immobilier est au contraire un investissement destiné à produire des
-            revenus, ce cas de déblocage ne s'applique pas — et la comparaison entre véhicules
-            (locatif direct, SCPI, sociétés foncières) relève d'une autre analyse que celle de cette
-            page. Nos guides{" "}
+            Vous voulez plutôt investir pour toucher des loyers ? Le déblocage n'est pas possible. Nos guides{" "}
             <a href="/guide/immobilier-locatif-ou-assurance-vie">immobilier locatif ou assurance-vie</a>{" "}
             et{" "}
-            <a href="/guide/per-ou-immobilier-locatif">PER ou immobilier locatif</a> posent le cadre
-            côté retraite ; pour la comparaison détaillée des véhicules immobiliers eux-mêmes, nos
-            sites partenaires{" "}
+            <a href="/guide/per-ou-immobilier-locatif">PER ou immobilier locatif</a> comparent les options pour la retraite ; pour choisir entre locatif direct, SCPI et sociétés foncières, voyez nos sites partenaires{" "}
             <a href="https://immobilierpassif.com" target="_blank" rel="noopener noreferrer">
               immobilierpassif.com
             </a>{" "}
             et{" "}
             <a href="https://scpirentable.fr" target="_blank" rel="noopener noreferrer">
               scpirentable.fr
-            </a>{" "}
-            traitent le sujet en profondeur.
+            </a>.
           </p>
 
-          <h2 id="compartiments">Le piège n° 1 : tous les compartiments d'un PER ne se débloquent pas</h2>
+          <h2 id="compartiments">Premier piège : tous les compartiments d'un PER ne se débloquent pas</h2>
           <p>
-            C'est l'erreur la plus fréquente chez les cadres qui cumulent un PER individuel et un PER
-            d'entreprise. Un PER se divise en trois compartiments, selon l'origine des sommes, et ils
+            Ce piège guette surtout les cadres qui cumulent un PER individuel et un PER d'entreprise. Un PER se divise en trois compartiments, selon l'origine des sommes, et ils
             n'obéissent pas aux mêmes règles de sortie anticipée.
           </p>
           <div className="table-scroll">
@@ -242,19 +194,19 @@ export default function GuideDeblocageAnticipePer() {
               </thead>
               <tbody>
                 <tr>
-                  <td>C1 — versements volontaires</td>
+                  <td>C1 : versements volontaires</td>
                   <td>Vos versements personnels, déduits ou non</td>
                   <td>Oui</td>
                   <td>Oui</td>
                 </tr>
                 <tr>
-                  <td>C2 — épargne salariale</td>
+                  <td>C2 : épargne salariale</td>
                   <td>Participation, intéressement, abondement, jours de CET</td>
                   <td>Oui</td>
                   <td>Oui</td>
                 </tr>
                 <tr>
-                  <td>C3 — versements obligatoires</td>
+                  <td>C3 : versements obligatoires</td>
                   <td>Cotisations obligatoires salarié et employeur d'un PER d'entreprise</td>
                   <td><strong>Non, jamais</strong></td>
                   <td>Oui</td>
@@ -263,46 +215,27 @@ export default function GuideDeblocageAnticipePer() {
             </table>
           </div>
           <p>
-            Autrement dit, un salarié qui a accumulé l'essentiel de son épargne retraite via des
-            cotisations obligatoires d'entreprise peut découvrir, au moment de boucler son plan de
-            financement immobilier, que la part réellement mobilisable est bien inférieure à
-            l'encours affiché sur son relevé. Vérifiez la ventilation par compartiment sur votre
-            relevé annuel avant d'inscrire un montant dans un plan de financement — pas après avoir
-            signé un compromis.
+            Si l'essentiel de votre épargne vient de cotisations obligatoires d'entreprise, la part disponible pour un achat sera donc bien inférieure au total affiché sur votre relevé. Regardez la répartition par compartiment sur ce relevé avant de bâtir votre plan de financement, et en tout cas avant de signer un compromis.
           </p>
 
-          <h2 id="tmi">Le piège n° 2 : le retrait qui fait monter votre tranche marginale</h2>
+          <h2 id="tmi">Second piège : le retrait qui fait monter votre tranche marginale</h2>
           <p>
-            Ce piège ne concerne que le déblocage pour résidence principale, et il est purement
-            arithmétique. Les versements déduits qui ressortent s'ajoutent à vos revenus de l'année.
+            Ce piège ne concerne que le déblocage pour résidence principale. Les versements déduits qui ressortent s'ajoutent à vos revenus de l'année.
             Un retrait significatif peut donc faire franchir une tranche du barème progressif à une
-            partie de vos revenus : l'économie d'impôt patiemment construite sur dix ou quinze ans se
-            retrouve partiellement reprise en une seule année.
+            partie de vos revenus . Vous rendez alors en une seule année une partie des économies d'impôt de dix ou quinze ans.
           </p>
           <p>
-            Notre analyse : c'est exactement le même mécanisme que celui d'une sortie en capital mal
-            fractionnée au moment de la retraite, un sujet que nous détaillons dans notre guide{" "}
-            <a href="/guide/fiscalite-sortie-per">fiscalité de sortie du PER</a>. La logique de
-            décision est identique dans les deux cas : le montant retiré et l'année du retrait sont
-            des paramètres à part entière, pas des conséquences passives du projet. Un déblocage
-            partiel, ou décalé sur une année de revenus plus faibles — un changement de poste, une
-            période d'activité réduite, l'année suivant un départ à la retraite — n'a pas le même
-            coût fiscal qu'un retrait total lors d'une année de prime exceptionnelle.
+            Le mécanisme est le même que pour une sortie en capital prise en une fois à la retraite, expliquée dans notre guide{" "}
+            <a href="/guide/fiscalite-sortie-per">fiscalité de sortie du PER</a>. Vous avez donc intérêt à choisir le montant et l'année. Un déblocage partiel, ou décalé sur une année de revenus plus faibles (changement de poste, activité réduite), coûte moins d'impôt qu'un retrait total l'année d'une prime exceptionnelle.
           </p>
           <p>
-            Une piste de réflexion, à ne pas transformer en règle générale : sur un plan de
-            financement où le PER n'est qu'une des sources d'apport possibles, comparer le coût
-            fiscal réel du déblocage au coût d'un crédit légèrement supérieur mérite d'être fait
-            avant de trancher. Selon la tranche marginale du foyer et les conditions de financement
-            du moment, l'un peut coûter sensiblement plus que l'autre — dans un sens comme dans
-            l'autre. C'est un calcul à mener sur votre situation réelle, avec les deux devis en
-            main, jamais sur une règle empruntée à quelqu'un d'autre.
+            Si le PER n'est qu'une des sources d'apport possibles, comparez aussi l'impôt du déblocage au coût d'un crédit un peu plus élevé. Selon votre tranche et les taux du moment, l'un peut coûter sensiblement plus que l'autre, dans un sens comme dans l'autre. Faites le calcul avec les deux devis en main.
           </p>
 
-          <h2 id="demarches">Les démarches concrètes et les délais</h2>
+          <h2 id="demarches">Les démarches et les délais</h2>
           <p>
             La demande se fait auprès du gestionnaire du plan (assureur ou teneur de compte), jamais
-            auprès de l'administration fiscale. Le dossier comprend systématiquement un formulaire de
+            auprès de l'administration fiscale. Le dossier comprend toujours un formulaire de
             demande de déblocage anticipé fourni par l'établissement, une pièce d'identité, un relevé
             d'identité bancaire, et le justificatif propre au cas invoqué : compromis ou acte
             authentique de vente pour la résidence principale, notification de la Sécurité sociale
@@ -311,30 +244,18 @@ export default function GuideDeblocageAnticipePer() {
           </p>
           <p>
             Les délais de traitement varient fortement d'un établissement à l'autre, de quelques
-            jours à plusieurs semaines une fois le dossier complet. Pour un achat immobilier, cette
-            incertitude est un paramètre à intégrer très en amont : faire dépendre le versement de
-            l'apport chez le notaire d'un déblocage de PER lancé trop tard est une source classique
-            de tension de calendrier. Demandez à votre gestionnaire son délai contractuel par écrit
-            au moment où le projet se précise, pas la semaine de la signature.
+            jours à plusieurs semaines une fois le dossier complet. Pour un achat immobilier, prenez de l'avance : si l'apport attendu chez le notaire dépend d'un déblocage demandé trop tard, la signature peut être retardée. Demandez son délai par écrit à votre gestionnaire dès que le projet se précise.
           </p>
 
-          <h2 id="anticiper">Ce que cela change avant même d'ouvrir un PER</h2>
+          <h2 id="anticiper">Ce qu'il faut en déduire avant d'ouvrir un PER</h2>
           <p>
-            Ces six cas ne transforment pas le PER en produit liquide, et il serait malhonnête de le
-            présenter ainsi. Ils bornent un risque : celui de voir une épargne entièrement immobilisée
-            au moment où la vie impose un imprévu majeur. Ce n'est pas la même chose qu'une
-            disponibilité réelle.
+            Ces six cas vous protègent des imprévus les plus graves. Ils ne font pas du PER une épargne disponible.
           </p>
           <p>
-            La conséquence pratique reste donc celle que nous défendons dans tous nos guides
-            consacrés au PER : le plan ne doit jamais tenir lieu d'épargne de précaution, ni recevoir
-            des sommes dont vous pourriez avoir besoin à moyen terme. Nos guides{" "}
+            Ne vous servez donc jamais d'un PER comme épargne de précaution, et n'y versez pas l'argent dont vous pourriez avoir besoin à moyen terme. Nos guides{" "}
             <a href="/guide/a-quel-age-commencer-per">à quel âge ouvrir un PER</a> et{" "}
-            <a href="/guide/combien-coute-un-per">combien coûte un PER</a> abordent les deux autres
-            paramètres qui décident de la pertinence d'une ouverture — l'horizon et les frais —
-            tandis que notre page{" "}
-            <a href="/strategies/per">stratégie PER</a> replace l'enveloppe dans une architecture
-            patrimoniale d'ensemble.
+            <a href="/guide/combien-coute-un-per">combien coûte un PER</a> traitent les deux autres points à regarder, la durée et les frais. Notre page{" "}
+            <a href="/strategies/per">stratégie PER</a> donne la vue d'ensemble.
           </p>
 
           <h2 id="faq">Questions fréquentes</h2>
@@ -342,20 +263,15 @@ export default function GuideDeblocageAnticipePer() {
           <p>
             Non. La liste des six cas est limitative : ni les dépenses d'éducation, ni un mariage, ni
             un projet professionnel, ni des travaux ne figurent parmi les motifs légaux de déblocage
-            anticipé. Ces besoins doivent être couverts par une autre enveloppe, plus liquide.
+            anticipé. Pour ces dépenses, gardez une épargne disponible, sur une assurance-vie par exemple.
           </p>
           <h3>Faut-il débloquer la totalité du PER, ou peut-on retirer une partie seulement ?</h3>
           <p>
-            Un déblocage partiel est possible dans la plupart des contrats, et c'est souvent le
-            choix le plus pertinent sur le plan fiscal dans le cas de la résidence principale — il
-            limite la réintégration au revenu imposable de l'année. Les modalités exactes (montant
-            minimum, nombre d'opérations autorisées) dépendent du contrat et doivent être vérifiées
-            auprès de votre gestionnaire.
+            Un déblocage partiel est possible dans la plupart des contrats. Pour une résidence principale, c'est souvent le meilleur choix fiscal, car il limite la somme ajoutée à votre revenu imposable de l'année. Demandez à votre gestionnaire le montant minimum et le nombre d'opérations autorisées.
           </p>
           <h3>Que se passe-t-il si le titulaire décède avant la retraite ?</h3>
           <p>
-            Le plan est dénoué au profit des bénéficiaires désignés, selon des règles propres au type
-            de PER — assurantiel ou compte-titres. Ce n'est pas un déblocage anticipé au sens de
+            Le plan est dénoué au profit des bénéficiaires désignés, selon des règles propres au type de PER, assurantiel ou compte-titres. Ce n'est pas un déblocage anticipé au sens de
             l'article L224-4 : les sommes déduites à l'entrée ne sont pas réintégrées au revenu
             imposable du défunt. C'est l'un des atouts les moins connus du PER assurantiel, détaillé
             dans notre guide{" "}
@@ -371,22 +287,16 @@ export default function GuideDeblocageAnticipePer() {
           </p>
           <h3>Le déblocage pour résidence principale est-il possible plusieurs fois ?</h3>
           <p>
-            En pratique, les contrats limitent généralement cette opération à une fois par plan. Ce
-            point n'étant pas uniforme d'un établissement à l'autre, il doit être confirmé par écrit
-            par votre gestionnaire avant d'être intégré à un plan de financement.
+            En pratique, les contrats limitent généralement cette opération à une fois par plan. Faites-le confirmer par écrit par votre gestionnaire avant de compter dessus.
           </p>
           <h3>Un concubin peut-il débloquer le PER au décès de son partenaire ?</h3>
           <p>
             Non. Le cas « décès » vise uniquement le conjoint marié ou le partenaire de Pacs du
-            titulaire. Un concubin, même après de longues années de vie commune, n'ouvre pas ce
-            droit de déblocage, quelle que soit la situation du foyer.
+            titulaire. Le concubinage n'ouvre pas ce droit, même après de longues années de vie commune.
           </p>
           <h3>Les sommes débloquées pour un accident de la vie sont-elles totalement exonérées ?</h3>
           <p>
-            Le capital correspondant aux versements échappe à l'impôt sur le revenu. Les gains, eux,
-            échappent à l'impôt sur le revenu mais restent soumis aux prélèvements sociaux, au taux
-            applicable au PER en vigueur l'année du retrait. « Exonéré » ne signifie donc pas
-            « sans aucun prélèvement ».
+            Pas tout à fait. Ni le capital ni les gains ne supportent d'impôt sur le revenu, mais les gains restent soumis aux prélèvements sociaux, au taux applicable au PER l'année du retrait.
           </p>
 
           <p>
@@ -399,27 +309,13 @@ export default function GuideDeblocageAnticipePer() {
             <a href="/independants">indépendants</a>, <a href="/salaries">salariés</a>.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">À vérifier avant de débloquer</h2>
           <p>
-            Le PER n'est ni le coffre-fort scellé que décrivent ses détracteurs, ni le produit souple
-            que suggèrent certains argumentaires commerciaux. Six portes de sortie existent, et elles
-            se répartissent en deux familles très différentes. Les cinq accidents de la vie
-            constituent un vrai filet de sécurité, fiscalement protégé, qui borne le risque
-            d'immobilisation totale de l'épargne — et qui, dans le cas du décès du conjoint, relève
-            autant de la protection familiale que de la mécanique fiscale. L'achat de la résidence
-            principale, lui, est un arbitrage à part entière : la réintégration des versements déduits
-            au revenu de l'année peut reprendre une part significative de l'avantage fiscal accumulé,
-            et le montant comme l'année du retrait sont des variables à piloter.
+            Après un accident de la vie, la sortie du PER est protégée : pas d'impôt sur le revenu, seulement les prélèvements sociaux sur les gains. Pour acheter votre résidence principale, comptez l'impôt sur les versements déduits avant de vous décider. Il peut reprendre une bonne part de l'avantage obtenu à l'entrée, et il dépend du montant que vous retirez et de l'année choisie.
           </p>
           <p>
-            Deux vérifications concrètes valent, à elles seules, la lecture de cet article : la
-            ventilation par compartiment de votre encours — les versements obligatoires ne financeront
-            jamais un achat immobilier — et le calcul de l'effet du retrait sur votre tranche
-            marginale de l'année. Ces deux points se traitent avant la signature d'un compromis, pas
-            après. C'est précisément ce que nous regardons dans un{" "}
-            <a href="/bilan-retraite">bilan retraite</a> : la ventilation réelle de vos encours,
-            l'année la moins coûteuse pour un retrait éventuel, et les alternatives à un déblocage
-            quand il se révèle plus cher qu'un financement classique.
+            Avant de signer un compromis, vérifiez deux choses : la répartition de votre épargne par compartiment, puisque les versements obligatoires ne financeront jamais un achat immobilier, et l'effet du retrait sur votre tranche marginale de l'année. Nous pouvons les regarder avec vous dans un{" "}
+            <a href="/bilan-retraite">bilan retraite</a> , et chercher une autre solution si le déblocage coûte plus cher qu'un crédit.
           </p>
           <div className="note">
             <p>
@@ -438,7 +334,7 @@ export default function GuideDeblocageAnticipePer() {
         </div>
       </section>
       <CtaBanner
-        title="Un déblocage de PER à arbitrer avant de signer ?"
+        title="Vous pensez débloquer votre PER ? Parlons-en avant."
         button="Réserver mon bilan retraite gratuit"
         to="/bilan-retraite"
       />

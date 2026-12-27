@@ -55,15 +55,8 @@ export default function GuideMeilleurPer() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> il n'existe pas de « meilleur PER » valable pour tout
-              le monde. Le bon contrat dépend de votre tranche marginale d'imposition (TMI), du
-              nombre d'années qui vous séparent de la retraite et de ce que vous voulez faire de ce
-              capital : le consommer ou le transmettre. Un PER se juge sur huit critères
-              vérifiables, à commencer par sa nature (assurantiel ou bancaire), ses frais cumulés et
-              la qualité de ses supports. Avant de comparer des contrats, il faut encore vérifier
-              que le PER est la bonne enveloppe pour vous : à une TMI de{" "}
-              {pct(FISCALITE.tmiOptions[1])} ou moins, une assurance-vie ou un PEA font souvent
-              mieux.
+              <strong>L'essentiel :</strong> le meilleur PER n'est pas le même pour tous. Il dépend de votre tranche marginale d'imposition (TMI), du nombre d'années qui vous séparent de la retraite et de ce que vous voulez faire de ce capital : le consommer ou le transmettre. Regardez d'abord trois choses : la nature du contrat (assurantiel ou bancaire), le total des frais et la qualité des supports. Et vérifiez que le PER vous convient : à une TMI de{" "}
+{pct(FISCALITE.tmiOptions[1])} ou moins, une assurance-vie ou un PEA font souvent mieux.
             </p>
           </div>
 
@@ -108,32 +101,28 @@ export default function GuideMeilleurPer() {
 
           <h2 id="choisir">Comment choisir un PER ?</h2>
           <p>
-            On choisit un PER en trois temps, dans cet ordre : vérifier que le PER est la bonne
-            enveloppe pour votre situation, choisir la famille de contrat (assurantiel ou bancaire),
+            On choisit un PER en trois temps, dans cet ordre : vérifier que le PER vous est utile, choisir la famille de contrat (assurantiel ou bancaire),
             puis comparer les contrats de cette famille sur les frais, les supports et les
-            conditions de sortie. La plupart des erreurs viennent d'un ordre inversé : on compare
-            des frais de gestion avant de s'être demandé si le PER était utile.
+            conditions de sortie. Beaucoup d'épargnants comparent des frais de gestion avant de s'être posé la première question.
           </p>
 
-          <h3>Première étape : le PER est-il la bonne enveloppe pour vous ?</h3>
+          <h3>Première étape : avez-vous intérêt à ouvrir un PER ?</h3>
           <p>
-            L'intérêt du PER tient à un mécanisme simple. Vous déduisez vos versements de votre
+            Vous déduisez vos versements de votre
             revenu imposable aujourd'hui, et vous payez l'impôt à la sortie, sur le capital retiré.
             L'opération est gagnante si votre taux d'imposition à la retraite est plus faible que
             celui d'aujourd'hui. Elle est à peu près neutre s'il est identique, hors effet de
             placement de l'économie d'impôt. Elle peut être perdante s'il est plus élevé.
           </p>
           <p>
-            Trois questions tranchent ce premier point. Quelle est votre TMI aujourd'hui, et quelle
+            Posez-vous trois questions. Quelle est votre TMI aujourd'hui, et quelle
             sera-t-elle probablement à la retraite ? Pouvez-vous vous passer de cet argent jusqu'à
             votre départ ? Avez-vous déjà une épargne de précaution et une épargne disponible à
             moyen terme ? Si vous répondez non aux deux dernières, le PER vient trop tôt. Notre
-            page <a href="/guide/faut-il-ouvrir-un-per">faut-il ouvrir un PER ?</a> détaille cet
-            arbitrage, à lire avant celle-ci si vous hésitez encore sur le principe.
+            page <a href="/guide/faut-il-ouvrir-un-per">faut-il ouvrir un PER ?</a> traite ce choix. Lisez-la avant celle-ci si vous hésitez encore sur le principe.
           </p>
           <p>
-            Pour fixer les idées, le tableau ci-dessous montre l'économie d'impôt obtenue l'année
-            du versement, selon la TMI. Il s'agit d'un exemple fictif : un versement de{" "}
+            Le tableau montre l'économie d'impôt obtenue l'année du versement, selon la TMI, pour un exemple fictif : un versement de{" "}
             {euros(VERSEMENT_EXEMPLE)}, entièrement déductible, pour un foyer dont le revenu reste
             dans la même tranche après déduction.
           </p>
@@ -166,8 +155,7 @@ export default function GuideMeilleurPer() {
             </table>
           </div>
           <p>
-            Cette économie n'est pas un gain définitif : c'est un impôt différé. Les versements
-            déduits seront imposés au barème à la sortie. Le plafond de déduction, lui, est
+            Une partie de cette économie devra être rendue plus tard, puisque les versements déduits seront imposés au barème à la sortie. Le plafond de déduction, lui, est
             personnel. Pour les versements de 2026, il est égal à{" "}
             {pct(PER_PLAFOND.tauxRevenusActivite)} des revenus d'activité de 2025, avec un minimum
             de {euros(plancherDeduction)} et un maximum de {euros(plafondDeduction)} pour un
@@ -180,8 +168,7 @@ export default function GuideMeilleurPer() {
 
           <h3>Deuxième étape : PER assurantiel ou PER bancaire ?</h3>
           <p>
-            C'est le critère le plus structurant, et celui que les comparateurs passent le plus
-            souvent sous silence. Un PER assurantiel est un contrat d'assurance : il donne accès à
+            Les comparateurs passent souvent ce critère sous silence. C'est pourtant le premier à regarder. Un PER assurantiel est un contrat d'assurance : il donne accès à
             un fonds en euros, à une rente viagère servie par l'assureur et, en cas de décès, au
             régime fiscal de l'assurance-vie. Un PER bancaire est un compte-titres associé à un
             compte espèces : il ne propose pas de fonds en euros, et son capital entre dans la
@@ -213,7 +200,7 @@ export default function GuideMeilleurPer() {
                     Conditionne tout le régime successoral : un PER assurantiel ouvre droit, en cas de
                     décès avant 70 ans, à un abattement de {euros(TRANSMISSION.abattementSuccessionAvParBeneficiaire)} par bénéficiaire désigné (barème
                     en vigueur en {HYPOTHESES_MAJ}), le même principe qu'en assurance-vie ; un PER
-                    bancaire fonctionne comme un compte-titres, sans abattement propre à l'enveloppe.
+                    bancaire fonctionne comme un compte-titres, sans abattement propre.
                   </td>
                 </tr>
                 <tr>
@@ -284,9 +271,7 @@ export default function GuideMeilleurPer() {
                   <td>8. Solidité et service de l'établissement</td>
                   <td>Rapports de solvabilité publics, délais de traitement, outils en ligne</td>
                   <td>
-                    Ne se lit sur aucune grille tarifaire, mais conditionne l'expérience réelle du
-                    contrat sur plusieurs décennies : délais d'arbitrage, de transfert et de
-                    liquidation.
+                    Ne se lit sur aucune grille tarifaire, mais vous vivrez avec pendant des décennies : délais d'arbitrage, de transfert et de liquidation.
                   </td>
                 </tr>
               </tbody>
@@ -296,15 +281,12 @@ export default function GuideMeilleurPer() {
             Si votre contrat a été ouvert en agence et que vous voulez creuser les critères 2 à 5,
             notre analyse{" "}
             <a href="/guide/per-bancaire-frais-gestion-horizon">PER bancaire : frais, gestion à horizon, supports maison</a>{" "}
-            les applique à ce cas précis. Et pour replacer ce choix dans la construction d'ensemble
-            de votre épargne, <a href="/strategies/per">la stratégie PER</a> explique à quel moment
-            et pour quels montants cette enveloppe prend sa place.
+            les applique à ce cas précis. Et <a href="/strategies/per">la stratégie PER</a> explique à quel moment et pour quels montants en ouvrir un.
           </p>
 
           <h3>La liste de contrôle avant de signer</h3>
           <p>
-            Demandez ces dix éléments par écrit à votre interlocuteur. Un professionnel sérieux les
-            fournit sans difficulté ; une réponse vague est déjà une information.
+            Demandez ces dix éléments par écrit à votre interlocuteur. Un professionnel sérieux les fournit sans difficulté. Si la réponse est vague, méfiez-vous.
           </p>
           <ul>
             <li>Le contrat est-il assurantiel ou bancaire, et qui est l'assureur ou le teneur de compte ?</li>
@@ -354,34 +336,23 @@ export default function GuideMeilleurPer() {
 
           <h2 id="meilleur">Quel est le meilleur PER ?</h2>
           <p>
-            Le meilleur PER est celui qui correspond à votre objectif, pas celui qui arrive en tête
-            d'un palmarès. Pour un épargnant qui veut capitaliser à moindre coût et gérer seul, c'est
-            en général un contrat sans frais d'entrée donnant accès à des ETF. Pour un épargnant qui
-            veut transmettre ou garder une poche sécurisée, c'est un PER assurantiel doté d'un bon
-            fonds en euros et d'une clause bénéficiaire libre. Pour un épargnant qui ne veut pas s'en
-            occuper, c'est un contrat dont la gestion pilotée est lisible et raisonnablement
+            Cela dépend de votre objectif. Si vous voulez capitaliser à moindre coût et gérer seul, c'est en général un contrat sans frais d'entrée donnant accès à des ETF. Si vous voulez transmettre ou garder une partie en sécurité, c'est un PER assurantiel doté d'un bon fonds en euros et d'une clause bénéficiaire libre. Si vous ne voulez pas vous en occuper, c'est un contrat dont la gestion pilotée est lisible et raisonnablement
             tarifée.
           </p>
 
-          <h3 id="nexiste-pas">Pourquoi la réponse dépend-elle de votre situation ?</h3>
+          <h3 id="nexiste-pas">Pourquoi un classement unique ne suffit pas</h3>
           <p>
-            Trois données personnelles changent le résultat. Votre TMI détermine l'ampleur de
-            l'avantage fiscal à l'entrée. Votre horizon avant la retraite conditionne le niveau de
-            risque que vous pouvez raisonnablement prendre sur les supports. Votre objectif,
-            transmettre ce capital ou le consommer, désigne des contrats de nature différente.
+            Votre TMI fixe l'ampleur de l'avantage fiscal à l'entrée. Le temps qui vous sépare de la retraite fixe le risque que vous pouvez raisonnablement prendre sur les supports. Et selon que vous voulez transmettre ce capital ou le consommer, vous ne cherchez pas le même type de contrat.
           </p>
           <p>
             Un excellent PER pour transmettre, assurantiel et doté d'une clause bénéficiaire rédigée
             avec soin, n'est pas le même contrat qu'un excellent PER pour capitaliser à frais
-            réduits en vue d'une consommation personnelle. Un classement unique, qui attribue une
-            note globale et désigne un vainqueur, efface cette différence. Il répond à une question
-            qui n'est pas la vôtre.
+            réduits en vue d'une consommation personnelle. Un classement qui attribue une note globale et désigne un vainqueur efface cette différence.
           </p>
 
           <h3>Quel type de PER pour quel profil ?</h3>
           <p>
-            Le tableau suivant relie des profils types à des caractéristiques de contrat. Ce sont
-            des repères généraux, pas des recommandations : deux personnes du même âge et du même
+            Le tableau suivant relie des profils types à des caractéristiques de contrat. Ces repères restent généraux : deux personnes du même âge et du même
             revenu peuvent relever de lignes différentes.
           </p>
           <div className="table-scroll">
@@ -428,7 +399,7 @@ export default function GuideMeilleurPer() {
                 <tr>
                   <td>Foyer à TMI de {pct(FISCALITE.tmiOptions[1])} ou non imposable</td>
                   <td>La disponibilité de l'épargne</td>
-                  <td>Le plus souvent, une autre enveloppe que le PER</td>
+                  <td>Le plus souvent, une assurance-vie ou un PEA plutôt qu'un PER</td>
                   <td>Une déduction faible ne compense pas vingt ans de blocage</td>
                 </tr>
               </tbody>
@@ -464,9 +435,7 @@ export default function GuideMeilleurPer() {
           <p>
             Un classement gratuit, accessible en deux clics, se finance rarement tout seul. Le
             modèle le plus répandu est le lien d'affiliation : le site qui publie le palmarès touche
-            une commission lorsque vous souscrivez par son intermédiaire. Cela peut coexister avec
-            un travail sérieux, mais cela oriente le résultat vers les contrats qui rémunèrent le
-            site.
+            une commission lorsque vous souscrivez par son intermédiaire. Le travail peut être sérieux malgré tout, mais le résultat penche vers les contrats qui rémunèrent le site.
           </p>
           <p>
             Un deuxième mécanisme est le partenariat commercial direct : mise en avant
@@ -477,8 +446,7 @@ export default function GuideMeilleurPer() {
             mêmes frais de gestion et donner des résultats très différents.
           </p>
           <p>
-            Nous ne visons personne : ce fonctionnement est général. Il justifie une règle de
-            lecture simple. Avant de vous fier à un classement, demandez comment il est financé et
+            Ce fonctionnement est général. Avant de vous fier à un classement, demandez comment il est financé et
             sur quels critères il est construit. La même question vaut pour nous. Notre page{" "}
             <a href="/guide/avis-per-retraite-ce-que-disent-les-chiffres">avis sur le PER : ce que disent les chiffres</a>{" "}
             examine le produit lui-même, sans nom de contrat, pour qui veut un jugement d'ensemble
@@ -637,8 +605,7 @@ export default function GuideMeilleurPer() {
           <p>
             Le PER offre un avantage fiscal à l'entrée et bloque l'épargne. L'assurance-vie n'offre
             aucune déduction, mais elle reste disponible à tout moment et bénéficie d'une fiscalité
-            allégée sur les gains après huit ans. Les deux se complètent plus qu'ils ne
-            s'opposent : le PER pour la fraction de l'épargne que vous êtes certain de ne pas
+            allégée sur les gains après huit ans. Vous pouvez utiliser les deux : le PER pour la fraction de l'épargne que vous êtes certain de ne pas
             toucher avant la retraite, l'assurance-vie pour le reste. Notre comparaison{" "}
             <a href="/guide/per-ou-assurance-vie-selon-age-et-tmi">PER ou assurance-vie selon l'âge et la TMI</a>{" "}
             donne les repères par tranche d'imposition.
@@ -646,8 +613,7 @@ export default function GuideMeilleurPer() {
 
           <h2 id="alternatives">Quelles sont les alternatives au PER, et dans quels cas vaut-il mieux s'en passer ?</h2>
           <p>
-            Le PER n'est pas la seule façon de préparer sa retraite, et pour une part des épargnants
-            ce n'est pas la meilleure. Les principales alternatives sont l'assurance-vie, le plan
+            Pour une part des épargnants, le PER n'est pas la meilleure façon de préparer sa retraite. Les principales alternatives sont l'assurance-vie, le plan
             d'épargne en actions (PEA), le PER d'entreprise, l'immobilier et le rachat de
             trimestres. Chacune répond à un besoin différent.
           </p>
@@ -703,15 +669,14 @@ export default function GuideMeilleurPer() {
                   <td>Compte-titres ordinaire</td>
                   <td>Aucune contrainte de supports ni de plafond, disponible</td>
                   <td>Aucun avantage fiscal : revenus et plus-values imposés à mesure qu'ils sont perçus ou réalisés</td>
-                  <td>vos autres enveloppes sont pleines</td>
+                  <td>vos autres placements sont au plafond</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p>
             Chaque ligne a sa comparaison détaillée sur ce site :{" "}
-            <a href="/guide/pea-ou-per-pour-la-retraite">PEA ou PER pour la retraite</a> pour
-            l'arbitrage entre exonération à la sortie et déduction à l'entrée,{" "}
+            <a href="/guide/pea-ou-per-pour-la-retraite">PEA ou PER pour la retraite</a> pour choisir entre exonération à la sortie et déduction à l'entrée,{" "}
             <a href="/guide/per-ou-immobilier-locatif">PER ou immobilier locatif</a> si vous
             hésitez à emprunter plutôt qu'à épargner, et{" "}
             <a href="/guide/rachat-de-trimestres-ou-per-que-choisir">rachat de trimestres ou PER</a>{" "}
@@ -748,7 +713,7 @@ export default function GuideMeilleurPer() {
           <p>
             Si vous vous reconnaissez dans l'une de ces situations, notre guide{" "}
             <a href="/guide/completer-sa-retraite-sans-per">compléter sa retraite sans PER</a>{" "}
-            décrit les combinaisons d'enveloppes qui font le même travail sans blocage.
+            présente les solutions qui laissent votre argent disponible.
           </p>
 
           <h2 id="offres">Quelles sont les offres de PER du marché, combien coûtent-elles et comment souscrire ?</h2>
@@ -874,11 +839,8 @@ export default function GuideMeilleurPer() {
             </table>
           </div>
           <p>
-            L'écart, de l'ordre de {euros(capitalLigne - capitalReseau)} dans cet exemple, ne dit
-            pas qu'un contrat est meilleur que l'autre : il dit ce que le service rendu doit valoir
-            pour justifier son prix. Un accompagnement qui vous évite une erreur de fiscalité à la
-            sortie ou une clause bénéficiaire mal rédigée peut le valoir. Un guichet que vous ne
-            sollicitez jamais ne le vaut pas.
+            L'écart, de l'ordre de {euros(capitalLigne - capitalReseau)} dans cet exemple, est ce que le service rendu doit valoir pour justifier son prix. Un accompagnement qui vous évite une erreur de fiscalité à la
+            sortie ou une clause bénéficiaire mal rédigée peut le valoir. Une agence où vous n'allez jamais, non.
           </p>
 
           <h3>Quelles sont les étapes pour ouvrir un PER ?</h3>
@@ -925,7 +887,7 @@ export default function GuideMeilleurPer() {
             l'année, n'attendez pas les derniers jours de décembre : c'est la date d'encaissement
             par l'établissement qui compte, et chacun fixe sa propre date limite. Notre guide{" "}
             <a href="/guide/ouvrir-un-per-etapes-documents-delais">ouvrir un PER : étapes, documents, délais</a>{" "}
-            suit la démarche pas à pas avec un exemple.
+            reprend chaque étape avec un exemple.
           </p>
 
           <h3>Peut-on revenir sur sa décision après avoir signé ?</h3>
@@ -939,8 +901,7 @@ export default function GuideMeilleurPer() {
             vente à distance. Vérifiez ce point dans les documents remis.
           </p>
           <p>
-            Passé ce délai, vous n'êtes pas prisonnier du contrat. Le transfert vers un autre PER
-            est un droit. Les frais sont plafonnés à {pct(V3_PER_TRANSFERT.fraisMaxPctAvantAnnees)}{" "}
+            Passé ce délai, vous pouvez encore changer de contrat : le transfert vers un autre PER est un droit. Les frais sont plafonnés à {pct(V3_PER_TRANSFERT.fraisMaxPctAvantAnnees)}{" "}
             de l'épargne pendant les {V3_PER_TRANSFERT.anneesFraisNuls} premières années, nuls
             ensuite, et l'établissement dispose de {V3_PER_TRANSFERT.delaiLegalMois} mois pour
             l'exécuter une fois le dossier complet. La marche à suivre est décrite dans{" "}
@@ -949,14 +910,11 @@ export default function GuideMeilleurPer() {
 
           <h3>Où demander un avis avant de souscrire ?</h3>
           <p>
-            Trois sources sont utiles et ne se remplacent pas. Les fiches officielles, d'abord :
-            la page{" "}
+            Commencez par les fiches officielles : la page{" "}
             <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34982" {...ext}>PER individuel de service-public.gouv.fr</a>{" "}
             et l'espace épargnants de l'<a href="https://www.amf-france.org/fr/espace-epargnants" {...ext}>Autorité des marchés financiers</a>{" "}
-            rappellent les règles sans rien vendre. Le registre de l'<a href="https://www.orias.fr" {...ext}>ORIAS</a>,
-            ensuite, permet de vérifier en une minute que l'intermédiaire qui vous conseille est
-            bien immatriculé, et à quel titre. Un professionnel, enfin, pour confronter le contrat
-            à votre situation.
+            rappellent les règles sans rien vendre. Le registre de l'<a href="https://www.orias.fr" {...ext}>ORIAS</a> permet ensuite de vérifier en une minute que l'intermédiaire qui vous conseille est
+            bien immatriculé, et à quel titre. Enfin, un professionnel peut confronter le contrat à votre situation.
           </p>
           <p>
             C'est l'objet de notre <a href="/bilan-retraite">bilan retraite</a>, un premier
@@ -970,8 +928,7 @@ export default function GuideMeilleurPer() {
 
           <h2 id="risques">Quels sont les risques d'un PER ?</h2>
           <p>
-            Un PER comporte cinq risques, qu'aucun contrat ne supprime. Les connaître avant de
-            signer évite la plupart des déceptions.
+            Un PER comporte cinq risques, qu'aucun contrat ne supprime.
           </p>
           <ul>
             <li>
@@ -1009,7 +966,7 @@ export default function GuideMeilleurPer() {
 
           <div className="note">
             <p>
-              Un repère valable pour tous les PER : les prélèvements sociaux s'élèvent à{" "}
+              Dans tous les PER, les prélèvements sociaux s'élèvent à{" "}
               {pct(FISCALITE.prelevementsSociaux.per)} sur les gains d'un PER depuis la loi de
               financement de la sécurité sociale pour 2026 (barème en vigueur en {HYPOTHESES_MAJ}).
               Ce taux s'applique à une sortie en capital quel que soit le contrat choisi. Il ne
@@ -1021,9 +978,7 @@ export default function GuideMeilleurPer() {
           <h2 id="position">Pourquoi ne publions-nous pas de classement des meilleurs PER ?</h2>
           <p>
             Nous ne publions pas de palmarès, pour deux raisons. La première est de méthode : un
-            classement générique répond à une question que vous ne posez pas. La vôtre porte sur le
-            contrat adapté à votre TMI, à votre horizon et à votre objectif, pas sur une note
-            moyenne valable pour tout le monde.
+            classement générique répond à une question que vous ne posez pas. Vous cherchez un contrat adapté à votre TMI, à votre horizon et à votre objectif, et une note moyenne n'en dit rien.
           </p>
           <p>
             La seconde tient à notre métier, qui est réglementé. Recommander un contrat précis à
@@ -1034,21 +989,16 @@ export default function GuideMeilleurPer() {
             critiquons.
           </p>
           <p>
-            Nous préférons donc vous donner la grille et l'appliquer avec vous. Lors d'un{" "}
-            <a href="/bilan-retraite">bilan retraite</a>, nous reprenons votre contrat existant, ou
-            celui qu'on vous propose, point par point, et nous le confrontons à votre situation
-            réelle. Le <a href="/simulateur-retraite">simulateur retraite</a> donne, avant cela, un
+            Nous préférons vous donner la grille et l'appliquer avec vous lors d'un{" "}
+<a href="/bilan-retraite">bilan retraite</a>, sur votre contrat existant ou celui qu'on vous propose. Le <a href="/simulateur-retraite">simulateur retraite</a> donne, avant cela, un
             premier ordre de grandeur de l'effort d'épargne à prévoir.
           </p>
 
           <h2 id="faq">Questions fréquentes</h2>
           <h3>Quel est le meilleur PER en 2026 ?</h3>
           <p>
-            Aucun contrat n'est le meilleur pour tous. Pour capitaliser à moindre coût, cherchez un
-            PER sans frais sur versement donnant accès à des ETF. Pour transmettre ou garder une
-            poche garantie, un PER assurantiel avec fonds en euros et clause bénéficiaire libre.
-            Dans tous les cas, comparez le total des frais du contrat et des supports, pas un seul
-            chiffre.
+            Pour capitaliser à moindre coût, cherchez un
+            PER sans frais sur versement donnant accès à des ETF. Pour transmettre ou garder une partie garantie, préférez un PER assurantiel avec fonds en euros et clause bénéficiaire libre. Dans tous les cas, comparez le total des frais, contrat et supports compris.
           </p>
           <h3>Combien faut-il verser au minimum sur un PER ?</h3>
           <p>
@@ -1074,17 +1024,15 @@ export default function GuideMeilleurPer() {
           </p>
           <h3>Un PER en ligne est-il aussi sûr qu'un PER ouvert en agence ?</h3>
           <p>
-            La sécurité ne dépend pas du canal de vente, mais de l'assureur ou du teneur de compte
-            qui porte le contrat. Un PER vendu en ligne est souvent assuré par une grande
-            compagnie. Les mêmes garanties légales s'appliquent. Ce qui change, c'est le niveau de
-            conseil et d'accompagnement.
+            Oui. La sécurité dépend de l'assureur ou du teneur de compte qui porte le contrat, quel que soit le canal de vente. Un PER vendu en ligne est souvent assuré par une grande
+            compagnie. Les mêmes garanties légales s'appliquent. En revanche, vous serez moins conseillé et moins accompagné.
           </p>
           <h3>Faut-il préférer la sortie en capital ou en rente ?</h3>
           <p>
             Vous n'avez pas à le décider à l'ouverture : le choix se fait à la liquidation, et il
             peut être mixte. Le capital donne de la souplesse et se transmet ; la rente protège
             contre le risque de vivre plus longtemps que son épargne. Vérifiez seulement, avant de
-            signer, que le contrat permet un capital fractionné. La démarche est expliquée dans{" "}
+            signer, que le contrat permet un capital fractionné. Les étapes sont expliquées dans{" "}
             <a href="/guide/liquider-son-per-a-la-retraite-demarche">liquider son PER à la retraite</a>.
           </p>
           <h3>Que devient le PER en cas de décès avant la retraite ?</h3>
@@ -1105,47 +1053,42 @@ export default function GuideMeilleurPer() {
           <p>
             Oui, si ce qu'il finance en contrepartie (accompagnement, univers de supports plus
             large, options de sortie plus souples) vous apporte davantage que ce qu'il coûte.
-            C'est pour éviter de réduire la décision au seul niveau de frais que la grille comporte
-            huit critères.
+            Les frais ne sont que l'un des critères de la grille.
           </p>
           <h3>Existe-t-il des labels qui garantissent la qualité d'un PER ?</h3>
           <p>
             Des labels et des prix professionnels attestent du respect de certains critères, comme
             la transparence des frais. Aucun ne garantit une performance ni ne remplace l'examen du
-            contrat au regard de votre situation. Un label est un indice, pas une conclusion.
+            contrat au regard de votre situation. Prenez un label comme un indice.
           </p>
           <h3>Faut-il se méfier d'un PER qui ne propose que quelques supports ?</h3>
           <p>
             Un catalogue restreint n'est pas disqualifiant si les supports proposés sont de qualité
             et à frais raisonnables. Il mérite toutefois un examen : il limite la diversification
             et signale parfois un univers dominé par des fonds « maison » chargés. Sur ce sujet,{" "}
-            <a href="/guide/etf-ou-fonds-actifs">ETF ou fonds de gestion active</a> compare les
-            deux approches sans caricature.
+            <a href="/guide/etf-ou-fonds-actifs">ETF ou fonds de gestion active</a> compare les deux approches.
           </p>
 
           <h2 id="conclusion">Que retenir avant de choisir votre PER ?</h2>
           <p>
-            Le meilleur PER n'est pas un nom de contrat. C'est celui dont la nature correspond à
-            votre objectif, dont les frais cumulés restent proportionnés au service rendu, et dont
-            la sortie vous laisse le choix. Trois vérifications suffisent à écarter la plupart des
+            Prenez un contrat dont la nature correspond à votre objectif, dont les frais cumulés restent proportionnés au service rendu et dont la sortie vous laisse le choix. Trois vérifications suffisent à écarter la plupart des
             mauvais contrats : assurantiel ou bancaire, total des frais du contrat et des supports,
             possibilité de fractionner le capital.
           </p>
           <p>
-            Ne pas faire ce travail a un coût. Un point de frais annuels en trop pendant vingt ans
+            Ces vérifications valent le temps qu'elles prennent. Un point de frais annuels en trop pendant vingt ans
             représente plusieurs milliers d'euros sur un capital modeste, et un PER ouvert à la
             hâte en décembre se garde souvent par inertie jusqu'à la retraite. À l'inverse, renoncer
             au PER par méfiance quand on est imposé à {pct(FISCALITE.tmiOptions[2])} ou plus revient
             à laisser passer une déduction qui ne se rattrape que partiellement.
           </p>
           <p>
-            La suite logique dépend d'où vous en êtes. Si vous hésitez encore sur le principe,
+            Si vous hésitez encore sur le principe,
             lisez <a href="/guide/faut-il-ouvrir-un-per">faut-il ouvrir un PER ?</a>. Si vous
             comparez déjà des offres, <a href="/guide/combien-coute-un-per">combien coûte un PER</a>{" "}
             vous aidera à lire les grilles tarifaires. Si vous avez un contrat et un doute, apportez
             vos conditions générales à un{" "}
-            <a href="/bilan-retraite">bilan retraite</a> : nous le passerons ensemble au crible des
-            huit critères, sans engagement de votre part.
+            <a href="/bilan-retraite">bilan retraite</a> : nous le passerons en revue avec vous sur les huit critères, sans engagement de votre part.
           </p>
 
           <div className="note">

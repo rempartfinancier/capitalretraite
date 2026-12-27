@@ -8,7 +8,6 @@ import {
   FRAIS_TYPES,
   TRANSMISSION,
   euros,
-  pct,
 } from "../components/hypotheses.js";
 
 // ---- Paramètres : tout vient de hypotheses.js ----
@@ -81,11 +80,10 @@ export default function GuideScpiAssuranceVieOuPer() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Comparaison · immobilier et enveloppes</span>
+          <span className="eyebrow">Comparatif SCPI</span>
           <h1>SCPI en direct, en assurance-vie ou dans un PER : quelle différence ?</h1>
           <p className="sub">
-            Une même SCPI, trois manières de la détenir, et des conséquences très différentes sur
-            les frais, l'impôt, la liquidité et la transmission. Mis à jour le {IMMO.maj}.
+            La même SCPI ne coûte pas la même chose et ne s'impose pas de la même façon selon la manière dont vous la détenez. Mis à jour le {IMMO.maj}.
           </p>
         </div>
       </section>
@@ -93,29 +91,20 @@ export default function GuideScpiAssuranceVieOuPer() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> détenir des parts de SCPI dans un contrat
-              d'assurance-vie ou un PER ne change pas ce que la SCPI possède, mais change presque
-              tout le reste. En direct, vous touchez des loyers imposés en revenus fonciers. En
-              contrat, les revenus sont en principe réinvestis dans le contrat et l'impôt
-              n'intervient qu'à la sortie, mais des frais de contrat s'ajoutent. Dans un PER, les
+              <strong>L'essentiel :</strong> en direct, vous touchez des loyers imposés en revenus fonciers. En assurance-vie, les revenus sont en principe réinvestis dans le contrat et l'impôt n'intervient qu'à la sortie, mais des frais de contrat s'ajoutent chaque année. Dans un PER, les
               sommes restent bloquées jusqu'à la retraite, sauf cas de déblocage prévus par la
-              loi. Les parts de SCPI ne sont pas garanties : le capital peut baisser, les revenus
+              loi. Le risque est le même dans les trois cas : le capital peut baisser, les revenus
               ne sont pas assurés et les parts peuvent être difficiles à revendre.
             </p>
           </div>
 
           <p>
-            Prenons une situation illustrative et composite, qui ne correspond à aucun cas réel :
-            Michel, 57 ans, a mis de côté {euros(E.montant)} qu'il aimerait placer en SCPI. Son
+            Prenons un cas fictif : Michel, 57 ans, a mis de côté {euros(E.montant)} qu'il aimerait placer en SCPI. Son
             conseiller en agence lui dit « on peut le faire via votre assurance-vie », un site en
-            ligne lui parle d'un PER, un ami lui recommande les parts en direct. Les trois
-            solutions détiennent le même type d'immeubles. Pourquoi les comparer ?
+            ligne lui parle d'un PER, un ami lui recommande les parts en direct. Dans les trois cas, il possédera le même type d'immeubles.
           </p>
           <p>
-            Parce que l'enveloppe décide de ce qui est imposé et quand, de ce que coûte
-            l'opération chaque année, de la façon dont on récupère son argent et de ce que
-            deviennent les parts au décès. Cet article compare ces trois cadres. Il ne détaille pas
-            le fonctionnement d'une SCPI : pour cela, voir notre{" "}
+            Ce qui change, c'est l'impôt et le moment où il le paie, le coût annuel, la façon de récupérer son argent et ce que deviennent les parts à son décès. Pour le fonctionnement d'une SCPI, voir notre{" "}
             <a href="/strategies/immobilier-retraite">stratégie immobilier et retraite</a>, notre
             guide sur{" "}
             <a href="/guide/scpi-preparer-sa-retraite">les SCPI pour préparer sa retraite</a> et
@@ -129,13 +118,13 @@ export default function GuideScpiAssuranceVieOuPer() {
               <li><a href="#trois-facons">Quelles sont les trois façons de détenir une SCPI ?</a></li>
               <li><a href="#comment">Comment une SCPI entre-t-elle dans un contrat d'assurance-vie ou un PER ?</a></li>
               <li><a href="#frais">Combien coûtent les frais supplémentaires du contrat ?</a></li>
-              <li><a href="#fiscalite">Que change l'enveloppe pour l'impôt courant ?</a></li>
+              <li><a href="#fiscalite">Quel impôt payez-vous dans chaque cas ?</a></li>
               <li><a href="#liquidite">Peut-on récupérer son argent plus facilement ?</a></li>
               <li><a href="#transmission-ifi">Et pour la transmission et l'IFI ?</a></li>
               <li><a href="#per">Pourquoi le PER est-il un cas à part ?</a></li>
               <li><a href="#questions">Quelles questions poser avant de choisir ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Notre avis</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
@@ -205,25 +194,17 @@ export default function GuideScpiAssuranceVieOuPer() {
             </table>
           </div>
           <p>
-            Ce tableau décrit des principes généraux. Chaque contrat a ses conditions, d'où la
-            fréquence des mentions « selon le contrat » : la notice d'information remise avant la
-            souscription fait foi.
+            Chaque contrat a ses conditions : c'est la notice d'information remise avant la souscription qui fait foi.
           </p>
 
           <h2 id="comment">Comment une SCPI entre-t-elle dans un contrat d'assurance-vie ou un PER ?</h2>
           <p>
             Un contrat en unités de compte (UC) n'est pas lié à un fonds en euros : sa valeur suit
             celle des supports choisis. Le code des assurances (article R. 131-1) liste les actifs
-            qui peuvent servir d'unités de compte. Les SCPI sont proposées en UC par certains
-            assureurs, mais les textes consultés ne permettent pas d'affirmer que tous les
-            contrats les proposent : l'offre dépend du contrat et de l'assureur.
+            qui peuvent servir d'unités de compte. Certains assureurs y proposent des SCPI. Tous les contrats n'en ont pas forcément : vérifiez la liste des supports du vôtre.
           </p>
           <p>
-            Concrètement, vous ne devenez pas associé de la SCPI : la propriété des parts reste à
-            l'assureur, qui vous crédite d'unités de compte. Plusieurs conséquences en découlent :
-            les revenus sont versés à l'assureur, qui les reverse dans le contrat selon des
-            modalités qui varient (certains contrats en retiennent une partie) ; vous ne votez pas
-            aux assemblées de la SCPI ; et, si l'assureur doit remplacer un support, le code des
+            Vous ne devenez pas associé de la SCPI. L'assureur reste propriétaire des parts et vous crédite d'unités de compte. C'est donc lui qui touche les revenus, puis les reverse dans le contrat ; certains contrats en retiennent une partie. Vous ne votez pas aux assemblées de la SCPI. Et si l'assureur doit remplacer un support, le code des
             assurances encadre cette substitution (article R. 131-4), à condition que le contrat
             la prévoie.
           </p>
@@ -234,18 +215,13 @@ export default function GuideScpiAssuranceVieOuPer() {
               assurance-vie et en PER : il ferme le référencement de nouveaux « autres FIA » et
               fixe des conditions pour les sociétés immobilières non cotées servant d'unités de
               compte. Les textes consultés ne citent pas expressément les SCPI et visent
-              notamment des sociétés à actifs désignés de façon limitative ; la portée exacte pour
-              chaque support se confirme auprès de l'assureur. Ce point montre surtout que les
-              règles de l'immobilier en contrat peuvent changer : à relire dans la notice à
-              jour, pas dans une brochure ancienne.
+              notamment des sociétés à actifs désignés de façon limitative ; demandez à l'assureur ce qu'il en est pour le support qui vous intéresse. Ces règles bougent : lisez la notice à jour plutôt qu'une brochure ancienne.
             </p>
           </div>
           <p>
             Des plafonds de proportion existent dans le code des assurances pour certaines
             catégories d'actifs, et certains assureurs fixent leurs propres limites par support
-            (montant minimum, plafond par contrat, versements libres uniquement). Ces limites
-            varient selon le contrat : aucun chiffre ne peut être retenu pour tous. Elles figurent
-            dans l'annexe de souscription du support.
+            (montant minimum, plafond par contrat, versements libres uniquement). Elles varient d'un contrat à l'autre et figurent dans l'annexe de souscription du support.
           </p>
 
           <h2 id="frais">Combien coûtent les frais supplémentaires du contrat ?</h2>
@@ -255,13 +231,11 @@ export default function GuideScpiAssuranceVieOuPer() {
             prix) et frais de gestion, déjà déduits des revenus distribués. Dans un contrat, ces frais
             restent dus, et s'ajoutent ceux du contrat : frais de gestion annuels prélevés sur la
             valeur du contrat, parfois des frais d'entrée ou d'arbitrage, parfois des frais propres au
-            support. Les ordres de grandeur ci-dessous, tirés de grilles tarifaires publiques de
-            contrats, sont à confirmer contrat par contrat.
+            support. Les niveaux ci-dessous viennent de grilles tarifaires publiques.
           </p>
           <div className="note">
             <p>
-              Exemple purement illustratif, qui ne correspond à aucun cas réel et ne projette
-              aucun rendement. Hypothèses : {euros(E.montant)} investis en parts de SCPI dans un
+              Hypothèses de l'exemple, qui ne projette aucun rendement : {euros(E.montant)} investis en parts de SCPI dans un
               contrat, taux de distribution brut supposé de {pct1(E.tauxDistribution)} par an,
               frais de gestion du contrat de {pct1(E.fraisGestionContratAnnuel)} par an, appliqués
               à une valeur supposée constante pour garder le calcul lisible. Les frais de la SCPI
@@ -275,7 +249,7 @@ export default function GuideScpiAssuranceVieOuPer() {
             sur {ANNEES} ans. Rapporté à une distribution brute supposée de{" "}
             {euros(distributionAnnuelle(E.montant, E.tauxDistribution))} par an, c'est{" "}
             {pct1(partDistribution(E.montant, E.tauxDistribution, E.fraisGestionContratAnnuel))} de cette
-            distribution. La même mécanique, pour d'autres niveaux de frais de contrat :
+            distribution. Avec d'autres niveaux de frais :
           </p>
           <div className="table-scroll">
             <table>
@@ -302,16 +276,14 @@ export default function GuideScpiAssuranceVieOuPer() {
             </table>
           </div>
           <p>
-            Ce surcoût peut se justifier par d'autres avantages de l'enveloppe, notamment fiscaux
-            (voir plus bas), mais il se paie chaque année, qu'il y ait ou non des revenus. Notre
-            guide sur{" "}
+            L'avantage fiscal du contrat peut justifier ce surcoût (voir plus bas). Mais vous le payez chaque année, qu'il y ait ou non des revenus. Notre guide sur{" "}
             <a href="/guide/combien-coute-un-investissement-locatif">le coût d'un investissement locatif</a>{" "}
             replace ces frais dans l'ensemble des coûts de l'immobilier, et celui sur{" "}
             <a href="/guide/meilleure-assurance-vie-retraite">le choix d'une assurance-vie pour la retraite</a>{" "}
             explique comment lire les frais d'un contrat.
           </p>
 
-          <h2 id="fiscalite">Que change l'enveloppe pour l'impôt courant ?</h2>
+          <h2 id="fiscalite">Quel impôt payez-vous dans chaque cas ?</h2>
           <p>
             <strong>En direct.</strong> Les loyers distribués sont imposés en revenus fonciers : au
             barème de l'impôt sur le revenu, avec prélèvements sociaux de{" "}
@@ -332,7 +304,7 @@ export default function GuideScpiAssuranceVieOuPer() {
             {euros(FISCALITE.avAbattementAnnuelCouple)} (couple) s'applique aux gains. Le mécanisme est
             expliqué dans notre guide sur le{" "}
             <a href="/guide/immobilier-locatif-ou-assurance-vie">choix entre immobilier locatif et assurance-vie</a>.
-            L'enveloppe ne supprime pas l'impôt : elle le décale et le calcule autrement.
+            L'impôt est donc décalé et calculé autrement, mais il ne disparaît pas.
           </p>
           <p>
             <strong>Dans un PER.</strong> Il n'y a pas d'impôt courant sur les revenus
@@ -341,12 +313,11 @@ export default function GuideScpiAssuranceVieOuPer() {
             <a href="/guide/fiscalite-sortie-per">fiscalité de sortie du PER</a> détaille cette
             partie, et celui sur le{" "}
             <a href="/guide/per-ou-immobilier-locatif">choix entre PER et immobilier locatif</a>{" "}
-            compare les deux logiques.
+            compare les deux placements.
           </p>
           <div className="note">
             <p>
-              Un revenu qui n'est pas versé n'est pas un revenu inexistant : un taux de
-              distribution est un taux brut, non garanti, et une SCPI peut baisser sa distribution
+              Un taux de distribution est un taux brut, non garanti. Une SCPI peut baisser sa distribution
               ou voir son prix de part reculer (au premier semestre 2026, le prix de part moyen
               pondéré a varié de {pct1(M.variationPrixPartS12026)} selon l'ASPIM). Dans un contrat, ces
               mouvements se retrouvent dans la valeur de vos unités de compte.
@@ -362,8 +333,7 @@ export default function GuideScpiAssuranceVieOuPer() {
             la sortie n'est jamais garantie.
           </p>
           <p>
-            En contrat, vous demandez un rachat à l'assureur, ce qui ressemble à une opération
-            simple, mais l'assureur reste tributaire de la valeur et de la liquidité de la SCPI
+            En contrat, vous demandez un rachat à l'assureur. C'est plus simple en apparence, mais l'assureur reste tributaire de la valeur et de la liquidité de la SCPI
             sous-jacente. Le délai de paiement d'un rachat peut être plus long pour une unité de
             compte immobilière que pour un fonds en euros ; le délai applicable est à lire dans
             la notice. Surtout, l'assureur peut
@@ -374,9 +344,7 @@ export default function GuideScpiAssuranceVieOuPer() {
             <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a>.
           </p>
           <p>
-            Dans un PER, la question ne se pose pas avant la retraite : les sommes y sont
-            bloquées, sauf cas de déblocage anticipé prévus par la loi. La liquidité est donc
-            volontairement limitée.
+            Dans un PER, les sommes sont bloquées jusqu'à la retraite, sauf cas de déblocage anticipé prévus par la loi.
           </p>
 
           <h2 id="transmission-ifi">Et pour la transmission et l'IFI ?</h2>
@@ -405,23 +373,13 @@ export default function GuideScpiAssuranceVieOuPer() {
 
           <h2 id="per">Pourquoi le PER est-il un cas à part ?</h2>
           <p>
-            Le PER est avant tout une enveloppe retraite : on y verse pour une sortie à l'âge de
-            la retraite, en capital ou en rente selon les cas. Détenir des SCPI dans un PER, quand
-            le plan les propose, signifie que les sommes ne donneront aucun revenu disponible
-            avant la sortie : les distributions sont réinvesties dans le plan. Pour quelqu'un qui
-            cherche un complément de revenus pendant la retraite, c'est un décalage à mesurer :
-            les revenus de la SCPI ne se retrouveront dans le budget qu'au moment de retirer de
-            l'argent du plan.
+            Dans un PER, une SCPI ne vous verse rien avant la sortie, qui se fait à la retraite, en capital ou en rente selon les cas : les distributions sont réinvesties dans le plan. Même une fois retraité, vous ne profiterez de ces revenus qu'en retirant de l'argent du plan. Si vous cherchez des loyers qui tombent chaque trimestre, ce n'est pas le bon support.
           </p>
           <p>
-            Autre point à examiner : la déductibilité des versements, qui dépend de la situation
-            fiscale et du plafond personnel, et la fiscalité de la sortie, qui peut être
-            défavorable ou favorable selon le revenu de l'époque. Ces calculs sont traités dans
-            nos guides sur le{" "}
+            Regardez aussi l'impôt aux deux bouts : ce que vos versements vous font économiser, dans la limite de votre plafond, et ce que la sortie vous coûtera selon vos revenus à ce moment-là. Ces calculs sont dans nos guides sur le{" "}
             <a href="/guide/fiscalite-sortie-per">PER à la sortie</a> et sur le{" "}
             <a href="/guide/per-ou-immobilier-locatif">PER face à l'immobilier locatif</a>. La
-            détention par une société (SCI à l'IS, par exemple) relève d'une autre logique
-            fiscale et patrimoniale, à examiner avec un notaire ou un conseiller.
+            détention par une société (SCI à l'IS, par exemple) suit d'autres règles, à voir avec un notaire ou un conseiller.
           </p>
 
           <h2 id="questions">Quelles questions poser avant de choisir ?</h2>
@@ -433,10 +391,10 @@ export default function GuideScpiAssuranceVieOuPer() {
             </li>
             <li>
               <strong>Quelle est ma tranche d'imposition aujourd'hui, et laquelle sera-t-elle à la
-              sortie ?</strong> C'est ce qui fait varier l'intérêt des enveloppes.
+              sortie ?</strong> Plus l'écart est grand, plus il compte de repousser l'impôt.
             </li>
             <li>
-              <strong>Quels frais cumulés, et quel impact sur {ANNEES} ans ?</strong> Demandez le
+              <strong>Combien vais-je payer de frais sur {ANNEES} ans ?</strong> Demandez le
               total des frais de la SCPI et du contrat, exprimé en euros sur la durée prévue.
             </li>
             <li>
@@ -462,14 +420,11 @@ export default function GuideScpiAssuranceVieOuPer() {
           <h2 id="faq">Questions fréquentes</h2>
           <h3>Les SCPI en assurance-vie sont-elles plus sûres qu'en direct ?</h3>
           <p>
-            Non. L'enveloppe change la fiscalité et la façon de sortir, pas le risque de la SCPI :
-            le capital n'est pas garanti, les revenus non plus, et la liquidité peut être limitée.
-            Une valeur de rachat peut être inférieure à la somme investie.
+            Non, le risque de la SCPI reste le même. Ni le capital ni les revenus ne sont garantis, la revente peut prendre du temps, et vous pouvez récupérer moins que la somme investie.
           </p>
           <h3>Peut-on déduire les intérêts d'un crédit pour acheter des SCPI en assurance-vie ?</h3>
           <p>
-            Cette question dépend du montage et de la fiscalité de chaque cas ; elle ne se
-            tranche pas ici. Voir notre guide sur les{" "}
+            La réponse dépend du montage et de votre fiscalité. Voir notre guide sur les{" "}
             <a href="/guide/scpi-a-credit-ou-comptant">SCPI à crédit ou comptant</a> et vérifier
             avec un professionnel.
           </p>
@@ -482,13 +437,11 @@ export default function GuideScpiAssuranceVieOuPer() {
           <h3>Un PER permet-il de toucher les revenus d'une SCPI pendant la retraite ?</h3>
           <p>
             Les sommes sont disponibles à la sortie, en capital ou en rente selon votre choix et
-            les règles du plan ; ce n'est pas un revenu régulier automatique. À confirmer dans la
-            notice.
+            les règles du plan ; elles ne tombent pas automatiquement chaque mois. La notice du plan précise les modalités.
           </p>
           <h3>Peut-on racheter ses unités de compte SCPI à tout moment ?</h3>
           <p>
-            Le contrat permet en principe de demander un rachat, mais le délai et les conditions
-            dépendent de l'assureur et de la liquidité de la SCPI. Rien n'est garanti.
+            Vous pouvez en principe demander un rachat quand vous le voulez, mais le délai et les conditions dépendent de l'assureur et de la facilité à revendre les parts de la SCPI.
           </p>
           <h3>Que devient une SCPI détenue en contrat au décès du souscripteur ?</h3>
           <p>
@@ -498,30 +451,22 @@ export default function GuideScpiAssuranceVieOuPer() {
           </p>
           <h3>Quelle est la meilleure solution pour préparer sa retraite ?</h3>
           <p>
-            Il n'existe pas de réponse universelle. Elle dépend de votre horizon, de votre
-            fiscalité, de vos besoins de revenus et de votre tolérance au risque. Notre{" "}
+            En direct si vous voulez des revenus tout de suite et que votre tranche d'imposition est modérée. En assurance-vie si vous n'en avez pas besoin avant plusieurs années et que les frais du contrat restent bas. Dans un PER si la déduction vous fait vraiment économiser et que le blocage ne vous gêne pas. Notre{" "}
             <a href="/simulateur-retraite">simulateur de retraite</a> et notre{" "}
-            <a href="/bilan-retraite">bilan retraite</a> aident à poser le cadre ; pour la vue
-            d'ensemble, voir la page{" "}
+            <a href="/bilan-retraite">bilan retraite</a> vous aident à faire le point ; pour la vue d'ensemble, voir la page{" "}
             <a href="/retraite-par-capitalisation">retraite par capitalisation</a>. Selon votre
             statut : <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a>,{" "}
             <a href="/professions-liberales">professions libérales</a>.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Notre avis</h2>
           <p>
-            La même SCPI peut se détenir en direct, en contrat d'assurance-vie ou, quand le plan
-            le propose, dans un PER. Ce choix ne change pas les risques de la SCPI, mais change
-            la fiscalité (loyers imposés chaque année ou revenus capitalisés), les frais (des
-            frais de contrat qui s'ajoutent), la liquidité, la transmission et l'offre de SCPI
-            accessibles.
+            Si vous payez déjà beaucoup d'impôt et n'avez pas besoin des loyers aujourd'hui, l'assurance-vie mérite d'être étudiée en premier : elle évite l'imposition annuelle en revenus fonciers. La détention directe garde deux avantages, des revenus versés et le choix de toutes les SCPI du marché. Le PER convient surtout à ceux qui l'auraient ouvert de toute façon pour la déduction.
           </p>
           <p>
             Sur {euros(E.montant)}, des frais de contrat de {pct1(E.fraisGestionContratAnnuel)} par an
             représentent {euros(fraisCumules(E.montant, E.fraisGestionContratAnnuel, ANNEES))} sur {ANNEES} ans, hors
-            frais de la SCPI. Ce coût se compare à ce que l'enveloppe peut apporter, mais il est
-            certain, alors que les revenus de la SCPI ne le sont pas. Les règles en contrat
-            évoluent : un décret de 2026 encadre les supports immobiliers référencés.
+            frais de la SCPI. Ce coût est certain, alors que les revenus de la SCPI ne le sont pas : comparez-le à l'impôt que le contrat vous évite.
           </p>
 
           <h2 id="sources">Sources officielles</h2>
@@ -550,7 +495,7 @@ export default function GuideScpiAssuranceVieOuPer() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Choisir l'enveloppe se décide après avoir posé son budget retraite." />
+      <CtaBanner title="SCPI en direct, en assurance-vie ou en PER : parlons-en." />
     </>
   );
 }

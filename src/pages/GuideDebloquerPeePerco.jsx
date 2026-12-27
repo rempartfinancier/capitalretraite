@@ -64,11 +64,10 @@ export default function GuideDebloquerPeePerco() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · Épargne salariale</span>
+          <span className="eyebrow">Épargne salariale</span>
           <h1>Débloquer son PEE et son PERCO au départ en retraite</h1>
           <p className="sub">
-            PEE, PERCO, PER collectif : ce qui est disponible, ce qui reste bloqué, la fiscalité
-            de la sortie, la démarche auprès du teneur de compte et la question du transfert. Mis à
+            Ce qui est disponible, ce qui reste bloqué, l'impôt à payer et la marche à suivre auprès du teneur de compte. Mis à
             jour en {E.maj}.
           </p>
         </div>
@@ -77,16 +76,13 @@ export default function GuideDebloquerPeePerco() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> au départ à la retraite, trois situations se
-              distinguent. Le PEE est bloqué {E.delaiBlocagePeeAnnees} ans à compter de chaque
+              <strong>L'essentiel :</strong> rien n'est versé automatiquement, il faut demander la sortie au teneur de compte. Le PEE est bloqué {E.delaiBlocagePeeAnnees} ans à compter de chaque
               versement : les sommes de plus de {E.delaiBlocagePeeAnnees} ans sont disponibles, et
               les plus récentes peuvent aussi être débloquées, car le départ à la retraite met fin
               au contrat de travail, et la rupture du contrat figure parmi les cas de déblocage
               anticipé, sans délai de demande (service-public.gouv.fr, fiches F31622 et F2885). Le PERCO et le
               PER d'entreprise collectif, eux, sont bloqués jusqu'à la retraite : au départ,
-              l'épargne devient accessible en capital, en rente ou en combinant les deux, sur
-              demande. Dans tous les cas, rien n'est automatique : il faut demander la sortie au
-              teneur de compte.
+              l'épargne devient accessible en capital, en rente ou en combinant les deux.
             </p>
           </div>
 
@@ -104,27 +100,19 @@ export default function GuideDebloquerPeePerco() {
               <li><a href="#pieges">Quels pièges éviter ?</a></li>
               <li><a href="#quand">Sortir, laisser en place ou transférer : comment choisir ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Par où commencer ?</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Prenons Jacqueline, 62 ans, qui quitte son entreprise à la fin de l'année (cas composite,
-            sans lien avec une situation réelle). Pendant vingt ans, la participation, l'intéressement
-            et l'abondement de l'employeur ont alimenté un PEE puis un PERCO. Elle n'a jamais
-            regardé le détail des plans : elle sait seulement qu'« il y a de l'argent » sur une
-            plateforme dont elle a perdu l'identifiant, et se demande quoi demander, à qui, et ce
-            que ça lui coûtera en impôt.
+            Prenons Jacqueline, 62 ans, qui quitte son entreprise à la fin de l'année (exemple fictif). Pendant vingt ans, la participation, l'intéressement
+            et l'abondement de l'employeur ont alimenté un PEE puis un PERCO. Elle n'a jamais regardé le détail. Elle sait qu'« il y a de l'argent » sur une plateforme dont elle a perdu l'identifiant, et se demande quoi réclamer, à qui, et combien d'impôt elle paiera.
           </p>
           <p>
-            Ce guide traite le versant épargne salariale du départ. Il ne détaille pas la mécanique
-            d'un PER individuel, vue dans notre guide sur{" "}
-            <a href="/guide/liquider-son-per-a-la-retraite-demarche">la liquidation du PER</a>, ni
-            les frais de transfert entre PER, qui font l'objet de notre guide sur{" "}
-            <a href="/guide/transferer-son-per-frais-demarche">le transfert de PER</a>. Il pose la
-            question qui précède : de quels plans disposez-vous, et que peut-on en sortir à la
-            retraite ?
+            Ce guide porte sur l'épargne salariale. Pour un PER individuel, voyez notre guide sur{" "}
+            <a href="/guide/liquider-son-per-a-la-retraite-demarche">la liquidation du PER</a> et, pour les frais de transfert, celui sur{" "}
+            <a href="/guide/transferer-son-per-frais-demarche">le transfert de PER</a>.
           </p>
 
           <h2 id="quoi">PEE, PERCO, PER collectif : qu'est-ce qui se débloque à la retraite ?</h2>
@@ -160,7 +148,7 @@ export default function GuideDebloquerPeePerco() {
             </table>
           </div>
           <p>
-            Précision importante sur le PEE : selon la fiche F31622 de service-public.gouv.fr
+            Pour le PEE, selon la fiche F31622 de service-public.gouv.fr
             (vérifiée le 27 novembre 2026), les cas de déblocage anticipé du PEE sont une liste
             précise (mariage, naissance du troisième enfant, achat de la résidence principale,
             rupture du contrat de travail, invalidité, décès et d'autres). Le départ à la retraite
@@ -233,9 +221,7 @@ export default function GuideDebloquerPeePerco() {
 
           <h2 id="delais">Quels délais et quels frais ?</h2>
           <p>
-            Le délai de traitement dépend du teneur de compte et de la nature de la demande : il se
-            compte généralement en jours ou en quelques semaines, mais il n'est pas fixé de la même
-            façon partout. Demandez-le lors du dépôt.
+            Le traitement prend généralement quelques jours à quelques semaines, selon le teneur de compte et la nature de la demande. Demandez le délai lors du dépôt.
           </p>
           <ul>
             <li>
@@ -247,8 +233,7 @@ export default function GuideDebloquerPeePerco() {
             </li>
             <li>
               <strong>Frais de tenue de compte :</strong> après le départ de l'entreprise, ils
-              peuvent être mis à la charge du salarié selon le règlement du plan. C'est un argument
-              pour ne pas laisser dormir des petits encours.
+              peuvent être mis à la charge du salarié selon le règlement du plan. Mieux vaut donc ne pas laisser dormir de petites sommes.
             </li>
             <li>
               <strong>Frais de gestion des supports :</strong> ils pèsent sur chaque fonds ; comparez
@@ -258,7 +243,7 @@ export default function GuideDebloquerPeePerco() {
 
           <h2 id="fiscalite">Quelle fiscalité à la sortie ?</h2>
           <p>
-            D'après service-public.gouv.fr (F31622, F10260 et F34982), la logique est la suivante.
+            Tout dépend du plan et de l'origine des sommes (service-public.gouv.fr, fiches F31622, F10260 et F34982).
           </p>
           <div className="table-scroll">
             <table>
@@ -345,8 +330,7 @@ export default function GuideDebloquerPeePerco() {
           <ul>
             <li>
               <strong>Pour transférer :</strong> frais de gestion de l'ancien plan trop élevés,
-              supports peu adaptés, frais de tenue de compte facturés après le départ, volonté de
-              regrouper pour piloter la sortie.
+              supports peu adaptés, frais de tenue de compte facturés après le départ, envie de tout regrouper pour organiser la sortie.
             </li>
             <li>
               <strong>Contre :</strong> frais de transfert, perte d'un avantage propre au plan
@@ -355,17 +339,14 @@ export default function GuideDebloquerPeePerco() {
             </li>
           </ul>
           <p>
-            Avant tout transfert, comparez les frais courants des deux contrats : la démarche est
-            détaillée dans notre guide sur{" "}
+            Avant tout transfert, comparez les frais courants des deux contrats. La marche à suivre est dans notre guide sur{" "}
             <a href="/guide/transferer-son-per-frais-demarche">le transfert d'un PER</a>.
           </p>
 
           <h2 id="exemple">Exemples chiffrés : sortie de PEE et coût de transfert</h2>
           <div className="note">
             <p>
-              Les montants ci-dessous sont des hypothèses d'illustration, sans lien avec un cas
-              réel. Le taux de prélèvements sociaux appliqué aux gains est celui de 2026 ; des gains
-              anciens (sommes placées avant 2018) peuvent relever de taux historiques. Ils ne constituent ni une prévision ni un conseil personnalisé.
+              Montants fictifs. Le taux de prélèvements sociaux appliqué aux gains est celui de 2026 ; des gains anciens (sommes placées avant 2018) peuvent relever de taux historiques.
             </p>
           </div>
           <div className="table-scroll">
@@ -402,11 +383,7 @@ export default function GuideDebloquerPeePerco() {
             </table>
           </div>
           <p>
-            Lecture : la sortie d'un PEE de plus de {E.delaiBlocagePeeAnnees} ans ne fait pas
-            grimper l'impôt sur le revenu, c'est une forme d'épargne plutôt « légère » fiscalement ;
-            les prélèvements sociaux pèsent sur la part de gains. À l'inverse, un transfert récent
-            a un coût plafonné qu'il faut comparer à l'économie annuelle de frais attendue, sans
-            garantie sur les performances futures.
+            Sortir d'un PEE de plus de {E.delaiBlocagePeeAnnees} ans coûte donc peu d'impôt : rien au titre du revenu, seulement les prélèvements sociaux sur les gains. Pour un transfert récent, comparez les frais, qui sont plafonnés, à ce que vous économiserez chaque année sur le nouveau contrat.
           </p>
 
           <h2 id="pieges">Quels pièges éviter ?</h2>
@@ -441,7 +418,7 @@ export default function GuideDebloquerPeePerco() {
             <table>
               <thead>
                 <tr>
-                  <th>Piste de réflexion : sortir si…</th>
+                  <th>Sortir si…</th>
                   <th>Laisser en place ou transférer si…</th>
                 </tr>
               </thead>
@@ -474,8 +451,7 @@ export default function GuideDebloquerPeePerco() {
 
           <h3>Comment débloquer l'épargne salariale à la retraite ?</h3>
           <p>
-            Il faut faire une demande auprès du gestionnaire de chaque plan, avec les justificatifs
-            et le RIB. Rien n'est versé automatiquement.
+            Faites une demande auprès du gestionnaire de chaque plan, avec les justificatifs et votre RIB. Sans demande, rien n'est versé.
           </p>
 
           <h3>Que devient le PERCO à la retraite ?</h3>
@@ -525,22 +501,16 @@ export default function GuideDebloquerPeePerco() {
             partir d'un dossier complet. Demandez-le au moment du dépôt.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Par où commencer ?</h2>
           <p>
-            L'épargne salariale est une ressource souvent oubliée, qui devient pertinente au moment
-            où les revenus du ménage changent. La première étape est d'inventorier les plans et de
-            distinguer ce qui est déjà disponible de ce qui est bloqué jusqu'à la retraite. La
-            seconde est de choisir un mode de sortie compatible avec la tranche d'imposition et le
-            taux de CSG de l'année. Le transfert vers un PER individuel n'est qu'une option parmi
-            d'autres, utile surtout si les frais du plan d'entreprise sont élevés.
+            Faites d'abord la liste de vos plans, en séparant ce qui est déjà disponible de ce qui est bloqué jusqu'à la retraite. Choisissez ensuite un mode de sortie qui ne vous fasse pas changer de tranche d'imposition ni de taux de CSG. Le transfert vers un PER individuel est surtout utile si les frais du plan d'entreprise sont élevés.
           </p>
           <p>
-            Pour replacer cette épargne dans votre stratégie globale,{" "}
+            Pour aller plus loin, voyez{" "}
             <a href="/guide/preparer-sa-retraite-guide-complet">notre guide complet pour préparer sa retraite</a>{" "}
-            et le <a href="/simulateur-retraite">simulateur de retraite</a> donnent un cadre. Si
-            vous voulez décider de l'ordre des sorties avec un regard extérieur, le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet de poser les
-            options avant de déposer vos demandes.
+            et le <a href="/simulateur-retraite">simulateur de retraite</a>. Si vous voulez un regard
+            extérieur sur l'ordre des sorties, le{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet d'en parler avant de déposer vos demandes.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
@@ -581,7 +551,7 @@ export default function GuideDebloquerPeePerco() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Votre épargne salariale se débloque sur demande : préparez la sortie avant le départ." />
+      <CtaBanner title="Vous partez bientôt ? Parlons de votre épargne salariale." />
     </>
   );
 }

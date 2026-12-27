@@ -86,11 +86,10 @@ export default function GuideCompleterRetraiteSansPer() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Alternatives · enveloppes et leviers</span>
+          <span className="eyebrow">Alternatives au PER</span>
           <h1>Compléter sa retraite sans PER : quelles autres solutions ?</h1>
           <p className="sub">
-            Assurance-vie, PEA, compte-titres, immobilier, épargne salariale, ou simplement travailler un peu
-            plus : un panorama qualitatif pour comparer. Mis à jour en novembre 2026.
+            Assurance-vie, PEA, compte-titres, immobilier, épargne salariale, ou travailler un peu plus longtemps : ce que chaque solution apporte et ce qu'elle coûte. Mis à jour en novembre 2026.
           </p>
         </div>
       </section>
@@ -98,27 +97,15 @@ export default function GuideCompleterRetraiteSansPer() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> le PER n'est pas la seule façon de préparer sa retraite, et il
-              n'est pas non plus un mauvais choix : il répond à un besoin précis (déduction à l'entrée, argent
-              bloqué jusqu'à la retraite). Quand on le laisse de côté, d'autres enveloppes prennent le relais,
-              avec chacune des compromis différents sur la liquidité, la fiscalité de sortie, les plafonds et la
-              transmission. Et certains leviers n'ont rien d'une enveloppe : le report du départ ou le cumul
-              emploi-retraite peuvent peser autant sur le niveau de vie futur.
+              <strong>L'essentiel :</strong> le PER répond à un besoin précis : déduire ses versements aujourd'hui, en acceptant que l'argent soit bloqué jusqu'à la retraite. Si vous êtes peu imposé ou si vous voulez garder la main, l'assurance-vie, le PEA, le compte-titres ou l'immobilier peuvent le remplacer. Ils diffèrent par la disponibilité de l'argent, l'impôt à la sortie, les plafonds et la transmission. Reporter son départ ou cumuler emploi et retraite peut peser autant que des années d'épargne.
             </p>
           </div>
 
           <p>
-            Beaucoup de lecteurs arrivent ici après avoir entendu que le PER « bloque l'argent », ou parce que
-            leur tranche d'imposition rend la déduction peu attractive. La question « que faire à la place ? »
-            appelle une réponse nuancée : il n'y a pas de substitut universel, seulement des outils qui ne
-            servent pas le même objectif.
+            Vous avez peut-être entendu que le PER « bloque l'argent », ou votre tranche d'imposition rend la déduction peu attractive. Aucune solution ne le remplace point par point. Il faut donc savoir ce que vous cherchez en priorité.
           </p>
           <p>
-            Prenons une situation illustrative et composite, qui ne correspond à aucun cas réel : Marc, 48 ans,
-            salarié, est peu imposé et souhaite garder la main sur son épargne. Il hésite entre une
-            assurance-vie, un PEA et un projet immobilier, et se demande si un report de départ de quelques
-            trimestres compterait autant qu'un versement mensuel. Cet article compare les pistes, sans en
-            recommander une : le bon choix dépend de la situation de chacun.
+            Prenons un cas fictif : Marc, 48 ans, salarié, est peu imposé et veut garder la main sur son épargne. Il hésite entre une assurance-vie, un PEA et un projet immobilier, et se demande si partir quelques trimestres plus tard compterait autant qu'un versement mensuel.
           </p>
 
           <div className="sommaire">
@@ -129,11 +116,11 @@ export default function GuideCompleterRetraiteSansPer() {
               <li><a href="#av-pea-cto">Assurance-vie, PEA ou compte-titres : que change la fiscalité ?</a></li>
               <li><a href="#immobilier">Et l'immobilier locatif ou la SCPI ?</a></li>
               <li><a href="#epargne-salariale">Que devient l'épargne salariale, PEE et PERCO ?</a></li>
-              <li><a href="#cumul">Cumul emploi-retraite : un complément sans enveloppe</a></li>
+              <li><a href="#cumul">Cumul emploi-retraite : travailler après son départ</a></li>
               <li><a href="#report">Reporter son départ : combien peut rapporter la surcote ?</a></li>
               <li><a href="#choisir">Comment choisir sans PER ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Notre avis</a></li>
               <li><a href="#plus-loin">Pour aller plus loin</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
@@ -141,17 +128,13 @@ export default function GuideCompleterRetraiteSansPer() {
 
           <h2 id="per">Le PER est-il à écarter ?</h2>
           <p>
-            Non. Le PER a des atouts réels pour certains profils : déduction des versements du revenu imposable
+            Non. Il a deux atouts : la déduction des versements du revenu imposable
             dans la limite d'un plafond ({pct1(PER_PLAFOND.tauxRevenusActivite)} des revenus d'activité de l'année
             précédente, retenus dans la limite de {PER_PLAFOND.multiplePassMaximum} fois le plafond annuel de la
-            sécurité sociale), et discipline d'épargne puisque les fonds sont en principe disponibles à la
-            retraite. Ses contraintes sont tout aussi réelles : blocage jusqu'à la retraite hors cas de
-            déblocage anticipé, imposition à la sortie, avantage fiscal d'autant plus faible que la tranche
-            marginale est basse.
+            sécurité sociale), et une épargne à laquelle on ne touche pas, puisqu'elle n'est en principe disponible qu'à la retraite. En face, l'argent est bloqué hors cas de déblocage anticipé, la sortie est imposée, et l'avantage fiscal est d'autant plus faible que votre tranche marginale est basse.
           </p>
           <p>
-            Ne pas ouvrir de PER est donc une décision légitime quand l'avantage fiscal est limité ou quand la
-            disponibilité de l'argent prime. Le choix se fait au cas par cas : notre analyse{" "}
+            Vous pouvez donc vous en passer si l'avantage fiscal est limité ou si vous tenez à disposer de votre argent. Notre guide{" "}
             <a href="/guide/faut-il-ouvrir-un-per">faut-il ouvrir un PER ?</a>{" "}
             détaille les situations où il se justifie, et celles où il se justifie moins. Notre comparatif{" "}
             <a href="/guide/per-ou-assurance-vie-selon-age-et-tmi">PER ou assurance-vie selon l'âge et la tranche d'imposition</a>{" "}
@@ -160,9 +143,7 @@ export default function GuideCompleterRetraiteSansPer() {
 
           <h2 id="tableau">Le tableau comparatif : liquidité, fiscalité de sortie, plafond, succession</h2>
           <p>
-            Le tableau ci-dessous est volontairement qualitatif. Il situe les solutions les unes par rapport
-            aux autres ; les chiffres exacts (taux, plafonds) sont donnés plus bas ou dans les articles dédiés,
-            et se vérifient avant toute décision. La dernière ligne rappelle le PER pour référence.
+            Ce tableau situe les solutions les unes par rapport aux autres. Les taux et les plafonds exacts figurent plus bas ou dans les articles dédiés. Le PER est rappelé en dernière ligne.
           </p>
           <div className="table-scroll">
             <table>
@@ -223,24 +204,20 @@ export default function GuideCompleterRetraiteSansPer() {
           </div>
           <div className="note">
             <p>
-              Ce tableau simplifie volontairement. Les règles de succession, le traitement des retraits et les
-              conditions de sortie varient selon les contrats et la situation familiale. Les revenus et capitaux
-              de chaque colonne peuvent perdre de la valeur, sauf garantie contractuelle.
+              Les règles de succession, le traitement des retraits et les conditions de sortie varient selon les contrats et la situation familiale. Tous ces placements peuvent perdre de la valeur, sauf garantie prévue au contrat.
             </p>
           </div>
 
           <h2 id="av-pea-cto">Assurance-vie, PEA ou compte-titres : que change la fiscalité ?</h2>
           <p>
-            Pour mesurer ce que la fiscalité de sortie change, comparons les trois enveloppes de marché sur une
-            même base. Supposons que {euros(gain)} de gains soient compris dans un retrait. Calcul
-            illustratif, avec les taux retenus sur ce site, pour une personne seule dont les primes
+            Supposons un retrait qui contient {euros(gain)} de gains. Le tableau donne l'impôt dans les trois cas, avec les taux retenus sur ce site, pour une personne seule dont les primes
             non remboursées restent sous le seuil du taux réduit de l'assurance-vie.
           </p>
           <div className="table-scroll">
             <table>
               <thead>
                 <tr>
-                  <th>Enveloppe</th>
+                  <th>Placement</th>
                   <th>Impôt sur le revenu</th>
                   <th>Prélèvements sociaux</th>
                   <th>Total</th>
@@ -259,13 +236,9 @@ export default function GuideCompleterRetraiteSansPer() {
             </table>
           </div>
           <p>
-            Cette comparaison repose sur des taux de {pct1(F.avTauxReduitApres8Ans)} (assurance-vie après 8 ans,
-            après abattement de {euros(F.avAbattementAnnuelSeul)}), {pct1(F.pfuIR)} (prélèvement forfaitaire) et
-            sur des prélèvements sociaux de {pct1(F.prelevementsSociaux.assuranceVie)} pour l'assurance-vie,{" "}
-            {pct1(F.prelevementsSociaux.pea)} pour le PEA et {pct1(F.prelevementsSociaux.cto)} pour le compte-titres,
-            selon les hypothèses du site, à vérifier. Elle n'est qu'une photographie de la sortie : elle ne dit rien
-            de la liquidité, des frais, des plafonds ni de la façon dont les gains se sont formés, et elle ne tient pas
-            compte de l'option pour le barème progressif. Pour approfondir, voir{" "}
+            Taux utilisés : {pct1(F.avTauxReduitApres8Ans)} (assurance-vie après 8 ans,
+            après abattement de {euros(F.avAbattementAnnuelSeul)}), {pct1(F.pfuIR)} (prélèvement forfaitaire), et des prélèvements sociaux de {pct1(F.prelevementsSociaux.assuranceVie)} pour l'assurance-vie,{" "}
+            {pct1(F.prelevementsSociaux.pea)} pour le PEA et {pct1(F.prelevementsSociaux.cto)} pour le compte-titres. Le calcul ne tient pas compte de l'option pour le barème progressif, et il ne dit rien des frais, des plafonds ni de la disponibilité de l'argent. Pour aller plus loin :{" "}
             <a href="/guide/pea-ou-assurance-vie">PEA ou assurance-vie</a>,{" "}
             <a href="/guide/meilleure-enveloppe-retraite">la meilleure enveloppe pour la retraite</a> et{" "}
             <a href="/strategies/pea-retraite">la stratégie PEA pour la retraite</a>. Les unités de compte,
@@ -274,27 +247,18 @@ export default function GuideCompleterRetraiteSansPer() {
 
           <h2 id="immobilier">Et l'immobilier locatif ou la SCPI ?</h2>
           <p>
-            L'immobilier répond à une logique différente : il fabrique un revenu régulier, parfois financé à
-            crédit, mais il immobilise du capital, suppose de gérer ou de déléguer, et se revend difficilement
-            vite. La SCPI simplifie la gestion mais ne garantit ni les loyers ni la valeur des parts. Ce sujet
-            demande des articles dédiés : nous renvoyons vers{" "}
-            <a href="/strategies/immobilier-retraite">notre stratégie immobilier retraite</a>, vers{" "}
-            <a href="/guide/scpi-preparer-sa-retraite">le guide SCPI pour préparer sa retraite</a> et vers{" "}
-            <a href="/guide/per-ou-immobilier-locatif">PER ou immobilier locatif</a>. Pour des analyses
-            détaillées du marché, les sites spécialisés{" "}
+            L'immobilier procure un revenu régulier et peut se financer à crédit. En échange, votre capital est immobilisé, il faut gérer le bien ou payer quelqu'un pour le faire, et la revente prend du temps. La SCPI vous décharge de la gestion, mais ne garantit ni les loyers ni la valeur des parts. Pour creuser :{" "}
+            <a href="/strategies/immobilier-retraite">notre stratégie immobilier retraite</a>,{" "}
+            <a href="/guide/scpi-preparer-sa-retraite">le guide SCPI pour préparer sa retraite</a> et{" "}
+            <a href="/guide/per-ou-immobilier-locatif">PER ou immobilier locatif</a>. Pour des analyses de marché, voir aussi{" "}
             <a href="https://immobilierpassif.com" target="_blank" rel="noopener noreferrer">immobilierpassif.com</a>{" "}
             et{" "}
-            <a href="https://scpirentable.fr" target="_blank" rel="noopener noreferrer">scpirentable.fr</a>{" "}
-            complètent ce panorama.
+            <a href="https://scpirentable.fr" target="_blank" rel="noopener noreferrer">scpirentable.fr</a>.
           </p>
 
           <h2 id="epargne-salariale">Que devient l'épargne salariale, PEE et PERCO ?</h2>
           <p>
-            Si votre entreprise propose un plan d'épargne salariale, c'est souvent l'un des compléments les plus
-            simples à activer : l'épargne peut être alimentée par la participation, l'intéressement ou des
-            versements volontaires, avec une contribution possible de l'employeur (abondement) selon l'accord
-            d'entreprise. Les règles précises, les plafonds et les cas de déblocage se lisent dans le règlement
-            de votre plan ; nous ne les chiffrons pas ici.
+            Si votre entreprise propose un plan d'épargne salariale, commencez par là : c'est souvent l'un des compléments les plus simples. Il reçoit la participation, l'intéressement et vos versements volontaires, et l'employeur peut y ajouter sa part (l'abondement) si l'accord d'entreprise le prévoit. Les plafonds et les cas de déblocage figurent dans le règlement de votre plan.
           </p>
           <p>
             Depuis la loi Pacte, le PERCO a été remplacé par le PER collectif : les anciens plans ont vocation à
@@ -305,9 +269,9 @@ export default function GuideCompleterRetraiteSansPer() {
             d'information des supports proposés.
           </p>
 
-          <h2 id="cumul">Cumul emploi-retraite : un complément sans enveloppe</h2>
+          <h2 id="cumul">Cumul emploi-retraite : travailler après son départ</h2>
           <p>
-            Travailler après avoir liquidé sa retraite ajoute un revenu sans constituer de capital. Les règles
+            Travailler après avoir pris sa retraite apporte un revenu tout de suite, sans avoir épargné. Les règles
             dépendent de la date d'effet de la première pension. Pour une pension prenant effet à partir du
             1er janvier 2027, entre l'âge légal et {R.ageCumulLibre} ans, la pension n'est pas réduite tant que
             les revenus d'activité ne dépassent pas {euros(R.seuilCumul2027)} par an ; au-delà, elle est réduite
@@ -326,35 +290,29 @@ export default function GuideCompleterRetraiteSansPer() {
             dans le régime général. Pour une pension mensuelle illustrative de {euros(pensionBase)}, quatre
             trimestres de surcote donneraient {pct1(tauxSurcote)} de majoration, soit{" "}
             {euros(pensionBase * (tauxSurcote / 100))} de plus par mois et {euros(pensionAvecSurcote)} au total.
-            Ce calcul est un exemple de mécanique, pas un résultat : il suppose que les conditions sont remplies et ne
-            tient compte ni de la retraite complémentaire, ni de la fiscalité.
+            Le calcul suppose que vous remplissez les conditions et ne tient compte ni de la retraite complémentaire, ni de la fiscalité.
           </p>
           <p>
-            Il faut aussi regarder ce qu'on renonce : une ou plusieurs années de pension non perçue, contre une
-            pension plus élevée pendant toute la retraite. Le résultat dépend de la durée de vie, ce que personne
-            ne peut prédire. Notre guide{" "}
+            En face, vous renoncez à une ou plusieurs années de pension. Le report devient gagnant si vous vivez assez longtemps, ce que personne ne peut prédire. Notre guide{" "}
             <a href="/guide/surcote-decote-retraite">surcote et décote</a> détaille les règles, et celui sur{" "}
-            <a href="/guide/combien-coute-rachat-trimestres-retraite">le rachat de trimestres</a> traite l'autre
-            sens, quand il manque des trimestres.
+            <a href="/guide/combien-coute-rachat-trimestres-retraite">le rachat de trimestres</a> traite le cas où il vous manque des trimestres.
           </p>
 
           <h2 id="choisir">Comment choisir sans PER ?</h2>
           <p>
-            Quatre questions suffisent pour orienter la réflexion ; elles ne désignent pas une solution.
+            Répondez à ces quatre questions.
           </p>
           <ol>
             <li>
-              <strong>De quelle liquidité avez-vous besoin ?</strong> Plus la disponibilité compte, plus
-              l'assurance-vie, le PEA ou le compte-titres se justifient par rapport à une épargne bloquée.
+              <strong>Aurez-vous besoin de cet argent avant la retraite ?</strong> Si oui, l'assurance-vie, le PEA ou le compte-titres passent devant toute épargne bloquée.
             </li>
             <li>
-              <strong>Quelle sera votre imposition à la sortie ?</strong> Si elle est faible, l'avantage fiscal
-              d'une enveloppe déductible diminue ; si elle est élevée, il pèse davantage.
+              <strong>Quelle sera votre imposition à la sortie ?</strong> Comparez-la à celle d'aujourd'hui : la déduction du PER sert surtout à ceux dont l'imposition baisse à la retraite.
             </li>
             <li>
               <strong>Quelle place pour la transmission ?</strong> L'assurance-vie bénéficie d'un cadre
               spécifique (abattement de {euros(TRANSMISSION.abattementSuccessionAvParBeneficiaire)} par bénéficiaire
-              sur les primes versées avant 70 ans, à vérifier) ; ce n'est pas le cas des autres enveloppes.
+              sur les primes versées avant 70 ans), que n'ont ni le PEA, ni le compte-titres, ni l'immobilier.
             </li>
             <li>
               <strong>Quel effort de gestion acceptez-vous ?</strong> Un bien immobilier demande du temps ou une
@@ -362,7 +320,7 @@ export default function GuideCompleterRetraiteSansPer() {
             </li>
           </ol>
           <p>
-            Pour un ordre de grandeur de l'effort à fournir, voir{" "}
+            Pour savoir combien mettre de côté :{" "}
             <a href="/guide/combien-faut-il-epargner-pour-la-retraite">combien faut-il épargner pour la retraite</a>{" "}
             et{" "}
             <a href="/guide/combien-epargner-par-mois-pour-la-retraite-selon-age">combien épargner par mois selon l'âge</a>.
@@ -371,25 +329,19 @@ export default function GuideCompleterRetraiteSansPer() {
           <h2 id="faq">Questions fréquentes</h2>
           <h3>Comment préparer sa retraite sans PER ?</h3>
           <p>
-            En combinant plusieurs enveloppes (assurance-vie, PEA, compte-titres), éventuellement de
-            l'immobilier ou de l'épargne salariale, et en agissant sur les leviers du système de retraite :
-            vérification de la carrière, report de départ, activité réduite. Aucune combinaison n'est
-            universelle.
+            En répartissant son épargne entre assurance-vie, PEA et compte-titres, éventuellement avec de l'immobilier ou de l'épargne salariale. Et en regardant du côté de la pension : vérifier sa carrière, partir plus tard, garder une activité réduite.
           </p>
           <h3>Quelle est la meilleure alternative au PER ?</h3>
           <p>
-            Il n'y en a pas de meilleure en soi. L'assurance-vie offre de la souplesse et un cadre de
-            transmission, le PEA une fiscalité de sortie réduite sur les actions, le compte-titres une liberté
-            totale, l'immobilier un revenu mais une liquidité moindre. Le choix dépend de vos priorités.
+            Pour garder la main et transmettre, l'assurance-vie. Pour investir en actions avec peu d'impôt à la sortie, le PEA, dans la limite de son plafond. Le compte-titres laisse une liberté totale mais il est plus imposé. L'immobilier apporte un revenu, au prix d'une revente plus lente.
           </p>
           <h3>Le PER est-il une mauvaise idée ?</h3>
           <p>
-            Non. C'est un outil dont l'intérêt dépend de la tranche d'imposition, de l'horizon et du besoin de
-            disponibilité. Voir <a href="/guide/faut-il-ouvrir-un-per">faut-il ouvrir un PER ?</a>.
+            Non, s'il vous fait économiser de l'impôt et que vous pouvez vous passer de cet argent jusqu'à la retraite. Il perd de son intérêt dans une tranche basse. Voir <a href="/guide/faut-il-ouvrir-un-per">faut-il ouvrir un PER ?</a>.
           </p>
           <h3>Assurance-vie ou PEA pour compléter sa retraite ?</h3>
           <p>
-            Les deux peuvent coexister. Le PEA est plafonné et centré sur les actions européennes éligibles,
+            Vous pouvez avoir les deux. Le PEA est plafonné et centré sur les actions européennes éligibles,
             l'assurance-vie est sans plafond légal et plus souple pour la transmission et pour sortir en rente.
             Notre comparatif <a href="/guide/pea-ou-assurance-vie">PEA ou assurance-vie</a> détaille les critères.
           </p>
@@ -406,29 +358,24 @@ export default function GuideCompleterRetraiteSansPer() {
           </p>
           <h3>Reporter son départ augmente-t-il vraiment la pension ?</h3>
           <p>
-            Cela peut être le cas grâce à la surcote, à raison de {pct1(REGIME_GENERAL.surcoteParTrimestre)} par
-            trimestre supplémentaire dans le régime général lorsque les conditions sont réunies. L'effet sur la
+            Oui si vous avez droit à la surcote : elle ajoute {pct1(REGIME_GENERAL.surcoteParTrimestre)} par
+            trimestre supplémentaire dans le régime général, une fois l'âge légal et la durée d'assurance atteints. L'effet sur la
             retraite complémentaire se vérifie auprès de l'Agirc-Arrco.
           </p>
           <h3>Immobilier ou assurance-vie pour compléter sa retraite ?</h3>
           <p>
-            Les deux n'ont ni la même liquidité ni la même fiscalité, et peuvent se compléter. Voir{" "}
+            L'assurance-vie si vous voulez pouvoir retirer votre argent sans délai de vente, l'immobilier si vous cherchez un revenu régulier et acceptez de le gérer. Voir{" "}
             <a href="/guide/immobilier-locatif-ou-assurance-vie">immobilier locatif ou assurance-vie</a>.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Notre avis</h2>
           <p>
-            Compléter sa retraite sans PER est possible et parfois judicieux, mais cela ne revient pas à
-            remplacer un outil par un autre : chaque solution déplace le compromis entre disponibilité, fiscalité
-            de sortie, plafond et transmission. Le plus souvent, une combinaison de plusieurs d'entre elles,
-            ajustée au fil de la vie, est plus robuste qu'une seule enveloppe. Les leviers du système (report,
-            cumul, vérification de carrière) méritent d'être regardés avant ou en parallèle de l'épargne.
+            On peut très bien préparer sa retraite sans PER, surtout quand on est peu imposé. Répartir son épargne entre plusieurs solutions reste souvent plus solide que de tout miser sur une seule. Et avant d'épargner davantage, vérifiez votre carrière et chiffrez l'effet d'un départ plus tardif : ces deux points agissent directement sur la pension.
           </p>
           <p>
-            Pour situer l'écart à combler, utilisez notre <a href="/simulateur-retraite">simulateur de retraite</a>,
-            puis replacez les différentes pistes dans votre situation avec un{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>. Vous pouvez aussi consulter nos{" "}
-            <a href="/strategies/assurance-vie-retraite">stratégie assurance-vie</a> et{" "}
+            Pour chiffrer l'écart à combler, utilisez notre <a href="/simulateur-retraite">simulateur de retraite</a>, puis parlons-en lors d'un{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>. À lire aussi : notre{" "}
+<a href="/strategies/assurance-vie-retraite">stratégie assurance-vie</a> et notre{" "}
             <a href="/strategies/decumulation">stratégie de décumulation</a>.
           </p>
 
@@ -436,7 +383,7 @@ export default function GuideCompleterRetraiteSansPer() {
           <ul>
             <li><a href="/guide/faut-il-ouvrir-un-per">Faut-il ouvrir un PER ?</a></li>
             <li><a href="/guide/meilleure-enveloppe-retraite">Quelle est la meilleure enveloppe pour la retraite ?</a></li>
-            <li><a href="/guide/ordre-de-decaissement-retraite">Dans quel ordre décaisser ses enveloppes à la retraite ?</a></li>
+            <li><a href="/guide/ordre-de-decaissement-retraite">Dans quel ordre puiser dans ses placements à la retraite ?</a></li>
             <li><a href="/guide/cumul-emploi-retraite-comment-ca-marche">Cumul emploi-retraite : comment ça marche</a></li>
             <li><a href="/guide/capital-retraite-objectif-et-construction">Capital retraite : objectif et construction</a></li>
           </ul>
@@ -464,13 +411,13 @@ export default function GuideCompleterRetraiteSansPer() {
             </p>
           </div>
           <p>
-            Pour prolonger cette lecture : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a> et les espaces dédiés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+            À lire aussi : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a> et les espaces <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et <a href="/professions-liberales">professions libérales</a>.
           </p>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Compléter sa retraite sans PER : comparez les pistes dans un bilan global." />
+      <CtaBanner title="Sans PER, quelles solutions pour votre retraite ? Parlons-en." />
     </>
   );
 }

@@ -66,11 +66,10 @@ export default function GuideDeclarerVersementsPer() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · PER et impôts</span>
+          <span className="eyebrow">PER et impôts</span>
           <h1>Déclarer ses versements PER aux impôts : case 6NS et plafond</h1>
           <p className="sub">
-            Où reporter ses versements, comment lire son plafond sur l'avis d'impôt, que faire
-            des versements d'employeur et de l'option de non-déduction. Mis à jour en {maj}.
+            La case à remplir, le plafond à lire sur votre avis d'impôt, les versements de l'employeur et le choix de ne pas déduire. Mis à jour en {maj}.
           </p>
         </div>
       </section>
@@ -78,13 +77,7 @@ export default function GuideDeclarerVersementsPer() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> un versement volontaire sur un PER ne réduit votre
-              impôt que si vous le reportez dans la déclaration de revenus de l'année du
-              versement, dans la case prévue pour les cotisations d'épargne retraite (souvent
-              citée sous le nom « case 6NS » pour le déclarant ; la numérotation est à vérifier
-              chaque année sur la notice de impots.gouv.fr). La déduction est limitée par votre
-              plafond, qui figure sur votre avis d'impôt. Exemple illustratif : {euros(versement)}{" "}
-              versés avec un plafond de {euros(plafondAnnee)} et {euros(report)} de plafond
+              <strong>L'essentiel :</strong> un versement volontaire sur un PER ne réduit votre impôt que si vous le reportez dans la déclaration de revenus de l'année du versement, dans la case des cotisations d'épargne retraite (la « case 6NS » pour le déclarant ; vérifiez le numéro chaque année sur la notice de impots.gouv.fr). La déduction est limitée par votre plafond, inscrit sur votre avis d'impôt. Par exemple, {euros(versement)}{" "} versés avec un plafond de {euros(plafondAnnee)} et {euros(report)} de plafond
               reporté sont déduits en totalité, soit environ {euros(economieA)} d'impôt en
               moins à la TMI de {pct(tmi)}.
             </p>
@@ -102,27 +95,23 @@ export default function GuideDeclarerVersementsPer() {
               <li><a href="#pieces">Quelles pièces conserver, et combien de temps ?</a></li>
               <li><a href="#pieges">Quels pièges éviter ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">À retenir</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Il arrive que l'on verse sur un PER en décembre, pour réduire son impôt, puis qu'on
-            découvre à l'avis d'imposition d'août que rien n'a bougé. La déduction n'est pas
-            automatique : elle suppose un report, dans la bonne case, d'un montant que l'on ne
-            connaît pas toujours à l'euro près. Ce guide décrit le geste, puis les points sur
-            lesquels on se trompe le plus.
+            Vous versez sur votre PER en décembre pour réduire votre impôt et, à l'avis d'imposition d'août, rien n'a bougé. La déduction n'est pas automatique : il faut reporter le bon montant dans la bonne case. Ce guide vous montre comment faire et où l'on se trompe le plus souvent.
           </p>
           <p>
-            Prenons un profil illustratif, sans lien avec un cas réel : un salarié imposé dans la
+            Nous prendrons l'exemple fictif d'un salarié imposé dans la
             tranche à {pct(tmi)}, qui a versé {euros(versement)} sur son PER pendant l'année et
             hésite entre reporter la totalité ou seulement ce que son plafond semble autoriser.
             Pour calculer le plafond lui-même et connaître les échéances, voyez{" "}
             <a href="/guide/plafond-per-versement-avant-31-decembre-2026">
               notre guide sur le plafond de déduction
             </a>
-            ; ici, on s'intéresse à la déclaration.
+            .
           </p>
 
           <p>Les libéraux ont un plafond et des modalités de déduction propres : voir <Link to="/professions-liberales/deduction-fiscale-retraite-liberaux">déduire ses versements retraite quand on est libéral</Link>.</p>
@@ -133,8 +122,7 @@ export default function GuideDeclarerVersementsPer() {
             dans les cases consacrées aux cotisations d'épargne retraite. Pour un salarié, la
             case du déclarant est couramment désignée « 6NS », celles du conjoint ou partenaire
             de Pacs et d'une personne à charge suivant la même série ; d'autres cases existent
-            pour d'autres situations (indépendants, plafonds mutualisés). La numérotation évolue
-            : fiez-vous toujours à la notice de la déclaration disponible sur impots.gouv.fr.
+            pour d'autres situations (indépendants, plafonds mutualisés). En cas de doute sur le numéro, c'est la notice de l'année qui fait foi.
           </p>
           <p>
             Le montant à reporter est celui des versements volontaires de l'année, tel qu'il
@@ -205,7 +193,7 @@ export default function GuideDeclarerVersementsPer() {
           <h2 id="exemple">Quelle économie d'impôt ? Un exemple chiffré</h2>
           <div className="note">
             <p>
-              Exemple illustratif, composite pédagogique : un salarié a perçu {euros(revenu)} de
+              Notre salarié a perçu {euros(revenu)} de
               revenus d'activité nets de frais l'année précédente et verse {euros(versement)}. Sa
               TMI est supposée à {pct(tmi)}. Le plafond de l'année est de 10 % de ses revenus
               (soit {euros(part(revenu, PER_PLAFOND.tauxRevenusActivite))}), et {euros(plancher)}
@@ -256,25 +244,16 @@ export default function GuideDeclarerVersementsPer() {
             </table>
           </div>
           <p>
-            Dans le second cas, {euros(excedentB)} ont été versés sans déduction : ils ne
-            seront donc pas imposés à la sortie, à condition de pouvoir justifier qu'ils n'ont
-            pas été déduits (seuls leurs gains le seront), mais ils n'ont
-            rien rapporté à l'entrée. Ce calcul est une simplification : la TMI réelle dépend de
-            l'ensemble de votre foyer et l'économie ne vaut que si le versement fait baisser la
-            tranche marginale. À la sortie, les sommes déduites seront imposées : voir{" "}
+            Dans le second cas, {euros(excedentB)} ont été versés sans déduction : ils n'ont rien rapporté à l'entrée, mais ils ne seront pas imposés à la sortie si vous pouvez prouver qu'ils n'ont pas été déduits (seuls leurs gains le seront). Le calcul est simplifié : votre TMI dépend de l'ensemble de votre foyer et l'économie ne vaut que si le versement fait baisser la tranche marginale. Les sommes déduites, elles, seront imposées à la sortie : voir{" "}
             <a href="/guide/fiscalite-sortie-per">la fiscalité de la sortie</a>.
           </p>
 
           <h2 id="employeur">Et les versements faits par l'employeur ?</h2>
           <p>
             Les versements d'un employeur (abondement sur un PER d'entreprise, cotisations
-            obligatoires) ne se déclarent pas comme vos versements volontaires : ils sont
-            traités par l'entreprise et ne donnent pas lieu à une déduction de votre part. Ils
-            peuvent en revanche réduire votre plafond de déduction. Les sommes de participation
+            obligatoires) ne se déclarent pas avec vos versements volontaires. L'entreprise s'en charge et vous n'avez rien à déduire. Ils peuvent en revanche réduire votre plafond de déduction. Les sommes de participation
             et d'intéressement affectées au compartiment d'épargne salariale ne sont pas
-            déductibles non plus : elles sont déjà exonérées d'impôt sur le revenu à l'entrée. La situation est détaillée dans votre fiche de paie, votre
-            attestation d'épargne salariale et votre avis d'impôt ; en cas de doute, demandez
-            une attestation à l'établissement teneur du plan.
+            déductibles non plus : elles sont déjà exonérées d'impôt sur le revenu à l'entrée. Tout figure sur votre fiche de paie, votre attestation d'épargne salariale et votre avis d'impôt. Un doute ? Demandez une attestation à l'établissement qui tient le plan.
           </p>
 
           <h2 id="non-deduction">Peut-on renoncer à la déduction ?</h2>
@@ -282,10 +261,7 @@ export default function GuideDeclarerVersementsPer() {
             Oui : vous pouvez ne pas déduire un versement, par exemple si votre TMI actuelle est
             basse ou nulle. Dans ce cas, la part de capital correspondante n'est pas imposée à la
             sortie ; seuls les gains le sont. L'option doit être exercée auprès de l'organisme
-            au plus tard lors du versement, et elle est irrévocable : à défaut, le versement relève du régime déductible. Le
-            versement non déduit n'est alors pas reporté dans la case de la déclaration.
-            Conservez les pièces prouvant la nature non déduite des versements jusqu'à la
-            liquidation.
+            au plus tard lors du versement, et elle est irrévocable : à défaut, le versement relève du régime déductible. Ne reportez pas ce versement dans la déclaration, et gardez la preuve de l'option jusqu'à la liquidation.
           </p>
           <div className="table-scroll">
             <table>
@@ -318,22 +294,18 @@ export default function GuideDeclarerVersementsPer() {
             <li>Les relevés de compte et avis de virement des versements.</li>
             <li>La copie de la déclaration de revenus et de l'avis d'impôt correspondant.</li>
             <li>
-              Le justificatif de l'option de non-déduction, le cas échéant : conservez-le
-              jusqu'à la sortie, car il fonde le régime fiscal de la liquidation.
+              Le justificatif de l'option de non-déduction, si vous l'avez exercée : c'est lui qui évitera que ce capital soit imposé à la sortie.
             </li>
           </ul>
           <p>
             Pour la déduction elle-même, l'administration peut revenir sur une déclaration
-            pendant plusieurs années ; gardez les pièces au moins le temps du délai de
-            reprise, soit trois ans en général. Pour les versements non déduits, conservez-les
-            beaucoup plus longtemps.
+            pendant plusieurs années ; gardez les pièces au moins le temps du délai de reprise, soit trois ans en général. Pour les versements non déduits, gardez-les jusqu'à la sortie.
           </p>
 
           <h2 id="pieges">Quels pièges éviter ?</h2>
           <ul>
             <li>
-              <strong>Verser sans déclarer</strong> : sans report dans la bonne case, l'économie
-              d'impôt n'a pas lieu, et l'administration ne le corrige pas toujours d'office.
+              <strong>Verser sans déclarer</strong> : pas de report, pas d'économie d'impôt, et l'administration ne corrige pas toujours d'office.
             </li>
             <li>
               <strong>Reporter plus que le plafond</strong> : l'excédent est refusé, ce qui peut
@@ -421,24 +393,19 @@ export default function GuideDeclarerVersementsPer() {
             pour ceux qui ne l'ont pas été.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">À retenir</h2>
           <p>
-            La déclaration d'un versement sur un PER tient en quelques minutes, mais elle conditionne
-            toute l'économie d'impôt : sans report, aucune déduction. Les erreurs ne se jouent
-            pas sur le calcul, mais sur le plafond, la case et la preuve conservée. Dans l'exemple,
-            la différence entre un plafond reporté et son absence est de{" "}
-            {euros(r2(economieA - economieB))} d'impôt pour un même versement de {euros(versement)}.
+            Quelques minutes suffisent pour déclarer un versement, et toute l'économie d'impôt en dépend. Contrôlez trois choses : votre plafond, la case, et les preuves à garder. Dans l'exemple, avoir un plafond reporté ou non change l'impôt de{" "}
+            {euros(r2(economieA - economieB))} pour un même versement de {euros(versement)}.
           </p>
           <p>
-            Pour poursuivre : si vous préparez la suite, le{" "}
+            Pour la suite, voyez le{" "}
             <a href="/guide/ouvrir-un-per-etapes-documents-delais">guide d'ouverture</a> et celui
             sur la{" "}
-            <a href="/guide/liquider-son-per-a-la-retraite-demarche">liquidation à la retraite</a>{" "}
-            complètent la démarche ; une fois la sortie venue, le{" "}
-            <a href="/guide/declarer-rachat-assurance-vie-sortie-per">guide sur la déclaration d'un rachat ou d'une sortie de PER</a>{" "}
-            prend le relais. La <a href="/strategies/per">page stratégie PER</a> donne la vue
+            <a href="/guide/liquider-son-per-a-la-retraite-demarche">liquidation à la retraite</a>, puis, le jour où vous retirerez l'argent, le{" "}
+            <a href="/guide/declarer-rachat-assurance-vie-sortie-per">guide sur la déclaration d'un rachat ou d'une sortie de PER</a>. La <a href="/strategies/per">page stratégie PER</a> donne la vue
             d'ensemble, et le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>{" "}
-            aide à situer ces versements dans votre plan global.
+            permet de replacer ces versements dans l'ensemble de votre épargne.
           </p>
 
           <h2 id="aller-plus-loin">Pour aller plus loin</h2>
@@ -447,7 +414,7 @@ export default function GuideDeclarerVersementsPer() {
             <li><a href="/guide/fiscalite-sortie-per">Fiscalité de la sortie du PER</a></li>
             <li><a href="/guide/per-ou-assurance-vie-selon-age-et-tmi">PER ou assurance-vie selon l'âge et la TMI</a></li>
             <li><a href="/simulateur-retraite">Simulateur de retraite</a></li>
-            <li><a href="/retraite-par-capitalisation">Retraite par capitalisation : principes et enveloppes</a></li>
+            <li><a href="/retraite-par-capitalisation">Retraite par capitalisation : le panorama</a></li>
             <li><a href="/salaries">Espace salariés</a> · <a href="/independants">Espace indépendants</a></li>
             <li><a href="/guide/preparer-sa-retraite-guide-complet">Préparer sa retraite : le guide complet</a></li>
           </ul>
@@ -479,7 +446,7 @@ export default function GuideDeclarerVersementsPer() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Une déduction se déclare. Une stratégie d'épargne retraite se construit." />
+      <CtaBanner title="Combien verser sur votre PER cette année ? Parlons-en." />
     </>
   );
 }

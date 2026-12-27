@@ -7,7 +7,7 @@ export default function GuideIndependantsPerMadelin() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Profils spécifiques</span>
+          <span className="eyebrow">Indépendants</span>
           <h1>Retraite des indépendants : PER individuel ou contrat Madelin ?</h1>
         </div>
       </section>
@@ -17,43 +17,21 @@ export default function GuideIndependantsPerMadelin() {
             <p>
               <strong>L'essentiel :</strong> depuis la loi PACTE (2019), le PER individuel (plan
               d'épargne retraite) a largement remplacé le contrat Madelin pour les nouvelles
-              souscriptions, car il offre plus de souplesse à la sortie — un capital est possible,
-              pas seulement une rente viagère. Les contrats Madelin déjà ouverts restent valables :
-              rien n'oblige à les fermer, et ils peuvent être conservés ou transférés vers un PER
-              selon la situation. La vraie question n'est donc pas « lequel est le meilleur produit
-              dans l'absolu », mais « ouvrez-vous un nouveau contrat, ou gérez-vous un Madelin déjà
-              existant ? » — les deux réponses divergent.
+              souscriptions, car il permet de sortir en capital, alors que le Madelin impose en principe une rente viagère. Si vous n'avez encore rien ouvert, votre choix est donc fait : ce sera un PER. Si vous détenez un Madelin, il reste valable et rien ne vous oblige à le fermer. Vous pouvez le garder ou le transférer vers un PER, après avoir vérifié ses frais et ses garanties.
             </p>
           </div>
           <p>
-            Vous êtes indépendant, en profession libérale, artisan, commerçant, ou gérant
-            majoritaire de société — et un point revient sans cesse dans vos échanges avec votre
-            expert-comptable ou votre entourage professionnel : votre pension de retraite future
-            sera nettement plus faible que celle d'un salarié à revenu comparable. Vous avez
-            entendu parler du contrat Madelin, que votre prédécesseur ou votre associé plus âgé
-            détient peut-être encore, et du PER, dont tout le monde parle depuis quelques années
-            sans que la différence entre les deux soit toujours claire.
+            Libéral, artisan, commerçant ou gérant majoritaire : votre expert-comptable vous a sans doute prévenu que votre pension sera nettement plus faible que celle d'un salarié à revenu comparable. Vous avez entendu parler du contrat Madelin, que votre associé plus âgé détient peut-être encore, et du PER, sans que la différence entre les deux soit claire.
           </p>
           <p>
-            Prenons une situation composite et illustrative, sans lien avec un cas réel : un
-            consultant indépendant en profession libérale, la quarantaine, qui a ouvert un contrat
-            Madelin au début de son activité sur les conseils de son assureur, et qui se demande
-            aujourd'hui s'il doit continuer à y verser, en ouvrir un second à côté, ou tout
-            transférer vers un PER individuel qu'il vient de découvrir. C'est une question que se
-            posent des milliers d'indépendants chaque année, souvent au moment d'un changement de
-            statut, d'un pic de revenu, ou simplement d'un rendez-vous chez l'expert-comptable qui
-            évoque « la loi PACTE » sans plus de détail.
+            Prenons un cas fictif : un consultant en profession libérale, la quarantaine, a ouvert un contrat Madelin au début de son activité sur les conseils de son assureur. Doit-il continuer à y verser, ouvrir un PER à côté, ou tout transférer ? La question se pose souvent lors d'un changement de statut, d'une très bonne année ou d'un rendez-vous chez l'expert-comptable.
           </p>
           <p>
             Le contrat Madelin (du nom de la loi de 1994 qui l'a créé) est un produit d'épargne
             retraite réservé aux travailleurs non-salariés (TNS), permettant de déduire les
             cotisations du revenu professionnel imposable en contrepartie d'une épargne bloquée
             jusqu'à la retraite. Le PER individuel (créé par la loi PACTE de 2019, applicable
-            depuis octobre 2019) reprend le même principe de déduction fiscale à l'entrée, mais avec des
-            règles de sortie et de transfert plus souples. Cet article détaille ce qui distingue
-            réellement les deux enveloppes, ce qu'il advient d'un Madelin ancien, et comment
-            raisonner le plafond de déduction propre aux indépendants — sans magie ni promesse de
-            performance, mais avec la mécanique complète.
+            depuis octobre 2019) reprend le même principe de déduction à l'entrée, avec des règles de sortie et de transfert plus souples.
           </p>
 
           <div className="sommaire">
@@ -67,137 +45,92 @@ export default function GuideIndependantsPerMadelin() {
               <li><a href="#plafond">Quel plafond de déduction fiscale pour un indépendant ?</a></li>
               <li><a href="#gerant-majoritaire">Le cas du gérant majoritaire assimilé TNS</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">En résumé</a></li>
             </ol>
           </div>
 
           <p>Pour les professions libérales en particulier, notre guide <Link to="/professions-liberales/per-madelin-liberaux">PER ou Madelin pour un libéral</Link> détaille le cas des caisses spécifiques.</p>
           <h2 id="pourquoi">Pourquoi un indépendant a-t-il besoin d'une épargne retraite dédiée ?</h2>
           <p>
-            Un salarié cumule, sans y penser, plusieurs strates de retraite : le régime de base, un
+            Un salarié cumule plusieurs étages de retraite sans y penser : le régime de base, un
             régime complémentaire obligatoire (Agirc-Arrco), et souvent un dispositif d'épargne
             retraite d'entreprise (PER collectif ou ancien Perco) alimenté en partie par
             l'employeur, parfois complété par un abondement. L'indépendant, lui, cotise sur une
             assiette généralement plus étroite, à des taux et des plafonds différents selon son
             régime d'affiliation (Sécurité sociale des indépendants pour les artisans-commerçants,
-            caisses spécifiques pour certaines professions libérales), et surtout sans aucun
-            « troisième étage » automatique : personne ne verse un abondement à sa place.
+            caisses spécifiques pour certaines professions libérales), et personne ne lui verse d'abondement.
           </p>
           <p>
-            S'ajoute une seconde réalité, propre à l'activité indépendante : des revenus
-            professionnels souvent variables d'une année sur l'autre, ce qui complique la
-            projection de la pension future et rend d'autant plus utile un outil d'épargne que l'on
-            peut moduler — verser davantage une bonne année, réduire ou suspendre les versements
-            une année plus difficile. Le régime de base des indépendants suit des règles de calcul
-            proches de celles du régime général (trimestres requis, mécanique de
-            surcote/décote) ; pour comprendre cette mécanique en détail, notre guide sur la{" "}
-            <a href="/guide/surcote-decote-retraite">surcote et la décote à la retraite</a> reste
-            valable, avec les spécificités de caisse à vérifier au cas par cas.
+            Ses revenus varient aussi souvent d'une année sur l'autre. La pension est plus difficile à prévoir, et il lui faut une épargne qu'il puisse moduler : verser davantage une bonne année, réduire ou suspendre une année plus difficile. Le régime de base des indépendants suit des règles de calcul
+            proches de celles du régime général (trimestres requis, surcote et décote) ; notre guide sur la{" "}
+            <a href="/guide/surcote-decote-retraite">surcote et la décote à la retraite</a> s'applique donc, sous réserve des règles propres à votre caisse.
           </p>
           <p>
-            C'est cette absence de filet automatique qui explique pourquoi le législateur a créé,
-            dès 1994, un dispositif fiscal dédié aux indépendants : le contrat Madelin. L'idée de
-            fond n'a pas changé depuis : encourager l'épargne retraite volontaire des TNS en
-            échange d'une déduction fiscale, exactement comme un salarié bénéficie indirectement
-            des cotisations patronales versées sans figurer sur son revenu imposable.
+            C'est pour combler ce manque que le législateur a créé le contrat Madelin en 1994. Le principe n'a pas changé depuis : l'indépendant épargne de lui-même pour sa retraite et déduit ses versements, un peu comme le salarié profite de cotisations patronales qui ne figurent pas sur son revenu imposable.
           </p>
 
           <h2 id="madelin">Le contrat Madelin : ce qu'il reste après la loi PACTE</h2>
           <p>
-            Le contrat Madelin fonctionne sur un principe simple : chaque année, l'indépendant
+            Chaque année, l'indépendant
             verse des cotisations (souvent avec un engagement de régularité, contractuel à
             l'origine), déductibles de son revenu professionnel imposable dans la limite d'un
-            plafond propre au statut TNS (voir plus bas). En contrepartie de cet avantage fiscal à
-            l'entrée, deux contraintes structurent le produit.
+            plafond propre au statut TNS (voir plus bas). Deux contraintes s'y attachent.
           </p>
           <p>
-            La première est la rigidité de sortie : un contrat Madelin classique ne se dénoue, à la
+            La première est la sortie : un contrat Madelin classique ne se dénoue, à la
             retraite, qu'en rente viagère (un revenu régulier versé jusqu'au décès du souscripteur,
             calculé à partir du capital constitué et d'un taux de conversion qui dépend de l'âge de
             liquidation). La sortie en capital y est, sauf exceptions limitées prévues par la
             réglementation (invalidité, cessation d'activité à la suite d'une liquidation
-            judiciaire, par exemple), pratiquement fermée. C'est la différence la plus commentée
-            avec le PER, et celle qui explique l'essentiel du désamour progressif pour ce produit
-            depuis 2019.
+            judiciaire, par exemple), pratiquement fermée. C'est la grande différence avec le PER.
           </p>
           <p>
-            La seconde contrainte, moins connue, concerne les versements : les contrats Madelin
-            d'origine imposaient une cotisation minimale régulière, sous peine de pénalités ou de
-            réduction de garanties — une rigidité mal adaptée à des revenus d'indépendant
-            fluctuants. Les contrats plus récents ont assoupli cette clause, mais l'esprit du
-            produit reste celui d'un engagement de long terme, pensé avant l'exigence de souplesse
-            qui a inspiré la réforme de 2019.
+            La seconde, moins connue, concerne les versements : les contrats Madelin d'origine imposaient une cotisation minimale régulière, sous peine de pénalités ou de réduction de garanties. Cela convient mal à des revenus qui fluctuent. Les contrats plus récents ont assoupli cette clause.
           </p>
           <p>
-            Un point mérite d'être clarifié, car il inquiète souvent à tort : depuis la loi PACTE,
-            plus aucun nouveau contrat Madelin n'est commercialisé depuis le 1er octobre 2020 — l'offre
-            s'est reportée sur le PER individuel. Mais les contrats Madelin ouverts avant cette bascule restent
-            pleinement valables. Rien n'oblige leur titulaire à les liquider ni à les transférer :
-            un Madelin ancien peut continuer à recevoir des versements et à produire ses effets
+            Depuis le 1er octobre 2020 et l'application de la loi PACTE, plus aucun nouveau contrat Madelin n'est commercialisé : le PER individuel l'a remplacé. Les contrats ouverts avant restent pleinement valables. Rien ne vous oblige à les liquider ni à les transférer : un Madelin ancien peut continuer à recevoir des versements et à produire ses effets
             jusqu'à la retraite, exactement selon les conditions prévues au contrat d'origine.
           </p>
 
           <h2 id="per-tns">Le PER individuel pour un indépendant : ce qui a changé</h2>
           <p>
-            Le PER individuel reprend l'architecture générale du Madelin — versements déductibles
+            Le PER individuel fonctionne comme le Madelin pour l'essentiel : versements déductibles
             du revenu professionnel imposable, épargne bloquée jusqu'à la retraite sauf cas de
             déblocage anticipé prévus par la loi (acquisition de la résidence principale,
             invalidité, décès du conjoint, surendettement, expiration des droits au chômage,
-            cessation d'activité à la suite d'une liquidation judiciaire) — mais lève la principale
-            contrainte du Madelin sur deux points.
+            cessation d'activité à la suite d'une liquidation judiciaire). Il est plus souple sur deux points.
           </p>
           <p>
             D'abord la sortie : à la retraite, un PER individuel peut se dénouer en capital, en
             rente viagère, ou en un mélange des deux, au choix du titulaire au moment du départ.
-            Cette liberté change concrètement la donne pour un indépendant qui, par exemple,
-            envisage de solder un emprunt professionnel, d'aider un enfant, ou simplement de piloter
-            lui-même la vitesse à laquelle il consomme son épargne plutôt que de se voir imposer une
-            rente calculée une fois pour toutes. Notre page sur la{" "}
-            <a href="/guide/fiscalite-sortie-per">fiscalité de sortie du PER</a> détaille le
-            traitement fiscal différencié entre capital et rente selon que les versements ont été
+            C'est utile si vous voulez solder un emprunt professionnel, aider un enfant, ou retirer votre épargne à votre rythme plutôt que de toucher une rente calculée une fois pour toutes. Notre page sur la{" "}
+            <a href="/guide/fiscalite-sortie-per">fiscalité de sortie du PER</a> détaille l'impôt sur le capital et sur la rente, selon que les versements ont été
             déduits ou non à l'entrée.
           </p>
           <p>
-            Ensuite la portabilité : un PER individuel peut être transféré vers un autre PER
+            Ensuite le transfert : un PER individuel peut être transféré vers un autre PER
             individuel ou vers un PER d'entreprise si l'indépendant change de statut (par exemple
             en devenant salarié), avec des frais de transfert encadrés par la réglementation et
-            généralement dégressifs avec l'ancienneté du contrat. Le Madelin, lui, ne bénéficiait
-            pas d'un cadre de transférabilité aussi structuré à l'origine.
+            généralement dégressifs avec l'ancienneté du contrat. Les règles de transfert du Madelin étaient moins précises à l'origine.
           </p>
           <p>
-            Sur le fonctionnement courant — gestion pilotée par défaut à l'ouverture (une allocation
-            qui sécurise progressivement l'épargne à mesure que l'échéance de la retraite
-            approche), choix possible d'une gestion libre, éventail de supports en unités de
-            compte —, un PER individuel récent ressemble largement à une assurance-vie sur le plan
-            de la mécanique d'investissement. Notre comparatif{" "}
+            Au quotidien, un PER individuel récent ressemble beaucoup à une assurance-vie. À l'ouverture, l'épargne est placée par défaut en gestion pilotée, qui la sécurise progressivement à l'approche de la retraite ; vous pouvez choisir la gestion libre et sélectionner vous-même les unités de compte. Notre comparatif{" "}
             <a href="/guide/gestion-pilotee-ou-gestion-libre">gestion pilotée ou gestion libre</a>{" "}
-            s'applique donc presque à l'identique à un PER de travailleur indépendant. Les mêmes
-            familles de supports coexistent : fonds en euros (capital garanti par l'assureur, hors
-            faillite de celui-ci, pour un rendement modeste — de l'ordre de {pct(RENDEMENTS.fondsEuros.moyen)}{" "}
-            en moyenne de marché en {RENDEMENTS.fondsEuros.periode}, un constat passé qui ne
-            préjuge pas de l'avenir) et unités de compte (capital non garanti, en contrepartie d'une
-            espérance de rendement supérieure sur longue durée — les grands indices actions
-            mondiaux ont délivré, historiquement et sur 20 à 30 ans, des moyennes annualisées de
+            vaut aussi pour un PER d'indépendant. On y trouve les mêmes supports : fonds en euros (capital garanti par l'assureur, hors
+            faillite de celui-ci, pour un rendement modeste, de l'ordre de {pct(RENDEMENTS.fondsEuros.moyen)}{" "} en moyenne de marché en {RENDEMENTS.fondsEuros.periode}) et unités de compte (capital non garanti, en contrepartie d'une
+            espérance de rendement supérieure sur longue durée ; les grands indices actions mondiaux ont délivré, historiquement et sur 20 à 30 ans, des moyennes annualisées de
             l'ordre de {pct(RENDEMENTS.ucActionsLongTerme.min)} à {pct(RENDEMENTS.ucActionsLongTerme.max)},
             les performances passées ne préjugeant jamais des performances futures).
           </p>
           <p>
-            Comme pour tout PER, les frais varient fortement selon le distributeur : un contrat
-            proposé par un réseau bancaire traditionnel cumule souvent des frais de gestion annuels
-            plus élevés — de l'ordre de {pct(FRAIS_TYPES.contratBancaireTraditionnel.gestionAnnuelle.min)}{" "}
-            à {pct(FRAIS_TYPES.contratBancaireTraditionnel.gestionAnnuelle.max)} — qu'un contrat
-            distribué en ligne, davantage orienté vers des supports indiciels (ETF) à frais
-            réduits. Notre guide{" "}
-            <a href="/guide/combien-coute-un-per">combien coûte un PER</a> détaille l'ensemble des
-            étages de frais à vérifier avant de signer, qu'il s'agisse d'un PER pour indépendant ou
-            pour salarié.
+            Les frais varient fortement selon le distributeur. Ceux d'un réseau bancaire traditionnel sont souvent plus élevés, de l'ordre de {pct(FRAIS_TYPES.contratBancaireTraditionnel.gestionAnnuelle.min)}{" "}
+            à {pct(FRAIS_TYPES.contratBancaireTraditionnel.gestionAnnuelle.max)} de gestion par an. Un contrat en ligne coûte moins cher et propose davantage de fonds indiciels (ETF) à frais réduits. Notre guide{" "}
+            <a href="/guide/combien-coute-un-per">combien coûte un PER</a> passe en revue tous les frais à vérifier avant de signer.
           </p>
 
           <h2 id="comparatif">Madelin ou PER : le tableau comparatif</h2>
           <p>
-            Voici, critère par critère, ce qui distingue un contrat Madelin d'un PER individuel
-            pour un travailleur non salarié. Ce tableau compare des catégories de produits, jamais
-            des contrats commerciaux nommés.
+            Les différences, critère par critère, pour un travailleur non salarié.
           </p>
           <div className="table-scroll">
             <table>
@@ -248,70 +181,37 @@ export default function GuideIndependantsPerMadelin() {
             </table>
           </div>
           <p>
-            La ligne la plus structurante reste la sortie. Pour approfondir l'arbitrage entre
-            capital et rente au moment de la retraite, au-delà du seul cas des indépendants, nos
-            guides sur les{" "}
+            Regardez d'abord la ligne sur la sortie. Pour choisir entre capital et rente, nos guides sur les{" "}
             <a href="/guide/inconvenients-rente-viagere">inconvénients de la rente viagère</a> et
             sur le choix entre{" "}
             <a href="/guide/rente-viagere-ou-retraits-programmes">rente ou retraits programmés</a>{" "}
-            détaillent les deux options en profondeur.
+            détaillent les deux options.
           </p>
 
           <h2 id="transfert">Faut-il transférer un ancien contrat Madelin vers un PER ?</h2>
           <p>
-            C'est la question la plus fréquente des indépendants qui détiennent déjà un Madelin.
-            Notre réponse, honnête : il n'existe pas de règle générale, et se méfier de quiconque en
-            propose une sans avoir regardé le contrat. Le transfert présente un intérêt réel dans
-            certaines configurations — récupérer la liberté de sortie en capital, simplifier une
+            Pas sans avoir lu le contrat, et méfiez-vous de quiconque vous répond sans l'avoir regardé. Le transfert peut avoir un vrai intérêt : récupérer la liberté de sortie en capital, simplifier une
             épargne retraite dispersée sur plusieurs anciens contrats, ou accéder à une gamme de
-            supports plus large et moins coûteuse que celle d'un vieux contrat Madelin resté figé
-            sur des fonds datés.
+            supports plus large et moins coûteuse que celle d'un vieux contrat.
           </p>
           <p>
-            Mais il présente aussi des inconvénients potentiels, propres à chaque situation : frais
-            de transfert (les conditions et frais applicables varient sensiblement d'un assureur à
-            l'autre, à étudier au cas par cas avec un professionnel, sans montant générique fiable à
-            citer ici), perte éventuelle d'une garantie de taux minimum attachée à l'ancien
-            contrat, ou encore antériorité contractuelle à ne pas casser sans raison. Un Madelin
-            ancien peut aussi comporter des garanties de prévoyance associées (invalidité, décès)
+            Il peut aussi vous coûter : des frais de transfert, qui varient sensiblement d'un assureur à l'autre, et la perte d'une garantie de taux minimum ou de l'ancienneté du contrat. Un Madelin ancien peut aussi comporter des garanties de prévoyance associées (invalidité, décès)
             qu'un transfert vers un PER pur ne reproduit pas forcément à l'identique.
           </p>
           <p>
-            Notre analyse : la bonne méthode n'est jamais « Madelin toujours mauvais, PER toujours
-            meilleur » — c'est un audit ligne à ligne de l'ancien contrat (frais réels, garantie de
-            taux éventuelle, clause bénéficiaire, options de sortie effectivement proposées par
-            l'assureur) mis en face des conditions de transfert réellement applicables. C'est
-            exactement l'objet d'un{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit</a> : venir avec son relevé de contrat
-            Madelin et faire ce comparatif concret, plutôt que de trancher sur une généralité.
+            Relevez donc quatre choses sur votre contrat : les frais réels, la garantie de taux éventuelle, la clause bénéficiaire et les options de sortie. Mettez-les en face des conditions du transfert. Si vous voulez le faire avec nous, venez avec votre relevé Madelin à un{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit</a>.
           </p>
 
           <h2 id="plafond">Quel plafond de déduction fiscale pour un indépendant ?</h2>
           <p>
-            C'est le point le plus mal compris, et celui sur lequel il faut être le plus rigoureux :
-            le plafond de déduction fiscale d'un indépendant ne se limite pas au plafond dit
-            « salarié », plus étroit. Un travailleur non salarié bénéficie d'un plafond de
-            déduction spécifique, calculé selon un mécanisme propre à son statut — nous décrivons
-            ce mécanisme ici, avec un ordre de grandeur daté, le montant exact étant révisé chaque
-            année et devant être vérifié au moment de la décision.
+            Un travailleur non salarié a son propre plafond, plus large que celui des salariés. Son montant est révisé chaque année.
           </p>
           <p>
-            Le mécanisme fonctionne en deux temps. D'une part, le plafond est exprimé comme un
-            pourcentage du bénéfice professionnel imposable (le revenu que dégage l'activité
-            indépendante avant impôt sur le revenu), avec une quotité renforcée sur la tranche de
-            revenu la plus élevée. D'autre part, ce pourcentage est borné par référence au plafond
-            annuel de la sécurité sociale (le PASS, un montant de référence fixé chaque année par
-            arrêté et utilisé pour calculer de nombreux plafonds sociaux et fiscaux) : le calcul
-            combine un multiple du PASS et une fraction du revenu professionnel, ce qui rend le
-            plafond réel dépendant à la fois du niveau de revenu de l'indépendant et de la valeur
-            du PASS pour l'année considérée.
+            Il se calcule en pourcentage du bénéfice professionnel imposable (le revenu que dégage votre activité avant impôt sur le revenu), avec un taux renforcé sur la tranche de revenu la plus élevée. Ce pourcentage est borné par le plafond annuel de la sécurité sociale (le PASS), un montant de référence fixé chaque année par arrêté. Votre plafond dépend donc à la fois de votre revenu et de la valeur du PASS de l'année.
           </p>
           <p>
-            Concrètement, cela signifie que plus le revenu professionnel est élevé, plus le plafond
-            de déduction en euros augmente — dans la limite du plafond global fixé par la loi — ce
-            qui explique pourquoi deux indépendants aux revenus très différents peuvent déduire des
-            montants très éloignés l'un de l'autre pour un même taux de cotisation. Le calcul exact
-            dépend aussi de l'éventuelle déduction déjà utilisée au titre d'un contrat d'entreprise
+            Plus votre revenu professionnel est élevé, plus vous pouvez déduire, dans la limite du plafond global fixé par la loi. Le calcul exact dépend aussi de la déduction déjà utilisée au titre d'un contrat d'entreprise
             si l'indépendant cumule plusieurs statuts dans l'année.
           </p>
           <p>
@@ -323,7 +223,7 @@ export default function GuideIndependantsPerMadelin() {
             {euros(Math.round(PER_PLAFOND.pass2025 * 1.85))}, et le plancher de{" "}
             {euros(Math.round((PER_PLAFOND.pass2025 * PER_PLAFOND.tauxPlancherPass) / 100))}. Un
             indépendant dont le bénéfice est inférieur à 1 PASS reste sur la seule quotité de 10 %.
-            Cette estimation ne remplace pas le calcul figurant sur votre avis d'impôt.
+            Le montant qui fait foi est celui de votre avis d'impôt.
           </p>
           <div className="note">
             <p>
@@ -337,14 +237,12 @@ export default function GuideIndependantsPerMadelin() {
             </p>
           </div>
           <p>
-            Un point utile à connaître : sur un PER, la part de plafond non utilisée une année peut
+            Sur un PER, la part de plafond non utilisée une année peut
             se reporter sur les années suivantes (trois ans pour les plafonds de 2023 à 2025, cinq
             ans à partir de celui de 2026, selon la réglementation en vigueur en {HYPOTHESES_MAJ}).
-            Pour un indépendant à revenu variable, c'est un levier précieux : verser davantage une
-            bonne année en mobilisant les plafonds laissés inutilisés. Les règles de report
+            C'est précieux quand vos revenus varient : une bonne année, vous versez davantage en utilisant les plafonds laissés de côté. Les règles de report
             des anciens contrats Madelin diffèrent ; elles se vérifient sur votre avis d'impôt et
-            avec votre expert-comptable. Dans tous les cas, mieux vaut raisonner le montant du
-            versement chaque année plutôt que reconduire mécaniquement le même chiffre.
+            avec votre expert-comptable. Recalculez votre versement chaque année plutôt que de reconduire le même chiffre.
           </p>
 
           <h2 id="gerant-majoritaire">Le cas du gérant majoritaire assimilé TNS</h2>
@@ -353,19 +251,14 @@ export default function GuideIndependantsPerMadelin() {
             travailleurs non-salariés au même titre qu'un artisan ou un commerçant, suit des règles
             de calcul de plafond proches de celles décrites plus haut, avec des particularités
             propres à la rémunération de gérance qui ne relèvent pas toujours du même traitement
-            qu'un bénéfice professionnel classique. Ce point technique dépasse le cadre général de
-            cet article : il mérite d'être vérifié spécifiquement avec un expert-comptable ou un
-            conseiller, car la nature exacte de l'assiette de calcul (rémunération, dividendes
-            éventuels, charges sociales afférentes) peut faire varier sensiblement le plafond
-            réellement mobilisable.
+            qu'un bénéfice professionnel classique. Faites vérifier l'assiette du calcul par votre expert-comptable : selon ce qu'elle retient (rémunération, dividendes éventuels, charges sociales afférentes), votre plafond peut varier sensiblement.
           </p>
 
           <h2 id="faq">Questions fréquentes</h2>
           <h3>Puis-je encore ouvrir un contrat Madelin aujourd'hui ?</h3>
           <p>
             Non : depuis le 1er octobre 2020, date d'application de la loi PACTE, plus aucun nouveau
-            contrat Madelin n'est commercialisé. Un indépendant qui souhaite ouvrir une épargne retraite déductible pour
-            la première fois se tourne nécessairement vers un PER individuel.
+            contrat Madelin n'est commercialisé. Pour ouvrir une épargne retraite déductible, vous vous tournerez donc vers un PER individuel.
           </p>
           <h3>Mon contrat Madelin va-t-il disparaître ou devenir obligatoire à transférer ?</h3>
           <p>
@@ -383,20 +276,17 @@ export default function GuideIndependantsPerMadelin() {
           <p>
             Il suit un calcul différent, combinant un pourcentage du revenu professionnel et une
             référence au plafond annuel de la sécurité sociale (PASS) ; selon le niveau de revenu,
-            il peut être plus favorable ou plus proche de celui d'un salarié. Il n'existe pas de
-            règle simple valable pour tous les niveaux de revenu — le calcul doit être fait
-            individuellement, idéalement avec un expert-comptable.
+            il peut être plus favorable ou plus proche de celui d'un salarié. Faites le calcul avec votre expert-comptable.
           </p>
           <h3>Un PER individuel pour indépendant a-t-il les mêmes frais qu'un PER pour salarié ?</h3>
           <p>
             La structure de frais dépend du distributeur (banque traditionnelle, courtier en ligne,
-            assureur), pas du statut du souscripteur. Un indépendant a donc tout intérêt à comparer
-            les grilles tarifaires exactement comme le ferait un salarié — voir notre guide{" "}
+            assureur), et votre statut n'y change rien. Comparez les grilles tarifaires avant de signer : voir notre guide{" "}
             <a href="/guide/combien-coute-un-per">combien coûte un PER</a>.
           </p>
           <h3>Que se passe-t-il pour mon PER-TNS si je cesse mon activité indépendante ?</h3>
           <p>
-            Le capital reste acquis et continue de fructifier ; il peut être transféré vers un
+            Le capital vous reste acquis et reste investi ; il peut être transféré vers un
             autre PER (individuel ou d'entreprise, si vous devenez salarié) dans le cadre de
             transfert prévu par la réglementation. La sortie à la retraite obéit ensuite aux mêmes
             règles que pour tout PER individuel.
@@ -409,39 +299,19 @@ export default function GuideIndependantsPerMadelin() {
             vérifier au cas par cas.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">En résumé</h2>
           <p>
-            Reprenons le fil. Si vous êtes indépendant et que vous n'avez encore rien ouvert, la
-            question Madelin contre PER ne se pose plus vraiment : le Madelin n'étant plus
-            commercialisé, le PER individuel est le véhicule à examiner, avec les mêmes questions
-            que pour tout PER — faut-il seulement le déduire, ou aussi comprendre ce qu'on y met et
-            à quel prix ? Nos guides{" "}
+            Si vous n'avez encore rien ouvert, le Madelin n'est plus une option. Demandez-vous plutôt si un PER vous convient, et à quel prix. Nos guides{" "}
             <a href="/guide/faut-il-ouvrir-un-per">faut-il ouvrir un PER</a> et{" "}
-            <a href="/guide/a-quel-age-commencer-per">à quel âge commencer un PER</a> répondent à
-            ces deux questions en détail, indépendamment du statut professionnel.
+            <a href="/guide/a-quel-age-commencer-per">à quel âge commencer un PER</a> vous y aideront.
           </p>
           <p>
-            Si vous détenez déjà un Madelin, l'urgence n'est pas de le fermer par principe : c'est
-            de l'auditer — frais réels, garanties associées, options de sortie effectivement
-            proposées — avant de décider de le conserver tel quel, d'ouvrir un PER à côté pour
-            profiter de sa souplesse de sortie, ou de le transférer selon des conditions à vérifier
-            au cas par cas. Le plafond de déduction propre aux indépendants, lui, se calcule chaque
-            année à partir de votre revenu professionnel et du plafond annuel de la sécurité
-            sociale : un chiffre à faire recalculer annuellement, jamais à reconduire à l'aveugle.
-            Pour situer ce PER-TNS au sein d'une stratégie retraite plus large, y compris la
-            question du meilleur véhicule global, notre guide{" "}
-            <a href="/guide/meilleure-enveloppe-retraite">la meilleure enveloppe retraite</a> élargit
-            la focale au-delà du seul cas des indépendants — et pour un profil symétrique, celui
-            des fonctionnaires, qui affrontent des questions tout aussi spécifiques sur leur propre
-            régime, notre guide sur la{" "}
-            <a href="/guide/retraite-fonctionnaires-completer">retraite des fonctionnaires</a> suit
-            la même logique de statut particulier.
+            Si vous détenez un Madelin, ne le fermez pas par principe. Relevez ses frais, ses garanties et ses options de sortie, puis choisissez : le garder tel quel, ouvrir un PER à côté pour pouvoir sortir en capital, ou le transférer. Et faites recalculer votre plafond de déduction tous les ans. Notre guide{" "}
+            <a href="/guide/meilleure-enveloppe-retraite">la meilleure enveloppe retraite</a> compare le PER aux autres placements. Et si votre conjoint est fonctionnaire, lisez aussi notre guide sur la{" "}
+            <a href="/guide/retraite-fonctionnaires-completer">retraite des fonctionnaires</a>.
           </p>
           <p>
-            Un mot enfin sur la diversification : un PER-TNS ne doit pas concentrer toute votre
-            préparation retraite. Une partie des indépendants complète leur épargne par de
-            l'immobilier locatif ou des SCPI (sociétés civiles de placement immobilier) — un sujet
-            que nous ne développons pas ici et pour lequel{" "}
+            Ne misez pas toute votre retraite sur un PER. Une partie des indépendants y ajoute de l'immobilier locatif ou des SCPI (sociétés civiles de placement immobilier) ; sur ce sujet,{" "}
             <a href="https://scpirentable.fr" target="_blank" rel="noopener noreferrer">scpirentable.fr</a>{" "}
             propose une analyse dédiée.
           </p>
@@ -454,8 +324,7 @@ export default function GuideIndependantsPerMadelin() {
               situation précise et doivent être vérifiés avec votre expert-comptable et, pour la
               partie investissement, lors d'un{" "}
               <a href="/bilan-retraite">bilan retraite gratuit</a>. Les chiffres de rendement et de
-              frais cités sont des constats passés datés ou des ordres de grandeur — les
-              performances passées ne préjugent pas des performances futures, et tout capital
+              frais cités sont des constats passés datés ou des ordres de grandeur ; les performances passées ne préjugent pas des performances futures, et tout capital
               garanti l'est par l'assureur, hors faillite de celui-ci.
             </p>
           </div>
