@@ -12,7 +12,7 @@ export default {
   faq: [
     {
       q: "À partir de quel âge faut-il préparer sa retraite quand on est indépendant ?",
-      a: "Il n'existe pas d'âge légal pour s'y prendre, mais les repères officiels sont précoces : le relevé de situation individuelle est envoyé tous les 5 ans à partir de 35 ans, et une estimation de la retraite est accessible sur le compte retraite dès 45 ans. Plus la vérification de carrière est tôt, plus il reste de leviers.",
+      a: "Vers 45 ans, et dès 35 ans pour vérifier sa carrière. Le relevé de situation individuelle est envoyé tous les 5 ans à partir de 35 ans, et une estimation de la retraite est accessible sur le compte retraite dès 45 ans. Plus vous vérifiez tôt, plus vous avez le temps de corriger et d'épargner.",
     },
     {
       q: "Où consulter son relevé de carrière d'indépendant ?",
@@ -24,11 +24,11 @@ export default {
     },
     {
       q: "Quand racheter des trimestres quand on est indépendant ?",
-      a: "Le rachat Madelin de trimestres porte sur les 6 dernières années dont les cotisations sont régularisées, et son coût augmente avec l'âge à la date de la demande. Il se décide après lecture du relevé de carrière, une fois mesuré ce qu'il manque réellement pour le taux plein ou la durée requise.",
+      a: "Le rachat Madelin de trimestres porte sur les 6 dernières années dont les cotisations sont régularisées, et son coût augmente avec l'âge à la date de la demande. Lisez d'abord votre relevé de carrière : si des trimestres vous manquent vraiment pour le taux plein, n'attendez pas.",
     },
     {
       q: "Peut-on encore souscrire un contrat Madelin pour préparer sa retraite ?",
-      a: "Non. Les contrats d'épargne retraite Madelin sont fermés aux nouvelles souscriptions depuis le 1er octobre 2020. Un indépendant peut en revanche ouvrir un plan d'épargne retraite (PER) ou recourir à d'autres enveloppes, chacune avec ses frais, ses risques et sa fiscalité de sortie.",
+      a: "Non. Les contrats d'épargne retraite Madelin sont fermés aux nouvelles souscriptions depuis le 1er octobre 2020. Un indépendant peut en revanche ouvrir un plan d'épargne retraite (PER) ou choisir l'assurance-vie, qui reste disponible. Comparez les frais, les risques et la fiscalité de sortie.",
     },
     {
       q: "À quel âge la retraite est-elle à taux plein automatiquement ?",
@@ -36,11 +36,11 @@ export default {
     },
     {
       q: "Peut-on cumuler une activité et sa retraite d'indépendant ?",
-      a: "Oui, sous conditions, et les règles changent pour les retraites prenant effet à partir du 1er janvier 2027 : entre l'âge légal et 67 ans, la pension est réduite de 50 % du dépassement d'un seuil annuel de 7 000 € de revenus. Le cumul se prépare donc avant de demander sa retraite.",
+      a: "Oui, sous conditions, et les règles changent pour les retraites prenant effet à partir du 1er janvier 2027 : entre l'âge légal et 67 ans, la pension est réduite de 50 % du dépassement d'un seuil annuel de 7 000 € de revenus. Pensez-y avant de choisir votre date de départ.",
     },
     {
       q: "Faut-il vendre son entreprise avant ou après son départ à la retraite ?",
-      a: "Les régimes d'exonération de plus-value exigent notamment de cesser ses fonctions et de faire valoir ses droits à la retraite dans les 2 ans qui précèdent ou suivent la cession. L'ordre des opérations est donc à anticiper plusieurs années avant le départ, avec un professionnel du droit fiscal.",
+      a: "Les régimes d'exonération de plus-value exigent notamment de cesser ses fonctions et de faire valoir ses droits à la retraite dans les 2 ans qui précèdent ou suivent la cession. Avant ou après, les deux sont donc possibles, à condition de tenir ce délai. Préparez la vente plusieurs années à l'avance avec un professionnel du droit fiscal.",
     },
   ],
 };

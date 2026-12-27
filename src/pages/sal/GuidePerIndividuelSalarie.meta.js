@@ -7,7 +7,7 @@ export default {
   h1: "PER individuel d'un salarié : fonctionnement, frais et sortie",
   label: "PER individuel du salarié",
   resume:
-    "Fonctionnement du PER individuel ouvert par un salarié : versements, déduction, gestion, frais, déblocage anticipé, sortie en capital ou en rente et transfert.",
+    "Le PER individuel d'un salarié : ce que vous pouvez déduire, les frais à comparer, les cas de déblocage, la sortie en capital ou en rente et le transfert.",
   datePublished: "2026-12-06",
   faq: [
     {
@@ -16,7 +16,7 @@ export default {
     },
     {
       q: "Quel est le montant minimum pour ouvrir un PER individuel ?",
-      a: "La loi ne fixe pas de minimum : il dépend du gestionnaire (assureur, banque, société de gestion), qui précise dans sa notice le versement initial, les versements libres ou programmés et les frais applicables. Comparer ces conditions avant l'ouverture permet d'éviter un plan peu adapté au rythme d'épargne.",
+      a: "La loi ne fixe pas de minimum : il dépend du gestionnaire (assureur, banque, société de gestion), qui précise dans sa notice le versement initial, les versements libres ou programmés et les frais applicables. Si vous épargnez de petites sommes, vérifiez surtout le minimum des versements programmés.",
     },
     {
       q: "Les versements sur un PER individuel sont-ils garantis ?",
@@ -32,15 +32,15 @@ export default {
     },
     {
       q: "Quels frais faut-il regarder dans un PER individuel ?",
-      a: "Les frais sur versement, les frais de gestion annuels du contrat, les frais des supports ou des fonds, les frais d'arbitrage et, en gestion pilotée, le coût du mandat. Ils figurent dans la notice d'information et le document d'informations clés ; leur effet cumulé réduit le capital au fil des années.",
+      a: "Les frais sur versement, les frais de gestion annuels du contrat, les frais des supports ou des fonds, les frais d'arbitrage et, en gestion pilotée, le coût du mandat. Ils figurent dans la notice d'information et le document d'informations clés ; regardez surtout les frais annuels, qui se cumulent d'année en année.",
     },
     {
       q: "Peut-on transférer un PER individuel vers un autre plan ?",
-      a: "Oui, vers un autre PER individuel ou vers un PER d'entreprise. Les frais de transfert sont plafonnés à 1 % des droits acquis avant cinq ans de détention, et nuls ensuite (CMF, art. L. 224-6 ; frais à confirmer contrat par contrat). Le nouveau gestionnaire effectue la démarche à partir de la demande du titulaire.",
+      a: "Oui, vers un autre PER individuel ou vers un PER d'entreprise. Les frais de transfert sont plafonnés à 1 % des droits acquis avant cinq ans de détention, et nuls ensuite (CMF, art. L. 224-6 ; frais à confirmer contrat par contrat). Il suffit de faire la demande : le nouveau gestionnaire s'occupe du reste.",
     },
     {
       q: "Que devient un PER individuel en cas de décès du titulaire ?",
-      a: "Les sommes sont versées aux bénéficiaires désignés, avec un traitement fiscal qui dépend de l'enveloppe, de l'âge au décès et du caractère assurantiel ou non du plan. La clause bénéficiaire du contrat est donc à relire et à tenir à jour avec le gestionnaire.",
+      a: "Sur un PER assurantiel, les sommes vont aux bénéficiaires désignés dans la clause ; sur un PER en compte-titres, elles entrent dans la succession. L'impôt dépend du type de plan et de l'âge au décès. Relisez votre clause bénéficiaire après chaque changement dans votre famille.",
     },
   ],
 };

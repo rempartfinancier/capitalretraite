@@ -3,7 +3,7 @@ export default {
   type: "guide",
   title: "Salaire ou dividendes : effet sur la retraite du dirigeant",
   description:
-    "SASU, EURL, SARL : ce que le salaire et les dividendes changent pour les trimestres et la pension du dirigeant. Cadre 2026 sourcé, sans recommandation.",
+    "SASU, EURL, SARL : ce que le salaire et les dividendes changent pour les trimestres et la pension du dirigeant. Règles 2026, exemples et sources officielles.",
   h1: "Salaire ou dividendes : l'effet sur la retraite du dirigeant",
   label: "Salaire ou dividendes et retraite du dirigeant",
   resume:
@@ -20,11 +20,11 @@ export default {
     },
     {
       q: "Peut-on se verser uniquement des dividendes en SASU ?",
-      a: "Rien n'interdit de ne pas se rémunérer, mais l'absence de salaire a des effets sur la protection sociale : pas de cotisation de retraite, donc ni trimestre ni point pour l'année, et un plafond de déduction PER calculé sur des revenus d'activité nuls ou faibles. Le choix relève d'un arbitrage avec un expert-comptable.",
+      a: "Rien n'interdit de ne pas se rémunérer, mais l'absence de salaire a des effets sur la protection sociale : pas de cotisation de retraite, donc ni trimestre ni point pour l'année, et un plafond de déduction PER calculé sur des revenus d'activité nuls ou faibles. Si vous faites ce choix, épargnez à côté.",
     },
     {
       q: "Combien faut-il se verser pour valider quatre trimestres en SASU ?",
-      a: "Selon Info Retraite, 1 803 € de rémunération brute valident un trimestre en 2026, dans la limite de quatre par an, soit 7 212 € pour une année complète. Valider les trimestres n'implique pas une pension élevée : la pension dépend aussi du niveau de la rémunération moyenne et des points acquis.",
+      a: "Selon Info Retraite, 1 803 € de rémunération brute valident un trimestre en 2026, dans la limite de quatre par an, soit 7 212 € pour une année complète. Attention, cela ne suffit pas à avoir une bonne pension : elle dépend aussi de votre salaire moyen et de vos points.",
     },
     {
       q: "Quelle est la fiscalité des dividendes en 2026 ?",
@@ -32,11 +32,11 @@ export default {
     },
     {
       q: "Le salaire du dirigeant est-il déductible du bénéfice de la société ?",
-      a: "Oui, s'il correspond à un travail effectif et n'est pas excessif ; les dividendes, eux, ne sont pas déductibles du résultat fiscal de la société, qui supporte d'abord l'impôt sur les sociétés (Service-public, fiche F33816, vérifiée le 21 février 2026). Cet écart de traitement est un des éléments de l'arbitrage, avec les droits sociaux.",
+      a: "Oui, s'il correspond à un travail effectif et n'est pas excessif ; les dividendes, eux, ne sont pas déductibles du résultat fiscal de la société, qui supporte d'abord l'impôt sur les sociétés (Service-public, fiche F33816, vérifiée le 21 février 2026). Comptez cet impôt quand vous comparez les deux.",
     },
     {
       q: "Quel statut génère le plus de droits à la retraite, SASU ou EURL ?",
-      a: "Aucun statut ne s'impose : les droits dépendent de la rémunération et des cotisations versées dans chaque régime. Le président de SASU relève du régime général et de l'Agirc-Arrco ; le gérant majoritaire d'EURL relève du régime des indépendants. Les droits générés sont comparés dans notre page dédiée aux statuts.",
+      a: "Cela dépend surtout de ce que vous cotisez. Le président de SASU relève du régime général et de l'Agirc-Arrco ; le gérant majoritaire d'EURL relève du régime des indépendants. Pour comparer, regardez les droits obtenus pour un même coût total, cotisations comprises : c'est ce que fait notre page sur les statuts.",
     },
   ],
 };

@@ -3,16 +3,16 @@ export default {
   type: "guide",
   title: "Assurance-vie, SCPI, LMNP : compléter sa retraite d'indépendant",
   description:
-    "Assurance-vie, SCPI et LMNP pour compléter la retraite d'un indépendant : rôle de chacune, risques, frais, fiscalité 2026, limites. Sources officielles datées.",
+    "Assurance-vie, SCPI et LMNP pour compléter la retraite d'un indépendant : ce que chacun apporte, ses risques, ses frais, sa fiscalité en 2026.",
   h1: "Assurance-vie, SCPI, LMNP : compléter sa retraite d'indépendant",
   label: "Assurance-vie, SCPI, LMNP",
   resume:
-    "Le rôle de l'assurance-vie, de la SCPI et du LMNP dans un complément de retraite d'indépendant : risques, frais, liquidité et fiscalité en 2026.",
+    "Assurance-vie, SCPI, LMNP : ce que chacun apporte à la retraite d'un indépendant, ses risques, ses frais et sa fiscalité en 2026.",
   datePublished: "2026-12-06",
   faq: [
     {
       q: "L'assurance-vie, la SCPI et le LMNP remplacent-ils le PER pour un indépendant ?",
-      a: "Non, ils ne jouent pas le même rôle. Le PER est un produit d'épargne retraite à sortie encadrée, avec une déduction possible des versements. L'assurance-vie, la SCPI et le LMNP sont des placements sans avantage fiscal à l'entrée et sans blocage jusqu'à la retraite. Ils complètent le PER plutôt qu'ils ne le remplacent.",
+      a: "Non. Le PER est bloqué jusqu'à la retraite, sauf cas prévus par la loi, avec une déduction possible des versements. L'assurance-vie, la SCPI et le LMNP sont des placements sans avantage fiscal à l'entrée et sans blocage jusqu'à la retraite. Vous pouvez avoir les deux : une réserve disponible et un PER.",
     },
     {
       q: "Une assurance-vie peut-elle garantir un revenu à la retraite ?",
@@ -32,11 +32,11 @@ export default {
     },
     {
       q: "Que se passe-t-il pour les amortissements d'un LMNP au réel à la revente ?",
-      a: "Pour les cessions postérieures au 15 février 2025, la loi de finances pour 2025 prévoit que les amortissements déduits sont réintégrés dans le calcul de la plus-value, ce qui l'augmente, sauf exceptions. Les modalités précises, notamment pour les amortissements antérieurs à 2025, se vérifient dans la doctrine administrative (BOFiP) avant toute cession.",
+      a: "Pour les cessions postérieures au 15 février 2025, la loi de finances pour 2025 prévoit que les amortissements déduits sont réintégrés dans le calcul de la plus-value, ce qui l'augmente, sauf exceptions. Avant de vendre, faites faire le calcul par un expert-comptable, surtout si vous avez des amortissements antérieurs à 2025.",
     },
     {
       q: "Quelle part de son épargne placer en assurance-vie, SCPI ou LMNP ?",
-      a: "Aucune répartition ne convient à tous. Elle dépend de l'horizon, de la tolérance au risque, du besoin de liquidité, de la situation professionnelle et du patrimoine déjà détenu, notamment l'entreprise elle-même. Un échange avec un professionnel habilité permet d'examiner une situation précise ; cette page est pédagogique et ne constitue pas un conseil personnalisé.",
+      a: "Gardez d'abord une réserve disponible, plus large que celle d'un salarié puisque vos revenus varient. N'investissez en SCPI ou en LMNP que l'argent dont vous n'aurez pas besoin avant longtemps, et comptez votre entreprise dans le total. Cette page est pédagogique et ne constitue pas un conseil personnalisé.",
     },
   ],
 };

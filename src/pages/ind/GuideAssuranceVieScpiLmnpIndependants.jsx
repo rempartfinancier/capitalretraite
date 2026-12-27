@@ -12,13 +12,12 @@ export default function GuideAssuranceVieScpiLmnpIndependants() {
     <>
       <EnTeteInd
         h1={meta.h1 || meta.title}
-        sub="Pour un indépendant, la retraite obligatoire laisse souvent un écart avec le revenu d'activité. L'assurance-vie, la SCPI et le LMNP sont trois façons de le compléter, avec chacune ses risques, ses frais et sa fiscalité."
+        sub="La retraite obligatoire d'un indépendant est souvent bien inférieure à son revenu d'activité. Assurance-vie, SCPI ou LMNP : ce que chacun rapporte, risque et coûte pour combler l'écart."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            Assurance-vie, SCPI et LMNP ne remplacent ni la retraite obligatoire ni le PER : ce sont des placements souples, sans avantage fiscal à
-            l'entrée, qui complètent une retraite d'indépendant (artisan, commerçant, gérant majoritaire, micro-entrepreneur). Aucun ne garantit un
+            Assurance-vie, SCPI et LMNP ne remplacent ni la retraite obligatoire ni le PER : ce sont des placements sans blocage jusqu'à la retraite, mais sans avantage fiscal à l'entrée, qui complètent la pension d'indépendant (artisan, commerçant, gérant majoritaire, micro-entrepreneur). Aucun ne garantit un
             revenu : l'assurance-vie peut perdre en capital sur ses unités de compte, la SCPI est peu liquide, le LMNP dépend du marché locatif.
             Chiffres officiels consultés en {C.dateConsultation}.
           </EnBref>
@@ -29,7 +28,7 @@ export default function GuideAssuranceVieScpiLmnpIndependants() {
               ["scpi", "La SCPI : revenus immobiliers, liquidité limitée"],
               ["lmnp", "Le LMNP : location meublée, cotisations et revente"],
               ["independant", "Ce qui change pour un indépendant"],
-              ["choisir", "Comment articuler ces placements avec le PER ?"],
+              ["choisir", "Par quoi commencer, PER compris ?"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
@@ -51,21 +50,18 @@ export default function GuideAssuranceVieScpiLmnpIndependants() {
           <h2 id="role">Quel rôle pour l'assurance-vie, la SCPI et le LMNP dans une retraite d'indépendant ?</h2>
           <Reponse>
             Ils complètent la retraite obligatoire sans la remplacer. L'assurance-vie sert de réserve de capital disponible et transmissible, la SCPI
-            et le LMNP de source de revenus immobiliers. Aucun n'ouvre de droits à pension ni ne garantit un revenu : leur utilité dépend de l'horizon,
-            du risque accepté et du patrimoine déjà détenu.
+            et le LMNP de source de revenus immobiliers. Aucun n'ouvre de droits à pension ni ne garantit un revenu. Si votre épargne est encore mince, commencez par l'assurance-vie, la seule des trois qui reste vraiment disponible.
           </Reponse>
           <p>
-            Un indépendant cumule souvent un risque de concentration : son entreprise porte à la fois son revenu et une grande partie de son patrimoine.
-            Ces placements peuvent diversifier cet ensemble, à condition d'en connaître les contreparties. Pour l'épargne spécifiquement retraite,
-            voir notre guide <LienInd slug="per-madelin-tns-independants" /> ; pour une comparaison des enveloppes côte à côte, voir{" "}
-            <LienInd slug="comparatif-per-assurance-vie-scpi-independants" />. Le niveau de pension à compléter est présenté dans{" "}
+            L'entreprise d'un indépendant porte souvent à la fois son revenu et une grande partie de son patrimoine. Si elle va mal, tout baisse en même temps : épargner ailleurs réduit ce risque. Pour l'épargne retraite proprement dite, voir <LienInd slug="per-madelin-tns-independants" /> ; pour une comparaison côte à côte, voir{" "}
+            <LienInd slug="comparatif-per-assurance-vie-scpi-independants" />. Pour savoir combien il vous manquera, voir{" "}
             <LienInd slug="pension-moyenne-taux-remplacement-independants" />.
           </p>
           <Tableau
-            legende="Rôles possibles, simplifiés — sans classement ni recommandation de produit"
+            legende="Assurance-vie, SCPI et LMNP en résumé"
             colonnes={["", "Assurance-vie", "SCPI", "LMNP"]}
             lignes={[
-              ["Nature", "Enveloppe d'épargne (fonds euros, unités de compte)", "Immobilier locatif détenu collectivement (parts)", "Immobilier meublé détenu en direct"],
+              ["Nature", "Contrat d'épargne (fonds euros, unités de compte)", "Immobilier locatif détenu collectivement (parts)", "Immobilier meublé détenu en direct"],
               ["Source de complément", "Rachats programmés ou rente viagère", "Loyers distribués", "Loyers perçus"],
               ["Risque principal", "Perte en capital sur les unités de compte ; frais", "Baisse du prix de part, vacance locative, revenus variables", "Vacance, travaux, endettement, concentration sur un bien"],
               ["Liquidité", "Rachat possible à tout moment, fiscalité selon l'ancienneté", "Faible : délai de retrait potentiellement indéterminé", "Faible : dépend de la vente du bien"],
@@ -82,7 +78,7 @@ export default function GuideAssuranceVieScpiLmnpIndependants() {
           <p>
             Le taux réduit dépend aussi du montant global de primes non remboursées : au-delà de {euros(AV_RACHAT.seuilPrimesTauxReduit)} sur l'ensemble
             des contrats, la fraction concernée est imposée à {pct(FISCALITE.pfuIR)}. Avant 8 ans, le taux est de {pct(FISCALITE.pfuIR)} (ou le barème sur
-            option). Détail et exemples chiffrés dans notre guide sur le{" "}
+            option). Vous trouverez des exemples chiffrés dans notre guide sur le{" "}
             <Link to="/guide/assurance-vie-apres-8-ans-fiscalite-et-rente">rachat d'assurance-vie après 8 ans</Link>.
           </p>
           <p>
@@ -91,7 +87,7 @@ export default function GuideAssuranceVieScpiLmnpIndependants() {
             (service-public.gouv.fr, fiche F22414) :
           </p>
           <Tableau
-            legende="Assurance-vie au décès de l'assuré — primes versées avant ou après 70 ans"
+            legende="Assurance-vie au décès de l'assuré, primes versées avant ou après 70 ans"
             colonnes={["Primes versées", "Traitement fiscal"]}
             lignes={[
               ["Jusqu'à 70 ans", `Exonération jusqu'à ${euros(C.avDecesAbattementParBeneficiaire)} par bénéficiaire, puis ${pct(C.avDecesTauxIntermediaire)} jusqu'à ${euros(C.avDecesSeuilTauxMajore)}, puis ${pct(C.avDecesTauxMajore)} au-delà`],
@@ -100,7 +96,7 @@ export default function GuideAssuranceVieScpiLmnpIndependants() {
             ]}
           />
           <p>
-            Cette dimension intéresse directement la protection de la famille d'un indépendant : voir{" "}
+            C'est un vrai atout si votre conjoint dépend de vos revenus : voir{" "}
             <LienInd slug="protection-conjoint-independant" />.
           </p>
 
@@ -114,15 +110,14 @@ export default function GuideAssuranceVieScpiLmnpIndependants() {
             L'AMF indique une durée de détention usuelle de {C.scpiDureeRecommandee} et rappelle de ne pas y placer une somme dont on pourrait avoir besoin
             à court terme. Les revenus distribués relèvent en principe des revenus fonciers, imposés au barème avec des prélèvements sociaux de{" "}
             {pct(FISCALITE.prelevementsSociaux.immobilier)} (service-public.gouv.fr, fiche F2329, vérifiée le 30 juin 2026) ; la fiscalité varie selon le
-            mode de détention (en direct, en assurance-vie, à crédit, en nue-propriété) et selon la localisation des immeubles. Les frais d'entrée varient d'une société à l'autre et ne sont pas chiffrés ici : le document d'informations
-            clés de chaque SCPI précise ses frais, sa durée recommandée et ses risques. Pour le détail produit, voir nos guides{" "}
+            mode de détention (en direct, en assurance-vie, à crédit, en nue-propriété) et selon la localisation des immeubles. Les frais d'entrée varient beaucoup d'une société à l'autre : regardez-les dans le document d'informations clés avant de souscrire. Pour aller plus loin, voir nos guides{" "}
             <Link to="/guide/scpi-preparer-sa-retraite">SCPI et retraite</Link> et{" "}
             <Link to="/guide/scpi-ou-lmnp-pour-completer-sa-retraite">SCPI ou LMNP</Link>.
           </p>
 
-          <h2 id="lmnp">Le LMNP complète-t-il une retraite d'indépendant, et à quelles conditions ?</h2>
+          <h2 id="lmnp">Le LMNP est-il adapté à la retraite d'un indépendant ?</h2>
           <Reponse>
-            La location meublée peut produire un revenu, mais elle expose à la vacance, aux travaux et à la concentration sur un bien. Elle reste
+            La location meublée peut apporter un revenu, si vous acceptez la vacance, les travaux et le fait de tout miser sur un bien. Elle reste
             non professionnelle tant que les recettes annuelles ne dépassent pas {euros(C.lmpSeuilRecettes)}. Au-delà, des cotisations sociales
             s'ajoutent, selon le type de location. La revente suit des règles de plus-value spécifiques.
           </Reponse>
@@ -131,37 +126,28 @@ export default function GuideAssuranceVieScpiLmnpIndependants() {
             durée (plafond de {euros(C.microBicLongueDureeSeuil2026)} de recettes pour les revenus 2026), {pct(C.microBicNonClasseAbattementPct)} pour un
             meublé de tourisme non classé (plafond de {euros(C.microBicNonClasseSeuil)}), selon service-public.gouv.fr, fiche F32744 (vérifiée le 15 avril
             2026). Au-delà de ces plafonds, le régime réel s'applique. Les prélèvements sociaux sur les revenus de location meublée non professionnelle
-            sont de {pct(V5_LMNP_PS.lmnpBicPct)} ; ce taux, repris des tables de l'espace, se confirme sur la fiche F2329 à la date de l'opération. La caisse de rattachement d'un loueur devenu professionnel est précisée par la fiche F34102, que nous ne détaillons pas ici.
+            sont de {pct(V5_LMNP_PS.lmnpBicPct)} ; vérifiez ce taux sur la fiche F2329 au moment d'acheter. Si vous dépassez le seuil et devenez loueur professionnel, la fiche F34102 indique votre caisse.
           </p>
           <p>
             À la revente, les amortissements déduits au régime réel sont réintégrés dans le calcul de la plus-value pour les cessions postérieures au 15
-            février 2025 (loi de finances pour 2025) : l'avantage tiré de l'amortissement pendant la détention peut ainsi se retrouver imposé à la
-            sortie. Les exceptions (par exemple certaines résidences gérées, ou les amortissements antérieurs à 2025) et les modalités de calcul ne sont pas détaillées ici : elles se lisent au BOFiP. Les règles sont techniques et évoluent : un expert-comptable ou un notaire les vérifie avant tout achat ou toute cession.
+            février 2025 (loi de finances pour 2025) : vous risquez donc de payer à la sortie une partie de l'impôt évité pendant la location. Il y a des exceptions, par exemple pour certaines résidences gérées, et le cas des amortissements antérieurs à 2025 est traité au BOFiP. Avant d'acheter ou de vendre, faites faire le calcul par un expert-comptable ou un notaire.
           </p>
 
           <h2 id="independant">Qu'est-ce qui change pour un indépendant par rapport à un salarié ?</h2>
           <Reponse>
-            Trois points : le revenu d'un indépendant est plus variable, donc l'épargne mensuelle régulière est moins évidente ; une partie du
-            patrimoine est déjà investie dans l'entreprise ; et la cession de celle-ci peut dégager un capital à replacer. Ces éléments conditionnent
-            le choix des supports et le besoin de liquidité.
+            Trois choses : votre revenu varie, donc épargner la même somme chaque mois est plus difficile ; une partie de votre patrimoine est déjà dans l'entreprise ; et sa vente peut vous apporter un capital à replacer. Gardez donc une réserve disponible plus importante qu'un salarié avant d'acheter de l'immobilier.
           </Reponse>
           <p>
-            Les revenus de LMNP au-delà du seuil de recettes entrent dans les cotisations sociales (voir plus haut), ce qui pèse sur le rendement net
-            d'un indépendant déjà cotisant. Le capital issu de la cession d'un fonds de commerce ou de parts peut alimenter une assurance-vie ou un
-            achat immobilier, mais la cession ne remplace pas une retraite : voir <LienInd slug="cession-entreprise-fonds-de-commerce-retraite" />.
+            Au-delà du seuil de recettes, la location meublée supporte des cotisations sociales, en plus de celles que vous payez déjà. L'argent de la vente d'un fonds de commerce ou de parts peut aller vers une assurance-vie ou un achat immobilier, mais ne comptez pas sur cette seule vente pour votre retraite : voir <LienInd slug="cession-entreprise-fonds-de-commerce-retraite" />.
           </p>
 
-          <h2 id="choisir">Comment articuler ces placements avec le PER ?</h2>
+          <h2 id="choisir">Par quoi commencer, PER compris ?</h2>
           <Reponse>
-            Le PER offre en principe une déduction des versements mais bloque l'épargne jusqu'à la retraite, hors cas de déblocage anticipé. L'assurance-vie,
-            la SCPI et le LMNP restent disponibles mais sans déduction. Selon la situation, ils peuvent se combiner : l'arbitrage dépend de la tranche
-            d'imposition, de l'horizon et du besoin de liquidité.
+            Commencez par une réserve disponible, en assurance-vie par exemple. Ajoutez le PER si votre tranche d'imposition est élevée : les versements sont en principe déductibles, mais bloqués jusqu'à la retraite, hors cas de déblocage anticipé. La SCPI et le LMNP viennent ensuite, avec de l'argent dont vous n'aurez pas besoin avant longtemps.
           </Reponse>
           <p>
-            Aucun ordre universel n'existe. Un échange avec un conseiller permet d'examiner la situation d'ensemble : revenus, protection du conjoint,
-            patrimoine professionnel, horizon de départ. Notre <Link to="/simulateur-retraite">simulateur retraite</Link> aide à situer l'écart à
-            compléter, et le <Link to="/bilan-retraite">bilan retraite</Link> propose un cadrage personnalisé. Voir aussi notre comparaison{" "}
-            <Link to="/guide/per-vs-assurance-vie-retraite">PER ou assurance-vie</Link> ; pour un accompagnement, voir{" "}
+            Adaptez cet ordre à votre cas : protection du conjoint, valeur de l'entreprise, date de départ. Notre <Link to="/simulateur-retraite">simulateur retraite</Link> estime l'écart à combler, et le <Link to="/bilan-retraite">bilan retraite</Link> permet d'en parler. Voir aussi notre comparaison{" "}
+            <Link to="/guide/per-vs-assurance-vie-retraite">PER ou assurance-vie</Link> ; et, si vous voulez être accompagné,{" "}
             <LienInd slug="offre-bilan-retraite-independants" />.
           </p>
 
@@ -169,8 +155,8 @@ export default function GuideAssuranceVieScpiLmnpIndependants() {
             points={[
               "Assurance-vie, SCPI et LMNP complètent la retraite obligatoire et le PER ; aucun ne garantit un revenu et aucun n'ouvre de droits à pension.",
               "L'assurance-vie est la plus souple (rachats, transmission) mais ses unités de compte peuvent perdre en capital ; la SCPI et le LMNP sont peu liquides.",
-              "La fiscalité dépend de l'enveloppe, de l'ancienneté et de la situation : les taux et seuils se lisent sur les fiches officielles de l'année.",
-              "Pour un indépendant, la concentration du patrimoine dans l'entreprise et la variabilité des revenus pèsent sur le choix des supports.",
+              "Ordre raisonnable : une réserve en assurance-vie, le PER si votre tranche est élevée, puis l'immobilier avec de l'argent placé pour longtemps.",
+              "Avec un revenu variable et un patrimoine déjà dans l'entreprise, gardez plus d'épargne disponible qu'un salarié.",
             ]}
           />
           <EncadreConformiteInd />

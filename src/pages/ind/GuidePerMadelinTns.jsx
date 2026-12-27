@@ -13,14 +13,13 @@ export default function GuidePerMadelinTns() {
     <>
       <EnTeteInd
         h1={meta.h1 || meta.title}
-        sub="Pour un travailleur non salarié, la question n'est plus « PER ou Madelin ? » : le Madelin est fermé. Reste à savoir comment utiliser le PER et que faire d'un contrat Madelin déjà ouvert."
+        sub="Le Madelin est fermé aux nouvelles souscriptions. Voici comment un travailleur non salarié épargne aujourd'hui avec un PER, et que faire d'un contrat Madelin déjà ouvert."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
             Le contrat Madelin n'est plus proposé depuis le {PL.dateFermetureMadelin} : un indépendant (artisan, commerçant, gérant majoritaire,
-            micro-entrepreneur) qui souhaite épargner pour sa retraite passe aujourd'hui par le plan d'épargne retraite (PER). Un contrat Madelin
-            déjà ouvert peut être conservé ou transféré, selon ses frais, ses garanties et son ancienneté. Sources officielles consultées en{" "}
+            micro-entrepreneur) qui veut épargner pour sa retraite passe par le plan d'épargne retraite (PER). Si vous avez déjà un Madelin, gardez-le s'il est peu cher et bien garanti ; sinon, étudiez un transfert. Sources officielles consultées en{" "}
             {C.dateConsultation}.
           </EnBref>
           <Sommaire
@@ -48,25 +47,21 @@ export default function GuidePerMadelinTns() {
           <h2 id="madelin-encore">Peut-on encore souscrire un contrat Madelin ?</h2>
           <Reponse>
             Non. Selon la fiche officielle de service-public.gouv.fr sur le PER, le plan d'épargne retraite a succédé au PERP et au contrat Madelin,
-            qui ne sont plus commercialisés depuis le {PL.dateFermetureMadelin}. Les contrats souscrits avant cette date existent toujours et suivent
-            leurs propres conditions : c'est leur gestion, et non leur ouverture, qui reste d'actualité.
+            qui ne sont plus commercialisés depuis le {PL.dateFermetureMadelin}. Les contrats souscrits avant cette date existent toujours et suivent leurs propres conditions : vous pouvez les garder ou les transférer.
           </Reponse>
           <p>
-            De nombreuses pages anciennes de courtiers ou d'assureurs présentent encore le Madelin comme une solution à souscrire : elles sont
-            périmées. Pour la vue d'ensemble commune à tous les indépendants, voir notre guide{" "}
-            <Link to="/guide/retraite-independants-per-ou-madelin">PER ou Madelin pour les indépendants</Link> ; cette page se concentre sur
-            la situation du TNS. Pour les professions libérales réglementées, qui cotisent à une caisse propre, voir{" "}
+            Si une page vous propose encore de souscrire un Madelin, elle est périmée. Pour une vue d'ensemble, professions libérales comprises, voir notre guide{" "}
+            <Link to="/guide/retraite-independants-per-ou-madelin">PER ou Madelin pour les indépendants</Link>. Si vous exercez une profession libérale réglementée, avec sa propre caisse, lisez plutôt{" "}
             <Link to="/professions-liberales/per-madelin-liberaux">PER ou Madelin pour un libéral</Link>.
           </p>
 
           <h2 id="differences">Quelles différences entre un PER et un Madelin pour un TNS ?</h2>
           <Reponse>
-            Le PER individuel est en vente aujourd'hui, ouvert à tout indépendant, avec une sortie en capital, en rente ou mixte. Le Madelin est un
-            contrat ancien et figé, dont les règles de sortie, de frais et de garanties dépendent du contrat signé. Dans les deux cas, l'épargne
+            Le PER individuel est ouvert à tout indépendant, avec une sortie en capital, en rente ou les deux. Le Madelin n'est plus vendu, et ses règles de sortie, ses frais et ses garanties dépendent du contrat que vous avez signé. Dans les deux cas, l'épargne
             reste bloquée jusqu'à la retraite, hors cas légaux.
           </Reponse>
           <Tableau
-            legende="Comparaison simplifiée — les conditions exactes figurent dans votre contrat"
+            legende="Comparaison simplifiée : les conditions exactes figurent dans votre contrat"
             colonnes={["Critère", "PER individuel", "Contrat Madelin existant"]}
             lignes={[
               ["Souscription", "Possible", `Fermée depuis le ${PL.dateFermetureMadelin}`],
@@ -78,8 +73,7 @@ export default function GuidePerMadelinTns() {
             ]}
           />
           <p>
-            Ce tableau ne désigne aucun produit « meilleur » : un Madelin ancien aux frais faibles peut être pertinent à conserver, un contrat
-            coûteux et peu flexible pose une autre question. Tout dépend des clauses et de la situation de l'indépendant.
+            Un vieux Madelin aux frais faibles et à la rente bien garantie mérite souvent d'être gardé. Un contrat cher et rigide, beaucoup moins : c'est là que le transfert vers un PER devient intéressant.
           </p>
 
           <h2 id="deduction">Les versements d'un TNS sont-ils déductibles ?</h2>
@@ -91,43 +85,34 @@ export default function GuidePerMadelinTns() {
           <p>
             Pour la règle générale des versements de 2026, la fiche de service-public.gouv.fr (vérifiée le 12 octobre 2026) cite un plafond égal à 10 % des
             revenus d'activité nets de l'année précédente, compris entre {euros(PL.plafondPerMinSalaries2026)} et {euros(PL.plafondPerMaxSalaries2026)}.
-            Le calcul propre au TNS fait intervenir le bénéfice, le plafond de la sécurité sociale ({euros(PER_PLAFOND.pass2025)} pour 2025) et, le
-            cas échéant, les cotisations Madelin déjà déduites : il se vérifie sur l'avis d'impôt et sur la notice de l'administration fiscale
-            (BOFiP BOI-IR-BASE-20-50-20). Le plafond maximal en euros d'un TNS, avec la fraction complémentaire de 15 % entre 1 et 8 PASS, n'est pas chiffré ici : son calcul exact se fait avec un fiscaliste ou sur l'avis d'impôt. Les plafonds non utilisés sont reportables : {PER_PLAFOND.reportAnneesPlafondsJusqua2025} ans pour ceux de 2023 à 2025,{" "}
-            {PER_PLAFOND.reportAnneesPlafondsDepuis2026} ans à partir de celui de 2026. Le détail de la mécanique est traité dans{" "}
+            Le calcul propre au TNS dépend du bénéfice, du plafond de la sécurité sociale ({euros(PER_PLAFOND.pass2025)} pour 2025) et des cotisations Madelin déjà déduites (BOFiP BOI-IR-BASE-20-50-20). Il ajoute une fraction de 15 % entre 1 et 8 PASS. Votre plafond exact figure sur votre avis d'impôt ; votre expert-comptable peut aussi le calculer. Les plafonds non utilisés sont reportables : {PER_PLAFOND.reportAnneesPlafondsJusqua2025} ans pour ceux de 2023 à 2025,{" "}
+            {PER_PLAFOND.reportAnneesPlafondsDepuis2026} ans à partir de celui de 2026. Pour le calcul pas à pas, voir{" "}
             <LienInd slug="deduction-fiscale-retraite-independants" />.
           </p>
           <p>
             Pour un contrat Madelin en cours, impots.gouv.fr indique que l'avantage fiscal est maintenu, sous les conditions propres à ces
-            contrats (versements réguliers, restitution en rente, pas de rachat avant la retraite hors rachat social). Les exigences exactes, comme l'obligation d'être à jour de ses cotisations ou un éventuel plafond commun avec le PER, se confirment sur impots.gouv.fr et auprès de l'assureur. La déduction de l'impôt ne dit
-            rien des cotisations sociales : leur traitement relève des notices de l'Urssaf. Le PER ne se substitue jamais à la retraite obligatoire,
-            présentée dans <LienInd slug="regime-ssi-base-complementaire-independants" />.
+            contrats (versements réguliers, restitution en rente, pas de rachat avant la retraite hors rachat social). Demandez à votre assureur s'il faut être à jour de ses cotisations et si le plafond est commun avec celui du PER. Attention, la déduction porte sur l'impôt : pour les cotisations sociales, référez-vous aux notices de l'Urssaf. Et le PER s'ajoute à la retraite obligatoire, que nous présentons dans <LienInd slug="regime-ssi-base-complementaire-independants" />.
           </p>
 
           <h2 id="conserver-transferer">Faut-il conserver ou transférer son contrat Madelin ?</h2>
           <Reponse>
-            Il n'existe pas de réponse unique. Transférer un Madelin vers un PER peut élargir les options de sortie et d'investissement, mais
-            peut coûter jusqu'à {PL.fraisTransfertMadelinMaxPct} % de l'épargne si le contrat a moins de {PL.anneesFraisTransfertMadelin} ans, et
-            peut modifier des garanties anciennes. La décision suit la comparaison des frais, des garanties et de l'ancienneté.
+            Gardez-le s'il a des frais faibles et une rente bien garantie ; étudiez le transfert s'il est cher. Passer au PER élargit les choix de sortie et de placement, mais peut coûter jusqu'à {PL.fraisTransfertMadelinMaxPct} % de l'épargne si le contrat a moins de {PL.anneesFraisTransfertMadelin} ans, et vous faire perdre d'anciennes garanties.
           </Reponse>
           <p>
-            Points à examiner avant de décider : frais de gestion et de versement du contrat actuel et du PER visé ; frais de transfert (plafonnés à{" "}
-            {PL.fraisTransfertMadelinMaxPct} % de l'épargne pour un produit détenu moins de {PL.anneesFraisTransfertMadelin} ans, selon la fiche
-            officielle) ; garanties propres de l'ancien contrat (rente, garanties complémentaires) ; effet du transfert sur l'avantage fiscal et sur
-            les modalités de sortie, à lire dans les conditions du contrat et auprès de l'assureur ; délai de transfert, au maximum{" "}
-            {PL.delaiTransfertMadelinMois} mois. La démarche est décrite dans{" "}
-            <Link to="/guide/transferer-son-per-frais-demarche">transférer son PER : frais et démarche</Link>. Une revue d'ensemble des contrats
-            détenus est la première étape : voir <LienInd slug="offre-audit-contrats-independants" />.
+            Avant de décider, vérifiez : les frais de gestion et de versement du contrat actuel et du PER visé ; les frais de transfert (plafonnés à{" "}
+            {PL.fraisTransfertMadelinMaxPct} % de l'épargne pour un produit détenu moins de {PL.anneesFraisTransfertMadelin} ans, selon la fiche officielle) ; les garanties de l'ancien contrat, à commencer par la rente ; l'effet du transfert sur la fiscalité et sur la sortie, à demander à l'assureur ; le délai de transfert, au maximum{" "}
+            {PL.delaiTransfertMadelinMois} mois. Les étapes sont décrites dans{" "}
+            <Link to="/guide/transferer-son-per-frais-demarche">transférer son PER : frais et démarche</Link>. Si vous avez plusieurs contrats, commencez par les passer tous en revue : voir <LienInd slug="offre-audit-contrats-independants" />.
           </p>
 
           <h2 id="sortie">Capital ou rente : comment sort-on d'un PER ?</h2>
           <Reponse>
-            À la retraite, un PER peut se dénouer en capital, en une ou plusieurs fois, en rente viagère ou en combinant les deux. Pour des
+            À la retraite, vous récupérez votre PER en capital, en une ou plusieurs fois, en rente viagère ou en combinant les deux. Pour des
             versements déduits, le capital est imposé au barème de l'impôt sur le revenu, sans abattement de 10 %, et les gains au prélèvement
             forfaitaire ; pour des versements non déduits, seuls les gains sont taxés.
           </Reponse>
           <Tableau
-            legende="Fiscalité de sortie du PER individuel — source : service-public.gouv.fr, fiche F34982 (vérifiée le 12 octobre 2026)"
+            legende="Fiscalité de sortie du PER individuel (source : service-public.gouv.fr, fiche F34982, vérifiée le 12 octobre 2026)"
             colonnes={["Mode de sortie", "Versements déduits", "Versements non déduits"]}
             lignes={[
               ["Capital", "Versements : barème de l'IR, sans abattement de 10 %. Gains : prélèvement forfaitaire", "Versements : ni impôt ni prélèvements sociaux. Gains : prélèvement forfaitaire"],
@@ -136,10 +121,7 @@ export default function GuidePerMadelinTns() {
           />
           <p>
             Le prélèvement forfaitaire sur les gains s'élève à {pfu} % depuis le 1er janvier 2026 ({pct(FISCALITE.pfuIR)} d'impôt et{" "}
-            {pct(FISCALITE.prelevementsSociaux.per)} de prélèvements sociaux), selon la même fiche. Taux et conditions peuvent évoluer : vérifiez-les à la
-            date de la sortie. Notre guide <Link to="/guide/fiscalite-sortie-per">fiscalité de la sortie d'un PER</Link> détaille ce point. La
-            sortie d'un contrat Madelin transféré dans un PER suit les règles du contrat et du plan : à confirmer auprès de l'assureur avant tout
-            transfert. Pour situer le PER face aux autres enveloppes, voir{" "}
+            {pct(FISCALITE.prelevementsSociaux.per)} de prélèvements sociaux), selon la même fiche. Ces taux peuvent changer d'ici votre retraite. Des exemples chiffrés sont dans notre guide <Link to="/guide/fiscalite-sortie-per">fiscalité de la sortie d'un PER</Link>. Avant de transférer un Madelin, demandez à l'assureur comment vous pourrez en sortir ensuite. Pour comparer le PER aux autres placements, voir{" "}
             <LienInd slug="comparatif-per-assurance-vie-scpi-independants" />.
           </p>
 
@@ -150,15 +132,13 @@ export default function GuidePerMadelinTns() {
             compte peuvent perdre de la valeur, et les frais d'entrée, de gestion et d'arbitrage réduisent le résultat sur la durée.
           </Reponse>
           <p>
-            La déduction est un report d'imposition plus qu'un gain assuré : elle dépend de la tranche marginale d'imposition au moment du versement,
-            puis de celle de la sortie. Pour un indépendant dont les revenus varient d'une année à l'autre, l'effet de la déduction varie aussi.
-            Aucun rendement n'est promis ; les performances passées ne préjugent pas des performances futures. Pour les coûts, voir{" "}
+            La déduction reporte l'impôt : vous le paierez à la sortie, au taux de votre tranche d'alors. Vous êtes gagnant si cette tranche est plus basse qu'aujourd'hui. Quand vos revenus varient, versez donc surtout les bonnes années, celles où votre tranche est la plus haute. Aucun rendement n'est promis ; les performances passées ne préjugent pas des performances futures. Pour les coûts, voir{" "}
             <Link to="/guide/combien-coute-un-per">combien coûte un PER</Link>.
           </p>
 
-          <h2 id="selon-statut">Et selon son statut ?</h2>
+          <h2 id="selon-statut">Selon votre statut</h2>
           <p>
-            Le choix d'une épargne facultative se lit à la lumière de la retraite obligatoire du statut : voir{" "}
+            Pour savoir combien épargner, regardez d'abord ce que votre régime obligatoire vous versera : voir{" "}
             <LienInd slug="gerant-majoritaire-retraite-tns" /> pour un gérant de SARL ou d'EURL et <LienInd slug="artisans-retraite-ssi" /> pour un
             artisan. Pour situer votre taux de remplacement, utilisez notre <Link to="/simulateur-retraite">simulateur retraite</Link>.
           </p>
@@ -166,9 +146,9 @@ export default function GuidePerMadelinTns() {
           <ARetenir
             points={[
               `Le Madelin n'est plus souscriptible depuis le ${PL.dateFermetureMadelin} : le PER est le produit proposé aujourd'hui aux indépendants.`,
-              "Un Madelin existant n'est ni à fermer ni à transférer automatiquement : la décision suit les frais, les garanties et l'ancienneté.",
+              "Un vieux Madelin peu cher et bien garanti se garde ; un contrat cher se transfère, après comparaison des frais et des garanties.",
               "Le PER est bloqué jusqu'à la retraite sauf cas légaux, comporte des frais et, en unités de compte, un risque de perte en capital.",
-              "La déduction dépend du plafond, de l'option choisie et de la fiscalité à la sortie : elle se calcule cas par cas, sur l'avis d'impôt.",
+              "La déduction est d'autant plus utile que votre tranche est haute l'année du versement. Votre plafond figure sur votre avis d'impôt.",
             ]}
           />
           <EncadreConformiteInd />

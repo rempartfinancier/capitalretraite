@@ -70,7 +70,7 @@ export default function GuideRachatTrimestresPoints() {
 
           <h2 id="cout">Combien coûte un trimestre racheté en 2026 ?</h2>
           <Reponse>
-            Le coût dépend de l'âge, de l'option choisie et du revenu moyen. Dans le barème de référence 2026 de la Cnav, un trimestre « taux seul » va de {euros(seulA)} à {ageA} ans à {euros(seulB)} à {ageB} ans (revenu moyen inférieur à {euros(C.seuilRevenuBas)}). Ce sont des repères : seul le devis de votre caisse vous donnera votre prix.
+            Le coût dépend de l'âge, de l'option choisie et du revenu moyen. Dans le barème de référence 2026 de la Cnav, un trimestre « taux seul » va de {euros(seulA)} à {ageA} ans à {euros(seulB)} à {ageB} ans (revenu moyen inférieur à {euros(C.seuilRevenuBas)}). Pour votre prix exact, demandez un devis à votre caisse.
 </Reponse>
           <p>
             Deux options existent : « taux seul » (les trimestres rachetés réduisent la minoration) et « taux et durée d'assurance » (ils comptent aussi dans la durée, ce qui coûte plus cher). Le barème de référence ci-dessous est celui de la Cnav (circulaire 2026-04 du 5 février 2026, barème de 2013 inchangé, seules les tranches de revenus évoluant avec le plafond de la Sécurité sociale de {euros(C.pass2026)}). Il s'applique au régime général et aux indépendants relevant de la Sécurité sociale ; les caisses libérales calculent leur propre devis selon des critères voisins (âge, option, revenus des trois dernières années). La Cipav évoque un barème annuel défini par arrêté, et les montants de sa fiche 2024 ne coïncident pas avec ce tableau : prenez-le comme un ordre de grandeur et demandez son barème à votre caisse.

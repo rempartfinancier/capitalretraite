@@ -7,7 +7,7 @@ export default {
   h1: "Cumul emploi-retraite pour un indépendant : règles et limites",
   label: "Cumul emploi-retraite d'un indépendant",
   resume:
-    "Le cumul emploi-retraite d'un artisan, commerçant ou gérant : règles avant 2027, nouveau régime des retraites prises dès 2027, nouveaux droits, démarche et retraite progressive.",
+    "Le cumul emploi-retraite d'un artisan, commerçant ou gérant : règles avant 2027, règles des retraites prises dès 2027, nouveaux droits, déclaration et retraite progressive.",
   datePublished: "2026-12-06",
   faq: [
     {
@@ -36,11 +36,11 @@ export default {
     },
     {
       q: "Cumul emploi-retraite ou retraite progressive : quelle différence ?",
-      a: "La retraite progressive permet de toucher une fraction de sa pension tout en réduisant son activité, avant la retraite définitive. Le cumul emploi-retraite suppose au contraire d'avoir liquidé sa retraite. Les conditions d'accès et le calcul de la retraite progressive se vérifient sur le site de l'Assurance retraite.",
+      a: "La retraite progressive permet de toucher une fraction de sa pension tout en réduisant son activité, avant la retraite définitive. Le cumul emploi-retraite suppose au contraire d'avoir liquidé sa retraite. Si vous voulez simplement lever le pied, regardez d'abord la retraite progressive.",
     },
     {
       q: "Peut-on céder son entreprise et cumuler ensuite ?",
-      a: "La cession d'une entreprise est une opération distincte du cumul : elle ne dispense ni de liquider sa retraite ni de respecter les règles de cumul. Un dirigeant qui poursuit une activité après sa liquidation est concerné par ces règles, quel que soit le produit de la cession.",
+      a: "Oui, mais la vente ne vous dispense ni de demander votre retraite ni de respecter les règles de cumul. Si vous continuez à travailler après, elles s'appliquent, quel que soit le prix de vente. Vérifiez aussi que cette activité reste compatible avec une éventuelle exonération de plus-value.",
     },
   ],
 };

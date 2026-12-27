@@ -20,7 +20,7 @@ export default {
     },
     {
       q: "Peut-on alimenter un PER collectif avec des jours de repos ?",
-      a: "Oui, si l'accord d'entreprise le prévoit : les jours de repos non pris peuvent être convertis en versement sur le PER collectif, dans les limites fixées par le code du travail. Renseignez-vous auprès de votre service RH sur les conditions applicables dans votre entreprise.",
+      a: "Oui, si l'accord d'entreprise le prévoit : les jours de repos non pris peuvent être convertis en versement sur le PER collectif, dans les limites fixées par le code du travail. Demandez à votre service RH si c'est possible chez vous et combien de jours vous pouvez placer.",
     },
     {
       q: "Que devient mon PER collectif si je quitte l'entreprise ?",

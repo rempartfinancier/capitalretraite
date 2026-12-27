@@ -33,12 +33,12 @@ export default function GuideSalaireDividendes() {
     <>
       <EnTeteInd
         h1={meta.h1}
-        sub="Salaire et dividendes ne créent pas les mêmes droits : ce que chacun change pour les trimestres et la pension d'un dirigeant de SASU, d'EURL ou de SARL, sans recommander de répartition."
+        sub="Salaire et dividendes ne créent pas les mêmes droits : ce que chacun change pour les trimestres et la pension d'un dirigeant de SASU, d'EURL ou de SARL."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            Pour la retraite, la rémunération et les dividendes ne pèsent pas pareil. Un président de SASU (assimilé salarié) valide trimestres et points sur son salaire : sans salaire, aucun droit pour l'année. Un gérant majoritaire (TNS) cotise sur sa rémunération et sur la fraction des dividendes dépassant {G.seuilDividendesPct} % du capital social (Service-public, fiche F38152, décembre 2026). Cette page décrit les effets ; elle ne recommande aucune répartition.
+            Se payer en dividendes peut coûter cher à la retraite. Un président de SASU (assimilé salarié) valide trimestres et points sur son salaire : sans salaire, aucun droit pour l'année. Un gérant majoritaire (TNS) cotise sur sa rémunération et sur la fraction des dividendes dépassant {G.seuilDividendesPct} % du capital social (Service-public, fiche F38152, décembre 2026). Si vous privilégiez les dividendes, prévoyez une épargne à côté pour compenser.
           </EnBref>
           <Sommaire
             items={[
@@ -46,7 +46,7 @@ export default function GuideSalaireDividendes() {
               ["assimile", "Président de SASU : que change le salaire ?"],
               ["tns", "Gérant majoritaire : que change le dividende ?"],
               ["trimestres", "Peut-on valider des trimestres avec peu de salaire ?"],
-              ["illustration", "Quel ordre de grandeur sur les droits ?"],
+              ["illustration", "Combien de droits selon le salaire ?"],
               ["fiscalite", "Quelles différences fiscales entre salaire et dividendes ?"],
               ["protection", "Quels effets sur la protection sociale et l'épargne ?"],
               ["statut", "SASU ou EURL : quel statut génère le plus de droits ?"],
@@ -55,16 +55,15 @@ export default function GuideSalaireDividendes() {
             ]}
           />
 
-          <Definition terme="Dividende">
-            part des bénéfices de la société distribuée aux associés ; c'est un revenu de capitaux mobiliers, non déductible du résultat de la société, qui ne constitue pas en lui-même une rémunération d'activité.
+          <Definition terme="Dividende"> Part des bénéfices de la société distribuée aux associés ; c'est un revenu de capitaux mobiliers, non déductible du résultat de la société, qui ne constitue pas en lui-même une rémunération d'activité.
           </Definition>
 
           <h2 id="dividendes-retraite">Les dividendes comptent-ils pour la retraite du dirigeant ?</h2>
           <Reponse>
-            Cela dépend du statut. Un président de SASU, assimilé salarié, valide trimestres et points sur sa rémunération, pas sur ses dividendes. Un gérant majoritaire TNS cotise sur la fraction des dividendes dépassant 10 % du capital social détenu, avec sa rémunération. La retraite suit donc les cotisations versées, non le niveau de revenu global.
+            Cela dépend du statut. Un président de SASU, assimilé salarié, valide trimestres et points sur sa rémunération, pas sur ses dividendes. Un gérant majoritaire TNS cotise sur la fraction des dividendes dépassant 10 % du capital social détenu, avec sa rémunération. La retraite suit donc les cotisations versées, quel que soit votre revenu total.
           </Reponse>
           <p>
-            Cette règle explique pourquoi le sujet divise : à revenu net comparable, deux répartitions entre salaire et dividendes peuvent générer des droits très différents, et un coût social et fiscal différent. Le choix dépend de la situation du dirigeant, de la société et de ses objectifs ; il se prépare avec un expert-comptable. Pour situer l'ensemble, le hub <Link to="/independants">retraite des indépendants</Link>, le <Link to="/simulateur-retraite">simulateur retraite</Link> et le <Link to="/bilan-retraite">bilan retraite</Link> aident à cadrer la démarche. Pour le cadre de chaque statut, voir <LienInd slug="dirigeant-assimile-salarie-retraite" /> et <LienInd slug="gerant-majoritaire-retraite-tns" />.
+            Avec le même revenu net, deux dirigeants peuvent donc avoir des retraites très différentes. Ils ne paient pas non plus les mêmes cotisations ni le même impôt : faites chiffrer votre répartition par votre expert-comptable, retraite comprise. Le <Link to="/simulateur-retraite">simulateur retraite</Link> donne une première estimation, le <Link to="/bilan-retraite">bilan retraite</Link> permet d'en parler, et tous nos guides sont sur la page <Link to="/independants">retraite des indépendants</Link>. Pour les règles de chaque statut, voir <LienInd slug="dirigeant-assimile-salarie-retraite" /> et <LienInd slug="gerant-majoritaire-retraite-tns" />.
           </p>
 
           <h2 id="assimile">Président de SASU : que change le salaire pour la retraite ?</h2>
@@ -72,7 +71,7 @@ export default function GuideSalaireDividendes() {
             Le président rémunéré de SASU ou de SAS est assimilé salarié : il cotise au régime général et à l'Agirc-Arrco sur son salaire (justice.fr ; Service-public, fiche F36215). Plus la rémunération est élevée, plus il valide de droits, dans la limite de quatre trimestres par an. Sans rémunération, il ne cotise pas à la retraite.
           </Reponse>
           <p>
-            Les cotisations sociales sont calculées sur les salaires, indemnités et avantages en nature, non sur les dividendes, qui relèvent des revenus de capitaux mobiliers (justice.fr, fiche « SASU, cotisations sociales », mise à jour le 21 février 2026). Les fiches consultées ne l'énoncent pas en une phrase explicite : la confirmation se demande à l'Urssaf. Le salaire pèse aussi sur la trésorerie de la société, puisque la part patronale s'ajoute : la société supporte ce coût, qui entre dans le calcul de l'arbitrage. Le président de SASU n'a pas d'assurance chômage de principe : voir <LienInd slug="dirigeant-assimile-salarie-retraite" />.
+            Les cotisations sociales sont calculées sur les salaires, indemnités et avantages en nature, non sur les dividendes, qui relèvent des revenus de capitaux mobiliers (justice.fr, fiche « SASU, cotisations sociales », mise à jour le 21 février 2026). Les fiches ne le disent pas en une phrase explicite ; l'Urssaf peut vous le confirmer. Le salaire coûte aussi à la société, qui paie la part patronale en plus. En principe, le président de SASU n'a pas d'assurance chômage : voir <LienInd slug="dirigeant-assimile-salarie-retraite" />.
           </p>
 
           <h2 id="tns">Gérant majoritaire : que change le dividende pour les cotisations ?</h2>
@@ -80,7 +79,7 @@ export default function GuideSalaireDividendes() {
             Pour un gérant majoritaire de SARL ou d'EURL à l'impôt sur les sociétés, l'assiette des cotisations comprend la rémunération et la fraction des dividendes qui dépasse 10 % du capital social détenu. Un abattement forfaitaire de 26 % est ensuite appliqué. Ces cotisations financent notamment la retraite de base et la retraite complémentaire.
           </Reponse>
           <p>
-            Le seuil de {G.seuilDividendesPct} % s'apprécie sur le capital social détenu par le dirigeant (Service-public, fiche F38152, vérifiée le 1er décembre 2026). La fiche ne détaille pas le traitement des primes d'émission ou des comptes courants d'associé : la situation de chaque dirigeant est à faire confirmer par l'Urssaf ou par son expert-comptable. Une fraction de dividendes sous le seuil échappe aux cotisations, mais n'ouvre pas non plus de droits au titre de cette fraction. Pour les taux de la retraite de base ({pct(G.tauxBase)} jusqu'à {euros(G.pass2026)} de revenu, revenus 2025) et de la retraite complémentaire, voir <LienInd slug="gerant-majoritaire-retraite-tns" />.
+            Le seuil de {G.seuilDividendesPct} % s'apprécie sur le capital social détenu par le dirigeant (Service-public, fiche F38152, vérifiée le 1er décembre 2026). La fiche ne détaille pas le traitement des primes d'émission ou des comptes courants d'associé : si vous êtes concerné, interrogez l'Urssaf ou votre expert-comptable. Les dividendes sous le seuil échappent aux cotisations, mais ne vous donnent aucun droit à la retraite. Pour les taux de la retraite de base ({pct(G.tauxBase)} jusqu'à {euros(G.pass2026)} de revenu, revenus 2025) et de la retraite complémentaire, voir <LienInd slug="gerant-majoritaire-retraite-tns" />.
           </p>
 
           <h2 id="trimestres">Peut-on valider des trimestres avec peu de salaire ?</h2>
@@ -88,15 +87,15 @@ export default function GuideSalaireDividendes() {
             Oui : selon Info Retraite, 1 803 € de rémunération brute valident un trimestre en 2026, dans la limite de quatre par an, soit 7 212 € pour l'année. Valider les trimestres ne dit rien du montant de la pension, qui dépend aussi du salaire moyen retenu et des points Agirc-Arrco acquis.
           </Reponse>
           <p>
-            Le seuil de {euros(S.revenuTrimestre)} est celui de 2026 ; il est revalorisé chaque année et seule la valeur de l'année concernée fait foi sur un site officiel. Un trimestre validé compte pour la durée d'assurance et pour l'âge de taux plein, mais une pension reste proportionnelle aux salaires déclarés. L'écart entre « trimestres validés » et « pension suffisante » est l'angle mort de nombreux comparatifs.
+            Le seuil de {euros(S.revenuTrimestre)} est celui de 2026 ; il est revalorisé chaque année. Un trimestre validé compte pour la durée d'assurance et pour l'âge du taux plein, mais la pension reste proportionnelle aux salaires déclarés. Vous pouvez donc avoir tous vos trimestres et une toute petite retraite : c'est le piège du salaire minimal.
           </p>
 
-          <h2 id="illustration">Quel ordre de grandeur sur les droits retraite d'un président de SASU ?</h2>
+          <h2 id="illustration">Combien de droits à la retraite pour un président de SASU, selon son salaire ?</h2>
           <Reponse>
-            Illustration pour un président de SASU sur 40 ans de carrière : sans salaire, aucun droit ; au seuil de quatre trimestres, environ 3 600 € de pension de base par an ; avec 30 000 € bruts annuels, environ 15 000 €. Ces ordres de grandeur sont illustratifs, avant prélèvements, et ne sont pas une projection.
+            Prenons un président de SASU sur 40 ans de carrière. Sans salaire, il n'a aucun droit ; au seuil de quatre trimestres, environ 3 600 € de pension de base par an ; avec 30 000 € bruts annuels, environ 15 000 €. Ce sont des calculs simplifiés, avant prélèvements, à refaire avec votre vraie carrière.
           </Reponse>
           <Tableau
-            colonnes={["Hypothèse de rémunération brute annuelle", "Trimestres validés par an", "Pension de base annuelle illustrative", "Points Agirc-Arrco par an", "Rente complémentaire annuelle illustrative"]}
+            colonnes={["Hypothèse de rémunération brute annuelle", "Trimestres validés par an", "Pension de base annuelle estimée", "Points Agirc-Arrco par an", "Rente complémentaire annuelle estimée"]}
             lignes={scenarios.map((s) => [
               `${s.nom} (${euros(s.salaire)})`,
               nb(s.trimestres),
@@ -107,7 +106,7 @@ export default function GuideSalaireDividendes() {
             legende={`Hypothèses : président de SASU assimilé salarié ; rémunération identique chaque année pendant ${C.exempleAnnees} ans ; carrière complète au taux plein de ${AA.tauxPleinRetraiteDeBase} % ; seuil de ${euros(S.revenuTrimestre)} par trimestre en 2026 (Info Retraite) ; points calculés au taux de ${pct(AA.tauxCalculPointsT1)} avec une valeur d'achat de ${AA.valeurAchatPoint2026.toLocaleString("fr-FR")} € (2026) et une valeur de service supposée constante de ${AA.valeurServicePoint.toLocaleString("fr-FR")} € ; pension de base simplifiée (50 % du salaire annuel moyen plafonné à ${euros(PER_PLAFOND.pass2026)}) ; ni décote, ni surcote, ni autre ressource. Sources : Info Retraite, Agirc-Arrco, Service-public. Consultées en décembre 2026.`}
           />
           <p>
-            Le tableau ne compare ni coût ni revenu net : il isole un seul effet, celui de la rémunération sur les droits. Il ne dit pas quelle répartition retenir, ce qui dépend de la fiscalité, du besoin de trésorerie, des autres revenus et des projets du dirigeant. Pour situer ces montants face aux pensions observées, voir <LienInd slug="pension-moyenne-taux-remplacement-independants" />.
+            Le tableau ne montre que l'effet du salaire sur la retraite. Pour décider, il faut y ajouter les cotisations, l'impôt et ce dont vous avez besoin pour vivre. Ne descendez pas sous le seuil des quatre trimestres sans avoir une bonne raison de le faire. Pour comparer ces montants aux pensions réellement versées, voir <LienInd slug="pension-moyenne-taux-remplacement-independants" />.
           </p>
 
           <h2 id="fiscalite">Quelles différences fiscales entre salaire et dividendes ?</h2>
@@ -115,31 +114,31 @@ export default function GuideSalaireDividendes() {
             Le salaire est déductible du résultat de la société s'il correspond à un travail effectif et n'est pas excessif ; le dividende ne l'est pas. Par défaut, le dividende subit le prélèvement forfaitaire unique de 31,4 % depuis 2026, avec option possible pour le barème progressif et un abattement de 40 %. Le salaire supporte les cotisations sociales.
           </Reponse>
           <p>
-            Sur un dividende de {euros(C.exempleDividende)} (hypothèse), le prélèvement forfaitaire unique de {pct(C.pfuTotalPct)} représente {euros(pfu)}, dont {euros(pfuIr)} d'impôt sur le revenu ({pct(FISCALITE.pfuIR)}) et {euros(pfuPs)} de prélèvements sociaux ({pct(C.pfuPsPct)}) (Service-public, fiches F33816 et F36215). L'option pour le barème progressif se coche sur la déclaration de revenus (case 2OP) et s'applique à l'ensemble des revenus de capitaux mobiliers et plus-values mobilières de l'année. Le bénéfice distribué a déjà supporté l'impôt sur les sociétés : taux normal de {pct(C.isTauxNormalPct)}, ou {pct(C.isTauxReduitPct)} jusqu'à {euros(C.isPlafondReduit)} de bénéfice pour les sociétés remplissant les conditions du taux réduit, qui tiennent notamment au chiffre d'affaires et à la détention du capital (Service-public, fiche F23575, vérifiée le 17 février 2026 ; conditions à lire sur la fiche). Les taux du prélèvement forfaitaire sont ceux des fiches citées, vérifiées début 2026 : à recouper sur impots.gouv.fr pour l'année en cours. Ces éléments ne constituent pas une comparaison de coût complète : elle suppose un calcul sur chaque situation.
+            Sur un dividende de {euros(C.exempleDividende)} (hypothèse), le prélèvement forfaitaire unique de {pct(C.pfuTotalPct)} représente {euros(pfu)}, dont {euros(pfuIr)} d'impôt sur le revenu ({pct(FISCALITE.pfuIR)}) et {euros(pfuPs)} de prélèvements sociaux ({pct(C.pfuPsPct)}) (Service-public, fiches F33816 et F36215). L'option pour le barème progressif se coche sur la déclaration de revenus (case 2OP) et s'applique à l'ensemble des revenus de capitaux mobiliers et plus-values mobilières de l'année. Le bénéfice distribué a déjà supporté l'impôt sur les sociétés : taux normal de {pct(C.isTauxNormalPct)}, ou {pct(C.isTauxReduitPct)} jusqu'à {euros(C.isPlafondReduit)} de bénéfice pour les sociétés qui remplissent les conditions du taux réduit, notamment de chiffre d'affaires et de détention du capital (Service-public, fiche F23575, vérifiée le 17 février 2026). Pour comparer vraiment, additionnez donc l'impôt sur les sociétés et le prélèvement sur les dividendes, puis mettez-les en face des cotisations et de l'impôt sur un salaire.
           </p>
 
           <h2 id="protection">Quels effets sur la protection sociale et l'épargne retraite ?</h2>
           <Reponse>
-            L'assiette des cotisations détermine aussi les autres droits sociaux : pour un TNS, la liste de la fiche F38152 couvre maladie, vieillesse, invalidité-décès et allocations familiales. Côté épargne, le plafond de déduction d'un PER se calcule sur les revenus d'activité : un dividende ne l'augmente pas, alors qu'un salaire le fait.
+            Vos cotisations financent aussi vos autres droits : pour un TNS, la fiche F38152 cite maladie, vieillesse, invalidité-décès et allocations familiales. Côté épargne, le plafond de déduction d'un PER se calcule sur les revenus d'activité : un dividende ne l'augmente pas, alors qu'un salaire le fait.
           </Reponse>
           <p>
-            Le plafond de déduction d'un PER individuel vaut 10 % des revenus d'activité de l'année précédente (retenus dans la limite de {PER_PLAFOND.multiplePassMaximum} PASS), avec un plancher de {pct(PER_PLAFOND.tauxPlancherPass)} du PASS ; voir le guide <Link to="/guide/plafond-per-versement-avant-31-decembre-2026">plafond PER</Link> et, pour les TNS, <LienInd slug="deduction-fiscale-retraite-independants" />. Verser sur un PER suppose d'accepter le blocage jusqu'à la retraite sauf cas de déblocage anticipé, l'imposition à la sortie et, selon les supports, un risque de perte en capital. Un salaire faible limite la base de calcul de la déduction (hors plancher) ; un salaire plus élevé augmente la charge de cotisations. Quant au rachat de trimestres, le guide <Link to="/guide/combien-coute-rachat-trimestres-retraite">combien coûte le rachat de trimestres</Link> en décrit les conditions.
+            Le plafond de déduction d'un PER individuel vaut 10 % des revenus d'activité de l'année précédente (retenus dans la limite de {PER_PLAFOND.multiplePassMaximum} PASS), avec un plancher de {pct(PER_PLAFOND.tauxPlancherPass)} du PASS ; voir le guide <Link to="/guide/plafond-per-versement-avant-31-decembre-2026">plafond PER</Link> et, pour les TNS, <LienInd slug="deduction-fiscale-retraite-independants" />. Avec un petit salaire, vous pourrez donc déduire peu, sauf plancher. L'argent versé sur un PER est bloqué jusqu'à la retraite sauf cas de déblocage anticipé, imposé à la sortie, et il peut perdre de la valeur selon les supports. Si des trimestres vous manquent déjà, voir <Link to="/guide/combien-coute-rachat-trimestres-retraite">combien coûte le rachat de trimestres</Link>.
           </p>
 
           <h2 id="statut">SASU ou EURL : quel statut génère le plus de droits à la retraite ?</h2>
           <Reponse>
-            Aucun statut ne s'impose : les droits dépendent de la rémunération et des cotisations de chaque régime. Le président de SASU relève du régime général et de l'Agirc-Arrco ; le gérant majoritaire d'EURL relève du régime des indépendants. Une comparaison honnête porte sur les droits générés pour un même coût total, et se fait cas par cas.
+            Cela dépend surtout de ce que vous cotisez. Le président de SASU relève du régime général et de l'Agirc-Arrco ; le gérant majoritaire d'EURL relève du régime des indépendants. Pour les comparer, regardez les droits obtenus pour un même coût total, cotisations comprises, et non pour un même salaire net.
           </Reponse>
           <p>
-            Le <LienInd slug="comparatif-statuts-retraite-independants" /> met côte à côte TNS, assimilé salarié et micro-entrepreneur du seul point de vue des droits. Ce guide-ci n'oriente pas vers un statut. Si une cession de la société est envisagée, elle ne remplace pas la retraite : voir <LienInd slug="cession-entreprise-fonds-de-commerce-retraite" />.
+            Le <LienInd slug="comparatif-statuts-retraite-independants" /> met côte à côte les droits d'un TNS, d'un assimilé salarié et d'un micro-entrepreneur. Et si vous comptez sur la vente de votre société pour financer votre retraite, lisez d'abord <LienInd slug="cession-entreprise-fonds-de-commerce-retraite" />.
           </p>
 
           <ARetenir
             points={[
-              "Un salaire ouvre des droits (trimestres, points) pour un assimilé salarié ; un dividende n'en ouvre pas comme tel. Pour un TNS, seule la fraction au-delà de 10 % du capital entre dans l'assiette.",
+              "Un salaire ouvre des droits (trimestres, points) pour un assimilé salarié ; un dividende n'en ouvre pas. Pour un TNS, seule la fraction au-delà de 10 % du capital entre dans l'assiette.",
               "En 2026, 1 803 € valident un trimestre : valider les trimestres ne garantit pas une pension suffisante.",
               "Salaire et dividendes n'ont pas le même traitement fiscal et social : le salaire est déductible, le dividende non ; le dividende supporte par défaut 31,4 % de prélèvement forfaitaire unique.",
-              "Aucune répartition ne convient à tous : elle se décide avec un expert-comptable, à partir d'un chiffrage sur la situation réelle.",
+              "Faites chiffrer votre répartition par votre expert-comptable, retraite comprise, et épargnez à côté si vous vous payez surtout en dividendes.",
             ]}
           />
           <EncadreConformiteInd />

@@ -14,18 +14,18 @@ export default function GuideCalendrierPreparation() {
     <>
       <EnTeteInd
         h1={meta.h1 || meta.title}
-        sub="Relevé de carrière, estimation, rachat, épargne, cession, cumul, demande : dans quel ordre s'y prendre, et vers quel guide se tourner à chaque étape. Un repère de méthode, pas un conseil personnalisé."
+        sub="Relevé de carrière, estimation, rachat, épargne, cession, cumul, demande : dans quel ordre s'y prendre, et le guide à lire à chaque étape."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            Préparer sa retraite d'indépendant tient en quelques étapes : vérifier sa carrière dès 45 ans, estimer sa pension, mesurer l'écart avec ses revenus actuels, décider d'un éventuel rachat de trimestres ou d'une épargne, anticiper une cession puis déposer la demande {C.delaiDemandeMois} mois avant le départ. L'ordre et l'ampleur dépendent du statut, de la carrière et de la génération. Sources : Assurance retraite et info-retraite.fr, décembre 2026.
+            Vérifiez votre carrière dès 45 ans, estimez votre pension et comparez-la à vos revenus. Entre 55 et 60 ans, décidez d'un éventuel rachat de trimestres, renforcez votre épargne et préparez la vente de l'entreprise. Déposez enfin votre demande {C.delaiDemandeMois} mois avant le départ. Sources : Assurance retraite et info-retraite.fr, décembre 2026.
           </EnBref>
           <Sommaire
             items={[
               ["quand", "Quand commencer à préparer sa retraite d'indépendant ?"],
-              ["45", "À 45 ans : que vérifier en premier ?"],
-              ["50", "À 50 ans : comment chiffrer l'écart avec ses revenus ?"],
+              ["45", "Que vérifier à 45 ans ?"],
+              ["50", "Combien vous manquera-t-il ? Le calcul à 50 ans"],
               ["55", "De 55 à 60 ans : rachat, épargne et cession, dans quel ordre ?"],
               ["60", "De 60 à 64 ans : comment demander sa retraite ?"],
               ["65", "À 65 ans et après : taux plein, décote et cumul ?"],
@@ -36,43 +36,43 @@ export default function GuideCalendrierPreparation() {
           />
 
           <Definition terme="Calendrier de préparation">
-            Suite d'étapes datées par l'âge (vérifier, estimer, combler, épargner, céder, demander) qui permet à un indépendant d'arriver à la retraite en connaissant ses droits et en ayant laissé le temps à chaque décision. Ce n'est pas un calendrier légal : seuls les âges et délais publiés par les caisses sont des règles.
+            Liste d'étapes à suivre selon son âge pour arriver à la retraite en connaissant ses droits. Les âges sont des repères ; seuls les âges et délais publiés par les caisses sont des règles.
           </Definition>
 
           <h2 id="quand">Quand commencer à préparer sa retraite d'indépendant ?</h2>
           <Reponse>
-            Le plus tôt possible pour vérifier, et vers 45 ans pour décider. Le relevé de situation individuelle est envoyé tous les {C.periodiciteReleveAns} ans à partir de {C.ageDebutReleve} ans, et le compte retraite permet d'estimer sa future pension dès {C.ageEstimationEnLigne} ans (info-retraite.fr, âges à confirmer). À 45 ans, il reste assez d'années pour agir.
+            Le plus tôt possible pour vérifier, et vers 45 ans pour décider. Le relevé de situation individuelle est envoyé tous les {C.periodiciteReleveAns} ans à partir de {C.ageDebutReleve} ans, et le compte retraite permet d'estimer sa future pension dès {C.ageEstimationEnLigne} ans (info-retraite.fr). À 45 ans, il reste assez d'années pour agir.
           </Reponse>
           <p>
-            Pour un indépendant, plusieurs raisons plaident pour un calendrier explicite. Les revenus varient d'une année sur l'autre, ce qui rend le nombre de trimestres et la pension moins prévisibles. Le régime de base est calculé sur les {IND_S07.meilleuresAnnees} meilleures années, et la retraite complémentaire fonctionne par points : voir <LienInd slug="regime-ssi-base-complementaire-independants" />. Enfin, un artisan, un commerçant, un micro-entrepreneur, un gérant majoritaire ou un président de SASU n'ont pas les mêmes droits : le calendrier ci-dessous est un cadre commun, à adapter à son statut.
+            Un indépendant a plus de raisons qu'un salarié de s'y prendre tôt. Ses revenus varient d'une année sur l'autre, donc ses trimestres et sa pension aussi. Le régime de base est calculé sur les {IND_S07.meilleuresAnnees} meilleures années, et la retraite complémentaire fonctionne par points : voir <LienInd slug="regime-ssi-base-complementaire-independants" />. Enfin, un artisan, un commerçant, un micro-entrepreneur, un gérant majoritaire ou un président de SASU n'ont pas les mêmes droits : adaptez ce calendrier à votre statut.
           </p>
 
-          <h2 id="45">À 45 ans : que vérifier en premier ?</h2>
+          <h2 id="45">Que vérifier à 45 ans ?</h2>
           <Reponse>
-            La carrière, avant toute décision. Il s'agit de télécharger son relevé de carrière, de repérer les années incomplètes ou manquantes, puis de demander la mise à jour d'une période oubliée ou erronée dans l'espace personnel de l'Assurance retraite. Une estimation en ligne sur le compte retraite donne ensuite un premier ordre de grandeur de la pension.
+            Votre carrière. Téléchargez votre relevé, repérez les années incomplètes ou manquantes, puis demandez la correction des erreurs et des oublis dans votre espace personnel de l'Assurance retraite. Faites ensuite une estimation en ligne sur votre compte retraite : elle vous donnera une première idée de votre pension.
           </Reponse>
           <p>
-            Le relevé de carrière est le point de départ de toutes les étapes suivantes : il indique, année par année, les trimestres validés et les revenus retenus. Certaines périodes (service militaire, périodes à l'étranger) ne figurent pas toujours sur le relevé et s'ajoutent lors de la demande de retraite (Assurance retraite). La méthode de lecture et de correction est détaillée dans le guide <Link to="/guide/verifier-releve-de-carriere-retraite">Vérifier son relevé de carrière</Link> ; pour une carrière à reconstituer, voir <Link to="/guide/reconstitution-de-carriere-demande-justificatifs">Reconstitution de carrière</Link>.
+            Le relevé indique, année par année, les trimestres validés et les revenus retenus. Le service militaire et les périodes à l'étranger n'y figurent pas toujours : ils s'ajoutent lors de la demande de retraite (Assurance retraite). Pour apprendre à le lire et à le corriger, voir le guide <Link to="/guide/verifier-releve-de-carriere-retraite">Vérifier son relevé de carrière</Link> ; pour une carrière à reconstituer, voir <Link to="/guide/reconstitution-de-carriere-demande-justificatifs">Reconstitution de carrière</Link>.
           </p>
           <p>
-            Pour un micro-entrepreneur, la validation des trimestres suit le chiffre d'affaires déclaré : voir <LienInd slug="micro-entrepreneurs-retraite" />. Un conjoint collaborateur dispose d'un parcours distinct : voir <LienInd slug="conjoint-collaborateur-retraite" />.
+            Pour un micro-entrepreneur, la validation des trimestres suit le chiffre d'affaires déclaré : voir <LienInd slug="micro-entrepreneurs-retraite" />. Un conjoint collaborateur a ses propres règles : voir <LienInd slug="conjoint-collaborateur-retraite" />.
           </p>
 
-          <h2 id="50">À 50 ans : comment chiffrer l'écart avec ses revenus ?</h2>
+          <h2 id="50">Combien vous manquera-t-il ? Le calcul à 50 ans</h2>
           <Reponse>
-            On compare la pension estimée aux revenus actuels pour mesurer un taux de remplacement. Les montants moyens publiés par la DREES et l'Insee servent de repères, mais ne remplacent pas l'estimation de sa propre carrière. Plus l'écart est grand, plus un complément se prépare tôt, sans garantie de résultat : il dépend des versements, des frais et des marchés.
+            Comparez votre pension estimée à vos revenus actuels : c'est le taux de remplacement. Partez de votre propre carrière, car les moyennes de la DREES et de l'Insee ne vous diront pas ce que vous toucherez. Plus l'écart est grand, plus il faut épargner tôt, en sachant que le résultat dépend des frais et des marchés.
           </Reponse>
           <p>
-            Le taux de remplacement rapporte la pension au dernier revenu : il varie fortement selon la carrière, le statut et le niveau de revenu. Les chiffres de la DREES, de l'Insee et du COR, avec leurs limites, sont réunis dans <LienInd slug="pension-moyenne-taux-remplacement-independants" />. Le <Link to="/simulateur-retraite">simulateur de retraite</Link> donne un ordre de grandeur à partir d'hypothèses affichées, et le guide <Link to="/guide/estimer-sa-pension-retraite-taux-de-remplacement">Estimer sa pension</Link> explique la méthode. Pour un tour d'horizon de cette décennie, voir aussi <Link to="/guide/preparer-sa-retraite-a-50-ans">Préparer sa retraite à 50 ans</Link>.
+            Ce taux varie fortement selon la carrière, le statut et le revenu : les chiffres de la DREES, de l'Insee et du COR sont réunis dans <LienInd slug="pension-moyenne-taux-remplacement-independants" />. Le <Link to="/simulateur-retraite">simulateur de retraite</Link> vous donne une première estimation, et le guide <Link to="/guide/estimer-sa-pension-retraite-taux-de-remplacement">Estimer sa pension</Link> explique la méthode. Voir aussi <Link to="/guide/preparer-sa-retraite-a-50-ans">Préparer sa retraite à 50 ans</Link>.
           </p>
 
           <h2 id="55">De 55 à 60 ans : rachat, épargne et cession, dans quel ordre ?</h2>
           <Reponse>
-            Selon la situation, on traite d'abord ce qui est déterminé par la caisse (rachat de trimestres), puis ce qui relève de l'épargne (PER, assurance-vie, immobilier), et enfin l'éventuelle cession de l'entreprise, qui demande plusieurs années d'avance. Chaque choix a ses frais, ses risques et sa fiscalité ; aucun n'est adapté à tous les indépendants.
+            Commencez par le rachat de trimestres : la caisse vous en donne le prix exact, et il augmente avec l'âge. Décidez ensuite de votre épargne (PER, assurance-vie, immobilier). La vente de l'entreprise se prépare en parallèle, plusieurs années à l'avance, car les conditions fiscales sont strictes.
           </Reponse>
           <Tableau
-            legende="Trois leviers de la période 55-60 ans, avec leur contrepartie (sans classement ; hypothèses et règles dans les guides détaillés)"
-            colonnes={["Levier", "Ce qu'il peut apporter", "Contreparties à connaître", "Guide détaillé"]}
+            legende="Trois décisions à prendre entre 55 et 60 ans"
+            colonnes={["Décision", "Ce qu'elle peut apporter", "Ce qu'il faut savoir", "Guide détaillé"]}
             lignes={[
               [
                 "Rachat de trimestres",
@@ -95,7 +95,7 @@ export default function GuideCalendrierPreparation() {
             ]}
           />
           <p>
-            Le rachat se décide en premier parce qu'il se chiffre précisément auprès de la caisse et que son coût augmente avec l'âge. L'épargne se construit sur la durée : un versement tardif laisse peu de temps pour lisser les marchés, ce qui amène à regarder aussi l'horizon et le niveau de risque. Pour comparer les enveloppes, voir la page <Link to="/guide/per-ou-assurance-vie-selon-age-et-tmi">PER ou assurance-vie selon l'âge et la tranche d'imposition</Link>. La cession, enfin, s'anticipe : les dispositifs d'exonération exigent de cesser ses fonctions et de faire valoir ses droits à la retraite dans une fenêtre de {IND_S11.delaiRetraiteAns} ans autour de la vente (impots.gouv.fr).
+            Si vous épargnez tard, vous aurez peu de temps pour vous remettre d'une baisse des marchés : réduisez le risque sur l'argent dont vous aurez besoin dès votre départ. Pour choisir entre les deux principaux placements, voir <Link to="/guide/per-ou-assurance-vie-selon-age-et-tmi">PER ou assurance-vie selon l'âge et la tranche d'imposition</Link>. Pour la vente, retenez surtout le délai : pour être exonéré, il faut cesser ses fonctions et faire valoir ses droits à la retraite dans une fenêtre de {IND_S11.delaiRetraiteAns} ans autour de la vente (impots.gouv.fr).
           </p>
 
           <h2 id="60">De 60 à 64 ans : comment demander sa retraite ?</h2>
@@ -103,7 +103,7 @@ export default function GuideCalendrierPreparation() {
             La retraite n'est pas versée automatiquement : il faut la demander {C.delaiDemandeMois} mois avant la date de départ souhaitée, en ligne, pour tous les régimes de base et complémentaires. Elle prend effet au plus tôt le premier jour du mois qui suit la réception de la demande. Âge légal et durée requise dépendent de la génération.
           </Reponse>
           <p>
-            Le délai de {C.delaiDemandeMois} mois est celui qu'indique l'Assurance retraite pour sa propre page de demande ; il peut différer selon le régime ou la situation, et se confirme au moment de la démarche.
+            Ce délai de {C.delaiDemandeMois} mois est celui de l'Assurance retraite. Si vous avez cotisé à d'autres régimes, vérifiez le leur.
           </p>
           <Tableau
             legende="Âge légal de départ selon la génération, pensions prenant effet à partir du 1er septembre 2026 (Cnav, circulaire 2026-07)"
@@ -111,7 +111,7 @@ export default function GuideCalendrierPreparation() {
             lignes={IND_S01.ages.map(([g, a, t]) => [g, a, String(t)])}
           />
           <p>
-            Cette période sert à vérifier une dernière fois le relevé, à arrêter la date de départ en tenant compte du taux plein, puis à déposer la demande dans le délai. La procédure, les pièces et le calendrier d'une demande complète sont décrits dans <Link to="/guide/demande-de-retraite-demarches-calendrier">Demander sa retraite : démarches et calendrier</Link>. Si un départ anticipé est envisagé, le guide <Link to="/guide/retraite-anticipee-carriere-longue-conditions">Retraite anticipée pour carrière longue</Link> en fixe les conditions.
+            Vérifiez une dernière fois votre relevé, choisissez votre date de départ en regardant quand vous aurez le taux plein, puis déposez la demande. Les pièces à fournir et le calendrier sont dans <Link to="/guide/demande-de-retraite-demarches-calendrier">Demander sa retraite : démarches et calendrier</Link>. Si vous avez commencé à travailler jeune, vous pouvez peut-être partir plus tôt : voir <Link to="/guide/retraite-anticipee-carriere-longue-conditions">Retraite anticipée pour carrière longue</Link>.
           </p>
 
           <h2 id="65">À 65 ans et après : taux plein, décote et cumul ?</h2>
@@ -119,18 +119,18 @@ export default function GuideCalendrierPreparation() {
             Le taux plein est acquis automatiquement à {IND_S07.ageTauxPleinAuto} ans. Avant, il faut la durée requise ({IND_S07.dureeRequise} trimestres pour les générations nées à partir de 1966), sinon une décote de {fr(IND_S07.decotePctParTrimestre, 2)} % par trimestre manquant s'applique, dans la limite de {IND_S07.decoteMaxTrimestres} trimestres. Un cumul avec une activité reste possible, sous conditions.
           </Reponse>
           <p>
-            Pour les retraites prenant effet à compter du {IND_S12.dateReforme}, entre l'âge légal et {IND_S12.age67} ans, la pension est réduite de {IND_S12.reductionPct} % du dépassement d'un seuil annuel de {euros(IND_S12.seuil2027)} de revenus d'activité et de remplacement (Assurance retraite et Service-public, décembre 2026, sous réserve des textes réglementaires d'application). Le choix de continuer à travailler change donc le calendrier : voir <LienInd slug="cumul-emploi-retraite-independant" />. Les réformes en cours et leurs dates sont suivies dans <LienInd slug="actualites-reformes-retraite-independants" />.
+            Pour les retraites prenant effet à compter du {IND_S12.dateReforme}, entre l'âge légal et {IND_S12.age67} ans, la pension est réduite de {IND_S12.reductionPct} % du dépassement d'un seuil annuel de {euros(IND_S12.seuil2027)} de revenus d'activité et de remplacement (Assurance retraite et Service-public, décembre 2026, sous réserve des textes réglementaires d'application). Si vous voulez continuer à travailler, tenez-en compte pour choisir votre date : voir <LienInd slug="cumul-emploi-retraite-independant" />. Les réformes en cours et leurs dates sont suivies dans <LienInd slug="actualites-reformes-retraite-independants" />.
           </p>
           <p>
-            Le départ lui-même ne clôt pas la préparation : l'ordre de retrait de l'épargne, la fiscalité de sortie et la protection du conjoint se préparent avant la liquidation. Pour la protection du conjoint, voir <LienInd slug="protection-conjoint-independant" />.
+            Décidez aussi, avant de partir, dans quel ordre vous puiserez dans votre épargne, et vérifiez ce que toucherait votre conjoint si vous disparaissiez : voir <LienInd slug="protection-conjoint-independant" />.
           </p>
 
           <h2 id="tableau">Le calendrier en un tableau</h2>
           <Reponse>
-            En résumé : vérifier la carrière dès 45 ans, estimer et chiffrer l'écart vers 50 ans, traiter rachat, épargne et cession entre 55 et 60 ans, demander la retraite {C.delaiDemandeMois} mois avant le départ, puis ajuster entre l'âge légal et {IND_S07.ageTauxPleinAuto} ans selon les trimestres et le cumul. Les âges sont des repères, pas des obligations.
+            En résumé : vérifier la carrière dès 45 ans, estimer et chiffrer l'écart vers 50 ans, traiter rachat, épargne et cession entre 55 et 60 ans, demander la retraite {C.delaiDemandeMois} mois avant le départ, puis ajuster entre l'âge légal et {IND_S07.ageTauxPleinAuto} ans selon vos trimestres et une éventuelle activité.
           </Reponse>
           <Tableau
-            legende="Calendrier indicatif de préparation de la retraite d'un indépendant (les âges des étapes sont des repères de méthode)"
+            legende="Calendrier de préparation de la retraite d'un indépendant (les âges sont des repères)"
             colonnes={["Âge repère", "Étape", "Guide détaillé"]}
             lignes={[
               [`${C.ageDebutReleve} à 45 ans`, "Relevé de situation individuelle, première lecture de carrière", <LienInd key="a" slug="regime-ssi-base-complementaire-independants" />],
@@ -143,16 +143,16 @@ export default function GuideCalendrierPreparation() {
             ]}
           />
           <p>
-            Ce calendrier est un cadre de méthode. Selon le statut (TNS, dirigeant assimilé salarié, micro-entrepreneur) et la carrière, certaines étapes sont inutiles et d'autres s'ajoutent. Un échange avec un conseiller permet de les situer ; le <Link to="/bilan-retraite">bilan retraite</Link> en est le cadre, décrit pour les indépendants dans <LienInd slug="offre-bilan-retraite-independants" />.
+            Vous avez dépassé 45 ans ? Reprenez au début : même à 58 ans, le relevé de carrière passe avant le reste. Pour en parler avec un conseiller, prenez rendez-vous pour un <Link to="/bilan-retraite">bilan retraite</Link> ; son contenu pour les indépendants est décrit ici : <LienInd slug="offre-bilan-retraite-independants" />.
           </p>
 
           <ARetenir
             points={[
               `Le relevé de situation individuelle est envoyé tous les ${C.periodiciteReleveAns} ans à partir de ${C.ageDebutReleve} ans ; l'estimation en ligne est accessible dès ${C.ageEstimationEnLigne} ans.`,
-              "Commencer par la carrière : un relevé vérifié conditionne le rachat, l'épargne et la date de départ.",
+              "Commencez par vérifier votre relevé de carrière : le rachat, l'épargne et la date de départ en dépendent.",
               `La demande de retraite se dépose ${C.delaiDemandeMois} mois avant la date de départ souhaitée ; elle n'est pas automatique.`,
               `Le taux plein est automatique à ${IND_S07.ageTauxPleinAuto} ans ; avant, la durée requise ou une décote s'applique selon la génération.`,
-              "Rachat, épargne, cession et cumul ont chacun des contreparties : le bon ordre dépend de la situation, sans promesse de résultat.",
+              "Entre 55 et 60 ans, décidez d'abord du rachat de trimestres, puis de l'épargne, et préparez la vente en parallèle.",
             ]}
           />
           <EncadreConformiteInd />

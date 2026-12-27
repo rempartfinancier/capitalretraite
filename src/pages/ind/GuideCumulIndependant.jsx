@@ -19,7 +19,7 @@ export default function GuideCumulIndependant() {
     <>
       <EnTeteInd
         h1={meta.h1 || meta.title}
-        sub="Poursuivre ou reprendre une activité après la liquidation de sa retraite : les règles de l'Assurance retraite avant 2027, le nouveau régime des retraites prises à partir du 1er janvier 2027 et ce qu'il change pour un artisan, un commerçant ou un gérant."
+        sub="Travailler tout en touchant sa retraite : les règles pour ceux qui sont partis avant 2027, et celles, plus strictes avant 67 ans, qui s'appliquent aux retraites prises à partir du 1er janvier 2027."
       />
       <section className="section">
         <div className="container prose">
@@ -30,19 +30,19 @@ export default function GuideCumulIndependant() {
             items={[
               ["principe", "Comment fonctionne le cumul emploi-retraite d'un indépendant ?"],
               ["avant2027", "Quelles règles pour une retraite prise avant 2027 ?"],
-              ["plafond", "Quel plafond en cumul plafonné pour un artisan ou un commerçant ?"],
+              ["plafond", "Cumul plafonné : quel plafond pour un artisan ou un commerçant ?"],
               ["droits", "Le cumul crée-t-il de nouveaux droits à la retraite ?"],
               ["2027", "Quelles règles pour une retraite prise à partir de 2027 ?"],
               ["statuts", "Artisan, commerçant, gérant, président de SASU : des règles différentes ?"],
               ["demarche", "Comment déclarer la reprise d'activité ?"],
-              ["progressive", "Retraite progressive, cession : quelles alternatives et quels liens ?"],
+              ["progressive", "Retraite progressive ou vente de l'entreprise : que choisir ?"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
           />
 
           <Definition terme="Cumul emploi-retraite">
-            Situation d'un assuré qui perçoit une pension de retraite liquidée tout en exerçant une activité professionnelle, avec des règles de revenus et de droits fixées par le Code de la sécurité sociale (art. L. 161-22) et appliquées par la caisse de retraite.
+            Fait de toucher sa pension de retraite tout en exerçant une activité professionnelle. Les règles de revenus et de droits sont fixées par le Code de la sécurité sociale (art. L. 161-22) et appliquées par la caisse de retraite.
           </Definition>
 
           <h2 id="principe">Comment fonctionne le cumul emploi-retraite d'un indépendant ?</h2>
@@ -50,10 +50,10 @@ export default function GuideCumulIndependant() {
             Le cumul emploi-retraite permet à un artisan, un commerçant ou un gérant de percevoir sa pension tout en poursuivant ou reprenant une activité. Pour les retraites prenant effet avant le 1er janvier 2027, il est intégral ou plafonné ; à partir de cette date, seul l'âge détermine les règles. La caisse doit être informée dans le mois.
           </Reponse>
           <p>
-            L'Assurance retraite gère la retraite de base des artisans et commerçants et leur retraite complémentaire (régime complémentaire des indépendants). Cette dernière suit les mêmes règles de cumul que la retraite de base : versée en cumul libéralisé, versée tant que les plafonds ne sont pas dépassés en cumul plafonné, suspendue sinon pour la même durée que la base. Pour le cadre du régime, voir <LienInd slug="regime-ssi-base-complementaire-independants" />.
+            L'Assurance retraite gère la retraite de base des artisans et commerçants et leur retraite complémentaire (régime complémentaire des indépendants). La complémentaire suit les mêmes règles que la base : elle est versée en cumul intégral, versée aussi en cumul plafonné tant que vous restez sous le plafond, et suspendue sinon pour la même durée que la base. Pour comprendre le régime, voir <LienInd slug="regime-ssi-base-complementaire-independants" />.
           </p>
           <p>
-            Selon le statut, la retraite relève de régimes différents : artisans et commerçants (<LienInd slug="artisans-retraite-ssi" /> et <LienInd slug="commercants-retraite-ssi" />), gérants majoritaires, présidents de SASU. Le principe de cumul est commun, ses effets sur les droits varient. Le dispositif général, tous régimes confondus, est décrit dans notre guide sur le <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">cumul emploi-retraite</Link>.
+            Pour la retraite de votre métier, voir <LienInd slug="artisans-retraite-ssi" /> et <LienInd slug="commercants-retraite-ssi" />. Les règles valables pour tous les régimes sont dans notre guide sur le <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">cumul emploi-retraite</Link>.
           </p>
 
           <h2 id="avant2027">Quelles règles pour une retraite prise avant 2027 ?</h2>
@@ -71,18 +71,18 @@ export default function GuideCumulIndependant() {
             ]}
           />
           <p>
-            Les assurés dont la retraite a pris effet avant le {C.dateReforme} gardent ces règles, même s'ils reprennent une activité plus tard (Assurance retraite, Service-public). Le passage du cumul plafonné au cumul intégral se fait quand toutes les conditions sont réunies, par exemple à 67 ans.
+            Les assurés dont la retraite a pris effet avant le {C.dateReforme} gardent ces règles, même s'ils reprennent une activité plus tard (Assurance retraite, Service-public). On passe du cumul plafonné au cumul intégral dès que toutes les conditions sont réunies, par exemple à 67 ans.
           </p>
 
-          <h2 id="plafond">Quel plafond en cumul plafonné pour un artisan ou un commerçant ?</h2>
+          <h2 id="plafond">Cumul plafonné : quel plafond pour un artisan ou un commerçant ?</h2>
           <Reponse>
             Pour un artisan ou un commerçant en cumul plafonné avant 2027, les fiches de caisses relayées par les professionnels indiquent un plafond de {C.plafondPlafonnePctPass} % du PASS, soit {euros(plafond)} sur la base du PASS 2026, relevé à {C.plafondPlafonneZrrPctPass} % du PASS dans certains cas, comme une zone de revitalisation rurale. Au-delà, la pension peut être suspendue.
           </Reponse>
           <p>
-            Sur la base du PASS 2026 ({euros(C.pass2026)}), {C.plafondPlafonnePctPass} % représente {euros(plafond)} par an et {C.plafondPlafonneZrrPctPass} % représente {euros(plafondZrr)}. Ces valeurs sont obtenues par calcul à partir du pourcentage indiqué dans les fiches consultées ; le plafond applicable à une situation donnée, son année de référence et les cas de relèvement se confirment auprès de la caisse régionale avant de reprendre une activité. Si le plafond est dépassé, la retraite peut être suspendue pour chaque année de cumul pendant 12 mois au plus.
+            Sur la base du PASS 2026 ({euros(C.pass2026)}), {C.plafondPlafonnePctPass} % représente {euros(plafond)} par an et {C.plafondPlafonneZrrPctPass} % représente {euros(plafondZrr)}. Nous avons calculé ces montants à partir du pourcentage indiqué dans les fiches consultées : faites confirmer votre plafond par votre caisse régionale avant de reprendre une activité. Si le plafond est dépassé, la retraite peut être suspendue pour chaque année de cumul pendant 12 mois au plus.
           </p>
           <p>
-            Ce mécanisme diffère de celui des salariés (plafond lié au dernier salaire ou à 1,6 Smic) et de celui des professions libérales : voir <LienPL slug="cumul-emploi-retraite-liberal" /> pour les professions réglementées.
+            Les salariés ont un autre plafond, lié au dernier salaire ou à 1,6 Smic. Les professions libérales réglementées aussi : voir <LienPL slug="cumul-emploi-retraite-liberal" />.
           </p>
 
           <h2 id="droits">Le cumul crée-t-il de nouveaux droits à la retraite ?</h2>
@@ -90,10 +90,10 @@ export default function GuideCumulIndependant() {
             Pour une retraite prise avant 2027, une seconde retraite est possible en cumul intégral, pour les activités exercées depuis le 1er janvier 2023. Elle se demande à l'arrêt de l'activité ; la base est plafonnée à {C.secondePensionPctPass} % du PASS. En cumul plafonné, aucun droit n'est acquis. À partir de 2027, ces droits ne subsistent qu'à partir de 67 ans.
           </Reponse>
           <p>
-            Selon l'Assurance retraite, la seconde retraite ne modifie pas la première et n'est pas automatique : elle se demande à l'arrêt de l'activité. Le plafond de la seconde pension de base est de {C.secondePensionPctPass} % du PASS, soit {euros(secondePension)} par an avec le PASS 2026 ; il est annuel et brut. Les droits nouveaux en retraite complémentaire des indépendants relèvent de règles propres, à confirmer auprès de la caisse ; le plafond de la seconde pension complémentaire n'est pas publié ici. Aucune règle de carence ni de cessation d'activité propre aux indépendants n'est affirmée dans cette page.
+            Selon l'Assurance retraite, la seconde retraite ne modifie pas la première et n'est pas automatique : elle se demande à l'arrêt de l'activité. Le plafond de la seconde pension de base est de {C.secondePensionPctPass} % du PASS, soit {euros(secondePension)} par an avec le PASS 2026 ; il est annuel et brut. Pour les nouveaux droits en retraite complémentaire, les règles sont différentes : demandez-les à votre caisse, ainsi que le délai éventuel à respecter avant de reprendre.
           </p>
           <p>
-            Le gain attendu reste modeste. Pour situer ce que représente une seconde pension par rapport au revenu, voir <LienInd slug="pension-moyenne-taux-remplacement-independants" />. Pour compléter des trimestres avant la liquidation, voir <LienInd slug="rachat-trimestres-independants" />.
+            Le gain reste modeste : continuez à travailler pour le revenu, pas pour cette seconde pension. Pour comparer pension et revenu, voir <LienInd slug="pension-moyenne-taux-remplacement-independants" />. S'il vous manque des trimestres avant de partir, voir <LienInd slug="rachat-trimestres-independants" />.
           </p>
 
           <h2 id="2027">Quelles règles pour une retraite prise à partir de 2027 ?</h2>
@@ -110,42 +110,42 @@ export default function GuideCumulIndependant() {
             ]}
           />
           <p>
-            <strong>Exemple illustratif</strong> (hypothèses : retraite prise après le {C.dateReforme}, assuré entre l'âge légal et {C.age67} ans, revenus d'activité de {euros(exRevenu)} sur l'année) : le dépassement est de {euros(exDepassement)}, la réduction de la pension est de {euros(exReduction)}. Selon l'Assurance retraite, le dépassement est évalué sur les revenus de l'année précédente et la récupération est étalée, sans excéder {C.prelevementMaxFraction} des retraites chaque mois, y compris après l'arrêt de l'activité.
+            <strong>Exemple fictif</strong> (hypothèses : retraite prise après le {C.dateReforme}, assuré entre l'âge légal et {C.age67} ans, revenus d'activité de {euros(exRevenu)} sur l'année) : le dépassement est de {euros(exDepassement)}, la réduction de la pension est de {euros(exReduction)}. Selon l'Assurance retraite, le dépassement est évalué sur les revenus de l'année précédente et la récupération est étalée, sans excéder {C.prelevementMaxFraction} des retraites chaque mois, y compris après l'arrêt de l'activité.
           </p>
           <p>
-            Le seuil de {euros(C.seuil2027)} est revalorisé chaque 1er janvier comme le PASS, et les revenus de remplacement, comme les indemnités journalières, comptent aussi. Certains revenus échappent à la réduction (vacations de professionnels de santé, par exemple) : la liste figure dans les décrets de novembre 2026. L'Assurance retraite annonce un simulateur de l'écrêtement pour le premier trimestre 2027. Ces règles étant récentes, elles se confirment auprès de la caisse avant de fixer sa date de départ.
+            Le seuil de {euros(C.seuil2027)} est revalorisé chaque 1er janvier comme le PASS, et les revenus de remplacement, comme les indemnités journalières, comptent aussi. Certains revenus échappent à la réduction (vacations de professionnels de santé, par exemple) : la liste figure dans les décrets de novembre 2026. L'Assurance retraite annonce un simulateur de l'écrêtement pour le premier trimestre 2027. Si vous comptez continuer à travailler avant 67 ans, faites chiffrer la réduction par votre caisse avant de fixer votre date de départ.
           </p>
 
           <h2 id="statuts">Artisan, commerçant, gérant, président de SASU : des règles différentes ?</h2>
           <Reponse>
-            Les règles de cumul sont légales et communes aux régimes, mais leurs effets varient. Un artisan ou un commerçant relève du régime des indépendants. Un gérant majoritaire relève du même régime que les artisans et commerçants pour l'assurance vieillesse ; un président de SASU, assimilé salarié, du régime général. La caisse compétente applique la règle.
+            Les règles de cumul sont les mêmes dans tous les régimes, mais votre interlocuteur change. Les artisans, les commerçants et les gérants majoritaires relèvent du régime des indépendants. Un président de SASU, assimilé salarié, relève du régime général. C'est votre caisse qui applique la règle et calcule une éventuelle réduction.
           </Reponse>
           <p>
-            Les pages consultées ne détaillent pas de règle propre à chaque statut pour la réforme de 2027 : elles visent les retraites de base et complémentaires en général. Pour un dirigeant, la question du revenu qui continue à être versé (rémunération, dividendes) est traitée dans <LienInd slug="gerant-majoritaire-retraite-tns" /> et <LienInd slug="dirigeant-assimile-salarie-retraite" />. Les conséquences d'une cession d'entreprise sont dans <LienInd slug="cession-entreprise-fonds-de-commerce-retraite" />.
+            Les pages officielles sur la réforme de 2027 ne prévoient pas de règle propre à chaque statut. Si vous restez à la tête de votre société, voyez comment votre rémunération et vos dividendes sont traités dans <LienInd slug="gerant-majoritaire-retraite-tns" /> et <LienInd slug="dirigeant-assimile-salarie-retraite" />. Si vous vendez, voir <LienInd slug="cession-entreprise-fonds-de-commerce-retraite" />.
           </p>
 
           <h2 id="demarche">Comment déclarer la reprise d'activité ?</h2>
           <Reponse>
-            L'Assurance retraite demande d'informer la caisse régionale dans le mois suivant la reprise d'activité et de transmettre les pièces justificatives. Il faut aussi la prévenir si les revenus baissent ou si l'activité s'arrête. Les modalités exactes se vérifient auprès de la caisse.
+            Prévenez votre caisse régionale dans le mois suivant la reprise d'activité et envoyez-lui les pièces justificatives, demande l'Assurance retraite. Prévenez-la aussi si vos revenus baissent ou si vous arrêtez : le montant de votre pension peut en dépendre, et un oubli peut vous obliger à rembourser.
           </Reponse>
           <p>
-            Pour la seconde retraite, la demande se fait via le service en ligne « Demander ma retraite après un cumul emploi-retraite » de l'Assurance retraite. Avant de reprendre une activité, un échange avec la caisse ou un professionnel permet de vérifier si l'on relève d'un cumul plafonné ou intégral, et de mesurer l'effet sur la pension.
+            Pour demander une seconde retraite, utilisez le service en ligne « Demander ma retraite après un cumul emploi-retraite » de l'Assurance retraite. Avant de reprendre, demandez à la caisse si votre cumul sera plafonné ou intégral, et combien vous toucherez.
           </p>
 
-          <h2 id="progressive">Retraite progressive, cession : quelles alternatives et quels liens ?</h2>
+          <h2 id="progressive">Retraite progressive ou vente de l'entreprise : que choisir ?</h2>
           <Reponse>
-            La retraite progressive permet de toucher une fraction de sa pension en réduisant son activité, avant la retraite définitive, alors que le cumul suppose une retraite liquidée. La cession d'une entreprise est une opération distincte qui ne dispense pas de respecter les règles de cumul. Les deux options se comparent selon la situation et les règles de la caisse.
+            La retraite progressive permet de toucher une fraction de sa pension en réduisant son activité, avant la retraite définitive, alors que le cumul suppose une retraite liquidée. Si vous voulez lever le pied avant 67 ans, regardez d'abord la retraite progressive. Vendre votre entreprise ne vous dispense pas des règles de cumul.
           </Reponse>
           <p>
-            Notre guide <Link to="/guide/retraite-progressive-ou-cumul-emploi-retraite">retraite progressive ou cumul emploi-retraite</Link> compare les deux dispositifs, et la page <Link to="/guide/cumul-emploi-retraite-demarches-declarations">démarches et déclarations</Link> détaille la formalité. Un ordre de grandeur de pension s'obtient avec le <Link to="/simulateur-retraite">simulateur retraite</Link> ; pour une vue d'ensemble, un <Link to="/bilan-retraite">bilan retraite</Link> permet d'objectiver sa situation.
+            Notre guide <Link to="/guide/retraite-progressive-ou-cumul-emploi-retraite">retraite progressive ou cumul emploi-retraite</Link> compare les deux, et la page <Link to="/guide/cumul-emploi-retraite-demarches-declarations">démarches et déclarations</Link> explique quoi envoyer et quand. Estimez votre pension avec le <Link to="/simulateur-retraite">simulateur retraite</Link>, ou parlez-en lors d'un <Link to="/bilan-retraite">bilan retraite</Link>.
           </p>
 
           <ARetenir
             points={[
               "Pour une retraite prise avant le 1er janvier 2027 : cumul intégral (toutes retraites liquidées, taux plein) ou plafonné ; les règles antérieures restent applicables aux retraités d'avant cette date.",
               `À partir du 1er janvier 2027 : revenus déduits avant l'âge légal, réduction de ${C.reductionPct} % au-delà de ${euros(C.seuil2027)} par an jusqu'à ${C.age67} ans, cumul libre ensuite.`,
-              "Les nouveaux droits à retraite sont limités et dépendent de la date de départ et de l'âge : à confirmer auprès de la caisse avant toute décision.",
-              "Informer la caisse dans le mois suivant la reprise d'activité.",
+              "Les nouveaux droits sont limités : ne prolongez pas votre activité pour la seule seconde pension.",
+              "Prévenez la caisse dans le mois suivant la reprise d'activité.",
             ]}
           />
           <EncadreConformiteInd />

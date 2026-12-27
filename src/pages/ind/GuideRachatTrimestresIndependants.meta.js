@@ -20,7 +20,7 @@ export default {
     },
     {
       q: "Peut-on racheter des trimestres quand on est micro-entrepreneur ?",
-      a: "Oui, un micro-entrepreneur artisan, commerçant ou libéral non réglementé relève du dispositif s'il remplit les conditions, notamment être à jour de ses cotisations. Les périodes sans déclaration de chiffre d'affaires sont exclues selon la fiche technique de la Cnav. L'éligibilité se confirme auprès de la caisse régionale.",
+      a: "Oui, un micro-entrepreneur artisan, commerçant ou libéral non réglementé relève du dispositif s'il remplit les conditions, notamment être à jour de ses cotisations. Les périodes sans déclaration de chiffre d'affaires sont exclues selon la fiche technique de la Cnav. Demandez à votre caisse régionale de vérifier votre cas.",
     },
     {
       q: "Un conjoint collaborateur peut-il faire un rachat Madelin ?",
@@ -32,19 +32,19 @@ export default {
     },
     {
       q: "Le montant du rachat de trimestres est-il déductible ?",
-      a: "L'Assurance retraite indique que le montant du rachat Madelin est déductible du revenu fiscal. Le gain d'impôt dépend de la tranche marginale d'imposition et des modalités de déclaration. Il se vérifie auprès de l'administration fiscale ou d'un professionnel avant de décider.",
+      a: "L'Assurance retraite indique que le montant du rachat Madelin est déductible du revenu fiscal. Plus votre tranche marginale d'imposition est haute, plus le gain d'impôt est grand. Il reste toujours inférieur au prix payé.",
     },
     {
       q: "Les trimestres rachetés comptent-ils pour la retraite anticipée carrière longue ?",
-      a: "Oui. Les trimestres rachetés au titre du rachat Madelin sont des trimestres cotisés, retenus pour les conditions d'ouverture du droit à la retraite anticipée pour carrière longue et pour les assurés handicapés (Assurance retraite). Leur effet sur la date de départ dépend de la carrière complète.",
+      a: "Oui. Les trimestres rachetés au titre du rachat Madelin sont des trimestres cotisés, retenus pour les conditions d'ouverture du droit à la retraite anticipée pour carrière longue et pour les assurés handicapés (Assurance retraite). Demandez à la caisse de simuler votre date de départ avec et sans rachat.",
     },
     {
       q: "Rachat de trimestres ou PER : lequel choisir ?",
-      a: "Les deux ne répondent pas au même besoin. Le rachat achète des trimestres, donc un droit à pension chiffrable par la caisse, sans risque de marché mais sans capital récupérable. Le PER constitue une épargne soumise aux frais et aux marchés, avec une fiscalité de sortie. Le choix dépend de la carrière et de la situation.",
+      a: "Le rachat d'abord, s'il vous manque peu de trimestres et qu'il efface une décote à bon prix : le gain est connu d'avance et sans risque de marché, mais l'argent n'est pas récupérable. Si vous avez déjà le taux plein, choisissez plutôt le PER, avec ses frais, son risque et son impôt à la sortie.",
     },
     {
       q: "Dans quel délai faut-il payer un rachat Madelin ?",
-      a: "L'Assurance retraite précise que le règlement doit parvenir dans les 3 mois suivant la proposition de rachat transmise par la caisse régionale. En cas de règlement partiel ou d'absence de règlement, le rachat est annulé et le versement éventuel est remboursé. Le paiement se prépare donc avant d'accepter.",
+      a: "L'Assurance retraite précise que le règlement doit parvenir dans les 3 mois suivant la proposition de rachat transmise par la caisse régionale. En cas de règlement partiel ou d'absence de règlement, le rachat est annulé et le versement éventuel est remboursé. Ayez donc la somme disponible avant d'accepter.",
     },
   ],
 };
