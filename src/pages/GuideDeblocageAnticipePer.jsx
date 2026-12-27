@@ -19,6 +19,12 @@ const CAS = [
     gains: "Exonérés d'impôt sur le revenu, soumis aux prélèvements sociaux",
   },
   {
+    cas: "Affection grave, handicap ou accident d'une particulière gravité d'un enfant à charge",
+    nature: "Accident de la vie",
+    capital: "Exonéré d'impôt sur le revenu",
+    gains: "Exonérés d'impôt sur le revenu, soumis aux prélèvements sociaux",
+  },
+  {
     cas: "Situation de surendettement",
     nature: "Accident de la vie",
     capital: "Exonéré d'impôt sur le revenu",
@@ -50,32 +56,33 @@ export default function GuideDeblocageAnticipePer() {
       <section className="page-header">
         <div className="container">
           <span className="eyebrow">Guide PER</span>
-          <h1>Déblocage anticipé du PER : les 6 cas, la fiscalité et les pièges</h1>
+          <h1>Déblocage anticipé du PER : les 7 cas, la fiscalité et les pièges</h1>
         </div>
       </section>
       <section className="section">
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> la loi prévoit six situations dans lesquelles un PER
-              peut être débloqué avant la retraite. Cinq sont des accidents de la vie (décès du
-              conjoint ou du partenaire de Pacs, invalidité, surendettement, fin des droits au
-              chômage, liquidation judiciaire d'une activité non salariée) : le capital sort alors sans impôt sur le revenu, et seuls les gains supportent les prélèvements sociaux. La sixième est l'achat de la résidence principale, et c'est la seule qui peut coûter cher : les versements déduits à l'entrée reviennent dans votre revenu imposable l'année du retrait, en plus de l'impôt sur les gains, et peuvent vous faire changer de tranche. À savoir aussi : les versements obligatoires d'un PER d'entreprise ne sont jamais débloquables pour un achat immobilier.
+              <strong>L'essentiel :</strong> la loi prévoit sept situations dans lesquelles un PER
+              peut être débloqué avant la retraite. Six sont des accidents de la vie (décès du
+              conjoint ou du partenaire de Pacs, invalidité, maladie grave,
+              handicap ou accident grave d'un enfant à charge, surendettement, fin des droits au
+              chômage, liquidation judiciaire d'une activité non salariée) : le capital sort alors sans impôt sur le revenu, et seuls les gains supportent les prélèvements sociaux. La septième est l'achat de la résidence principale, et c'est la seule qui peut coûter cher : les versements déduits à l'entrée reviennent dans votre revenu imposable l'année du retrait, en plus de l'impôt sur les gains, et peuvent vous faire changer de tranche. À savoir aussi : les versements obligatoires d'un PER d'entreprise ne sont jamais débloquables pour un achat immobilier.
             </p>
           </div>
 
           <p>
-            « Mon argent est bloqué jusqu'à la retraite. » C'est la première objection au PER (plan d'épargne retraite, créé par la loi Pacte), et elle n'est vraie qu'en partie. Le blocage est la contrepartie de la déduction fiscale, mais l'article L224-4 du Code monétaire et financier prévoit six exceptions.
+            « Mon argent est bloqué jusqu'à la retraite. » C'est la première objection au PER (plan d'épargne retraite, créé par la loi Pacte), et elle n'est vraie qu'en partie. Le blocage est la contrepartie de la déduction fiscale, mais l'article L224-4 du Code monétaire et financier prévoit sept exceptions.
           </p>
           <p>
-            Avant de demander un déblocage, regardez surtout l'impôt que vous paierez ensuite. Cinq cas bénéficient d'un traitement clément. Le sixième, celui que les épargnants envisagent le plus souvent de leur plein gré, est le seul qui peut coûter cher. Le calendrier compte aussi, et nous y revenons plus bas.
+            Avant de demander un déblocage, regardez surtout l'impôt que vous paierez ensuite. Six cas bénéficient d'un traitement clément. Le septième, celui que les épargnants envisagent le plus souvent de leur plein gré, est le seul qui peut coûter cher. Le calendrier compte aussi, et nous y revenons plus bas.
           </p>
 
           <div className="sommaire">
             <strong>Sommaire</strong>
             <ol>
-              <li><a href="#tableau">Les 6 cas et leur fiscalité, en un tableau</a></li>
-              <li><a href="#accidents">Les 5 accidents de la vie : une sortie protégée</a></li>
+              <li><a href="#tableau">Les 7 cas et leur fiscalité, en un tableau</a></li>
+              <li><a href="#accidents">Les 6 accidents de la vie : une sortie protégée</a></li>
               <li><a href="#residence">L'achat de la résidence principale : le cas à part</a></li>
               <li><a href="#compartiments">Premier piège : tous les compartiments ne se débloquent pas</a></li>
               <li><a href="#tmi">Second piège : le retrait qui fait monter votre tranche</a></li>
@@ -86,7 +93,7 @@ export default function GuideDeblocageAnticipePer() {
             </ol>
           </div>
 
-          <h2 id="tableau">Les 6 cas de déblocage anticipé et leur fiscalité, en un tableau</h2>
+          <h2 id="tableau">Les 7 cas de déblocage anticipé et leur fiscalité, en un tableau</h2>
           <p>
             Deux régimes coexistent. La différence se lit dans la colonne « capital ».
           </p>
@@ -116,12 +123,13 @@ export default function GuideDeblocageAnticipePer() {
             Le décès du titulaire est un cas à part. Le plan est alors dénoué au profit des bénéficiaires désignés, avec ses propres règles fiscales, que nous détaillons dans les questions fréquentes.
           </p>
 
-          <h2 id="accidents">Les 5 accidents de la vie : une sortie protégée</h2>
+          <h2 id="accidents">Les 6 accidents de la vie : une sortie protégée</h2>
           <p>
             Décès du conjoint ou du partenaire de Pacs, invalidité (celle du titulaire, de son
-            conjoint ou partenaire de Pacs, ou d'un enfant), situation de surendettement, expiration
+            conjoint ou partenaire de Pacs, ou d'un enfant), affection grave, handicap ou accident
+            d'une particulière gravité chez un enfant à charge, situation de surendettement, expiration
             des droits à l'assurance chômage, cessation d'une activité non salariée à la suite d'une
-            liquidation judiciaire : dans ces cinq situations, le législateur a voulu éviter d'ajouter un impôt à un coup dur.
+            liquidation judiciaire : dans ces six situations, le législateur a voulu éviter d'ajouter un impôt à un coup dur.
           </p>
           <p>
             Les sommes correspondant à vos versements sortent sans être réintégrées à
@@ -140,7 +148,7 @@ export default function GuideDeblocageAnticipePer() {
           <p>
             L'invalidité doit correspondre aux 2ᵉ ou 3ᵉ catégories
             de la Sécurité sociale, c'est-à-dire une invalidité empêchant l'exercice d'une activité
-            professionnelle. Une invalidité de 1ʳᵉ catégorie n'ouvre pas ce droit. En revanche, l'invalidité d'un enfant est aussi couverte, ce que l'on sait peu.
+            professionnelle. Une invalidité de 1ʳᵉ catégorie n'ouvre pas ce droit. En revanche, l'invalidité d'un enfant est aussi couverte. Et la liste officielle comprend désormais l'affection grave, le handicap ou l'accident d'une particulière gravité chez un enfant à charge. Ce cas est récent : si la notice de votre contrat n'en parle pas, demandez au gestionnaire en citant la <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34982" target="_blank" rel="noopener noreferrer">fiche de service-public.gouv.fr</a>.
           </p>
           <p>
             Trois autres points prêtent souvent à confusion. Le décès n'ouvre ce droit qu'au conjoint marié ou au partenaire de Pacs : un concubin, même après de
@@ -249,7 +257,7 @@ export default function GuideDeblocageAnticipePer() {
 
           <h2 id="anticiper">Ce qu'il faut en déduire avant d'ouvrir un PER</h2>
           <p>
-            Ces six cas vous protègent des imprévus les plus graves. Ils ne font pas du PER une épargne disponible.
+            Ces sept cas vous protègent des imprévus les plus graves. Ils ne font pas du PER une épargne disponible.
           </p>
           <p>
             Ne vous servez donc jamais d'un PER comme épargne de précaution, et n'y versez pas l'argent dont vous pourriez avoir besoin à moyen terme. Nos guides{" "}
@@ -261,7 +269,7 @@ export default function GuideDeblocageAnticipePer() {
           <h2 id="faq">Questions fréquentes</h2>
           <h3>Peut-on débloquer un PER pour financer les études de ses enfants ou un mariage ?</h3>
           <p>
-            Non. La liste des six cas est limitative : ni les dépenses d'éducation, ni un mariage, ni
+            Non. La liste des sept cas est limitative : ni les dépenses d'éducation, ni un mariage, ni
             un projet professionnel, ni des travaux ne figurent parmi les motifs légaux de déblocage
             anticipé. Pour ces dépenses, gardez une épargne disponible, sur une assurance-vie par exemple.
           </p>
@@ -279,7 +287,7 @@ export default function GuideDeblocageAnticipePer() {
           </p>
           <h3>Un fonctionnaire dispose-t-il des mêmes cas de déblocage ?</h3>
           <p>
-            Oui, dès lors qu'il s'agit d'un PER relevant de la loi Pacte : les six cas de l'article
+            Oui, dès lors qu'il s'agit d'un PER relevant de la loi Pacte : les sept cas de l'article
             L224-4 s'appliquent quel que soit le statut professionnel du titulaire. Les régimes
             spécifiques à la fonction publique obéissent en revanche à leurs propres règles, que nous
             abordons dans notre guide{" "}

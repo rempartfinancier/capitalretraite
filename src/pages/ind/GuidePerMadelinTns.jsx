@@ -127,8 +127,7 @@ export default function GuidePerMadelinTns() {
 
           <h2 id="frais-risques">Frais, risques et blocage : ce qu'il faut regarder</h2>
           <Reponse>
-            Un PER est une épargne bloquée jusqu'à la retraite, sauf cas légaux : résidence principale, invalidité, décès du conjoint,
-            surendettement, fin des droits au chômage ou cessation d'activité non salariée après liquidation judiciaire. Les supports en unités de
+            Un PER est bloqué jusqu'à la retraite, sauf cas légaux : résidence principale, invalidité, décès du conjoint, enfant gravement malade, surendettement, fin des droits au chômage ou cessation d'activité non salariée après liquidation judiciaire. Les supports en unités de
             compte peuvent perdre de la valeur, et les frais d'entrée, de gestion et d'arbitrage réduisent le résultat sur la durée.
           </Reponse>
           <p>

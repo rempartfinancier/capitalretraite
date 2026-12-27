@@ -149,7 +149,7 @@ export default function GuideAgeCommencerPer() {
           <p>
             Par principe, les sommes versées sur un PER sont bloquées jusqu'au départ à la
             retraite, sauf cas de déblocage anticipé prévus par la loi (achat de la résidence
-            principale, invalidité, décès du conjoint, surendettement, expiration des droits au
+            principale, invalidité, décès du conjoint, maladie ou accident grave d'un enfant à charge, surendettement, expiration des droits au
             chômage, cessation d'activité non salariée à la suite d'une liquidation judiciaire),
             que détaille notre guide{" "}
             <a href="/guide/deblocage-anticipe-per">déblocage anticipé du PER</a>. Plus vous l'ouvrez tard, plus le blocage est court.

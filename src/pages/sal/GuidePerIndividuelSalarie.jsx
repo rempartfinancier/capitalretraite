@@ -107,10 +107,10 @@ export default function GuidePerIndividuelSalarie() {
 
           <h2 id="deblocage">Dans quels cas débloquer son PER avant la retraite ?</h2>
           <Reponse>
-            Cinq situations ouvrent un déblocage : décès du conjoint ou du partenaire de Pacs, invalidité, surendettement, expiration des droits à l'assurance chômage et cessation d'activité non salariée après liquidation judiciaire. L'achat de la résidence principale permet aussi de sortir les droits issus de versements volontaires, sous conditions.
+            Six situations ouvrent un déblocage : décès du conjoint ou du partenaire de Pacs, invalidité, maladie ou accident grave d'un enfant à charge, surendettement, expiration des droits à l'assurance chômage et cessation d'activité non salariée après liquidation judiciaire. L'achat de la résidence principale permet aussi de sortir les droits issus de versements volontaires, sous conditions.
           </Reponse>
           <p>
-            Le déblocage se fait en capital. Le gestionnaire vous demandera un justificatif. L'impôt dépend de l'origine des sommes (versements déduits ou non, gains), et il n'est pas le même pour l'achat de la résidence principale que pour les cinq autres cas : lisez la fiche Service-public F34982 avant de demander. Sinon, l'argent reste bloqué jusqu'à la retraite. N'y mettez que ce dont vous pouvez vous passer jusque-là.
+            Le déblocage se fait en capital. Le gestionnaire vous demandera un justificatif. L'impôt dépend de l'origine des sommes (versements déduits ou non, gains), et il n'est pas le même pour l'achat de la résidence principale que pour les six autres cas : lisez la fiche Service-public F34982 avant de demander. Sinon, l'argent reste bloqué jusqu'à la retraite. N'y mettez que ce dont vous pouvez vous passer jusque-là.
           </p>
 
           <h2 id="sortie">Sortie en capital ou en rente ?</h2>

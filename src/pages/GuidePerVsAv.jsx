@@ -420,7 +420,7 @@ export default function GuidePerVsAv() {
           <h3>Le PER est-il vraiment bloqué jusqu'à la retraite ?</h3>
           <p>
             Oui, sauf cas de déblocage anticipé prévus par la loi (achat de la résidence
-            principale, invalidité, décès du conjoint, surendettement, expiration des droits au
+            principale, invalidité, décès du conjoint, maladie ou accident grave d'un enfant à charge, surendettement, expiration des droits au
             chômage, cessation d'activité non salariée à la suite d'une liquidation judiciaire,
             notamment). En dehors de ces cas, l'épargne reste immobilisée jusqu'à l'âge légal de
             départ à la retraite ou son équivalent.

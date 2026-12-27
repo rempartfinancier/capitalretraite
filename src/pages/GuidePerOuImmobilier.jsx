@@ -97,7 +97,7 @@ export default function GuidePerOuImmobilier() {
                 </tr>
                 <tr>
                   <td>Montant transmissible</td>
-                  <td>Plafonné par l'abattement (152 500 € ou 30 500 € par bénéficiaire selon l'âge au décès) puis droits classiques au-delà</td>
+                  <td>Plafonné par l'abattement (152 500 € par bénéficiaire, ou 30 500 € à partager entre tous, selon l'âge au décès) puis droits classiques au-delà</td>
                   <td>Valeur du bien au jour du décès, potentiellement démultipliée par le crédit soldé par l'assurance emprunteur</td>
                 </tr>
                 <tr>

@@ -74,7 +74,7 @@ export default function GuideArticle83PerObligatoire() {
 
           <h2 id="deblocage">Récupérer l'argent avant la retraite</h2>
           <Reponse>
-            Seuls des accidents de la vie le permettent : décès du conjoint ou partenaire de PACS, invalidité (la vôtre, celle de vos enfants, du conjoint ou partenaire), surendettement, expiration des droits à l'assurance chômage, cessation d'activité non salariée après une liquidation judiciaire. Acheter sa résidence principale ne débloque pas les cotisations obligatoires.
+            Seuls des accidents de la vie le permettent : décès du conjoint ou partenaire de PACS, invalidité (la vôtre, celle de vos enfants, du conjoint ou partenaire), maladie ou accident grave d'un enfant à charge, surendettement, expiration des droits à l'assurance chômage, cessation d'activité non salariée après une liquidation judiciaire. Acheter sa résidence principale ne débloque pas les cotisations obligatoires.
           </Reponse>
           <p>
             Le PER individuel et le PER collectif, eux, autorisent le déblocage pour un achat immobilier. Ne comptez donc pas sur votre article 83 dans un plan de financement. Dans les cas admis, adressez la demande à l'assureur avec les justificatifs ; la fiscalité et les prélèvements sociaux varient selon le motif.

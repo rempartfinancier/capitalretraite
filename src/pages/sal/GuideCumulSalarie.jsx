@@ -12,7 +12,7 @@ export default function GuideCumulSalarie() {
   const pensionPartielle = Math.round((prog.pensionEntiereMensuelle * fraction) / 100);
   const salairePartiel = Math.round((prog.salaireTempsPleinMensuel * prog.quotite) / 100);
   const cum = C.cumul2027;
-  const depassement = Math.max(0, cum.pensionAnnuelle + cum.revenuActiviteAnnuel - RP.seuilCumul2027);
+  const depassement = Math.max(0, cum.revenuActiviteAnnuel - RP.seuilCumul2027);
   const reduction = Math.round((depassement * RP.tauxReductionAuDela) / 100);
 
   return (
@@ -124,7 +124,7 @@ export default function GuideCumulSalarie() {
             legende="Exemples fictifs ; montants bruts, hors prélèvements, règles décrites sur la base des fiches officielles citées en sources."
           />
           <p>
-            Ces calculs sont simplifiés. Avant de vous engager, demandez à votre caisse quels revenus elle prendra en compte et combien vous toucherez, prélèvements déduits.
+            Le seuil de 2027 se compare aux revenus d'activité et de remplacement, sans la pension. Ces calculs sont simplifiés. Avant de vous engager, demandez à votre caisse quels revenus elle prendra en compte et combien vous toucherez, prélèvements déduits.
           </p>
 
           <h2 id="choix">Laquelle choisir ?</h2>

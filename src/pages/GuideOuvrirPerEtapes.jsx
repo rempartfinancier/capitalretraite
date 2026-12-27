@@ -122,7 +122,7 @@ export default function GuideOuvrirPerEtapes() {
               notre guide sur le plafond de déduction
             </a>
             ). Les conditions pratiques sont celles de tout produit financier à distance : être
-            majeur (un mineur peut être titulaire d'un PER ouvert par ses représentants légaux), résider fiscalement dans un pays accepté par l'organisme et disposer d'un
+            majeur (depuis 2024, on ne peut plus ouvrir de PER pour un mineur), résider fiscalement dans un pays accepté par l'organisme et disposer d'un
             compte bancaire à son nom.
           </p>
           <p>
@@ -460,7 +460,7 @@ export default function GuideOuvrirPerEtapes() {
           <h3>Peut-on récupérer l'argent d'un PER avant la retraite ?</h3>
           <p>
             Seulement dans des cas prévus par la loi (achat de la résidence principale, décès du
-            conjoint, invalidité, surendettement, fin de droits au chômage, cessation d'activité
+            conjoint, invalidité, maladie ou accident grave d'un enfant à charge, surendettement, fin de droits au chômage, cessation d'activité
             non salariée). Voyez{" "}
             <a href="/guide/deblocage-anticipe-per">notre guide sur le déblocage anticipé</a>.
           </p>

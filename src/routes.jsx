@@ -191,9 +191,9 @@ const baseRoutesMeta = [
   },
   {
     path: "/guide/deblocage-anticipe-per",
-    title: "Déblocage anticipé du PER : les 6 cas, la fiscalité et les pièges",
+    title: "Déblocage anticipé du PER : les 7 cas, la fiscalité et les pièges",
     description:
-      "Les six cas légaux de déblocage d'un PER avant la retraite, leur fiscalité réelle et les deux pièges les plus coûteux : les compartiments non débloquables et l'effet du retrait sur votre tranche marginale.",
+      "Les sept cas légaux de déblocage d'un PER avant la retraite, leur fiscalité réelle et les deux pièges les plus coûteux : les compartiments non débloquables et l'effet du retrait sur votre tranche marginale.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],

@@ -1,6 +1,8 @@
 # Relecture du ton : points à valider
 
-Relevés pendant la relecture, non corrigés dans les pages. État au 27 décembre 2026.
+Relevés pendant la relecture. État au 27 décembre 2026.
+
+**Corrigés depuis, d'après service-public.gouv.fr :** points 1 (réduction de 2 500 €, fiche F13243), 2 (PER interdit aux mineurs depuis 2024, F34982), 3 (sept cas de déblocage, F34982) et, dans le point 4, l'abattement global de 30 500 € (F22414, assurance-vie ; à confirmer pour le PER). Le reste est à trancher.
 
 ## 1. À vérifier en priorité
 

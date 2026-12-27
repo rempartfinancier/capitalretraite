@@ -97,7 +97,7 @@ export default function GuideIndependantsPerMadelin() {
             Le PER individuel fonctionne comme le Madelin pour l'essentiel : versements déductibles
             du revenu professionnel imposable, épargne bloquée jusqu'à la retraite sauf cas de
             déblocage anticipé prévus par la loi (acquisition de la résidence principale,
-            invalidité, décès du conjoint, surendettement, expiration des droits au chômage,
+            invalidité, décès du conjoint, maladie ou accident grave d'un enfant à charge, surendettement, expiration des droits au chômage,
             cessation d'activité à la suite d'une liquidation judiciaire). Il est plus souple sur deux points.
           </p>
           <p>

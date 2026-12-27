@@ -258,7 +258,7 @@ const categories = [
       },
       {
         to: "/guide/deblocage-anticipe-per",
-        title: "Déblocage anticipé du PER : les 6 cas et leur fiscalité",
+        title: "Déblocage anticipé du PER : les 7 cas et leur fiscalité",
         text: "Accident de la vie ou achat de la résidence principale : l'impôt n'est pas du tout le même. Et deux pièges coûteux.",
       },
       {

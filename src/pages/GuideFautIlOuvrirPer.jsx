@@ -134,16 +134,15 @@ export default function GuideFautIlOuvrirPer() {
             liquidation de vos droits à la retraite. C'est la contrepartie de l'avantage fiscal. Si vous avez un projet encore flou à dix ou quinze ans, ou si votre situation professionnelle est instable, mieux vaut garder votre argent disponible.
           </p>
           <p>
-            La loi prévoit six cas de déblocage anticipé, tous liés à des accidents de la vie ou
+            La loi prévoit sept cas de déblocage anticipé, tous liés à des accidents de la vie ou
             à l'achat de la résidence principale : le décès du conjoint ou du partenaire de
-            Pacs, l'invalidité, le surendettement, la fin des droits au chômage, la liquidation
+            Pacs, l'invalidité, la maladie grave d'un enfant à charge, le surendettement, la fin des droits au chômage, la liquidation
             judiciaire de son activité professionnelle, et l'achat de la résidence principale.
             Pour les cinq premiers cas, les versements débloqués ne sont pas réintégrés au revenu imposable, seuls les gains le sont. Pour l'achat de la résidence principale, en
             revanche, comme pour une sortie classique à la retraite, les versements déduits sont
             réintégrés au barème : un déblocage mal anticipé peut faire bondir l'impôt de l'année.
             Notre guide{" "}
-            <a href="/guide/deblocage-anticipe-per">déblocage anticipé du PER</a> détaille les six
-            cas, leur fiscalité respective et les compartiments qui restent bloqués quoi qu'il
+            <a href="/guide/deblocage-anticipe-per">déblocage anticipé du PER</a> détaille les sept cas, leur fiscalité respective et les compartiments qui restent bloqués quoi qu'il
             arrive.
           </p>
 
@@ -225,8 +224,7 @@ export default function GuideFautIlOuvrirPer() {
           <h2 id="faq">Questions fréquentes</h2>
           <h3>Peut-on retirer l'argent d'un PER avant la retraite en cas d'urgence ?</h3>
           <p>
-            Seulement dans les six cas de déblocage anticipé prévus par la loi (décès du conjoint,
-            invalidité, surendettement, fin des droits au chômage, liquidation judiciaire de son
+            Seulement dans les sept cas de déblocage anticipé prévus par la loi (décès du conjoint, invalidité, maladie ou accident grave d'un enfant à charge, surendettement, fin des droits au chômage, liquidation judiciaire de son
             activité, achat de la résidence principale). En dehors de ces cas, l'argent reste
             bloqué jusqu'à la retraite.
           </p>

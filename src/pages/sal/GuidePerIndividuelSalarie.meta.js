@@ -24,7 +24,7 @@ export default {
     },
     {
       q: "Peut-on retirer son PER individuel avant la retraite ?",
-      a: "Seulement dans les cas prévus par la loi : décès du conjoint ou du partenaire de Pacs, invalidité, surendettement, fin des droits à l'assurance chômage, cessation d'activité non salariée après liquidation judiciaire, et achat de la résidence principale pour les droits issus de versements volontaires (Service-public F34982).",
+      a: "Seulement dans les cas prévus par la loi : décès du conjoint ou du partenaire de Pacs, invalidité, maladie ou accident grave d'un enfant à charge, surendettement, fin des droits à l'assurance chômage, cessation d'activité non salariée après liquidation judiciaire, et achat de la résidence principale pour les droits issus de versements volontaires (Service-public F34982).",
     },
     {
       q: "La sortie du PER est-elle forcément en rente ?",
