@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../../components/Layout.jsx";
-import { ARetenir, Definition, EnBref, FaqSection, Reponse, Sommaire, Sources, Tableau } from "../../components/Contenu.jsx";
+import { Definition, EnBref, FaqSection, Reponse, Sommaire, Sources, Tableau } from "../../components/Contenu.jsx";
 import { EncadreConformitePL, EnTetePL, LiensPL, LienPL } from "../../components/PL.jsx";
 import { euros, PER_PLAFOND } from "../../components/hypotheses.js";
 import { PL_S03 as B } from "../../components/hypotheses-pl.js";
@@ -23,62 +23,68 @@ export default function GuideOsteopathes() {
     <>
       <EnTetePL
         h1={meta.h1 || meta.title}
-        sub="Ostéopathes, chiropracteurs, ergothérapeutes, diététiciens, psychomotriciens : une retraite construite uniquement à partir des cotisations, sans régime supplémentaire de conventionné."
+        sub="Vos séances ne sont pas conventionnées, et votre retraite non plus : aucune part n'est payée par l'Assurance maladie. Ce que donne la Cipav à un ostéopathe, un chiropracteur, un ergothérapeute, un diététicien ou un psychomotricien."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            Les ostéopathes et plusieurs autres praticiens non conventionnés (chiropracteurs, ergothérapeutes, diététiciens, psychomotriciens) figurent dans la liste des professions de la Cipav. Leur retraite repose sur le régime de base, le régime complémentaire et la prévoyance, construits à partir des cotisations. Selon la CNAVPL, la pension moyenne de base à la Cipav est de {nb(s.pensionBaseMoyenneCipavAn)} € par an (exercice {s.exercice}) : un ordre de grandeur à lire avec prudence.
+            Un ostéopathe libéral est affilié à la Cipav, comme les chiropracteurs, ergothérapeutes, diététiciens et psychomotriciens. Il n'a pas de troisième étage de retraite cofinancé par l'Assurance maladie : sa pension vient uniquement de ses cotisations. La retraite de base moyenne servie par la Cipav n'est que de {nb(s.pensionBaseMoyenneCipavAn)} € par an (CNAVPL, exercice {s.exercice}), complémentaire non comprise et carrières courtes incluses. L'épargne personnelle compte donc beaucoup.
           </EnBref>
           <Sommaire
             items={[
-              ["caisse", "Quelle caisse de retraite pour un ostéopathe ou un praticien non conventionné ?"],
-              ["debut", "Comment cotise-t-on en début d'activité ?"],
-              ["pension", "Quel ordre de grandeur de pension et quel âge de liquidation ?"],
-              ["comparer", "En quoi diffère-t-elle de celle d'un professionnel conventionné ?"],
-              ["ecart", "Comment compléter sa retraite et à quoi faire attention ?"],
+              ["caisse", "Ostéopathe : Cipav ou CARPIMKO ?"],
+              ["debut", "Les premières années d'installation"],
+              ["pension", "Combien touche-t-on, et à quel âge ?"],
+              ["comparer", "Ce que change l'absence de convention"],
+              ["ecart", "Se constituer un complément"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
           />
 
           <Definition terme="Praticien non conventionné">
-            professionnel qui exerce en libéral sans être lié par une convention nationale avec l'Assurance maladie ; il ne bénéficie donc pas de l'ASV, supplément de retraite financé en partie par l'Assurance maladie.
+            professionnel qui exerce en libéral sans être lié à l'Assurance maladie par une convention nationale. Il n'a pas droit à l'ASV, le supplément de retraite que l'Assurance maladie finance en partie.
           </Definition>
 
-          <h2 id="caisse">Quelle caisse de retraite pour un ostéopathe ou un praticien non conventionné ?</h2>
+          <h2 id="caisse">Ostéopathe : Cipav ou CARPIMKO ?</h2>
           <Reponse>
-            La Cipav. Sa liste officielle des professions affiliées cite les ostéopathes, ainsi que les psychologues, psychothérapeutes, ergothérapeutes, diététiciens, chiropracteurs et psychomotriciens. L'affiliation est automatique, selon le code APE déclaré au guichet unique : {C.codeApe.osteopathe} pour un ostéopathe. Les cotisations sont appelées par l'Urssaf.
+            La Cipav. Sa liste officielle cite les ostéopathes, à côté des chiropracteurs, ergothérapeutes, diététiciens, psychomotriciens, psychologues et psychothérapeutes. Vous y êtes affilié automatiquement, d'après le code APE déclaré au guichet unique : {C.codeApe.osteopathe} pour un ostéopathe. Les cotisations sont ensuite appelées par l'Urssaf. La CARPIMKO, elle, accueille les auxiliaires médicaux.
           </Reponse>
           <p>
-            Le rattachement suit la profession déclarée à l'immatriculation. Cette page parle de « praticiens non conventionnés » en s'appuyant sur la liste de professions publiée par la Cipav, sans qualification juridique de profession réglementée ou non. Une personne qui exerce deux métiers, par exemple masseur-kinésithérapeute et ostéopathe, doit faire confirmer sa caisse d'affiliation auprès de l'Urssaf et des caisses concernées avant toute estimation. Nous n'avons pas trouvé, sur les pages officielles consultées, de règle précisant la caisse compétente dans ce cas : aucun rattachement n'est donc affirmé ici, ni à la Cipav ni à la CARPIMKO. Voir voir le guide sur la <LienPL slug="infirmiers-kines-retraite-carpimko" /> pour les auxiliaires médicaux. Pour une profession très proche, celle des psychologues, voir <LienPL slug="psychologues-retraite-liberaux" />. Le fonctionnement de la caisse (points, valeurs, trimestres, taux plein) est détaillé dans le guide sur la retraite des <LienPL slug="architectes-retraite-cipav" />, autre profession de la Cipav, et la situation des indépendants hors liste est traitée dans <LienPL slug="consultants-freelances-retraite-cipav" />. Pour situer la Cipav parmi les autres caisses : <LienPL slug="comparatif-caisses-retraite-liberaux" />.
+            La question se pose surtout si vous êtes à la fois masseur-kinésithérapeute et ostéopathe. Nous n'avons trouvé aucune règle sur ce cas dans les pages officielles consultées, et nous ne pouvons donc pas vous dire laquelle des deux caisses est compétente. Demandez une réponse à l'Urssaf et aux deux caisses avant toute estimation. Le guide sur la <LienPL slug="infirmiers-kines-retraite-carpimko">retraite des infirmiers et kinés à la CARPIMKO</LienPL> vous montrera ce qui les sépare.
+          </p>
+          <p>
+            Nous parlons de « praticiens non conventionnés » par commodité, à partir de la liste de la Cipav, sans nous prononcer sur le caractère réglementé ou non de chaque métier. Pour le fonctionnement de la caisse (points, trimestres, taux plein), lisez le guide consacré aux <LienPL slug="architectes-retraite-cipav">architectes, eux aussi à la Cipav</LienPL>. Il en existe un autre pour les <LienPL slug="psychologues-retraite-liberaux">psychologues et psychothérapeutes</LienPL>, un pour les <LienPL slug="consultants-freelances-retraite-cipav">consultants et freelances</LienPL>, et un <LienPL slug="comparatif-caisses-retraite-liberaux">comparatif de toutes les caisses</LienPL>.
           </p>
 
-          <h2 id="debut">Comment cotise-t-on en début d'activité ?</h2>
+          <h2 id="debut">Les premières années d'installation</h2>
           <Reponse>
-            Pour le régime de base, la CNAVPL indique une assiette forfaitaire de {C.debutActivite.assiettePassPct} % du plafond de la Sécurité sociale pendant les {C.debutActivite.anneesAssietteForfaitaire} premières années, soit {euros(assietteDebut)} en {C.annee}, puis une régularisation sur le revenu réel. Les cotisations d'un praticien qui s'installe sont donc calculées avant que ses revenus ne soient connus.
+            Les {C.debutActivite.anneesAssietteForfaitaire} premières années, la cotisation de base est calculée sur un revenu fictif : {C.debutActivite.assiettePassPct} % du plafond de la Sécurité sociale, soit {euros(assietteDebut)} en {C.annee}, selon la CNAVPL. Une régularisation suit, sur la base du revenu réel. Si votre cabinet se remplit vite, vous aurez donc un rattrapage à payer.
           </Reponse>
           <p>
-            Cette règle explique que les premiers appels de cotisations ne reflètent pas toujours l'activité réelle ; une régularisation intervient ensuite. Les modalités précises (report de la première année, aide à la création d'entreprise, cotisations de la micro-entreprise) ne sont pas détaillées ici et se confirment auprès de l'Urssaf et de la Cipav ; elles peuvent modifier sensiblement le montant du premier appel. En pratique, il est utile de prévoir une trésorerie pour la régularisation de la deuxième ou de la troisième année, lorsque le revenu réel dépasse l'assiette provisoire. Les droits acquis dépendent du statut : en micro-entreprise, un trimestre se valide par tranche de {nb(B.microEntrepreneur.caParTrimestre)} € de chiffre d'affaires en {C.annee}, soit au moins {euros(B.microEntrepreneur.ca4Trimestres)} pour quatre trimestres (Cipav).
+            Mettez de l'argent de côté dès les premiers mois : la régularisation arrive en deuxième ou en troisième année, souvent au moment où l'on achète du matériel ou où l'on change de local. Le report de la première année, l'aide à la création d'entreprise et les cotisations de la micro-entreprise peuvent modifier sensiblement le premier appel. Demandez à l'Urssaf et à la Cipav ce qui s'applique à votre installation.
+          </p>
+          <p>
+            En micro-entreprise, le calcul est différent. Un trimestre est validé pour chaque tranche de {nb(B.microEntrepreneur.caParTrimestre)} € de chiffre d'affaires en {C.annee}, et il en faut au moins {euros(B.microEntrepreneur.ca4Trimestres)} pour en valider quatre (Cipav).
           </p>
 
-          <h2 id="pension">Quel ordre de grandeur de pension et quel âge de liquidation ?</h2>
+          <h2 id="pension">Combien touche-t-on, et à quel âge ?</h2>
           <Reponse>
-            Selon le recueil statistique 2025 de la CNAVPL, la pension moyenne du régime de base des {nb(s.pensionnesCipav)} titulaires de droit direct de la Cipav s'élève à {nb(s.pensionBaseMoyenneCipavAn)} € par an (exercice {s.exercice}). Cette moyenne couvre toutes les carrières, y compris les plus courtes, et ne mesure pas une carrière complète.
+            Les {nb(s.pensionnesCipav)} retraités de la Cipav (titulaires de droit direct) touchent en moyenne {nb(s.pensionBaseMoyenneCipavAn)} € par an du régime de base, selon le recueil statistique 2025 de la CNAVPL (exercice {s.exercice}). Beaucoup n'y ont cotisé que quelques années. Une carrière complète d'ostéopathe donnerait un autre résultat, tout comme l'ajout de la complémentaire.
           </Reponse>
           <p>
-            Ces chiffres sont repris du recueil statistique de la CNAVPL tel que nous l'avons consulté ; le tableau exact et le millésime sont à vérifier dans le document source avant de s'en servir. Aucun revenu moyen des ostéopathes n'est donné : nous n'avons trouvé aucune statistique officielle de revenu propre à cette profession, et préférons n'avancer aucun chiffre plutôt qu'un chiffre non sourcé.
+            Le recueil ne distingue pas les métiers, et nous n'avons trouvé aucune statistique officielle sur le revenu des ostéopathes. Un exemple aide davantage. Prenons une année au régime réel avec un revenu net de {euros(C.exempleRevenu)}, au barème et aux valeurs du point de {C.annee}. Cette seule année ajoute environ {euros(pensionBaseAn)} à la pension annuelle de base et {euros(pensionComplAn)} à la complémentaire, avant prélèvements et à taux plein. Multipliez par le nombre d'années que vous pensez cotiser à ce niveau de revenu pour avoir une première idée, puis comparez avec votre relevé de carrière.
           </p>
           <p>
-            Pour les liquidations de 2025, l'âge moyen est de {fr(s.ageLiquidationPL)} ans pour les libéraux de la Cipav et de {fr(s.ageLiquidationME)} ans pour les micro-entrepreneurs (CNAVPL). L'âge légal va de 62 à 64 ans selon l'année de naissance, et le taux plein est acquis à 67 ans quelle que soit la durée d'assurance (Cipav).
+            Les libéraux de la Cipav qui ont pris leur retraite en 2025 avaient en moyenne {fr(s.ageLiquidationPL)} ans, et les micro-entrepreneurs {fr(s.ageLiquidationME)} ans (CNAVPL). L'âge légal va de 62 à 64 ans selon l'année de naissance. À 67 ans, le taux plein est acquis quelle que soit la durée d'assurance (Cipav).
           </p>
           <p>
-            <strong>Exemple illustratif</strong> (hypothèses : une seule année de cotisation au régime réel avec un revenu net de {euros(C.exempleRevenu)}, barème et valeurs du point {C.annee}) : cette année représente environ {euros(pensionBaseAn)} de pension annuelle de base et {euros(pensionComplAn)} de complémentaire, avant prélèvements, à taux plein. Le total dépend du nombre d'années cotisées : ce n'est ni une projection ni une promesse. Pour des ordres de grandeur comparés entre professions, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />.
+            Ces chiffres sont ceux du recueil tel que nous l'avons consulté ; reportez-vous au document source si vous devez les citer. Le guide <LienPL slug="pension-moyenne-taux-remplacement-liberaux">pension et taux de remplacement d'un libéral</LienPL> compare plusieurs professions.
           </p>
 
-          <h2 id="comparer">En quoi diffère-t-elle de celle d'un professionnel conventionné ?</h2>
+          <h2 id="comparer">Ce que change l'absence de convention</h2>
           <Reponse>
-            À notre connaissance, un praticien non conventionné n'a pas accès à l'ASV, régime supplémentaire des professionnels de santé conventionnés, cofinancé par l'Assurance maladie. Ses droits reposent donc sur le régime de base, le complémentaire de la Cipav et la prévoyance, tous alimentés par ses seules cotisations. L'écart avec un professionnel conventionné dépend de la caisse et des revenus.
+            Un kiné conventionné a droit à l'ASV, une retraite supplémentaire que l'Assurance maladie finance en partie. À notre connaissance, un ostéopathe n'a rien d'équivalent. Il lui reste la base et la complémentaire, payées par ses seules cotisations. L'écart de pension entre les deux varie selon les revenus et les règles de chaque caisse.
           </Reponse>
           <Tableau
             colonnes={["Étage", "Praticien de la Cipav", "Auxiliaire médical conventionné"]}
@@ -88,31 +94,26 @@ export default function GuideOsteopathes() {
               ["ASV", "Non", "Oui, s'il est conventionné"],
               ["Invalidité-décès", "Cipav", "CARPIMKO"],
             ]}
-            legende="Étages de retraite comparés. Sources : Cipav, CARPIMKO, CNAVPL."
+            legende="Les régimes d'un praticien de la Cipav et d'un auxiliaire médical conventionné. Sources : Cipav, CARPIMKO, CNAVPL."
           />
           <p>
-            L'absence d'ASV à la Cipav est déduite de ses pages publiques, qui n'en font aucune mention ; la Cipav confirme la situation de chaque affilié. Le barème de cotisation complémentaire utilisé dans l'exemple ({B.complementaire.taux1} % jusqu'à 1 PASS, {B.complementaire.taux2} % de 1 à {B.complementaire.multiplePassMax} PASS) est celui de la fiche Cipav 2026 ; une autre publication du secteur mentionne des taux différents tout en indiquant que les appels provisionnels 2026 restent à ce barème. Le taux applicable figure sur l'appel de cotisations. Les sujets de TVA, d'usage du titre et de remboursement par l'assurance maladie hors convention ne relèvent pas de la retraite et ne sont pas traités ici.
+            Les pages publiques de la Cipav ne mentionnent aucune ASV, et c'est ce qui nous fait conclure qu'elle n'existe pas ; la caisse peut vous le confirmer. Pour la complémentaire, notre exemple utilise le barème de la fiche Cipav 2026 : {B.complementaire.taux1} % jusqu'à 1 PASS (le plafond annuel de la Sécurité sociale), puis {B.complementaire.taux2} % de 1 à {B.complementaire.multiplePassMax} PASS. Une autre publication du secteur donne des taux différents, tout en précisant que les appels provisionnels 2026 restent à ce barème. Votre appel de cotisations indique le taux retenu pour vous.
           </p>
           <p>
-            Le cumul emploi-retraite, le rachat de trimestres du régime de base (jusqu'à {B.rachat.maxTrimestres} trimestres sous conditions) et la retraite progressive sont décrits dans <LienPL slug="cumul-emploi-retraite-liberal" /> et <LienPL slug="rachat-trimestres-points-liberaux" />. Pour l'âge et la décote, voir notre <Link to="/guide/surcote-decote-retraite">guide sur la surcote et la décote</Link>.
+            Il existe trois façons d'améliorer ou d'aménager sa pension en fin de carrière : le rachat de trimestres du régime de base, jusqu'à {B.rachat.maxTrimestres} sous conditions (voir <LienPL slug="rachat-trimestres-points-liberaux">rachat de trimestres et de points</LienPL>), la retraite progressive et le <LienPL slug="cumul-emploi-retraite-liberal">cumul emploi-retraite</LienPL>. Avant de choisir une date, regardez aussi notre <Link to="/guide/surcote-decote-retraite">guide sur la surcote et la décote</Link>.
           </p>
 
-          <h2 id="ecart">Comment compléter sa retraite et à quoi faire attention ?</h2>
+          <h2 id="ecart">Se constituer un complément</h2>
           <Reponse>
-            Selon la situation, un plan d'épargne retraite individuel peut compléter la pension, ses versements pouvant être déductibles dans certaines limites. D'autres enveloppes existent. Chaque solution a des contreparties : capital bloqué jusqu'à la retraite sauf cas de déblocage légaux, fiscalité à la sortie, frais et risque de perte en capital.
+            Commencez par une épargne disponible, utile quand les revenus dépendent du nombre de séances. Le plan d'épargne retraite vient ensuite, si vous payez assez d'impôt pour profiter de la déduction des versements, qui est limitée. L'argent y est bloqué jusqu'à la retraite, sauf cas légaux, et la sortie est imposée.
           </Reponse>
           <p>
-            Voir <LienPL slug="per-madelin-liberaux" /> pour les plafonds et la fiscalité du PER. Le Madelin n'est plus ouvert aux nouvelles souscriptions depuis le {B.madelinFermeture}. La cession de la patientèle en fin d'activité peut aussi entrer dans la réflexion : <LienPL slug="transmission-cabinet-patientele-retraite" />. Le <Link to="/simulateur-retraite">simulateur retraite</Link> donne un ordre de grandeur pédagogique, et le <Link to="/bilan-retraite">bilan retraite</Link> permet de faire le point sur l'ensemble de ses droits. Les autres professions de l'espace sont présentées dans le <Link to="/professions-liberales">hub des professions libérales</Link>.
+            Dans un PER comme dans une assurance-vie, regardez les frais et le risque : les supports investis en unités de compte peuvent perdre de la valeur. Les plafonds et la fiscalité sont expliqués dans <LienPL slug="per-madelin-liberaux">PER ou Madelin pour un libéral</LienPL> ; le Madelin n'accepte plus de nouvelles souscriptions depuis le {B.madelinFermeture}. La vente de la patientèle peut aussi apporter un capital en fin d'activité, et se prépare plusieurs années avant : voyez <LienPL slug="transmission-cabinet-patientele-retraite">céder son cabinet ou sa patientèle</LienPL>.
+          </p>
+          <p>
+            Pour une première estimation, utilisez le <Link to="/simulateur-retraite">simulateur retraite</Link>. Le <Link to="/bilan-retraite">bilan retraite</Link> reprend ensuite l'ensemble de vos droits. Les autres métiers ont leur page dans l'espace <Link to="/professions-liberales">professions libérales</Link>.
           </p>
 
-          <ARetenir
-            points={[
-              "Ostéopathes, chiropracteurs, ergothérapeutes, diététiciens, psychologues et psychomotriciens relèvent de la Cipav selon sa liste officielle.",
-              "Sans ASV, la retraite repose sur le seul régime de base, le complémentaire et la prévoyance, construits à partir des cotisations.",
-              `En début d'activité, l'assiette de base est forfaitaire (${C.debutActivite.assiettePassPct} % du PASS) pendant ${C.debutActivite.anneesAssietteForfaitaire} ans, puis régularisée.`,
-              `La pension de base moyenne à la Cipav (${nb(s.pensionBaseMoyenneCipavAn)} € par an en ${s.exercice}) est une moyenne toutes carrières : le relevé de carrière donne les droits réels.`,
-            ]}
-          />
           <EncadreConformitePL />
           <FaqSection items={meta.faq} />
           <Sources

@@ -71,7 +71,7 @@ export default function GuideDemandeRetraiteDemarches() {
           <h1>Demande de retraite : démarches et calendrier, mois par mois</h1>
           <p className="sub">
             Quand déposer votre demande, quels documents réunir, quand arrive la première pension et
-            quoi faire de votre épargne pendant ce temps. Mis à jour le{" "}
+            quoi faire de votre épargne pendant ce temps. Mis à jour en{" "}
             {D.maj}.
           </p>
         </div>

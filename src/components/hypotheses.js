@@ -582,7 +582,7 @@ export const IMMO = {
       { age: "81 à 90 ans", usufruit: 20, nuePropriete: 80 },
       { age: "91 ans et plus", usufruit: 10, nuePropriete: 90 },
     ],
-    usufruitTemporairePar10Ans: 23, // % de la pleine propriété par période de 10 ans, sans fraction (art. 669 II)
+    usufruitTemporairePar10Ans: 23, // % de la pleine propriété par période de 10 ans commencée (art. 669 II)
     usufruitPersonneMoraleMaxAnnees: 30, // art. 619 du code civil
     abattementEnfant: 100000, // € par parent et par enfant, renouvelable tous les 15 ans (art. 779)
     abattementPetitEnfant: 31865, // €

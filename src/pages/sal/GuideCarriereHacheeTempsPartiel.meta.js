@@ -5,16 +5,16 @@ export default {
   type: "guide",
   title: "Retraite avec carrière hachée, temps partiel ou multi-régimes",
   description:
-    "Temps partiel, interruptions, plusieurs régimes : trimestres validés, calcul de la pension et leviers (rachat, surcotisation, retraite progressive).",
+    "Temps partiel, interruptions, plusieurs régimes : trimestres validés, calcul de la pension, rachat, surcotisation et retraite progressive.",
   h1: "Retraite et carrière hachée : temps partiel, interruptions, plusieurs régimes",
   label: "Carrière hachée, temps partiel, multi-régimes",
   resume:
-    "Validation des trimestres à temps partiel, effet des interruptions de carrière, pension calculée sur plusieurs régimes, surcotisation, rachat et retraite progressive, avec des exemples chiffrés illustratifs.",
+    "Ce que coûtent dix ans à mi-temps ou trois années sans emploi sur la pension, comment se calcule une retraite répartie entre plusieurs régimes, et ce que l'on peut rattraper.",
   datePublished: "2026-12-06",
   faq: [
     {
       q: "Le temps partiel fait-il perdre des trimestres de retraite ?",
-      a: "Pas forcément. La validation d'un trimestre dépend de la rémunération soumise à cotisations de l'année, non du nombre d'heures travaillées. À partir de 600 heures de Smic sur l'année, quatre trimestres sont validés, ce qu'un temps partiel de 50 % atteint généralement. Le montant de la pension peut en revanche être plus faible.",
+      a: "Pas forcément. C'est la rémunération de l'année soumise à cotisations qui valide les trimestres. À partir de 600 heures de Smic sur l'année, quatre trimestres sont validés, ce qu'un temps partiel de 50 % atteint généralement. Le montant de la pension peut en revanche être plus faible.",
     },
     {
       q: "Combien de trimestres valide-t-on avec un temps partiel ?",
@@ -22,7 +22,7 @@ export default {
     },
     {
       q: "Une carrière hachée réduit-elle toujours la pension ?",
-      a: `Non, pas dans les mêmes proportions. La pension de base est calculée sur les 25 meilleures années : des années faibles ou vides peuvent ne pas peser si la carrière compte assez de bonnes années. En revanche, des trimestres manquants entraînent un prorata et, avant ${REGIME_GENERAL.ageTauxPleinAutomatique} ans, une décote de ${REGIME_GENERAL.decoteParTrimestre.toLocaleString("fr-FR")} point par trimestre manquant, dans la limite de ${REGIME_GENERAL.decotePlafondTrimestres} trimestres.`,
+      a: `Non. La pension de base est calculée sur les 25 meilleures années : des années faibles ou vides peuvent ne pas peser si la carrière compte assez de bonnes années. En revanche, des trimestres manquants entraînent un prorata et, avant ${REGIME_GENERAL.ageTauxPleinAutomatique} ans, une décote de ${REGIME_GENERAL.decoteParTrimestre.toLocaleString("fr-FR")} point par trimestre manquant, dans la limite de ${REGIME_GENERAL.decotePlafondTrimestres} trimestres.`,
     },
     {
       q: "Comment est calculée la pension quand on a cotisé dans plusieurs régimes ?",
@@ -30,11 +30,11 @@ export default {
     },
     {
       q: "Peut-on cotiser sur la base d'un temps plein en travaillant à temps partiel ?",
-      a: "C'est possible dans le cadre d'un dispositif de surcotisation, qui suppose l'accord de l'employeur. Les cotisations sont alors calculées sur le salaire à temps plein, ce qui améliore les droits à retraite ; le surcoût est en général supporté en partie ou en totalité par le salarié. Les conditions sont à vérifier auprès de l'employeur et de l'Assurance retraite.",
+      a: "Oui, cela s'appelle la surcotisation, et il faut l'accord de l'employeur. Les cotisations sont calculées sur le salaire à temps plein, ce qui améliore les droits à retraite. Le surcoût est en général supporté en partie ou en totalité par le salarié. L'employeur et l'Assurance retraite vous donneront les conditions exactes.",
     },
     {
       q: "Le rachat de trimestres est-il utile en cas de carrière incomplète ?",
-      a: "Le rachat vise les années d'études et les années incomplètes. Il peut améliorer le taux et la durée d'assurance, mais son coût dépend de l'âge et du revenu, et il ne rend pas toujours un départ plus précoce possible. Il se compare à d'autres options, comme un versement sur un PER, avant toute décision.",
+      a: "Il peut l'être : il porte sur les années d'études et les années incomplètes, et améliore le taux ou la durée d'assurance. Mais son coût dépend de l'âge et du revenu, et il ne permet pas toujours de partir plus tôt. Demandez le prix à la caisse, puis comparez avec un versement du même montant sur un PER.",
     },
     {
       q: "La retraite progressive convient-elle à un salarié à carrière hachée ?",

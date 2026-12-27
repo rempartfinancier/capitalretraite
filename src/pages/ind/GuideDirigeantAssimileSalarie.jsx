@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../../components/Layout.jsx";
-import { ARetenir, Definition, EnBref, FaqSection, Reponse, Sommaire, Sources, Tableau } from "../../components/Contenu.jsx";
+import { Definition, EnBref, FaqSection, Reponse, Sommaire, Sources, Tableau } from "../../components/Contenu.jsx";
 import { EncadreConformiteInd, EnTeteInd, LiensInd, LienInd } from "../../components/Ind.jsx";
 import { AGIRC_ARRCO as AA, PER_PLAFOND, REGIME_GENERAL, RETRAITE_PROGRESSIVE_CUMUL, euros, pct } from "../../components/hypotheses.js";
 import { IND_S05 as C } from "../../components/hypotheses-ind.js";
@@ -20,44 +20,44 @@ export default function GuideDirigeantAssimileSalarie() {
     <>
       <EnTeteInd
         h1={meta.h1}
-        sub="Régime général, Agirc-Arrco, trimestres selon la rémunération, chômage et épargne : ce que le statut d'assimilé salarié change pour la retraite d'un président de SASU ou de SAS."
+        sub="Président de SASU ou de SAS, vous avez la même retraite qu'un salarié, à condition de vous verser un salaire. Trimestres, points, dividendes, chômage et épargne."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            Un président de SASU ou de SAS rémunéré est assimilé salarié : il relève du régime général et de l'Agirc-Arrco, comme un salarié, mais sans assurance chômage de principe (Agirc-Arrco ; France Travail). Ses droits dépendent entièrement de sa rémunération : en 2026, {euros(C.revenuTrimestre)} de rémunération brute valident un trimestre (Info Retraite). Sans salaire, il n'y a ni trimestre ni point. Ce guide décrit le cadre, il ne conseille pas de statut.
+            Le président rémunéré d'une SASU ou d'une SAS dépend du régime général et de l'Agirc-Arrco, comme un salarié, mais sans assurance chômage en principe (Agirc-Arrco ; France Travail). Toute sa retraite vient de son salaire : en 2026, {euros(C.revenuTrimestre)} bruts valident un trimestre (Info Retraite). Une année payée uniquement en dividendes ne rapporte ni trimestre ni point.
           </EnBref>
           <Sommaire
             items={[
-              ["statut", "Un président de SASU est-il indépendant ou salarié ?"],
-              ["regimes", "À quels régimes de retraite cotise-t-il ?"],
-              ["trimestres", "Comment valide-t-il ses trimestres ?"],
-              ["sans-salaire", "Que se passe-t-il sans salaire ou avec des dividendes ?"],
-              ["calcul", "Comment la pension est-elle calculée ?"],
-              ["age", "À quel âge peut-il partir ?"],
-              ["chomage", "A-t-il droit au chômage ?"],
-              ["epargne", "Quelle épargne pour compléter sa retraite ?"],
-              ["autres", "Cession, conjoint, comparaison des statuts"],
+              ["statut", "Le statut d'assimilé salarié"],
+              ["regimes", "Les cotisations retraite sur votre salaire"],
+              ["trimestres", "Quel salaire pour valider l'année"],
+              ["sans-salaire", "Sans salaire, ou payé en dividendes"],
+              ["calcul", "Le calcul de la pension, avec un exemple"],
+              ["age", "L'âge de départ"],
+              ["chomage", "Le chômage, grand absent"],
+              ["epargne", "Épargner à titre personnel ou par la société"],
+              ["autres", "Vendre la société, protéger son conjoint"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
           />
 
           <Definition terme="Dirigeant assimilé salarié">
-            dirigeant de société qui, sans avoir de contrat de travail, est rattaché au régime général de la Sécurité sociale comme un salarié : c'est le cas du président rémunéré d'une SAS ou d'une SASU, en application de l'article {C.articleAssimile}.
+            dirigeant de société rattaché au régime général de la Sécurité sociale comme un salarié, sans avoir de contrat de travail. C'est le cas du président rémunéré d'une SAS ou d'une SASU, en application de l'article {C.articleAssimile}.
           </Definition>
 
-          <h2 id="statut">Un président de SASU est-il indépendant ou salarié ?</h2>
+          <h2 id="statut">Le statut d'assimilé salarié</h2>
           <Reponse>
-            Un président rémunéré de SAS ou de SASU est assimilé salarié : il relève du régime général en application de l'article L. 311-3 du code de la sécurité sociale, reçoit un bulletin de salaire et bénéficie de la même protection sociale que les salariés, hors assurance chômage. Il n'est pas un travailleur indépendant au sens du régime SSI.
+            Vous dirigez votre société, mais la Sécurité sociale vous traite comme un salarié : bulletin de salaire, régime général et même protection sociale, chômage excepté. C'est l'article L. 311-3 du code de la sécurité sociale qui le prévoit pour le président rémunéré d'une SAS ou d'une SASU. Le régime des indépendants ne vous concerne donc pas.
           </Reponse>
           <p>
-            Il ne bénéficie pas pour autant du droit du travail (licenciement notamment), sauf s'il cumule son mandat avec un véritable contrat de travail (Agirc-Arrco, fiche « Le mandataire social », datée de janvier 2019 : à recouper avec une source plus récente). Le gérant majoritaire de SARL ou d'EURL relève en revanche du régime des indépendants : voir <LienInd slug="gerant-majoritaire-retraite-tns" /> et le <LienInd slug="comparatif-statuts-retraite-independants" />. Cette page décrit les droits attachés au statut ; elle ne recommande pas de statut, qui dépend de l'ensemble de la situation.
+            Cette assimilation s'arrête à la protection sociale. Le droit du travail, licenciement compris, ne s'applique pas, sauf si vous cumulez votre mandat avec un contrat de travail réel (Agirc-Arrco, fiche « Le mandataire social » de janvier 2019, à recouper avec une source plus récente). Le gérant majoritaire de SARL ou d'EURL est dans la situation inverse et cotise comme indépendant : voir <LienInd slug="gerant-majoritaire-retraite-tns" />. Si vous n'avez pas encore choisi votre statut, le <LienInd slug="comparatif-statuts-retraite-independants">comparatif des statuts</LienInd> met les droits en regard ; la retraite n'est qu'un des critères.
           </p>
 
-          <h2 id="regimes">À quels régimes de retraite cotise-t-il ?</h2>
+          <h2 id="regimes">Les cotisations retraite sur votre salaire</h2>
           <Reponse>
-            Un président rémunéré cotise à la retraite de base du régime général et à la retraite complémentaire Agirc-Arrco, comme un salarié. La cotisation salariale de base est de 6,90 % du salaire jusqu'au plafond de la Sécurité sociale et de 0,40 % sur la totalité du salaire en 2026 (Service-public, fiche F2302). La part patronale s'ajoute.
+            Votre fiche de paie porte les cotisations de base du régime général et celles de l'Agirc-Arrco. Pour la base, la part salariale est en 2026 de 6,90 % du salaire jusqu'au plafond de la Sécurité sociale, plus 0,40 % sur la totalité (Service-public, fiche F2302). La société verse en plus une part patronale.
           </Reponse>
           <Tableau
             colonnes={["Cotisation salariale (2026)", "Taux", "Assiette"]}
@@ -70,36 +70,39 @@ export default function GuideDirigeantAssimileSalarie() {
             legende="Source : Service-public, fiche F2302 (vérifiée le 1er janvier 2026) ; Agirc-Arrco (paramètres 2026). Part salariale seule, hors contributions d'équilibre. Consultées en décembre 2026."
           />
           <p>
-            Le taux de la part patronale n'est pas repris ici faute de source officielle relue ; il se lit sur urssaf.fr. La part patronale est supportée par la société : elle pèse sur le coût de la rémunération, mais elle ne figure pas dans ce tableau. Les cotisations de la retraite complémentaire convertissent la rémunération en points, détaillés dans notre guide sur la <Link to="/guide/retraite-complementaire-agirc-arrco-cadres-calcul">retraite complémentaire Agirc-Arrco</Link>.
+            Le tableau ne montre que votre part. Celle de la société pèse aussi sur le coût de votre rémunération ; faute de source officielle relue, nous n'en donnons pas le taux, qui se lit sur urssaf.fr. Les cotisations de complémentaire, elles, sont converties en points : le mécanisme est expliqué dans notre guide sur la <Link to="/guide/retraite-complementaire-agirc-arrco-cadres-calcul">retraite complémentaire Agirc-Arrco</Link>.
           </p>
 
-          <h2 id="trimestres">Comment un président de SASU valide-t-il ses trimestres ?</h2>
+          <h2 id="trimestres">Quel salaire pour valider l'année</h2>
           <Reponse>
-            Les trimestres se valident sur la rémunération soumise à cotisations, pas sur le statut. Selon Info Retraite, il faut avoir perçu au moins 1 803 € en 2026 pour valider un trimestre, dans la limite de quatre par an, soit 7 212 € pour une année complète. Ce seuil est revalorisé chaque année.
+            Il faut 7 212 € de rémunération brute en 2026 pour valider quatre trimestres, soit 1 803 € par trimestre (Info Retraite). Être président ne suffit pas : seul le salaire soumis à cotisations compte, dans la limite de quatre trimestres par an. Le seuil est revalorisé chaque année.
           </Reponse>
           <p>
-            Le seuil de {euros(C.revenuTrimestre)} est celui de 2026 ; quatre trimestres représentent {euros(C.revenuTrimestre * C.maxTrimestresAn)} (calcul à partir du seuil publié). Ce seuil correspond à 150 heures de Smic ; la règle de calcul détaillée se confirme auprès de l'Assurance retraite. D'autres pages du web avancent des montants différents, souvent d'années antérieures : seule la valeur de l'année en cours sur un site officiel fait foi. Le relevé de carrière sur <a href="https://www.info-retraite.fr" rel="noopener noreferrer">info-retraite.fr</a> montre les trimestres réellement validés.
+            Le calcul est simple : {euros(C.revenuTrimestre)}, soit 150 heures de Smic, multipliés par quatre donnent {euros(C.revenuTrimestre * C.maxTrimestresAn)}. Beaucoup de pages en ligne affichent un autre montant, souvent celui d'une année antérieure ; fiez-vous à la valeur de l'année en cours sur un site officiel. Les trimestres réellement inscrits à votre nom sont sur votre relevé de carrière, sur <a href="https://www.info-retraite.fr" rel="noopener noreferrer">info-retraite.fr</a>.
           </p>
 
-          <h2 id="sans-salaire">Que se passe-t-il sans salaire ou avec des dividendes ?</h2>
+          <h2 id="sans-salaire">Sans salaire, ou payé en dividendes</h2>
           <Reponse>
-            Sans rémunération, un président ne verse aucune cotisation de retraite : il ne valide ni trimestre au régime général ni point Agirc-Arrco pour l'année concernée. Les dividendes sont des revenus de capital, pas des salaires : ils n'ouvrent pas de droits à pension. L'arbitrage entre salaire et dividendes se prépare avec un expert-comptable.
+            L'année est perdue pour la retraite. Sans salaire, pas de cotisation, donc aucun trimestre au régime général et aucun point Agirc-Arrco. Les dividendes n'y changent rien : ce sont des revenus de capital, qui n'ouvrent pas de droits à pension. Le partage entre salaire et dividendes se calcule avec un expert-comptable.
           </Reponse>
           <p>
-            Un président qui se verse peu ou pas de salaire peut donc constater, à la liquidation, des années sans droits. Le sujet est traité en détail, avec ses effets fiscaux et sociaux, dans <LienInd slug="salaire-dividendes-retraite-dirigeant" />. Un rachat de trimestres peut dans certains cas combler des années incomplètes ; voir le guide <Link to="/guide/combien-coute-rachat-trimestres-retraite">combien coûte le rachat de trimestres</Link>.
+            Si vous vous payez peu ou pas pendant plusieurs années, ces années vides réapparaîtront au moment de demander la retraite. Avant d'y renoncer, comparez l'économie de cotisations avec les droits perdus : <LienInd slug="salaire-dividendes-retraite-dirigeant" /> détaille les effets fiscaux et sociaux. Un rachat peut parfois combler des années incomplètes ; voir <Link to="/guide/combien-coute-rachat-trimestres-retraite">combien coûte le rachat de trimestres</Link>.
           </p>
 
-          <h2 id="calcul">Comment la pension est-elle calculée ?</h2>
+          <h2 id="calcul">Le calcul de la pension, avec un exemple</h2>
           <Reponse>
-            Comme pour un salarié : la pension de base vaut le salaire annuel moyen des 25 meilleures années, plafonné au PASS, multiplié par 50 % au taux plein et par le rapport entre trimestres validés et durée requise. La complémentaire Agirc-Arrco fonctionne par points, convertis en rente selon la valeur de service du point.
+            Deux pensions s'additionnent. La base vaut 50 % du salaire annuel moyen des 25 meilleures années, plafonné au PASS, si vous avez le taux plein, au prorata des trimestres validés sur la durée requise. L'Agirc-Arrco convertit vos cotisations en points, que la valeur de service transforme en rente annuelle.
           </Reponse>
           <p>
-            Exemple illustratif, hypothèses affichées : un salaire annuel moyen brut de {euros(salaire)} et une durée d'assurance complète donnent, au taux plein de {AA.tauxPleinRetraiteDeBase} %, une pension de base d'environ {euros(base)} par an avant prélèvements sociaux. Sur la complémentaire, un salaire de {euros(salaire)} génère environ {nb(Math.round(pointsAn))} points par an (taux de calcul de {pct(AA.tauxCalculPointsT1)}, valeur d'achat de {AA.valeurAchatPoint2026.toLocaleString("fr-FR")} € en 2026) ; sur {C.exempleAnnees} ans et avec une valeur de service supposée constante de {AA.valeurServicePoint.toLocaleString("fr-FR")} €, cela ouvrirait environ {euros(rentePointsAn)} par an. La valeur du point évolue chaque année : ces ordres de grandeur ne sont ni une projection ni un cas réel. Une décote ou une surcote de {pct(REGIME_GENERAL.decoteParTrimestre)} par trimestre peut s'appliquer à la base. Pour situer ces montants, voir <LienInd slug="pension-moyenne-taux-remplacement-independants" />.
+            Prenons un salaire annuel moyen brut de {euros(salaire)} et une durée d'assurance complète. Au taux plein de {AA.tauxPleinRetraiteDeBase} %, la pension de base serait d'environ {euros(base)} par an, avant prélèvements sociaux. Côté Agirc-Arrco, ce salaire rapporte environ {nb(Math.round(pointsAn))} points par an (taux de calcul de {pct(AA.tauxCalculPointsT1)}, valeur d'achat de {AA.valeurAchatPoint2026.toLocaleString("fr-FR")} € en 2026). Sur {C.exempleAnnees} ans, à valeur de service constante de {AA.valeurServicePoint.toLocaleString("fr-FR")} €, cela ferait environ {euros(rentePointsAn)} par an.
+            </p>
+            <p>
+              Ces montants illustrent le calcul et ne prédisent pas votre pension : la valeur du point change chaque année, et une décote ou une surcote de {pct(REGIME_GENERAL.decoteParTrimestre)} par trimestre peut s'appliquer à la base. Pour les situer, voir <LienInd slug="pension-moyenne-taux-remplacement-independants" />.
           </p>
 
-          <h2 id="age">À quel âge peut-il partir à la retraite ?</h2>
+          <h2 id="age">L'âge de départ</h2>
           <Reponse>
-            Les règles du régime général s'appliquent : l'âge légal va de 62 ans et 9 mois pour la génération 1964 à 64 ans à partir de 1969. Le taux plein exige aussi la durée d'assurance requise, sinon une décote joue ; il est automatique à 67 ans. L'Agirc-Arrco est versée sans minoration à 67 ans.
+            C'est celui des salariés : 62 ans et 9 mois pour la génération 1964, puis une montée progressive jusqu'à 64 ans à partir de 1969. S'il vous manque des trimestres, une décote s'applique, sauf à partir de 67 ans, âge du taux plein automatique. L'Agirc-Arrco est elle aussi versée sans minoration à 67 ans.
           </Reponse>
           <Tableau
             colonnes={["Génération", "Âge légal de départ"]}
@@ -107,41 +110,36 @@ export default function GuideDirigeantAssimileSalarie() {
             legende="Source : Service-public, fiche F14043. Consultée en décembre 2026."
           />
           <p>
-            Détail de la durée d'assurance et des cas particuliers : <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">âge de départ, trimestres et durée d'assurance</Link>.
+            La durée d'assurance et les cas particuliers sont dans <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">âge de départ, trimestres et durée d'assurance</Link>.
           </p>
 
-          <h2 id="chomage">Un président de SASU a-t-il droit au chômage ?</h2>
+          <h2 id="chomage">Le chômage, grand absent</h2>
           <Reponse>
-            En principe non pour un président associé unique ou majoritaire : France Travail cite les présidents associés uniques ou majoritaires d'une SAS parmi les cas d'exclusion, sans nommer la SASU. Un dirigeant peut être couvert avec un contrat de travail réel (tâches techniques, salaire, subordination). Une étude de situation (rescrit) est possible.
+            Un président associé unique ou majoritaire n'y a en principe pas droit : France Travail range ces présidents de SAS parmi les cas d'exclusion, sans nommer la SASU. Un vrai contrat de travail en plus du mandat (tâches techniques, salaire, subordination) peut ouvrir la couverture. Pour être fixé, demandez une étude de situation, ou rescrit.
           </Reponse>
           <p>
-            Cette absence de couverture n'est pas une question de retraite, mais elle pèse sur la protection globale : en cas de perte d'activité, il n'y a pas d'allocation de principe, donc potentiellement pas de revenu ni de cotisation de retraite. Si la participation à l'assurance chômage n'est pas reconnue, France Travail indique que d'autres systèmes d'assurance privée existent ; leurs conditions, leur coût et leurs exclusions sont à examiner avec soin.
+            Si la société s'arrête, vous risquez de vous retrouver sans revenu et sans cotisation de retraite. France Travail signale que des assurances privées existent pour les dirigeants non couverts. Avant d'en souscrire une, lisez de près ses conditions, son prix et ses exclusions.
           </p>
 
-          <h2 id="epargne">Quelle épargne pour compléter sa retraite ?</h2>
+          <h2 id="epargne">Épargner à titre personnel ou par la société</h2>
           <Reponse>
-            Un président peut utiliser un plan d'épargne retraite, l'assurance-vie ou l'immobilier. Les versements sur un PER individuel sont déductibles dans la limite de 10 % des revenus d'activité, ou d'un plancher de 10 % du PASS. Contreparties : blocage jusqu'à la retraite sauf cas prévus, imposition à la sortie, risque de perte en capital en unités de compte.
+            Sur un PER individuel, vous déduisez jusqu'à 10 % de vos revenus d'activité, ou un minimum de 10 % du PASS même avec un petit salaire. L'argent est bloqué jusqu'à la retraite sauf cas prévus et imposé à la sortie. L'assurance-vie reste disponible, l'immobilier l'est moins. En unités de compte, vous pouvez perdre du capital.
           </Reponse>
           <p>
-            Le plafond de déduction se calcule sur les revenus d'activité nets de l'année précédente, retenus dans la limite de {PER_PLAFOND.multiplePassMaximum} PASS, avec un plancher de {pct(PER_PLAFOND.tauxPlancherPass)} du PASS (soit {euros(plancherPer)} pour les versements de 2026, sur la base du PASS 2025 de {euros(PER_PLAFOND.pass2025)}) ; le détail figure dans notre guide du <Link to="/guide/plafond-per-versement-avant-31-decembre-2026">plafond PER</Link>. Seule une rémunération salariale compte comme revenu d'activité : des dividendes n'augmentent pas ce plafond. Des versements effectués par la société sur un PER d'entreprise relèvent d'autres règles (fiscales et sociales) qui ne sont pas détaillées ici : un expert-comptable ou un conseiller peut les examiner. Le Madelin, réservé aux non-salariés, n'est plus commercialisé depuis le 1er octobre 2020 : voir <LienInd slug="per-madelin-tns-independants" /> pour le cadre des travailleurs non salariés. Les valeurs des placements fluctuent et les performances passées ne préjugent pas des performances futures ; l'adaptation à chaque situation suppose un examen personnalisé.
+            Les revenus retenus sont ceux de l'année précédente, nets de frais, dans la limite de {PER_PLAFOND.multiplePassMaximum} PASS. Le plancher de {pct(PER_PLAFOND.tauxPlancherPass)} du PASS représente {euros(plancherPer)} pour les versements de 2026 (PASS 2025 de {euros(PER_PLAFOND.pass2025)}). Les dividendes ne comptent pas : se payer en dividendes réduit donc aussi votre plafond. Le détail est dans notre guide du <Link to="/guide/plafond-per-versement-avant-31-decembre-2026">plafond PER</Link>.
+            </p>
+            <p>
+              La société peut également verser sur un PER d'entreprise, avec d'autres règles fiscales et sociales que nous ne détaillons pas ici ; parlez-en à votre expert-comptable ou à un conseiller. Quant au Madelin, il était réservé aux non-salariés et n'est plus commercialisé depuis le 1er octobre 2020 : voir <LienInd slug="per-madelin-tns-independants" />.
           </p>
 
-          <h2 id="autres">Cession, conjoint, comparaison des statuts</h2>
+          <h2 id="autres">Vendre la société, protéger son conjoint</h2>
           <Reponse>
-            La cession des titres de la société peut procurer un capital, mais ne crée aucun droit à pension et se fiscalise selon des règles propres. Le conjoint du président dépend de son propre statut, et la protection en cas de décès se prépare séparément. Les droits retraite comparés des statuts sont détaillés dans une page dédiée.
+            Vendre vos titres peut vous apporter un capital, imposé selon ses propres règles, mais n'ajoute rien à votre pension. Pour votre conjoint, tout dépend de son propre statut et de ce que vous aurez prévu en cas de décès. Ces deux sujets se préparent plusieurs années avant le départ.
           </Reponse>
           <p>
-            Voir <LienInd slug="cession-entreprise-fonds-de-commerce-retraite" /> pour la préparation d'une cession, <LienInd slug="protection-conjoint-independant" /> pour la réversion, la prévoyance et le décès, et <LienInd slug="comparatif-statuts-retraite-independants" /> pour comparer TNS, assimilé salarié et micro-entrepreneur du point de vue des droits.
+            Pour la vente, voir <LienInd slug="cession-entreprise-fonds-de-commerce-retraite" />. Pour la réversion, la prévoyance et le décès, voir <LienInd slug="protection-conjoint-independant" />.
           </p>
 
-          <ARetenir
-            points={[
-              "Le président rémunéré de SAS ou de SASU est assimilé salarié : régime général et Agirc-Arrco, hors assurance chômage de principe.",
-              "Les droits dépendent de la rémunération : 1 803 € valident un trimestre en 2026 ; sans salaire, ni trimestre ni point, et les dividendes n'ouvrent pas de droits.",
-              "La pension se calcule comme celle d'un salarié ; un complément individuel (PER, assurance-vie) a ses propres risques et contreparties.",
-              "Cette page décrit un cadre : le choix d'un statut ou d'une rémunération se décide avec un expert-comptable et un conseil adapté.",
-            ]}
-          />
           <EncadreConformiteInd />
           <FaqSection items={meta.faq} />
           <Sources

@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../../components/Layout.jsx";
-import { ARetenir, Definition, EnBref, FaqSection, Reponse, Sommaire, Sources, Tableau } from "../../components/Contenu.jsx";
+import { Definition, EnBref, FaqSection, Reponse, Sommaire, Sources, Tableau } from "../../components/Contenu.jsx";
 import { EncadreConformiteSal, EnTeteSal, LiensSal, LienSal } from "../../components/Sal.jsx";
 import { AGIRC_ARRCO as A, euros, pct } from "../../components/hypotheses.js";
 import { SAL_S01 as C } from "../../components/hypotheses-sal.js";
@@ -24,6 +24,8 @@ const ligne = (s) => {
   return [euros(s), euros(b), euros(c), euros(b + c), pct(Math.round(((b + c) / s) * 100))];
 };
 
+const tauxTheorique = (s) => pct(Math.round(((baseTheorique(s) + complTheorique(s)) / s) * 100));
+
 const sources = [
   { label: "Service-Public.gouv.fr — Retraite complémentaire du salarié du secteur privé (Agirc-Arrco), fiche F15396", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F15396" },
   { label: "Service-Public.gouv.fr — Retraite du salarié du secteur privé : montant de la pension de base, fiche F21552", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F21552" },
@@ -38,43 +40,41 @@ export default function GuideCadres() {
     <>
       <EnTeteSal
         h1={meta.h1 || meta.title}
-        sub="Ce qui compose la retraite d'un cadre du privé, comment se forment les points Agirc-Arrco, et comment situer l'épargne complémentaire sans promesse de rendement."
+        sub="Chez un cadre, la retraite se joue surtout sur les points Agirc-Arrco. Comment ils se calculent, ce que valent vos anciens points de tranche C et quelle part du salaire vous garderez."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            Pour un cadre du privé, la retraite de base est calculée sur un salaire plafonné à {euros(A.pass2026)} en {C.anneeReference}, alors que la complémentaire Agirc-Arrco
-            suit les points acquis jusqu'à {euros(plafondT2)}. Plus le salaire est élevé, plus la complémentaire pèse. Le taux de remplacement
-            reste variable : il dépend de la carrière, de l'âge de départ et des paramètres futurs.
+            Un cadre du privé touche une retraite de base calculée sur un salaire plafonné à {euros(A.pass2026)} en {C.anneeReference}, et des points Agirc-Arrco qui, eux, s'acquièrent jusqu'à {euros(plafondT2)} de salaire. Plus vous gagnez, plus la complémentaire pèse dans le total, et plus la part du salaire remplacée diminue. Le chiffre exact dépend de votre carrière, de votre âge de départ et des règles à venir.
           </EnBref>
           <Sommaire
             items={[
-              ["base", "Que couvre la retraite de base d'un cadre ?"],
-              ["points", "Comment se forment les points Agirc-Arrco d'un cadre ?"],
+              ["base", "La retraite de base s'arrête au plafond"],
+              ["points", "Comment vos cotisations deviennent des points"],
               ["tranche-c", "Que sont devenus les points de tranche C ?"],
-              ["taux", "Quelle part du salaire une retraite de cadre peut-elle remplacer ?"],
-              ["epargne", "Quelles pistes d'épargne comparer pour un cadre ?"],
-              ["avant", "Que vérifier avant de choisir ?"],
+              ["taux", "Quelle part du salaire garderez-vous ?"],
+              ["epargne", "Où épargner la différence"],
+              ["avant", "Quatre vérifications avant de choisir"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
           />
 
           <Definition terme="Cadre (retraite)">
-            Salarié du privé affilié à l'Agirc-Arrco, dont la retraite se compose d'une pension de base du régime général, plafonnée au plafond de la Sécurité sociale, et d'une pension complémentaire exprimée en points.
+            salarié du privé affilié à l'Agirc-Arrco. Il touche une pension de base du régime général, limitée par le plafond de la Sécurité sociale, et une pension complémentaire exprimée en points.
           </Definition>
 
-          <h2 id="base">Que couvre la retraite de base d'un cadre ?</h2>
+          <h2 id="base">La retraite de base s'arrête au plafond</h2>
           <Reponse>
-            La retraite de base d'un cadre suit les règles du régime général : un taux plein de {pct(A.tauxPleinRetraiteDeBase)} appliqué au salaire annuel moyen, retenu dans la limite du plafond de la Sécurité sociale, soit {euros(A.pass2026)} en 2026. Au-delà, le salaire ne fait plus progresser la pension de base.
+            Au taux plein, la retraite de base verse {pct(A.tauxPleinRetraiteDeBase)} du salaire annuel moyen, retenu dans la limite du plafond de la Sécurité sociale ({euros(A.pass2026)} en 2026). Un cadre payé deux fois ce plafond n'aura donc pas une pension de base plus élevée qu'un collègue payé juste au plafond pendant la même durée.
           </Reponse>
           <p>
-            Le salaire de référence est calculé sur les meilleures années de la carrière, et la pension dépend aussi de la durée d'assurance. Ces mécanismes sont communs à tous les salariés du privé : ils sont détaillés dans <LienSal slug="regime-general-agirc-arrco-salaries" />.
+            La moyenne porte sur vos meilleures années, et la durée d'assurance compte aussi. Rien de tout cela n'est propre aux cadres : le guide <LienSal slug="regime-general-agirc-arrco-salaries">régime général et Agirc-Arrco</LienSal> détaille ces règles pour l'ensemble des salariés du privé.
           </p>
 
-          <h2 id="points">Comment se forment les points Agirc-Arrco d'un cadre ?</h2>
+          <h2 id="points">Comment vos cotisations deviennent des points</h2>
           <Reponse>
-            Chaque année, la cotisation de retraite est convertie en points : la tranche 1 va jusqu'à un plafond de la Sécurité sociale, la tranche 2 de un à {A.multiplePassTranche2} plafonds. Les points sont acquis à la valeur d'achat de {nb(A.valeurAchatPoint2026, 4)} € en 2026 et versés à la valeur de service du point.
+            Votre salaire est coupé en deux : la tranche 1, jusqu'au plafond de la Sécurité sociale, puis la tranche 2, de un à {A.multiplePassTranche2} plafonds. Chaque année, la cotisation achète des points à {nb(A.valeurAchatPoint2026, 4)} € l'unité en 2026. À la retraite, ils sont multipliés par la valeur de service pour donner votre pension annuelle.
           </Reponse>
           <Tableau
             legende={`Paramètres Agirc-Arrco 2026 (circulaire 2025-16-SG-DRJ, mise à jour ${A.maj})`}
@@ -89,36 +89,36 @@ export default function GuideCadres() {
             ]}
           />
           <p>
-            Une partie des cotisations (contribution d'équilibre général, contribution d'équilibre technique, Apec) ne génère pas de points. Pour le calcul pas à pas, voir le guide <Link to="/guide/retraite-complementaire-agirc-arrco-cadres-calcul">retraite complémentaire Agirc-Arrco des cadres : calcul</Link>.
+            Regardez l'écart entre les deux taux de calcul : à salaire égal, un euro en tranche 2 rapporte bien plus de points qu'un euro en tranche 1. C'est ce qui permet à la complémentaire de rattraper une partie de ce que la base ne couvre plus. Certaines lignes de votre bulletin ne donnent en revanche aucun point : contribution d'équilibre général, contribution d'équilibre technique, Apec. Le calcul pas à pas est dans <Link to="/guide/retraite-complementaire-agirc-arrco-cadres-calcul">retraite complémentaire Agirc-Arrco des cadres : calcul</Link>.
           </p>
 
           <h2 id="tranche-c">Que sont devenus les points de tranche C ?</h2>
           <Reponse>
-            Les points acquis avant 2016 sur l'ancienne tranche C ne sont pas supprimés : ils figurent sur le relevé de points. Ils obéissent toutefois à des règles propres, notamment pour l'âge de liquidation. Âge de liquidation, coefficients et générations concernées se lisent sur reglementation.agirc-arrco.fr, selon la date de naissance, avant de demander sa retraite.
+            Vous les avez toujours. Les points acquis avant 2016 sur l'ancienne tranche C figurent sur votre relevé, mais ils suivent leurs propres règles, notamment pour l'âge à partir duquel ils sont versés. Selon votre date de naissance, l'âge et les coefficients se lisent sur reglementation.agirc-arrco.fr. Faites-le avant de demander votre retraite.
           </Reponse>
           <p>
-            Depuis la fusion du 1er janvier 2019, le régime ne compte plus que deux tranches pour les nouveaux points. Certains sites affirment que la tranche C « n'existe plus » : c'est vrai pour les cotisations actuelles, pas pour les points déjà acquis.
+            On lit parfois que la tranche C « n'existe plus ». C'est vrai pour les cotisations d'aujourd'hui, puisque le régime ne compte que deux tranches depuis la fusion du 1er janvier 2019. Ça ne l'est pas pour les points déjà acquis.
           </p>
 
-          <h2 id="taux">Quelle part du salaire une retraite de cadre peut-elle remplacer ?</h2>
+          <h2 id="taux">Quelle part du salaire garderez-vous ?</h2>
           <Reponse>
-            Le taux de remplacement d'un cadre baisse en général quand le salaire dépasse le plafond de la Sécurité sociale, car la base est plafonnée. Un calcul théorique, à salaire constant et carrière de {C.dureeCarriereAnnees} ans, donne un ordre de grandeur indicatif, mais jamais une pension garantie.
+            Dans notre calcul, un cadre à {euros(C.salairesIllustration[0])} garde {tauxTheorique(C.salairesIllustration[0])} de son salaire brut, un cadre à {euros(C.salairesIllustration[2])} en garde {tauxTheorique(C.salairesIllustration[2])}. Il suppose {C.dureeCarriereAnnees} ans de carrière au même salaire. Si le vôtre a beaucoup augmenté en route, attendez-vous à moins, car vos premières années ont donné peu de points.
           </Reponse>
           <Tableau
-            legende={`Ordre de grandeur théorique, annuel brut, en valeurs 2026 — hypothèses : salaire brut constant sur toute la carrière, ${C.dureeCarriereAnnees} années de cotisation à taux plein, points de l'année valorisés à la valeur de service actuelle, sans revalorisation ni prélèvements`}
+            legende={`Calcul théorique, annuel brut, en valeurs 2026. Hypothèses : salaire brut constant sur toute la carrière, ${C.dureeCarriereAnnees} années de cotisation à taux plein, points de l'année valorisés à la valeur de service actuelle, sans revalorisation ni prélèvements`}
             colonnes={["Salaire brut annuel", "Retraite de base", "Complémentaire", "Total", "Taux théorique"]}
             lignes={C.salairesIllustration.map(ligne)}
           />
           <p>
-            Ces montants reposent sur une retraite de base à {pct(A.tauxPleinRetraiteDeBase)} du salaire plafonné, sur un salaire constant (et non sur les meilleures années) et sur les points d'une seule année multipliés par {C.dureeCarriereAnnees} ans. Ils ne sont pas une projection : la pension réelle dépend du salaire moyen des meilleures années, des trimestres validés, de l'âge de départ, des revalorisations futures et des prélèvements sociaux. Le <Link to="/simulateur-retraite">simulateur de retraite</Link> permet d'ajuster ces hypothèses ; voir aussi <LienSal slug="pension-moyenne-taux-remplacement-salaries" />.
+            Le calcul est volontairement simple : {pct(A.tauxPleinRetraiteDeBase)} du salaire plafonné pour la base, sans passer par les meilleures années, et les points d'une seule année multipliés par {C.dureeCarriereAnnees}. Votre pension dépendra de votre salaire moyen réel, de vos trimestres, de votre âge de départ, des revalorisations à venir et des prélèvements sociaux. Vous pouvez changer ces hypothèses dans le <Link to="/simulateur-retraite">simulateur de retraite</Link>, ou regarder les <LienSal slug="pension-moyenne-taux-remplacement-salaries">chiffres officiels de pension et de taux de remplacement</LienSal>.
           </p>
 
-          <h2 id="epargne">Quelles pistes d'épargne comparer pour un cadre ?</h2>
+          <h2 id="epargne">Où épargner la différence</h2>
           <Reponse>
-            Selon la situation, un cadre peut comparer le PER, l'assurance-vie et l'immobilier. Le PER peut permettre une déduction fiscale à l'entrée mais bloque l'épargne jusqu'à la retraite, sauf cas de déblocage anticipé. L'assurance-vie reste disponible mais sans déduction. L'immobilier expose à la vacance, aux frais et à la liquidité.
+            Commencez par votre entreprise : si elle abonde un PER collectif ou un PEE, cette somme s'ajoute à ce que vous versez. Ensuite, le PER individuel fait baisser l'impôt mais bloque l'argent, sauf cas de déblocage anticipé. L'assurance-vie reste disponible, sans déduction. L'immobilier demande d'accepter des frais, de la vacance et une revente lente.
           </Reponse>
           <Tableau
-            legende="Repères de comparaison, non exhaustifs — chaque solution comporte un risque de perte en capital ou de moindre liquidité"
+            legende="Quatre solutions et leur contrepartie"
             colonnes={["Solution", "Atout possible", "Contrepartie"]}
             lignes={[
               ["PER individuel", "Versements déductibles dans la limite des plafonds, sortie en rente ou en capital", "Blocage jusqu'à la retraite (hors cas prévus), fiscalité à la sortie"],
@@ -128,28 +128,21 @@ export default function GuideCadres() {
             ]}
           />
           <p>
-            Pour approfondir : <LienSal slug="per-individuel-salarie" />, <LienSal slug="per-collectif-epargne-salariale-retraite" /> et <LienSal slug="comparatif-per-assurance-vie-immobilier-salaries" />. Le plafond de déduction du PER varie selon les revenus : voir <Link to="/guide/plafond-per-versement-avant-31-decembre-2026">le plafond PER et la date limite de versement</Link>.
+            Le plafond de déduction du PER suit vos revenus : vérifiez le vôtre avant la fin de l'année, avec notre page <Link to="/guide/plafond-per-versement-avant-31-decembre-2026">plafond PER et date limite de versement</Link>. Pour le reste, voyez les guides <LienSal slug="per-individuel-salarie">PER individuel</LienSal> et <LienSal slug="per-collectif-epargne-salariale-retraite">épargne salariale</LienSal>, ou le <LienSal slug="comparatif-per-assurance-vie-immobilier-salaries">comparatif des placements</LienSal>.
           </p>
 
-          <h2 id="avant">Que vérifier avant de choisir ?</h2>
+          <h2 id="avant">Quatre vérifications avant de choisir</h2>
           <Reponse>
-            Avant d'épargner, il est utile de vérifier son relevé de points, d'estimer l'écart entre la pension attendue et le revenu souhaité, de regarder les dispositifs d'entreprise existants et de situer son horizon et sa tolérance au risque. Cette analyse dépend de chaque situation et ne relève pas d'une règle générale.
+            Tout part du relevé de points. Une fois qu'il est juste, vous pouvez estimer votre pension et la comparer au revenu que vous voulez garder. Regardez ensuite ce que l'entreprise propose déjà, puis le nombre d'années qui vous restent et la perte que vous pourriez supporter sur un placement risqué.
           </Reponse>
           <ul>
-            <li>Relevé de carrière et de points : années manquantes, points de tranche C d'avant 2016.</li>
-            <li>Dispositifs de l'entreprise : PER collectif, contrat à cotisations définies, retraite supplémentaire.</li>
-            <li>Statut : un cadre dirigeant peut disposer de dispositifs supplémentaires, voir <LienSal slug="cadre-dirigeant-retraite-supplementaire" />.</li>
-            <li>Comparaison avec la fonction publique : voir <Link to="/guide/retraite-cadre-ou-fonctionnaire-comparaison">cadre ou fonctionnaire</Link>.</li>
+            <li>Sur le relevé : les années manquantes et les points de tranche C d'avant 2016.</li>
+            <li>Dans l'entreprise : un PER collectif, un contrat à cotisations définies, une retraite supplémentaire.</li>
+            <li>Votre statut : un <LienSal slug="cadre-dirigeant-retraite-supplementaire">cadre dirigeant</LienSal> peut avoir des droits en plus.</li>
+            <li>Vos années dans le public, si vous en avez : les règles diffèrent, voyez <Link to="/guide/retraite-cadre-ou-fonctionnaire-comparaison">cadre ou fonctionnaire</Link>.</li>
           </ul>
 
-          <ARetenir
-            points={[
-              `La retraite de base est plafonnée à ${euros(A.pass2026)} de salaire en 2026 ; la complémentaire monte jusqu'à ${euros(plafondT2)}.`,
-              "Les points de tranche C acquis avant 2016 sont conservés, avec des règles propres.",
-              "Les taux de remplacement présentés sont théoriques : ni projection ni promesse de pension.",
-              "Toute épargne complémentaire comporte des contreparties : blocage, frais, risque de perte en capital.",
-            ]}
-          />
+          
           <EncadreConformiteSal />
           <FaqSection items={meta.faq} />
           <Sources sources={sources} consultees="décembre 2026" />
@@ -173,7 +166,7 @@ export default function GuideCadres() {
           <AuthorBox />
         </div>
       </section>
-      <CtaBanner title="Un échange de 15 minutes pour situer votre retraite de salarié." />
+      <CtaBanner title="Vos points, votre pension, l'écart : faisons le calcul ensemble." />
     </>
   );
 }

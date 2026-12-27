@@ -65,3 +65,8 @@ Le piège « succession » (PER en compte-titres dans l'actif successoral, F3498
 ## Lecteur vidéo
 20. La politique de confidentialité ne parle pas du lecteur YouTube, qui ne se charge qu'au clic. Texte non modifié : à décider par le propriétaire.
 21. Pas de JSON-LD VideoObject : durée et date exacte de mise en ligne non vérifiées sur YouTube.
+
+## Corrections de fond du 27 décembre 2026 (à relire)
+
+- **Cumul emploi-retraite** (`GuideCumulEmploiRetraite`, `sal/GuideCumulSalarie`) : les pages disaient que le cumul n'ouvrait plus de droits depuis 2023. La fiche F13243 de service-public.gouv.fr (vérifiée le 12 novembre 2026) dit l'inverse pour le cumul intégral : nouvelle pension, plafonnée à 2 403 € bruts par an.
+- **Usufruit temporaire** (`GuideDemembrementRetraite`) : le calcul ne comptait que les périodes de dix ans achevées (0 % sur 5 ans, 23 % sur 15 ans). Il compte désormais toute période commencée (23 % et 46 %). Le BOFiP (BOI-ENR-DMTG-10-40-10-50, § 70) donne la règle sans exemple chiffré : à faire confirmer par un notaire.

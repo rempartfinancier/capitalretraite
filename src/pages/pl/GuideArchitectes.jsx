@@ -38,24 +38,24 @@ export default function GuideArchitectes() {
     <>
       <EnTetePL
         h1={meta.h1 || meta.title}
-        sub="Base et complémentaire, points, rachat de trimestres, cumul : comment se construit la retraite d'un architecte affilié à la CIPAV, et où se situent les marges pour la compléter."
+        sub="Au-dessus d'un plafond de la sécurité sociale, chaque euro gagné cotise surtout à la complémentaire de la CIPAV. Ce que cela donne en points, puis en pension, avec deux exemples chiffrés."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            Un architecte libéral cotise à la CIPAV pour un régime de base et un régime complémentaire, tous deux en points. En {C.annee}, le complémentaire se calcule à {C.complementaire.taux1} % du revenu jusqu'à 1 PASS puis {C.complementaire.taux2} % jusqu'à {C.complementaire.multiplePassMax} PASS, selon la CIPAV. La pension dépend de la carrière et de la valeur du point : un complément d'épargne est souvent à étudier.
+            l'architecte libéral dépend de la CIPAV, pour la retraite de base comme pour la complémentaire. En {C.annee}, la cotisation complémentaire est de {C.complementaire.taux1} % du revenu jusqu'à 1 PASS (le plafond annuel de la sécurité sociale), puis de {C.complementaire.taux2} % jusqu'à {C.complementaire.multiplePassMax} PASS, selon la CIPAV. Dans nos deux exemples de carrière, calculés plus bas, la pension brute reste inférieure à la moitié du revenu d'activité.
           </EnBref>
           <Sommaire
             items={[
-              ["affiliation", "Un architecte relève-t-il de la CIPAV ?"],
-              ["regimes", "Comment fonctionnent la base et le complémentaire ?"],
-              ["points", "Que donne une année de cotisation en points ?"],
-              ["pension", "Comment passer des points à la pension ?"],
-              ["age", "À quel âge et à quelles conditions partir ?"],
-              ["rachat", "Peut-on racheter des trimestres ?"],
+              ["affiliation", "Quels architectes sont affiliés à la CIPAV ?"],
+              ["regimes", "Que finance-t-on avec la base et la complémentaire ?"],
+              ["points", "Combien de points pour une année de cotisation ?"],
+              ["pension", "Quelle pension ces points donnent-ils ?"],
+              ["age", "À quel âge partir sans minoration ?"],
+              ["rachat", "Peut-on racheter ses années d'études ou incomplètes ?"],
               ["micro", "Et en micro-entreprise ?"],
-              ["cumul", "Que devient le cumul emploi-retraite ?"],
-              ["completer", "Comment compléter sa retraite d'architecte ?"],
+              ["cumul", "Peut-on garder des chantiers une fois retraité ?"],
+              ["completer", "Comment compléter la pension de la CIPAV ?"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
@@ -65,17 +65,17 @@ export default function GuideArchitectes() {
             Caisse interprofessionnelle de prévoyance et d'assurance vieillesse : section de la CNAVPL qui gère la retraite de base, la retraite complémentaire et la prévoyance invalidité-décès de plusieurs professions libérales, dont les architectes.
           </Definition>
 
-          <h2 id="affiliation">Un architecte relève-t-il de la CIPAV ?</h2>
+          <h2 id="affiliation">Quels architectes sont affiliés à la CIPAV ?</h2>
           <Reponse>
-            Oui, pour l'exercice libéral. La CIPAV couvre notamment les architectes, architectes d'intérieur, économistes de la construction et géomètres-experts. L'affiliation est automatique, selon le code APE déclaré à la création de l'activité (7111Z pour un architecte). Un architecte salarié relève en principe du régime général et non de la CIPAV (règle de droit commun, à confirmer selon la situation).
+            Tous ceux qui exercent en libéral, avec les architectes d'intérieur, les économistes de la construction et les géomètres-experts. L'affiliation est automatique : elle suit le code APE déclaré à la création de l'activité, 7111Z pour un architecte. L'architecte salarié d'une agence relève en principe du régime général, sauf situation particulière à vérifier.
           </Reponse>
           <p>
-            Le statut juridique ne change pas la caisse, mais il change les cotisations et les droits : régime réel (entreprise individuelle, EURL, gérant majoritaire de SELARL…) ou micro-entreprise. Voir aussi <LienPL slug="societe-exercice-selarl-sasu-retraite" />. Les mêmes principes valent pour les autres professions de la caisse ; le cas du consultant ou du freelance est détaillé dans <LienPL slug="consultants-freelances-retraite-cipav" />.
+            Que vous exerciez en entreprise individuelle, en EURL, comme gérant majoritaire de SELARL ou en micro-entreprise, la caisse reste la même. Les cotisations et les droits, eux, changent : voir <LienPL slug="societe-exercice-selarl-sasu-retraite" />. La CIPAV réunit des métiers très différents, soumis aux mêmes règles. Le cas du consultant ou du freelance est traité dans <LienPL slug="consultants-freelances-retraite-cipav" />.
           </p>
 
-          <h2 id="regimes">Comment fonctionnent la base et le complémentaire ?</h2>
+          <h2 id="regimes">Que finance-t-on avec la base et la complémentaire ?</h2>
           <Reponse>
-            La retraite obligatoire d'un architecte libéral repose sur deux régimes fonctionnant en points, tous deux gérés par la CIPAV : un régime de base, commun à toutes les professions libérales, et un régime complémentaire propre à la caisse. À cela s'ajoute une prévoyance invalidité-décès obligatoire. Une seule demande de retraite suffit pour les deux régimes.
+            Deux pensions, versées par la CIPAV après une seule demande : la retraite de base, commune à toutes les professions libérales, et la retraite complémentaire propre à la caisse. Toutes deux se comptent en points. Une troisième cotisation, obligatoire elle aussi, couvre l'invalidité et le décès.
           </Reponse>
           <Tableau
             legende={`Barème CIPAV ${C.annee} pour un professionnel libéral au régime réel (source : CIPAV)`}
@@ -104,18 +104,18 @@ export default function GuideArchitectes() {
             ]}
           />
           <p>
-            La prévoyance invalidité-décès est financée à hauteur de {fr(C.prevoyance.tauxRegimeReel, 1)} % du revenu au régime réel ; elle donne droit, selon la CIPAV, à une pension d'invalidité, une rente de conjoint, un capital décès et une rente enfant. Pour la logique d'ensemble des étages, voir <LienPL slug="cotisations-retraite-liberaux-regimes" />. Le régime de base valide aussi des trimestres : {nb(C.base.revenuParTrimestre)} € de revenu net d'activité par trimestre en {C.annee}, dans la limite de quatre par an.
+            Au régime réel, la prévoyance coûte {fr(C.prevoyance.tauxRegimeReel, 1)} % du revenu. Selon la CIPAV, elle ouvre droit à une pension d'invalidité, une rente de conjoint, un capital décès et une rente enfant. Le régime de base valide aussi des trimestres : un pour {nb(C.base.revenuParTrimestre)} € de revenu net d'activité en {C.annee}, quatre au plus par an. Même une année creuse, entre deux chantiers, peut donc suffire à valider ses quatre trimestres. Le système commun à tous les libéraux est expliqué dans <LienPL slug="cotisations-retraite-liberaux-regimes" />.
           </p>
 
-          <h2 id="points">Que donne une année de cotisation en points ?</h2>
+          <h2 id="points">Combien de points pour une année de cotisation ?</h2>
           <Reponse>
-            Chaque année, le revenu net d'activité achète des points aux deux régimes : au complémentaire, la cotisation est divisée par le prix du point ({fr(C.complementaire.valeurAchatPoint)} € en {C.annee}) ; au régime de base, le nombre de points dépend du revenu, avec un maximum de {C.base.pointsMaxT1 + C.base.pointsMaxT2} points par an. Les points sont d'abord provisoires, puis définitifs après régularisation.
+            Au complémentaire, on divise la cotisation par le prix du point ({fr(C.complementaire.valeurAchatPoint)} € en {C.annee}). À la base, c'est le revenu qui fixe le nombre de points, avec un maximum de {C.base.pointsMaxT1 + C.base.pointsMaxT2} par an. Les points inscrits sont provisoires ; ils deviennent définitifs une fois les cotisations régularisées sur le revenu réel.
           </Reponse>
           <p>
-            La CIPAV illustre le calcul avec un revenu de 40 000 € : environ 450 points de base et 75,9 points complémentaires pour l'année. Ce même mécanisme, appliqué aux deux revenus ci-dessous, donne l'ordre de grandeur suivant.
+            La CIPAV prend l'exemple d'un revenu de 40 000 € : environ 450 points de base et 75,9 points complémentaires dans l'année. Nous avons refait le calcul pour ce revenu, puis pour le double. Les points de base progressent peu, car leur nombre plafonne. Les points complémentaires font plus que tripler, sous l'effet du taux de {C.complementaire.taux2} % appliqué au-delà d'un PASS.
           </p>
           <Tableau
-            legende={`Points acquis en une année de cotisation, barème CIPAV ${C.annee} (illustration, revenu net d'activité supposé)`}
+            legende={`Points acquis en une année de cotisation, barème CIPAV ${C.annee} (calcul illustratif, revenu net d'activité supposé)`}
             colonnes={["Revenu annuel", "Points de base", "Cotisation complémentaire", "Points complémentaires"]}
             lignes={lignesExemples.map((l) => [
               euros(l.revenu),
@@ -125,62 +125,65 @@ export default function GuideArchitectes() {
             ])}
           />
 
-          <h2 id="pension">Comment passer des points à la pension ?</h2>
+          <h2 id="pension">Quelle pension ces points donnent-ils ?</h2>
           <Reponse>
-            La pension annuelle brute est le total des points acquis multiplié par la valeur de service du point en vigueur à la liquidation, puis ajusté par le taux de liquidation (plein, minoré ou majoré). La CIPAV applique ce calcul séparément à la base et au complémentaire. Les valeurs du point évoluent chaque année.
+            La pension annuelle brute s'obtient en multipliant les points par leur valeur de service au moment du départ, puis en appliquant le taux de liquidation : plein, minoré ou majoré. Le calcul se fait séparément pour la base et pour la complémentaire. Les deux valeurs de point sont révisées chaque année.
           </Reponse>
           <p>
-            <strong>Exemple illustratif</strong> (hypothèses : revenu net d'activité constant de {euros(exA.revenu)} puis de {euros(exB.revenu)} pendant {n} ans, barème et valeurs du point {C.annee} supposés inchangés, taux plein, pension brute avant prélèvements sociaux et impôt) : une année à {euros(exA.revenu)} représente environ {euros(exA.p.pensionBase)} de pension de base et {euros(exA.p.pensionCompl)} de complémentaire, soit environ {euros(exA.pensionCarriere)} par an sur {n} ans ({euros(exA.mensuel)} par mois, soit environ {Math.round(exA.ratio)} % du revenu de référence). À {euros(exB.revenu)}, on obtient environ {euros(exB.pensionCarriere)} par an ({euros(exB.mensuel)} par mois, soit environ {Math.round(exB.ratio)} %). Ce n'est ni une projection ni une promesse : les revenus d'un architecte varient d'une année à l'autre, la valeur du point change, et les droits réels se lisent sur le relevé de carrière.
+            <strong>Nos hypothèses :</strong> un revenu net d'activité constant pendant {n} ans, le barème et les valeurs du point {C.annee} inchangés, une retraite à taux plein, une pension brute avant prélèvements sociaux et impôt.
           </p>
           <p>
-            Pour situer ces ordres de grandeur dans l'ensemble des professions libérales, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />. Aucune statistique officielle de pension moyenne propre aux architectes n'a été retrouvée dans les documents de la CIPAV consultés : l'exemple ci-dessus est donc un calcul illustratif, non une moyenne observée. Selon le Conseil d'orientation des retraites (COR), les pensions des assurés de la CIPAV sont inférieures à celles de plusieurs autres caisses libérales ; la formulation exacte est à lire dans le rapport du COR.
+            À {euros(exA.revenu)} de revenu, une année cotisée rapporte environ {euros(exA.p.pensionBase)} de pension de base et {euros(exA.p.pensionCompl)} de complémentaire. Sur {n} ans, cela fait environ {euros(exA.pensionCarriere)} par an, soit {euros(exA.mensuel)} par mois et environ {Math.round(exA.ratio)} % du revenu. À {euros(exB.revenu)}, on arrive à environ {euros(exB.pensionCarriere)} par an ({euros(exB.mensuel)} par mois, environ {Math.round(exB.ratio)} % du revenu). Peu d'architectes ont un revenu constant pendant {n} ans et la valeur du point bougera d'ici votre départ : ces montants illustrent le mécanisme, vos droits réels figurent sur votre relevé de carrière.
           </p>
           <p>
-            Détail utile : lorsque le total de points complémentaires est inférieur à {C.complementaire.seuilVfuPoints} points, la CIPAV verse la retraite complémentaire sous forme de versement forfaitaire unique, équivalent à {C.complementaire.vfuAnnees} fois le montant brut annuel, au lieu d'une rente.
+            Les documents de la CIPAV que nous avons consultés ne donnent aucune pension moyenne propre aux architectes. Le Conseil d'orientation des retraites (COR) note que les pensions des assurés de la CIPAV sont inférieures à celles de plusieurs autres caisses libérales ; la formulation exacte est à lire dans son rapport. Les comparaisons entre professions sont dans <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />.
+          </p>
+          <p>
+            Si vous n'avez été affilié que peu de temps, regardez votre total de points complémentaires. En dessous de {C.complementaire.seuilVfuPoints} points, la CIPAV ne verse pas de rente mais un versement forfaitaire unique, égal à {C.complementaire.vfuAnnees} fois le montant brut annuel.
           </p>
 
-          <h2 id="age">À quel âge et à quelles conditions partir ?</h2>
+          <h2 id="age">À quel âge partir sans minoration ?</h2>
           <Reponse>
-            Il faut avoir cessé son activité (sauf cumul emploi-retraite) et avoir l'âge d'ouverture des droits, qui dépend de l'année de naissance. Le taux plein exige en plus la durée d'assurance requise ; sinon la pension de base est minorée de {fr(C.liquidation.minorationParTrimestre)} % par trimestre manquant. À {C.liquidation.ageTauxPleinSansDuree} ans, le taux plein est acquis sans condition de durée.
+            Au plus tard à {C.liquidation.ageTauxPleinSansDuree} ans, âge auquel le taux plein est acquis sans condition de durée. Avant, il faut avoir atteint l'âge d'ouverture des droits de sa génération et réuni la durée d'assurance requise. Sinon, la pension de base perd {fr(C.liquidation.minorationParTrimestre)} % par trimestre manquant. L'activité doit avoir cessé, sauf cumul emploi-retraite.
           </Reponse>
           <p>
-            Côté complémentaire, la CIPAV prévoit un taux majoré de {C.liquidation.majorationReportComplPct} % par année pleine de report au-delà de {C.liquidation.ageTauxPleinSansDuree} ans pour les assurés comptant {C.liquidation.anneesAffiliationReport} années d'affiliation, et une majoration de {C.liquidation.majorationEnfants3Pct} % pour trois enfants élevés, d'après la fiche CIPAV 2026 ; les conditions exactes sont précisées par la caisse. Les âges d'ouverture des droits et les durées d'assurance par génération sont fixés par la loi et ont évolué récemment : le tableau à jour se consulte sur le site de la CIPAV ou sur notre guide <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">âge de départ et durée d'assurance</Link>. Pour mesurer l'effet d'un départ plus tôt ou plus tard, voir <Link to="/guide/surcote-decote-retraite">surcote et décote</Link>.
+            Continuer après {C.liquidation.ageTauxPleinSansDuree} ans peut payer : pour les assurés qui comptent {C.liquidation.anneesAffiliationReport} années d'affiliation, la CIPAV majore la complémentaire de {C.liquidation.majorationReportComplPct} % par année pleine de report. Trois enfants élevés donnent une majoration de {C.liquidation.majorationEnfants3Pct} %, d'après la fiche CIPAV 2026, qui renvoie à la caisse pour les conditions exactes. Les âges et les durées par génération ont changé récemment ; ils sont dans notre guide <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">âge de départ et durée d'assurance</Link> et, à jour, sur le site de la CIPAV. Pour mesurer ce que coûte ou rapporte un décalage du départ, voir <Link to="/guide/surcote-decote-retraite">surcote et décote</Link>.
           </p>
 
-          <h2 id="rachat">Peut-on racheter des trimestres ?</h2>
+          <h2 id="rachat">Peut-on racheter ses années d'études ou incomplètes ?</h2>
           <Reponse>
             Oui, sous conditions : selon la CIPAV, il faut avoir au moins {C.rachat.ageMin} ans et moins de {C.rachat.ageMaxExclu} ans, ne pas avoir liquidé sa pension de base et ne pas avoir déjà racheté {C.rachat.maxTrimestres} trimestres dans le régime de base des libéraux. Le coût suit un barème fixé par arrêté, selon l'âge et les revenus des trois dernières années.
           </Reponse>
           <p>
-            Deux options existent : racheter des trimestres seuls, pour réduire ou annuler la minoration liée à une durée d'assurance insuffisante, ou des trimestres et des points, ce qui augmente aussi le montant de la pension. Le rachat est un arbitrage de coût, de fiscalité et d'horizon, à examiner selon la situation : voir <LienPL slug="rachat-trimestres-points-liberaux" /> et <Link to="/guide/combien-coute-rachat-trimestres-retraite">combien coûte un rachat de trimestres</Link>.
+            Si vos études ont retardé vos premières cotisations, il vous manquera peut-être des trimestres. La CIPAV propose deux formules. Avec les trimestres seuls, vous réduisez ou annulez la minoration. Avec les trimestres et les points, vous augmentez aussi le montant de la pension, pour un prix plus élevé. Demandez le devis avant de décider : l'intérêt du rachat tient à son prix, à votre tranche d'imposition et aux années de retraite qui restent pour l'amortir. Le calcul est détaillé dans <LienPL slug="rachat-trimestres-points-liberaux" /> et dans <Link to="/guide/combien-coute-rachat-trimestres-retraite">combien coûte un rachat de trimestres</Link>.
           </p>
 
           <h2 id="micro">Et en micro-entreprise ?</h2>
           <Reponse>
-            En micro-entreprise, l'architecte verse à l'Urssaf un forfait social de {fr(C.microEntrepreneur.tauxForfaitSocial)} % du chiffre d'affaires en {C.annee}, hors versement libératoire. Une partie finance la retraite de base ({fr(C.microEntrepreneur.repartitionBasePct, 1)} % du forfait) et une autre la retraite complémentaire ({fr(C.microEntrepreneur.repartitionComplPct, 1)} %). Les droits sont calculés sur le chiffre d'affaires, non sur le bénéfice.
+            L'architecte en micro-entreprise verse à l'Urssaf un forfait social de {fr(C.microEntrepreneur.tauxForfaitSocial)} % de son chiffre d'affaires en {C.annee}, hors versement libératoire. Sur ce forfait, {fr(C.microEntrepreneur.repartitionBasePct, 1)} % vont à la retraite de base et {fr(C.microEntrepreneur.repartitionComplPct, 1)} % à la complémentaire. Les droits se calculent sur le chiffre d'affaires, et non sur le bénéfice.
           </Reponse>
           <p>
-            Un trimestre se valide par tranche de {nb(C.microEntrepreneur.caParTrimestre)} € de chiffre d'affaires en {C.annee} : il faut donc {nb(C.microEntrepreneur.ca4Trimestres)} € pour valider quatre trimestres, et aucun trimestre n'est validé en dessous de {nb(C.microEntrepreneur.caParTrimestre)} €. Le régime réel et la micro-entreprise ne conduisent pas aux mêmes droits, ni à la même charge de cotisations ; le cas des consultants et freelances en micro-entreprise est traité dans <LienPL slug="consultants-freelances-retraite-cipav" />.
+            En {C.annee}, il faut {nb(C.microEntrepreneur.caParTrimestre)} € de chiffre d'affaires pour valider un trimestre et {nb(C.microEntrepreneur.ca4Trimestres)} € pour en valider quatre. En dessous de {nb(C.microEntrepreneur.caParTrimestre)} €, aucun trimestre n'est validé. Le régime réel coûte plus ou moins cher selon vos charges, et n'ouvre pas les mêmes droits. Nous comparons les deux pour les métiers de conseil dans <LienPL slug="consultants-freelances-retraite-cipav" />.
           </p>
 
-          <h2 id="cumul">Que devient le cumul emploi-retraite ?</h2>
+          <h2 id="cumul">Peut-on garder des chantiers une fois retraité ?</h2>
           <Reponse>
-            Tout assuré peut cumuler pension et activité, sous deux formes. Le cumul intégral, sans plafond de revenus, suppose d'avoir liquidé toutes ses pensions à taux plein, par la durée ou à 67 ans. Sinon, le cumul est partiel, avec un plafond de revenus. La CIPAV annonce de nouvelles règles pour les départs à compter du 1er janvier 2027.
+            Oui. Si vous avez liquidé toutes vos pensions à taux plein, par la durée ou à 67 ans, vous pouvez continuer sans plafond de revenus : c'est le cumul intégral. Sinon, le cumul est partiel et vos revenus sont plafonnés. La CIPAV annonce de nouvelles règles pour les départs à compter du 1er janvier 2027.
           </Reponse>
           <p>
-            Le plafond de revenus du cumul partiel n'est pas chiffré ici : la page de la CIPAV consultée renvoie encore à un plafond exprimé en PASS 2025, et les règles de 2027 n'ont pas été lues. Le montant à retenir se vérifie auprès de la CIPAV avant toute décision.
+            Nous ne donnons pas le montant du plafond : la page de la CIPAV renvoie encore à un chiffre exprimé en PASS 2025, et nous n'avons pas pu lire les règles de 2027. Demandez-le à la caisse avant de fixer votre date de départ, surtout si des missions de maîtrise d'œuvre courent encore sur plusieurs années.
           </p>
           <p>
-            En cumul intégral, la poursuite d'activité peut ouvrir de nouveaux droits, donnant lieu à une seconde retraite de base et à une seconde retraite complémentaire à demander à la CIPAV. Pour un architecte qui envisage de ralentir progressivement, voir notre guide <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">cumul emploi-retraite</Link> et <Link to="/guide/retraite-progressive-ou-cumul-emploi-retraite">retraite progressive ou cumul</Link>.
+            En cumul intégral, les cotisations versées peuvent ouvrir de nouveaux droits : une seconde retraite de base et une seconde complémentaire, à demander à la CIPAV. Pour lever le pied par étapes, voir le <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">cumul emploi-retraite</Link> et <Link to="/guide/retraite-progressive-ou-cumul-emploi-retraite">retraite progressive ou cumul</Link>.
           </p>
 
-          <h2 id="completer">Comment compléter sa retraite d'architecte ?</h2>
+          <h2 id="completer">Comment compléter la pension de la CIPAV ?</h2>
           <Reponse>
-            Quatre pistes existent, chacune avec ses contreparties : le plan d'épargne retraite (PER), dont les versements peuvent être déductibles dans des limites annuelles ; l'assurance-vie ; l'immobilier locatif ou les SCPI ; et le rachat de trimestres. Le Madelin n'est plus souscriptible depuis le {C.madelinFermeture}. Le choix dépend de l'horizon, de la fiscalité et du risque accepté.
+            Avec un plan d'épargne retraite (PER), une assurance-vie, de l'immobilier locatif ou des SCPI, ou un rachat de trimestres. Le PER convient surtout si vous êtes assez imposé pour profiter de la déduction et si vous pouvez bloquer l'argent. Le Madelin n'est plus souscriptible depuis le {C.madelinFermeture}.
           </Reponse>
           <Tableau
-            legende="Pistes pour compléter la pension CIPAV : avantages et contreparties (pédagogique, non personnalisé)"
-            colonnes={["Piste", "Ce qu'elle apporte", "Contreparties à examiner"]}
+            legende="Compléter la pension CIPAV : ce que chaque solution apporte et ce qu'elle coûte"
+            colonnes={["Solution", "Ce qu'elle apporte", "Ce qu'elle coûte ou fait risquer"]}
             lignes={[
               [
                 "PER individuel",
@@ -205,15 +208,18 @@ export default function GuideArchitectes() {
             ]}
           />
           <p>
-            Le plafond de déduction du PER d'un indépendant dépend de ses revenus et n'est pas chiffré ici. Pour le détail du PER et de ses substituts, voir <LienPL slug="per-madelin-liberaux" />, ainsi que nos guides <Link to="/guide/retraite-independants-per-ou-madelin">PER ou Madelin pour un indépendant</Link> et <Link to="/guide/completer-sa-retraite-sans-per">compléter sa retraite sans PER</Link>. Pour situer une épargne éventuelle face à un objectif de revenus, le <Link to="/simulateur-retraite">simulateur retraite</Link> donne un premier ordre de grandeur, et le <Link to="/bilan-retraite">bilan retraite</Link> permet d'en discuter avec un conseiller. Comparer les caisses : <LienPL slug="comparatif-caisses-retraite-liberaux" />.
+            Quand les honoraires varient d'une année à l'autre, des versements libres sur un PER ou une assurance-vie sont plus faciles à tenir qu'une mensualité fixe. Le plafond de déduction du PER dépend de vos revenus : le calcul est dans <LienPL slug="per-madelin-liberaux" /> et dans notre guide <Link to="/guide/retraite-independants-per-ou-madelin">PER ou Madelin pour un indépendant</Link>. Si vous ne voulez pas bloquer votre épargne, lisez <Link to="/guide/completer-sa-retraite-sans-per">compléter sa retraite sans PER</Link>.
+          </p>
+          <p>
+            Le <Link to="/simulateur-retraite">simulateur retraite</Link> estime la somme à épargner pour un revenu visé, et le <Link to="/bilan-retraite">bilan retraite</Link> permet d'en parler avec un conseiller. Pour voir comment la CIPAV se situe parmi les autres caisses : <LienPL slug="comparatif-caisses-retraite-liberaux" />.
           </p>
 
           <ARetenir
+            titre="Trois chiffres à garder"
             points={[
-              `La CIPAV gère, pour l'architecte libéral, une retraite de base et une retraite complémentaire en points ; en ${C.annee}, le point vaut ${fr(C.base.valeurServicePoint, 4)} € de pension annuelle en base et ${fr(C.complementaire.valeurServicePoint)} € en complémentaire.`,
-              `Le complémentaire est proportionnel au revenu : ${C.complementaire.taux1} % jusqu'à 1 PASS, puis ${C.complementaire.taux2} % jusqu'à ${C.complementaire.multiplePassMax} PASS.`,
-              "La pension est le reflet de la carrière : revenus, durée, âge de départ et valeur du point, qui n'est garantie pour aucune année future.",
-              "Rachat de trimestres, cumul emploi-retraite et épargne complémentaire sont des arbitrages, chacun avec un coût, une fiscalité et des risques.",
+              `En ${C.annee}, un point donne ${fr(C.base.valeurServicePoint, 4)} € de pension annuelle à la base et ${fr(C.complementaire.valeurServicePoint)} € à la complémentaire.`,
+              `La complémentaire prélève ${C.complementaire.taux1} % du revenu jusqu'à 1 PASS, puis ${C.complementaire.taux2} % jusqu'à ${C.complementaire.multiplePassMax} PASS.`,
+              `Le taux plein est automatique à ${C.liquidation.ageTauxPleinSansDuree} ans. La valeur du point, elle, n'est garantie pour aucune année future.`,
             ]}
           />
           <EncadreConformitePL />

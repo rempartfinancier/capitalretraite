@@ -83,7 +83,7 @@ export default function GuideMajorationEnfants() {
           <p className="sub">
             Trimestres de maternité et d'éducation, congé parental, majoration de {tauxMaj} % à partir
             de {enfantsMin} enfants : ce qui est automatique, ce qu'il faut demander, et comment
-            vérifier que tout figure dans le dossier. Mis à jour le {M.maj}.
+            vérifier que tout figure dans le dossier. Mis à jour en {M.maj}.
           </p>
         </div>
       </section>

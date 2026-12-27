@@ -7,40 +7,40 @@ export default {
   h1: "Apport-cession à une holding : céder sa SEL et préparer sa retraite",
   label: "Apport-cession à une holding pour le dirigeant de SEL",
   resume:
-    "Le report d'imposition de l'article 150-0 B ter du CGI, la condition de remploi du produit de cession, ses risques, et la place de la rémunération et du PER dans la préparation de la retraite du dirigeant.",
+    "Vendre sa SEL par une holding : le report d'imposition de l'article 150-0 B ter du CGI, l'obligation de réinvestir une partie du prix, les risques, et ce que cela change pour la retraite du dirigeant.",
   datePublished: "2026-12-07",
   faq: [
     {
       q: "Qu'est-ce que l'apport-cession ?",
-      a: "Le dirigeant apporte tout ou partie de ses titres de société à une holding qu'il contrôle, puis la holding les cède. L'article 150-0 B ter du CGI place la plus-value d'apport en report d'imposition : l'impôt est différé, pas supprimé, et le dispositif est encadré par des conditions.",
+      a: "Vous apportez tout ou partie de vos titres à une holding que vous contrôlez, puis la holding les vend. L'article 150-0 B ter du CGI place la plus-value d'apport en report d'imposition : l'impôt est différé, pas supprimé, et le report dépend de plusieurs conditions.",
     },
     {
       q: "L'apport-cession exonère-t-il d'impôt sur la plus-value ?",
-      a: "Non. Il s'agit d'un report d'imposition : la plus-value d'apport reste latente et peut devenir imposable si le report prend fin, notamment faute de respecter les conditions de remploi. Seule une analyse de la situation du dirigeant permet d'en mesurer les conséquences.",
+      a: "Non, il le reporte. La plus-value d'apport reste latente et peut devenir imposable si le report prend fin, notamment lorsque les conditions de remploi ne sont pas respectées.",
     },
     {
       q: "Quelle est la condition de remploi du produit de cession ?",
-      a: "Si la holding cède les titres apportés dans un délai de trois ans après l'apport, le report se maintient seulement si une part du produit est réinvestie dans des emplois prévus par la loi, dans un délai fixé. Ces seuils et durées ont été aménagés par la loi de finances pour 2026 : à vérifier sur Légifrance.",
+      a: "Si la holding vend les titres dans les trois ans qui suivent l'apport, elle doit réinvestir une part du produit dans des emplois prévus par la loi, dans un délai fixé, pour que le report se maintienne. La loi de finances pour 2026 a modifié seuils et durées : le texte à jour est sur Légifrance.",
     },
     {
       q: "Que devient le report d'imposition s'il prend fin ?",
-      a: "La plus-value placée en report devient imposable au titre de l'année de l'événement qui y met fin, selon le régime applicable à cette date. Le détail dépend de l'événement en cause et de la situation personnelle du contribuable, et se confirme auprès de l'administration fiscale ou d'un conseil.",
+      a: "La plus-value en report devient imposable au titre de l'année de l'événement qui y met fin, selon le régime applicable à cette date. Le détail dépend de cet événement et de votre situation fiscale : faites-le confirmer par l'administration ou un fiscaliste.",
     },
     {
       q: "L'apport-cession finance-t-il directement la retraite du dirigeant ?",
-      a: "Non. Le produit de la cession reste dans la holding, qui doit en outre respecter la condition de remploi. Pour en tirer un revenu personnel, il faut le distribuer, avec la fiscalité correspondante, ou le réinvestir. Les droits de retraite obligatoires, eux, reposent sur les cotisations.",
+      a: "Non. Le prix de vente reste dans la holding, qui doit respecter la condition de remploi. Pour en tirer un revenu personnel, il faut le distribuer, avec l'impôt correspondant. Votre retraite obligatoire repose, elle, sur les cotisations versées pendant l'activité.",
     },
     {
       q: "Salaire ou dividendes : quelle différence pour la retraite du dirigeant ?",
-      a: "Le salaire ou la rémunération donne lieu à cotisations et, en principe, à des droits à la retraite. Les dividendes, revenus de capitaux mobiliers, n'en ouvrent pas, sauf pour la part soumise à cotisations chez un gérant majoritaire. L'arbitrage dépend aussi de la fiscalité et de la protection sociale.",
+      a: "La rémunération est soumise à cotisations et ouvre en principe des droits à la retraite. Les dividendes n'en ouvrent pas, sauf pour la part soumise à cotisations chez un gérant majoritaire. Le choix joue aussi sur l'impôt et sur la protection sociale.",
     },
     {
       q: "Peut-on alimenter un PER depuis une société d'exercice ?",
-      a: "Selon la structure, la société peut proposer un PER collectif ou obligatoire à ses salariés, dont le dirigeant assimilé salarié, ou le dirigeant peut ouvrir un PER individuel. Les règles de déductibilité et les plafonds sont détaillés dans nos guides. Le capital reste bloqué jusqu'à la retraite, sauf cas de déblocage prévus par la loi.",
+      a: "Oui, selon la structure. La société peut proposer un PER collectif ou obligatoire à ses salariés, dont le dirigeant assimilé salarié. Le dirigeant peut aussi ouvrir un PER individuel. Dans les deux cas, le capital est bloqué jusqu'à la retraite, sauf cas de déblocage prévus par la loi.",
     },
     {
       q: "Pourquoi se faire accompagner avant de céder ses titres ?",
-      a: "L'ordre des étapes (apport, cession, remploi) et les dates comptent pour le maintien du report. Les textes ont été modifiés en 2026. Un accompagnement permet de situer l'opération dans l'ensemble du patrimoine et de la retraite, avec les risques de perte en capital des réinvestissements.",
+      a: "Parce que l'ordre des étapes (apport, cession, remploi) et leurs dates conditionnent le report, et que les textes ont changé en 2026. Il faut aussi vérifier que l'opération convient à votre patrimoine et à votre retraite : les réinvestissements peuvent entraîner une perte en capital.",
     },
   ],
 };

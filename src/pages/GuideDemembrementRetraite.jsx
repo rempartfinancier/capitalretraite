@@ -6,7 +6,8 @@ const D = IMMO.demembrement;
 const F = IMMO.scpiFiscalite;
 const E = IMMO_EXEMPLES.demembrement;
 
-// Un usufruit temporaire se valorise par période de 10 ans entière, sans fraction (art. 669 II du CGI).
+// Usufruit à durée fixe : 23 % par période de 10 ans, « sans fraction » (art. 669 II du CGI) :
+// toute période commencée compte en entier. À faire confirmer par un notaire (voir docs/a-verifier-articles-dec-2026.md).
 const PERIODE_ANS = 10;
 
 // ---- Barème de l'article 669 : tranche d'âge correspondant à l'âge du donateur ----
@@ -44,12 +45,12 @@ const droitsPPTotal = droitsPPParEnfant * E.nombreEnfants;
 const economie = droitsPPTotal - droitsNPTotal;
 
 // ---- Usufruit temporaire ----
-const periodes = Math.floor(E.dureeUsufruitTemporaire / PERIODE_ANS);
+const periodes = Math.ceil(E.dureeUsufruitTemporaire / PERIODE_ANS);
 const valeurFiscaleUsufruitTemp = (E.prixUsufruitTemporaire * D.usufruitTemporairePar10Ans * periodes) / 100;
 const exemplesDuree = [5, 10, 15, 20, 30].map((annees) => ({
   annees,
-  periodes: Math.floor(annees / PERIODE_ANS),
-  part: D.usufruitTemporairePar10Ans * Math.floor(annees / PERIODE_ANS),
+  periodes: Math.ceil(annees / PERIODE_ANS),
+  part: D.usufruitTemporairePar10Ans * Math.ceil(annees / PERIODE_ANS),
 }));
 
 const sources = [
@@ -375,8 +376,8 @@ export default function GuideDemembrementRetraite() {
             Un usufruit peut porter sur une durée fixe au lieu de courir jusqu'au décès de
             l'usufruitier. Le
             barème fiscal de l'article 669 le valorise alors à {pct(D.usufruitTemporairePar10Ans)} de
-            la pleine propriété par période de {PERIODE_ANS} ans <em>entière</em>, sans prise en
-            compte des fractions. À l'extinction de la durée prévue, le nu-propriétaire retrouve la
+            la pleine propriété par période de {PERIODE_ANS} ans. Une période commencée compte en
+            entier. Cette valeur ne peut pas dépasser celle d'un usufruit à vie au même âge. À l'extinction de la durée prévue, le nu-propriétaire retrouve la
             pleine propriété sans qu'aucune somme ne soit due.
           </p>
           <div className="table-scroll">
@@ -384,7 +385,7 @@ export default function GuideDemembrementRetraite() {
               <thead>
                 <tr>
                   <th>Durée de l'usufruit temporaire</th>
-                  <th>Périodes de {PERIODE_ANS} ans entières</th>
+                  <th>Périodes de {PERIODE_ANS} ans commencées</th>
                   <th>Valeur fiscale de l'usufruit</th>
                 </tr>
               </thead>
@@ -401,10 +402,9 @@ export default function GuideDemembrementRetraite() {
           </div>
           <p>
             Application : pour un usufruit de {E.dureeUsufruitTemporaire} ans portant sur un bien
-            valant {euros(E.prixUsufruitTemporaire)} en pleine propriété, il y a {periodes} période
-            entière de {PERIODE_ANS} ans (les {E.dureeUsufruitTemporaire - periodes * PERIODE_ANS} ans
-            restants ne comptent pas). La valeur fiscale de l'usufruit est donc{" "}
-            {pct(D.usufruitTemporairePar10Ans)} × {euros(E.prixUsufruitTemporaire)} ={" "}
+            valant {euros(E.prixUsufruitTemporaire)} en pleine propriété, il y a {periodes} périodes
+            de {PERIODE_ANS} ans commencées. La valeur fiscale de l'usufruit est donc{" "}
+            {pct(D.usufruitTemporairePar10Ans * periodes)} × {euros(E.prixUsufruitTemporaire)} ={" "}
             <strong>{euros(valeurFiscaleUsufruitTemp)}</strong>.
           </p>
           <div className="note">

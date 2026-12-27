@@ -1,6 +1,8 @@
 import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
-import { FISCALITE, HYPOTHESES_MAJ } from "../components/hypotheses.js";
+import { euros, FISCALITE, HYPOTHESES_MAJ, RETRAITE_PROGRESSIVE_CUMUL as R } from "../components/hypotheses.js";
+
+const plafondNouvellePension = euros((R.pass2026 * R.tauxPassSecondePension) / 100);
 
 export default function GuideCumulEmploiRetraite() {
   return (
@@ -18,18 +20,17 @@ export default function GuideCumulEmploiRetraite() {
               <strong>L'essentiel :</strong> le cumul emploi-retraite permet de toucher sa pension
               tout en continuant ou en reprenant une activité rémunérée. Le cumul intégral, sans
               limite de revenu, est réservé à qui a atteint le taux plein. Le cumul plafonné s'ouvre
-              plus tôt, mais vos revenus sont limités. Depuis la réforme des retraites de 2023,
-              reprendre une activité après avoir liquidé sa pension ne crée, en principe, plus de
-              nouveaux droits à pension dans la plupart des régimes. Vérifiez ce point auprès de
-              votre caisse, car beaucoup d'actifs raisonnent encore avec l'ancienne règle.
+              plus tôt, mais vos revenus sont limités. Depuis 2023, le
+              cumul intégral peut donner droit à une nouvelle pension, plafonnée à{" "}
+              {plafondNouvellePension} bruts par an. Le cumul plafonné n'en donne aucune. Pour les
+              retraites qui commencent à partir du 1er janvier 2027, les règles changent.
             </p>
           </div>
           <p>
-            « Je vais liquider ma retraite, et je continuerai à travailler à côté, ça m'augmentera
-            ma pension plus tard. » L'idée est répandue et, depuis 2023, en grande partie fausse.
-            Elle a pourtant une origine : pendant des décennies, cotiser en cumul emploi-retraite
-            ouvrait bien droit à une seconde pension, minime mais réelle, calculée sur cette
-            activité reprise. La loi a changé, et beaucoup de futurs retraités ne le savent pas.
+            « Je prends ma retraite, je continue à travailler à côté, et ça augmentera ma pension. »
+            C'est en partie vrai depuis 2023. La pension déjà obtenue ne bouge pas. En revanche, si
+            vous êtes en cumul intégral, votre activité peut vous ouvrir une nouvelle pension, au
+            montant limité. En cumul plafonné, vous cotisez sans rien gagner de plus.
           </p>
           <p>
             Prenons un exemple fictif. Un cadre qui approche de l'âge de la retraite veut liquider
@@ -51,7 +52,7 @@ export default function GuideCumulEmploiRetraite() {
             <ol>
               <li><a href="#definition">Qu'est-ce que le cumul emploi-retraite ?</a></li>
               <li><a href="#integral-plafonne">Cumul intégral ou cumul plafonné : quelle différence ?</a></li>
-              <li><a href="#nouveaux-droits">Le cumul emploi-retraite crée-t-il encore des droits à la retraite ?</a></li>
+              <li><a href="#nouveaux-droits">Le cumul emploi-retraite crée-t-il de nouveaux droits à la retraite ?</a></li>
               <li><a href="#conditions">Quelles conditions pour cumuler emploi et retraite ?</a></li>
               <li><a href="#fiscalite">Le cumul emploi-retraite est-il intéressant fiscalement ?</a></li>
               <li><a href="#epargne">Continuer à épargner pendant le cumul (PER, assurance-vie)</a></li>
@@ -167,43 +168,45 @@ export default function GuideCumulEmploiRetraite() {
             même projet peut passer du cumul plafonné au cumul intégral.
           </p>
 
-          <h2 id="nouveaux-droits">Le cumul emploi-retraite crée-t-il encore des droits à la retraite ?</h2>
+          <h2 id="nouveaux-droits">Le cumul emploi-retraite crée-t-il de nouveaux droits à la retraite ?</h2>
           <p>
-            C'est le point sur lequel la loi a le plus changé récemment. Les règles évoluent, elles
-            varient selon les régimes, et seule votre caisse de retraite peut vous confirmer votre
-            cas précis. La règle d'avant 2023 explique une bonne part de la confusion.
+            Oui en cumul intégral, non en cumul plafonné. C'est la règle depuis le 1er janvier 2023
+            pour les salariés du privé dont la retraite commence avant 2027, selon la{" "}
+            <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F13243" target="_blank" rel="noopener noreferrer">fiche
+            de service-public.gouv.fr</a> vérifiée le 12 novembre 2026.
           </p>
           <p>
-            Avant la réforme des retraites de 2023, l'activité reprise en cumul emploi-retraite
-            donnait lieu à des cotisations retraite classiques, mais la plupart du temps elles ne
-            généraient déjà aucun droit nouveau. On parlait de « cotisations de solidarité »,
-            prélevées sans contrepartie en droits. Une exception notable existait toutefois pour le
-            régime général : sous certaines conditions, une activité poursuivie en cumul
-            emploi-retraite pouvait ouvrir droit à une seconde pension, calculée sur cette période
-            et versée en plus de la première.
+            <strong>En cumul intégral</strong>, votre première pension reste la même, mais votre
+            activité vous donne droit à une nouvelle pension auprès de la caisse de base concernée :
+          </p>
+          <ul>
+            <li>elle est calculée sans décote, et sans majoration (pour enfants, par exemple) ;</li>
+            <li>elle ne peut pas dépasser {plafondNouvellePension} bruts par an en 2026 ;</li>
+            <li>elle ne s'obtient qu'une seule fois auprès d'une même caisse de base ;</li>
+            <li>
+              si vous reprenez chez votre dernier employeur, il faut attendre au moins{" "}
+              {R.delaiMemeEmployeurMois} mois après la retraite pour en bénéficier.
+            </li>
+          </ul>
+          <p>
+            Vous pouvez aussi acquérir des droits à la retraite complémentaire Agirc-Arrco. Cette
+            nouvelle pension n'est pas automatique : il faut la demander, sur le site Info Retraite.
           </p>
           <p>
-            La loi du 14 avril 2023 (réforme des retraites) a modifié ce principe. Selon les
-            informations disponibles à ce jour, elle a mis fin à la génération de cette seconde
-            pension de régime général pour les activités reprises en cumul emploi-retraite après le
-            1er septembre 2023. Sous réserve de nuances propres à certains régimes (professions
-            libérales, certains régimes complémentaires), reprendre une activité après avoir liquidé
-            sa retraite ne crée donc, en principe, plus de nouveaux droits à pension dans la
-            majorité des cas. Les cotisations, retraite et maladie notamment, continuent d'être
-            prélevées sur les revenus d'activité, mais sans contrepartie en trimestres ou en points
-            supplémentaires.
+            <strong>En cumul plafonné</strong>, la reprise d'activité n'ouvre aucun nouveau droit.
           </p>
           <p>
-            La règle n'est ni uniforme entre les régimes (base, complémentaire, indépendants,
-            fonction publique, professions libérales), ni figée dans le temps, et de nouveaux
-            aménagements réglementaires peuvent encore la modifier. Avant toute décision,
-            vérifiez votre situation sur <a href="https://www.service-public.fr" target="_blank" rel="noopener noreferrer">service-public.fr</a>{" "}
-            ou directement auprès de <a href="https://www.info-retraite.fr" target="_blank" rel="noopener noreferrer">l'Assurance
-            retraite</a> (ou de votre caisse complémentaire et de votre caisse professionnelle le
-            cas échéant). Par défaut, ne comptez pas sur une seconde pension pour justifier la
-            reprise d'une activité. Décidez en fonction de ce que le cumul vous apporte tout de
-            suite, un revenu d'activité en plus de la pension, car le complément de pension futur,
-            dans la plupart des cas désormais, ne viendra pas.
+            <strong>Si votre retraite commence à partir du 1er janvier 2027</strong>, tout dépend de
+            votre âge. Entre l'âge légal et {R.ageCumulLibre} ans, vous pouvez gagner jusqu'à{" "}
+            {euros(R.seuilCumul2027)} par an ; au-delà, la pension est réduite de la moitié du
+            dépassement. À partir de {R.ageCumulLibre} ans, le cumul est libre, et c'est à partir de
+            cet âge que l'activité ouvre de nouveaux droits. Notre comparaison{" "}
+            <a href="/guide/retraite-progressive-ou-cumul-emploi-retraite">retraite progressive ou
+            cumul</a> donne des exemples chiffrés.
+          </p>
+          <p>
+            Les fonctionnaires et les professions libérales ont leurs propres règles : demandez à
+            votre caisse ce que vos cotisations vous rapporteront.
           </p>
           <div className="note">
             <p>
@@ -279,9 +282,8 @@ export default function GuideCumulEmploiRetraite() {
           </p>
           <p>
             Les cotisations sociales restent dues sur les revenus d'activité selon le statut
-            (salarié, indépendant, libéral), exactement comme avant la liquidation. La réforme de
-            2023 ne les a pas supprimées : elle a supprimé, dans la plupart des cas, leur
-            contrepartie en droits nouveaux. Avant de reprendre une activité, prenez donc le revenu
+            (salarié, indépendant, libéral), exactement comme avant la liquidation. En
+            cumul plafonné, elles ne vous donnent aucun droit en échange. Avant de reprendre une activité, prenez donc le revenu
             attendu, puis retirez les cotisations sociales et l'impôt calculé à votre taux marginal
             réel. Ce qui reste est ce que la reprise vous rapporte en plus de votre pension seule.
             Nous pouvons faire ce calcul avec vous
@@ -368,10 +370,9 @@ export default function GuideCumulEmploiRetraite() {
           </p>
           <h3>Le cumul emploi-retraite augmente-t-il ma pension une fois que j'arrête définitivement de travailler ?</h3>
           <p>
-            En principe, non, dans la majorité des cas depuis la réforme de 2023 : les
-            cotisations versées pendant le cumul emploi-retraite ne génèrent plus de nouveaux
-            droits à pension pour la plupart des régimes. Des nuances subsistent selon les régimes :
-            demandez confirmation à votre caisse avant de bâtir un projet sur cette hypothèse.
+            La pension déjà obtenue ne change pas. En cumul intégral, vous pouvez toutefois demander
+            une nouvelle pension pour l'activité exercée depuis 2023, dans la limite de{" "}
+            {plafondNouvellePension} bruts par an. En cumul plafonné, il n'y a rien de plus.
           </p>
           <h3>Puis-je continuer à verser sur mon PER pendant le cumul emploi-retraite ?</h3>
           <p>
@@ -384,9 +385,9 @@ export default function GuideCumulEmploiRetraite() {
           <p>
             Jugez le cumul sur le complément de revenu net qu'il vous procure tout de suite, taxé au
             barème progressif comme n'importe quel autre revenu. Si ce complément suffit à justifier
-            la reprise d'activité, le projet tient. S'il ne tient que grâce à une seconde pension
-            espérée plus tard, faites d'abord confirmer ce droit par écrit auprès de votre caisse :
-            dans la plupart des cas, il ne faut pas compter dessus.
+            la reprise d'activité, le projet tient. S'il ne tient que grâce à une nouvelle pension
+            espérée plus tard, refaites le calcul : elle est plafonnée à {plafondNouvellePension}{" "}
+            bruts par an, et réservée au cumul intégral.
           </p>
           <p>
             Regardez ensuite votre situation vis-à-vis du taux plein au moment de la liquidation,

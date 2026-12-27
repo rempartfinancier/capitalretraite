@@ -14,50 +14,50 @@ export default function GuideAssuranceVieScpiLmnp() {
     <>
       <EnTetePL
         h1={meta.h1}
-        sub="Ce que peuvent apporter l'assurance-vie, les SCPI et le LMNP à un professionnel libéral en plus de ses pensions et de son PER : rôle de chacun, liquidité, transmission, revenus et risques."
+        sub="Trois façons d'épargner en plus de votre caisse et d'un éventuel PER. Ce qu'on peut récupérer, quand, ce qui se transmet, et ce qu'on risque de perdre."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            En complément des pensions de sa caisse et d'un éventuel PER, un libéral peut constituer une épargne hors enveloppe retraite. L'assurance-vie reste disponible et se transmet dans un cadre fiscal particulier ; les SCPI et le LMNP visent des revenus locatifs, avec une liquidité plus faible. Aucun de ces supports n'offre de revenu garanti : chacun comporte un risque de perte en capital ou de baisse de revenus.
+            Si vous pouvez avoir besoin de l'argent avant la retraite, ou si vous voulez le transmettre, l'assurance-vie est la plus souple des trois. Les SCPI et la location meublée (LMNP) visent un revenu locatif, mais se revendent plus lentement. Aucun de ces placements ne garantit un revenu. Hors fonds en euros, vous pouvez aussi perdre une partie du capital.
           </EnBref>
           <Sommaire
             items={[
-              ["pourquoi", "Pourquoi compléter sa retraite hors enveloppe retraite ?"],
-              ["assurance-vie", "Quel rôle pour l'assurance-vie ?"],
-              ["scpi", "Quel rôle pour les SCPI ?"],
-              ["lmnp", "Quel rôle pour le LMNP ?"],
-              ["comparer", "Comment comparer liquidité, transmission, revenus et risques ?"],
-              ["articuler", "Comment articuler ces supports avec le PER et la société d'exercice ?"],
+              ["pourquoi", "Pourquoi épargner en dehors du PER ?"],
+              ["assurance-vie", "L'assurance-vie : une réserve disponible"],
+              ["scpi", "Les SCPI : des loyers sans gestion"],
+              ["lmnp", "Le LMNP : louer un meublé en nom propre"],
+              ["comparer", "Les trois placements côte à côte"],
+              ["articuler", "Avec un PER ou une société d'exercice"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
           />
 
-          <Definition terme="Épargne hors enveloppe retraite">
-            placements qui ne sont pas fiscalement dédiés à la retraite, comme l'assurance-vie, les parts de SCPI ou un bien en location meublée, et dont l'épargnant décide librement de l'usage et du moment de sortie.
+          <Definition terme="Épargne hors PER">
+            placements qui ne sont pas fiscalement dédiés à la retraite, comme l'assurance-vie, les parts de SCPI ou un bien en location meublée. Vous décidez de leur usage et du moment de la sortie.
           </Definition>
 
-          <h2 id="pourquoi">Pourquoi compléter sa retraite hors enveloppe retraite ?</h2>
+          <h2 id="pourquoi">Pourquoi épargner en dehors du PER ?</h2>
           <Reponse>
-            Les pensions d'un libéral dépendent de sa caisse et de ses revenus passés, et peuvent représenter une part modeste du revenu d'activité. Une épargne personnelle permet d'ajouter une ressource, de garder des fonds disponibles avant la retraite et de préparer la transmission, sans lier toute la somme à l'âge de départ.
+            Parce que le PER bloque l'argent jusqu'à la retraite, sauf exceptions. Or un libéral peut avoir besoin de fonds avant, et sa pension, qui dépend de sa caisse et de ses revenus passés, peut ne représenter qu'une part modeste de son revenu d'activité. Une épargne libre répond aux deux, et se transmet.
           </Reponse>
           <p>
-            Le taux de remplacement varie fortement selon la profession et la carrière : voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" /> pour situer l'ordre de grandeur. Le PER est le dispositif dédié, avec déduction à l'entrée dans des plafonds : il est présenté dans <LienPL slug="per-madelin-liberaux" />. L'épargne hors enveloppe retraite s'ajoute à ces briques, avec des règles de disponibilité et de fiscalité différentes. Le guide <Link to="/guide/completer-sa-retraite-sans-per">compléter sa retraite sans PER</Link> en détaille les logiques générales.
+            L'écart entre pension et revenu varie beaucoup d'une profession et d'une carrière à l'autre : la page <LienPL slug="pension-moyenne-taux-remplacement-liberaux" /> donne des repères. Le PER garde un avantage que les autres n'ont pas, la déduction des versements dans certains plafonds (voir <LienPL slug="per-madelin-liberaux" />). Si vous ne voulez pas de PER du tout, lisez plutôt <Link to="/guide/completer-sa-retraite-sans-per">compléter sa retraite sans PER</Link>.
           </p>
 
-          <h2 id="assurance-vie">Quel rôle pour l'assurance-vie ?</h2>
+          <h2 id="assurance-vie">L'assurance-vie : une réserve disponible</h2>
           <Reponse>
-            L'assurance-vie sert de réserve disponible : les sommes peuvent être retirées à tout moment, avec une fiscalité de rachat qui s'allège après huit ans. Elle sert aussi à transmettre, car les capitaux versés à un bénéficiaire désigné bénéficient d'un cadre successoral spécifique. Selon les supports choisis, le capital peut fluctuer.
+            Vous pouvez retirer l'argent à tout moment, et l'impôt sur les gains s'allège après huit ans. C'est aussi un outil de transmission : les capitaux versés au bénéficiaire que vous avez désigné suivent des règles successorales à part. Le capital peut varier, à la hausse comme à la baisse, selon les supports choisis.
           </Reponse>
           <p>
-            Un contrat peut contenir un fonds en euros, dont le capital est garanti par l'assureur dans les conditions du contrat, et des unités de compte, exposées aux marchés et sans garantie en capital. Les frais (entrée, gestion, supports) réduisent le résultat : voir <Link to="/guide/combien-coute-une-assurance-vie">combien coûte une assurance-vie</Link> et <Link to="/guide/risques-assurance-vie">les risques de l'assurance-vie</Link>.
+            Un contrat peut contenir un fonds en euros, dont l'assureur garantit le capital dans les conditions du contrat, et des unités de compte, exposées aux marchés et sans garantie en capital. Regardez ensuite les frais d'entrée, de gestion et ceux des supports, qui se déduisent tous du résultat : voir <Link to="/guide/combien-coute-une-assurance-vie">combien coûte une assurance-vie</Link> et <Link to="/guide/risques-assurance-vie">les risques de l'assurance-vie</Link>.
           </p>
           <Tableau
             legende="Assurance-vie : repères fiscaux (barèmes en vigueur à la date de consultation)"
             colonnes={["Point", "Repère"]}
             lignes={[
-              ["Rachat après 8 ans — abattement annuel sur les gains", `${euros(FISCALITE.avAbattementAnnuelSeul)} (personne seule), ${euros(FISCALITE.avAbattementAnnuelCouple)} (couple)`],
+              ["Rachat après 8 ans : abattement annuel sur les gains", `${euros(FISCALITE.avAbattementAnnuelSeul)} (personne seule), ${euros(FISCALITE.avAbattementAnnuelCouple)} (couple)`],
               ["Taux d'impôt sur les gains après 8 ans", `${pct(FISCALITE.avTauxReduitApres8Ans)} jusqu'à ${euros(AV_RACHAT.seuilPrimesTauxReduit)} de primes versées, ${pct(FISCALITE.pfuIR)} au-delà`],
               ["Prélèvements sociaux sur les gains", pct(ps)],
               ["Transmission : abattement par bénéficiaire (primes versées avant 70 ans)", euros(TRANSMISSION.abattementSuccessionAvParBeneficiaire)],
@@ -65,37 +65,37 @@ export default function GuideAssuranceVieScpiLmnp() {
             ]}
           />
           <p>
-            Seule la part de gains d'un rachat est imposée. Ces taux, abattements et prélèvements sociaux sont ceux en vigueur à la date de consultation (décembre 2026) : ils peuvent être modifiés par une loi de finances ou de financement de la Sécurité sociale et se reconfirment sur service-public.gouv.fr avant tout rachat. Les règles précises (primes avant ou après le 27 septembre 2017, option pour le prélèvement forfaitaire, acompte) sont détaillées dans notre guide sur le <Link to="/guide/rachat-partiel-assurance-vie-imposition">rachat partiel d'une assurance-vie</Link>.
+            Quand vous retirez de l'argent, seule la part de gains est imposée. Les chiffres du tableau sont ceux de décembre 2026, et une loi de finances ou de financement de la Sécurité sociale peut les changer. Pour les cas particuliers (primes avant ou après le 27 septembre 2017, option pour le prélèvement forfaitaire, acompte), voir notre guide sur le <Link to="/guide/rachat-partiel-assurance-vie-imposition">rachat partiel d'une assurance-vie</Link>.
           </p>
 
-          <h2 id="scpi">Quel rôle pour les SCPI ?</h2>
+          <h2 id="scpi">Les SCPI : des loyers sans gestion</h2>
           <Reponse>
-            Une SCPI permet de détenir indirectement de l'immobilier d'entreprise ou de santé sans le gérer, et de percevoir des revenus issus des loyers. Le capital n'est pas garanti, le prix de la part varie et la revente peut demander du temps. Le revenu dépend des loyers encaissés et n'est pas garanti.
+            Vous achetez des parts d'une société qui possède des bureaux, des commerces ou des établissements de santé, et vous recevez une partie des loyers. Vous n'avez rien à gérer. En contrepartie, le prix de la part peut baisser, le revenu suit les loyers encaissés, et la revente peut demander du temps.
           </Reponse>
           <p>
-            Selon l'ASPIM, le taux de distribution moyen des SCPI a été de {pct(M.tauxDistribution2025)} en 2025, alors que le prix de part moyen a varié de {pct(M.variationPrixPart2025)} sur la même année. Un taux de distribution passé n'indique pas le revenu futur. Fin 2025, {M.partsEnAttente2025Md.toLocaleString("fr-FR")} milliards d'euros de parts, soit {pct(M.partsEnAttente2025Pct)} de la capitalisation, étaient en attente de retrait : un rappel que la liquidité n'est pas immédiate. Les frais de souscription, cités par l'AMF entre {pct(M.fraisSouscriptionAmfMin)} et {pct(M.fraisSouscriptionAmfMax)} pour les SCPI classiques, pèsent sur la durée de détention nécessaire.
+            L'année 2025 montre les deux faces du placement. Selon l'ASPIM, les SCPI ont distribué {pct(M.tauxDistribution2025)} en moyenne, pendant que le prix de part moyen variait de {pct(M.variationPrixPart2025)}. Fin 2025, {M.partsEnAttente2025Md.toLocaleString("fr-FR")} milliards d'euros de parts, soit {pct(M.partsEnAttente2025Pct)} de la capitalisation, étaient en attente de retrait. Un taux de distribution passé n'indique pas le revenu futur. Ajoutez les frais de souscription, que l'AMF situe entre {pct(M.fraisSouscriptionAmfMin)} et {pct(M.fraisSouscriptionAmfMax)} pour les SCPI classiques : il faut garder ses parts longtemps pour les amortir.
           </p>
           <p>
-            Les revenus sont imposés comme des revenus fonciers, et les parts peuvent relever de l'IFI selon le patrimoine. Voir <Link to="/guide/scpi-preparer-sa-retraite">les SCPI pour préparer sa retraite</Link>, <Link to="/guide/scpi-fiscalite-revenus-plus-values">leur fiscalité</Link> et <Link to="/guide/comment-choisir-une-scpi-checklist">la checklist pour les analyser</Link>.
+            Les loyers sont imposés comme des revenus fonciers, et les parts peuvent relever de l'IFI selon le patrimoine. Avant d'acheter, passez une SCPI au crible de <Link to="/guide/comment-choisir-une-scpi-checklist">notre checklist</Link>. Deux autres guides complètent le sujet : <Link to="/guide/scpi-preparer-sa-retraite">les SCPI pour préparer sa retraite</Link> et <Link to="/guide/scpi-fiscalite-revenus-plus-values">leur fiscalité</Link>.
           </p>
 
-          <h2 id="lmnp">Quel rôle pour le LMNP ?</h2>
+          <h2 id="lmnp">Le LMNP : louer un meublé en nom propre</h2>
           <Reponse>
-            Le LMNP consiste à louer un logement meublé en nom propre pour en tirer un revenu, avec un régime fiscal propre aux locations meublées. Il suppose de gérer ou de déléguer le bien, et expose à la vacance, aux travaux et à une variation du prix de revente. Le loyer n'est pas garanti.
+            Vous louez un logement meublé en votre nom et percevez un loyer, avec un régime fiscal propre à la location meublée. Il faut gérer le bien ou payer quelqu'un pour le faire. Un mois sans locataire, des travaux ou une revente sous le prix d'achat restent à votre charge.
           </Reponse>
           <p>
-            Le loueur est professionnel (LMP) lorsque ses recettes annuelles dépassent {euros(L.seuilRecettesLmp)} et excèdent les autres revenus d'activité du foyer ; tant que l'une de ces deux conditions n'est pas remplie, il reste non professionnel (LMNP). Pour un libéral dont l'activité génère déjà des revenus élevés, la position par rapport à ces seuils est à vérifier chaque année, avec l'administration fiscale ou un expert-comptable.
+            Vous devenez loueur professionnel (LMP) lorsque vos recettes annuelles dépassent {euros(L.seuilRecettesLmp)} et excèdent les autres revenus d'activité du foyer. Tant que l'une de ces deux conditions manque, vous restez non professionnel (LMNP). Tant que votre cabinet vous rapporte plus que vos loyers, la seconde n'est pas remplie. La question se repose l'année où votre revenu d'activité baisse, par exemple au moment du départ. Vérifiez chaque année avec votre expert-comptable ou l'administration fiscale.
           </p>
           <p>
-            Depuis la loi de finances pour 2025 (article 84), les amortissements déduits sont réintégrés dans le calcul de la plus-value lors de la revente des biens loués meublés non professionnels, ce qui modifie l'intérêt fiscal de l'amortissement. Voir <Link to="/guide/lmnp-reforme-amortissement-plus-value">la réforme de l'amortissement LMNP</Link>, <Link to="/guide/lmnp-risques">les risques du LMNP</Link> et <Link to="/guide/scpi-ou-lmnp-pour-completer-sa-retraite">SCPI ou LMNP pour compléter sa retraite</Link>.
+            L'amortissement a perdu une partie de son intérêt. Depuis la loi de finances pour 2025 (article 84), les amortissements déduits sont réintégrés dans le calcul de la plus-value lors de la revente d'un bien loué en LMNP : voir <Link to="/guide/lmnp-reforme-amortissement-plus-value">la réforme de l'amortissement LMNP</Link>. Lisez aussi <Link to="/guide/lmnp-risques">les risques du LMNP</Link>, et <Link to="/guide/scpi-ou-lmnp-pour-completer-sa-retraite">SCPI ou LMNP pour compléter sa retraite</Link> si vous hésitez entre les deux.
           </p>
 
-          <h2 id="comparer">Comment comparer liquidité, transmission, revenus et risques ?</h2>
+          <h2 id="comparer">Les trois placements côte à côte</h2>
           <Reponse>
-            On compare quatre critères : la disponibilité des fonds, la transmission, la nature des revenus et les risques. L'assurance-vie est la plus disponible et dispose d'un cadre successoral dédié ; les SCPI et le LMNP produisent des loyers, mais leur revente est plus lente. Chaque support peut perdre de la valeur.
+            L'assurance-vie est la plus disponible et la seule des trois à offrir un cadre successoral dédié. Les SCPI et le LMNP versent des loyers sans que vous ayez à entamer le capital, mais il faut du temps pour revendre. La valeur des trois peut baisser, et la gestion la plus lourde est celle du meublé.
           </Reponse>
           <Tableau
-            legende="Rôle indicatif de chaque support (lecture générale, hors situation individuelle)"
+            legende="Assurance-vie, SCPI et LMNP : comparaison générale"
             colonnes={["", "Assurance-vie", "SCPI", "LMNP"]}
             lignes={[
               ["Liquidité", "Retraits possibles à tout moment (délai de traitement de l'assureur)", "Revente des parts selon le marché, délai variable", "Vente d'un bien : plusieurs mois, frais de cession"],
@@ -106,23 +106,25 @@ export default function GuideAssuranceVieScpiLmnp() {
             ]}
           />
           <p>
-            Les opposer est rarement pertinent : la place de chacun dépend de l'horizon, du besoin de disponibilité et de la fiscalité du foyer. Voir le <LienPL slug="comparatif-per-assurance-vie-scpi-liberaux" /> et la <Link to="/guide/per-assurance-vie-pea-scpi-capitaliser-matrice-de-decision">matrice de décision PER, assurance-vie, PEA, SCPI</Link>.
+            On peut en détenir plusieurs. La répartition se décide selon la date à laquelle vous aurez besoin de l'argent, la part que vous voulez garder disponible et la fiscalité de votre foyer. Pour comparer avec le PER et le PEA, voir le <LienPL slug="comparatif-per-assurance-vie-scpi-liberaux" /> et la <Link to="/guide/per-assurance-vie-pea-scpi-capitaliser-matrice-de-decision">matrice de décision PER, assurance-vie, PEA, SCPI</Link>.
           </p>
 
-          <h2 id="articuler">Comment articuler ces supports avec le PER et la société d'exercice ?</h2>
+          <h2 id="articuler">Avec un PER ou une société d'exercice</h2>
           <Reponse>
-            Selon la situation, on distingue l'épargne déductible mais bloquée, le PER, et l'épargne disponible, l'assurance-vie. La société d'exercice ajoute une question : placer ou non des liquidités dans la structure. Elle change la rémunération, la fiscalité et la sortie du dirigeant, et se traite avec l'expert-comptable.
+            Le PER reçoit l'argent que vous acceptez de bloquer en échange de la déduction, l'assurance-vie celui que vous voulez garder sous la main. Si vous exercez en société, vous pouvez aussi vous demander s'il faut placer la trésorerie dans la structure. Ce choix touche à votre rémunération : voyez-le avec l'expert-comptable.
           </Reponse>
           <p>
-            Pour un libéral proche de la cession ou du départ, le produit de la cession pose une question de remploi : voir <LienPL slug="transmission-cabinet-patientele-retraite" />. Les choix de rémunération et de dividendes de la structure sont abordés dans <LienPL slug="societe-exercice-selarl-sasu-retraite" />. Un <LienPL slug="offre-bilan-retraite-professions-liberales" /> permet de situer l'ensemble avant toute décision ; le <Link to="/bilan-retraite">bilan retraite</Link> et le <Link to="/simulateur-retraite">simulateur retraite</Link> offrent un premier repère, et le <Link to="/professions-liberales">hub des professions libérales</Link> regroupe les guides par caisse.
+            La question devient pressante quand vous vendez votre cabinet et qu'il faut placer le prix de vente : voir <LienPL slug="transmission-cabinet-patientele-retraite" />. Les choix entre rémunération et dividendes sont traités dans <LienPL slug="societe-exercice-selarl-sasu-retraite" />.
+          </p>
+          <p>
+            Pour un premier chiffre, utilisez le <Link to="/simulateur-retraite">simulateur retraite</Link> ou le <Link to="/bilan-retraite">bilan retraite</Link>. Le <LienPL slug="offre-bilan-retraite-professions-liberales" /> permet de regarder l'ensemble avant de décider, et la page <Link to="/professions-liberales">Retraite des professions libérales</Link> regroupe les guides par caisse.
           </p>
 
           <ARetenir
             points={[
-              "Cette épargne complète les pensions de la caisse et le PER, elle ne les remplace pas.",
-              "Assurance-vie, SCPI et LMNP n'offrent aucun revenu garanti : capital et revenus peuvent varier à la baisse.",
-              "Chaque support joue un rôle différent (disponibilité, transmission, loyers) et comporte des frais et une fiscalité propres.",
-              "La répartition dépend de la situation de chacun : ce guide n'est pas un conseil personnalisé.",
+              "Assurance-vie pour garder l'argent accessible et transmettre, SCPI ou LMNP pour percevoir des loyers en acceptant une revente lente.",
+              "Le capital et les revenus peuvent baisser, sauf sur un fonds en euros, garanti par l'assureur dans les conditions du contrat.",
+              "Ces placements s'ajoutent à la pension de votre caisse, ils ne la remplacent pas.",
             ]}
           />
           <EncadreConformitePL />

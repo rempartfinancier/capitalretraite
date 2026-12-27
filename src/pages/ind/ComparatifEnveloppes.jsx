@@ -24,24 +24,24 @@ export default function ComparatifEnveloppes() {
     <>
       <EnTeteInd
         h1={meta.h1 || meta.title}
-        sub="Quatre enveloppes lues critère par critère : déduction, fiscalité, disponibilité, risque, frais et transmission. Sans classement, sans promesse de rendement."
+        sub="Quatre façons d'épargner pour sa retraite quand on est à son compte, comparées sur la déduction, l'impôt de sortie, la disponibilité, le risque, les frais et la transmission."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            Pour un indépendant (TNS), le PER est la seule enveloppe encore proposée qui permet de déduire ses versements ; le Madelin n'existe
-            plus que pour les contrats ouverts avant le {PL_S11.dateFermetureMadelin}. L'assurance-vie et la SCPI n'offrent pas de déduction,
-            mais diffèrent par la disponibilité, le risque, les frais et la transmission. Aucune n'est « la meilleure » : chacune répond à un
-            besoin différent. Sources officielles consultées en {C.dateConsultation}.
+            Pour un indépendant (TNS), le PER est aujourd'hui le seul des quatre que l'on puisse ouvrir en déduisant ses versements. Le Madelin n'existe
+plus que pour les contrats ouverts avant le {PL_S11.dateFermetureMadelin}. L'assurance-vie et la SCPI ne donnent droit à aucune déduction :
+la première laisse l'épargne disponible, la seconde apporte des loyers et se revend moins facilement. Sources officielles consultées
+en {C.dateConsultation}.
           </EnBref>
           <Sommaire
             items={[
-              ["criteres", "Quels critères comparer ?"],
-              ["entree-sortie", "Fiscalité à l'entrée et à la sortie"],
+              ["criteres", "Les six critères de comparaison"],
+              ["entree-sortie", "L'impôt à l'entrée et à la sortie"],
               ["liquidite-risque", "Disponibilité, risque et frais"],
-              ["transmission", "Et pour la transmission ?"],
-              ["per-ou-av", "PER ou assurance-vie : en quoi diffèrent-ils ?"],
-              ["pour-qui", "Pour qui, pour qui pas ?"],
+              ["transmission", "Ce qui revient aux héritiers"],
+["per-ou-av", "PER ou assurance-vie : la différence"],
+["pour-qui", "À qui convient chaque placement"],
               ["statut", "Ce que change le statut d'indépendant"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
@@ -57,27 +57,26 @@ export default function ComparatifEnveloppes() {
             dirigeant assimilé salarié (président de SAS ou de SASU) relève d'un autre régime, avec d'autres règles de déduction.
           </Definition>
 
-          <h2 id="criteres">Quels critères comparer entre PER, Madelin, assurance-vie et SCPI ?</h2>
-          <Reponse>
-            Six critères structurent la comparaison : la déduction fiscale à l'entrée, la fiscalité à la sortie, la disponibilité de l'épargne,
-            le risque, les frais et la transmission. Aucune enveloppe ne l'emporte sur tous : un avantage à l'entrée se paie souvent par un
-            blocage ou une taxation à la sortie. Les tableaux suivants les mettent en regard sans les hiérarchiser.
-          </Reponse>
+          <h2 id="criteres">PER, Madelin, assurance-vie et SCPI : les six critères de comparaison</h2>
+<Reponse>
+Nous comparons la déduction à l'entrée, l'impôt à la sortie, la disponibilité de l'épargne, le risque, les frais et la transmission.
+Aucun des quatre placements ne l'emporte partout : une déduction à l'entrée se paie souvent par un blocage ou un impôt à la sortie.
+Les tableaux ci-dessous les présentent côte à côte, sans classement.
+</Reponse>
           <p>
-            Cette page présente des règles générales en {C.dateConsultation}. Elle ne tient pas compte de votre bénéfice, de votre statut ni de votre
-            patrimoine : les hypothèses de chaque exemple sont affichées, et aucun rendement n'est promis. Le Madelin n'est plus souscriptible
-            depuis le {PL_S11.dateFermetureMadelin} : la colonne correspondante ne concerne que les contrats déjà ouverts (voir{" "}
+            Les règles sont celles en vigueur en {C.dateConsultation}, et chaque exemple affiche ses hypothèses. La colonne Madelin ne vous concerne que
+si vous détenez déjà un contrat, puisqu'on ne peut plus en souscrire depuis le {PL_S11.dateFermetureMadelin} (voir{" "}
             <LienInd slug="per-madelin-tns-independants" />).
           </p>
 
-          <h2 id="entree-sortie">Quelle fiscalité à l'entrée et à la sortie pour chaque enveloppe ?</h2>
-          <Reponse>
-            Seul le PER, et le Madelin déjà ouvert, permet de déduire les versements du revenu imposable, dans la limite d'un plafond. En
-            contrepartie, la sortie est taxée. L'assurance-vie et la SCPI n'offrent aucune déduction : leur fiscalité porte sur les gains à la
-            sortie ou sur les revenus perçus, selon des règles propres à chacune.
-          </Reponse>
+          <h2 id="entree-sortie">L'impôt à l'entrée et à la sortie</h2>
+<Reponse>
+Seuls le PER et le Madelin déjà ouvert permettent de déduire les versements du revenu imposable, dans la limite d'un plafond. En
+contrepartie, la sortie est taxée. Avec l'assurance-vie et la SCPI, rien n'est déduit : l'impôt porte sur les gains au moment du
+retrait pour l'une, sur les loyers perçus et la plus-value pour l'autre.
+</Reponse>
           <Tableau
-            legende={`Fiscalité — règles générales, lues en ${C.dateConsultation} ; les conditions exactes dépendent du contrat et de la situation`}
+            legende={`Fiscalité : règles générales, lues en ${C.dateConsultation} ; les conditions exactes figurent dans chaque contrat`}
             colonnes={["Critère", "PER individuel", "Madelin existant", "Assurance-vie", "SCPI en direct"]}
             lignes={[
               [
@@ -104,22 +103,20 @@ export default function ComparatifEnveloppes() {
             ]}
           />
           <p>
-            Pour un PER, la déduction est un report d'imposition plus qu'un gain acquis : elle dépend de la tranche marginale d'imposition au moment
-            du versement, puis de celle de la sortie. Exemple illustratif, aux hypothèses affichées : pour un versement de {euros(ex.versement)} déduit
-            à une tranche de {ex.tmiEntree} %, l'impôt de l'année baisse de {euros(economie)} ; si la sortie du capital est ensuite taxée à{" "}
-            {ex.tmiSortie} %, elle représente {euros(impotSortie)} d'impôt sur ce versement, hors gains. Ce n'est ni une projection ni un cas réel.
-            Le calcul du plafond d'un indépendant est détaillé dans <LienInd slug="deduction-fiscale-retraite-independants" />. Fiscalité, taux et
-            conditions pouvant évoluer, vérifiez-les à la date de votre opération.
+            La déduction du PER reporte l'impôt. Ce que vous y gagnez vient de l'écart entre votre tranche marginale au moment du versement et celle
+de la sortie. Prenons un versement de {euros(ex.versement)} déduit à une tranche de {ex.tmiEntree} %, l'impôt de l'année baisse de {euros(economie)} ; si la sortie du capital est ensuite taxée à{" "}
+            {ex.tmiSortie} %, elle représente {euros(impotSortie)} d'impôt sur ce versement, hors gains. L'exemple est fictif. Avec la même tranche à l'entrée et à la sortie, l'écart disparaît. Le calcul du plafond d'un indépendant est
+détaillé dans <LienInd slug="deduction-fiscale-retraite-independants" />.
           </p>
 
-          <h2 id="liquidite-risque">Que comparer côté disponibilité, risque et frais ?</h2>
-          <Reponse>
-            L'assurance-vie reste en principe disponible ; le PER et le Madelin sont bloqués jusqu'à la retraite hors cas légaux ou contractuels ;
-            la SCPI dépend d'une revente dont le délai et le prix ne sont pas garantis. Chaque enveloppe comporte des risques propres (perte en
-            capital, baisse du prix des parts) et des frais qui réduisent le résultat.
-          </Reponse>
+          <h2 id="liquidite-risque">Disponibilité, risque et frais</h2>
+<Reponse>
+L'assurance-vie peut en principe être rachetée à tout moment. Le PER et le Madelin restent bloqués jusqu'à la retraite, hors cas légaux ou
+contractuels. Pour récupérer l'argent d'une SCPI, il faut revendre ses parts, sans garantie de délai ni de prix. Tous
+supportent des frais, et tous peuvent faire perdre du capital, à des degrés différents.
+</Reponse>
           <Tableau
-            legende="Disponibilité, risque et frais — à comparer contrat par contrat ; les chiffres de marché de la SCPI sont des moyennes sectorielles"
+            legende="Disponibilité, risque et frais ; les chiffres de marché de la SCPI sont des moyennes du secteur"
             colonnes={["Critère", "PER individuel", "Madelin existant", "Assurance-vie", "SCPI en direct"]}
             lignes={[
               [
@@ -146,77 +143,75 @@ export default function ComparatifEnveloppes() {
             ]}
           />
           <p>
-            Les performances passées ne préjugent pas des performances futures. Les chiffres du secteur des SCPI sont des moyennes : ils ne disent rien
-            de la SCPI que vous détiendriez. Une SCPI peut aussi être logée dans un contrat d'assurance-vie ou un PER, ce qui change la fiscalité et la
+            La moyenne du secteur ne dit rien de la SCPI que vous achèteriez : lisez son propre document d'informations clés. Une SCPI peut aussi être logée dans un contrat d'assurance-vie ou un PER, ce qui change la fiscalité et la
             disponibilité : voir <LienInd slug="assurance-vie-scpi-lmnp-independants" />, qui traite aussi du LMNP.
           </p>
 
-          <h2 id="transmission">Comment ces enveloppes sont-elles transmises ?</h2>
-          <Reponse>
-            L'assurance-vie bénéficie d'un régime propre : pour les primes versées jusqu'à 70 ans, un abattement par bénéficiaire s'applique avant
-            taxation. Les parts de SCPI entrent dans la succession selon le droit commun. Le PER et le Madelin suivent un régime qui dépend de la
-            nature du contrat et de la date du décès ; le contrat précise les modalités.
-          </Reponse>
+          <h2 id="transmission">Ce qui revient aux héritiers</h2>
+<Reponse>
+L'assurance-vie a son propre régime : sur les primes versées jusqu'à 70 ans, chaque bénéficiaire profite d'un abattement avant toute
+taxation. Les parts de SCPI entrent dans la succession selon le droit commun. Pour le PER et le Madelin, le régime dépend de la nature du
+contrat et de la date du décès.
+</Reponse>
           <p>
             Pour l'assurance-vie, l'abattement est de {euros(IND_S15.avDecesAbattementParBeneficiaire)} par bénéficiaire pour les primes versées
             jusqu'à 70 ans, et de {euros(IND_S15.avDecesAbattementApres70Ans)} au total pour l'ensemble des bénéficiaires sur les primes versées
-            après 70 ans (service-public.gouv.fr, fiche F22414). La désignation du bénéficiaire reste libre dans la clause du contrat. Pour le
-            PER, la situation varie selon qu'il s'agit d'un PER assurantiel ou d'un PER compte-titres et selon que le décès intervient avant ou
-            après le début de la sortie : le contrat ou un notaire permet de la vérifier.
+            après 70 ans (service-public.gouv.fr, fiche F22414). Vous désignez librement le bénéficiaire dans la clause du contrat. Pour le PER, tout change selon qu'il s'agit d'un PER assurantiel ou d'un
+PER compte-titres, et selon que le décès intervient avant ou après le début de la sortie. Votre notaire peut vous le préciser, contrat
+en main.
           </p>
 
-          <h2 id="per-ou-av">PER ou assurance-vie : en quoi diffèrent-ils vraiment ?</h2>
-          <Reponse>
-            Le PER échange de la disponibilité contre une déduction à l'entrée, reprise à la sortie ; l'assurance-vie conserve la disponibilité mais
-            n'offre aucune déduction. Le PER s'adresse à une épargne dédiée à la retraite, avec une déduction d'autant plus sensible que la tranche
-            d'imposition est élevée ; l'assurance-vie, à une épargne dont l'usage reste ouvert.
-          </Reponse>
-          <p>
-            Cette lecture est générale : elle ne vaut pas recommandation. Pour un indépendant aux revenus irréguliers, un PER pèse sur la trésorerie
-            parce qu'il est bloqué ; une assurance-vie pèse sur la fiscalité du revenu parce qu'elle n'est pas déductible. Notre guide{" "}
+          <h2 id="per-ou-av">PER ou assurance-vie : la différence</h2>
+<Reponse>
+Avec le PER, vous obtenez une déduction à l'entrée, reprise à la sortie, et vous renoncez à disposer de l'argent avant la retraite. Avec
+l'assurance-vie, vous gardez l'accès à votre épargne, sans déduction. Le PER est surtout intéressant dans une tranche
+d'imposition élevée, pour une somme que vous réservez à la retraite.
+</Reponse>
+<p>
+Quand les revenus sont irréguliers, le blocage du PER est un vrai sujet : l'argent versé une bonne année ne pourra pas renflouer la
+trésorerie l'année suivante. L'assurance-vie évite ce problème, mais ne réduit pas l'impôt sur le bénéfice. Notre guide{" "}
             <Link to="/guide/per-vs-assurance-vie-retraite">PER vs assurance-vie</Link> et son prolongement{" "}
             <Link to="/guide/per-ou-assurance-vie-selon-age-et-tmi">selon l'âge et la TMI</Link> détaillent des cas chiffrés, avec leurs hypothèses.
           </p>
 
-          <h2 id="pour-qui">Pour qui, pour qui pas : comment lire chaque enveloppe ?</h2>
-          <Reponse>
-            Chaque enveloppe correspond à un besoin : déduire des versements pour préparer la retraite (PER), conserver un contrat ancien
-            (Madelin), garder une épargne disponible et transmissible (assurance-vie), obtenir des revenus fonciers sans gérer de bien (SCPI). Elle
-            devient moins adaptée quand ce besoin n'est pas le sien ou que la contrepartie est difficile à supporter.
-          </Reponse>
+          <h2 id="pour-qui">À qui convient chaque placement</h2>
+<Reponse>
+Le PER sert à déduire des versements pour préparer la retraite. L'assurance-vie garde une épargne disponible et facile à transmettre.
+La SCPI procure des revenus fonciers sans bien à gérer. Quant au Madelin, la question est de conserver ou non un contrat
+ancien. Le tableau indique aussi les cas où chacun convient mal.
+</Reponse>
           <Tableau
-            legende="Lecture générale, sans classement ni conseil personnalisé"
-            colonnes={["Enveloppe", "Peut répondre à un besoin de…", "Moins adaptée si…"]}
+            legende="Lecture générale, sans classement"
+colonnes={["Placement", "Utile pour…", "Peu adapté si…"]}
             lignes={[
               ["PER individuel", "réduire l'impôt d'une année à forte imposition, constituer une épargne dédiée à la retraite", "l'épargne peut être nécessaire avant la retraite hors cas légaux, ou si l'imposition actuelle est faible"],
-              ["Madelin existant", "conserver un contrat ancien, éventuellement avec des garanties ou une ancienneté appréciées", "le contrat est coûteux ou peu flexible : une comparaison avec un PER se justifie, sans transfert automatique"],
+              ["Madelin existant", "conserver un contrat ancien, éventuellement pour ses garanties ou son ancienneté", "le contrat est coûteux ou peu souple : comparez-le à un PER avant de décider d'un transfert"],
               ["Assurance-vie", "disposer d'une épargne disponible, organiser une transmission, diversifier les supports", "on attend un avantage fiscal à l'entrée, ou on ne supporte pas le risque de perte sur les unités de compte"],
               ["SCPI", "obtenir des revenus fonciers sans gérer de bien, mutualiser le risque locatif", "on a besoin de liquidité, on ne supporte pas la variation du prix de part, ou la fiscalité des revenus fonciers pèse déjà lourd"],
             ]}
           />
 
-          <h2 id="statut">Qu'est-ce qui change pour un indépendant par rapport à un salarié ?</h2>
-          <Reponse>
-            Un indépendant tire la plus grande part de son revenu et de son patrimoine de la même entreprise, ses revenus sont souvent irréguliers,
-            et son statut modifie la déduction possible : le plafond du PER d'un travailleur non salarié repose sur son bénéfice, avec un complément
-            de {IND_S09.complementTnsPct} % entre 1 et {PER_PLAFOND.multiplePassMaximum} fois le plafond de la sécurité sociale.
-          </Reponse>
+          <h2 id="statut">Ce que change le statut d'indépendant</h2>
+<Reponse>
+Un indépendant tire la plus grande part de son revenu et de son patrimoine de la même entreprise, et ses bénéfices sont souvent irréguliers. Son plafond
+de PER se calcule sur son bénéfice, avec un complément de {IND_S09.complementTnsPct} % entre 1 et {PER_PLAFOND.multiplePassMaximum} fois le
+plafond de la sécurité sociale, dont un salarié ne bénéficie pas.
+</Reponse>
           <p>
             Le plafond de déduction a un plancher, égal à {PER_PLAFOND.tauxPlancherPass} % du plafond de la sécurité sociale de l'année précédente
             ({euros(plancher)} pour les versements 2026), et le plafond non utilisé peut, sous conditions, être reporté sur les années suivantes ; la durée et les modalités du report se lisent au BOFiP (BOI-IR-BASE-20-50-20 et
             BOI-IR-BASE-20-50-30). Pour un gérant ou un dirigeant qui se rémunère en salaire et en dividendes, le mode de rémunération change l'assiette :
-            voir <LienInd slug="salaire-dividendes-retraite-dirigeant" />. Le niveau de pension obligatoire, qu'une épargne facultative
-            complète sans le remplacer, se situe dans <LienInd slug="pension-moyenne-taux-remplacement-independants" />. Pour situer votre propre
-            situation, notre <Link to="/simulateur-retraite">simulateur retraite</Link> offre un premier ordre de grandeur, et{" "}
-            <LienInd slug="offre-bilan-retraite-independants" /> décrit un bilan complet.
+            voir <LienInd slug="salaire-dividendes-retraite-dirigeant" />. Avant de choisir un placement, regardez ce que versera votre régime obligatoire : c'est l'objet de{" "}
+<LienInd slug="pension-moyenne-taux-remplacement-independants" />. Notre <Link to="/simulateur-retraite">simulateur retraite</Link> donne
+ensuite un premier chiffre à partir de vos revenus, et <LienInd slug="offre-bilan-retraite-independants" /> décrit un bilan complet.
           </p>
 
           <ARetenir
             points={[
-              `Le PER est la seule enveloppe proposée aujourd'hui qui déduit les versements ; le Madelin n'est plus souscriptible depuis le ${PL_S11.dateFermetureMadelin}.`,
-              "Ce que l'on gagne à l'entrée (déduction) se paie par le blocage et la fiscalité à la sortie ; l'assurance-vie, disponible, n'offre pas de déduction.",
-              "La SCPI relève d'un risque immobilier et d'une liquidité limitée ; aucun rendement n'est garanti, et les frais comptent.",
-              "Aucun classement universel : le choix dépend du statut, du bénéfice, de la retraite obligatoire acquise, de l'horizon et du besoin de liquidité.",
+              `Pour déduire de nouveaux versements, il reste le PER : le Madelin n'est plus souscriptible depuis le ${PL_S11.dateFermetureMadelin}.`,
+"La déduction du PER se paie par le blocage de l'épargne et l'impôt à la sortie.",
+"La SCPI expose au marché immobilier : loyers variables, prix de part qui peut baisser, revente parfois lente.",
+"Partez de votre tranche d'imposition, de la date à laquelle vous aurez besoin de l'argent et de la pension déjà acquise.",
             ]}
           />
           <EncadreConformiteInd />

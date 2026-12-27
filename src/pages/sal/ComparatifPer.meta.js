@@ -7,20 +7,20 @@ export default {
   h1: "PER individuel, PER collectif, PER obligatoire : le comparatif",
   label: "Comparatif PER individuel, collectif, obligatoire",
   resume:
-    "Comparatif factuel, critère par critère, des trois formes de PER d'un salarié (individuel, collectif, obligatoire article 83), sans classement ni conseil personnalisé.",
+    "Les trois PER d'un salarié (individuel, collectif, obligatoire article 83) comparés critère par critère : qui verse, ce qui se déduit, comment on sort et ce qui se transfère.",
   datePublished: "2026-12-06",
   faq: [
     {
       q: "Quelle différence entre PER individuel, PER collectif et PER obligatoire ?",
-      a: "Le PER individuel est ouvert à titre personnel, avec des versements volontaires. Le PER collectif est proposé par l'entreprise et reçoit épargne salariale et abondement. Le PER obligatoire, successeur de l'article 83, est alimenté par des cotisations imposées à une catégorie de salariés. Les règles de sortie et de déblocage diffèrent selon l'origine des sommes.",
+      a: "Le PER individuel est ouvert et alimenté par vous. Le PER collectif est proposé par l'entreprise et reçoit épargne salariale et abondement. Le PER obligatoire, successeur de l'article 83, est financé par des cotisations imposées à une catégorie de salariés. La sortie et les déblocages dépendent ensuite de l'origine des sommes.",
     },
     {
       q: "Peut-on avoir plusieurs PER en même temps ?",
-      a: "Oui. Un salarié peut détenir un PER individuel, un PER collectif et être affilié à un PER obligatoire. Ils sont souvent logés dans des contrats distincts, avec leurs propres frais et conditions. Le plafond de déduction des versements volontaires s'apprécie en revanche sur l'ensemble de la situation fiscale du foyer, et non contrat par contrat.",
+      a: "Oui. Un salarié peut détenir un PER individuel, un PER collectif et être affilié à un PER obligatoire. Ce sont souvent des contrats distincts, avec chacun ses frais et ses conditions. Le plafond de déduction des versements volontaires s'apprécie en revanche sur l'ensemble de la situation fiscale du foyer.",
     },
     {
       q: "Quel PER permet de recevoir l'abondement de l'employeur ?",
-      a: "L'abondement de l'employeur est versé dans le cadre de l'épargne salariale, donc sur le PER collectif lorsque l'entreprise en propose un. Il suppose en général un versement du salarié et reste encadré par des plafonds légaux et par le règlement du plan. Un PER individuel ne reçoit pas d'abondement.",
+      a: "Le PER collectif, lorsque l'entreprise en propose un, car l'abondement fait partie de l'épargne salariale. Il suppose en général que le salarié verse aussi, dans des plafonds fixés par la loi et par le règlement du plan. Un PER individuel ne reçoit pas d'abondement.",
     },
     {
       q: "Les versements sur chaque PER sont-ils déductibles ?",
@@ -28,7 +28,7 @@ export default {
     },
     {
       q: "À la retraite, capital ou rente : qui décide ?",
-      a: "Cela dépend de l'origine des sommes. Les versements volontaires et l'épargne salariale peuvent en principe sortir en capital, en rente, ou en combinant les deux. Les cotisations obligatoires sortent en principe en rente viagère. Le contrat et la notice précisent les options réellement ouvertes et leurs conséquences fiscales.",
+      a: "L'origine des sommes. Pour les versements volontaires et l'épargne salariale, vous pouvez en principe choisir le capital, la rente ou un mélange des deux. Les cotisations obligatoires sortent en principe en rente viagère. Le contrat et la notice précisent les options réellement ouvertes et leurs conséquences fiscales.",
     },
     {
       q: "Peut-on débloquer un PER pour acheter sa résidence principale ?",
@@ -40,7 +40,7 @@ export default {
     },
     {
       q: "Quel PER choisir pour préparer sa retraite ?",
-      a: "Il n'y a pas de réponse générale : cette page ne classe pas les PER. Le choix dépend du revenu, de la tranche d'imposition, de l'offre de l'entreprise, des frais, du besoin de liquidité et de l'horizon. Un comparatif des conditions de chaque contrat détenu peut être mené avec un conseiller.",
+      a: "Regardez d'abord si votre entreprise abonde le PER collectif, puis votre tranche d'imposition, qui fixe l'intérêt de la déduction. Comparez ensuite les frais, la date de votre retraite et le besoin éventuel de cet argent avant elle. Le PER obligatoire, lui, ne se choisit pas. Les conditions de chaque contrat détenu peuvent être comparées avec un conseiller.",
     },
   ],
 };

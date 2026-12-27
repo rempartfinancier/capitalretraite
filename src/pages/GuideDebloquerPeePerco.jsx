@@ -69,7 +69,7 @@ export default function GuideDebloquerPeePerco() {
           <p className="sub">
             PEE, PERCO, PER collectif : ce qui est disponible, ce qui reste bloqué, la fiscalité
             de la sortie, la démarche auprès du teneur de compte et la question du transfert. Mis à
-            jour le {E.maj}.
+            jour en {E.maj}.
           </p>
         </div>
       </section>

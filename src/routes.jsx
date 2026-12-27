@@ -494,7 +494,7 @@ const baseRoutesMeta = [
     path: "/guide/cumul-emploi-retraite-comment-ca-marche",
     title: "Cumul emploi-retraite : comment ça marche et quelles limites ?",
     description:
-      "Cumul intégral ou plafonné, cotisations qui ne créent plus de droits, règles propres à chaque régime : le cumul emploi-retraite expliqué simplement, et les erreurs qui coûtent une pension.",
+      "Cumul intégral ou plafonné, nouvelle pension possible depuis 2023, règles qui changent en 2027 : le cumul emploi-retraite expliqué simplement.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],

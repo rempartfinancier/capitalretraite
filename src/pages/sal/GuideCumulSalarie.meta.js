@@ -1,4 +1,4 @@
-import { RETRAITE_PROGRESSIVE_CUMUL as RP } from "../../components/hypotheses.js";
+import { euros, RETRAITE_PROGRESSIVE_CUMUL as RP } from "../../components/hypotheses.js";
 
 export default {
   path: "/salaries/cumul-emploi-retraite-salarie",
@@ -34,7 +34,7 @@ export default {
     },
     {
       q: "Le cumul emploi-retraite permet-il d'acquérir de nouveaux droits ?",
-      a: `Pour les pensions prenant effet avant 2027, les cotisations versées pendant le cumul ne créent pas de nouveaux droits à pension. La fiche F13243 présente des règles différentes pour les pensions à partir de 2027, avec un cumul sans réduction à partir de ${RP.ageCumulLibre} ans. La date d'effet de la pension est donc déterminante.`,
+      a: `Pour les pensions prenant effet avant 2027, en cumul intégral, l'activité peut ouvrir droit à une nouvelle pension, plafonnée à ${euros((RP.pass2026 * RP.tauxPassSecondePension) / 100)} bruts par an en 2026 et obtenue une seule fois par caisse de base ; en cumul plafonné, elle n'ouvre aucun droit. Pour les pensions à partir de 2027, le cumul est sans réduction et ouvre de nouveaux droits à partir de ${RP.ageCumulLibre} ans (fiche F13243).`,
     },
     {
       q: "Faut-il déclarer sa reprise d'activité à la caisse de retraite ?",

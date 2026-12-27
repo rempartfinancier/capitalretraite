@@ -3,16 +3,16 @@ export default {
   type: "guide",
   title: "Assurance-vie, SCPI, LMNP : compléter sa retraite de salarié",
   description:
-    "Assurance-vie, SCPI et LMNP pour un salarié : fonctionnement, fiscalité, frais, liquidité et risques de chaque enveloppe hors PER, avec exemples illustratifs.",
+    "Assurance-vie, SCPI et LMNP pour un salarié : fonctionnement, fiscalité, frais, revente et risques de chaque placement, avec un exemple calculé pour chacun.",
   h1: "Assurance-vie, SCPI, LMNP : compléter sa retraite de salarié",
   label: "Assurance-vie, SCPI, LMNP pour salariés",
   resume:
-    "Les enveloppes hors PER qu'un salarié peut utiliser pour compléter sa retraite : assurance-vie, SCPI et LMNP, avec fiscalité, frais, liquidité et risques.",
+    "Trois façons de compléter sa retraite sans PER. Pour chacune, un exemple calculé, l'impôt, les frais et ce qui peut mal tourner.",
   datePublished: "2026-12-06",
   faq: [
     {
       q: "L'assurance-vie, les SCPI et le LMNP sont-ils des solutions de retraite à part entière ?",
-      a: "Ce sont des placements ou investissements, pas des produits de retraite au sens légal : ils n'ont ni blocage jusqu'à la retraite ni sortie encadrée comme le PER. Un salarié peut les utiliser pour se constituer un capital ou des revenus complémentaires, avec une liquidité et une fiscalité propres à chacun.",
+      a: "Ce sont des placements, pas des produits de retraite au sens légal : l'argent n'est pas bloqué jusqu'à la retraite et la sortie n'est pas encadrée comme sur un PER. Un salarié peut s'en servir pour se constituer un capital ou un revenu en plus de sa pension.",
     },
     {
       q: "Que change l'ancienneté de 8 ans pour une assurance-vie ?",
@@ -36,7 +36,7 @@ export default {
     },
     {
       q: "Un salarié peut-il cumuler PER, assurance-vie, SCPI et LMNP ?",
-      a: "Oui, rien ne l'interdit : chaque enveloppe a ses règles. Le choix et la répartition dépendent de l'horizon, du besoin de liquidité, de la tranche d'imposition, du patrimoine existant et de la capacité à supporter des pertes. Une analyse de la situation d'ensemble permet de les situer les uns par rapport aux autres.",
+      a: "Oui, rien ne l'interdit. Chacun garde ses propres règles. La répartition se décide selon la date à laquelle vous aurez besoin de l'argent, votre tranche d'imposition, ce que vous possédez déjà et la perte que vous pouvez supporter.",
     },
   ],
 };

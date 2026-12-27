@@ -79,7 +79,7 @@ export default function GuidePensionReversion() {
           <h1>Pension de réversion : conditions, plafond et démarche</h1>
           <p className="sub">
             Qui y a droit, combien elle représente, à partir de quels revenus elle diminue, et comment
-            épargner pour le conjoint qui restera. Mis à jour le {R.maj}.
+            épargner pour le conjoint qui restera. Mis à jour en {R.maj}.
           </p>
         </div>
       </section>

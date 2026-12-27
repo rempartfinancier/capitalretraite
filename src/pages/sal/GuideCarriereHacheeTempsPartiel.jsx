@@ -56,47 +56,47 @@ export default function GuideCarriereHacheeTempsPartiel() {
     return [`${q} %`, euros(remu), String(trimestresPour(remu))];
   });
 
-  const r1 = `Un trimestre est validé pour ${EP.heuresSmicParTrimestre} heures de Smic de rémunération soumise à cotisations, dans la limite de ${EP.trimestresMaxParAn} trimestres par an. Le calcul porte sur le salaire de l'année, non sur la durée du travail : un temps partiel suffisamment rémunéré peut donc valider une année complète.`;
-  const r2 = `Le temps partiel pèse surtout sur le niveau des salaires, donc sur le salaire annuel moyen et sur les points Agirc-Arrco, plus que sur les trimestres. Comme la pension de base retient les ${EP.nombreMeilleuresAnnees} meilleures années, des années à temps partiel peuvent ne pas compter si la carrière comporte assez d'années mieux payées.`;
-  const r3 = `Les périodes sans cotisation ne valident pas de trimestre, sauf périodes assimilées : chômage indemnisé, maladie, maternité ou invalidité, sous conditions. Les trimestres manquants réduisent le prorata de la pension et, avant ${RG.ageTauxPleinAutomatique} ans, peuvent entraîner une décote de ${nf(RG.decoteParTrimestre, 2)} point par trimestre manquant.`;
-  const r4 = `Les régimes alignés (régime général, salariés agricoles, artisans et commerçants) calculent ensemble une seule pension de base, versée par un seul régime. Les autres, comme la fonction publique, calculent chacun leur pension selon leurs règles. Les complémentaires restent distinctes, et les durées s'additionnent pour apprécier le taux plein.`;
-  const r5 = `Trois pistes existent, chacune avec un coût : le rachat de trimestres, limité à ${RG.rachatTrimestresPlafond} trimestres pour la retraite, la surcotisation à temps plein si l'employeur l'accepte, et l'épargne individuelle (PER, assurance-vie). Aucune ne garantit un montant de pension ni un départ plus tôt.`;
-  const r6 = `La retraite progressive permet de percevoir une partie de sa pension en travaillant entre ${RP.quotiteMin} et ${RP.quotiteMax} % d'un temps complet. Elle suppose ${RP.ageRetraiteProgressive} ans minimum et ${RP.trimestresRetraiteProgressive} trimestres, tous régimes confondus, avec l'accord de l'employeur. Une carrière hachée peut ne pas atteindre cette durée.`;
-  const r7 = `Le relevé de carrière se consulte sur info-retraite.fr. Une période oubliée ou mal reportée se rectifie avec des justificatifs : bulletins de salaire, attestations d'employeur ou de France Travail, contrats. Mieux vaut s'y prendre plusieurs années avant le départ, le temps d'instruire le dossier.`;
+  const r1 = `Un trimestre est validé pour ${EP.heuresSmicParTrimestre} heures de Smic de rémunération soumise à cotisations, dans la limite de ${EP.trimestresMaxParAn} trimestres par an. C'est le salaire de l'année qui compte, quel que soit le nombre d'heures travaillées. Un temps partiel suffisamment rémunéré peut donc valider une année complète.`;
+  const r2 = `Le temps partiel touche peu les trimestres et beaucoup les points Agirc-Arrco, qui suivent le salaire. Pour la pension de base, seules comptent les ${EP.nombreMeilleuresAnnees} meilleures années : quelques années à temps partiel peuvent passer inaperçues si le reste de la carrière est mieux payé. Au-delà, elles tirent la moyenne vers le bas.`;
+  const r3 = `Une année sans cotisation ne valide rien, sauf période assimilée : chômage indemnisé, maladie, maternité ou invalidité, sous conditions. Elle pénalise deux fois. Les trimestres manquants réduisent le prorata de la pension et, avant ${RG.ageTauxPleinAutomatique} ans, peuvent entraîner une décote de ${nf(RG.decoteParTrimestre, 2)} point par trimestre manquant.`;
+  const r4 = `Les régimes alignés (régime général, salariés agricoles, artisans et commerçants) calculent ensemble une seule pension de base, versée par un seul régime. Les autres, comme la fonction publique, calculent chacun la leur. Les complémentaires restent distinctes. Toutes les durées s'additionnent en revanche pour savoir si vous avez le taux plein.`;
+  const r5 = `Une partie seulement. Le rachat de trimestres est limité à ${RG.rachatTrimestresPlafond} trimestres pour la retraite. La surcotisation à temps plein demande l'accord de l'employeur et s'organise pendant le temps partiel. L'épargne individuelle (PER, assurance-vie) ne répare pas la pension, elle s'y ajoute. Aucune de ces options ne garantit un départ plus tôt.`;
+  const r6 = `La retraite progressive permet de percevoir une partie de sa pension en travaillant entre ${RP.quotiteMin} et ${RP.quotiteMax} % d'un temps complet. Elle suppose ${RP.ageRetraiteProgressive} ans minimum et ${RP.trimestresRetraiteProgressive} trimestres, tous régimes confondus, avec l'accord de l'employeur. C'est souvent la durée qui bloque une carrière hachée.`;
+  const r7 = `Votre relevé de carrière est sur info-retraite.fr. Dans un parcours morcelé, lisez-le ligne à ligne. Une période oubliée se rectifie avec des bulletins de salaire, des contrats, des attestations d'employeur ou de France Travail. Faites-le plusieurs années avant le départ : la caisse a besoin de temps pour instruire, et vous pour retrouver les papiers.`;
 
   return (
     <>
       <EnTeteSal
         h1={meta.h1 || meta.title}
-        sub="Temps partiel, interruptions, périodes dans plusieurs régimes : ce qui compte vraiment pour les trimestres, pour le calcul de la pension et pour les marges de manœuvre."
+        sub="Un mi-temps pendant dix ans, trois années sans emploi, un passage par la fonction publique : l'effet sur la pension n'est pas du tout le même. Trois carrières chiffrées pour comparer."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            un temps partiel valide souvent quatre trimestres par an : il suffit de {euros(seuilAnnee)} de rémunération brute en 2026 ({EP.heuresSmicParTrimestre} h de Smic par trimestre). Ce sont les années sans cotisation, les salaires plus faibles et les périodes dans plusieurs régimes qui font varier la pension. Les exemples chiffrés ci-dessous sont illustratifs.
+            le temps partiel coûte rarement des trimestres. En 2026, {euros(seuilAnnee)} de rémunération brute suffisent pour en valider quatre ({EP.heuresSmicParTrimestre} h de Smic chacun). Il réduit surtout les points de complémentaire. Les années sans aucune cotisation font plus de dégâts, car elles touchent à la fois la durée d'assurance et le taux de la pension.
           </EnBref>
           <Sommaire
             items={[
-              ["trimestres", "Le temps partiel permet-il de valider ses trimestres ?"],
-              ["montant", "Quel effet du temps partiel sur le montant de la pension ?"],
-              ["interruptions", "Que deviennent les périodes d'interruption ?"],
-              ["regimes", "Comment est calculée la pension avec plusieurs régimes ?"],
-              ["leviers", "Quels leviers pour une carrière incomplète ?"],
-              ["progressive", "La retraite progressive est-elle possible ?"],
-              ["releve", "Comment vérifier et compléter sa carrière ?"],
+              ["trimestres", "Temps partiel : combien de trimestres ?"],
+              ["montant", "Dix ans à mi-temps : l'effet sur la pension"],
+              ["interruptions", "Les années sans emploi"],
+              ["regimes", "Quand on a cotisé dans plusieurs régimes"],
+              ["leviers", "Rachat, surcotisation, épargne : que peut-on rattraper ?"],
+              ["progressive", "La retraite progressive reste-t-elle accessible ?"],
+              ["releve", "Faire corriger son relevé"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
           />
 
           <Definition terme="Carrière hachée">
-            parcours professionnel interrompu ou irrégulier (périodes sans emploi, temps partiel, changements de statut ou de régime), dans lequel certaines années ne valident pas les quatre trimestres annuels ou relèvent de plusieurs régimes de retraite.
+            parcours interrompu ou irrégulier (périodes sans emploi, temps partiel, changements de statut), où certaines années ne valident pas leurs quatre trimestres ou relèvent d'un autre régime de retraite.
           </Definition>
 
-          <h2 id="trimestres">Le temps partiel permet-il de valider ses trimestres ?</h2>
+          <h2 id="trimestres">Temps partiel : combien de trimestres ?</h2>
           <Reponse>{r1}</Reponse>
           <p>
-            Avec un Smic horaire brut de {nf(C.smicHoraire2026, 2)} € en 2026, un trimestre correspond à {euros(seuilTrimestre)} de rémunération brute, et quatre trimestres à {euros(seuilAnnee)} sur l'année. Un salarié à temps plein payé au Smic perçoit environ {euros(smicTempsPlein)} brut par an. Le tableau montre l'effet de quotités décroissantes, à rémunération au Smic horaire.
+            Avec un Smic horaire brut de {nf(C.smicHoraire2026, 2)} € en 2026, un trimestre correspond à {euros(seuilTrimestre)} de rémunération brute, et quatre trimestres à {euros(seuilAnnee)} sur l'année. Un salarié à temps plein payé au Smic perçoit environ {euros(smicTempsPlein)} brut par an. Même à mi-temps au Smic, l'année est donc complète. Les trimestres commencent à manquer en dessous.
           </p>
           <Tableau
             colonnes={["Quotité de travail", "Rémunération brute annuelle au Smic", "Trimestres validés dans l'année"]}
@@ -104,13 +104,13 @@ export default function GuideCarriereHacheeTempsPartiel() {
             legende={`Calcul illustratif : Smic horaire ${nf(C.smicHoraire2026, 2)} € brut (2026), ${nf(C.heuresAnnuellesTempsPlein)} heures par an à temps plein, ${EP.heuresSmicParTrimestre} heures de Smic par trimestre, ${EP.trimestresMaxParAn} trimestres au plus par an. Une rémunération supérieure au Smic valide davantage.`}
           />
           <p>
-            Les règles de durée d'assurance et d'âge d'ouverture des droits sont détaillées dans <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">le guide âge de départ, trimestres et durée d'assurance</Link>. Pour les périodes en CDD, en intérim ou chez plusieurs employeurs la même année, voir <LienSal slug="cdd-interim-multi-employeurs-retraite" />.
+            Le nombre total de trimestres à réunir est donné dans <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">le guide âge de départ, trimestres et durée d'assurance</Link>. Si vous avez enchaîné les CDD ou les missions, ou travaillé pour plusieurs employeurs la même année, lisez plutôt <LienSal slug="cdd-interim-multi-employeurs-retraite" />.
           </p>
 
-          <h2 id="montant">Quel effet du temps partiel sur le montant de la pension ?</h2>
+          <h2 id="montant">Dix ans à mi-temps : l'effet sur la pension</h2>
           <Reponse>{r2}</Reponse>
           <p>
-            Trois carrières illustrent le mécanisme. Hypothèses : {C.anneesCarriereExemple} années ({EP.dureeReferenceTrimestres} trimestres), salaire brut de {euros(C.salaireTempsPleinExemple)} à temps complet, euros de 2026, paramètres 2026 figés, aucune revalorisation ni majoration. Dans l'exemple B, {C.anneesTempsPartielExemple} années se déroulent à {C.quotiteExemple} % d'un temps complet, soit {euros(salTP)} par an.
+            Comparons trois carrières fictives, notées A, B et C. Toutes partent de {C.anneesCarriereExemple} années ({EP.dureeReferenceTrimestres} trimestres), salaire brut de {euros(C.salaireTempsPleinExemple)} à temps complet, euros de 2026, paramètres 2026 figés, aucune revalorisation ni majoration. Dans l'exemple B, {C.anneesTempsPartielExemple} années se déroulent à {C.quotiteExemple} % d'un temps complet, soit {euros(salTP)} par an.
           </p>
           <Tableau
             colonnes={["Carrière illustrée", "Trimestres validés", "Pension de base brute", "Complémentaire brute", "Total brut annuel"]}
@@ -121,16 +121,16 @@ export default function GuideCarriereHacheeTempsPartiel() {
             legende="Exemples illustratifs, hors CSG, CRDS et impôt, hors majorations. Ce ne sont pas des projections."
           />
           <p>
-            Dans l'exemple B, la pension de base reste identique à celle de l'exemple A, car les {C.anneesCarriereExemple - C.anneesTempsPartielExemple} années à temps complet suffisent à remplir les {EP.nombreMeilleuresAnnees} meilleures années retenues et les années à temps partiel valident quatre trimestres. L'écart apparaît sur la complémentaire : les points Agirc-Arrco suivent les cotisations, donc le salaire de chaque année, et la différence atteint environ {euros(A.compl - B.compl)} par an. Si le temps partiel dure plus longtemps, il entre dans les {EP.nombreMeilleuresAnnees} meilleures années et pèse aussi sur la base.
+            La pension de base ne bouge pas d'un euro. Les {C.anneesCarriereExemple - C.anneesTempsPartielExemple} années à temps complet suffisent à remplir les {EP.nombreMeilleuresAnnees} meilleures années retenues et les années à temps partiel valident quatre trimestres chacune. La perte est sur la complémentaire : les points Agirc-Arrco suivent le salaire de chaque année, et il manque environ {euros(A.compl - B.compl)} par an. Si le temps partiel dure plus longtemps, il entre dans les {EP.nombreMeilleuresAnnees} meilleures années et pèse aussi sur la base.
           </p>
           <p>
-            Le temps partiel peut être choisi ou subi, et il s'accompagne parfois de périodes de congé parental ou d'éducation des enfants. Sur ce dernier point, voir <Link to="/guide/majoration-pension-enfants-trimestres-maternite">les majorations de pension et trimestres liés aux enfants</Link>. Pour situer les pensions moyennes, voir <LienSal slug="pension-moyenne-taux-remplacement-salaries" />.
+            Si vous avez réduit votre temps de travail pour élever vos enfants, une partie se compense : voyez <Link to="/guide/majoration-pension-enfants-trimestres-maternite">les majorations de pension et trimestres liés aux enfants</Link>. Les moyennes officielles, où le temps partiel explique une part de l'écart entre femmes et hommes, sont dans <LienSal slug="pension-moyenne-taux-remplacement-salaries" />.
           </p>
 
-          <h2 id="interruptions">Que deviennent les périodes d'interruption de carrière ?</h2>
+          <h2 id="interruptions">Les années sans emploi</h2>
           <Reponse>{r3}</Reponse>
           <p>
-            L'exemple C reprend la carrière de l'exemple A avec {C.anneesInterruptionExemple} années sans cotisation ni période assimilée, soit {trimManquants} trimestres manquants. Hypothèse : départ avant {RG.ageTauxPleinAutomatique} ans, sans autre trimestre ni majoration. Dans ce cas, la décote porte sur le plus petit des deux nombres suivants : trimestres manquants pour la durée requise, ou trimestres manquants pour atteindre l'âge du taux plein automatique. L'exemple suppose les {trimManquants} trimestres manquants comme valeur retenue ; la situation réelle se vérifie sur le relevé de carrière.
+            L'exemple C reprend la carrière A avec {C.anneesInterruptionExemple} années sans cotisation ni période assimilée, soit {trimManquants} trimestres manquants, et un départ avant {RG.ageTauxPleinAutomatique} ans, sans autre trimestre ni majoration. La caisse compare alors deux nombres : les trimestres qui manquent pour la durée requise et ceux qui séparent du taux plein automatique. Elle applique la décote sur le plus petit des deux. Nous avons retenu ici les {trimManquants} trimestres manquants ; quelqu'un qui part plus près de {RG.ageTauxPleinAutomatique} ans peut en avoir moins.
           </p>
           <Tableau
             colonnes={["Carrière illustrée", "Trimestres validés", "Taux appliqué", "Pension de base brute", "Complémentaire brute", "Total brut annuel"]}
@@ -141,10 +141,10 @@ export default function GuideCarriereHacheeTempsPartiel() {
             legende={`Exemples illustratifs : décote de ${nf(RG.decoteParTrimestre, 2)} point par trimestre manquant, pension de base proratisée par ${EP.dureeReferenceTrimestres} trimestres, hors éventuelle minoration de la complémentaire. Ce ne sont pas des projections.`}
           />
           <p>
-            Les dates, la durée requise selon la génération et les règles de décote sont précisées dans <Link to="/guide/surcote-decote-retraite">le guide surcote et décote</Link> ; les départs anticipés pour carrière longue sont traités dans <LienSal slug="carriere-longue-age-depart-salaries" />.
+            Attendre peut donc suffire à effacer la décote, comme l'explique <Link to="/guide/surcote-decote-retraite">le guide surcote et décote</Link>. Si vous avez commencé à travailler très jeune, regardez aussi <LienSal slug="carriere-longue-age-depart-salaries" />, même avec des trous dans la carrière.
           </p>
 
-          <h2 id="regimes">Comment est calculée la pension avec plusieurs régimes ?</h2>
+          <h2 id="regimes">Quand on a cotisé dans plusieurs régimes</h2>
           <Reponse>{r4}</Reponse>
           <ul>
             <li>
@@ -161,41 +161,42 @@ export default function GuideCarriereHacheeTempsPartiel() {
             </li>
           </ul>
           <p>
-            Pour les règles propres au régime général et à l'Agirc-Arrco, voir <LienSal slug="regime-general-agirc-arrco-salaries" />. Les périodes passées dans plusieurs régimes ne se cumulent pas toujours de manière intuitive : le relevé de carrière tous régimes permet de les visualiser. Les périodes assimilées (chômage indemnisé, maladie, maternité, invalidité) obéissent à des conditions précises, détaillées sur lassuranceretraite.fr. Les exemples ci-dessus n'appliquent aucune minoration de la complémentaire Agirc-Arrco : un départ anticipé peut en entraîner une, selon les coefficients en vigueur.
+            Le relevé de carrière tous régimes montre d'un coup d'œil où sont vos trimestres. Pour la part du privé, le calcul est détaillé dans <LienSal slug="regime-general-agirc-arrco-salaries" />. Les conditions des périodes assimilées (chômage indemnisé, maladie, maternité, invalidité) sont sur lassuranceretraite.fr. Une limite de nos exemples : ils n'appliquent aucune minoration de la complémentaire Agirc-Arrco : un départ anticipé peut en entraîner une, selon les coefficients en vigueur.
           </p>
 
-          <h2 id="leviers">Quels leviers pour une carrière incomplète ?</h2>
+          <h2 id="leviers">Rachat, surcotisation, épargne : que peut-on rattraper ?</h2>
           <Reponse>{r5}</Reponse>
           <ul>
             <li>
               <strong>Rachat de trimestres :</strong> pour les années d'études ou incomplètes, à partir de {RT.ageMinEtudesEtIncompletes} ans, avant {RT.ageMaxRachat} ans, dans la limite de {RT.trimestresMaxParAnneeCivile} trimestres par année civile. Le coût dépend de l'âge et du revenu. Voir <LienSal slug="rachat-trimestres-annees-etudes-salaries" /> et <Link to="/guide/combien-coute-rachat-trimestres-retraite">le coût d'un rachat</Link>.
             </li>
             <li>
-              <strong>Surcotisation à temps plein :</strong> le salarié à temps partiel peut, avec l'accord de l'employeur, cotiser sur la base d'un temps plein. Les droits acquis augmentent, au prix d'un surcoût qui incombe en général en partie ou en totalité au salarié ; la prise en charge exacte et les conditions se vérifient auprès de l'employeur et de l'Assurance retraite.
+              <strong>Surcotisation à temps plein :</strong> le salarié à temps partiel peut, avec l'accord de l'employeur, cotiser sur la base d'un temps plein. Les droits augmentent, avec un surcoût en général supporté en partie ou en totalité par le salarié. Demandez à l'employeur ce qu'il prend à sa charge avant de signer l'avenant, et les conditions à l'Assurance retraite.
             </li>
             <li>
-              <strong>Épargne individuelle :</strong> un PER ou une assurance-vie peuvent compléter les pensions ; ils comportent des risques de perte en capital, des frais, une fiscalité de sortie et, pour le PER, un blocage jusqu'à la retraite sauf cas de déblocage anticipé. Voir <LienSal slug="per-individuel-salarie" />.
+              <strong>Épargne individuelle :</strong> un PER ou une assurance-vie complètent la pension, avec des frais, une fiscalité de sortie et un risque de perte en capital. Le PER est en plus bloqué jusqu'à la retraite, sauf cas de déblocage anticipé : gênant quand les revenus sont irréguliers. Voir <LienSal slug="per-individuel-salarie" />.
             </li>
           </ul>
 
-          <h2 id="progressive">La retraite progressive est-elle possible avec une carrière hachée ?</h2>
+          <h2 id="progressive">La retraite progressive reste-t-elle accessible ?</h2>
           <Reponse>{r6}</Reponse>
           <p>
-            Pour la démarche et les délais, voir <Link to="/guide/retraite-progressive-demarche-delais-employeur">la retraite progressive : démarche et délais auprès de l'employeur</Link>. Le choix entre retraite progressive et cumul emploi-retraite se prépare avec le <LienSal slug="calendrier-preparation-retraite-salarie" />.
+            Si vous travaillez déjà à temps partiel, vous remplissez peut-être une partie des conditions sans rien changer à votre contrat. Les étapes et les délais sont dans <Link to="/guide/retraite-progressive-demarche-delais-employeur">la retraite progressive : démarche et délais auprès de l'employeur</Link>. Pour savoir à quel âge s'en occuper, voyez <LienSal slug="calendrier-preparation-retraite-salarie" />.
           </p>
 
-          <h2 id="releve">Comment vérifier et compléter sa carrière avant le départ ?</h2>
+          <h2 id="releve">Faire corriger son relevé</h2>
           <Reponse>{r7}</Reponse>
           <p>
-            La procédure est décrite dans <Link to="/guide/reconstitution-de-carriere-demande-justificatifs">le guide de reconstitution de carrière</Link>. Le <LienSal slug="simulateur-retraite-salarie" /> permet de tester l'effet d'une année de plus ou de moins, à titre indicatif.
+            La procédure est décrite dans <Link to="/guide/reconstitution-de-carriere-demande-justificatifs">le guide de reconstitution de carrière</Link>. Une fois le relevé juste, essayez une année de plus ou de moins dans le <LienSal slug="simulateur-retraite-salarie" /> : vous verrez si l'effort en vaut la peine.
           </p>
 
           <ARetenir
+            titre="Ce qu'il faut faire selon votre cas"
             points={[
-              "La validation d'un trimestre dépend de la rémunération annuelle (150 heures de Smic par trimestre), pas du nombre d'heures : un temps partiel valide souvent quatre trimestres.",
-              "Le temps partiel pèse surtout sur le salaire de référence et sur les points Agirc-Arrco ; les années sans cotisation pèsent sur le prorata et la décote.",
-              "Avec plusieurs régimes, les régimes alignés calculent ensemble la pension de base ; les autres régimes calculent chacun la leur.",
-              "Rachat, surcotisation, épargne individuelle ou retraite progressive sont des options à comparer avec leurs coûts et contraintes ; aucune ne garantit un résultat.",
+              "Vous êtes à temps partiel : calculez votre salaire brut annuel et comparez-le au seuil de 150 heures de Smic par trimestre. S'il le dépasse quatre fois, l'année est pleine.",
+              "Vous avez eu des années sans emploi : vérifiez d'abord que le chômage indemnisé, la maladie ou la maternité figurent bien au relevé, avant de penser à un rachat.",
+              "Vous avez changé de régime : partez du relevé tous régimes. Seuls les régimes alignés calculent ensemble la pension de base.",
+              "Vous envisagez un rachat, une surcotisation ou un PER : demandez le coût de chacun avant de choisir.",
             ]}
           />
           <EncadreConformiteSal />

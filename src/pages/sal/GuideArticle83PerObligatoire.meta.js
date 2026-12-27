@@ -7,7 +7,7 @@ export default {
   h1: "Contrat article 83 ou PER obligatoire : que faire en tant que salarié ?",
   label: "Article 83 et PER obligatoire",
   resume:
-    "Article 83 et PER obligatoire : comment fonctionne ce contrat imposé par l'entreprise, comment il se dénoue, ce qu'il devient si vous partez et ce qu'il faut vérifier dans le contrat.",
+    "Article 83 et PER obligatoire : ce que l'entreprise verse pour vous, la sortie en rente, ce que le contrat devient si vous partez et les documents à demander.",
   datePublished: "2026-12-06",
   faq: [
     {
@@ -16,7 +16,7 @@ export default {
     },
     {
       q: "Peut-on souscrire un nouveau contrat article 83 aujourd'hui ?",
-      a: "Non, les nouveaux contrats article 83 ne sont plus commercialisés depuis le 1er octobre 2020. Les contrats existants peuvent subsister, ou être transformés en PER d'entreprise obligatoire, par décision de l'entreprise. Les droits déjà acquis restent acquis au salarié.",
+      a: "Non, ils ne sont plus commercialisés depuis le 1er octobre 2020. Un contrat existant peut subsister, ou être transformé en PER d'entreprise obligatoire si l'entreprise le décide. Dans les deux cas, vous gardez les droits déjà acquis.",
     },
     {
       q: "Peut-on sortir en capital d'un article 83 ou d'un PER obligatoire ?",
@@ -28,7 +28,7 @@ export default {
     },
     {
       q: "Peut-on transférer un article 83 vers un PER individuel ?",
-      a: "Le transfert est encadré par la loi et dépend du contrat et de votre situation, notamment du départ de l'entreprise. Avant de demander un transfert, comparez les frais, les supports, la garantie de rente et les conditions de sortie. Un transfert est une décision à étudier au cas par cas.",
+      a: "Oui dans certains cas : la loi encadre le transfert, qui dépend du contrat et de votre situation, notamment de votre départ de l'entreprise. Avant de le demander, comparez les frais, les supports, la garantie de rente et les conditions de sortie. Une garantie de rente perdue ne se retrouve pas.",
     },
     {
       q: "Les cotisations versées sur un article 83 sont-elles déductibles ?",
@@ -36,7 +36,7 @@ export default {
     },
     {
       q: "Quels documents demander pour connaître mon contrat ?",
-      a: "Demandez à votre employeur ou à l'assureur la notice d'information, le relevé annuel de situation, les conditions générales et le dernier relevé de droits acquis. Ils indiquent les cotisations, les frais, la garantie de rente et les cas de déblocage, et permettent d'évaluer une éventuelle décision de transfert.",
+      a: "Demandez à votre employeur ou à l'assureur la notice d'information, le relevé annuel de situation, les conditions générales et le dernier relevé de droits acquis. Vous y lirez les cotisations, les frais, la garantie de rente et les cas de déblocage, de quoi juger si un transfert vaut la peine.",
     },
   ],
 };

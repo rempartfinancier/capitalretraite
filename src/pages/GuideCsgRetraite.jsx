@@ -62,7 +62,7 @@ export default function GuideCsgRetraite() {
           <p className="sub">
             Exonéré, {pc(C.reduit.csg)}, {pc(C.median.csg)} ou {pc(C.normal.csg)} : comment votre taux
             est fixé, où trouver le revenu qui sert de référence et ce qui change quand vous
-            franchissez un seuil. Mis à jour le {C.maj}.
+            franchissez un seuil. Mis à jour en {C.maj}.
           </p>
         </div>
       </section>

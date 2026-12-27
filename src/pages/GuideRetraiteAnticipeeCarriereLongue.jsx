@@ -93,7 +93,7 @@ export default function GuideRetraiteAnticipeeCarriereLongue() {
           <h1>Retraite anticipée pour carrière longue : conditions et démarche</h1>
           <p className="sub">
             Qui peut partir avant l'âge légal, avec combien de trimestres, comment obtenir
-            l'attestation et ce que ce départ change pour votre épargne. Mis à jour le {C.maj}.
+            l'attestation et ce que ce départ change pour votre épargne. Mis à jour en {C.maj}.
           </p>
         </div>
       </section>

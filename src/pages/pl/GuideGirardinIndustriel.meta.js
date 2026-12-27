@@ -3,20 +3,20 @@ export default {
   type: "guide",
   title: "Girardin industriel pour un libéral à forte TMI : risques",
   description:
-    "Girardin industriel et libéral à forte TMI : principe, risques (perte du capital, reprise fiscale, liquidité), statuts réglementés. Outil fiscal, pas retraite.",
+    "Girardin industriel pour un libéral fortement imposé : fonctionnement, perte du capital, reprise fiscale, professions réglementées et limites pour la retraite.",
   h1: "Girardin industriel pour un libéral à forte TMI : principe et risques",
   label: "Girardin industriel et profession libérale",
   resume:
-    "Le Girardin industriel est un produit de réduction d'impôt outre-mer, pas une solution de retraite : principe, public concerné, risques (perte du capital, reprise fiscale, exploitant, plafonnement, liquidité) et statuts réglementés.",
+    "Une réduction d'impôt outre-mer contre une somme que l'on ne récupère pas : fonctionnement, risques et professions réglementées qui doivent consulter leur ordre.",
   datePublished: "2026-12-07",
   faq: [
     {
       q: "Le Girardin industriel est-il un placement pour la retraite ?",
-      a: "Non. C'est un dispositif de réduction d'impôt reposant sur un investissement productif outre-mer. Il ne constitue ni une épargne retraite ni une rente : le capital apporté n'est pas conçu pour être restitué, et rien ne garantit l'avantage fiscal attendu. Il ne remplace pas la préparation de la retraite.",
+      a: "Non. Il donne une réduction d'impôt contre un investissement productif outre-mer. Le capital apporté n'est pas conçu pour être rendu, aucune rente n'est versée, et l'avantage fiscal n'est pas garanti. Il ne remplace donc pas une épargne retraite.",
     },
     {
       q: "Peut-on perdre la totalité de son capital ?",
-      a: "Oui, la perte totale du capital investi est un risque à accepter dès la souscription. Selon les opérations, l'apport finance du matériel loué à un exploitant et n'a pas vocation à être récupéré. Aucun rendement n'est garanti, et l'économie d'impôt espérée peut être réduite ou remise en cause.",
+      a: "Oui, et il faut l'accepter dès la souscription. L'apport finance du matériel loué à un exploitant et n'a pas vocation à être récupéré. L'économie d'impôt espérée peut en outre être réduite ou remise en cause : aucun rendement n'est garanti.",
     },
     {
       q: "Que peut faire l'administration fiscale en cas de problème ?",
@@ -24,23 +24,23 @@ export default {
     },
     {
       q: "Le Girardin échappe-t-il au plafonnement des niches fiscales ?",
-      a: "Pas de réponse simple : le plafonnement global des avantages fiscaux (article 200-0 A du CGI) et les règles propres aux investissements outre-mer se combinent selon la situation. Les montants applicables se vérifient sur impots.gouv.fr ou auprès d'un conseil avant tout engagement, car ils peuvent évoluer d'une année à l'autre.",
+      a: "Pas entièrement. Le plafonnement global des avantages fiscaux (article 200-0 A du CGI) se combine avec des règles propres à l'outre-mer, et le résultat varie selon votre situation fiscale. Les montants changent d'une année à l'autre : consultez impots.gouv.fr ou un conseil avant de vous engager.",
     },
     {
       q: "Un professionnel libéral réglementé peut-il y souscrire ?",
-      a: "Cela dépend de la profession et de la structure qui porte l'opération. Certaines formes de sociétés confèrent la qualité de commerçant, ce qui peut être incompatible avec la déontologie de certaines professions. Il faut interroger son ordre et faire examiner le montage avant de signer.",
+      a: "Cela dépend de sa profession et de la société qui porte l'opération. Certaines formes de sociétés donnent la qualité de commerçant, ce que la déontologie de certaines professions peut interdire. Interrogez votre ordre et faites examiner le montage avant de signer.",
     },
     {
       q: "Peut-on sortir de l'opération avant son terme ?",
-      a: "En règle générale non : la liquidité est nulle, et le capital est immobilisé pendant la durée de l'opération sans possibilité de rachat anticipé. Une cession ou un retrait prématuré peut en outre entraîner la remise en cause de l'avantage fiscal. L'argent engagé doit donc être de l'argent dont on n'a pas besoin.",
+      a: "En règle générale non. Le capital est immobilisé pendant toute la durée de l'opération, sans rachat anticipé possible. Une cession ou un retrait prématuré peut aussi faire perdre l'avantage fiscal. N'y mettez que de l'argent dont vous n'aurez pas besoin.",
     },
     {
       q: "Quelle différence avec un versement sur un PER ?",
-      a: "Les deux peuvent réduire l'impôt, mais pas de la même manière. Le PER est une épargne dont le capital reste à son détenteur, bloqué jusqu'à la retraite sauf cas légaux, avec une fiscalité à la sortie et un risque de perte selon les supports. Le Girardin n'est pas une épargne.",
+      a: "Les deux peuvent réduire l'impôt. Avec un PER, le capital reste à vous : il est bloqué jusqu'à la retraite sauf cas légaux, imposé à la sortie, et peut baisser selon les supports. Avec un Girardin, la somme versée n'est pas une épargne et ne revient pas.",
     },
     {
       q: "La souscription se fait-elle sans conseil ?",
-      a: "Elle ne devrait pas. Un tel produit suppose une analyse de la situation fiscale, patrimoniale et professionnelle de chaque investisseur, ainsi que du montage et de l'opérateur. La souscription passe par un conseil personnalisé réalisé par un professionnel habilité, et jamais par une décision prise sur la seule base d'un article.",
+      a: "Elle ne devrait jamais. Il faut examiner la situation fiscale, patrimoniale et professionnelle de l'investisseur, puis le montage et l'opérateur. Cet examen relève d'un conseil personnalisé, donné par un professionnel habilité. La lecture d'un article ne suffit pas.",
     },
   ],
 };

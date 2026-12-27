@@ -7,36 +7,36 @@ export default {
   h1: "PER, Madelin, assurance-vie, SCPI : comparatif pour un indépendant",
   label: "Comparatif PER, Madelin, assurance-vie, SCPI",
   resume:
-    "Comparatif factuel, critère par critère, du PER, du Madelin existant, de l'assurance-vie et de la SCPI pour un indépendant (TNS), sans classement ni conseil personnalisé.",
+    "PER, Madelin existant, assurance-vie et SCPI comparés critère par critère pour un indépendant (TNS), sans classement.",
   datePublished: "2026-12-06",
   faq: [
     {
       q: "PER ou assurance-vie : lequel choisir quand on est indépendant ?",
-      a: "Il n'y a pas de réponse unique. Le PER permet de déduire les versements dans la limite d'un plafond, mais l'épargne est bloquée jusqu'à la retraite hors cas légaux. L'assurance-vie n'ouvre aucune déduction, mais reste disponible. Le choix dépend du bénéfice, de la tranche d'imposition, de l'horizon et du besoin de liquidité.",
+      a: "Le PER si vous êtes dans une tranche d'imposition élevée et si l'argent peut rester bloqué jusqu'à la retraite, hors cas légaux : les versements sont déductibles dans la limite d'un plafond. L'assurance-vie si vous voulez garder l'accès à votre épargne : elle reste disponible, mais n'ouvre aucune déduction. Regardez aussi si votre bénéfice est régulier.",
     },
     {
       q: "Peut-on encore souscrire un contrat Madelin ?",
-      a: "Non. Le Madelin n'est plus commercialisé depuis le 1er octobre 2020, comme le PERP. Les contrats déjà souscrits subsistent selon leurs conditions et peuvent être conservés ou transférés vers un PER. Pour épargner aujourd'hui avec une déduction à l'entrée, c'est le PER qui est proposé.",
+      a: "Non. Le Madelin n'est plus commercialisé depuis le 1er octobre 2020, comme le PERP. Si vous en avez un, vous pouvez le garder aux conditions prévues ou le transférer vers un PER. Pour épargner aujourd'hui avec une déduction à l'entrée, c'est le PER qui est proposé.",
     },
     {
       q: "Les versements sur une assurance-vie ou une SCPI sont-ils déductibles ?",
-      a: "Non. L'assurance-vie et la SCPI n'ouvrent aucune déduction du revenu imposable à l'entrée. Seul le PER, et pour les contrats existants le Madelin, permet de déduire les versements dans la limite d'un plafond. La fiscalité de l'assurance-vie et de la SCPI intervient sur les revenus ou à la sortie.",
+      a: "Non, ni l'une ni l'autre ne réduit le revenu imposable à l'entrée. Seul le PER, et le Madelin pour les contrats existants, permet de déduire les versements, dans la limite d'un plafond. L'assurance-vie et la SCPI sont imposées sur les revenus ou à la sortie.",
     },
     {
       q: "Quelle enveloppe est la plus liquide ?",
-      a: "L'assurance-vie, dont l'épargne peut en principe être rachetée à tout moment, est la plus disponible des quatre. Le PER et le Madelin sont bloqués jusqu'à la retraite hors cas légaux ou contractuels. Les parts de SCPI dépendent d'un marché de revente : le délai et le prix ne sont pas garantis.",
+      a: "L'assurance-vie : on peut en principe la racheter à tout moment. Le PER et le Madelin sont bloqués jusqu'à la retraite, hors cas légaux ou contractuels. Avec une SCPI, il faut trouver preneur pour ses parts, et ni le délai ni le prix ne sont garantis.",
     },
     {
       q: "Quels sont les principaux risques de chaque enveloppe ?",
-      a: "Le PER et l'assurance-vie exposent à une perte en capital sur les unités de compte, sauf garantie éventuelle d'un fonds en euros selon le contrat. La SCPI présente un risque de baisse du prix de part, de revenus variables et de liquidité limitée. Un contrat Madelin existant suit les garanties de son contrat. Aucune enveloppe ne garantit un résultat.",
+      a: "Dans un PER ou une assurance-vie, les unités de compte peuvent perdre de la valeur ; un fonds en euros peut offrir une garantie, selon le contrat. Avec une SCPI, le prix de part peut baisser, les revenus varient et la revente peut être lente. Un Madelin existant suit les garanties de son contrat.",
     },
     {
       q: "Quels frais comparer entre ces enveloppes ?",
-      a: "Pour le PER, le Madelin et l'assurance-vie : frais sur versement, de gestion annuels, des supports et d'arbitrage. Pour la SCPI : frais de souscription et frais de gestion prélevés sur les loyers, indiqués dans le document d'informations clés. Les frais réduisent le résultat sur la durée et se comparent contrat par contrat.",
+      a: "Pour le PER, le Madelin et l'assurance-vie : frais sur versement, frais de gestion annuels, frais des supports et frais d'arbitrage. Pour la SCPI : frais de souscription et frais de gestion prélevés sur les loyers, indiqués dans le document d'informations clés. Comparez toujours deux contrats précis, car les écarts se cumulent avec les années.",
     },
     {
       q: "Comment sont transmises ces enveloppes en cas de décès ?",
-      a: "L'assurance-vie bénéficie d'un régime spécifique, avec un abattement par bénéficiaire pour les primes versées jusqu'à 70 ans. Une SCPI entre dans la succession selon le droit commun. Le PER et le Madelin suivent un régime qui dépend de la nature du contrat et de la date du décès : le contrat et un notaire permettent de le vérifier.",
+      a: "L'assurance-vie a un régime à part, avec un abattement par bénéficiaire pour les primes versées jusqu'à 70 ans. Une SCPI entre dans la succession selon le droit commun. Pour le PER et le Madelin, tout dépend de la nature du contrat et de la date du décès : posez la question à votre notaire.",
     },
     {
       q: "Un dirigeant de société et un artisan font-ils le même calcul ?",
@@ -44,7 +44,7 @@ export default {
     },
     {
       q: "Ce comparatif remplace-t-il un conseil personnalisé ?",
-      a: "Non. Il présente des critères généraux, sans classement ni recommandation. Le choix dépend du statut, du bénéfice, de la retraite obligatoire déjà acquise, du patrimoine, de l'horizon et de la tolérance au risque. Pour une situation précise, un échange avec un conseiller en gestion de patrimoine ou un notaire reste nécessaire.",
+      a: "Non. Il ne connaît ni votre bénéfice, ni la retraite que vous avez déjà acquise, ni votre patrimoine, ni la date à laquelle vous aurez besoin de l'argent. Ces éléments décident du choix, et ils s'examinent avec un conseiller en gestion de patrimoine ou un notaire.",
     },
   ],
 };

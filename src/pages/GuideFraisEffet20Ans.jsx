@@ -48,31 +48,31 @@ const maxi = FRAIS[FRAIS.length - 1];
 export const FAQ = [
   {
     q: "Quel est l'effet des frais de gestion sur 20 ans ?",
-    a: `À ${euros(V)} par mois et ${pct(BRUT)} brut, ${pct(mini)} de frais par an laissent ${euros(cap(mini, N))} après ${N} ans, contre ${euros(cap(maxi, N))} avec ${pct(maxi)} de frais. Les frais absorbent ${fmt(part(mini, N))} % et ${fmt(part(maxi, N))} % du capital théorique sans frais. Hypothèses d'école, pas une prévision.`,
+    a: `À ${euros(V)} par mois et ${pct(BRUT)} brut, ${pct(mini)} de frais par an laissent ${euros(cap(mini, N))} après ${N} ans, contre ${euros(cap(maxi, N))} avec ${pct(maxi)} de frais. Les frais absorbent donc ${fmt(part(mini, N))} % du capital théorique sans frais dans le premier cas et ${fmt(part(maxi, N))} % dans le second. Le rendement est une hypothèse de calcul.`,
   },
   {
     q: "Combien font perdre 1 % de frais de gestion en plus ?",
-    a: `Dans nos hypothèses (${euros(V)} par mois, ${pct(BRUT)} brut), un point de frais supplémentaire retire environ ${fmt(pointDeFrais(HOR[0]))} % du capital au bout de ${HOR[0]} ans, ${fmt(pointDeFrais(N))} % à ${N} ans et ${fmt(pointDeFrais(HMAX))} % à ${HMAX} ans. L'effet croît avec la durée, parce que les frais s'appliquent chaque année à un capital qui grossit.`,
+    a: `Dans nos hypothèses (${euros(V)} par mois, ${pct(BRUT)} brut), un point de frais supplémentaire retire environ ${fmt(pointDeFrais(HOR[0]))} % du capital au bout de ${HOR[0]} ans, ${fmt(pointDeFrais(N))} % à ${N} ans et ${fmt(pointDeFrais(HMAX))} % à ${HMAX} ans. L'effet croît avec la durée, car les frais s'appliquent chaque année à un capital qui grossit.`,
   },
   {
     q: "Pourquoi les frais pèsent-ils davantage avec le temps ?",
-    a: `Les frais sont prélevés chaque année sur l'encours, pas sur les versements. Plus le capital grossit, plus le prélèvement annuel en euros augmente, et chaque euro prélevé ne produit plus d'intérêts ensuite. Ce double effet explique que la part absorbée passe de ${fmt(part(1, HOR[0]))} % à ${HOR[0]} ans à ${fmt(part(1, HMAX))} % à ${HMAX} ans pour un point de frais.`,
+    a: `Les frais sont prélevés chaque année sur tout le capital accumulé. Plus il grossit, plus le prélèvement en euros augmente, et chaque euro prélevé ne rapporte plus rien ensuite. Pour un point de frais, la part absorbée passe ainsi de ${fmt(part(1, HOR[0]))} % à ${HOR[0]} ans à ${fmt(part(1, HMAX))} % à ${HMAX} ans.`,
   },
   {
     q: "Quels frais faut-il regarder en priorité sur un relevé ?",
-    a: `Additionnez trois lignes : les frais de gestion du contrat, les frais courants des supports (de ${pct(FRAIS_TYPES.etf.fraisCourants.min)} pour un ETF à ${pct(FRAIS_TYPES.fondsActionsClassiques.fraisCourants.max)} pour un fonds actif, ordres de grandeur) et les frais d'arbitrage. Le total annuel est la seule base de comparaison fiable entre deux contrats.`,
+    a: `Additionnez trois lignes : les frais de gestion du contrat, les frais courants des supports (de ${pct(FRAIS_TYPES.etf.fraisCourants.min)} pour un ETF à ${pct(FRAIS_TYPES.fondsActionsClassiques.fraisCourants.max)} pour un fonds actif, ordres de grandeur) et les frais d'arbitrage. Comparez ensuite deux contrats sur ce total annuel, jamais sur une seule ligne.`,
   },
   {
     q: "Un conseil payant se justifie-t-il par rapport à des frais plus bas ?",
-    a: `Cela dépend du service rendu et de votre autonomie. Un conseil facturé ${pct(retro)} par an coûte environ ${euros(coutConseil)} sur ${N} ans dans notre exemple, soit ${fmt(nbErreurs)} fois la perte cristallisée en vendant ${euros(capVendu)} après une baisse de ${baisse} %. Aucun rendement supérieur n'est garanti : le service, lui, doit être identifiable.`,
+    a: `Oui si vous utilisez vraiment le service, non si vous êtes à l'aise pour gérer seul. Un conseil facturé ${pct(retro)} par an coûte environ ${euros(coutConseil)} sur ${N} ans dans notre exemple, soit ${fmt(nbErreurs)} fois la perte cristallisée en vendant ${euros(capVendu)} après une baisse de ${baisse} %. Il ne garantit aucun rendement supérieur.`,
   },
   {
     q: "Les frais peuvent-ils annuler l'avantage fiscal d'un PER ?",
-    a: `Ils peuvent l'éroder, sans que l'on puisse généraliser. L'avantage fiscal est ponctuel (déduction à l'entrée, sous plafond), les frais sont annuels et cumulatifs. Comparez, pour votre tranche marginale, l'économie d'impôt initiale à l'écart de frais sur la durée : c'est un calcul cas par cas, à faire avant de choisir le contrat.`,
+    a: `Ils peuvent en manger une partie. La déduction joue une seule fois, à l'entrée et sous plafond, alors que les frais reviennent chaque année et se cumulent. Avant de choisir le contrat, comparez l'économie d'impôt que donne votre tranche marginale à l'écart de frais sur toute la durée.`,
   },
   {
     q: "Comment retrouver les frais de mon contrat ?",
-    a: `Consultez le document d'informations clés, les conditions générales, la notice du contrat et le relevé annuel : il détaille le plus souvent les frais prélevés. Pour les supports, demandez la fiche ou le document d'information clé de chaque fonds. Si un poste manque, interrogez le gestionnaire par écrit et conservez la réponse.`,
+    a: `Commencez par le relevé annuel, qui détaille le plus souvent les frais prélevés, puis ouvrez les conditions générales, la notice et le document d'informations clés du contrat. Pour les supports, demandez le document d'information clé de chaque fonds. Si un poste manque, interrogez le gestionnaire par écrit et conservez la réponse.`,
   },
 ];
 
@@ -82,12 +82,11 @@ export default function GuideFraisEffet20Ans() {
       <ArticleJsonLd path={PATH} titre={TITRE} description={DESCRIPTION} publie={V6_BIG5.publie} modifie={V6_BIG5.modifie} faq={FAQ} />
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide coûts · Frais et temps</span>
+          <span className="eyebrow">Frais</span>
           <h1>{TITRE}</h1>
           <p className="sub">
-            Une grille de capital final selon les frais annuels et l'horizon, la part du capital
-            absorbée, la règle du point de frais et une méthode pour lire ses frais sur un
-            relevé. Hypothèses affichées, aucune promesse de rendement.
+            Ce qu'il vous reste après 10, 20 ou 30 ans selon les frais de votre contrat, et la
+            méthode pour retrouver ces frais sur votre relevé.
           </p>
           <DatesPage publie={V6_BIG5.publie} modifie={V6_BIG5.modifie} />
         </div>
@@ -95,22 +94,21 @@ export default function GuideFraisEffet20Ans() {
       <section className="section">
         <div className="container prose">
           <EnBref>
-            à {euros(V)} par mois et {pct(BRUT)} de rendement brut d'école, des frais annuels de{" "}
-            {pct(mini)} laissent {euros(cap(mini, N))} après {N} ans, contre {euros(cap(maxi, N))}{" "}
-            avec {pct(maxi)}. Un point de frais en plus retire environ {fmt(pointDeFrais(HMAX))} %
-            du capital à {HMAX} ans. Ce sont des sensibilités d'hypothèses, jamais des prévisions.
+            avec {euros(V)} par mois et un rendement brut supposé de {pct(BRUT)}, il vous reste{" "}
+            {euros(cap(mini, N))} après {N} ans si les frais annuels sont de {pct(mini)}, contre{" "}
+            {euros(cap(maxi, N))} s'ils sont de {pct(maxi)}. Un point de frais en plus retire
+            environ {fmt(pointDeFrais(HMAX))} % du capital à {HMAX} ans.
           </EnBref>
 
           <p>
-            « Un point de frais, ce n'est rien. » Cette phrase est vraie la première année et
-            fausse la vingtième. Cas composite, sans lien avec une personne réelle : un salarié de
-            50 ans épargne {euros(V)} par mois et compare deux contrats dont les frais annuels
-            diffèrent de quelques dixièmes de point. Ce guide chiffre ce que ces dixièmes
-            deviennent après {N} ans. Pour le coût global d'un plan, voir{" "}
-            <a href="/guide/combien-coute-une-retraite-par-capitalisation">combien coûte une retraite par capitalisation</a>{" "}
-            ; pour le cadre général, le{" "}
+            Un point de frais passe inaperçu la première année. La vingtième, il se voit. Prenons
+            un salarié fictif de 50 ans qui épargne {euros(V)} par mois et hésite entre deux contrats
+            dont les frais annuels diffèrent de quelques dixièmes de point. Nous calculons ici ce
+            que ces dixièmes lui coûtent après {N} ans. Les autres dépenses d'un plan sont dans{" "}
+            <a href="/guide/combien-coute-une-retraite-par-capitalisation">combien coûte une retraite par capitalisation</a>.
+            Si vous découvrez le sujet, lisez d'abord le{" "}
             <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet de la retraite par capitalisation</a>{" "}
-            et la page <a href="/retraite-par-capitalisation">retraite par capitalisation</a>.
+            ou parcourez <a href="/retraite-par-capitalisation">tous nos guides sur la retraite par capitalisation</a>.
           </p>
 
           <Sommaire
@@ -121,10 +119,10 @@ export default function GuideFraisEffet20Ans() {
               ["rendement", "L'effet change-t-il selon le rendement brut ?"],
               ["conseil", "À partir de quand un conseil payant se justifie-t-il ?"],
               ["releve", "Comment lire ses frais sur un relevé ?"],
-              ["pour-qui", "Quand s'en préoccuper, quand relativiser ?"],
-              ["limites", "Que ne savons-nous pas ?"],
+              ["pour-qui", "Dans quels cas les frais comptent le plus"],
+              ["limites", "Ce que ce calcul ne dit pas"],
               ["faq", "Questions fréquentes"],
-              ["synthese", "Que retenir de notre analyse ?"],
+              ["synthese", "Notre avis"],
             ]}
           />
 
@@ -133,17 +131,18 @@ export default function GuideFraisEffet20Ans() {
             À {euros(V)} par mois et {pct(BRUT)} brut, le capital après {N} ans va de{" "}
             {euros(cap(mini, N))} avec {pct(mini)} de frais annuels à {euros(cap(maxi, N))} avec{" "}
             {pct(maxi)}, soit {euros(cap(mini, N) - cap(maxi, N))} d'écart pour {euros(totalVerse(V, N))}{" "}
-            versés. L'écart s'agrandit avec la durée.
+            versés. L'écart s'agrandit encore si vous épargnez plus longtemps.
           </Reponse>
           <Definition terme="Frais annuels totaux">
-            somme, exprimée en pourcentage de l'encours, des frais de gestion du contrat, des
-            frais courants des supports et des frais d'arbitrage moyens. C'est le chiffre à
-            comparer, pas chaque ligne isolée.
+            somme des frais de gestion du contrat, des frais courants des supports et des frais
+            d'arbitrage moyens, en pourcentage de l'encours (la valeur de votre épargne). Comparez
+            les contrats sur ce total.
           </Definition>
           <p>
-            Hypothèses : versement de {euros(V)} en fin de mois, rendement brut de {pct(BRUT)} par
-            an (hypothèse d'école, sans lien avec une performance réelle), frais déduits du
-            rendement (approximation additive), aucun frais d'entrée, aucune fiscalité.
+            Nos hypothèses : un versement de {euros(V)} en fin de mois, un rendement brut de{" "}
+            {pct(BRUT)} par an choisi pour le calcul, sans lien avec une performance réelle, des
+            frais simplement déduits du rendement (approximation additive), ni frais d'entrée ni
+            impôt.
           </p>
           <Tableau
             legende={`Capital final à ${euros(V)} par mois, rendement brut ${pct(BRUT)} (${maj})`}
@@ -155,8 +154,7 @@ export default function GuideFraisEffet20Ans() {
             ]}
           />
           <p>
-            Lecture : la colonne {HMAX} ans montre que, sur la durée d'une carrière de cadre, deux
-            contrats qui semblent proches à l'ouverture finissent très éloignés. À {HOR[0]} ans,
+            Deux contrats qui semblent proches à l'ouverture finissent très éloignés. À {HOR[0]} ans,
             l'écart entre {pct(mini)} et {pct(maxi)} est de {euros(cap(mini, HOR[0]) - cap(maxi, HOR[0]))} ;
             à {HMAX} ans, il est de {euros(cap(mini, HMAX) - cap(maxi, HMAX))}.
           </p>
@@ -165,8 +163,8 @@ export default function GuideFraisEffet20Ans() {
           <Reponse>
             Avec {pct(maxi)} de frais annuels, {fmt(part(maxi, N))} % du capital théorique sans
             frais disparaît en {N} ans, et {fmt(part(maxi, HMAX))} % en {HMAX} ans. Avec{" "}
-            {pct(mini)}, la part reste à {fmt(part(mini, N))} % en {N} ans. La part absorbée
-            croît plus vite que la durée.
+            {pct(mini)}, la part reste à {fmt(part(mini, N))} % en {N} ans. L'écart entre deux
+            contrats devient donc bien plus visible à l'arrivée que sur la grille tarifaire.
           </Reponse>
           <Tableau
             legende="Part du capital théorique « sans frais » absorbée par les frais (mêmes hypothèses)"
@@ -174,15 +172,15 @@ export default function GuideFraisEffet20Ans() {
             lignes={FRAIS.map((f) => [pct(f), ...HOR.map((h) => `${fmt(part(f, h))} %`)])}
           />
           <p>
-            Ces pourcentages se rapportent à un capital théorique sans frais : ils ne signifient
-            pas que le rendement net est négatif. Ils mesurent ce que les frais ôtent au résultat
-            que l'on aurait obtenu à rendement brut identique, c'est-à-dire un manque à gagner.
+            Ces pourcentages mesurent un manque à gagner : ce que les frais ôtent au capital que
+            l'on aurait obtenu sans eux, à rendement brut identique. Un chiffre élevé ne veut pas
+            dire que votre épargne a perdu de l'argent.
           </p>
           <ARetenir
             points={[
               `Pour ${pct(maxi)} de frais annuels, ${fmt(part(maxi, HMAX))} % du capital théorique est absorbé en ${HMAX} ans.`,
-              "L'effet est quasi proportionnel à l'écart de frais, mais accéléré par la durée.",
-              "Les frais d'entrée, non inclus ici, s'ajoutent aux frais annuels sur chaque versement.",
+              "L'effet est presque proportionnel à l'écart de frais, et la durée l'accélère.",
+              "Les frais d'entrée, non inclus ici, s'ajoutent sur chaque versement.",
             ]}
           />
 
@@ -190,8 +188,8 @@ export default function GuideFraisEffet20Ans() {
           <Reponse>
             Dans nos hypothèses, un point de frais annuel en plus retire environ{" "}
             {fmt(pointDeFrais(HMAX))} % du capital à {HMAX} ans, {fmt(pointDeFrais(N))} % à {N} ans
-            et {fmt(pointDeFrais(HOR[0]))} % à {HOR[0]} ans. C'est un repère de lecture, pas une
-            règle universelle : il dépend du rendement brut supposé.
+            et {fmt(pointDeFrais(HOR[0]))} % à {HOR[0]} ans. Le chiffre change avec le rendement
+            brut supposé : retenez surtout qu'il grimpe avec les années.
           </Reponse>
           <Tableau
             legende="Effet d'un point de frais annuel supplémentaire, selon l'horizon (mêmes hypothèses)"
@@ -199,20 +197,22 @@ export default function GuideFraisEffet20Ans() {
             lignes={HOR.map((h) => [`${h} ans`, euros(sansFrais(h)), euros(cap(1, h)), `${fmt(pointDeFrais(h))} %`])}
           />
           <p>
-            Pourquoi cet effet grandit-il ? Parce que le prélèvement annuel suit l'encours. À
-            {" "}{HOR[0]} ans le capital est modeste et le prélèvement aussi ; à {HMAX} ans le
+            L'effet grandit parce que le prélèvement annuel suit la valeur de l'épargne. Au bout de{" "}
+            {HOR[0]} ans, le capital est modeste et le prélèvement aussi. À {HMAX} ans, le
             capital est plus de {Math.floor(sansFrais(HMAX) / sansFrais(HOR[0]))} fois plus grand, donc le
             prélèvement annuel aussi, et chaque euro prélevé ne rapporte plus rien ensuite. La
-            règle est une aide à la mémorisation : refaites le calcul avec votre propre
-            rendement avant de vous y fier.
+            règle est facile à retenir, mais refaites le calcul avec votre propre rendement avant de
+            vous y fier.
           </p>
 
           <h2 id="rendement">L'effet change-t-il selon le rendement brut ?</h2>
           <Reponse>
-            Oui. La part du capital retirée par un point de frais varie avec le rendement
-            brut supposé, de même que l'écart en euros. Dans nos calculs, un point de frais retire {fmt(pointDeFrais(N, V6_BIG5.rendementsGrille[0]))} %
+            Oui, en pourcentage comme en euros. Sur la même durée et avec les mêmes versements, un
+            point de frais retire{" "}{fmt(pointDeFrais(N, V6_BIG5.rendementsGrille[0]))} %
+            du capital
             à {pct(V6_BIG5.rendementsGrille[0])} brut et {fmt(pointDeFrais(N, V6_BIG5.rendementsGrille[2]))} % à{" "}
-            {pct(V6_BIG5.rendementsGrille[2])} brut, sur {N} ans.
+            {pct(V6_BIG5.rendementsGrille[2])} brut, sur {N} ans. Le tableau donne les montants pour
+            chaque niveau de frais.
           </Reponse>
           <Tableau
             legende={`Capital après ${N} ans selon le rendement brut et les frais (${euros(V)} par mois, ${maj})`}
@@ -220,37 +220,37 @@ export default function GuideFraisEffet20Ans() {
             lignes={V6_BIG5.rendementsGrille.map((r) => [pct(r), ...FRAIS.map((f) => euros(cap(f, N, r)))])}
           />
           <p>
-            Cette grille est un test de sensibilité en trois scénarios : défavorable (
+            Nous avons testé trois scénarios : défavorable (
             {pct(V6_BIG5.rendementsGrille[0])}), médian ({pct(V6_BIG5.rendementsGrille[1])}) et favorable (
-            {pct(V6_BIG5.rendementsGrille[2])}). Aucun n'est une prévision. Lecture honnête : dans le
-            scénario défavorable, avec {pct(maxi)} de frais, le rendement net est de{" "}
-            {pct(V6_BIG5.rendementsGrille[0] - maxi)} par an, c'est-à-dire que le capital stagne ou
-            baisse en valeur nominale hors versements.
+            {pct(V6_BIG5.rendementsGrille[2])}). Regardez le premier : avec {pct(maxi)} de frais, le
+            rendement net n'est plus que de{" "}
+            {pct(V6_BIG5.rendementsGrille[0] - maxi)} par an. Hors versements, le capital stagne ou
+            baisse en valeur nominale.
           </p>
 
           <h2 id="conseil">À partir de quand un conseil payant se justifie-t-il ?</h2>
           <Reponse>
             Un conseil facturé {pct(retro)} par an coûte environ {euros(coutConseil)} sur {N} ans
-            dans notre exemple. Il se justifie si le service rendu, y compris le fait d'éviter des
-            erreurs de comportement, vaut ce prix pour vous. Aucun rendement supérieur ne peut
-            être promis : la justification est celle du service.
+            dans notre exemple. Il se justifie si vous utilisez vraiment le service rendu, y compris
+            pour éviter des erreurs de comportement, et si ce service vaut ce prix à vos yeux.
+            Personne ne peut vous promettre un rendement supérieur en échange.
           </Reponse>
           <p>
-            Un repère de lecture : un capital de {euros(capVendu)} vendu après une baisse de{" "}
-            {baisse} % cristallise une perte de {euros(perteCristallisee)}. Le coût du conseil
-            représente donc {fmt(nbErreurs)} fois cette perte. Cette comparaison est un ordre de grandeur, pas une
-            preuve : le coût d'un conseil ne se justifie pas par la seule perte évitée, et rien
-            n'assure qu'un conseil évite une vente de ce type. À l'inverse, si vous n'êtes pas tenté de vendre, si vous
-            utilisez peu le service ou si les frais s'ajoutent à des supports déjà chers, le calcul
-            peut s'inverser. Les conditions de rémunération sont détaillées dans{" "}
+            Pour situer ce montant, prenez un capital de {euros(capVendu)} vendu après une baisse de{" "}
+            {baisse} % : la perte cristallisée est de {euros(perteCristallisee)}. Le coût du conseil
+            représente {fmt(nbErreurs)} fois cette somme, et rien n'assure qu'un conseil évite une
+            vente de ce type. Il faut donc que le service vous apporte autre chose. Si vous n'êtes
+            pas tenté de vendre dans une baisse, si vous utilisez peu le service ou si les frais
+            s'ajoutent à des supports déjà chers, vous risquez de payer pour rien. Les conditions de
+            rémunération sont détaillées dans{" "}
             <a href="/guide/combien-coute-un-conseiller-en-gestion-de-patrimoine">combien coûte un conseiller en gestion de patrimoine</a>{" "}
             (rétrocessions de l'ordre de {pct(CONSEIL.retrocessionAnnuelleTypique.min)} à{" "}
             {pct(CONSEIL.retrocessionAnnuelleTypique.max)}).
           </p>
           <ol>
-            <li>Listez ce que le conseil fait concrètement : bilan, allocation, rééquilibrage, suivi, transmission.</li>
+            <li>Listez ce que le conseil fait pour vous : bilan, choix des placements, rééquilibrage, suivi, transmission.</li>
             <li>Demandez son coût total annuel en euros, rétrocessions comprises.</li>
-            <li>Estimez honnêtement votre propre comportement lors d'une baisse de marché.</li>
+            <li>Souvenez-vous de ce que vous avez fait lors de la dernière baisse de marché.</li>
             <li>Comparez avec une solution plus économique, y compris la gestion pilotée (<a href="/guide/gestion-pilotee-ou-gestion-libre">gestion pilotée ou gestion libre</a>).</li>
             <li>Révisez la décision tous les trois à cinq ans.</li>
           </ol>
@@ -264,10 +264,10 @@ export default function GuideFraisEffet20Ans() {
           <Reponse>
             Cherchez trois totaux : les frais du contrat (gestion), les frais des supports (frais
             courants de chaque fonds ou ETF) et les frais d'opérations (arbitrages, courtage).
-            Additionnez-les en pourcentage de l'encours moyen, puis comparez à une alternative.
-            Un poste introuvable doit être demandé par écrit.
+            Additionnez-les en pourcentage de l'encours moyen, puis comparez à un autre contrat.
+            Si un poste est introuvable, demandez-le par écrit.
           </Reponse>
-          <h3>Check-list de lecture</h3>
+          <h3>Le calcul, étape par étape</h3>
           <ol>
             <li>Relever l'encours moyen de l'année (début et fin).</li>
             <li>Relever les frais de gestion du contrat prélevés et les convertir en pourcentage de l'encours.</li>
@@ -283,33 +283,33 @@ export default function GuideFraisEffet20Ans() {
             <a href="/guide/per-bancaire-frais-gestion-horizon">PER bancaire : frais, gestion et horizon</a> ; pour
             l'assurance-vie, <a href="/guide/combien-coute-une-assurance-vie">combien coûte une assurance-vie</a>{" "}
             et <a href="/guide/pourquoi-votre-assurance-vie-rapporte-peu">pourquoi votre assurance-vie rapporte peu</a> ;
-            pour l'arbitrage entre supports, <a href="/guide/etf-ou-fonds-actifs">ETF ou fonds actifs</a>.
+            pour choisir les fonds, <a href="/guide/etf-ou-fonds-actifs">ETF ou fonds actifs</a>.
           </p>
 
-          <h2 id="pour-qui">Quand s'en préoccuper, quand relativiser ?</h2>
+          <h2 id="pour-qui">Dans quels cas les frais comptent le plus</h2>
           <PourQui
-            titrePour="S'en préoccuper en priorité si"
-            titrePasPour="Relativiser si"
+            titrePour="Regardez les frais en premier si"
+            titrePasPour="Ils comptent moins si"
             pour={[
-              "l'horizon dépasse 15 ans : l'effet cumulé domine",
+              "vous épargnez pour plus de 15 ans : l'effet cumulé domine",
               "les frais des supports sont inconnus ou élevés",
               "vous versez régulièrement : chaque versement subit les frais d'entrée éventuels",
               "vous comparez deux contrats équivalents en risque",
             ]}
             pasPour={[
-              "l'horizon est court (moins de cinq ans) et le montant faible",
+              "vous retirez bientôt (moins de cinq ans) et le montant est faible",
               "les frais élevés rémunèrent un service dont vous avez réellement besoin",
               "la différence de frais cache une différence de risque ou de garantie",
-              "vous êtes à la veille de la sortie : d'autres paramètres dominent (fiscalité, ordre de retrait)",
+              "vous êtes à la veille de la sortie : l'impôt et l'ordre des retraits pèsent alors davantage",
             ]}
           />
 
-          <h2 id="limites">Que ne savons-nous pas ?</h2>
+          <h2 id="limites">Ce que ce calcul ne dit pas</h2>
           <ul>
-            <li>Le rendement brut futur : il peut être inférieur ou supérieur à l'hypothèse d'école.</li>
+            <li>Le rendement brut futur, qui peut être inférieur ou supérieur à notre hypothèse.</li>
             <li>Si une gestion plus chère fera mieux ou moins bien qu'une gestion moins chère : cela varie selon les périodes.</li>
             <li>Les frais exacts de votre contrat, qui peuvent différer de nos ordres de grandeur.</li>
-            <li>La fiscalité de vos retraits, qui s'ajoute et n'est pas dans cette grille.</li>
+            <li>L'impôt sur vos retraits, qui s'ajoute et n'est pas dans cette grille.</li>
           </ul>
           <h3>Erreurs fréquentes</h3>
           <ul>
@@ -320,17 +320,20 @@ export default function GuideFraisEffet20Ans() {
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Que retenir de notre analyse ?</h2>
+          <h2 id="synthese">Notre avis</h2>
           <p>
-            Les frais annuels agissent comme un impôt sur l'encours : discret chaque année,
-            lourd sur {N} ou {HMAX} ans. Dans nos hypothèses, un point de frais retire de l'ordre
-            de {fmt(pointDeFrais(HMAX))} % du capital à {HMAX} ans ; l'écart entre {pct(mini)} et {pct(maxi)} de frais
-            représente {euros(cap(mini, N) - cap(maxi, N))} sur {N} ans. Il ne s'agit pas de viser les frais les plus bas à tout prix,
-            mais de savoir ce que l'on paie et pourquoi. Pour une analyse de votre situation, un{" "}
-            <a href="/bilan-retraite">bilan retraite</a> compare vos frais réels ; vous pouvez
-            d'abord tester vos hypothèses dans le <a href="/simulateur-retraite">simulateur retraite</a>.
-            Les frais se négocient et se comparent différemment selon le statut : voir les espaces{" "}
-            <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            Avec {euros(cap(mini, N) - cap(maxi, N))} d'écart sur {N} ans entre {pct(mini)} et{" "}
+            {pct(maxi)} de frais, une heure passée à relire votre contrat est bien employée. Le
+            moins cher n'est pas toujours le meilleur : des frais plus élevés peuvent payer une
+            garantie ou un service dont vous vous servez. Mais au-delà de 15 ans d'épargne, un
+            contrat cher sans contrepartie visible mérite d'être comparé à un autre.
+          </p>
+          <p>
+            Vous pouvez tester vos chiffres dans le{" "}
+            <a href="/simulateur-retraite">simulateur retraite</a>, puis comparer vos frais réels
+            avec nous lors d'un <a href="/bilan-retraite">bilan retraite</a>. Comme les frais se
+            négocient et se comparent différemment selon le statut, nous avons aussi des guides pour
+            les <a href="/salaries">salariés</a>, les <a href="/independants">indépendants</a> et les{" "}
             <a href="/professions-liberales">professions libérales</a>.
           </p>
 
@@ -348,19 +351,17 @@ export default function GuideFraisEffet20Ans() {
 
           <div className="note">
             <p>
-              Cette analyse est générale et ne constitue pas un conseil personnalisé : elle se
-              limite à une piste de réflexion à examiner cas par cas. Les chiffres sont des
-              illustrations composites, sans lien avec un cas réel, calculées à partir
-              d'hypothèses affichées ({maj}) ; aucun rendement n'est promis. Tout investissement
-              comporte un risque de perte en capital ; les performances passées ne préjugent pas
-              des performances futures. Les règles et taux peuvent évoluer.
+              Cette analyse est générale et ne constitue pas un conseil personnalisé. Les chiffres
+              sont calculés à partir des hypothèses affichées ({maj}), sans lien avec un cas réel ;
+              aucun rendement n'est promis. Tout investissement comporte un risque de perte en
+              capital, et les performances passées ne préjugent pas des performances futures.
             </p>
           </div>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Pour mesurer l'effet des frais sur votre propre plan, un bilan retraite chiffre vos hypothèses, sans engagement." />
+      <CtaBanner title="Mesurons ensemble ce que vous coûtent les frais de votre contrat" />
     </>
   );
 }

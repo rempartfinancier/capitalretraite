@@ -11,37 +11,37 @@ export default function GuideActualitesReformes() {
     <>
       <EnTetePL
         h1={meta.h1}
-        sub={`Ce qui est voté et publié, ce qui reste annoncé ou en discussion, avec dates et sources. Dernière mise à jour : ${C.dateMaj}.`}
+        sub={`Ce qui est voté, ce qui ne l'est pas encore, avec les dates et les sources. Page mise à jour le ${C.dateMaj}.`}
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            Dernière mise à jour : {C.dateMaj}. Voté : la loi de financement de la Sécurité sociale pour 2026 ({C.loi}) suspend la hausse de l'âge légal et de la durée d'assurance de la réforme de 2023 jusqu'en 2028 et réforme le cumul emploi-retraite pour les premières retraites à partir du 1er janvier 2027. Annoncé ou en discussion : décrets d'application et suites de la Conférence Travail, Emploi, Retraites, sans décision à ce jour.
+            La loi de financement de la Sécurité sociale pour 2026 ({C.loi}) suspend jusqu'en 2028 la hausse de l'âge légal et de la durée d'assurance prévue par la réforme de 2023. Elle réforme aussi le cumul emploi-retraite pour les premières retraites à partir du 1er janvier 2027. Les suites de la Conférence Travail, Emploi, Retraites n'avaient donné lieu à aucune décision au {C.dateMaj}.
           </EnBref>
           <Sommaire
             items={[
-              ["acquis", "Qu'est-ce qui a changé pour la retraite des libéraux ?"],
-              ["ages", "Quel âge de départ selon la génération ?"],
-              ["cumul", "Que change le cumul emploi-retraite en 2027 ?"],
-              ["annonce", "Que reste-t-il annoncé ou en discussion ?"],
+              ["acquis", "Ce qui a déjà changé pour les libéraux"],
+              ["ages", "Âge de départ et trimestres, génération par génération"],
+              ["cumul", "Le nouveau cumul emploi-retraite de 2027"],
+              ["annonce", "Ce qui reste annoncé ou en discussion"],
               ["caisses", "Ces règles valent-elles pour toutes les caisses ?"],
-              ["suivre", "Comment distinguer ce qui est acquis de ce qui est annoncé ?"],
+              ["suivre", "Où vérifier qu'une mesure s'applique"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
           />
 
           <Definition terme="Suspension de la réforme de 2023">
-            gel, par la loi de financement de la Sécurité sociale pour 2026, de la montée en charge de l'âge légal et de la durée d'assurance requise, prévue par la réforme de 2023 : les générations concernées conservent un âge légal et un nombre de trimestres inférieurs à ceux du calendrier initial.
+            la loi de financement de la Sécurité sociale pour 2026 a gelé la montée en charge de l'âge légal et de la durée d'assurance prévue par la réforme de 2023. Les générations concernées gardent un âge légal et un nombre de trimestres inférieurs à ceux du calendrier initial.
           </Definition>
 
           <p>
-            Cette page distingue ce qui est voté et publié de ce qui n'est qu'annoncé. Aucune information non confirmée par une source officielle n'y est présentée comme acquise, et elle est mise à jour à chaque nouveau décret ou texte (date en tête de page). Elle ne traite que des règles nationales ; pour les caisses de professions libérales, voir le <Link to="/professions-liberales">hub des professions libérales</Link>.
+            Nous complétons cette page à chaque nouveau décret ou texte, à partir de sources officielles. Elle ne traite que des règles nationales : pour ce qui relève de votre caisse, partez de la page <Link to="/professions-liberales">Retraite des professions libérales</Link>.
           </p>
 
-          <h2 id="acquis">Qu'est-ce qui a changé pour la retraite des libéraux ?</h2>
+          <h2 id="acquis">Ce qui a déjà changé pour les libéraux</h2>
           <Reponse>
-            La loi n° 2025-1403 du 30 décembre 2025 de financement de la Sécurité sociale pour 2026 a suspendu la hausse de l'âge légal et de la durée d'assurance de la réforme de 2023, jusqu'en 2028, pour les retraites prenant effet depuis le 1er septembre 2026. Elle a aussi réformé le cumul emploi-retraite pour 2027.
+            La loi n° 2025-1403 du 30 décembre 2025 a suspendu jusqu'en 2028 la hausse de l'âge légal et de la durée d'assurance décidée en 2023, pour les retraites prenant effet depuis le 1er septembre 2026. Elle a aussi réécrit les règles du cumul emploi-retraite, avec effet en 2027.
           </Reponse>
           <Tableau
             colonnes={["Mesure", "Statut", "Date d'effet", "Source"]}
@@ -55,12 +55,12 @@ export default function GuideActualitesReformes() {
             legende={`Situation au ${C.dateMaj}. Seuls les textes votés et publiés sont qualifiés de « voté » ou « en vigueur ».`}
           />
           <p>
-            La réforme de 2023 (loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023) visait à porter l'âge légal à 64 ans et la durée d'assurance à 172 trimestres. La loi du 30 décembre 2025 a été publiée au Journal officiel à la suite de son adoption ; la date de publication et l'URL exacte du texte sont à lire sur Légifrance, que nous citons ici sans lien direct. Pour situer l'effet sur le niveau de pension d'un libéral, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />.
+            La réforme de 2023 (loi n° 2023-270 du 14 avril 2023 de financement rectificative de la sécurité sociale pour 2023) devait porter l'âge légal à 64 ans et la durée d'assurance à 172 trimestres. Le texte qui la suspend, la loi du 30 décembre 2025, se lit sur Légifrance. Pour savoir ce que ces règles laissent espérer comme pension, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />.
           </p>
 
-          <h2 id="ages">Quel âge de départ selon la génération ?</h2>
+          <h2 id="ages">Âge de départ et trimestres, génération par génération</h2>
           <Reponse>
-            Selon Service-public.gouv.fr, l'âge légal de 64 ans ne s'applique qu'aux personnes nées à partir de 1969. Pour les générations 1964 à 1968, il va de 62 ans et 9 mois à 63 ans et 9 mois, avec 170 à 172 trimestres, pour les retraites prenant effet à compter du 1er septembre 2026.
+            L'âge légal de 64 ans ne concerne que les personnes nées à partir de 1969, selon Service-public.gouv.fr. Si vous êtes né entre 1964 et 1968, il va de 62 ans et 9 mois à 63 ans et 9 mois, avec 170 à 172 trimestres, pour une retraite prenant effet à compter du 1er septembre 2026.
           </Reponse>
           <Tableau
             colonnes={["Génération", "Âge légal", "Trimestres requis", "Avant la suspension"]}
@@ -68,46 +68,48 @@ export default function GuideActualitesReformes() {
             legende={`Retraites prenant effet à compter du 1er septembre 2026. Sources : Service-public.gouv.fr (A18825, 27 février 2026) ; Assurance retraite (mise à jour du 23 septembre 2026).`}
           />
           <p>
-            L'âge légal n'est pas un âge de départ obligatoire : la durée d'assurance, la décote (voir <LienPL slug="rachat-trimestres-points-liberaux" />) et les règles de chaque caisse jouent aussi. Pour organiser sa préparation en fonction de sa génération, voir le <LienPL slug="calendrier-preparation-retraite-liberal" />.
+            Rien ne vous oblige à partir à l'âge légal. S'il vous manque des trimestres à cette date, la décote réduit la pension (voir <LienPL slug="rachat-trimestres-points-liberaux" />), et votre caisse applique en plus ses propres règles à la complémentaire. Le <LienPL slug="calendrier-preparation-retraite-liberal" /> indique quoi vérifier, et quand.
           </p>
 
-          <h2 id="cumul">Que change le cumul emploi-retraite en 2027 ?</h2>
+          <h2 id="cumul">Le nouveau cumul emploi-retraite de 2027</h2>
           <Reponse>
-            Pour les premières retraites prises à partir du 1er janvier 2027, le critère devient l'âge. Avant l'âge légal, la pension est réduite du montant des revenus d'activité ; de l'âge légal à 67 ans, de la moitié des revenus au-delà d'un seuil fixé par décret ; à 67 ans, le cumul est libre.
+            Si vous prenez votre première retraite à partir du 1er janvier 2027, tout dépend de votre âge. Avant l'âge légal, la pension est réduite du montant des revenus d'activité. De l'âge légal à 67 ans, elle est réduite de la moitié des revenus dépassant un seuil fixé par décret. À 67 ans, le cumul est libre.
           </Reponse>
           <p>
-            Les retraites perçues avant le 1er janvier 2027 restent soumises aux règles antérieures. La CNAVPL indique un seuil de {euros(C.seuilCumul2027)} par an « pour 2027 » ; l'Assurance retraite précise que ce seuil est fixé par décret et que les décrets étaient annoncés, ce qui oblige à vérifier le texte publié. Détail des règles et des caisses : <LienPL slug="cumul-emploi-retraite-liberal" />.
+            Les retraites perçues avant le 1er janvier 2027 gardent les règles antérieures. Pour les suivantes, la CNAVPL indique un seuil de {euros(C.seuilCumul2027)} par an « pour 2027 », tandis que l'Assurance retraite renvoie à des décrets annoncés : lisez le texte publié avant de fixer votre date de départ. Les règles caisse par caisse sont dans <LienPL slug="cumul-emploi-retraite-liberal" />.
           </p>
 
-          <h2 id="annonce">Que reste-t-il annoncé ou en discussion ?</h2>
+          <h2 id="annonce">Ce qui reste annoncé ou en discussion</h2>
           <Reponse>
-            Une Conférence Travail, Emploi, Retraites a conclu ses travaux le 3 juillet 2026, après sept mois de débats. Ses garants devaient remettre un document final au Premier ministre à la rentrée, sans prescription ferme. À la date de mise à jour, aucune nouvelle loi sur les retraites n'était votée à la suite de cette conférence.
+            La Conférence Travail, Emploi, Retraites a terminé ses travaux le 3 juillet 2026, après sept mois de débats. Ses garants devaient remettre un document final au Premier ministre à la rentrée, sans prescription ferme. À la date de mise à jour de cette page, aucune loi sur les retraites n'avait été votée dans son sillage.
           </Reponse>
           <p>
-            Selon MoneyVox (AFP), le 3 juillet 2026, des pistes comme la pénibilité, une retraite à la carte ou un étage de capitalisation obligatoire ont été évoquées par des participants, sans consensus : ce sont des propositions, pas des mesures. Le contenu du document final n'a pas été vérifié pour cette page. La suspension de la réforme de 2023 court, selon Service-public.gouv.fr, « jusqu'en 2028 », sans que la date de fin exacte soit précisée dans les sources consultées : les règles applicables ensuite dépendront de textes qui n'existent pas encore. Les décrets d'application du cumul 2027 sont à consulter sur Légifrance. Les caisses de professions libérales (Cipav, CARMF, CARPIMKO) n'avaient pas, dans les sources consultées, publié de communiqué sur l'ensemble de ces évolutions 2026-2027, à l'exception de la Cipav sur le cumul : leurs positions sont à vérifier sur leurs sites. Aucun taux de cotisation 2026 relayé par un site non officiel n'est repris ici.
+            Des participants ont évoqué la pénibilité, une retraite à la carte ou un étage de capitalisation obligatoire, sans consensus, selon MoneyVox (AFP) le 3 juillet 2026. Ce sont des propositions. Nous n'avons pas pu vérifier le contenu du document final.
+          </p>
+          <p>
+            La fin de la suspension reste floue elle aussi. Service-public.gouv.fr écrit « jusqu'en 2028 », sans date exacte, et les règles applicables ensuite dépendront de textes qui n'existent pas encore. Du côté des caisses (Cipav, CARMF, CARPIMKO), nous n'avons trouvé aucun communiqué d'ensemble sur les évolutions 2026-2027. À notre connaissance, seule la Cipav s'est exprimée, et sur le cumul. Consultez leur site avant de vous fier à un taux de cotisation 2026 relayé ailleurs : nous n'en reprenons aucun ici.
           </p>
 
           <h2 id="caisses">Ces règles valent-elles pour toutes les caisses ?</h2>
           <Reponse>
-            Pour l'essentiel, oui pour le régime de base, dont l'âge légal et la durée d'assurance sont communs aux assurés. Non pour les régimes complémentaires et d'invalidité-décès : chaque caisse (Cipav, CARMF, CARPIMKO, CNBF, CAVP, etc.) fixe ses paramètres. Une annonce nationale ne dit donc pas ce que décide sa propre caisse.
+            Oui pour le régime de base, dont l'âge légal et la durée d'assurance sont communs aux assurés. Non pour la complémentaire et l'invalidité-décès, dont chaque caisse (Cipav, CARMF, CARPIMKO, CNBF, CAVP, etc.) fixe les paramètres. Une annonce nationale ne vous dit donc pas ce que décidera la vôtre.
           </Reponse>
           <p>
-            Pour situer les caisses entre elles : <LienPL slug="comparatif-caisses-retraite-liberaux" />. Pour les cotisations et les régimes : <LienPL slug="cotisations-retraite-liberaux-regimes" />. Le niveau du plafond annuel de la Sécurité sociale, qui sert de référence à plusieurs seuils, est de {euros(C.pass2026)} en 2026. Selon la situation, l'épargne individuelle (voir <LienPL slug="per-madelin-liberaux" />) complète ces régimes, sans garantie de résultat.
+            Le <LienPL slug="comparatif-caisses-retraite-liberaux" /> montre ces écarts, et la page <LienPL slug="cotisations-retraite-liberaux-regimes" /> explique qui prélève quoi. Plusieurs seuils se calculent à partir du plafond annuel de la Sécurité sociale, fixé à {euros(C.pass2026)} en 2026. Si vous voulez dépendre un peu moins de ces règles, l'épargne individuelle est une possibilité, avec ses propres risques : voir <LienPL slug="per-madelin-liberaux" />.
           </p>
 
-          <h2 id="suivre">Comment distinguer ce qui est acquis de ce qui est annoncé ?</h2>
+          <h2 id="suivre">Où vérifier qu'une mesure s'applique</h2>
           <Reponse>
-            En vérifiant le statut du texte. Une loi votée et publiée au Journal officiel s'applique, souvent après des décrets. Un projet de loi, une proposition, une annonce ministérielle ou le rapport d'une conférence n'ont pas de force obligatoire. Les sources de référence sont Légifrance, Service-public.gouv.fr, l'Assurance retraite, la CNAVPL et sa caisse.
+            Regardez le statut du texte. Une loi publiée au Journal officiel s'applique, souvent après des décrets. Un projet de loi, une annonce ministérielle ou le rapport d'une conférence n'ont pas de force obligatoire. Légifrance, Service-public.gouv.fr, l'Assurance retraite, la CNAVPL et votre caisse permettent de faire le tri.
           </Reponse>
           <p>
-            Cette page se limite aux éléments confirmés par des sources officielles ; elle sera mise à jour à la publication des décrets ou de nouveaux textes. Pour mesurer l'effet de ces règles sur sa situation, un <Link to="/bilan-retraite">bilan retraite</Link> permet de partir des données de ses caisses, sans préjuger des décisions futures.
+            Pour savoir ce que la suspension change dans votre cas, il faut votre année de naissance, vos trimestres et vos points. Le <Link to="/bilan-retraite">bilan retraite</Link> part de ces données, telles que vos caisses les ont enregistrées.
           </p>
 
           <ARetenir
             points={[
-              `Voté : la LFSS 2026 (${C.loi}) suspend, jusqu'en 2028, la hausse de l'âge légal et de la durée d'assurance ; l'âge légal de 64 ans ne s'applique qu'à partir de la génération 1969.`,
-              "Voté, avec décrets annoncés : un nouveau cumul emploi-retraite pour les premières retraites à partir du 1er janvier 2027, fondé sur l'âge.",
-              "Annoncé ou en discussion seulement : les suites de la Conférence Travail, Emploi, Retraites ; aucune nouvelle réforme n'est votée à la date de mise à jour.",
+              "L'âge légal de 64 ans ne s'applique qu'à partir de la génération 1969, tant que dure la suspension votée pour 2026.",
+              "Le cumul emploi-retraite change pour les premières retraites à partir du 1er janvier 2027 : comparez les deux régimes avant de choisir votre date.",
             ]}
           />
           <EncadreConformitePL />

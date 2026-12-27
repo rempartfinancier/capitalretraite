@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../../components/Layout.jsx";
-import { ARetenir, Definition, EnBref, FaqSection, Reponse, Sommaire, Sources, Tableau } from "../../components/Contenu.jsx";
+import { Definition, EnBref, FaqSection, Reponse, Sommaire, Sources, Tableau } from "../../components/Contenu.jsx";
 import { EncadreConformiteInd, EnTeteInd, LiensInd, LienInd } from "../../components/Ind.jsx";
 import { IND_S07 as C } from "../../components/hypotheses-ind.js";
 import meta from "./GuideRegimeSsi.meta.js";
@@ -13,37 +13,37 @@ export default function GuideRegimeSsi() {
     <>
       <EnTeteInd
         h1={meta.h1 || meta.title}
-        sub="Qui collecte les cotisations, qui calcule et paie la pension, comment fonctionnent la base et la complémentaire : le point avec des fiches officielles datées."
+        sub="RSI, SSI, Urssaf, Assurance retraite : à qui payez-vous, qui vous paiera, et comment se calculent vos deux pensions."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            Depuis {C.anneeIntegrationRegimeGeneral}, les indépendants sont intégrés au régime général : l'Urssaf collecte les cotisations et l'Assurance retraite pilote la retraite de base et la complémentaire (RCI, en points). Les anciens noms (RSI, SSI) subsistent dans de nombreuses pages web, parfois périmées. Sources : Assurance retraite (2 novembre 2026) et Service-public (2026).
+            Vous payez vos cotisations à l'Urssaf, et c'est l'Assurance retraite qui calcule et verse vos deux pensions, la base et la complémentaire (RCI, en points). Ce partage date de {C.anneeIntegrationRegimeGeneral}, quand les indépendants ont été intégrés au régime général. RSI et SSI sont d'anciens noms, encore présents sur beaucoup de pages (Assurance retraite, 2 novembre 2026 ; Service-public, 2026).
           </EnBref>
           <Sommaire
             items={[
-              ["qui", "Qui gère la retraite des indépendants aujourd'hui ?"],
-              ["rsi-ssi", "RSI, SSI, Urssaf, Assurance retraite : comment s'y retrouver ?"],
-              ["base", "Comment se calcule la pension de base ?"],
-              ["rci", "Comment fonctionne la retraite complémentaire RCI ?"],
-              ["age", "À quel âge partir et avec combien de trimestres ?"],
-              ["assiette", "Que change la réforme de l'assiette 2026 ?"],
-              ["limites", "Pourquoi cette retraite ne suffit pas toujours ?"],
+              ["qui", "À qui s'adresser aujourd'hui"],
+              ["rsi-ssi", "RSI, SSI, RCI : d'où viennent ces sigles"],
+              ["base", "La pension de base"],
+              ["rci", "La complémentaire RCI et ses points"],
+              ["age", "Âge légal et trimestres par année de naissance"],
+              ["assiette", "La nouvelle assiette de cotisations depuis avril 2026"],
+              ["limites", "Ce que ces pensions représentent"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
           />
 
           <Definition terme="Régime des indépendants">
-            Ensemble des règles de retraite applicables aux artisans et commerçants : une retraite de base calculée en trimestres et en revenu annuel moyen, et une retraite complémentaire (RCI) calculée en points, gérées par l'Assurance retraite dans le cadre du régime général.
+            Les règles de retraite des artisans et des commerçants, gérées par l'Assurance retraite au sein du régime général. Elles comprennent une retraite de base, calculée en trimestres et en revenu annuel moyen, et une retraite complémentaire (RCI), calculée en points.
           </Definition>
 
-          <h2 id="qui">Qui gère la retraite des indépendants aujourd'hui ?</h2>
+          <h2 id="qui">À qui s'adresser aujourd'hui</h2>
           <Reponse>
-            Depuis {C.anneeIntegrationRegimeGeneral}, les indépendants sont intégrés au régime général. L'Assurance retraite est l'interlocuteur principal pour la retraite de base et la retraite complémentaire, tandis que les cotisations sont réglées à l'Urssaf. Les pages qui parlent encore du RSI comme d'un régime autonome sont anciennes.
+            Une question sur vos cotisations : l'Urssaf. Une question sur vos trimestres, vos points ou votre pension : l'Assurance retraite, pour la base comme pour la complémentaire. Il en est ainsi depuis {C.anneeIntegrationRegimeGeneral}, et une page qui présente encore le RSI comme un régime autonome n'est plus à jour.
           </Reponse>
           <p>
-            Cette répartition est la principale source de confusion dans les résultats de recherche, où coexistent des pages de dates très différentes. Les fiches officielles datées ci-dessous font foi ; en cas de doute, la date de vérification de la page est le premier indice à regarder.
+            Les moteurs de recherche mélangent des pages de toutes les époques. Avant de vous fier à l'une d'elles, regardez sa date de vérification. Nous avons indiqué celle de chaque fiche officielle dans le tableau.
           </p>
           <Tableau
             legende="Qui fait quoi pour la retraite des artisans et commerçants (fiches officielles consultées le 6 décembre 2026)"
@@ -55,39 +55,45 @@ export default function GuideRegimeSsi() {
             ]}
           />
 
-          <h2 id="rsi-ssi">RSI, SSI, Urssaf, Assurance retraite : comment s'y retrouver ?</h2>
+          <h2 id="rsi-ssi">RSI, SSI, RCI : d'où viennent ces sigles</h2>
           <Reponse>
-            Le RSI, né en 2006 de la fusion de deux régimes d'artisans et de commerçants, a été remplacé par l'intégration au régime général. « SSI » (Sécurité sociale des indépendants) désigne l'ancien dispositif et reste cité dans certaines fiches officielles. Aujourd'hui, retenez deux acteurs : l'Urssaf pour les cotisations, l'Assurance retraite pour les pensions.
+            Le RSI est né en 2006 de la fusion de deux régimes, celui des artisans et celui des commerçants, puis a disparu avec l'intégration au régime général. « SSI », pour Sécurité sociale des indépendants, désigne lui aussi un ancien dispositif ; le nom figure encore dans certaines fiches officielles, sans correspondre à un régime autonome.
           </Reponse>
           <p>
-            Historiquement, les commerçants et les artisans avaient chacun un régime complémentaire (NRCO et RCO), réunis en un seul régime, le RCI, au 1er janvier {C.anneeCreationRci}. Les professions libérales réglementées ont leurs propres caisses (voir notre <Link to="/professions-liberales">espace professions libérales</Link>). Les dirigeants assimilés salariés (président de SASU ou de SAS) et les conjoints collaborateurs relèvent de règles spécifiques traitées dans d'autres pages, comme la <LienInd slug="protection-conjoint-independant" /> pour le décès.
+            Le RCI, lui, existe toujours. Il réunit depuis le 1er janvier {C.anneeCreationRci} les anciens régimes complémentaires des commerçants (NRCO) et des artisans (RCO).
+            </p>
+            <p>
+              Tous les non-salariés n'en dépendent pas. Les professions libérales réglementées ont leurs propres caisses (voir notre <Link to="/professions-liberales">espace professions libérales</Link>), et les présidents de SASU ou de SAS sont assimilés salariés. Le conjoint collaborateur suit aussi des règles à part. En cas de décès, voyez la page <LienInd slug="protection-conjoint-independant" />.
           </p>
           <p>
-            L'ensemble des sujets propres aux professionnels non salariés est regroupé dans le hub <Link to="/independants">retraite des indépendants</Link>. Pour une approche par statut : <LienInd slug="artisans-retraite-ssi" />, <LienInd slug="commercants-retraite-ssi" /> et <LienInd slug="micro-entrepreneurs-retraite" />.
+            Vous trouverez les règles de votre métier dans <LienInd slug="artisans-retraite-ssi" />, <LienInd slug="commercants-retraite-ssi" /> ou <LienInd slug="micro-entrepreneurs-retraite" />, et tous nos guides sur la page <Link to="/independants">retraite des indépendants</Link>.
           </p>
 
-          <h2 id="base">Comment se calcule la pension de base ?</h2>
+          <h2 id="base">La pension de base</h2>
           <Reponse>
-            Pour les droits acquis depuis 1973, la pension de base est égale au revenu annuel moyen, multiplié par le taux de retraite ({C.tauxPleinPct} % au taux plein), multiplié par le rapport entre les trimestres validés et la durée de référence. Le revenu annuel moyen est calculé sur les {C.meilleuresAnnees} meilleures années pour les assurés nés à partir de 1953.
+            Elle se calcule en multipliant trois éléments, pour les droits acquis depuis 1973 : votre revenu annuel moyen, le taux de retraite ({C.tauxPleinPct} % au taux plein) et la part des trimestres validés dans la durée de référence. Si vous êtes né à partir de 1953, le revenu moyen porte sur vos {C.meilleuresAnnees} meilleures années.
           </Reponse>
           <p>
-            Le revenu annuel moyen est pris dans la limite du plafond annuel de la Sécurité sociale. Une décote de {dec(C.decotePctParTrimestre)} % par trimestre manquant s'applique (jusqu'à {C.decoteMaxTrimestres} trimestres) si le taux plein n'est pas atteint, et une surcote de {dec(C.surcotePctParTrimestre)} % par trimestre supplémentaire peut s'ajouter (Service-public, fiche F33535, vérifiée le 13 mai 2026). On ne peut valider plus de {C.trimestresMaxParAn} trimestres par année civile : un trimestre dépend du montant de la cotisation versée, pas de la durée réelle d'activité.
+            Le revenu de chaque année est retenu dans la limite du plafond annuel de la Sécurité sociale. Sans le taux plein, chaque trimestre manquant coûte une décote de {dec(C.decotePctParTrimestre)} %, jusqu'à {C.decoteMaxTrimestres} trimestres. À l'inverse, chaque trimestre supplémentaire peut rapporter une surcote de {dec(C.surcotePctParTrimestre)} %. Vous ne pouvez pas valider plus de {C.trimestresMaxParAn} trimestres par année civile, et c'est la cotisation versée qui les valide, quelle que soit la durée réelle d'activité (Service-public, fiche F33535, vérifiée le 13 mai 2026).
           </p>
           <p>
-            Pour situer l'ordre de grandeur des pensions, voir <LienInd slug="pension-moyenne-taux-remplacement-independants" /> et notre guide <Link to="/guide/estimer-sa-pension-retraite-taux-de-remplacement">pour estimer sa pension</Link>.
+            Pour passer de la formule à un montant, voir <LienInd slug="pension-moyenne-taux-remplacement-independants" /> et notre guide <Link to="/guide/estimer-sa-pension-retraite-taux-de-remplacement">pour estimer sa pension</Link>.
           </p>
 
-          <h2 id="rci">Comment fonctionne la retraite complémentaire RCI ?</h2>
+          <h2 id="rci">La complémentaire RCI et ses points</h2>
           <Reponse>
-            Le régime complémentaire des indépendants (RCI) fonctionne en points : chaque cotisation en acquiert. La pension complémentaire est égale au nombre de points multiplié par la valeur de service du point, fixée à {eur3(C.valeurServicePointRci2026)} € par point et par an au 1er janvier 2026. Cette valeur est révisée en principe chaque année.
+            Chaque cotisation au RCI achète des points, qui s'accumulent toute la carrière. À la retraite, votre pension complémentaire annuelle est égale au nombre de points multiplié par la valeur de service, soit {eur3(C.valeurServicePointRci2026)} € par point au 1er janvier 2026. Cette valeur est en principe révisée tous les ans.
           </Reponse>
           <p>
-            La complémentaire est versée en totalité si la retraite de base est à taux plein ; elle est réduite par des coefficients d'abattement si la base est à taux minoré. La valeur citée est celle de la fiche Service-public F33535 (circulaire Cnav 2025/31 du 22 décembre 2025) : elle change d'une année à l'autre, selon la nature et la date d'acquisition des points. Cette page ne reprend ni la valeur d'achat du point, ni le minimum de pension, ni les seuils des tranches de cotisation : ils sont indiqués par l'Assurance retraite et l'Urssaf et sont révisés chaque année (la fiche F33535 et la fiche F23890 de Service-public donnent d'ailleurs des seuils de tranche différents selon leur date, d'où cette prudence).
+            Si votre retraite de base est à taux plein, le RCI est versé en entier. Sinon, des coefficients d'abattement le réduisent. La valeur du point citée vient de la fiche Service-public F33535 (circulaire Cnav 2025/31 du 22 décembre 2025) ; elle varie d'une année à l'autre, et selon la nature et la date d'acquisition des points.
+            </p>
+            <p>
+              Nous ne donnons ici ni la valeur d'achat du point, ni le minimum de pension, ni les seuils des tranches de cotisation. Les fiches F33535 et F23890 de Service-public affichent des seuils de tranche différents selon leur date : prenez ceux de l'année en cours auprès de l'Assurance retraite et de l'Urssaf.
           </p>
 
-          <h2 id="age">À quel âge partir et avec combien de trimestres ?</h2>
+          <h2 id="age">Âge légal et trimestres par année de naissance</h2>
           <Reponse>
-            L'âge légal est de {C.ageLegal} ans pour les personnes nées à partir du 1er janvier 1969, avec une transition pour les générations 1963 à 1968. Le taux plein est acquis à {C.ageTauxPleinAuto} ans quel que soit le nombre de trimestres, ou plus tôt avec {C.dureeRequise} trimestres pour les générations nées à partir de 1966.
+            Si vous êtes né à partir du 1er janvier 1969, l'âge légal est de {C.ageLegal} ans. Il augmente par paliers pour les générations 1963 à 1968. Le taux plein demande {C.dureeRequise} trimestres à partir de la génération 1966, ou d'attendre {C.ageTauxPleinAuto} ans : à cet âge, il est acquis quel que soit le nombre de trimestres.
           </Reponse>
           <Tableau
             legende="Âge légal et durée requise selon l'année de naissance (Service-public, fiche F33535, vérifiée le 13 mai 2026)"
@@ -103,32 +109,25 @@ export default function GuideRegimeSsi() {
             ]}
           />
           <p>
-            Pour les trimestres manquants, voir <LienInd slug="rachat-trimestres-independants" /> et le guide <Link to="/guide/combien-coute-rachat-trimestres-retraite">sur le coût du rachat</Link>.
+            S'il vous manque des trimestres, le rachat est une possibilité : conditions dans <LienInd slug="rachat-trimestres-independants" />, prix dans le guide <Link to="/guide/combien-coute-rachat-trimestres-retraite">sur le coût du rachat</Link>.
           </p>
 
-          <h2 id="assiette">Que change la réforme de l'assiette 2026 ?</h2>
+          <h2 id="assiette">La nouvelle assiette de cotisations depuis avril 2026</h2>
           <Reponse>
-            À partir d'avril 2026, la base de calcul des cotisations des artisans et commerçants est le revenu professionnel diminué de certaines charges, auquel l'Urssaf applique un abattement forfaitaire de {C.abattementAssiettePct} %. Elle vise les revenus 2025 déclarés en 2026. L'effet sur les droits à retraite varie selon la situation de chacun.
+            L'Urssaf calcule désormais les cotisations des artisans et commerçants sur le revenu professionnel diminué de certaines charges, puis réduit d'un abattement forfaitaire de {C.abattementAssiettePct} %. La règle s'applique à partir d'avril 2026, aux revenus 2025 déclarés en 2026. Son effet sur vos droits à la retraite varie d'un indépendant à l'autre.
           </Reponse>
           <p>
-            Cette règle concerne les cotisations définitives 2025 et les cotisations 2026 et suivantes (Service-public, fiche F23890, vérifiée le 8 octobre 2026). Pour le détail, se reporter à la page dédiée de l'Urssaf et aux circulaires de l'Assurance retraite.
+            Sont concernées les cotisations définitives 2025, puis celles de 2026 et des années suivantes (Service-public, fiche F23890, vérifiée le 8 octobre 2026). La page dédiée de l'Urssaf et les circulaires de l'Assurance retraite donnent le détail du calcul.
           </p>
 
-          <h2 id="limites">Pourquoi cette retraite ne suffit pas toujours ?</h2>
+          <h2 id="limites">Ce que ces pensions représentent</h2>
           <Reponse>
-            La pension d'un indépendant dépend de son revenu professionnel passé et de ses cotisations, avec un plafond lié au plafond de la Sécurité sociale pour la base. Selon la situation, elle peut représenter une part limitée du dernier revenu. Une épargne complémentaire éventuelle comporte ses propres risques, frais et conditions de sortie, à examiner au cas par cas.
+            Fin 2020, les anciens artisans et commerçants touchaient en moyenne environ 1 230 € brut par mois en droit direct, contre environ 1 540 € pour l'ensemble des retraités (INSEE). La base est plafonnée et suit vos cotisations : avec des revenus élevés ou peu cotisés, l'écart avec votre dernier revenu peut être important.
           </Reponse>
           <p>
-            Un ordre de grandeur utile : selon l'INSEE, la pension moyenne de droit direct des anciens artisans et commerçants était d'environ 1 230 € brut par mois fin 2020, contre environ 1 540 € pour l'ensemble des retraités (données anciennes, à actualiser ; voir la page sur la pension moyenne). Ce niveau explique que beaucoup d'indépendants s'interrogent sur un complément. Selon la situation, certains indépendants complètent leur retraite par un PER ou d'autres enveloppes ; chaque solution a ses contreparties (blocage, fiscalité de sortie, frais, risque de perte en capital selon les supports). Voir notre comparatif <LienInd slug="comparatif-statuts-retraite-independants" /> et le <Link to="/simulateur-retraite">simulateur retraite</Link> pour un ordre de grandeur illustratif.
+            Ces données sont anciennes ; la page sur la pension moyenne fait le point sur les chiffres disponibles. Pour compléter, un PER, une assurance-vie ou un autre placement sont possibles, avec leurs contreparties : argent bloqué, impôt à la sortie, frais, perte en capital selon les supports. Le <Link to="/simulateur-retraite">simulateur retraite</Link> donne une idée de la somme à prévoir, et notre comparatif <LienInd slug="comparatif-statuts-retraite-independants" /> montre ce que chaque statut rapporte en droits.
           </p>
 
-          <ARetenir
-            points={[
-              "Urssaf pour les cotisations, Assurance retraite pour les pensions de base et complémentaire : le RSI n'existe plus comme régime autonome.",
-              "La base se calcule en trimestres et en revenu annuel moyen ; la complémentaire RCI, en points multipliés par une valeur de service annuelle.",
-              "Les chiffres changent chaque année : vérifier la date de la page consultée avant de s'y fier.",
-            ]}
-          />
           <EncadreConformiteInd />
           <FaqSection items={meta.faq} />
           <Sources

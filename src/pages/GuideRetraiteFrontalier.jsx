@@ -64,7 +64,7 @@ export default function GuideRetraiteFrontalier() {
           <p className="sub">
             Où déposer votre demande, comment vos périodes s'additionnent, qui vous paiera et ce qu'il
             faut vérifier sur les impôts quand vous avez travaillé dans plusieurs pays. Mis à jour
-            le {F.maj}.
+            en {F.maj}.
           </p>
         </div>
       </section>

@@ -75,7 +75,7 @@ export default function GuideIndemniteDepartRetraite() {
           <p className="sub">
             Ce que vous paierez selon que vous partez de vous-même ou que l'employeur décide, comment
             déclarer la somme, et s'il faut en verser une partie sur un PER. Mis à
-            jour le {I.maj}.
+            jour en {I.maj}.
           </p>
         </div>
       </section>

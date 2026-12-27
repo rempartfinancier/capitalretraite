@@ -7,36 +7,36 @@ export default {
   h1: "Retraite SSI des travailleurs indépendants : qui gère quoi, base et complémentaire",
   label: "Régime des indépendants : base et complémentaire",
   resume:
-    "Qui gère la retraite des indépendants (SSI, Urssaf, Assurance retraite), comment se calculent la pension de base et la retraite complémentaire RCI, avec les fiches officielles datées.",
+    "À qui un indépendant paie ses cotisations, qui lui verse sa retraite, et comment se calculent la pension de base et la complémentaire RCI, d'après les fiches officielles.",
   datePublished: "2026-12-06",
   faq: [
     {
       q: "La SSI existe-t-elle encore pour la retraite ?",
-      a: "L'ancien RSI a disparu : depuis 2020, les indépendants sont intégrés au régime général et l'Assurance retraite pilote leur retraite de base et complémentaire (Assurance retraite, page mise à jour le 2 novembre 2026). Le nom « SSI » reste employé dans certaines fiches officielles, mais ne désigne plus un régime autonome.",
+      a: "Plus comme régime autonome. Depuis 2020, les indépendants sont intégrés au régime général et l'Assurance retraite gère leur retraite de base et complémentaire (page mise à jour le 2 novembre 2026). Le RSI, lui, a disparu. Le nom « SSI » reste employé dans certaines fiches officielles.",
     },
     {
       q: "Qui verse la retraite d'un artisan ou d'un commerçant ?",
-      a: "L'Assurance retraite verse la retraite de base et la retraite complémentaire RCI, au même titre. Les cotisations restent à régler auprès de l'Urssaf, qui les collecte. Ce sont donc deux organismes différents : l'un encaisse les cotisations, l'autre calcule et paie la pension.",
+      a: "L'Assurance retraite, pour la retraite de base et pour la complémentaire RCI. Les cotisations, en revanche, se règlent à l'Urssaf. Vous avez donc affaire à deux organismes : l'un encaisse, l'autre calcule et paie la pension.",
     },
     {
       q: "Comment se calcule la pension de base d'un indépendant ?",
-      a: "Pour les droits acquis depuis 1973, la pension de base vaut le revenu annuel moyen, multiplié par le taux de retraite (50 % au taux plein), multiplié par le rapport entre les trimestres validés et la durée de référence (Service-public, fiche F33535, vérifiée le 13 mai 2026). Le revenu annuel moyen est calculé sur les 25 meilleures années pour les assurés nés à partir de 1953.",
+      a: "Revenu annuel moyen × taux de retraite (50 % au taux plein) × trimestres validés rapportés à la durée de référence, pour les droits acquis depuis 1973. Le revenu moyen porte sur les 25 meilleures années pour les assurés nés à partir de 1953 (Service-public, fiche F33535, vérifiée le 13 mai 2026).",
     },
     {
       q: "Comment fonctionne la retraite complémentaire RCI ?",
-      a: "Le régime complémentaire des indépendants (RCI), commun aux artisans et commerçants depuis le 1er janvier 2013, fonctionne en points. Chaque cotisation en achète. La pension complémentaire est égale au nombre de points multiplié par la valeur de service du point, fixée à 1,347 € par point et par an au 1er janvier 2026 (Service-public).",
+      a: "En points. Chaque cotisation en achète, et la pension complémentaire est égale au nombre de points multiplié par la valeur de service, fixée à 1,347 € par point et par an au 1er janvier 2026 (Service-public). Le RCI est commun aux artisans et aux commerçants depuis le 1er janvier 2013.",
     },
     {
       q: "À quel âge un indépendant peut-il partir en retraite ?",
-      a: "L'âge légal est de 64 ans pour les personnes nées à partir du 1er janvier 1969, avec une transition progressive pour les générations 1961 à 1968. L'âge du taux plein automatique est de 67 ans. La durée d'assurance requise pour le taux plein est de 172 trimestres pour les générations nées à partir de 1966 (Service-public, fiche F33535).",
+      a: "À 64 ans pour les personnes nées à partir du 1er janvier 1969, plus tôt pour les générations 1961 à 1968, selon une transition progressive. Le taux plein demande 172 trimestres à partir de la génération 1966 ; il est automatique à 67 ans (Service-public, fiche F33535).",
     },
     {
       q: "Peut-on valider plus de quatre trimestres par an ?",
-      a: "Non. Il est impossible de valider plus de quatre trimestres par année civile, même en cas d'activités simultanées (Service-public, fiche F33535, vérifiée le 13 mai 2026). Un trimestre cotisé dépend du montant de la cotisation versée, non de la durée réelle de l'activité.",
+      a: "Non, quatre est le maximum par année civile, même avec plusieurs activités en parallèle (Service-public, fiche F33535, vérifiée le 13 mai 2026). C'est le montant de la cotisation versée qui valide un trimestre, quelle que soit la durée réelle de l'activité.",
     },
     {
       q: "La réforme de l'assiette sociale change-t-elle les droits à la retraite ?",
-      a: "La base de calcul des cotisations évolue : le revenu professionnel, diminué de certaines charges, reçoit un abattement forfaitaire de 26 %, à partir d'avril 2026 (Service-public, fiche F23890, vérifiée le 8 octobre 2026). Les effets sur les droits dépendent de la situation de chacun : l'Assurance retraite publie des circulaires détaillées.",
+      a: "Elle change la base des cotisations : à partir d'avril 2026, le revenu professionnel, diminué de certaines charges, reçoit un abattement forfaitaire de 26 % (Service-public, fiche F23890, vérifiée le 8 octobre 2026). L'effet sur les droits varie d'un assuré à l'autre ; l'Assurance retraite publie des circulaires détaillées.",
     },
   ],
 };

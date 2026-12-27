@@ -9,7 +9,7 @@ export default {
   h1: "Retraite des salariés : réformes et actualités à suivre",
   label: "Réformes et actualités",
   resume:
-    "Suspension de la réforme de 2023, revalorisation Agirc-Arrco, épargne retraite et épargne salariale, travaux du COR : les faits datés et sourcés, et comment distinguer le voté du débattu.",
+    "Ce qui s'applique en décembre 2026 : suspension de la réforme de 2023, hausse du point Agirc-Arrco, règles de l'épargne retraite, projections du COR. Avec les textes et les dates.",
   datePublished: "2026-12-06",
   faq: [
     {
@@ -18,11 +18,11 @@ export default {
     },
     {
       q: "Jusqu'à quand l'âge légal est-il figé ?",
-      a: `Pour les assurés qui atteignent l'âge d'ouverture des droits entre le 1er septembre 2026 et le 1er janvier 2028, l'âge légal est figé à 62 ans et 9 mois. Au-delà de cette période, les règles dépendent de textes qui ne sont pas encore publiés : seul le Journal officiel fait foi.`,
+      a: `Pour les assurés qui atteignent l'âge d'ouverture des droits entre le 1er septembre 2026 et le 1er janvier 2028, l'âge légal est figé à 62 ans et 9 mois. Pour la suite, les textes ne sont pas encore publiés, et seul le Journal officiel fera foi.`,
     },
     {
       q: "De combien la retraite complémentaire Agirc-Arrco est-elle revalorisée en novembre 2026 ?",
-      a: `Les partenaires sociaux ont décidé le 14 octobre 2026 une revalorisation de ${AA.tauxRevalorisationNovembre2026} % de la valeur de service du point, portée à ${String(AA.valeurServicePoint).replace(".", ",")} € à compter du 1er novembre 2026. Elle s'applique aux points acquis, chaque année sur décision des partenaires sociaux.`,
+      a: `Les partenaires sociaux ont décidé le 14 octobre 2026 une revalorisation de ${AA.tauxRevalorisationNovembre2026} % de la valeur de service du point, portée à ${String(AA.valeurServicePoint).replace(".", ",")} € à compter du 1er novembre 2026. Elle s'applique à tous les points déjà acquis.`,
     },
     {
       q: "Un projet de réforme annoncé dans la presse change-t-il mes droits ?",
@@ -30,7 +30,7 @@ export default {
     },
     {
       q: "Le COR fixe-t-il les règles de la retraite ?",
-      a: "Non. Le Conseil d'orientation des retraites est une instance d'expertise : il publie un rapport annuel, des projections et des analyses. Ses scénarios ne sont pas des prévisions et n'ont aucune valeur normative ; c'est le législateur et les partenaires sociaux qui décident.",
+      a: "Non. Le Conseil d'orientation des retraites est une instance d'expertise. Il publie un rapport annuel, des projections et des analyses. Ses scénarios ne sont pas des prévisions et n'ont aucune valeur juridique. Les règles sont fixées par le législateur et les partenaires sociaux.",
     },
     {
       q: "L'épargne retraite et l'épargne salariale ont-elles changé récemment ?",
@@ -38,7 +38,7 @@ export default {
     },
     {
       q: "Comment suivre l'actualité retraite sans se tromper de source ?",
-      a: "Les sources fiables sont Légifrance pour les textes, Service-public et l'Assurance retraite pour les règles du régime de base, agirc-arrco.fr pour la complémentaire et cor-retraites.fr pour les analyses. Vérifier la date de la page, car une règle peut avoir été modifiée depuis.",
+      a: "Allez sur Légifrance pour les textes, sur Service-public et l'Assurance retraite pour le régime de base, sur agirc-arrco.fr pour la complémentaire et sur cor-retraites.fr pour les analyses. Regardez toujours la date de la page : la règle a pu changer depuis.",
     },
   ],
 };

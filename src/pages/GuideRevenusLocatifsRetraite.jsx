@@ -103,7 +103,7 @@ export default function GuideRevenusLocatifsRetraite() {
           <h1>Revenus locatifs et retraite : cumul, impôts et cotisations</h1>
           <p className="sub">
             Votre pension ne baissera pas à cause de vos loyers. Votre impôt, lui, peut augmenter :
-            nous l'avons calculé en location nue et en meublé. Mis à jour le{" "}
+            nous l'avons calculé en location nue et en meublé. Mis à jour en{" "}
             {L.maj}.
           </p>
         </div>

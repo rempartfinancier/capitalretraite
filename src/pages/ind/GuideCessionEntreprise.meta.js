@@ -7,40 +7,40 @@ export default {
   h1: "Vendre son entreprise ou son fonds de commerce pour sa retraite",
   label: "Cession d'entreprise et retraite",
   resume:
-    "Plus-value, exonérations sous conditions, effet sur les droits à pension, calendrier et placement du produit : ce que la cession peut apporter à la retraite d'un indépendant, et ce qu'elle ne garantit pas.",
+    "Vendre son entreprise pour partir à la retraite : impôt sur la plus-value, exonérations sous conditions, effet sur la pension, calendrier et placement du prix de vente.",
   datePublished: "2026-12-06",
   faq: [
     {
       q: "La vente de mon entreprise peut-elle remplacer ma retraite ?",
-      a: "Non. Le produit de la cession est un capital versé une fois, dont le montant dépend d'un repreneur et du marché, et il ne crée aucun droit à pension. Il peut compléter la retraite à condition d'être placé, avec des risques et une liquidité propres à chaque placement. La pension se construit uniquement par les cotisations et les trimestres validés.",
+      a: "Non. Vous touchez un capital une seule fois, à condition de trouver un repreneur, et il ne crée aucun droit à pension. Seuls les cotisations et les trimestres validés construisent la pension. Le prix de vente peut la compléter s'il est placé, avec les risques et la liquidité propres à chaque placement.",
     },
     {
       q: "La plus-value d'une cession de fonds de commerce est-elle imposée ?",
-      a: "En principe oui : le gain est une plus-value professionnelle, imposée à l'impôt sur le revenu pour une entreprise individuelle, et les prélèvements sociaux s'y ajoutent. Plusieurs exonérations existent sous conditions : taille de l'entreprise (CGI, art. 151 septies), départ à la retraite (art. 151 septies A) ou valeur de l'activité (art. 238 quindecies), d'après impots.gouv.fr.",
+      a: "En principe oui. Pour une entreprise individuelle, le gain supporte l'impôt sur le revenu et les prélèvements sociaux. D'après impots.gouv.fr, trois exonérations peuvent jouer sous conditions : la taille de l'entreprise (CGI, art. 151 septies), le départ à la retraite (art. 151 septies A) et la valeur de l'activité (art. 238 quindecies).",
     },
     {
       q: "Quelles sont les conditions de l'exonération pour départ à la retraite ?",
-      a: "Pour une entreprise individuelle, selon impots.gouv.fr (fiche modifiée le 27 octobre 2026) : activité exercée depuis au moins 5 ans, cessation de toute fonction dans l'entreprise cédée et départ à la retraite dans les 2 ans avant ou après la cession, cessionnaire non détenu à plus de 50 % par le cédant. Les prélèvements sociaux restent dus.",
+      a: "Pour une entreprise individuelle : au moins 5 ans d'activité, arrêt de toute fonction dans l'entreprise cédée, départ à la retraite dans les 2 ans avant ou après la vente, et un acheteur que vous ne détenez pas à plus de 50 %. Les prélèvements sociaux restent dus (impots.gouv.fr, fiche modifiée le 27 octobre 2026).",
     },
     {
       q: "L'exonération pour petites entreprises dépend-elle du chiffre d'affaires ?",
-      a: "Oui. L'exonération totale suppose des recettes annuelles HT, en moyenne sur les deux années civiles précédentes, d'au plus 250 000 € pour la vente de marchandises et 90 000 € pour les autres activités non agricoles et les BNC. Elle devient partielle jusqu'à 350 000 € et 126 000 € (CGI, art. 151 septies ; impots.gouv.fr).",
+      a: "Oui. Elle est totale jusqu'à 250 000 € de recettes annuelles HT pour la vente de marchandises, et 90 000 € pour les autres activités non agricoles et les BNC, en moyenne sur les deux années civiles précédentes. Elle devient partielle jusqu'à 350 000 € et 126 000 € (CGI, art. 151 septies ; impots.gouv.fr).",
     },
     {
       q: "Que se passe-t-il si je vends les parts de ma société plutôt que mon fonds ?",
-      a: "Le régime change. Pour un dirigeant d'une société à l'impôt sur les sociétés qui cède ses titres pour partir à la retraite, un abattement fixe de 500 000 € sur le gain peut s'appliquer sous conditions strictes (CGI, art. 150-0 D ter), pour l'impôt sur le revenu seulement. Les conditions de durée, de détention et de cession totale se vérifient avec un professionnel.",
+      a: "Le régime change. Le dirigeant d'une société à l'impôt sur les sociétés qui vend ses titres pour partir à la retraite peut obtenir un abattement fixe de 500 000 € sur le gain (CGI, art. 150-0 D ter), pour l'impôt sur le revenu seulement. Les conditions sont strictes : durée de direction, part détenue, cession totale.",
     },
     {
       q: "Peut-on continuer à travailler après avoir vendu son entreprise ?",
-      a: "Les exonérations liées au départ à la retraite exigent de cesser toute fonction dans l'entreprise cédée. Un indépendant peut en revanche reprendre une autre activité tout en percevant sa pension, dans le cadre du cumul emploi-retraite, dont les règles varient selon la date d'effet de la pension et l'âge du retraité.",
+      a: "Oui, mais plus dans l'entreprise vendue si vous demandez une exonération liée au départ à la retraite : elle exige d'y cesser toute fonction. Une autre activité reste possible à côté de la pension, dans le cadre du cumul emploi-retraite. Ses règles varient selon la date d'effet de la pension et votre âge.",
     },
     {
       q: "Quand préparer la cession de son entreprise avant la retraite ?",
-      a: "Les dates comptent : plusieurs exonérations fixent une durée d'activité de 5 ans et une fenêtre de 2 ans autour du départ à la retraite. Mieux vaut cartographier tôt les échéances (date de départ, trimestres, bilan, repreneur) et se faire accompagner par un expert-comptable et un avocat. Aucun calendrier ne garantit une vente à un prix donné.",
+      a: "Plusieurs années avant. Certaines exonérations demandent 5 ans d'activité et un départ à la retraite dans les 2 ans autour de la vente. Notez tôt vos échéances (date de départ, trimestres, bilan, repreneur) et faites-vous accompagner par un expert-comptable et un avocat. Même bien préparée, une vente n'a pas de prix garanti.",
     },
     {
       q: "Et si aucun repreneur ne se présente ?",
-      a: "Le capital attendu n'est alors pas encaissé, et la retraite repose sur la pension et l'épargne déjà constituées. Cette incertitude justifie de ne pas faire de la cession l'unique source de revenus à la retraite, et de constituer parallèlement une épargne individuelle, avec ses propres risques et contreparties.",
+      a: "Votre retraite repose alors sur la pension et sur l'épargne déjà constituée. Mieux vaut donc ne pas tout miser sur la vente et épargner aussi en dehors de l'entreprise, en tenant compte des risques et des contreparties de chaque placement.",
     },
   ],
 };

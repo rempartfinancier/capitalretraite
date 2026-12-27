@@ -35,41 +35,41 @@ export default function GuidePsychologues() {
     <>
       <EnTetePL
         h1={meta.h1 || meta.title}
-        sub="Cipav, points, statut micro ou réel, exercice mixte salarié et libéral, cumul : ce qui est propre à la retraite d'un psychologue ou d'un psychothérapeute en libéral."
+        sub="Cabinet deux jours par semaine, poste à l'hôpital le reste du temps, parfois sous le régime micro : comment la Cipav compte vos droits, et ce que chaque situation change à la pension."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            Les psychologues et les psychothérapeutes libéraux sont affiliés à la Cipav (code APE {C.codeApe}), qui gère leur retraite de base et leur retraite complémentaire en points, avec une prévoyance invalidité-décès. La pension reflète les cotisations versées : en {C.annee}, le point de base vaut {fr(B.base.valeurServicePoint, 4)} € par an et le point complémentaire {fr(B.complementaire.valeurServicePoint)} €. Le statut (micro ou réel) et l'exercice mixte salarié-libéral pèsent sur les droits.
+            Un psychologue ou un psychothérapeute libéral cotise à la Cipav (code APE {C.codeApe}) pour sa retraite de base, sa complémentaire et sa prévoyance invalidité-décès. Tout fonctionne en points : en {C.annee}, un point de base rapporte {fr(B.base.valeurServicePoint, 4)} € par an et un point complémentaire {fr(B.complementaire.valeurServicePoint)} €. Deux choses changent beaucoup le résultat : exercer en micro-entreprise ou au réel, et garder ou non un poste salarié à côté.
           </EnBref>
           <Sommaire
             items={[
-              ["caisse", "Quelle caisse de retraite pour un psychologue libéral ?"],
-              ["points", "Comment se construisent les droits à la retraite ?"],
-              ["statut", "Micro-entreprise ou régime réel : quel effet sur les droits ?"],
-              ["mixte", "Que se passe-t-il en cas d'exercice mixte salarié et libéral ?"],
-              ["depart", "À quel âge partir et peut-on continuer à exercer ?"],
-              ["ecart", "Comment mesurer l'écart avec son revenu et quelles pistes ?"],
+              ["caisse", "La Cipav, caisse des psychologues libéraux"],
+              ["points", "Combien rapportent vos cotisations ?"],
+              ["statut", "Micro-entreprise ou régime réel"],
+              ["mixte", "Salarié et libéral à la fois"],
+              ["depart", "À quel âge s'arrêter, et peut-on garder des patients ?"],
+              ["ecart", "Chiffrer l'écart et le combler"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
           />
 
           <Definition terme="Cipav">
-            Caisse interprofessionnelle de prévoyance et d'assurance vieillesse, qui gère la retraite de base, la retraite complémentaire et la prévoyance de professions libérales dont les architectes, les psychologues, les psychothérapeutes et les ostéopathes.
+            Caisse interprofessionnelle de prévoyance et d'assurance vieillesse. Elle gère la retraite de base, la complémentaire et la prévoyance de plusieurs professions libérales, dont les architectes, les psychologues, les psychothérapeutes et les ostéopathes.
           </Definition>
 
-          <h2 id="caisse">Quelle caisse de retraite pour un psychologue libéral ?</h2>
+          <h2 id="caisse">La Cipav, caisse des psychologues libéraux</h2>
           <Reponse>
-            Les psychologues et les psychothérapeutes libéraux relèvent de la Cipav. Cette caisse les cite dans la liste des professions affiliées, avec le code APE {C.codeApe}. L'affiliation est automatique lors de la déclaration d'activité au guichet unique, sans démarche spécifique, et les cotisations sont appelées par l'Urssaf.
+            La Cipav cite expressément les psychologues et les psychothérapeutes parmi ses professions affiliées, sous le code APE {C.codeApe}. Vous n'avez rien à demander : l'affiliation se fait toute seule quand vous déclarez votre activité au guichet unique. L'Urssaf se charge ensuite d'appeler les cotisations, qui vous donneront des points dans les deux régimes.
           </Reponse>
           <p>
-            Cette affiliation ne dépend ni de la profession de santé au sens de la convention d'assurance maladie, ni du mode d'exercice : un psychologue en cabinet, en micro-entreprise ou en société d'exercice libéral reste concerné pour ses revenus libéraux. Il ne faut pas le confondre avec les auxiliaires médicaux conventionnés, rattachés à une autre caisse : voir notre guide sur la <LienPL slug="infirmiers-kines-retraite-carpimko" />. Pour situer la Cipav parmi les autres caisses, consultez le <LienPL slug="comparatif-caisses-retraite-liberaux" />, et pour le fonctionnement général des régimes de base et complémentaire, la page sur les <LienPL slug="cotisations-retraite-liberaux-regimes" />.
+            Que vous exerciez en cabinet, en micro-entreprise ou en société d'exercice libéral, vos revenus libéraux relèvent de cette caisse. Les auxiliaires médicaux conventionnés dépendent d'une autre, présentée dans notre guide sur la <LienPL slug="infirmiers-kines-retraite-carpimko">retraite des infirmiers et kinés à la CARPIMKO</LienPL>. Vous pouvez aussi lire le <LienPL slug="comparatif-caisses-retraite-liberaux">comparatif des caisses de libéraux</LienPL> ou, pour comprendre ce que financent la base et le complémentaire, le guide des <LienPL slug="cotisations-retraite-liberaux-regimes">cotisations retraite d'un libéral</LienPL>.
           </p>
 
-          <h2 id="points">Comment se construisent les droits à la retraite ?</h2>
+          <h2 id="points">Combien rapportent vos cotisations ?</h2>
           <Reponse>
-            La pension se calcule à partir de trois éléments : les points acquis par les cotisations, leur valeur de service au départ et le taux de liquidation. Le régime de base plafonne les points à {B.base.pointsMaxT1} par an en tranche 1. En {C.annee}, le point de base vaut {fr(B.base.valeurServicePoint, 4)} € et le point complémentaire {fr(B.complementaire.valeurServicePoint)} € par an.
+            Votre pension est le produit de trois éléments : vos points, la valeur du point l'année du départ et un taux, réduit si vous partez trop tôt. Avec {euros(rev)} de revenu net pendant {n} ans, un psychologue au régime réel toucherait environ {euros(pensionAn / 12)} par mois avant prélèvements, soit {Math.round(ratio)} % de son revenu.
           </Reponse>
           <Tableau
             colonnes={["Élément", "Régime de base", "Régime complémentaire"]}
@@ -82,60 +82,69 @@ export default function GuidePsychologues() {
             legende="Fonctionnement de la retraite à la Cipav. Source : Cipav, pages « Comment est calculée ma retraite ? » et fiches pratiques 2026."
           />
           <p>
-            <strong>Une précision sur les barèmes.</strong> Le barème de cotisation complémentaire ci-dessus est celui de la fiche pratique Cipav 2026, et l'exemple chiffré ci-dessous en dépend. D'autres publications du secteur (guide 2026 de la CNAVPL) mentionnent des taux différents, mais précisent que les appels de cotisations provisionnels 2026 restent calculés sur le barème de la Cipav. Le taux de la tranche 1 du régime de base n'est pas repris ici : les publications consultées divergent. Le taux applicable à votre situation figure sur votre appel de cotisations et sur l'espace personnel Cipav, qui font foi.
+            <strong>Quel barème avons-nous retenu ?</strong> Celui de la fiche pratique Cipav 2026, pour le tableau comme pour l'exemple qui suit. Le guide 2026 de la CNAVPL mentionne d'autres taux pour le complémentaire, tout en précisant que les appels provisionnels 2026 restent calculés sur le barème de la Cipav. Pour la tranche 1 du régime de base, les publications se contredisent, et nous avons préféré ne pas donner de taux. Le vôtre figure sur votre appel de cotisations et dans votre espace personnel Cipav.
           </p>
           <p>
-            Lorsque le total de points acquis au régime complémentaire reste inférieur à {B.complementaire.seuilVfuPoints} points, la Cipav indique que la pension complémentaire est versée sous la forme d'un versement forfaitaire unique, équivalent à {B.complementaire.vfuAnnees} fois son montant brut annuel. Les barèmes sont revus chaque année : vérifiez toujours le millésime.
+            Une activité libérale courte ou réduite peut donner très peu de points. En dessous de {B.complementaire.seuilVfuPoints} points au complémentaire, la Cipav ne verse pas de pension mensuelle : elle règle le tout en une fois, pour {B.complementaire.vfuAnnees} fois le montant brut annuel.
           </p>
           <p>
-            <strong>Exemple illustratif</strong> (hypothèses : revenu net d'activité constant de {euros(rev)} pendant {n} ans, régime réel, barème et valeurs du point {C.annee} supposés inchangés, taux plein, pension brute avant prélèvements sociaux et impôt) : on obtient environ {euros(pensionAn)} par an, soit {euros(pensionAn / 12)} par mois, c'est-à-dire environ {Math.round(ratio)} % du revenu de référence. Ce n'est ni une projection ni une promesse : les revenus d'un psychologue varient selon l'année, la valeur du point évolue et les droits réels se lisent sur le relevé de carrière. Pour des ordres de grandeur comparés entre professions, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />.
-          </p>
-
-          <h2 id="statut">Micro-entreprise ou régime réel : quel effet sur les droits ?</h2>
-          <Reponse>
-            En micro-entreprise, le forfait social de {fr(B.microEntrepreneur.tauxForfaitSocial, 1)} % du chiffre d'affaires finance la retraite, la prévoyance et la maladie ; un trimestre se valide par tranche de {nb(B.microEntrepreneur.caParTrimestre)} € de chiffre d'affaires en {C.annee}. Au régime réel, les droits suivent le bénéfice net imposable. Le statut modifie donc les points et trimestres acquis.
-          </Reponse>
-          <p>
-            Selon la Cipav, quatre trimestres exigent au moins {euros(B.microEntrepreneur.ca4Trimestres)} de chiffre d'affaires en {C.annee}, et aucun trimestre n'est validé en dessous de {euros(B.microEntrepreneur.caParTrimestre)}. Pour {euros(B.microEntrepreneur.ca4Trimestres)} déclarés, la part du forfait affectée à la retraite de base ({fr(B.microEntrepreneur.repartitionBasePct, 1)} %) et à la complémentaire ({fr(B.microEntrepreneur.repartitionComplPct, 1)} %) représente environ {euros(cotRetraiteMicro)} de cotisations, calcul purement arithmétique à partir de la répartition publiée. En micro-entreprise le chiffre d'affaires sert d'assiette, sans déduction des charges réelles : le rapport entre cotisations et droits n'est donc pas celui d'un régime réel. Le taux de {fr(B.microEntrepreneur.tauxForfaitSocial, 1)} % est celui indiqué par la Cipav dans sa page « Cotiser » ; une ancienne page de calcul des cotisations micro affichait un taux inférieur, probablement antérieur : contrôlez le taux en vigueur sur votre espace Urssaf. Les professionnels qui hésitent entre les deux statuts trouveront des éléments dans le guide sur la <LienPL slug="consultants-freelances-retraite-cipav" />, qui détaille la logique micro et réel pour les libéraux de la Cipav.
+            <strong>Le détail de l'exemple.</strong> Nous avons supposé un revenu net constant de {euros(rev)} pendant {n} ans au régime réel, le barème et les valeurs du point de {C.annee} inchangés, et un départ à taux plein. On obtient environ {euros(pensionAn)} par an, bruts, avant prélèvements sociaux et impôt. En pratique, une patientèle met du temps à se constituer et la valeur du point évolue : fiez-vous à votre relevé de carrière. Pour comparer avec d'autres métiers, voyez <LienPL slug="pension-moyenne-taux-remplacement-liberaux">pension et taux de remplacement d'un libéral</LienPL>.
           </p>
 
-          <h2 id="mixte">Que se passe-t-il en cas d'exercice mixte salarié et libéral ?</h2>
+          <h2 id="statut">Micro-entreprise ou régime réel</h2>
           <Reponse>
-            Un psychologue qui exerce en partie comme salarié (hôpital, structure, établissement scolaire) et en partie en libéral constitue des droits dans plusieurs régimes. La Cipav ne cotise que sur l'activité libérale. La demande de retraite est unique : elle se fait en ligne et chaque caisse examine ensuite ses propres droits.
+            En micro-entreprise, vous payez {fr(B.microEntrepreneur.tauxForfaitSocial, 1)} % de votre chiffre d'affaires, et ce forfait couvre la retraite, la prévoyance et la maladie. Chaque tranche de {nb(B.microEntrepreneur.caParTrimestre)} € encaissés en {C.annee} valide un trimestre. Au régime réel, les droits dépendent du bénéfice, donc de ce qui reste une fois les charges déduites.
           </Reponse>
           <p>
-            Les trimestres validés dans les différents régimes se cumulent, dans la limite de quatre par an, pour apprécier la durée d'assurance. Une pension peut ainsi être servie par plusieurs caisses, chacune calculant sa part selon ses règles. Prenons, à titre purement descriptif et sans valeur de projection, un revenu libéral annuel de {euros(C.exempleMixte.revenuLiberal)} : la Cipav ne retient que ces revenus pour ses points, tandis que le salaire du temps partiel nourrit les points et trimestres du régime général et de l'Agirc-Arrco. Les trimestres s'additionnent pour la durée d'assurance, mais chaque pension reste calculée séparément, avec ses propres barèmes. Ces principes sont généraux : la Cipav n'a pas publié, à notre connaissance, de page dédiée aux psychologues exerçant à la fois en salariat et en libéral ; vérifiez votre cas auprès des caisses concernées. Le relevé de carrière consolidé, disponible sur le portail inter-régimes, permet de vérifier ce que chaque régime a enregistré, y compris pour les périodes de remplacement ou de reprise d'activité.
+            Pour valider une année entière en {C.annee}, il faut encaisser au moins {euros(B.microEntrepreneur.ca4Trimestres)} selon la Cipav. Sous {euros(B.microEntrepreneur.caParTrimestre)}, vous ne validez aucun trimestre. Les quatre trimestres ne font pourtant pas une bonne pension : sur {euros(B.microEntrepreneur.ca4Trimestres)} déclarés, environ {euros(cotRetraiteMicro)} seulement vont à la retraite, si l'on applique la répartition publiée du forfait ({fr(B.microEntrepreneur.repartitionBasePct, 1)} % pour la base, {fr(B.microEntrepreneur.repartitionComplPct, 1)} % pour la complémentaire).
+          </p>
+          <p>
+            La micro-entreprise ne tient pas compte de vos charges réelles. Un loyer de cabinet, une supervision ou des formations ne réduisent donc pas vos cotisations. Le taux de {fr(B.microEntrepreneur.tauxForfaitSocial, 1)} % vient de la page « Cotiser » de la Cipav ; une ancienne page de calcul en affichait un plus bas, probablement périmé, et votre espace Urssaf vous donnera celui en vigueur. Si vous hésitez entre les deux statuts, le guide sur la <LienPL slug="consultants-freelances-retraite-cipav">retraite des consultants et freelances</LienPL>, eux aussi à la Cipav, compare leurs effets plus en détail.
           </p>
 
-          <h2 id="depart">À quel âge partir et peut-on continuer à exercer ?</h2>
+          <h2 id="mixte">Salarié et libéral à la fois</h2>
           <Reponse>
-            L'âge légal de départ va de {C.ages.legalMini} à {C.ages.legalMaxi} ans selon l'année de naissance : {C.ages.legalMaxi} ans à partir de la génération {C.ages.generationLegal64}. Le taux plein suppose la durée d'assurance requise, soit {C.ages.trimestresGen1965} trimestres pour les générations récentes, ou l'âge de {C.ages.tauxPleinSansDuree} ans. Le cumul emploi-retraite permet de poursuivre l'activité sous conditions.
+            Un mi-temps à l'hôpital, en établissement scolaire ou dans une autre structure, et des patients en libéral le reste de la semaine : vous vous constituez alors des droits dans plusieurs régimes. La Cipav ne compte que l'activité libérale. Au moment de partir, une seule demande en ligne suffit, et chaque caisse calcule sa part.
           </Reponse>
           <p>
-            Avant l'âge du taux plein, une pension liquidée sans la durée d'assurance requise est minorée. Au-delà de l'âge légal et de la durée requise, une majoration existe sous conditions. Des dispositifs de rachat de trimestres peuvent combler une partie des périodes manquantes : dans le régime de base des libéraux, le rachat porte au plus sur {B.rachat.maxTrimestres} trimestres et s'adresse aux assurés de {B.rachat.ageMin} ans et plus et de moins de {B.rachat.ageMaxExclu} ans, le coût étant calculé par la caisse selon l'âge et les revenus (voir <LienPL slug="rachat-trimestres-points-liberaux" /> ; les conditions de la Cipav sont à confirmer auprès d'elle avant toute décision). Pour les principes de la décote, voir aussi notre <Link to="/guide/surcote-decote-retraite">guide sur la surcote et la décote</Link>.
+            Prenons un psychologue qui tire {euros(C.exempleMixte.revenuLiberal)} par an de son cabinet. Ce revenu, et lui seul, lui donne des points Cipav. Son salaire à temps partiel alimente le régime général et l'Agirc-Arrco. Les trimestres des deux activités s'additionnent pour la durée d'assurance, dans la limite de quatre par an, mais chaque pension est calculée séparément, selon les règles de sa caisse.
           </p>
           <p>
-            Pour un premier versement de pension à compter du {C.cumul2027.entreeEnVigueur}, la Cipav a publié le 8 décembre 2026 les règles suivantes : avant l'âge légal, les revenus d'activité sont déduits de la pension dès le premier euro ; entre l'âge légal et {C.ages.tauxPleinSansDuree} ans, le cumul est possible jusqu'à {euros(C.cumul2027.plafondSansReduction)} par an sans réduction, puis la pension est réduite de {C.cumul2027.tauxReduction} % du dépassement ; à partir de {C.ages.tauxPleinSansDuree} ans, le cumul est sans plafond. Les personnes dont la première pension a pris effet avant cette date restent soumises aux règles actuelles, dont le plafond de revenus d'activité est exprimé en fonction du plafond annuel de la Sécurité sociale (PASS) ; le montant exact à retenir pour votre situation est à confirmer auprès de la Cipav. Le détail caisse par caisse figure dans <LienPL slug="cumul-emploi-retraite-liberal" />, et le <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">guide général sur le cumul emploi-retraite</Link> en donne les principes.
+            La Cipav n'a pas publié, à notre connaissance, de page sur ce double exercice. Vérifiez donc votre cas auprès de chaque caisse. Le relevé de carrière du portail inter-régimes montre ce que chacune a enregistré : contrôlez en priorité les remplacements et les reprises d'activité.
           </p>
 
-          <h2 id="ecart">Comment mesurer l'écart avec son revenu et quelles pistes ?</h2>
+          <h2 id="depart">À quel âge s'arrêter, et peut-on garder des patients ?</h2>
           <Reponse>
-            On compare le revenu net mensuel souhaité à la retraite avec la pension estimée à partir du relevé de points et de trimestres. La pension d'un libéral est généralement inférieure à son revenu d'activité, l'écart variant selon la carrière, le statut et l'âge de départ. Le niveau de vie visé reste un choix personnel.
+            Entre {C.ages.legalMini} et {C.ages.legalMaxi} ans selon votre année de naissance, et {C.ages.legalMaxi} ans à partir de la génération {C.ages.generationLegal64}. Pour une pension sans minoration, il faut la durée d'assurance requise, soit {C.ages.trimestresGen1965} trimestres pour les générations récentes, ou attendre {C.ages.tauxPleinSansDuree} ans. Vous pouvez ensuite continuer à recevoir des patients, sous conditions.
           </Reponse>
           <p>
-            Aucune statistique officielle de revenu moyen ou de pension moyenne propre aux psychologues libéraux n'a été trouvée : cette page ne propose donc aucun chiffre moyen par profession, pour ne pas en inventer. Les ordres de grandeur disponibles portent sur l'ensemble des affiliés de la Cipav (voir le guide de comparaison cité plus bas). Pour votre cas, la démarche est la suivante : relever vos points et trimestres sur le relevé de carrière, estimer la pension à l'âge visé, puis la rapporter au revenu net mensuel dont vous souhaitez disposer, charges et impôt compris. Le <Link to="/bilan-retraite">bilan retraite</Link> aide à structurer cette comparaison. Les professions libérales dans leur ensemble sont présentées dans le <Link to="/professions-liberales">hub dédié</Link>.
+            Travailler au-delà de l'âge légal et de la durée requise peut au contraire majorer la pension ; notre <Link to="/guide/surcote-decote-retraite">guide sur la surcote et la décote</Link> explique les deux mécanismes. S'il vous manque des trimestres, par exemple parce que vous avez commencé tard, vous pouvez en racheter jusqu'à {B.rachat.maxTrimestres} dans le régime de base des libéraux, entre {B.rachat.ageMin} ans et moins de {B.rachat.ageMaxExclu} ans. La caisse fixe le prix selon l'âge et les revenus. Demandez-lui ses conditions exactes avant de vous décider, et lisez <LienPL slug="rachat-trimestres-points-liberaux">rachat de trimestres et de points pour un libéral</LienPL>.
           </p>
           <p>
-            Pour compléter une pension, un psychologue libéral peut notamment ouvrir un plan d'épargne retraite individuel (PER), dont les versements peuvent être déductibles dans certaines limites (voir <LienPL slug="per-madelin-liberaux" />), ou recourir à d'autres enveloppes. Chaque solution a ses contreparties : capital bloqué jusqu'à la retraite sauf cas de déblocage prévus par la loi, fiscalité à la sortie, frais, risque de perte en capital sur les supports en unités de compte. Le Madelin n'est plus ouvert aux nouvelles souscriptions depuis le {B.madelinFermeture}. Le <Link to="/simulateur-retraite">simulateur retraite</Link> donne un ordre de grandeur pédagogique.
+            Les règles du cumul changent pour les premières pensions versées à compter du {C.cumul2027.entreeEnVigueur}. La Cipav les a publiées le 8 décembre 2026. Avant l'âge légal, vos revenus d'activité sont déduits de la pension dès le premier euro. Entre l'âge légal et {C.ages.tauxPleinSansDuree} ans, vous pouvez gagner {euros(C.cumul2027.plafondSansReduction)} par an sans réduction, puis la pension baisse de {C.cumul2027.tauxReduction} % du dépassement. À partir de {C.ages.tauxPleinSansDuree} ans, il n'y a plus de plafond.
+          </p>
+          <p>
+            Pour un psychologue qui veut garder quelques consultations, attendre {C.ages.tauxPleinSansDuree} ans peut donc faire une grande différence. Si votre première pension a pris effet avant cette réforme, vous restez soumis aux règles actuelles, dont le plafond est fixé par rapport au plafond annuel de la Sécurité sociale (PASS) ; demandez le montant exact à la Cipav. Le guide <LienPL slug="cumul-emploi-retraite-liberal">cumul emploi-retraite d'un libéral</LienPL> passe les caisses en revue, et le <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">guide général</Link> pose les principes.
+          </p>
+
+          <h2 id="ecart">Chiffrer l'écart et le combler</h2>
+          <Reponse>
+            Partez de votre relevé de carrière : relevez vos points et vos trimestres, estimez la pension à l'âge visé, puis comparez-la au revenu net mensuel que vous voulez garder, charges et impôt compris. La pension d'un libéral est généralement inférieure à son revenu d'activité. Reste à savoir de combien, et si cela vous convient.
+          </Reponse>
+          <p>
+            Nous n'avons trouvé aucune statistique officielle sur le revenu ou la pension des seuls psychologues libéraux. Les moyennes disponibles portent sur tous les affiliés de la Cipav, et vous apprendront peu de chose sur votre cas. Le <Link to="/simulateur-retraite">simulateur retraite</Link> donne une première estimation, et le <Link to="/bilan-retraite">bilan retraite</Link> aide à mener la comparaison jusqu'au bout. Les autres métiers ont leur guide dans l'espace <Link to="/professions-liberales">professions libérales</Link>.
+          </p>
+          <p>
+            Pour compléter, un plan d'épargne retraite individuel (PER) est intéressant si vous êtes assez imposé, car ses versements peuvent être déductibles dans certaines limites. L'argent est alors bloqué jusqu'à la retraite, sauf cas prévus par la loi, et imposé à la sortie. Avec des revenus irréguliers ou une faible imposition, une épargne qui reste disponible, comme l'assurance-vie, est souvent plus commode. Dans les deux cas, il y a des frais, et les unités de compte peuvent perdre de la valeur. Le Madelin, lui, est fermé aux nouvelles souscriptions depuis le {B.madelinFermeture} : voyez <LienPL slug="per-madelin-liberaux">PER ou Madelin pour un libéral</LienPL>.
           </p>
 
           <ARetenir
-            points={[
-              `Les psychologues et psychothérapeutes libéraux sont affiliés à la Cipav (code APE ${C.codeApe}) : base et complémentaire en points, plus la prévoyance.`,
-              `En ${C.annee}, le point vaut ${fr(B.base.valeurServicePoint, 4)} € en base et ${fr(B.complementaire.valeurServicePoint)} € en complémentaire ; le relevé de carrière donne les droits réels.`,
-              "Micro-entreprise ou régime réel, exercice mixte salarié-libéral : le statut change points, trimestres et pension.",
-              `Les règles du cumul emploi-retraite évoluent pour un premier versement à compter du ${C.cumul2027.entreeEnVigueur} : à vérifier auprès de la caisse.`,
-            ]}
+  titre="À vérifier dans votre dossier"
+  points={[
+    "Vos remplacements et vos postes salariés figurent bien sur le relevé de carrière.",
+    `En micro-entreprise, votre chiffre d'affaires a dépassé ${euros(B.microEntrepreneur.ca4Trimestres)} en ${C.annee} : sinon, cette activité ne valide pas quatre trimestres à elle seule.`,
+    `Votre première pension prendra effet avant ou après le ${C.cumul2027.entreeEnVigueur} : les règles du cumul ne sont pas les mêmes.`,
+  ]}
           />
           <EncadreConformitePL />
           <FaqSection items={meta.faq} />

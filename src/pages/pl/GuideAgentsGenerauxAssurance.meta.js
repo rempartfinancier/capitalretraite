@@ -7,12 +7,12 @@ export default {
   h1: "Retraite d'un agent général d'assurance : CAVAMAC, cotisations et épargne",
   label: "Retraite d'un agent général d'assurance",
   resume:
-    "Régime de base RBL, complémentaire RCO et prévoyance RID de la CAVAMAC : taux de cotisation 2026, âge de départ, fin de mandat et pistes d'épargne complémentaire.",
+    "Ce que la CAVAMAC prélève sur les commissions d'un agent général, quand partir à taux plein, et ce qu'il faut prévoir pour la fin du mandat.",
   datePublished: "2026-12-07",
   faq: [
     {
       q: "Quelle caisse de retraite pour un agent général d'assurance ?",
-      a: "La CAVAMAC, caisse propre aux agents généraux et aux mandataires non salariés de l'assurance et de la capitalisation. Elle gère le régime de base (RBL), le régime complémentaire (RCO) et la prévoyance invalidité-décès (RID). Les cotisations RCO et RID sont appelées auprès des compagnies mandantes.",
+      a: "La CAVAMAC, caisse des agents généraux et des mandataires non salariés de l'assurance et de la capitalisation. Elle gère la retraite de base (RBL), la complémentaire (RCO) et la prévoyance invalidité-décès (RID). Elle appelle les cotisations RCO et RID auprès des compagnies mandantes.",
     },
     {
       q: "Quels sont les taux de cotisation 2026 ?",
@@ -28,15 +28,15 @@ export default {
     },
     {
       q: "Quelle est la pension moyenne d'un agent général ?",
-      a: "Nous n'avons pas trouvé de pension moyenne publiée par la CAVAMAC dans ses pages consultées : aucun chiffre n'est avancé ici. La pension se calcule en points, selon un barème propre à chaque régime. Le relevé de carrière individuel, disponible auprès de la caisse, donne les droits réellement acquis.",
+      a: "Nous n'en avons pas trouvé dans les pages de la CAVAMAC que nous avons consultées, et nous préférons ne pas avancer de chiffre. La pension se calcule en points, selon un barème propre à chaque régime. Votre relevé de carrière, disponible auprès de la caisse, indique vos droits.",
     },
     {
       q: "Que devient l'agence à la fin du mandat ?",
-      a: "L'agent exerce sous mandat d'une ou plusieurs compagnies : la fin d'activité passe par les règles de son contrat et de la compagnie (indemnité de fin de mandat, présentation d'un successeur). Le traitement fiscal dépend de conditions précises ; il se prépare plusieurs années avant le départ avec un conseil spécialisé.",
+      a: "Elle suit les règles de votre contrat et de votre compagnie, qui peuvent prévoir une indemnité de fin de mandat ou la présentation d'un successeur. L'impôt dépend de conditions précises. Parlez-en à un conseil spécialisé plusieurs années avant le départ.",
     },
     {
       q: "Comment compléter sa retraite quand on est agent général d'assurance ?",
-      a: "Selon la situation, un plan d'épargne retraite individuel, dont les versements peuvent être déductibles dans certaines limites, ou d'autres enveloppes comme l'assurance-vie. Chaque solution a des contreparties : capital bloqué jusqu'à la retraite sauf cas de déblocage légaux, fiscalité à la sortie, frais et risque de perte en capital.",
+      a: "Avec un PER individuel, dont les versements peuvent être déductibles dans certaines limites mais restent bloqués jusqu'à la retraite, sauf cas prévus par la loi. Ou avec une assurance-vie, disponible à tout moment mais sans déduction. Dans les deux cas, regardez les frais, l'impôt à la sortie et le risque de perte en capital.",
     },
   ],
 };
