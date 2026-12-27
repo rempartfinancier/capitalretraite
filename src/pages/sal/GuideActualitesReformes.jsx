@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../../components/Layout.jsx";
-import { ARetenir, Definition, EnBref, FaqSection, Reponse, Sommaire, Sources, Tableau } from "../../components/Contenu.jsx";
+import { Definition, EnBref, FaqSection, Reponse, Sommaire, Sources, Tableau } from "../../components/Contenu.jsx";
 import { EncadreConformiteSal, EnTeteSal, LiensSal, LienSal } from "../../components/Sal.jsx";
 import { AGIRC_ARRCO as AA, V5_COR as COR, V5_FRANCE as FR, V5_LOI as LOI } from "../../components/hypotheses.js";
 import { SAL_S17 as C } from "../../components/hypotheses-sal.js";
@@ -13,21 +13,21 @@ export default function GuideActualitesReformes() {
     <>
       <EnTeteSal
         h1={meta.h1 || meta.title}
-        sub="Suspension de la réforme de 2023, revalorisation Agirc-Arrco, épargne retraite, travaux du COR : ce guide date et source chaque fait, et sépare ce qui est voté de ce qui reste en débat."
+        sub="Suspension de la réforme de 2023, hausse du point Agirc-Arrco, épargne retraite, projections du COR : ce qui s'applique en décembre 2026, avec les dates et les textes."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            pour un salarié du privé, seuls les textes publiés au Journal officiel et les décisions des partenaires sociaux modifient les droits. En décembre 2026, la loi du {C.loi2023.date} n'est pas abrogée mais sa montée en charge est suspendue temporairement (loi n° {C.lfss2026.numero}, art. {C.lfss2026.article}), et la valeur de service du point Agirc-Arrco est portée à {fr(AA.valeurServicePoint)} € depuis le 1er novembre 2026. Le reste relève du débat, sans portée juridique.
+            la réforme de 2023 n'est pas abrogée. La loi du {C.loi2023.date} existe toujours, mais sa montée en charge est suspendue temporairement (loi n° {C.lfss2026.numero}, art. {C.lfss2026.article}). Côté complémentaire, le point Agirc-Arrco vaut {fr(AA.valeurServicePoint)} € depuis le 1er novembre 2026. Tout le reste relève du débat : vos droits ne changent qu'avec un texte publié au Journal officiel ou une décision des partenaires sociaux.
           </EnBref>
           <Sommaire
             items={[
-              ["vote", "Qu'est-ce qui est voté et qu'est-ce qui est seulement en débat ?"],
+              ["vote", "Voté ou seulement annoncé : comment faire la différence"],
               ["suspension", "Où en est la suspension de la réforme de 2023 ?"],
-              ["agirc", "Comment la retraite complémentaire Agirc-Arrco est-elle revalorisée ?"],
-              ["epargne", "Qu'est-ce qui a changé pour l'épargne retraite et l'épargne salariale ?"],
-              ["cor", "Que disent les travaux du COR, et que valent-ils ?"],
-              ["suivre", "Comment suivre l'actualité sans se tromper de source ?"],
+              ["agirc", "Agirc-Arrco : la hausse du point au 1er novembre 2026"],
+              ["epargne", "PER et épargne salariale : ce qui a changé"],
+              ["cor", "Les projections du COR"],
+              ["suivre", "Où vérifier une information"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
@@ -40,9 +40,9 @@ export default function GuideActualitesReformes() {
             montant en euros par lequel chaque point Agirc-Arrco acquis est multiplié pour calculer la retraite complémentaire annuelle ; elle est fixée par les partenaires sociaux.
           </Definition>
 
-          <h2 id="vote">Qu'est-ce qui est voté et qu'est-ce qui est seulement en débat ?</h2>
+          <h2 id="vote">Voté ou seulement annoncé : comment faire la différence</h2>
           <Reponse>
-            Est voté ce qui figure dans une loi promulguée et publiée au Journal officiel, ou dans une décision des partenaires sociaux pour l'Agirc-Arrco. Une annonce, un rapport, une proposition ou un scénario de projection ne modifie aucun droit. La date de publication du texte, et non celle de l'annonce, détermine les règles applicables.
+            Un texte est voté quand il figure dans une loi promulguée et publiée au Journal officiel. Pour l'Agirc-Arrco, c'est la décision des partenaires sociaux qui compte. Une annonce, un rapport ou une proposition ne change rien à vos droits. Pour savoir quelle règle s'applique, regardez la date de publication du texte.
           </Reponse>
           <Tableau
             colonnes={["Nature de l'information", "Effet sur les droits", "Où la vérifier"]}
@@ -55,7 +55,7 @@ export default function GuideActualitesReformes() {
             legende="Grille de lecture de l'actualité retraite, consultée en décembre 2026."
           />
           <p>
-            Aucune règle future n'est présentée ici comme acquise. Pour situer sa propre date de départ, voir <LienSal slug="carriere-longue-age-depart-salaries" />.
+            Si c'est votre date de départ qui vous préoccupe, commencez par le guide <LienSal slug="carriere-longue-age-depart-salaries">âge de départ et carrière longue</LienSal>.
           </p>
 
           <h2 id="suspension">Où en est la suspension de la réforme de 2023 ?</h2>
@@ -63,15 +63,15 @@ export default function GuideActualitesReformes() {
             La loi du {C.loi2023.date} relève progressivement l'âge légal vers 64 ans. L'article {C.lfss2026.article} de la LFSS pour 2026 suspend temporairement cette montée en charge : l'âge légal est figé à 62 ans et 9 mois pour les assurés atteignant l'âge d'ouverture des droits entre le 1er septembre 2026 et le 1er janvier 2028.
           </Reponse>
           <p>
-            Les dates sont celles de {LOI.agelegalGele}. La suspension est temporaire et la loi de 2023 n'est pas abrogée : les générations concernées, le calendrier et la durée d'assurance applicables se lisent dans le texte (loi n° {C.lfss2026.numero} du {C.lfss2026.date}) et dans la fiche Service-public F14043, qui prime sur toute reprise de presse. Au-delà du 1er janvier 2028, les règles dépendent de textes non publiés à la date de ce guide.
+            Les dates sont celles de {LOI.agelegalGele}. Votre génération, le calendrier et la durée d'assurance qui s'appliquent à vous se lisent dans le texte (loi n° {C.lfss2026.numero} du {C.lfss2026.date}) et dans la fiche Service-public F14043, qui prime sur toute reprise de presse. Après le 1er janvier 2028, les règles dépendent de textes qui ne sont pas publiés à la date de ce guide. Si vous comptez partir plus tard, ne calez donc pas vos plans sur l'âge gelé.
           </p>
           <p>
-            Concrètement, la date de départ d'un salarié combine l'âge légal de sa génération, sa durée d'assurance et, le cas échéant, un dispositif de carrière longue : voir <LienSal slug="carriere-longue-age-depart-salaries" />. Pour continuer à travailler en percevant une pension, voir <LienSal slug="cumul-emploi-retraite-salarie" />. Le guide général <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">âge de départ, trimestres et durée d'assurance</Link> détaille la mécanique des trimestres.
+            L'âge légal n'est qu'une partie du calcul. Il faut aussi votre durée d'assurance et, si vous avez commencé jeune, les règles de la <LienSal slug="carriere-longue-age-depart-salaries">carrière longue</LienSal>. Le décompte des trimestres est expliqué dans <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">âge de départ, trimestres et durée d'assurance</Link>. Et si vous comptez travailler tout en touchant une pension, voyez le <LienSal slug="cumul-emploi-retraite-salarie">cumul emploi-retraite</LienSal>.
           </p>
 
-          <h2 id="agirc">Comment la retraite complémentaire Agirc-Arrco est-elle revalorisée ?</h2>
+          <h2 id="agirc">Agirc-Arrco : la hausse du point au 1er novembre 2026</h2>
           <Reponse>
-            Les partenaires sociaux fixent chaque année la valeur de service du point. Décidée le {C.agircArrcoRevalorisationDecidee}, la revalorisation de {AA.tauxRevalorisationNovembre2026} % porte cette valeur à {fr(AA.valeurServicePoint)} € à compter du 1er novembre 2026, contre {fr(AA.valeurServicePointPrecedente)} € auparavant. Elle s'applique aux points déjà acquis.
+            Le point est passé de {fr(AA.valeurServicePointPrecedente)} € à {fr(AA.valeurServicePoint)} € le 1er novembre 2026, soit {AA.tauxRevalorisationNovembre2026} % de plus. Les partenaires sociaux, qui fixent cette valeur chaque année, l'ont décidé le {C.agircArrcoRevalorisationDecidee}. La hausse porte sur tous les points déjà acquis, que vous soyez encore salarié ou déjà retraité.
           </Reponse>
           <Tableau
             colonnes={["Paramètre Agirc-Arrco", "Valeur", "Date d'effet"]}
@@ -80,48 +80,39 @@ export default function GuideActualitesReformes() {
               ["Valeur de service du point", `${fr(AA.valeurServicePoint)} €`, "à compter du 1er novembre 2026"],
               ["Valeur d'achat du point (salaire de référence)", `${fr(AA.valeurAchatPoint2026)} €`, "à compter du 1er janvier 2026"],
             ]}
-            legende="Agirc-Arrco, valeurs du point, consultées en décembre 2026. La revalorisation de chaque année est décidée par les partenaires sociaux."
-          />
+            legende="Agirc-Arrco, valeurs du point, consultées en décembre 2026. " />
           <p>
-            Une revalorisation décidée une année ne vaut pas engagement pour les suivantes. Le fonctionnement des points, des cotisations et des tranches est détaillé dans <LienSal slug="regime-general-agirc-arrco-salaries" />.
+            Le tableau montre aussi que la valeur précédente avait tenu deux ans : une hausse une année n'engage pas les suivantes. Pour comprendre comment vos cotisations deviennent des points, voyez <LienSal slug="regime-general-agirc-arrco-salaries">régime général et Agirc-Arrco</LienSal>.
           </p>
 
-          <h2 id="epargne">Qu'est-ce qui a changé pour l'épargne retraite et l'épargne salariale ?</h2>
+          <h2 id="epargne">PER et épargne salariale : ce qui a changé</h2>
           <Reponse>
-            Le plan d'épargne retraite (PER) est commercialisé depuis le {FR.perDateCommercialisation}. Il a remplacé notamment le PERCO et le Madelin pour les nouvelles souscriptions. La loi du {C.partageValeur.date} a, par ailleurs, élargi les dispositifs de partage de la valeur (détail sur Légifrance). Plafonds et fiscalité sont réactualisés chaque année.
+            Le plan d'épargne retraite (PER) est vendu depuis le {FR.perDateCommercialisation}. Il a remplacé, entre autres, le PERCO et le Madelin pour les nouvelles souscriptions. La loi du {C.partageValeur.date} a de son côté élargi les dispositifs de partage de la valeur en entreprise. Les plafonds et les règles fiscales sont revus chaque année.
           </Reponse>
           <p>
-            Pour un salarié, le PER collectif d'entreprise peut recevoir l'abondement de l'employeur et les sommes de l'épargne salariale ; le PER individuel est ouvert à titre personnel. Les plafonds de déduction, l'abondement et la fiscalité de sortie dépendent de l'année : consulter les barèmes de l'année sur Service-public et le BOFiP avant toute décision. Chaque solution comporte des contreparties : blocage jusqu'à la retraite sauf cas de déblocage anticipé, fiscalité à la sortie, frais, et risque de perte en capital selon les supports.
+            Un salarié peut avoir deux PER. Le collectif, mis en place par l'entreprise, reçoit l'épargne salariale et l'abondement de l'employeur s'il existe. L'individuel s'ouvre à titre personnel. Avant de verser, lisez les barèmes de l'année en cours sur Service-public et le BOFiP : le plafond de déduction, celui de l'abondement et la fiscalité de sortie en dépendent. Dans les deux cas, l'argent est bloqué jusqu'à la retraite sauf déblocage anticipé, la sortie est taxée, le plan prélève des frais et le capital peut baisser selon les supports.
           </p>
           <p>
-            Pour approfondir : <LienSal slug="per-collectif-epargne-salariale-retraite" /> et <Link to="/guide/debloquer-pee-perco-depart-retraite">débloquer son PEE ou son PERCO au départ</Link>.
+            Les plafonds d'abondement sont dans le guide <LienSal slug="per-collectif-epargne-salariale-retraite">PER collectif et épargne salariale</LienSal>. Si vous partez bientôt, lisez <Link to="/guide/debloquer-pee-perco-depart-retraite">débloquer son PEE ou son PERCO au départ</Link>.
           </p>
 
-          <h2 id="cor">Que disent les travaux du COR, et que valent-ils ?</h2>
+          <h2 id="cor">Les projections du COR</h2>
           <Reponse>
-            Le Conseil d'orientation des retraites publie chaque année un rapport de projections. Celui de {COR.millesime} (publié le {C.corRapportPublication}) présente un scénario de référence, avec un solde du système de {fr(COR.soldeSysteme2025PtPib)} point de PIB en 2025. Ce sont des scénarios fondés sur des hypothèses, non des prévisions ni des décisions.
+            Chaque année, le Conseil d'orientation des retraites publie ses projections. Le rapport de {COR.millesime}, paru le {C.corRapportPublication}, chiffre le solde du système à {fr(COR.soldeSysteme2025PtPib)} point de PIB en 2025 et déroule ensuite un scénario de référence. Il s'agit de scénarios bâtis sur des hypothèses. Ce ne sont ni des prévisions ni des décisions.
           </Reponse>
           <p>
-            Les résultats dépendent d'hypothèses de productivité, de démographie et d'emploi : le COR en présente plusieurs variantes, et ses conclusions changent d'un rapport à l'autre. Le COR n'adopte aucune règle : il éclaire le débat public, que le législateur et les partenaires sociaux peuvent ou non suivre. Pour les ordres de grandeur de pension et de taux de remplacement, voir <LienSal slug="pension-moyenne-taux-remplacement-salaries" />.
+            Changez l'hypothèse de productivité, de démographie ou d'emploi, et le résultat change : le COR publie d'ailleurs plusieurs variantes, et ses conclusions bougent d'un rapport à l'autre. Il n'adopte aucune règle. Le législateur et les partenaires sociaux peuvent le suivre ou non. Ses chiffres sont en revanche utiles pour se faire une idée des <LienSal slug="pension-moyenne-taux-remplacement-salaries">pensions et des taux de remplacement</LienSal>.
           </p>
 
-          <h2 id="suivre">Comment suivre l'actualité sans se tromper de source ?</h2>
+          <h2 id="suivre">Où vérifier une information</h2>
           <Reponse>
-            Partir des textes : Légifrance pour les lois, Service-public et l'Assurance retraite pour le régime de base, agirc-arrco.fr pour la complémentaire, cor-retraites.fr pour les analyses. Vérifier la date de chaque page, distinguer un texte voté d'un projet, et relire sa situation à chaque changement avant toute décision d'épargne ou de départ.
+            Allez directement aux textes : Légifrance pour les lois, Service-public et l'Assurance retraite pour le régime de base, agirc-arrco.fr pour la complémentaire, cor-retraites.fr pour les analyses. Regardez la date de la page avant de la croire, et refaites le point sur votre dossier quand une règle change, avant de fixer un départ.
           </Reponse>
           <p>
-            Un calendrier de préparation permet de faire le point à intervalles réguliers : <LienSal slug="calendrier-preparation-retraite-salarie" />. Le relevé de carrière et l'estimation indicative globale restent à consulter sur le site officiel Info-retraite. Pour tester l'effet d'une épargne complémentaire sur un revenu de retraite, le <Link to="/simulateur-retraite">simulateur retraite</Link> propose des hypothèses illustratives, sans valeur de promesse.
+            Notre <LienSal slug="calendrier-preparation-retraite-salarie">calendrier par âge</LienSal> dit quoi regarder et quand. Le relevé de carrière et l'estimation indicative globale se consultent sur le site officiel Info-retraite. Pour voir ce qu'une épargne ajouterait à votre pension, le <Link to="/simulateur-retraite">simulateur retraite</Link> laisse modifier chaque hypothèse.
           </p>
 
-          <ARetenir
-            points={[
-              "Seuls un texte publié au Journal officiel ou une décision des partenaires sociaux modifient les droits : une annonce ou un rapport ne suffit pas.",
-              "La réforme de 2023 n'est pas abrogée : sa montée en charge est suspendue temporairement par la LFSS 2026, art. 105, pour les assurés concernés.",
-              `La valeur de service du point Agirc-Arrco est de ${fr(AA.valeurServicePoint)} € depuis le 1er novembre 2026 ; chaque revalorisation est décidée année par année.`,
-              "Les projections du COR sont des scénarios d'hypothèses, pas des prévisions ni des règles.",
-              "Plafonds et fiscalité de l'épargne retraite changent selon l'année : lire les barèmes en vigueur à la date de la décision.",
-            ]}
-          />
+          
           <EncadreConformiteSal />
           <FaqSection items={meta.faq} />
           <Sources
@@ -154,7 +145,7 @@ export default function GuideActualitesReformes() {
           <AuthorBox />
         </div>
       </section>
-      <CtaBanner title="Un échange de 15 minutes pour situer votre retraite de salarié face aux évolutions." />
+      <CtaBanner title="La réforme décale-t-elle votre départ ? Posez-nous la question." />
     </>
   );
 }

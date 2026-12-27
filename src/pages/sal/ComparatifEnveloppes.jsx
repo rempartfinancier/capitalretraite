@@ -23,21 +23,21 @@ export default function ComparatifEnveloppes() {
     <>
       <EnTeteSal
         h1={meta.h1 || meta.title}
-        sub="Six enveloppes lues critère par critère : fiscalité à l'entrée, en cours de vie et à la sortie, liquidité, risques et frais. Sans classement, sans promesse de rendement."
+        sub="PER, assurance-vie, PEA, SCPI, location meublée, épargne salariale : l'impôt à chaque étape, le moment où vous récupérez l'argent, les frais et ce que vous pouvez perdre."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            Pour un salarié, le PER est l'enveloppe qui permet de déduire ses versements du revenu imposable, avec un blocage jusqu'à la retraite hors cas légaux. L'assurance-vie, le PEA, les SCPI et le LMNP n'ouvrent aucune déduction mais diffèrent par la disponibilité, le risque, les frais et la fiscalité des gains. L'épargne salariale est alimentée par l'entreprise. Aucune n'est « la meilleure » : chacune répond à un besoin différent. Sources officielles consultées en {C.dateConsultation}.
+            Pour un salarié, le PER est le placement qui fait baisser l'impôt l'année du versement, en échange d'un blocage jusqu'à la retraite, sauf cas prévus par la loi. L'assurance-vie, le PEA, les SCPI et le LMNP (location meublée non professionnelle) ne donnent droit à aucune déduction. Ils se distinguent par la disponibilité de l'argent, le risque, les frais et l'impôt sur les gains. L'épargne salariale, elle, est alimentée par l'entreprise. Sources officielles consultées en {C.dateConsultation}.
           </EnBref>
           <Sommaire
             items={[
-              ["criteres", "Quels critères comparer ?"],
-              ["entree", "Quelle fiscalité à l'entrée et en cours de vie ?"],
-              ["sortie", "Quelle fiscalité à la sortie ?"],
+              ["criteres", "Les six critères de la comparaison"],
+              ["entree", "L'impôt au versement et pendant la détention"],
+              ["sortie", "L'impôt à la sortie"],
               ["liquidite", "Disponibilité, risques et frais"],
               ["per-ou-immo", "PER ou immobilier : en quoi diffèrent-ils ?"],
-              ["pour-qui", "Pour qui, pour qui pas ?"],
+              ["pour-qui", "À qui convient chaque placement"],
               ["statut", "Ce que change le statut de salarié"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
@@ -45,26 +45,26 @@ export default function ComparatifEnveloppes() {
           />
 
           <Definition terme="Enveloppe d'épargne">
-            Cadre juridique et fiscal (PER, contrat d'assurance-vie, PEA, détention de parts de SCPI, location meublée…) dans lequel on loge un placement : il détermine la fiscalité, la disponibilité et la transmission, indépendamment du support choisi.
+            le cadre juridique et fiscal dans lequel on loge un placement : PER, contrat d'assurance-vie, PEA, parts de SCPI, location meublée… C'est lui qui fixe l'impôt, la disponibilité et la transmission, quel que soit le support choisi à l'intérieur.
           </Definition>
           <Definition terme="Fiscalité à l'entrée, en cours de vie, à la sortie">
-            Trois moments où une enveloppe peut être taxée ou allégée : au versement (déduction éventuelle), pendant la détention (imposition des revenus perçus) et lors du retrait ou de la cession (imposition du capital ou des gains).
+            les trois moments où l'impôt peut intervenir. Au versement, avec une déduction éventuelle ; pendant la détention, sur les revenus perçus ; au retrait ou à la vente, sur le capital ou sur les gains.
           </Definition>
 
-          <h2 id="criteres">Quels critères comparer entre PER, assurance-vie, PEA, SCPI, LMNP et épargne salariale ?</h2>
+          <h2 id="criteres">Les six critères de la comparaison</h2>
           <Reponse>
-            Six critères structurent la comparaison : la fiscalité à l'entrée, en cours de vie et à la sortie, la disponibilité de l'épargne, le risque et les frais. Aucune enveloppe ne l'emporte sur tous : un avantage à l'entrée se paie souvent par un blocage ou une taxation à la sortie. Les tableaux suivants les mettent en regard sans les hiérarchiser.
+            Nous regardons l'impôt au versement, pendant la détention et à la sortie, puis la disponibilité de l'argent, le risque et les frais. Aucun placement n'est le meilleur sur les six points. Ce que l'on gagne au départ se paie souvent plus tard, par un blocage ou par un impôt au moment du retrait.
           </Reponse>
           <p>
-            Cette page présente des règles générales lues en {C.dateConsultation}. Elle ne tient compte ni de votre revenu, ni de votre patrimoine, ni de votre projet : les hypothèses de l'exemple sont affichées, et aucun rendement n'est promis. Le détail de chaque famille se trouve dans <LienSal slug="per-individuel-salarie" />, <LienSal slug="per-collectif-epargne-salariale-retraite" /> et <LienSal slug="assurance-vie-scpi-lmnp-salaries" />.
+            Les tableaux donnent les règles générales, lues en {C.dateConsultation}. Ils ne connaissent ni votre revenu, ni votre patrimoine, ni votre projet. Trois guides détaillent chaque famille : le <LienSal slug="per-individuel-salarie">PER individuel du salarié</LienSal>, le <LienSal slug="per-collectif-epargne-salariale-retraite">PER collectif et l'épargne salariale</LienSal>, et <LienSal slug="assurance-vie-scpi-lmnp-salaries">l'assurance-vie, les SCPI et le LMNP</LienSal>.
           </p>
 
-          <h2 id="entree">Quelle fiscalité à l'entrée et en cours de vie pour chaque enveloppe ?</h2>
+          <h2 id="entree">L'impôt au versement et pendant la détention</h2>
           <Reponse>
-            Seul le PER déduit les versements du revenu imposable, dans la limite d'un plafond. L'assurance-vie, le PEA, les SCPI et le LMNP n'offrent aucune déduction à l'entrée. En cours de vie, les gains de l'assurance-vie et du PEA ne sont pas imposés tant que rien n'est retiré ; les loyers de SCPI et de LMNP le sont chaque année.
+            Seuls les versements sur un PER se déduisent du revenu imposable, dans la limite d'un plafond. L'assurance-vie, le PEA, les SCPI et le LMNP n'offrent rien au départ. Ensuite, les gains de l'assurance-vie et du PEA ne sont pas imposés tant que vous ne retirez rien, alors que les loyers de SCPI et de LMNP le sont chaque année.
           </Reponse>
           <Tableau
-            legende={`Entrée et détention — règles générales lues en ${C.dateConsultation} ; les conditions exactes dépendent du contrat et de la situation`}
+            legende={`Versement et détention : règles générales lues en ${C.dateConsultation}. Les conditions exactes figurent dans chaque contrat.`}
             colonnes={["Critère", "PER", "Assurance-vie", "PEA", "SCPI en direct", "LMNP", "Épargne salariale"]}
             lignes={[
               [
@@ -97,16 +97,16 @@ export default function ComparatifEnveloppes() {
             ]}
           />
           <p>
-            Pour un PER, la déduction est un report d'imposition plus qu'un gain acquis : elle dépend de la tranche marginale d'imposition au moment du versement, puis de celle de la sortie. Exemple illustratif, aux hypothèses affichées : pour un versement de {euros(C.versementExemple)} déduit à une tranche de {C.tmiEntreeExemple} %, l'impôt de l'année baisse de {euros(economie)} ; si la sortie du capital est ensuite taxée à {C.tmiSortieExemple} %, elle représente {euros(impotSortie)} d'impôt sur ce versement, hors gains. Ce n'est ni une projection ni un cas réel. Le mécanisme complet est détaillé dans <LienSal slug="deduction-fiscale-retraite-salaries" />.
+            La déduction du PER reporte l'impôt à plus tard. Ce que vous y gagnez tient à l'écart entre votre tranche d'imposition au moment du versement et celle du retrait. Prenons un versement de {euros(C.versementExemple)}, déduit à une tranche de {C.tmiEntreeExemple} % : l'impôt de l'année baisse de {euros(economie)}. Si le capital est ensuite taxé à {C.tmiSortieExemple} % à la sortie, l'impôt sur ce versement sera de {euros(impotSortie)}, hors gains. Si votre tranche reste la même, l'écart disparaît. Le calcul complet est dans notre guide sur la <LienSal slug="deduction-fiscale-retraite-salaries">déduction fiscale du salarié</LienSal>.
           </p>
 
-          <h2 id="sortie">Quelle fiscalité à la sortie pour chaque enveloppe ?</h2>
+          <h2 id="sortie">L'impôt à la sortie</h2>
           <Reponse>
-            À la sortie, le PER taxe le capital déduit au barème de l'impôt sur le revenu et les gains au prélèvement forfaitaire. L'assurance-vie allège la taxation des gains après {AV_RACHAT.dureeTauxReduitAnnees} ans. Le PEA exonère d'impôt les gains après {FISCALITE.peaExonerationIRApres} ans, hors prélèvements sociaux. SCPI et LMNP relèvent des plus-values immobilières.
+            Sur un PER, le capital déduit est imposé au barème de l'impôt sur le revenu et les gains au prélèvement forfaitaire. L'assurance-vie allège l'impôt sur les gains après {AV_RACHAT.dureeTauxReduitAnnees} ans. Le PEA en dispense après {FISCALITE.peaExonerationIRApres} ans, prélèvements sociaux mis à part. La revente de SCPI ou d'un LMNP relève des plus-values immobilières.
           </Reponse>
           <Tableau
-            legende={`Sortie — règles générales lues en ${C.dateConsultation} ; les prélèvements sociaux varient selon l'enveloppe`}
-            colonnes={["Enveloppe", "Imposition à la sortie"]}
+            legende={`Sortie : règles générales lues en ${C.dateConsultation}. Le taux des prélèvements sociaux n'est pas le même partout.`}
+            colonnes={["Placement", "Imposition à la sortie"]}
             lignes={[
               [
                 "PER",
@@ -135,15 +135,15 @@ export default function ComparatifEnveloppes() {
             ]}
           />
           <p>
-            Fiscalité, taux et conditions peuvent évoluer : vérifiez-les à la date de votre opération. Les taux de prélèvements sociaux (assurance-vie et revenus fonciers d'une part, PER et PEA d'autre part) sont ceux relevés en décembre 2026 ; ils se contrôlent sur la fiche Service-public F2329. Pour le PEA, le plafond de versements et la clôture en cas de retrait avant cinq ans comportent des exceptions légales, à lire sur la fiche Service-public consacrée au PEA. Pour le LMNP, la date d'application de la réintégration des amortissements et d'éventuels amendements ultérieurs se confirment sur le BOFiP. L'exonération du PEA ne concerne que l'impôt sur le revenu, et la sortie d'un PER varie selon l'origine des versements (voir <LienSal slug="per-individuel-salarie" />).
+            Les taux de prélèvements sociaux ont été relevés en décembre 2026 : l'assurance-vie et les revenus fonciers ont le leur, le PER et le PEA un autre. La fiche Service-public F2329 permet de les contrôler le jour de votre opération. Pour le PEA, le plafond de versements et la clôture en cas de retrait avant cinq ans connaissent des exceptions légales, décrites sur la fiche Service-public consacrée au PEA. Son exonération ne porte que sur l'impôt sur le revenu. Pour le LMNP, la date d'application de la réintégration des amortissements et d'éventuels amendements ultérieurs se confirment sur le BOFiP. Quant au PER, la sortie varie selon l'origine des versements, comme l'explique le guide du <LienSal slug="per-individuel-salarie">PER individuel</LienSal>.
           </p>
 
-          <h2 id="liquidite">Que comparer côté disponibilité, risques et frais ?</h2>
+          <h2 id="liquidite">Disponibilité, risques et frais</h2>
           <Reponse>
-            L'assurance-vie reste en principe disponible et le PEA l'est après cinq ans ; le PER est bloqué jusqu'à la retraite hors cas légaux ; SCPI et LMNP dépendent d'une revente dont le délai et le prix ne sont pas garantis. Chaque enveloppe comporte des risques propres et des frais qui réduisent le résultat.
+            L'argent d'une assurance-vie reste en principe disponible, celui d'un PEA l'est après cinq ans. Le PER est bloqué jusqu'à la retraite, hors cas légaux. Pour sortir d'une SCPI ou d'un LMNP, il faut vendre, sans garantie de délai ni de prix. Les frais et la nature du risque changent aussi d'un placement à l'autre.
           </Reponse>
           <Tableau
-            legende={`Disponibilité, risques et frais — à comparer contrat par contrat ; les chiffres de marché de la SCPI sont des moyennes sectorielles (ASPIM, 2026)`}
+            legende={`Disponibilité, risques et frais. Les chiffres de marché de la SCPI sont des moyennes sectorielles (ASPIM, 2026).`}
             colonnes={["Critère", "PER", "Assurance-vie", "PEA", "SCPI en direct", "LMNP", "Épargne salariale"]}
             lignes={[
               [
@@ -176,27 +176,27 @@ export default function ComparatifEnveloppes() {
             ]}
           />
           <p>
-            Les performances passées ne préjugent pas des performances futures. Les chiffres du secteur des SCPI sont des moyennes : ils ne disent rien de la SCPI que vous détiendriez. Une SCPI peut aussi être logée dans une assurance-vie ou un PER, ce qui change la fiscalité et la disponibilité (voir <LienSal slug="assurance-vie-scpi-lmnp-salaries" />). Pour l'épargne salariale, voir <LienSal slug="per-collectif-epargne-salariale-retraite" />.
+            Les chiffres du secteur des SCPI sont des moyennes. Ils ne disent rien de celle que vous détiendriez. Une SCPI peut aussi être logée dans une assurance-vie ou un PER, ce qui change l'impôt et la disponibilité : voyez le guide <LienSal slug="assurance-vie-scpi-lmnp-salaries">assurance-vie, SCPI, LMNP</LienSal>. Les délais et les plafonds propres au PEE et au PER collectif sont dans celui sur <LienSal slug="per-collectif-epargne-salariale-retraite">l'épargne salariale</LienSal>.
           </p>
           <p>
-            Côté transmission, l'assurance-vie bénéficie d'un régime propre : un abattement de {euros(IND_S15.avDecesAbattementParBeneficiaire)} par bénéficiaire s'applique pour les primes versées jusqu'à 70 ans (service-public.gouv.fr, fiche F22414). Les autres enveloppes suivent le droit commun de la succession ou le régime propre à leur contrat.
+            Pour transmettre, l'assurance-vie a ses propres règles. Un abattement de {euros(IND_S15.avDecesAbattementParBeneficiaire)} par bénéficiaire s'applique aux primes versées jusqu'à 70 ans (service-public.gouv.fr, fiche F22414). Les autres placements suivent le droit commun de la succession ou le régime propre à leur contrat.
           </p>
 
-          <h2 id="per-ou-immo">PER ou immobilier : en quoi diffèrent-ils vraiment ?</h2>
+          <h2 id="per-ou-immo">PER ou immobilier : en quoi diffèrent-ils ?</h2>
           <Reponse>
-            Le PER échange de la disponibilité contre une déduction à l'entrée, reprise à la sortie ; il reste une épargne financière, sans gestion. L'immobilier (SCPI, LMNP) ne déduit rien à l'entrée mais peut produire des revenus, avec un risque de liquidité, de vacance et de baisse de valeur, et, en direct, une charge de gestion.
+            Avec un PER, vous renoncez à disposer de l'argent et vous obtenez une déduction, reprise à la sortie. C'est une épargne financière, sans gestion. L'immobilier ne fait rien déduire au versement mais peut rapporter des loyers. Il expose à la vacance, à une baisse de valeur et à une revente lente, avec un bien à gérer en LMNP.
           </Reponse>
           <p>
-            Cette lecture est générale : elle ne vaut pas recommandation. Notre guide <Link to="/guide/per-vs-assurance-vie-retraite">PER vs assurance-vie</Link> et <Link to="/guide/per-ou-immobilier-locatif">PER ou immobilier locatif</Link> détaillent des cas chiffrés, avec leurs hypothèses affichées. Pour un tour d'horizon des solutions hors PER, voir aussi <Link to="/guide/completer-sa-retraite-sans-per">compléter sa retraite sans PER</Link>.
+            Deux guides donnent des cas chiffrés, avec leurs hypothèses : <Link to="/guide/per-vs-assurance-vie-retraite">PER ou assurance-vie</Link> et <Link to="/guide/per-ou-immobilier-locatif">PER ou immobilier locatif</Link>. Si le blocage du PER vous arrête, lisez plutôt <Link to="/guide/completer-sa-retraite-sans-per">compléter sa retraite sans PER</Link>.
           </p>
 
-          <h2 id="pour-qui">Pour qui, pour qui pas : comment lire chaque enveloppe ?</h2>
+          <h2 id="pour-qui">À qui convient chaque placement</h2>
           <Reponse>
-            Chaque enveloppe correspond à un besoin : déduire des versements pour préparer la retraite (PER), garder une épargne disponible et transmissible (assurance-vie), investir en actions (PEA), obtenir des revenus fonciers sans gérer de bien (SCPI), louer un bien meublé (LMNP), profiter de l'abondement de l'employeur (épargne salariale). Elle convient moins quand ce besoin n'est pas le sien.
+            Partez de ce que vous cherchez. Déduire des versements en vue de la retraite : PER. Garder l'argent disponible et préparer une transmission : assurance-vie. Investir en actions : PEA. Percevoir des loyers sans gérer de bien : SCPI. Louer un meublé : LMNP. Profiter de l'abondement de l'employeur : épargne salariale.
           </Reponse>
           <Tableau
-            legende="Lecture générale, sans classement ni conseil personnalisé"
-            colonnes={["Enveloppe", "Peut répondre à un besoin de…", "Moins adaptée si…"]}
+            legende="Usages habituels et contre-indications"
+            colonnes={["Placement", "Utile pour…", "Peu adapté si…"]}
             lignes={[
               ["PER", "réduire l'impôt d'une année à forte imposition, constituer une épargne dédiée à la retraite", "l'épargne peut être nécessaire avant la retraite hors cas légaux, ou si l'imposition actuelle est faible"],
               ["Assurance-vie", "disposer d'une épargne disponible, organiser une transmission, diversifier les supports", "on attend un avantage fiscal à l'entrée, ou on ne supporte pas le risque de perte sur les unités de compte"],
@@ -207,20 +207,21 @@ export default function ComparatifEnveloppes() {
             ]}
           />
 
-          <h2 id="statut">Qu'est-ce qui change pour un salarié dans cette comparaison ?</h2>
+          <h2 id="statut">Ce que change le statut de salarié</h2>
           <Reponse>
-            Un salarié cotise déjà au régime général et à l'Agirc-Arrco, dont la pension remplace une partie seulement du salaire. Son plafond de déduction PER repose sur ses revenus d'activité, et l'épargne salariale peut s'y ajouter. L'épargne facultative complète la pension sans la remplacer ; elle se juge donc au regard de l'écart attendu.
+            Vous cotisez déjà au régime général et à l'Agirc-Arrco, dont les pensions ne remplacent qu'une partie du salaire. Votre plafond de déduction PER se calcule sur vos revenus d'activité, et l'épargne salariale peut s'y ajouter si votre entreprise en propose une. Le montant à épargner se déduit de ce qui manquera à la retraite.
           </Reponse>
           <p>
-            Le niveau de pension obligatoire se situe dans <LienSal slug="pension-moyenne-taux-remplacement-salaries" />. Pour situer votre propre situation, notre <Link to="/simulateur-retraite">simulateur retraite</Link> offre un premier ordre de grandeur, et <LienSal slug="offre-bilan-retraite-salaries" /> décrit un bilan complet qui met ces enveloppes en regard de votre situation.
+            Pour connaître ce manque, regardez d'abord les repères de <LienSal slug="pension-moyenne-taux-remplacement-salaries">pension moyenne et de taux de remplacement</LienSal>, puis faites un premier calcul avec le <Link to="/simulateur-retraite">simulateur retraite</Link>. Le <LienSal slug="offre-bilan-retraite-salaries">bilan retraite pour salariés</LienSal> reprend ensuite ces six placements avec vos chiffres.
           </p>
 
           <ARetenir
+            titre="Par quoi commencer"
             points={[
-              "Le PER est la seule des enveloppes comparées qui déduit les versements ; ce que l'on gagne à l'entrée se paie par le blocage et la fiscalité à la sortie.",
-              "L'assurance-vie et le PEA restent disponibles ; la SCPI et le LMNP relèvent d'un risque immobilier et d'une liquidité limitée. Aucun rendement n'est garanti, et les frais comptent.",
-              "L'épargne salariale a ses propres plafonds et délais de blocage, et l'abondement n'existe que si l'accord d'entreprise le prévoit.",
-              "Aucun classement universel : le choix dépend de la tranche d'imposition, de la pension obligatoire attendue, de l'horizon et du besoin de liquidité.",
+              "Vous êtes nettement plus imposé aujourd'hui que vous ne le serez à la retraite, et vous n'aurez pas besoin de la somme avant : étudiez d'abord le PER.",
+              "Vous pourriez avoir besoin de l'argent en cours de route : l'assurance-vie, ou un PEA une fois les cinq ans passés, avec un risque de perte sur les supports non garantis.",
+              "Votre employeur abonde : lisez l'accord d'entreprise avant d'ouvrir quoi que ce soit ailleurs. L'abondement n'existe que si cet accord le prévoit.",
+              "Vous voulez des loyers : la SCPI évite la gestion, le LMNP non. Dans les deux cas, la valeur peut baisser et la revente traîner.",
             ]}
           />
           <EncadreConformiteSal />
@@ -258,7 +259,7 @@ export default function ComparatifEnveloppes() {
           <AuthorBox />
         </div>
       </section>
-      <CtaBanner title="Un échange de 15 minutes pour situer votre retraite de salarié." />
+      <CtaBanner title="Vous hésitez entre deux placements ? Parlons-en 15 minutes." />
     </>
   );
 }

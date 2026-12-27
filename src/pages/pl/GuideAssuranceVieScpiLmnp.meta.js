@@ -7,16 +7,16 @@ export default {
   h1: "Assurance-vie, SCPI, LMNP : compléter sa retraite de libéral",
   label: "Assurance-vie, SCPI, LMNP pour libéraux",
   resume:
-    "Le rôle de l'assurance-vie, des SCPI et du LMNP pour un professionnel libéral hors enveloppe retraite : liquidité, transmission, revenus, risques et fiscalité.",
+    "Assurance-vie, SCPI ou location meublée pour un professionnel libéral qui veut épargner en dehors du PER : ce qui reste disponible, ce qui se transmet, les revenus, les risques et la fiscalité.",
   datePublished: "2026-12-06",
   faq: [
     {
       q: "L'assurance-vie, les SCPI ou le LMNP peuvent-ils remplacer la retraite d'un libéral ?",
-      a: "Non, ils la complètent. Les pensions de la caisse et de la CNAVPL forment la base du revenu à la retraite, et cette épargne s'y ajoute. Aucun de ces placements n'offre de revenu garanti : l'assurance-vie, les parts de SCPI et un bien meublé peuvent perdre de la valeur, et leurs revenus varient d'une année à l'autre.",
+      a: "Non. La base du revenu reste la pension versée par la CNAVPL et votre caisse. L'assurance-vie, les SCPI et un meublé peuvent s'y ajouter, sans revenu garanti : leur valeur peut baisser et ce qu'ils rapportent varie d'une année à l'autre.",
     },
     {
       q: "Quelle est la différence entre un PER et une assurance-vie pour un libéral ?",
-      a: "Le PER permet de déduire les versements du revenu imposable dans des plafonds, mais l'épargne est en principe bloquée jusqu'à la retraite, hors cas de déblocage prévus par la loi. L'assurance-vie n'ouvre pas de déduction à l'entrée, mais les sommes restent disponibles à tout moment, avec une fiscalité de rachat qui dépend de l'ancienneté du contrat.",
+      a: "Le PER permet de déduire les versements dans certains plafonds, mais l'argent est en principe bloqué jusqu'à la retraite, hors cas prévus par la loi. L'assurance-vie n'offre aucune déduction à l'entrée. En échange, l'argent reste disponible à tout moment et l'impôt sur les gains dépend de l'ancienneté du contrat.",
     },
     {
       q: "Comment l'assurance-vie est-elle imposée au rachat après 8 ans ?",
@@ -24,19 +24,19 @@ export default {
     },
     {
       q: "Quels sont les principaux risques d'une SCPI ?",
-      a: "Les parts ne sont pas garanties en capital, leur prix peut baisser (le prix de part moyen a reculé de 3,45 % en 2025 selon l'ASPIM) et les revenus distribués varient. La revente peut demander du temps : des parts en attente de retrait existent. Les frais de souscription et le recours au crédit accentuent le risque.",
+      a: "Le capital n'est pas garanti : le prix de part moyen a reculé de 3,45 % en 2025 selon l'ASPIM. Les revenus varient et la revente peut être longue, des parts étant déjà en attente de retrait. Les frais de souscription et un achat à crédit augmentent le risque.",
     },
     {
       q: "Que signifie LMNP et qui est concerné ?",
-      a: "LMNP désigne le loueur en meublé non professionnel : il loue un logement meublé sans être professionnel : il l'est lorsque ses recettes dépassent 23 000 € par an et excèdent ses autres revenus d'activité. Un libéral peut y recourir, mais la gestion, la vacance locative, les travaux et la fiscalité à la revente demandent un suivi que le propriétaire doit assumer ou déléguer.",
+      a: "LMNP signifie loueur en meublé non professionnel. On devient professionnel lorsque les recettes dépassent 23 000 € par an et excèdent les autres revenus d'activité. Un libéral peut y recourir, à condition d'assumer ou de déléguer la gestion, la vacance locative, les travaux et la fiscalité à la revente.",
     },
     {
       q: "Peut-on loger ces placements dans la société d'exercice du libéral ?",
-      a: "C'est possible dans certains cas, mais la société à l'impôt sur les sociétés change la fiscalité et le traitement du patrimoine. La question touche à la rémunération, aux dividendes et à la sortie du dirigeant : elle se traite avec l'expert-comptable et un conseiller, sur la base de la situation réelle de la structure.",
+      a: "C'est possible dans certains cas. Mais une société à l'impôt sur les sociétés change la fiscalité, et la question touche à la rémunération, aux dividendes et à la sortie du dirigeant. Elle se traite avec l'expert-comptable et un conseiller, comptes de la société en main.",
     },
     {
       q: "Quelle part de son épargne retraite un libéral doit-il consacrer à chaque placement ?",
-      a: "Il n'existe pas de répartition standard : elle dépend de la situation, de l'horizon, de la fiscalité et de la tolérance au risque. Ce guide présente le rôle de chaque support, pas un conseil personnalisé. Un échange avec un conseiller en investissements financiers permet de situer sa propre situation avant toute décision.",
+      a: "Il n'existe pas de répartition standard. Elle dépend de la date à laquelle vous aurez besoin de l'argent, de votre fiscalité et des pertes que vous pouvez supporter. Un échange avec un conseiller en investissements financiers permet de situer sa propre situation avant toute décision.",
     },
   ],
 };

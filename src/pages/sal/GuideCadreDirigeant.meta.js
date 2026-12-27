@@ -7,7 +7,7 @@ export default {
   h1: "Retraite d'un cadre dirigeant : retraite supplémentaire et rémunération",
   label: "Cadre dirigeant",
   resume:
-    "Cadre dirigeant ou cadre supérieur salarié : plafonnement des cotisations, écart entre revenu et pension, retraite supplémentaire d'entreprise et épargne personnelle.",
+    "Pourquoi la pension décroche quand le salaire monte, ce que valent un article 83 ou un article 39, et comment compléter soi-même.",
   datePublished: "2026-12-06",
   faq: [
     {
@@ -20,7 +20,7 @@ export default {
     },
     {
       q: "Pourquoi l'écart avec le dernier revenu est-il plus marqué ?",
-      a: "Les pensions de base et complémentaire sont calculées sur des tranches plafonnées de salaire, alors que le revenu d'activité d'un cadre dirigeant peut les dépasser nettement, avec parts variables et primes. Le taux de remplacement théorique diminue donc quand la rémunération augmente.",
+      a: "Parce que les pensions de base et complémentaire ne retiennent le salaire que jusqu'à un plafond. Avec les parts variables et les primes, la rémunération d'un cadre dirigeant peut le dépasser largement. Plus elle est élevée, plus la part remplacée par la pension diminue.",
     },
     {
       q: "Qu'est-ce qu'un contrat « article 83 » ou PER obligatoire ?",
@@ -32,11 +32,11 @@ export default {
     },
     {
       q: "Le PER individuel est-il utile à un cadre dirigeant ?",
-      a: "Selon la situation, il peut permettre de déduire des versements du revenu imposable dans la limite du plafond de déduction, ce qui est plus avantageux quand la tranche marginale d'imposition est élevée. En contrepartie, l'épargne est bloquée jusqu'à la retraite sauf cas prévus, et la sortie est imposée.",
+      a: "Oui, surtout si sa tranche marginale d'imposition est élevée : les versements se déduisent du revenu imposable, dans la limite du plafond de déduction. En contrepartie, l'épargne est bloquée jusqu'à la retraite, sauf cas prévus, et la sortie est imposée. Le PER convient mal à une somme dont on peut avoir besoin avant.",
     },
     {
       q: "Un dirigeant mandataire social est-il concerné par cette page ?",
-      a: "Non. Un président de SAS ou un gérant minoritaire de SARL dirigeant assimilé salarié relève du régime général mais avec un statut distinct de celui du cadre dirigeant salarié, notamment sur le chômage et la rémunération. Il est traité dans un guide dédié de l'espace Indépendants.",
+      a: "Non. Un président de SAS ou un gérant minoritaire de SARL dirigeant assimilé salarié relève bien du régime général, mais son statut n'est pas celui d'un cadre dirigeant salarié, notamment pour le chômage et la rémunération. Un guide lui est consacré dans l'espace Indépendants.",
     },
   ],
 };

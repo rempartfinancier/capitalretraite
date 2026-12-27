@@ -11,43 +11,46 @@ export default function GuideApportCessionSel() {
     <>
       <EnTetePL
         h1={meta.h1 || meta.title}
-        sub="Le dirigeant d'une société d'exercice qui cède ses titres peut recourir à une holding pour différer l'impôt. Voici le principe, ses conditions et ses risques, sans arbitrage individualisé."
+        sub="Passer par une holding pour vendre votre société d'exercice permet de différer l'impôt sur la plus-value. Le mécanisme, ses conditions, et ce qui peut le faire échouer."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            L'apport-cession consiste à apporter ses titres à une holding qu'on contrôle avant de les faire céder par elle. L'article {C.article} du CGI place alors la plus-value d'apport en report d'imposition : l'impôt est différé, non supprimé, et le report dépend de conditions, notamment d'une condition de remploi du produit si la cession intervient dans les {C.delaiEvenementAns} ans. Ces règles ont été aménagées par la loi de finances pour 2026 : leur détail se vérifie sur les textes en vigueur.
+            Vous apportez vos titres à une holding que vous contrôlez, puis c'est elle qui les vend. L'article {C.article} du CGI place la plus-value d'apport en report d'imposition : l'impôt est différé, il n'est pas supprimé. Si la holding vend dans les {C.delaiEvenementAns} ans, elle doit réinvestir une partie du produit pour garder le report. La loi de finances pour 2026 a modifié ces règles.
           </EnBref>
           <Sommaire
             items={[
               ["principe", "Comment fonctionne l'apport-cession ?"],
-              ["remploi", "Qu'est-ce que la condition de remploi ?"],
-              ["risques", "Quels sont les risques et les limites ?"],
-              ["retraite", "Quel lien avec la retraite du dirigeant ?"],
-              ["remuneration", "Salaire, dividendes, PER : que retenir ?"],
+              ["remploi", "Réinvestir le prix de vente : la condition de remploi"],
+              ["risques", "Ce qui peut mal tourner"],
+              ["retraite", "Une fois à la retraite, comment utiliser cet argent ?"],
+              ["remuneration", "Salaire, dividendes et PER avant la vente"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
           />
 
           <Definition terme="Report d'imposition">
-            mécanisme par lequel l'impôt dû sur une plus-value n'est pas payé au moment de l'opération, mais à la survenance d'un événement prévu par la loi. À la différence d'un sursis ou d'une exonération, la plus-value reste latente et peut redevenir imposable.
+            l'impôt dû sur une plus-value n'est pas payé au moment de l'opération, mais lorsque survient un événement prévu par la loi. La plus-value reste latente et peut redevenir imposable, à la différence d'une exonération.
           </Definition>
 
           <h2 id="principe">Comment fonctionne l'apport-cession ?</h2>
           <Reponse>
-            Le dirigeant apporte ses titres à une société qu'il contrôle, généralement une holding soumise à l'impôt sur les sociétés, qui les cède ensuite. La plus-value d'apport bénéficie d'un report d'imposition au titre de l'article {C.article} du CGI. Le produit de la vente est encaissé par la holding, non par le dirigeant.
+            Vous apportez vos titres à une société que vous contrôlez, en général une holding soumise à l'impôt sur les sociétés, et elle les cède ensuite. La plus-value d'apport est placée en report d'imposition (article {C.article} du CGI). C'est la holding qui encaisse le prix de vente, vous ne le touchez pas personnellement.
           </Reponse>
           <p>
-            L'intérêt recherché est de conserver dans la holding un capital non amputé, immédiatement, de l'impôt sur la plus-value. La contrepartie est que ce capital reste dans une société, avec les contraintes de remploi décrites ci-dessous, et que l'impôt n'est que différé. Les conditions d'éligibilité (nature des titres, contrôle de la holding, absence de soulte excessive, situation fiscale de l'apporteur) sont précises ; elles se vérifient avec un conseil avant toute opération, l'ordre et les dates des étapes ayant des conséquences fiscales. Pour le contexte de la cession d'un cabinet à la retraite, voir <LienPL slug="transmission-cabinet-patientele-retraite" />.
+            L'intérêt est de garder dans la holding un capital que l'impôt sur la plus-value n'a pas immédiatement amputé. En contrepartie, l'argent reste dans une société, et une partie doit être réinvestie dans certains cas.
+          </p>
+          <p>
+            Les conditions sont précises : nature des titres, contrôle de la holding, absence de soulte excessive, situation fiscale de l'apporteur. L'ordre et les dates des étapes ont des conséquences fiscales. Faites donc valider le montage par votre avocat fiscaliste ou votre expert-comptable avant de signer quoi que ce soit avec l'acquéreur. Pour la vente elle-même, voir <LienPL slug="transmission-cabinet-patientele-retraite" />.
           </p>
 
-          <h2 id="remploi">Qu'est-ce que la condition de remploi ?</h2>
+          <h2 id="remploi">Réinvestir le prix de vente : la condition de remploi</h2>
           <Reponse>
-            Si la holding cède les titres apportés dans les {C.delaiEvenementAns} ans qui suivent l'apport, décomptés de date à date, le report ne se maintient que si une partie du produit est réinvestie, dans un délai donné, dans des emplois prévus par la loi. Au-delà de ces {C.delaiEvenementAns} ans, la cession des titres apportés ne met plus fin au report.
+            Tout se joue sur {C.delaiEvenementAns} ans, comptés de date à date depuis l'apport. Si la holding vend avant, le report ne tient que si une partie du produit est réinvestie, dans un délai donné, dans des emplois prévus par la loi. Si elle vend après, la cession des titres apportés ne met plus fin au report.
           </Reponse>
           <p>
-            Les emplois admis sont énumérés par l'article {C.article} : activité économique de la holding, acquisition du contrôle d'une société éligible, souscription au capital de sociétés éligibles, parts de certains fonds. La {C.loiFinances2026.ref} de finances pour 2026 (art. {C.loiFinances2026.article}) a aménagé ces modalités de réinvestissement. Les sources consultées ne concordant pas sur les seuils, les durées et les dates d'application, nous ne les chiffrons pas ici : ils se vérifient sur Légifrance et dans la doctrine administrative (BOFIP) à jour, en fonction de la date de l'apport.
+            L'article {C.article} énumère les réinvestissements admis : activité économique de la holding, acquisition du contrôle d'une société éligible, souscription au capital de sociétés éligibles, parts de certains fonds. La {C.loiFinances2026.ref} de finances pour 2026 (art. {C.loiFinances2026.article}) en a modifié les modalités. Nos sources ne concordent pas sur les seuils, les durées et les dates d'application, et nous préférons ne pas donner de chiffre. Lisez le texte à jour sur Légifrance et la doctrine au BOFIP, en partant de la date de votre apport.
           </p>
           <Tableau
             colonnes={["Situation", "Effet sur le report"]}
@@ -59,40 +62,39 @@ export default function GuideApportCessionSel() {
             legende={`Principes généraux de l'article ${C.article} du CGI. Conditions et exceptions : voir le texte et la doctrine à jour.`}
           />
 
-          <h2 id="risques">Quels sont les risques et les limites ?</h2>
+          <h2 id="risques">Ce qui peut mal tourner</h2>
           <Reponse>
-            Le report n'efface pas l'impôt : il peut prendre fin si les conditions ne sont pas respectées, y compris après la cession. Le produit réinvesti est exposé à des risques de perte en capital, parfois de blocage, et la holding supporte ses propres frais et obligations. Chaque situation personnelle appelle une analyse spécifique.
+            Le premier risque est de perdre le report, donc de devoir payer l'impôt, parce qu'une condition n'est pas respectée, y compris après la cession. Le deuxième est de perdre de l'argent sur les réinvestissements, parfois bloqués. La holding a aussi des frais et des obligations, que vous supporterez chaque année.
           </Reponse>
           <ul>
-            <li>Risque de fin du report en cas de remploi non conforme ou d'événement prévu par la loi (cession, rachat ou remboursement des titres reçus en échange, selon les cas).</li>
-            <li>Risque de perte en capital sur les réinvestissements, d'autant plus que les emplois éligibles comportent souvent un risque économique propre.</li>
-            <li>Contraintes de gestion et de conservation du capital au sein de la holding, avec des frais de structure.</li>
-            <li>Instabilité des textes : la règle a été aménagée par la loi de finances pour 2026 et peut encore évoluer.</li>
-            <li>Fiscalité à la sortie : tirer un revenu personnel de la holding (dividendes, rémunération) a un coût fiscal et social distinct.</li>
+            <li><strong>Fin du report</strong> : un remploi non conforme suffit, ou un événement prévu par la loi (cession, rachat ou remboursement des titres reçus en échange, selon les cas).</li>
+            <li><strong>Perte en capital</strong> : les réinvestissements éligibles comportent souvent un risque économique propre.</li>
+            <li><strong>Frais de structure</strong> : une holding se gère, et le capital doit y être conservé.</li>
+            <li><strong>Changement des règles</strong> : la loi de finances pour 2026 les a modifiées, elles peuvent encore évoluer.</li>
+            <li><strong>Impôt à la sortie</strong> : vous verser des dividendes ou une rémunération depuis la holding a un coût fiscal et social distinct.</li>
           </ul>
 
-          <h2 id="retraite">Quel lien avec la retraite du dirigeant ?</h2>
+          <h2 id="retraite">Une fois à la retraite, comment utiliser cet argent ?</h2>
           <Reponse>
-            L'apport-cession n'ouvre aucun droit à pension : il organise la fiscalité d'une cession, pas la retraite. Le capital reste dans la holding tant qu'il n'est pas distribué, et la condition de remploi limite sa liberté d'usage. Les droits obligatoires reposent sur les cotisations versées pendant l'activité.
+            Pas aussi librement que s'il était sur votre compte. Le capital reste dans la holding tant qu'elle ne vous le distribue pas, et la condition de remploi en limite l'usage. L'opération n'ouvre par ailleurs aucun droit à pension : votre retraite obligatoire repose sur les cotisations versées pendant l'activité.
           </Reponse>
           <p>
-            Pour un dirigeant proche de la retraite, la cession de ses titres peut constituer une part importante du patrimoine, mais le capital n'est pas un revenu régulier. Le <Link to="/simulateur-retraite">simulateur retraite</Link> donne un ordre de grandeur pédagogique de la pension obligatoire. La question de l'enveloppe qui accueillera ensuite la trésorerie, avec ses contreparties, est traitée dans <LienPL slug="assurance-vie-scpi-lmnp-liberaux" />. Pour préparer l'opération, notre accompagnement est décrit sur la page <LienPL slug="offre-preparation-cession-cabinet" /> ; vous pouvez aussi faire le point avec le <Link to="/bilan-retraite">bilan retraite</Link>.
+            La vente des titres peut représenter une grande part de votre patrimoine, mais un capital n'est pas un revenu mensuel. Commencez par estimer votre pension obligatoire avec le <Link to="/simulateur-retraite">simulateur retraite</Link> : vous saurez combien la holding devra vous verser chaque année, et si l'apport-cession a un sens pour vous. Nous comparons les placements possibles pour la trésorerie dans <LienPL slug="assurance-vie-scpi-lmnp-liberaux" />. Pour préparer l'opération, notre accompagnement est décrit sur la page <LienPL slug="offre-preparation-cession-cabinet" /> ; vous pouvez aussi faire le point avec le <Link to="/bilan-retraite">bilan retraite</Link>.
           </p>
 
-          <h2 id="remuneration">Salaire, dividendes, PER : que retenir ?</h2>
+          <h2 id="remuneration">Salaire, dividendes et PER avant la vente</h2>
           <Reponse>
-            La rémunération du dirigeant donne lieu à cotisations et ouvre en principe des droits ; les dividendes n'en ouvrent pas, sauf pour la part soumise à cotisations chez un gérant majoritaire (au-delà de {B.seuilDividendesCotisationsPct} % du capital social). Un PER, y compris collectif, peut compléter la retraite, avec des contreparties.
+            Votre rémunération est soumise à cotisations et ouvre en principe des droits à la retraite. Les dividendes n'en ouvrent pas, sauf pour la part soumise à cotisations chez un gérant majoritaire (au-delà de {B.seuilDividendesCotisationsPct} % du capital social). Un PER, y compris collectif, peut compléter, mais l'argent y est bloqué.
           </Reponse>
           <p>
-            L'équilibre entre salaire et dividendes dépend du statut social, de la fiscalité et de la protection sociale recherchée ; il est détaillé dans le guide <LienPL slug="societe-exercice-selarl-sasu-retraite" />. Le PER, individuel ou proposé dans le cadre de la société, permet dans certaines limites de déduire les versements ; le capital est bloqué jusqu'à la retraite sauf cas de déblocage prévus par la loi, et la sortie est imposée. Voir <LienPL slug="per-madelin-liberaux" /> et <LienPL slug="deduction-fiscale-retraite-liberaux" />. Le Madelin n'est plus ouvert aux nouvelles souscriptions depuis le {B.madelinFermetureDate}.
+            Dans les années qui précèdent la vente, se payer surtout en dividendes allège les cotisations et réduit aussi les droits à la retraite. Le guide <LienPL slug="societe-exercice-selarl-sasu-retraite" /> détaille ce choix selon votre statut social. Le PER, individuel ou proposé par la société, permet de déduire les versements dans certaines limites. Le capital reste bloqué jusqu'à la retraite, sauf cas de déblocage prévus par la loi, et la sortie est imposée : voir <LienPL slug="per-madelin-liberaux" /> et <LienPL slug="deduction-fiscale-retraite-liberaux" />. Quant au Madelin, il n'est plus ouvert aux nouvelles souscriptions depuis le {B.madelinFermetureDate}.
           </p>
 
           <ARetenir
             points={[
-              "L'apport-cession est un report d'imposition, pas une exonération : la plus-value reste latente.",
-              `Une cession par la holding dans les ${C.delaiEvenementAns} ans de l'apport suppose, pour maintenir le report, un remploi conforme du produit.`,
-              "Les règles de remploi ont été aménagées par la loi de finances pour 2026 : se référer aux textes à jour et à la date de l'apport.",
-              "Aucun droit à pension n'en découle : la retraite obligatoire repose sur les cotisations, le capital de la holding sur des choix de gestion.",
+              `La date de l'apport compte : avant ${C.delaiEvenementAns} ans, la vente par la holding oblige à réinvestir une partie du produit pour garder le report.`,
+              "Les règles de remploi ont changé avec la loi de finances pour 2026. Méfiez-vous des articles et des montages antérieurs.",
+              "L'argent de la vente appartient à la holding. En tirer un revenu personnel a un coût fiscal et social.",
             ]}
           />
           <EncadreConformitePL />

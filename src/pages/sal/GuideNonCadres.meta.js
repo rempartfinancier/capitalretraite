@@ -9,7 +9,7 @@ export default {
   h1: "Retraite d'un salarié non-cadre : régime général et Agirc-Arrco",
   label: "Retraite d'un salarié non-cadre",
   resume:
-    "Comment se composent la pension de base et la retraite complémentaire d'un salarié non-cadre du privé, avec des exemples chiffrés illustratifs et les marges de manœuvre avant le départ.",
+    "Ce qu'un non-cadre touchera par rapport à son salaire, calcul à l'appui, l'effet des primes et ce qu'il est encore possible de faire avant le départ.",
   datePublished: "2026-12-06",
   faq: [
     {
@@ -22,7 +22,7 @@ export default {
     },
     {
       q: "Quelle part de la retraite vient de la complémentaire pour un non-cadre ?",
-      a: "La part dépend de la carrière et du niveau de salaire. Pour un salaire inférieur au plafond de la sécurité sociale, la pension de base représente la plus grande part, la complémentaire Agirc-Arrco complétant l'ensemble. Les relevés de l'espace personnel Info-retraite donnent la répartition de chaque situation.",
+      a: "Sous le plafond de la sécurité sociale, la pension de base représente la plus grande part et la complémentaire Agirc-Arrco le reste. La répartition exacte dépend de votre carrière et de vos salaires : vos relevés la donnent, dans votre espace personnel Info-retraite.",
     },
     {
       q: "Les primes comptent-elles pour la retraite d'un non-cadre ?",
@@ -34,7 +34,7 @@ export default {
     },
     {
       q: "Quel est le taux de remplacement d'un salarié non-cadre ?",
-      a: "Le taux de remplacement rapporte la pension au dernier salaire. Il varie avec la carrière, le niveau de salaire et l'âge de départ. Les exemples de ce guide sont illustratifs et ne constituent pas une projection : seul le relevé officiel du régime donne une estimation personnelle.",
+      a: "Le taux de remplacement rapporte la pension au dernier salaire. Il varie avec la carrière, le niveau de salaire et l'âge de départ. Ce guide montre des exemples calculés pour une carrière complète à salaire constant. Pour une estimation à votre nom, il faut le relevé officiel du régime.",
     },
     {
       q: "Peut-on compléter sa retraite de non-cadre avec l'épargne salariale ?",

@@ -16,24 +16,24 @@ export default function GuideCessionEntreprise() {
     <>
       <EnTeteInd
         h1={meta.h1}
-        sub="Plus-value, exonérations sous conditions, effet sur les droits à pension, calendrier et placement du produit : ce que la cession peut apporter à la retraite d'un indépendant, et ce qu'elle ne garantit pas."
-      />
+        sub="Si vous comptez sur la vente de votre affaire pour financer votre retraite, ce guide explique l'impôt sur la plus-value, les exonérations, les dates à respecter et ce que la vente ne remplace pas."
+/>
       <section className="section">
         <div className="container prose">
           <EnBref>
-            La vente d'une entreprise ou d'un fonds de commerce peut apporter un capital au moment du départ, mais son montant dépend d'un repreneur et ne crée aucun droit à pension. Selon impots.gouv.fr (fiches modifiées le 27 octobre 2026), la plus-value est en principe imposable ; des exonérations existent sous conditions, notamment selon les recettes de l'entreprise et pour un départ à la retraite après au moins {C.dureeActiviteAns} ans d'activité. Les dates et les conditions se vérifient avant de signer.
+            Vendre son entreprise ou son fonds de commerce peut apporter un capital au moment du départ, mais il faut un repreneur, et cette vente ne crée aucun droit à pension. La plus-value est en principe imposable. Des exonérations existent sous conditions, notamment selon les recettes de l'entreprise ou en cas de départ à la retraite après au moins {C.dureeActiviteAns} ans d'activité (impots.gouv.fr, fiches modifiées le 27 octobre 2026). Vérifiez les dates et les conditions avant de signer.
           </EnBref>
           <Sommaire
             items={[
-              ["capital", "La vente de l'entreprise peut-elle financer la retraite ?"],
-              ["plus-value", "Comment la plus-value de cession est-elle imposée ?"],
-              ["petites", "Quand la plus-value est-elle exonérée selon la taille de l'entreprise ?"],
-              ["retraite", "Quelle exonération pour un départ à la retraite ?"],
-              ["parts", "Et si l'on vend les parts de sa société ?"],
-              ["pension", "Que devient la pension après la cession ?"],
-              ["calendrier", "Quand préparer la cession ?"],
-              ["produit", "Que faire du produit de la cession ?"],
-              ["repreneur", "Et si aucun repreneur ne se présente ?"],
+              ["capital", "Peut-on compter sur la vente pour sa retraite ?"],
+["plus-value", "L'impôt sur la plus-value"],
+["petites", "L'exonération des petites entreprises"],
+["retraite", "L'exonération pour départ à la retraite"],
+["parts", "Vendre les parts de sa société"],
+["pension", "La pension après la vente"],
+["calendrier", "Le calendrier d'une cession"],
+["produit", "Placer le produit de la vente"],
+["repreneur", "Si aucun repreneur ne se présente"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
@@ -43,26 +43,29 @@ export default function GuideCessionEntreprise() {
             différence entre le prix de vente d'un élément d'actif professionnel (fonds de commerce, clientèle, matériel) et sa valeur dans les comptes de l'entreprise ; elle est imposée selon des règles propres, avec des exonérations possibles sous conditions.
           </Definition>
 
-          <h2 id="capital">La vente de l'entreprise peut-elle financer la retraite ?</h2>
-          <Reponse>
-            Elle peut apporter un capital, mais elle ne remplace pas la retraite. Le prix dépend d'un repreneur, de l'activité et du marché ; il est versé une fois, imposé selon des règles propres, et ne crée aucun droit à pension. Il doit ensuite être placé, avec des risques et une liquidité variables. Aucun prix n'est garanti.
-          </Reponse>
-          <p>
-            Ce guide ne propose aucune estimation de valeur : le prix d'un fonds ou d'une entreprise varie fortement selon le secteur, l'emplacement, la rentabilité et la conjoncture, et seul un évaluateur ou un expert-comptable peut en proposer une pour une situation donnée. Selon le statut, la retraite se prépare différemment : voir le guide du <LienInd slug="commercants-retraite-ssi" /> et celui du <LienInd slug="gerant-majoritaire-retraite-tns" />.
+          <h2 id="capital">Peut-on compter sur la vente pour sa retraite ?</h2>
+<Reponse>
+En partie seulement. Le prix dépend d'un repreneur, de l'activité et du marché, et personne ne peut le garantir. Il est versé une fois, imposé selon des règles propres, et n'ouvre aucun droit à pension. L'argent doit ensuite être placé, avec les risques et les délais de revente de chaque placement.
+</Reponse>
+<p>
+Nous ne donnons pas de fourchette de prix : la valeur d'un fonds ou d'une entreprise varie fortement selon le secteur, l'emplacement, la rentabilité et la conjoncture. Demandez une évaluation à votre expert-comptable ou à un évaluateur. La retraite obligatoire, elle, dépend du statut : voir le guide du <LienInd slug="commercants-retraite-ssi" /> et celui du <LienInd slug="gerant-majoritaire-retraite-tns" />.
           </p>
 
-          <h2 id="plus-value">Comment la plus-value de cession est-elle imposée ?</h2>
-          <Reponse>
-            Pour une entreprise individuelle, la plus-value de cession est une plus-value professionnelle, imposée à l'impôt sur le revenu, auquel s'ajoutent les prélèvements sociaux. Le régime dépend notamment de la durée de détention des éléments cédés. Plusieurs exonérations, totales ou partielles, existent sous conditions : leur applicabilité se vérifie avec un expert-comptable avant la cession.
-          </Reponse>
-          <p>
-            Le traitement diffère selon la forme de l'entreprise : une entreprise individuelle ou une société de personnes à l'impôt sur le revenu vend des éléments d'actif (fonds de commerce, matériel) ; le dirigeant d'une société à l'impôt sur les sociétés vend ses parts ou actions, avec un régime distinct. Les conditions de chaque dispositif sont publiées par la direction générale des finances publiques (impots.gouv.fr, BOFiP) et peuvent évoluer : seule la version en vigueur à la date de la cession compte. Les taux d'impôt sur le revenu et de prélèvements sociaux applicables à la plus-value ne sont pas chiffrés ici : ils évoluent avec les lois de finances et se vérifient à la date de la cession. L'acheteur d'un fonds de commerce acquitte par ailleurs des droits d'enregistrement, dont le barème n'est pas détaillé ici ; le vendeur a aussi des obligations déclaratives, à faire préciser par son expert-comptable.
-          </p>
+          <h2 id="plus-value">L'impôt sur la plus-value</h2>
+<Reponse>
+Quand un entrepreneur individuel vend, son gain est une plus-value professionnelle : impôt sur le revenu, plus prélèvements sociaux. Le régime dépend notamment de la durée de détention des éléments cédés. Plusieurs exonérations, totales ou partielles, existent sous conditions. Demandez à votre expert-comptable laquelle s'applique avant de vendre.
+</Reponse>
+<p>
+Tout part de ce que vous vendez. Une entreprise individuelle ou une société de personnes à l'impôt sur le revenu cède des éléments d'actif : le fonds de commerce, le matériel. Le dirigeant d'une société à l'impôt sur les sociétés cède ses parts ou ses actions, et relève d'un autre régime.
+</p>
+<p>
+La direction générale des finances publiques publie les conditions de chaque dispositif (impots.gouv.fr, BOFiP). Seule compte la version en vigueur à la date de la cession, et il en va de même pour les taux d'impôt et de prélèvements sociaux, qui changent avec les lois de finances et que nous ne chiffrons pas ici. L'acheteur d'un fonds de commerce paie de son côté des droits d'enregistrement. Le vendeur a aussi des déclarations à déposer : faites-en la liste avec votre expert-comptable.
+</p>
 
-          <h2 id="petites">Quand la plus-value est-elle exonérée selon la taille de l'entreprise ?</h2>
-          <Reponse>
-            L'article 151 septies du CGI exonère la plus-value si l'activité est exercée à titre professionnel depuis {C.dureeActiviteAns} ans et si les recettes annuelles restent sous {euros(m.total)} (vente de marchandises) ou {euros(s.total)} (autres activités non agricoles, BNC). L'exonération est partielle jusqu'à {euros(m.partiel)} et {euros(s.partiel)}.
-          </Reponse>
+          <h2 id="petites">L'exonération des petites entreprises</h2>
+<Reponse>
+Avec des recettes annuelles d'au plus {euros(m.total)} (vente de marchandises) ou {euros(s.total)} (autres activités non agricoles, BNC), la plus-value est exonérée, à condition d'exercer à titre professionnel depuis {C.dureeActiviteAns} ans. Jusqu'à {euros(m.partiel)} et {euros(s.partiel)}, l'exonération est partielle (CGI, article 151 septies).
+</Reponse>
           <Tableau
             colonnes={["Type d'activité", "Exonération totale (recettes HT ≤)", "Exonération partielle (recettes HT entre)"]}
             lignes={[
@@ -72,21 +75,24 @@ export default function GuideCessionEntreprise() {
             legende="Source : impots.gouv.fr, fiche « exonération des plus-values réservée aux petites entreprises » (modifiée le 27 octobre 2026), CGI art. 151 septies."
           />
           <p>
-            Les recettes retenues sont la moyenne des recettes hors taxes des exercices clos pendant les deux années civiles précédant la clôture de l'exercice de la cession. Les entreprises soumises à l'impôt sur les sociétés sont exclues. Un autre dispositif (CGI, art. 238 quindecies) peut s'appliquer selon la valeur de l'activité transmise : exonération totale jusqu'à {euros(q.totalPrix)}, partielle jusqu'à {euros(q.partielPrix)}, hors immobilier (valeurs reprises de notre guide sur la cession d'un cabinet libéral, à confirmer sur la fiche officielle à la date de l'opération ; voir <Link to="/professions-liberales/transmission-cabinet-patientele-retraite">la cession d'un cabinet libéral</Link> pour le détail de ses conditions).
+            On retient la moyenne des recettes hors taxes des exercices clos pendant les deux années civiles précédant la clôture de l'exercice de la cession. Les entreprises soumises à l'impôt sur les sociétés sont exclues.
+</p>
+<p>
+Si vos recettes dépassent ces seuils, un autre dispositif (CGI, art. 238 quindecies) peut s'appliquer selon la valeur de l'activité transmise : exonération totale jusqu'à {euros(q.totalPrix)}, partielle jusqu'à {euros(q.partielPrix)}, hors immobilier (valeurs reprises de notre guide sur la cession d'un cabinet libéral, à confirmer sur la fiche officielle à la date de l'opération ; voir <Link to="/professions-liberales/transmission-cabinet-patientele-retraite">la cession d'un cabinet libéral</Link> pour le détail de ses conditions).
           </p>
 
-          <h2 id="retraite">Quelle exonération pour un départ à la retraite ?</h2>
-          <Reponse>
-            Selon impots.gouv.fr, l'article 151 septies A du CGI exonère les plus-values d'une entreprise individuelle cédée à l'occasion du départ à la retraite, si l'activité a été exercée au moins {C.dureeActiviteAns} ans, si le cédant cesse toute fonction et fait valoir ses droits à la retraite dans les {C.delaiRetraiteAns} ans avant ou après la cession. Les prélèvements sociaux restent dus.
-          </Reponse>
-          <p>
-            Autres conditions publiées : l'entreprise cédée doit être une petite ou moyenne entreprise (les critères de taille se lisent au BOFiP, non reproduits ici), et le cédant ne doit pas détenir plus de {C.detentionMaxCessionnairePct} % des droits de l'entreprise qui reprend. L'exonération porte sur les plus-values à court ou long terme, à l'exclusion des plus-values immobilières. Elle suppose de faire réellement valoir ses droits à la retraite : l'âge légal et la durée d'assurance déterminent la date de départ, voir <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">l'âge de départ, les trimestres et la durée d'assurance</Link>.
+          <h2 id="retraite">L'exonération pour départ à la retraite</h2>
+<Reponse>
+L'article 151 septies A du CGI exonère les plus-values d'une entreprise individuelle vendue à l'occasion du départ à la retraite. Il faut avoir exercé au moins {C.dureeActiviteAns} ans, cesser toute fonction et faire valoir ses droits dans les {C.delaiRetraiteAns} ans avant ou après la cession. Les prélèvements sociaux restent dus (impots.gouv.fr).
+</Reponse>
+<p>
+Il y a d'autres conditions : l'entreprise cédée doit être une petite ou moyenne entreprise (les critères de taille se lisent au BOFiP, non reproduits ici), et le cédant ne doit pas détenir plus de {C.detentionMaxCessionnairePct} % des droits de l'entreprise qui reprend. L'exonération porte sur les plus-values à court ou long terme, à l'exclusion des plus-values immobilières. Comme il faut réellement faire valoir ses droits, votre âge légal et votre durée d'assurance fixent la fenêtre de vente : voir <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">l'âge de départ, les trimestres et la durée d'assurance</Link>.
           </p>
 
-          <h2 id="parts">Et si l'on vend les parts de sa société ?</h2>
-          <Reponse>
-            Le dirigeant d'une société à l'impôt sur les sociétés qui cède ses titres pour partir à la retraite peut, sous conditions, bénéficier d'un abattement fixe de {euros(C.abattementDirigeant)} sur le gain imposable à l'impôt sur le revenu (CGI, art. 150-0 D ter). Les prélèvements sociaux restent dus sur le gain avant abattement, et la cession doit être totale.
-          </Reponse>
+          <h2 id="parts">Vendre les parts de sa société</h2>
+<Reponse>
+Le dirigeant d'une société à l'impôt sur les sociétés qui vend tous ses titres pour partir à la retraite peut, sous conditions, bénéficier d'un abattement fixe de {euros(C.abattementDirigeant)} sur le gain soumis à l'impôt sur le revenu (CGI, art. 150-0 D ter). Les prélèvements sociaux restent dus sur le gain avant abattement.
+</Reponse>
           <Tableau
             colonnes={["Condition (société et cédant)", "Valeur publiée par impots.gouv.fr"]}
             lignes={[
@@ -99,21 +105,21 @@ export default function GuideCessionEntreprise() {
             legende={`Source : impots.gouv.fr, fiche « Dirigeant d'une société soumise à l'IS, je cède mes parts pour partir à la retraite » (modifiée le 27 octobre 2026) ; cessions jusqu'au 31 décembre ${C.anneeFinDispositifDirigeant}.`}
           />
           <p>
-            Ce régime est technique (montants majorés dans certains cas, conditions détaillées au BOFiP, formulaire dédié) : il se travaille avec un expert-comptable ou un avocat fiscaliste. La rémunération du dirigeant avant la vente joue aussi sur ses droits : voir <LienInd slug="salaire-dividendes-retraite-dirigeant" />.
+            Travaillez ce régime avec un expert-comptable ou un avocat fiscaliste : l'abattement est majoré dans certains cas, le BOFiP détaille les conditions et un formulaire dédié est à remplir. La façon dont vous vous êtes rémunéré avant la vente compte aussi, cette fois pour votre pension : voir <LienInd slug="salaire-dividendes-retraite-dirigeant" />.
           </p>
 
-          <h2 id="pension">Que devient la pension après la cession ?</h2>
-          <Reponse>
-            La cession n'ouvre aucun droit à pension : la retraite dépend des cotisations versées et des trimestres validés pendant l'activité. Arrêter l'activité met fin aux cotisations et donc à la validation de nouveaux trimestres. La pension n'est pas versée automatiquement : il faut en faire la demande. Un relevé de carrière vérifié avant la cession situe les trimestres manquants.
-          </Reponse>
+          <h2 id="pension">La pension après la vente</h2>
+<Reponse>
+La vente ne change rien aux droits déjà acquis et n'en crée pas de nouveaux. En arrêtant l'activité, vous arrêtez de cotiser, donc de valider des trimestres. La pension n'est pas versée automatiquement : il faut la demander. Vérifiez votre relevé de carrière avant la cession, tant qu'il reste possible de travailler quelques trimestres de plus.
+</Reponse>
           <p>
-            Un indépendant peut reprendre une activité après la cession tout en percevant sa pension, dans le cadre du cumul emploi-retraite : voir <LienInd slug="cumul-emploi-retraite-independant" /> et le guide général <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">cumul emploi-retraite : comment ça marche</Link>. Les exonérations liées au départ à la retraite exigent toutefois de cesser toute fonction dans l'entreprise cédée.
+            Vous pouvez reprendre une activité après la cession tout en percevant votre pension, dans le cadre du cumul emploi-retraite : voir <LienInd slug="cumul-emploi-retraite-independant" /> et le guide général <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">cumul emploi-retraite : comment ça marche</Link>. Les exonérations liées au départ à la retraite exigent toutefois de cesser toute fonction dans l'entreprise cédée.
           </p>
 
-          <h2 id="calendrier">Quand préparer la cession ?</h2>
-          <Reponse>
-            Tôt, car plusieurs dispositifs imposent des durées et des fenêtres de dates : {C.dureeActiviteAns} ans d'activité, et {C.delaiRetraiteAns} ans avant ou après la cession pour le départ à la retraite. Un calendrier sert à repérer ces échéances, pas à garantir un prix ni un acquéreur. Il se construit avec un expert-comptable et un avocat, selon la situation.
-          </Reponse>
+          <h2 id="calendrier">Le calendrier d'une cession</h2>
+<Reponse>
+Commencez plusieurs années à l'avance. Il faut {C.dureeActiviteAns} ans d'activité pour plusieurs exonérations, et {C.delaiRetraiteAns} ans au plus peuvent séparer la vente du départ à la retraite, dans un sens ou dans l'autre. Un expert-comptable et un avocat vous aideront à caler ces dates. Le prix et l'acquéreur, eux, restent incertains.
+</Reponse>
           <Tableau
             colonnes={["Étape", "Point de contrôle"]}
             lignes={[
@@ -122,28 +128,28 @@ export default function GuideCessionEntreprise() {
               ["À la signature", `fenêtre de ${C.delaiRetraiteAns} ans autour de la date de départ à la retraite ; conditions d'exonération applicables à la date de cession`],
               ["Après la cession", "demande de pension, déclaration de la plus-value, placement du produit ; reprise éventuelle d'une activité (cumul)"],
             ]}
-            legende="Calendrier indicatif, sans valeur de promesse."
+            legende="Calendrier indicatif."
           />
 
-          <h2 id="produit">Que faire du produit de la cession ?</h2>
-          <Reponse>
-            Le produit est un capital unique, à replacer selon l'horizon, la tolérance au risque et le besoin de revenus. Assurance-vie, PER, SCPI ou immobilier ont chacun des contreparties : perte en capital possible, blocage, frais, fiscalité de sortie. Aucun placement n'est garanti, et les performances passées ne préjugent pas des performances futures.
-          </Reponse>
-          <p>
-            Les placements possibles, leurs risques et leur fiscalité sont présentés dans <LienInd slug="assurance-vie-scpi-lmnp-independants" />, et le guide <Link to="/guide/per-vs-assurance-vie-retraite">PER ou assurance-vie</Link> compare les enveloppes. Pour situer le produit de la cession par rapport au besoin de revenu à la retraite, un échange personnalisé permet d'examiner la situation, voir <LienInd slug="offre-preparation-cession-entreprise" />.
+          <h2 id="produit">Placer le produit de la vente</h2>
+<Reponse>
+Commencez par l'usage : de quel revenu avez-vous besoin, à partir de quand, et quelle baisse pouvez-vous supporter ? Assurance-vie, PER, SCPI et immobilier ont chacun leur défaut, qu'il s'agisse d'une perte en capital possible, du blocage de l'argent, des frais ou de l'impôt à la sortie. Aucun n'est garanti.
+</Reponse>
+<p>
+Nous comparons les placements, leurs risques et leur fiscalité dans <LienInd slug="assurance-vie-scpi-lmnp-independants" />, et le guide <Link to="/guide/per-vs-assurance-vie-retraite">PER ou assurance-vie</Link> compare ces deux contrats. Pour calculer la part de vos dépenses que le produit de la vente devra couvrir, voir <LienInd slug="offre-preparation-cession-entreprise" />.
           </p>
 
-          <h2 id="repreneur">Et si aucun repreneur ne se présente ?</h2>
-          <Reponse>
-            Le capital attendu n'est alors pas encaissé : la retraite repose sur la pension et sur l'épargne déjà constituée. Cette incertitude plaide pour ne pas faire de la cession l'unique source de revenus à la retraite, et pour constituer en parallèle un complément individuel, avec ses risques propres, plutôt que de compter sur un prix de vente.
-          </Reponse>
-
-          <ARetenir
+          <h2 id="repreneur">Si aucun repreneur ne se présente</h2>
+<Reponse>
+Il vous reste alors la pension et l'épargne déjà constituée. C'est la raison de ne pas faire de la vente votre unique source de revenus à la retraite. Mettez de l'argent de côté pendant l'activité, en acceptant les risques propres à ce placement, et considérez le prix de vente comme un supplément.
+</Reponse>
+<ARetenir
+titre="Avant de signer"
             points={[
-              "La vente d'une entreprise ou d'un fonds peut apporter un capital, mais elle ne crée aucun droit à pension et son montant n'est pas garanti.",
-              `Les exonérations dépendent du statut, des recettes, de ${C.dureeActiviteAns} ans d'activité et, pour le départ à la retraite, d'une fenêtre de ${C.delaiRetraiteAns} ans autour de la cession.`,
-              "Les prélèvements sociaux restent dus même en cas d'exonération pour départ à la retraite.",
-              "Cession d'actifs et cession de parts relèvent de régimes différents : à faire valider par un expert-comptable avant de signer.",
+              "Identifiez ce que vous vendez : le fonds ou les parts de la société. Le régime fiscal n'est pas le même.",
+`Vérifiez vos ${C.dureeActiviteAns} ans d'activité et la fenêtre de ${C.delaiRetraiteAns} ans autour du départ à la retraite.`,
+"Prévoyez les prélèvements sociaux : ils restent dus même en cas d'exonération pour départ à la retraite.",
+"Faites valider le montage par un expert-comptable.",
             ]}
           />
           <EncadreConformiteInd />

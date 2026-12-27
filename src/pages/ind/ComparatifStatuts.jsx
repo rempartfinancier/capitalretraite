@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../../components/Layout.jsx";
-import { ARetenir, Definition, EnBref, FaqSection, Reponse, Sommaire, Sources, Tableau } from "../../components/Contenu.jsx";
+import { Definition, EnBref, FaqSection, Reponse, Sommaire, Sources, Tableau } from "../../components/Contenu.jsx";
 import { EncadreConformiteInd, EnTeteInd, LiensInd, LienInd } from "../../components/Ind.jsx";
 import { AGIRC_ARRCO as AA, PER_PLAFOND, euros } from "../../components/hypotheses.js";
 import { PL_S11 } from "../../components/hypotheses-pl.js";
@@ -50,36 +50,36 @@ export default function ComparatifStatuts() {
     <>
       <EnTeteInd
         h1={meta.h1 || meta.title}
-        sub="Artisan, commerçant, micro-entrepreneur, gérant majoritaire, président de SASU : quel régime, quelle assiette, quels trimestres et quels points, comparés en tableaux avec les chiffres 2026. Aucun statut n'est présenté comme préférable."
+        sub="Artisan, commerçant, micro-entrepreneur, gérant majoritaire, président de SASU : ce que chacun cotise et ce que cela lui rapporte, en tableaux, avec les chiffres 2026."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            Un TNS (artisan, commerçant, micro-entrepreneur, gérant majoritaire) cotise au régime de base et au régime complémentaire des indépendants ; un président de SAS ou de SASU rémunéré, assimilé salarié, cotise au régime général et à l'Agirc-Arrco. Dans tous les cas, un trimestre se valide à {euros(S01.revenuTrimestre)} de revenu cotisé ou de rémunération en {S01.annee}, dans la limite de {S03.trimestresMaxAn} par an. Ce qui change : l'assiette et le coût des cotisations. Cette page compare des droits à la retraite ; elle ne recommande aucun statut.
+            Tous les statuts valident un trimestre au même prix : {euros(S01.revenuTrimestre)} de revenu cotisé ou de salaire en {S01.annee}, {S03.trimestresMaxAn} par an au maximum. Ce qui les sépare, c'est la somme sur laquelle on cotise, et la caisse complémentaire : le RCI pour les artisans, commerçants, micro-entrepreneurs et gérants majoritaires, l'Agirc-Arrco pour les présidents de SAS ou de SASU rémunérés. Nous comparons ici des droits à la retraite, sans recommander de statut.
           </EnBref>
           <Sommaire
             items={[
-              ["regimes", "Quels régimes de retraite pour chaque statut ?"],
-              ["assiette", "Sur quoi chaque statut cotise-t-il ?"],
-              ["trimestres", "Comment valide-t-on ses trimestres selon le statut ?"],
-              ["points", "Comment la retraite complémentaire se constitue-t-elle ?"],
-              ["exemple", "Un même montant, des droits différents : exemple chiffré"],
-              ["age", "L'âge de départ et le taux plein changent-ils selon le statut ?"],
-              ["protection", "Quelle protection pour le conjoint et en cas d'aléa ?"],
-              ["epargne", "Quelle épargne retraite selon le statut ?"],
-              ["choix", "Peut-on dire quel statut est préférable ?"],
+              ["regimes", "Le régime de chaque statut"],
+              ["assiette", "Sur quel revenu on cotise"],
+              ["trimestres", "Le revenu requis pour valider ses trimestres"],
+              ["points", "RCI ou Agirc-Arrco : les points comparés"],
+              ["exemple", "Un même montant sous trois statuts : exemple chiffré"],
+              ["age", "Âge de départ et taux plein : mêmes règles pour tous"],
+              ["protection", "Conjoint, décès, chômage"],
+              ["epargne", "Le PER selon le statut"],
+              ["choix", "Faut-il choisir son statut pour la retraite ?"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
           />
 
           <Definition terme="TNS">
-            travailleur non salarié : chef d'entreprise ou professionnel affilié à la Sécurité sociale des indépendants (artisan, commerçant, micro-entrepreneur, gérant majoritaire de SARL ou d'EURL), par opposition au dirigeant assimilé salarié, rattaché au régime général.
+            travailleur non salarié : chef d'entreprise ou professionnel affilié à la Sécurité sociale des indépendants (artisan, commerçant, micro-entrepreneur, gérant majoritaire de SARL ou d'EURL). Le dirigeant assimilé salarié, lui, est rattaché au régime général.
           </Definition>
 
-          <h2 id="regimes">Quels régimes de retraite pour chaque statut ?</h2>
+          <h2 id="regimes">Le régime de chaque statut</h2>
           <Reponse>
-            Les artisans, commerçants, micro-entrepreneurs et gérants majoritaires relèvent du régime de base des indépendants, intégré au régime général depuis {S07.anneeIntegrationRegimeGeneral}, et du régime complémentaire RCI créé en {S07.anneeCreationRci}. Le président rémunéré de SAS ou de SASU relève du régime général et de l'Agirc-Arrco, comme un salarié, sans assurance chômage de principe.
+            Il y a deux familles. Les artisans, commerçants, micro-entrepreneurs et gérants majoritaires ont le régime de base des indépendants, intégré au régime général depuis {S07.anneeIntegrationRegimeGeneral}, et le RCI, créé en {S07.anneeCreationRci}. Les présidents de SAS ou de SASU rémunérés ont la retraite des salariés : régime général et Agirc-Arrco, sans assurance chômage de principe.
           </Reponse>
           <Tableau
             colonnes={["Statut", "Régime de base et complémentaire", "Guide détaillé"]}
@@ -99,12 +99,12 @@ export default function ComparatifStatuts() {
             legende="Régimes d'affiliation par statut (Service-public, fiches F33841, F23369, F38152 et F2302 ; Assurance retraite ; Agirc-Arrco, consultés en décembre 2026)."
           />
           <p>
-            Le fonctionnement du régime des indépendants est détaillé dans <LienInd slug="regime-ssi-base-complementaire-independants" />. Le statut de conjoint collaborateur, qui obéit à des règles propres, est traité dans <LienInd slug="conjoint-collaborateur-retraite" />.
+            Le premier groupe est expliqué dans <LienInd slug="regime-ssi-base-complementaire-independants" />. Si votre conjoint travaille avec vous sans être salarié ni associé, il a son propre statut : voir <LienInd slug="conjoint-collaborateur-retraite" />.
           </p>
 
-          <h2 id="assiette">Sur quoi chaque statut cotise-t-il ?</h2>
+          <h2 id="assiette">Sur quel revenu on cotise</h2>
           <Reponse>
-            L'assiette diffère : le TNS cotise sur son revenu professionnel, le micro-entrepreneur sur un pourcentage de son chiffre d'affaires, le gérant majoritaire sur sa rémunération et sur une fraction de ses dividendes, le président de SASU sur sa seule rémunération brute. Les droits suivent les cotisations versées, pas le revenu global.
+            Un artisan ou un commerçant cotise sur son revenu professionnel, un micro-entrepreneur sur un pourcentage de son chiffre d'affaires. Un gérant majoritaire cotise sur sa rémunération et sur une fraction de ses dividendes ; un président de SASU, uniquement sur son salaire brut. Ce sont ces cotisations qui créent les droits, quel que soit le revenu total.
           </Reponse>
           <Tableau
             colonnes={["Statut", "Assiette des cotisations retraite", "Taux de base 2026"]}
@@ -117,12 +117,12 @@ export default function ComparatifStatuts() {
             legende="Taux 2026 des cotisations de retraite de base (Service-public F33841, F23369, F38152, F2302). Les taux ne sont pas comparables à eux seuls : l'assiette et le coût global de chaque statut diffèrent."
           />
           <p>
-            La cotisation minimale de retraite de base est de {euros(S01.cotisationMinimaleBase)} en {S01.annee} pour les indépendants (assiette minimale de {euros(S01.assietteMinimaleBase)}), et elle valide trois trimestres. Les dividendes d'un gérant majoritaire n'entrent dans l'assiette que pour la fraction dépassant {S04.seuilDividendesPct} % du capital social détenu ; ceux d'un président de SASU n'y entrent pas. Voir <LienInd slug="salaire-dividendes-retraite-dirigeant" />.
+            Un indépendant dont le revenu est très bas paie quand même une cotisation minimale de base, {euros(S01.cotisationMinimaleBase)} en {S01.annee} (assiette minimale de {euros(S01.assietteMinimaleBase)}), qui lui valide trois trimestres. Les dividendes d'un gérant majoritaire comptent pour la part qui dépasse {S04.seuilDividendesPct} % du capital social détenu ; ceux d'un président de SASU ne comptent jamais. Voir <LienInd slug="salaire-dividendes-retraite-dirigeant" />.
           </p>
 
-          <h2 id="trimestres">Comment valide-t-on ses trimestres selon le statut ?</h2>
+          <h2 id="trimestres">Le revenu requis pour valider ses trimestres</h2>
           <Reponse>
-            Le seuil est commun : {nb(S01.heuresParTrimestre)} heures de Smic horaire, soit {euros(S01.revenuTrimestre)} de revenu cotisé ou de rémunération brute en {S01.annee}, pour un trimestre et quatre au maximum par an. L'assiette retenue varie : revenu pour un TNS, revenu reconstitué à partir du chiffre d'affaires pour un micro-entrepreneur, salaire brut pour un assimilé salarié.
+            {nb(S01.heuresParTrimestre)} heures de Smic, soit {euros(S01.revenuTrimestre)} en {S01.annee}, pour un trimestre, et quatre au maximum par an : la règle vaut pour tous. Ce qui est comparé à ce seuil change : le revenu d'un TNS, le revenu reconstitué d'un micro-entrepreneur à partir de son chiffre d'affaires, le salaire brut d'un assimilé salarié.
           </Reponse>
           <Tableau
             colonnes={["Statut", "Revenu requis pour 1 trimestre", "Revenu requis pour 4 trimestres", "Particularité"]}
@@ -134,12 +134,12 @@ export default function ComparatifStatuts() {
             legende={`Seuils de validation ${S01.annee} : ${nb(S01.heuresParTrimestre)} heures de Smic horaire de ${dec(S01.smicHoraire2026, 2)} € (Service-public F23369 ; Info Retraite).`}
           />
           <p>
-            Le détail pour un micro-entrepreneur figure dans <LienInd slug="micro-entrepreneurs-retraite" />, qui montre le chiffre d'affaires nécessaire selon la catégorie d'activité.
+            En micro-entreprise, le chiffre d'affaires nécessaire varie selon la catégorie d'activité ; il est calculé dans <LienInd slug="micro-entrepreneurs-retraite" />.
           </p>
 
-          <h2 id="points">Comment la retraite complémentaire se constitue-t-elle ?</h2>
+          <h2 id="points">RCI ou Agirc-Arrco : les points comparés</h2>
           <Reponse>
-            Les TNS cotisent au RCI : {pc(S01.tauxRci1)} jusqu'à {euros(S01.plafondRci1)}, puis {pc(S01.tauxRci2)} jusqu'à {euros(S01.plafondRci2)}. Les assimilés salariés cotisent à l'Agirc-Arrco, avec un taux de calcul des points de {pc(AA.tauxCalculPointsT1)} en tranche 1. Dans les deux cas, la cotisation achète des points dont la valeur de service fixe la rente annuelle.
+            Dans les deux régimes, les cotisations achètent des points, et la valeur de service du point donne la rente annuelle. Au RCI, un TNS cotise {pc(S01.tauxRci1)} jusqu'à {euros(S01.plafondRci1)}, puis {pc(S01.tauxRci2)} jusqu'à {euros(S01.plafondRci2)}. À l'Agirc-Arrco, les points se calculent au taux de {pc(AA.tauxCalculPointsT1)} en tranche 1.
           </Reponse>
           <Tableau
             colonnes={["Critère", "RCI (TNS)", "Agirc-Arrco (assimilé salarié)"]}
@@ -152,9 +152,9 @@ export default function ComparatifStatuts() {
             legende="Retraite complémentaire 2026 (circulaire Cnav 2025-31 ; Agirc-Arrco, circulaire 2025-16-SG-DRJ et communiqué du 14 octobre 2026). Les valeurs ne sont pas comparables directement : dates de valeur et définitions du point différentes."
           />
 
-          <h2 id="exemple">Un même montant, des droits différents : exemple chiffré</h2>
+          <h2 id="exemple">Un même montant sous trois statuts : exemple chiffré</h2>
           <Reponse>
-            Pour un même montant annuel de {euros(rev)}, supposé constant, les droits annuels diffèrent selon la nature du revenu : revenu pour un TNS, chiffre d'affaires pour un micro-entrepreneur, salaire brut pour un assimilé salarié. L'exemple ci-dessous est pédagogique : il compare des droits, pas des coûts, et ne constitue ni une projection ni un conseil.
+            Nous appliquons {euros(rev)} par an à trois situations : un revenu pour le TNS, un chiffre d'affaires pour le micro-entrepreneur, un salaire brut pour l'assimilé salarié. Le tableau montre les droits acquis en une année. Il ne dit rien du coût des cotisations, qui n'est pas le même dans les trois cas.
           </Reponse>
           <Tableau
             colonnes={["Statut (hypothèse)", "Trimestres validés par an", "Points complémentaires par an", "Rente annuelle brute d'une année de points"]}
@@ -166,12 +166,12 @@ export default function ComparatifStatuts() {
             legende={`Hypothèses : montant annuel de ${euros(rev)} constant, paramètres ${S01.annee}, valeur du point supposée constante ; micro-entrepreneur en prestations de services BIC (forfait de ${pc(S03.tauxServicesBic)}) ; assimilé salarié en tranche 1 Agirc-Arrco, hors CEG, CET et majorations. Les cotisations versées ne sont pas les mêmes dans les trois cas.`}
           />
           <p>
-            À titre d'ordre de grandeur, avec une carrière complète au même niveau pendant {ans} ans, une pension de base à taux plein de {pc(S02.tauxPleinBase)} du revenu annuel moyen retenu représenterait {euros(baseTauxPlein)} par an pour un revenu cotisé moyen de {euros(rev)}, sous réserve de la durée d'assurance. Pour un micro-entrepreneur, le revenu cotisé est reconstitué à partir du chiffre d'affaires et reste inférieur à celui-ci. Le revenu annuel moyen retient les {S02.nbAnneesRam} meilleures années et il est plafonné au PASS. La pension complémentaire dépend ensuite de l'ensemble des points acquis. Aucun taux futur ni valeur de point future n'est garanti.
+            Côté base, une carrière complète de {ans} ans à ce niveau, au taux plein de {pc(S02.tauxPleinBase)}, donnerait {euros(baseTauxPlein)} par an pour un revenu cotisé moyen de {euros(rev)}. Ce revenu moyen porte sur les {S02.nbAnneesRam} meilleures années et il est plafonné au PASS. Celui d'un micro-entrepreneur est reconstitué, donc inférieur à son chiffre d'affaires. La complémentaire s'ajoute, selon l'ensemble des points acquis. Ni les taux ni les valeurs de point futurs ne sont connus.
           </p>
 
-          <h2 id="age">L'âge de départ et le taux plein changent-ils selon le statut ?</h2>
+          <h2 id="age">Âge de départ et taux plein : mêmes règles pour tous</h2>
           <Reponse>
-            Non. L'âge légal dépend de la génération ({S17.ageLegalNes1969} ans pour les nés à partir de 1969), la durée requise est de {S07.dureeRequise} trimestres pour les générations 1966 et suivantes, et le taux plein est automatique à {S07.ageTauxPleinAuto} ans. La décote est de {pc(S07.decotePctParTrimestre)} par trimestre manquant, {S07.decoteMaxTrimestres} au plus. L'Agirc-Arrco applique ses propres coefficients.
+            L'âge légal dépend de l'année de naissance ({S17.ageLegalNes1969} ans à partir de la génération 1969) et le statut n'y change rien. Le taux plein demande {S07.dureeRequise} trimestres à partir de la génération 1966, ou d'attendre {S07.ageTauxPleinAuto} ans. Sinon, la décote est de {pc(S07.decotePctParTrimestre)} par trimestre manquant, {S07.decoteMaxTrimestres} au plus.
           </Reponse>
           <Tableau
             colonnes={["Génération", "Âge légal (retraites à effet à partir du 1er septembre 2026)", "Durée requise (trimestres)"]}
@@ -179,41 +179,36 @@ export default function ComparatifStatuts() {
             legende="Âge légal et durée d'assurance pour le taux plein (Cnav, circulaire 2026-07, annexe 1 ; Service-public A18825)."
           />
           <p>
-            La retraite complémentaire des assimilés salariés se calcule selon le barème Agirc-Arrco : un départ anticipé entraîne des coefficients de minoration (par exemple {AA.coefficientAnticipation62Ans} à 62 ans sans taux plein) qui diffèrent des règles du régime des indépendants. Le cumul emploi-retraite a aussi ses spécificités : à partir de 2027, le seuil de {euros(S12.seuil2027)} s'applique entre l'âge légal et {S12.age67} ans, avec une réduction de {S12.reductionPct} % du dépassement. Voir <LienInd slug="cumul-emploi-retraite-independant" /> et <LienInd slug="rachat-trimestres-independants" /> : le rachat dit « Madelin » porte sur les {S10.anneesRachetables} dernières années et concerne les travailleurs indépendants, pas les conjoints collaborateurs.
+            La différence se voit sur la complémentaire. L'Agirc-Arrco a ses propres coefficients de minoration en cas de départ anticipé, par exemple {AA.coefficientAnticipation62Ans} à 62 ans sans taux plein.
+            </p>
+            <p>
+              Le cumul avec une activité change en 2027 : entre l'âge légal et {S12.age67} ans, la pension sera réduite de {S12.reductionPct} % des revenus au-delà de {euros(S12.seuil2027)}. Voir <LienInd slug="cumul-emploi-retraite-independant" />. Quant au rachat dit « Madelin », il porte sur les {S10.anneesRachetables} dernières années et s'adresse aux travailleurs indépendants, sans leurs conjoints collaborateurs : voir <LienInd slug="rachat-trimestres-independants" />.
           </p>
 
-          <h2 id="protection">Quelle protection pour le conjoint et en cas d'aléa ?</h2>
+          <h2 id="protection">Conjoint, décès, chômage</h2>
           <Reponse>
-            Pour les indépendants, la pension de réversion est de {S14.tauxReversionBase} % de la retraite de base et {S14.tauxReversionComplementaire} % de la retraite complémentaire du défunt, sous condition d'âge ({S14.ageMinReversion} ans) et de ressources. Le capital décès d'un indépendant en activité représente {S14.capitalDecesActifPctPass} % du PASS. Les assimilés salariés relèvent des règles du régime général.
+            Au décès d'un indépendant, son conjoint peut toucher {S14.tauxReversionBase} % de la retraite de base et {S14.tauxReversionComplementaire} % de la complémentaire, sous condition d'âge ({S14.ageMinReversion} ans) et de ressources. Si l'indépendant était en activité, le capital décès représente {S14.capitalDecesActifPctPass} % du PASS. Les assimilés salariés suivent les règles du régime général.
           </Reponse>
           <p>
-            Ces règles dépendent du statut du défunt, de la situation du conjoint et de la date du décès. Le détail, avec les plafonds de ressources {S14.annee}, figure dans <LienInd slug="protection-conjoint-independant" />. Le conjoint qui participe à l'activité relève de statuts distincts, avec une durée maximale de {S06.dureeMaxStatutAns} ans pour le conjoint collaborateur (Code de commerce, art. L121-4) : voir <LienInd slug="conjoint-collaborateur-retraite" />. L'assurance chômage obéit à des règles distinctes selon les statuts : le président de SAS ou de SASU n'en bénéficie pas de principe (France Travail).
+            Les plafonds de ressources {S14.annee} et les autres conditions sont dans <LienInd slug="protection-conjoint-independant" />. Le conjoint qui travaille dans l'entreprise peut être conjoint collaborateur, pendant {S06.dureeMaxStatutAns} ans au maximum (Code de commerce, art. L121-4) : voir <LienInd slug="conjoint-collaborateur-retraite" />. Le président de SAS ou de SASU, bien qu'assimilé salarié, n'a pas droit au chômage de principe (France Travail).
           </p>
 
-          <h2 id="epargne">Quelle épargne retraite selon le statut ?</h2>
+          <h2 id="epargne">Le PER selon le statut</h2>
           <Reponse>
-            Le PER est ouvert à tous les statuts. Pour les non-salariés, la déduction se calcule sur le bénéfice, avec un complément de {pc(S09.complementTnsPct)} sur la fraction comprise entre 1 et {PER_PLAFOND.multiplePassMaximum} PASS ; le plancher de déduction est de {euros(plancherPer)} pour les versements 2026. Le Madelin est fermé aux nouvelles souscriptions depuis le {PL_S11.dateFermetureMadelin}.
+            Tout le monde peut ouvrir un PER, mais les non-salariés déduisent davantage : leur plafond se calcule sur le bénéfice, avec {pc(S09.complementTnsPct)} de plus sur la part comprise entre 1 et {PER_PLAFOND.multiplePassMaximum} PASS. Le plancher est de {euros(plancherPer)} pour les versements 2026. Le Madelin n'accepte plus de nouveaux souscripteurs depuis le {PL_S11.dateFermetureMadelin}.
           </Reponse>
           <p>
-            Les versements restent bloqués jusqu'à la retraite, hors cas de déblocage anticipé, et les supports en unités de compte exposent à un risque de perte en capital ; la fiscalité de sortie s'ajoute à l'avantage d'entrée. Les versements ne sont plus déductibles à partir de {PER_PLAFOND.ageFinDeduction} ans depuis le 1er janvier 2026. Plafonds, report et exemples chiffrés : <LienInd slug="per-madelin-tns-independants" /> et <LienInd slug="deduction-fiscale-retraite-independants" />. Pour un panorama des enveloppes, voir aussi <Link to="/guide/retraite-independants-per-ou-madelin">PER ou Madelin pour un indépendant</Link>.
+            L'argent est bloqué jusqu'à la retraite, hors cas de déblocage anticipé, la sortie est imposée et les unités de compte peuvent faire perdre du capital. Depuis le 1er janvier 2026, les versements ne sont plus déductibles à partir de {PER_PLAFOND.ageFinDeduction} ans. Les plafonds, le report et des exemples chiffrés sont dans <LienInd slug="per-madelin-tns-independants" /> et <LienInd slug="deduction-fiscale-retraite-independants" />. Voir aussi <Link to="/guide/retraite-independants-per-ou-madelin">PER ou Madelin pour un indépendant</Link>.
           </p>
 
-          <h2 id="choix">Peut-on dire quel statut est préférable pour la retraite ?</h2>
+          <h2 id="choix">Faut-il choisir son statut pour la retraite ?</h2>
           <Reponse>
-            Non. Le statut se choisit d'abord selon l'activité, les besoins de protection, la fiscalité, le coût des cotisations et le projet de l'entreprise. Pour la retraite, seules comptent les cotisations réellement versées et la carrière. Chaque statut génère des droits ; leur niveau se vérifie sur le relevé de carrière et se simule selon la situation.
+            Non, ce serait prendre le problème à l'envers. L'activité, le besoin de protection, la fiscalité, le coût des cotisations et le projet de l'entreprise passent d'abord. Pour la retraite, ce sont les cotisations versées et la durée de carrière qui comptent, et tous les statuts permettent d'acquérir des droits.
           </Reponse>
           <p>
-            Les écarts d'assiette signifient qu'une comparaison à rémunération égale ne dit rien du revenu net disponible. Une décision de statut se prend avec un expert-comptable ou un avocat. Pour situer sa trajectoire, voir <LienInd slug="pension-moyenne-taux-remplacement-independants" />, le <Link to="/simulateur-retraite">simulateur de retraite</Link> ou le <LienInd slug="offre-bilan-retraite-independants" />.
+            À rémunération égale, le revenu net disponible n'est pas le même d'un statut à l'autre, et cette page ne le mesure pas. La décision se prend avec un expert-comptable ou un avocat. Pour savoir où vous en êtes, partez de votre relevé de carrière, puis voyez <LienInd slug="pension-moyenne-taux-remplacement-independants" />, le <Link to="/simulateur-retraite">simulateur de retraite</Link> ou le <LienInd slug="offre-bilan-retraite-independants" />.
           </p>
 
-          <ARetenir
-            points={[
-              `Même seuil de trimestre pour tous en ${S01.annee} : ${euros(S01.revenuTrimestre)} de revenu cotisé ou de rémunération pour 1 trimestre, ${S03.trimestresMaxAn} par an au maximum.`,
-              "TNS : régime de base et RCI ; assimilé salarié : régime général et Agirc-Arrco. L'assiette et le coût des cotisations diffèrent.",
-              "Sans rémunération, un président de SASU ne valide ni trimestre ni point ; les dividendes comptent selon le statut.",
-              `Âge légal, durée requise et taux plein à ${S07.ageTauxPleinAuto} ans sont communs. Aucun statut n'est désigné comme préférable.`,
-            ]}
-          />
           <EncadreConformiteInd />
           <FaqSection items={meta.faq} />
           <Sources

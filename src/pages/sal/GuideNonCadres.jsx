@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../../components/Layout.jsx";
-import { ARetenir, Definition, EnBref, FaqSection, Reponse, Sommaire, Sources, Tableau } from "../../components/Contenu.jsx";
+import { Definition, EnBref, FaqSection, Reponse, Sommaire, Sources, Tableau } from "../../components/Contenu.jsx";
 import { EncadreConformiteSal, EnTeteSal, LiensSal, LienSal } from "../../components/Sal.jsx";
 import {
   AGIRC_ARRCO as AA,
@@ -34,45 +34,45 @@ export default function GuideNonCadres() {
   const grille = C.salairesGrille.map((s) => [s, exemple(s)]);
   const plancherPer = (PER_PLAFOND.tauxPlancherPass / 100) * PER_PLAFOND.pass2025;
 
-  const r1 = `La retraite d'un salarié non-cadre du privé repose sur deux étages obligatoires : la pension de base du régime général, versée par l'Assurance retraite, et la retraite complémentaire Agirc-Arrco, calculée en points. Le statut de non-cadre ne change pas les règles ; la répartition entre les deux étages dépend de la carrière et des salaires.`;
-  const r2 = `La pension de base est égale au salaire annuel moyen, calculé sur les ${EP.nombreMeilleuresAnnees} meilleures années et plafonné au PASS, multiplié par un taux (${pct(AA.tauxPleinRetraiteDeBase)} au maximum) et par le rapport entre les trimestres validés et les ${EP.dureeReferenceTrimestres} requis pour les générations concernées. Une décote peut s'appliquer si des trimestres manquent.`;
-  const r3 = `Chaque année, les cotisations Agirc-Arrco deviennent des points : salaire brut multiplié par un taux de calcul de ${nf(AA.tauxCalculPointsT1, 1)} % sur la tranche 1, divisé par la valeur d'achat du point (${nf(AA.valeurAchatPoint2026, 4)} € en 2026). À la retraite, les points cumulés sont multipliés par la valeur de service du point, ${nf(AA.valeurServicePoint, 4)} € depuis le 1er novembre 2026.`;
-  const r4 = `Le taux de remplacement rapporte la première pension au dernier salaire. Dans l'exemple chiffré de ce guide, il atteint environ ${nf(ex.taux)} % pour une carrière complète à salaire constant, hors prélèvements sociaux. C'est une illustration pédagogique, pas une projection : carrière, salaires et âge de départ le font varier.`;
-  const r5 = `Les primes soumises à cotisations augmentent les points Agirc-Arrco de l'année. Pour la retraite de base, elles ne comptent que jusqu'au plafond de la sécurité sociale (${euros(AA.pass2026)} en 2026), et seules les ${EP.nombreMeilleuresAnnees} meilleures années sont retenues. Une prime exceptionnelle isolée pèse donc peu sur l'ensemble d'une carrière.`;
-  const r6 = `Selon la situation, trois leviers existent : l'épargne salariale proposée par l'entreprise, le PER individuel, dont les versements sont déductibles dans la limite d'un plafond, et le rachat de trimestres sous conditions. Chacun a un coût, des contraintes de blocage ou de fiscalité, et aucun ne garantit un résultat.`;
+  const r1 = `Vous touchez deux pensions obligatoires : la retraite de base du régime général, versée par l'Assurance retraite, et la complémentaire Agirc-Arrco, calculée en points. Les règles sont les mêmes que pour un cadre. Seuls vos salaires et la durée de votre carrière font varier la part de chacune dans le total.`;
+  const r2 = `L'Assurance retraite prend la moyenne de vos ${EP.nombreMeilleuresAnnees} meilleures années, plafonnées au PASS, et la multiplie par un taux de ${pct(AA.tauxPleinRetraiteDeBase)} au maximum. Elle applique ensuite le rapport entre vos trimestres validés et les ${EP.dureeReferenceTrimestres} requis pour les générations concernées. S'il vous manque des trimestres, une décote peut s'ajouter.`;
+  const r3 = `Votre salaire brut est multiplié par un taux de ${nf(AA.tauxCalculPointsT1, 1)} % sur la tranche 1, puis divisé par le prix d'achat du point, ${nf(AA.valeurAchatPoint2026, 4)} € en 2026 : c'est le nombre de points de l'année. À la retraite, chaque point accumulé rapporte ${nf(AA.valeurServicePoint, 4)} € par an, valeur en vigueur depuis le 1er novembre 2026.`;
+  const r4 = `Environ ${nf(ex.taux)} % du salaire brut dans notre exemple, pour une carrière complète à salaire constant et avant prélèvements sociaux. Ce pourcentage reste le même dans tout le tableau, car ces salaires sont sous le plafond de la sécurité sociale. Des trimestres manquants ou une hausse de salaire tardive le font baisser.`;
+  const r5 = `Oui pour les points, moins pour la retraite de base. Une prime soumise à cotisations augmente vos points Agirc-Arrco de l'année. Côté base, elle ne compte que jusqu'au plafond (${euros(AA.pass2026)} en 2026) et seulement si l'année figure parmi vos ${EP.nombreMeilleuresAnnees} meilleures. Une prime unique change donc peu de chose sur une carrière.`;
+  const r6 = `Trois possibilités s'ajoutent à la pension : l'épargne salariale si votre entreprise en propose une, le PER individuel, dont les versements se déduisent dans la limite d'un plafond, et le rachat de trimestres sous conditions. Commencez par l'épargne salariale s'il y a un abondement : c'est la seule où l'employeur paie une part.`;
 
   return (
     <>
       <EnTeteSal
         h1={meta.h1 || meta.title}
-        sub="Pension de base, points Agirc-Arrco, taux de remplacement : comprendre ce que la retraite d'un salarié non-cadre du privé comprend, et ce qui peut la faire varier."
+        sub="Combien vous toucherez pour 24 000, 30 000 ou 36 000 € de salaire brut, comment ce montant se calcule, et ce qui peut encore le changer avant le départ."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            la retraite d'un non-cadre associe la pension de base (jusqu'à {pct(AA.tauxPleinRetraiteDeBase)} du salaire annuel moyen plafonné au PASS, avec une carrière complète) et des points Agirc-Arrco valorisés à {nf(AA.valeurServicePoint, 4)} € le point depuis le 1er novembre 2026. Dans l'exemple illustratif, l'ensemble avoisine {nf(ex.taux)} % du salaire de carrière ; le résultat réel dépend de chaque parcours.
+            avec une carrière complète et un salaire inférieur au plafond de la sécurité sociale, un non-cadre peut attendre une pension brute d'environ {nf(ex.taux)} % de son salaire de carrière, d'après notre exemple. La retraite de base en apporte jusqu'à {pct(AA.tauxPleinRetraiteDeBase)} du salaire annuel moyen. Le reste vient des points Agirc-Arrco, qui valent {nf(AA.valeurServicePoint, 4)} € chacun depuis le 1er novembre 2026. Des trimestres manquants font baisser ce total.
           </EnBref>
           <Sommaire
             items={[
-              ["composition", "Comment se compose la retraite d'un non-cadre ?"],
+              ["composition", "Deux pensions obligatoires"],
               ["base", "Comment est calculée la pension de base ?"],
-              ["points", "Comment fonctionnent les points Agirc-Arrco ?"],
-              ["taux", "Quel taux de remplacement attendre ?"],
-              ["primes", "Les primes changent-elles la pension ?"],
-              ["marges", "Quelles marges de manœuvre avant le départ ?"],
+              ["points", "Vos points Agirc-Arrco"],
+              ["taux", "Combien toucherez-vous par rapport à votre salaire ?"],
+              ["primes", "Les primes comptent-elles ?"],
+              ["marges", "Ce que vous pouvez faire avant le départ"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
           />
 
           <Definition terme="Salarié non-cadre">
-            salarié du secteur privé qui ne relève pas de la catégorie des cadres de sa convention collective ; il est affilié, comme les cadres, au régime général et à l'Agirc-Arrco, régimes unifiés depuis le 1er janvier 2019.
+            salarié du privé qui n'est pas classé cadre par sa convention collective. Il dépend, comme les cadres, du régime général et de l'Agirc-Arrco, régime complémentaire commun à tous depuis le 1er janvier 2019.
           </Definition>
 
-          <h2 id="composition">Comment se compose la retraite d'un non-cadre ?</h2>
+          <h2 id="composition">Deux pensions obligatoires</h2>
           <Reponse>{r1}</Reponse>
           <p>
-            Pour un salaire inférieur au plafond annuel de la sécurité sociale ({euros(AA.pass2026)} en 2026), la pension de base pèse en général davantage que la complémentaire. L'écart avec la situation d'un cadre vient surtout de la part du salaire située au-dessus du plafond, qui n'ouvre pas de droits à la retraite de base. Pour cette comparaison, voir <LienSal slug="cadres-retraite-agirc-arrco-epargne" />. La mécanique commune aux deux régimes est détaillée dans <LienSal slug="regime-general-agirc-arrco-salaries" />.
+            Tant que votre salaire reste sous le plafond annuel de la sécurité sociale ({euros(AA.pass2026)} en 2026), il compte en entier pour la retraite de base, qui pèse alors nettement plus que la complémentaire. C'est l'inverse d'un cadre bien payé, dont une partie du salaire dépasse le plafond et n'ouvre pas de droits à la base : la comparaison est dans <LienSal slug="cadres-retraite-agirc-arrco-epargne">la retraite d'un cadre</LienSal>. Pour le fonctionnement des deux régimes, voyez <LienSal slug="regime-general-agirc-arrco-salaries">régime général et Agirc-Arrco</LienSal>.
           </p>
 
           <h2 id="base">Comment est calculée la pension de base ?</h2>
@@ -82,26 +82,26 @@ export default function GuideNonCadres() {
               <strong>Salaire annuel moyen :</strong> moyenne des {EP.nombreMeilleuresAnnees} meilleures années de salaire soumis à cotisations, chaque année étant plafonnée au PASS.
             </li>
             <li>
-              <strong>Trimestres :</strong> un trimestre est validé à partir d'une rémunération équivalente à {EP.heuresSmicParTrimestre} heures de Smic, dans la limite de {EP.trimestresMaxParAn} trimestres par an.
+              <strong>Trimestres :</strong> vous en validez un dès que vous avez gagné l'équivalent de {EP.heuresSmicParTrimestre} heures de Smic, avec un maximum de {EP.trimestresMaxParAn} par an.
             </li>
             <li>
               <strong>Décote :</strong> {nf(RG.decoteParTrimestre, 2)} point par trimestre manquant, dans la limite de {RG.decotePlafondTrimestres} trimestres ; le taux plein est acquis automatiquement à {RG.ageTauxPleinAutomatique} ans.
             </li>
           </ul>
           <p>
-            La durée requise ({EP.dureeReferenceTrimestres} trimestres) vaut pour les générations concernées : elle varie selon l'année de naissance et la suspension partielle de la réforme de 2023 peut modifier l'âge ou la durée applicables. La fiche Service-public et le relevé Info-retraite donnent la durée exacte pour une date de naissance précise ; les valeurs de l'exemple ci-dessous sont des hypothèses d'illustration, non des garanties. Pour les règles d'âge et de durée par génération, consultez le guide <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">âge de départ, trimestres et durée d'assurance</Link> et la page <Link to="/guide/surcote-decote-retraite">surcote et décote</Link>.
+            Les {EP.dureeReferenceTrimestres} trimestres valent pour les générations concernées. La durée varie avec l'année de naissance, et la suspension partielle de la réforme de 2023 peut modifier l'âge ou la durée qui s'appliquent à vous. La fiche Service-public et votre relevé Info-retraite donnent le chiffre exact pour votre date de naissance. Les règles par génération sont dans <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">âge de départ, trimestres et durée d'assurance</Link>, et l'effet d'un départ plus tôt ou plus tard dans <Link to="/guide/surcote-decote-retraite">surcote et décote</Link>.
           </p>
 
-          <h2 id="points">Comment fonctionnent les points Agirc-Arrco pour un non-cadre ?</h2>
+          <h2 id="points">Vos points Agirc-Arrco</h2>
           <Reponse>{r3}</Reponse>
           <p>
-            Le non-cadre dont le salaire reste inférieur au plafond cotise sur la tranche 1 : la cotisation globale est de {nf(AA.tauxCotisationT1.global, 2)} % (dont {nf(AA.tauxCotisationT1.salariale, 2)} % à la charge du salarié et {nf(AA.tauxCotisationT1.patronale, 2)} % à celle de l'employeur), auxquels s'ajoutent des contributions d'équilibre qui ne donnent pas de points. Les montants applicables sont ceux de l'Agirc-Arrco et peuvent évoluer chaque année. Pour un cadre et la tranche 2, voir <Link to="/guide/retraite-complementaire-agirc-arrco-cadres-calcul">le calcul de la complémentaire des cadres</Link>.
+            Sous le plafond, tout votre salaire est en tranche 1. La cotisation y est de {nf(AA.tauxCotisationT1.global, 2)} % au total : {nf(AA.tauxCotisationT1.salariale, 2)} % pour vous, {nf(AA.tauxCotisationT1.patronale, 2)} % pour l'employeur. S'y ajoutent des contributions d'équilibre qui ne donnent pas de points. Ces taux peuvent changer d'une année à l'autre. Si votre salaire passe au-dessus du plafond, la tranche 2 s'applique à la partie qui dépasse : voyez <Link to="/guide/retraite-complementaire-agirc-arrco-cadres-calcul">le calcul de la complémentaire des cadres</Link>, valable aussi pour vous.
           </p>
 
-          <h2 id="taux">Quel taux de remplacement attendre pour un salarié non-cadre ?</h2>
+          <h2 id="taux">Combien toucherez-vous par rapport à votre salaire ?</h2>
           <Reponse>{r4}</Reponse>
           <p>
-            Hypothèses de l'exemple : salaire brut annuel constant de {euros(C.salaireExemple)} en euros de 2026, {C.anneesCarriereExemple} années de carrière complète ({EP.dureeReferenceTrimestres} trimestres), paramètres 2026 inchangés, aucune revalorisation, aucune majoration. Résultat : environ {euros(ex.base)} par an de pension de base, {nf(ex.points)} points cumulés ({nf(ex.pointsAn, 1)} points par an) soit environ {euros(ex.compl)} par an de complémentaire, pour un total brut d'environ {euros(ex.total)}, avant CSG, CRDS et impôt.
+            Prenons {euros(C.salaireExemple)} brut par an, en euros de 2026, pendant {C.anneesCarriereExemple} ans ({EP.dureeReferenceTrimestres} trimestres), avec les paramètres 2026 inchangés, sans revalorisation ni majoration. La retraite de base donne environ {euros(ex.base)} par an. Les points s'accumulent au rythme de {nf(ex.pointsAn, 1)} par an, soit {nf(ex.points)} au total et environ {euros(ex.compl)} par an de complémentaire. On arrive à {euros(ex.total)} brut par an, avant CSG, CRDS et impôt.
           </p>
           <Tableau
             colonnes={["Salaire brut annuel", "Pension de base", "Complémentaire Agirc-Arrco", "Total brut annuel", "Rapporté au salaire"]}
@@ -109,43 +109,36 @@ export default function GuideNonCadres() {
             legende={`Exemples illustratifs, ${C.anneesCarriereExemple} ans de carrière à salaire constant, paramètres 2026 figés (${C.maj}). Ce ne sont pas des projections.`}
           />
           <p>
-            Pour situer ces ordres de grandeur dans les statistiques officielles, voir <LienSal slug="pension-moyenne-taux-remplacement-salaries" /> et <Link to="/guide/estimer-sa-pension-retraite-taux-de-remplacement">la méthode d'estimation de sa pension</Link>. Le <LienSal slug="simulateur-retraite-salarie" /> permet de tester d'autres hypothèses.
+            Votre salaire n'a sans doute pas été constant. Pour un chiffre plus proche de vous, entrez vos données dans le <LienSal slug="simulateur-retraite-salarie">simulateur de l'écart de retraite d'un salarié</LienSal> ou suivez <Link to="/guide/estimer-sa-pension-retraite-taux-de-remplacement">la méthode d'estimation de sa pension</Link>. Les <LienSal slug="pension-moyenne-taux-remplacement-salaries">pensions moyennes officielles</LienSal> permettent ensuite de comparer.
           </p>
 
-          <h2 id="primes">Les primes et le salaire de carrière changent-ils la pension ?</h2>
+          <h2 id="primes">Les primes comptent-elles ?</h2>
           <Reponse>{r5}</Reponse>
           <p>
-            Avec une prime annuelle de {euros(C.primeExempleAnnuelle)} ajoutée au salaire de {euros(C.salaireExemple)} de l'exemple, tous les ans pendant {C.anneesCarriereExemple} ans, les points cumulés passent de {nf(ex.points)} à {nf(exPrime.points)} et le total brut de {euros(ex.total)} à {euros(exPrime.total)}, soit {euros(exPrime.total - ex.total)} de plus par an. Une prime versée une seule fois produit un effet bien plus faible.
+            Ajoutons {euros(C.primeExempleAnnuelle)} de prime chaque année aux {euros(C.salaireExemple)} de l'exemple, pendant {C.anneesCarriereExemple} ans. Les points passent de {nf(ex.points)} à {nf(exPrime.points)} et la pension brute de {euros(ex.total)} à {euros(exPrime.total)}, soit {euros(exPrime.total - ex.total)} de plus par an. Reçue une seule fois, la même prime aurait un effet bien plus faible.
           </p>
           <p>
-            Les éléments qui comptent le plus sont la régularité de l'emploi (trimestres validés), le niveau des meilleures années et l'âge de départ. Les périodes de temps partiel, de chômage ou d'arrêt maladie ont des effets distincts sur les trimestres et sur les points.
+            Ce qui pèse vraiment, ce sont les trimestres validés, le niveau de vos meilleures années et l'âge auquel vous partez. Temps partiel, chômage, arrêt maladie : chacun a ses propres effets sur les trimestres et sur les points.
           </p>
 
-          <h2 id="marges">Quelles marges de manœuvre avant le départ ?</h2>
+          <h2 id="marges">Ce que vous pouvez faire avant le départ</h2>
           <Reponse>{r6}</Reponse>
           <ul>
             <li>
-              <strong>Épargne salariale :</strong> PEE ou PER collectif, lorsque l'entreprise en propose un. Les sommes du PEE sont indisponibles {ES.delaiBlocagePeeAnnees} ans en principe, sauf cas de déblocage ; les gains supportent {nf(ES.psGainsPct, 1)} % de prélèvements sociaux au taux de droit commun. Détails dans <LienSal slug="per-collectif-epargne-salariale-retraite" />.
+              <strong>Épargne salariale :</strong> un PEE ou un PER collectif, si l'entreprise en propose un. L'argent du PEE est en principe bloqué {ES.delaiBlocagePeeAnnees} ans, sauf cas de déblocage, et les gains supportent {nf(ES.psGainsPct, 1)} % de prélèvements sociaux au taux de droit commun. Plafonds et abondement sont dans le guide <LienSal slug="per-collectif-epargne-salariale-retraite">PER collectif et épargne salariale</LienSal>.
             </li>
             <li>
-              <strong>PER individuel :</strong> les versements sont déductibles du revenu imposable dans la limite d'un plafond, dont le plancher est de {euros(plancherPer)} pour les versements de 2026 ({PER_PLAFOND.tauxPlancherPass} % du PASS de l'année précédente, soit 2025, selon la règle fiscale du plafond calculé sur l'année N-1). L'économie d'impôt dépend de la tranche marginale d'imposition ; en contrepartie, l'épargne est bloquée jusqu'à la retraite, sauf cas de déblocage prévus par la loi, et sa sortie est imposée. Voir <Link to="/guide/faut-il-ouvrir-un-per">faut-il ouvrir un PER ?</Link>
+              <strong>PER individuel :</strong> vos versements se déduisent du revenu imposable dans la limite d'un plafond, d'au moins {euros(plancherPer)} pour 2026 ({PER_PLAFOND.tauxPlancherPass} % du PASS de l'année précédente, 2025). L'économie suit votre tranche d'imposition : faible à 11 %, elle ne compense pas toujours le blocage jusqu'à la retraite et l'impôt à la sortie. Voir <Link to="/guide/faut-il-ouvrir-un-per">faut-il ouvrir un PER ?</Link>
             </li>
             <li>
-              <strong>Rachat de trimestres :</strong> possible pour les années d'études ou les années incomplètes, dans la limite de {RG.rachatTrimestresPlafond} trimestres (versement pour la retraite) et de {RT.trimestresMaxParAnneeCivile} trimestres par année civile, à partir de {RT.ageMinEtudesEtIncompletes} ans et avant {RT.ageMaxRachat} ans. Le coût dépend de l'âge et du revenu ; voir <LienSal slug="rachat-trimestres-annees-etudes-salaries" /> et <Link to="/guide/combien-coute-rachat-trimestres-retraite">le coût d'un rachat</Link>.
+              <strong>Rachat de trimestres :</strong> possible pour les années d'études ou les années incomplètes, dans la limite de {RG.rachatTrimestresPlafond} trimestres (versement pour la retraite) et de {RT.trimestresMaxParAnneeCivile} trimestres par année civile, à partir de {RT.ageMinEtudesEtIncompletes} ans et avant {RT.ageMaxRachat} ans. Le prix dépend de votre âge et de votre revenu. Les conditions sont dans <LienSal slug="rachat-trimestres-annees-etudes-salaries">rachat de trimestres et d'années d'études</LienSal>, les tarifs dans <Link to="/guide/combien-coute-rachat-trimestres-retraite">le coût d'un rachat</Link>.
             </li>
           </ul>
           <p>
-            Ces leviers se préparent dans le temps : le <LienSal slug="calendrier-preparation-retraite-salarie" /> les replace par tranche d'âge. À l'approche du départ, le relevé de carrière et l'estimation indicative globale sont disponibles sur le site officiel <a href="https://www.info-retraite.fr" target="_blank" rel="noopener noreferrer">info-retraite.fr</a>.
+            Le <LienSal slug="calendrier-preparation-retraite-salarie">calendrier par âge</LienSal> indique à quel moment regarder chacune de ces possibilités. Votre relevé de carrière et, à l'approche du départ, l'estimation indicative globale sont sur le site officiel <a href="https://www.info-retraite.fr" target="_blank" rel="noopener noreferrer">info-retraite.fr</a>.
           </p>
 
-          <ARetenir
-            points={[
-              "Un non-cadre perçoit deux pensions obligatoires : la base (Assurance retraite) et la complémentaire (Agirc-Arrco, en points).",
-              "La carrière (trimestres), les meilleures années de salaire et l'âge de départ pèsent plus que tout élément isolé.",
-              "Les exemples chiffrés sont illustratifs ; seuls les relevés officiels donnent une estimation personnelle.",
-              "Épargne salariale, PER et rachat de trimestres sont des options à comparer avec leurs coûts, blocages et fiscalité.",
-            ]}
-          />
+          
           <EncadreConformiteSal />
           <FaqSection items={meta.faq} />
           <Sources
@@ -177,7 +170,7 @@ export default function GuideNonCadres() {
           <AuthorBox />
         </div>
       </section>
-      <CtaBanner title="Un échange de 15 minutes pour situer votre retraite de salarié." />
+      <CtaBanner title="Combien toucherez-vous à la retraite ? Venez avec votre relevé de carrière." />
     </>
   );
 }

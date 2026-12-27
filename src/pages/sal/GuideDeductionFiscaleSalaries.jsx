@@ -20,36 +20,36 @@ export default function GuideDeductionFiscaleSalaries() {
     <>
       <EnTeteSal
         h1={meta.h1 || meta.title}
-        sub="Comment se calcule le plafond de déduction d'un salarié, ce qui le réduit, comment le reporter ou le partager en couple, et pourquoi la tranche d'imposition change tout."
+        sub="Votre plafond pour 2026, ce que votre employeur en a déjà utilisé, les reports, la case à remplir. Et le cas où il vaut mieux ne pas déduire."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            Les versements volontaires d'un salarié sur un plan d'épargne retraite sont en principe déductibles du revenu imposable, dans la limite d'un plafond personnel : {PER_PLAFOND.tauxRevenusActivite} % des revenus d'activité de l'année précédente, entre {euros(plancher)} et {euros(maximum)} pour les versements de 2026. Ce plafond peut être entamé par les cotisations de l'employeur, reporté ou partagé en couple. La déduction est une option : c'est un report d'impôt, non un gain, dont l'intérêt dépend de la tranche marginale d'aujourd'hui et de celle de la retraite.
+            Un salarié peut en principe déduire de son revenu imposable ses versements volontaires sur un PER, jusqu'à {PER_PLAFOND.tauxRevenusActivite} % de ses revenus d'activité de l'année précédente. Pour 2026, ce plafond va de {euros(plancher)} à {euros(maximum)}. Les cotisations de l'employeur peuvent l'entamer ; il se reporte et se partage en couple. L'impôt économisé aujourd'hui sera en partie repris à la sortie : la déduction vaut surtout si votre tranche d'imposition baisse à la retraite.
           </EnBref>
           <Sommaire
             items={[
-              ["plafond", "Comment est calculé le plafond de déduction d'un salarié ?"],
-              ["consomme", "Qu'est-ce qui réduit le plafond disponible ?"],
-              ["report", "Peut-on reporter ou mutualiser son plafond ?"],
-              ["declaration", "Où déclarer les versements déduits ?"],
+              ["plafond", "Calculer son plafond"],
+              ["consomme", "Ce que l'employeur a déjà utilisé"],
+              ["report", "Reporter son plafond ou celui de son conjoint"],
+              ["declaration", "Dans quelle case déclarer"],
               ["option", "Faut-il toujours déduire ses versements ?"],
-              ["tmi", "Quel est l'effet de la tranche marginale d'imposition ?"],
+              ["tmi", "Ce que vous économisez selon votre tranche"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
           />
 
           <Definition terme="Plafond de déduction">
-            Le plafond de déduction est le montant maximal de versements volontaires d'épargne retraite qu'un contribuable peut retrancher de son revenu imposable pour une année, calculé chaque année à partir de ses revenus d'activité de l'année précédente et du plafond de la sécurité sociale.
+            le montant maximal de versements volontaires d'épargne retraite que vous pouvez retrancher de votre revenu imposable pour une année. Il est recalculé chaque année à partir de vos revenus d'activité de l'année précédente et du plafond de la sécurité sociale.
           </Definition>
 
-          <h2 id="plafond">Comment est calculé le plafond de déduction d'un salarié ?</h2>
+          <h2 id="plafond">Calculer son plafond</h2>
           <Reponse>
-            Le plafond équivaut à 10 % des revenus d'activité nets de frais de l'année précédente, retenus dans la limite de 8 fois le plafond de la sécurité sociale. Un plancher égal à 10 % du plafond de la sécurité sociale s'applique aux revenus faibles. Il est calculé par personne et figure sur l'avis d'impôt.
+            Prenez vos revenus d'activité de l'année précédente, nets de frais : votre plafond en représente 10 %. Les revenus ne comptent que jusqu'à 8 fois le plafond de la sécurité sociale. S'ils sont faibles, un minimum de 10 % de ce même plafond s'applique. Le calcul se fait par personne et figure sur l'avis d'impôt.
           </Reponse>
           <p>
-            Pour les versements de 2026, la base est le plafond de la sécurité sociale de 2025 ({euros(PER_PLAFOND.pass2025)}) : le plancher ressort à {euros(plancher)} et le maximum à {euros(maximum)}. Les revenus pris en compte sont ceux de 2025, nets de frais professionnels (déduction forfaitaire de {PER_PLAFOND.tauxAbattementFraisProfessionnels} % ou frais réels). Le plafond personnel est communiqué chaque année par l'administration fiscale sur l'avis d'impôt, dans la rubrique des plafonds d'épargne retraite.
+            Pour vos versements de 2026, ce sont les revenus de 2025 qui servent de base, après déduction des frais professionnels ({PER_PLAFOND.tauxAbattementFraisProfessionnels} % forfaitaires ou frais réels). Le plafond de la sécurité sociale retenu est aussi celui de 2025, {euros(PER_PLAFOND.pass2025)}, d'où le minimum de {euros(plancher)} et le maximum de {euros(maximum)}. Vous n'avez pas à refaire le calcul : l'administration l'indique sur l'avis d'impôt, dans la rubrique des plafonds d'épargne retraite.
           </p>
           <Tableau
             legende="Exemple illustratif (hypothèses : revenu d'activité net de frais de l'année précédente de 60 000 €, aucune autre cotisation retraite d'entreprise)"
@@ -62,15 +62,15 @@ export default function GuideDeductionFiscaleSalaries() {
             ]}
           />
           <p>
-            Ce calcul concerne les <strong>versements volontaires</strong> sur un PER individuel ou sur le PER d'entreprise. Pour le fonctionnement du plan lui-même, voir <LienSal slug="per-individuel-salarie" />. Pour la vérification du plafond avant la fin de l'année, voir <Link to="/guide/plafond-per-versement-avant-31-decembre-2026">le guide sur le plafond PER 2026</Link>.
+            Seuls les <strong>versements volontaires</strong> sont concernés, qu'ils aillent sur un <LienSal slug="per-individuel-salarie">PER individuel</LienSal> ou sur le PER de l'entreprise. Pour vérifier ce qu'il vous reste avant la fin de l'année, suivez <Link to="/guide/plafond-per-versement-avant-31-decembre-2026">le guide sur le plafond PER 2026</Link>.
           </p>
 
-          <h2 id="consomme">Qu'est-ce qui réduit le plafond disponible ?</h2>
+          <h2 id="consomme">Ce que l'employeur a déjà utilisé</h2>
           <Reponse>
-            Les cotisations versées par l'employeur et le salarié sur un PER obligatoire d'entreprise (ancien article 83) et l'abondement de l'employeur sur un PER collectif viennent en diminution du plafond. Il reste alors moins de marge pour les versements volontaires personnels, d'où l'intérêt de lire le plafond affiché sur son avis d'impôt.
+            Si votre entreprise a un PER obligatoire (ancien article 83), les cotisations versées par elle et par vous réduisent votre plafond. L'abondement reçu sur un PER collectif le réduit aussi. Beaucoup de place peut ainsi disparaître sans que vous ayez rien versé vous-même : partez toujours du chiffre de l'avis d'impôt.
           </Reponse>
           <p>
-            Le plafond est un plafond « global » : il est partagé entre les versements volontaires, les cotisations obligatoires d'un régime d'entreprise et l'abondement. Le calcul exact des sommes retenues relève de la réglementation fiscale ; la présentation ci-dessous est simplifiée et illustrative, et le BOFiP précise les montants retenus (cotisations obligatoires, part salariale, abondement) ainsi que l'ordre d'imputation.
+            Reprenons le salarié de l'exemple précédent, dont l'entreprise cotise à un régime obligatoire et abonde un PER collectif. Le tableau simplifie : le BOFiP précise les montants exacts à retenir (cotisations obligatoires, part salariale, abondement) et l'ordre dans lequel ils s'imputent.
           </p>
           <Tableau
             legende="Exemple illustratif simplifié (mêmes hypothèses de revenu que ci-dessus ; montants fictifs)"
@@ -83,39 +83,39 @@ export default function GuideDeductionFiscaleSalaries() {
             ]}
           />
           <p>
-            Les situations concernées sont décrites dans <LienSal slug="article-83-per-obligatoire-salarie" />, <LienSal slug="per-collectif-epargne-salariale-retraite" /> et, pour les cadres dirigeants disposant d'un dispositif supplémentaire, <LienSal slug="cadre-dirigeant-retraite-supplementaire" />.
+            Pour savoir si vous êtes dans ce cas, voyez les guides <LienSal slug="article-83-per-obligatoire-salarie">article 83 et PER obligatoire</LienSal> et <LienSal slug="per-collectif-epargne-salariale-retraite">PER collectif et épargne salariale</LienSal>. Un <LienSal slug="cadre-dirigeant-retraite-supplementaire">cadre dirigeant</LienSal> couvert par une retraite supplémentaire est particulièrement concerné.
           </p>
 
-          <h2 id="report">Peut-on reporter ou mutualiser son plafond ?</h2>
+          <h2 id="report">Reporter son plafond ou celui de son conjoint</h2>
           <Reponse>
-            Oui, dans les deux cas. Un plafond non utilisé se reporte sur plusieurs années suivantes : {PER_PLAFOND.reportAnneesPlafondsJusqua2025} ans pour les plafonds de 2023 à 2025, {PER_PLAFOND.reportAnneesPlafondsDepuis2026} ans à partir de celui de 2026 selon les textes en vigueur. Les couples soumis à imposition commune peuvent aussi, sur option, mutualiser leurs plafonds.
+            Un plafond que vous n'utilisez pas n'est pas perdu. Il se reporte {PER_PLAFOND.reportAnneesPlafondsJusqua2025} ans pour les plafonds de 2023 à 2025, et {PER_PLAFOND.reportAnneesPlafondsDepuis2026} ans à partir de celui de 2026, selon les textes en vigueur. Les couples imposés ensemble peuvent aussi, sur option, mettre leurs plafonds en commun lors de la déclaration de revenus.
           </Reponse>
           <p>
-            Lors d'un versement, l'administration impute d'abord le plafond de l'année, puis les plafonds reportables en commençant par le plus ancien. Le report permet de concentrer un versement important sur une année donnée, par exemple après une prime ou à l'approche de la retraite. La mutualisation est réservée aux époux et partenaires de Pacs imposés ensemble : l'un peut utiliser la part de plafond que l'autre n'a pas consommée.
+            L'administration utilise d'abord le plafond de l'année, puis les plafonds reportés, du plus ancien au plus récent. De quoi concentrer un gros versement sur une seule année, après une prime par exemple, ou à l'approche de la retraite. Le partage est réservé aux époux et partenaires de Pacs imposés ensemble : l'un utilise la part que l'autre a laissée.
           </p>
           <p>
-            L'utilisation d'un report ne prouve pas que le versement soit adapté à la situation : le blocage de l'épargne jusqu'à la retraite et l'imposition à la sortie restent à examiner (voir <Link to="/guide/faut-il-ouvrir-un-per">faut-il ouvrir un PER ?</Link>).
+            Avoir de la place ne suffit pas pour verser. L'argent sera bloqué jusqu'à la retraite et imposé à la sortie, deux points à peser avant tout : voir <Link to="/guide/faut-il-ouvrir-un-per">faut-il ouvrir un PER ?</Link>
           </p>
 
-          <h2 id="declaration">Où déclarer les versements déduits ?</h2>
+          <h2 id="declaration">Dans quelle case déclarer</h2>
           <Reponse>
-            Les versements déduits se déclarent sur la déclaration annuelle de revenus, dans la case 6NS pour le titulaire du plan, 6NT pour le conjoint ou partenaire et 6NU pour une personne à charge. Le gestionnaire du plan transmet les montants à l'administration, qui les préremplit en général : il reste à les vérifier et à décider de la déduction.
+            Case 6NS pour le titulaire du plan, 6NT pour le conjoint ou partenaire, 6NU pour une personne à charge, sur la déclaration annuelle de revenus. Le gestionnaire du plan transmet les montants à l'administration, qui les préremplit en général. Il vous reste à les vérifier et à décider si vous déduisez.
           </Reponse>
           <p>
-            La marche à suivre, avec les montants préremplis et les erreurs fréquentes, est détaillée dans <Link to="/guide/declarer-versements-per-impots-case-6ns">le guide sur la case 6NS</Link> ; elle n'est pas reprise ici.
+            Un montant prérempli peut être faux ou absent. <Link to="/guide/declarer-versements-per-impots-case-6ns">Le guide sur la case 6NS</Link> montre la marche à suivre et les erreurs fréquentes.
           </p>
 
           <h2 id="option">Faut-il toujours déduire ses versements ?</h2>
           <Reponse>
-            Non. La déduction est une option, exercée à chaque versement volontaire lors de la déclaration. Renoncer à déduire est possible, mais la fiscalité à la sortie en est modifiée : le capital correspondant aux versements non déduits n'est pas imposé à l'impôt sur le revenu, seuls les gains le sont.
+            Non. Pour chaque versement volontaire, vous choisissez au moment de la déclaration. Si vous renoncez à déduire, la sortie est plus légère : le capital correspondant à ces versements n'est pas imposé à l'impôt sur le revenu, seuls les gains le sont. Vous payez donc l'impôt maintenant au lieu de le payer plus tard.
           </Reponse>
           <p>
-            Le choix dépend de la tranche marginale actuelle, de la tranche anticipée à la retraite et du plafond disponible. Une déduction faible, donc une faible économie immédiate, peut conduire à ne pas la demander. Le choix est personnel et doit être documenté à chaque versement : voir la fiscalité détaillée dans <Link to="/guide/fiscalite-sortie-per">le guide sur la fiscalité de sortie du PER</Link>.
+            Comparez votre tranche d'aujourd'hui avec celle que vous attendez à la retraite. À 11 %, la déduction rapporte peu et peut coûter plus cher à la sortie si votre tranche monte : mieux vaut souvent s'en passer. À 30 % ou plus, avec des revenus qui baisseront, elle se justifie davantage. Gardez une trace de votre choix pour chaque versement, car il détermine l'impôt des années plus tard. Les règles de sortie sont dans <Link to="/guide/fiscalite-sortie-per">la fiscalité de sortie du PER</Link>.
           </p>
 
-          <h2 id="tmi">Quel est l'effet de la tranche marginale d'imposition ?</h2>
+          <h2 id="tmi">Ce que vous économisez selon votre tranche</h2>
           <Reponse>
-            L'économie d'impôt immédiate est égale au versement déduit multiplié par la tranche marginale d'imposition. Plus la tranche est élevée, plus l'économie est importante. C'est un report d'impôt : les sommes déduites sont imposées à la sortie, à un taux qui dépendra de la situation du retraité.
+            Multipliez le versement déduit par votre tranche marginale : vous avez l'économie d'impôt de l'année. Sur le même versement, elle est près de quatre fois plus forte à 41 % qu'à 11 %. Les sommes déduites seront imposées à la sortie, à un taux qui dépendra de vos revenus de retraité.
           </Reponse>
           <Tableau
             legende={`Exemple illustratif : versement de ${euros(C.versementExemple)} entièrement déduit, sans autre revenu ni hypothèse de rendement`}
@@ -123,15 +123,15 @@ export default function GuideDeductionFiscaleSalaries() {
             lignes={C.tmiComparees.map((t) => [`${t} %`, euros(economie(t))])}
           />
           <p>
-            Cet exemple ne mesure que l'effet à l'entrée. À la sortie, le capital issu de versements déduits est imposé au barème de l'impôt sur le revenu et les gains supportent les prélèvements applicables ; si la tranche de la retraite est proche de celle de l'activité, l'avantage se réduit à un décalage dans le temps. Les frais du plan et le risque de perte en capital sur les supports non garantis viennent en plus. Pour comparer avec d'autres enveloppes, voir <LienSal slug="comparatif-per-assurance-vie-immobilier-salaries" />.
+            Le tableau s'arrête à l'année du versement. À la sortie, le capital déduit est imposé au barème de l'impôt sur le revenu et les gains supportent leurs propres prélèvements. Si votre tranche de retraité est proche de celle d'aujourd'hui, vous aurez surtout décalé l'impôt. Il faut aussi compter les frais du plan et le risque de perte en capital sur les supports non garantis. Le <LienSal slug="comparatif-per-assurance-vie-immobilier-salaries">comparatif des placements</LienSal> met ces points face à ceux de l'assurance-vie, du PEA et de l'immobilier.
           </p>
 
           <ARetenir
+            titre="Avant de verser"
             points={[
-              `Le plafond de déduction est de ${PER_PLAFOND.tauxRevenusActivite} % des revenus d'activité de l'année précédente, entre ${euros(plancher)} et ${euros(maximum)} pour les versements de 2026.`,
-              "Cotisations obligatoires de l'entreprise et abondement peuvent consommer une partie du plafond ; l'avis d'impôt donne le montant disponible.",
-              "Le plafond non utilisé se reporte, et les couples imposés ensemble peuvent le mutualiser sur option.",
-              "La déduction est une option et un report d'impôt : son intérêt dépend de la tranche marginale à l'entrée et à la sortie.",
+              "Relevez votre plafond disponible sur l'avis d'impôt, reports compris.",
+              "Si votre entreprise a un PER obligatoire ou abonde un PER collectif, vérifiez que ces sommes en ont bien été retirées.",
+              "Comparez votre tranche d'aujourd'hui avec celle que vous attendez à la retraite, puis décidez de déduire ou non.",
             ]}
           />
           <EncadreConformiteSal />
@@ -165,7 +165,7 @@ export default function GuideDeductionFiscaleSalaries() {
           <AuthorBox />
         </div>
       </section>
-      <CtaBanner title="Un échange de 15 minutes pour situer votre plafond de déduction et vos versements." />
+      <CtaBanner title="Combien verser sur votre PER cette année ? Regardons votre avis d'impôt." />
     </>
   );
 }

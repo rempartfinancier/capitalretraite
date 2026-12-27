@@ -3,44 +3,44 @@ export default {
   type: "guide",
   title: "Retraite d'un médecin libéral : CARMF, ASV et épargne",
   description:
-    "Retraite d'un médecin libéral : régimes de base, complémentaire et ASV de la CARMF, cotisations 2026, pension moyenne, âge de départ, cumul et pistes d'épargne.",
+    "Retraite d'un médecin libéral : ce que prélève la CARMF en 2026 en secteur 1 et 2, ce qu'elle verse en moyenne, l'âge de départ, le cumul et l'épargne.",
   h1: "Retraite d'un médecin libéral : CARMF, ASV et épargne",
   label: "Retraite d'un médecin libéral (CARMF)",
   resume:
-    "Les trois étages de la retraite d'un médecin libéral (base, complémentaire, ASV), cotisations et pension moyenne 2026 de la CARMF, âge de départ, cumul et pistes d'épargne.",
+    "Base, complémentaire, ASV : les cotisations 2026 en secteur 1 et en secteur 2, la pension moyenne versée par la CARMF, l'âge de départ, le cumul et l'épargne.",
   datePublished: "2026-12-05",
   faq: [
     {
       q: "De quelle caisse dépend un médecin libéral pour sa retraite ?",
-      a: "Les médecins libéraux dépendent de la CARMF (Caisse autonome de retraite des médecins de France), qui gère pour eux le régime de base de la CNAVPL, le régime complémentaire vieillesse, l'ASV pour les médecins conventionnés et le régime invalidité-décès. Les cotisations sont appelées sur les revenus nets d'activité indépendante.",
+      a: "De la CARMF, la Caisse autonome de retraite des médecins de France. Elle gère le régime de base de la CNAVPL, le complémentaire vieillesse, l'ASV pour les médecins conventionnés et le régime invalidité-décès. Les cotisations portent sur les revenus nets d'activité indépendante.",
     },
     {
       q: "Qu'est-ce que l'ASV des médecins ?",
-      a: "L'ASV (allocation supplémentaire de vieillesse) est un régime propre aux médecins conventionnés. Pour les médecins de secteur 1, les caisses d'assurance maladie financent les deux tiers de la cotisation ; en secteur 2, elle est entièrement à la charge du médecin. Elle donne droit à une allocation en points.",
+      a: "L'allocation supplémentaire de vieillesse est une retraite en points réservée aux médecins conventionnés. En secteur 1, les caisses d'assurance maladie paient les deux tiers de la cotisation. En secteur 2, le médecin la paie en entier.",
     },
     {
       q: "Quelle est la retraite moyenne versée par la CARMF ?",
-      a: "Selon le mémento 2026 de la CARMF, la retraite moyenne annuelle versée avant prélèvements sociaux et impôts atteint 36 104 euros, soit 8 137 euros pour le régime de base, 16 308 euros pour le complémentaire et 11 659 euros pour l'ASV. C'est une moyenne, qui ne vaut pas pour une carrière individuelle.",
+      a: "36 104 euros par an avant prélèvements sociaux et impôts, selon le mémento 2026 de la CARMF : 8 137 euros pour le régime de base, 16 308 euros pour le complémentaire et 11 659 euros pour l'ASV. Cette moyenne mélange carrières longues et courtes ; la vôtre se lit sur votre relevé de points.",
     },
     {
       q: "À quel âge un médecin libéral peut-il prendre sa retraite ?",
-      a: "L'âge d'ouverture des droits dépend de la génération : 62 ans pour les médecins nés de 1958 à 1960, puis progressivement 64 ans pour les générations 1969 et suivantes. Le taux plein est automatique à 67 ans pour le régime de base. Avant, une décote de 1,25 % par trimestre manquant peut s'appliquer.",
+      a: "Entre 62 et 64 ans selon l'année de naissance : 62 ans pour les médecins nés de 1958 à 1960, puis une hausse progressive jusqu'à 64 ans à partir de la génération 1969. Le taux plein du régime de base est automatique à 67 ans. Avant, chaque trimestre manquant peut coûter 1,25 % de décote.",
     },
     {
       q: "Un médecin peut-il cumuler sa retraite et une activité libérale ?",
-      a: "Oui. Le cumul est intégral, sans plafond de revenus, si le médecin remplit les conditions du taux plein et a liquidé toutes ses retraites obligatoires. Sinon il est limité à 1 plafond annuel de la sécurité sociale. Depuis 2023, le cumul intégral ne crée plus que des droits limités au régime de base.",
+      a: "Oui, sans plafond de revenus s'il remplit les conditions du taux plein et a demandé toutes ses retraites obligatoires. Sinon, ses revenus sont limités à 1 plafond annuel de la sécurité sociale. Depuis 2023, le cumul intégral ne crée plus que des droits limités au régime de base.",
     },
     {
       q: "Le secteur conventionnel change-t-il la cotisation retraite ?",
-      a: "Oui. En secteur 1, les caisses d'assurance maladie prennent en charge une part de la cotisation de base et les deux tiers de l'ASV. En secteur 2, le médecin règle seul la totalité. Pour un même revenu de 60 000 euros, la CARMF indique 14 499 euros en secteur 1 et 21 223 euros en secteur 2 pour 2026.",
+      a: "Oui, beaucoup. Pour un revenu de 60 000 euros, la CARMF indique 14 499 euros en secteur 1 et 21 223 euros en secteur 2 pour 2026. En secteur 1, les caisses d'assurance maladie paient une part de la cotisation de base et les deux tiers de l'ASV.",
     },
     {
       q: "Un PER peut-il compléter la retraite d'un médecin libéral ?",
-      a: "Un plan d'épargne retraite peut compléter les régimes obligatoires, avec des versements parfois déductibles dans des limites fixées par la loi, mais le capital n'est pas garanti, l'épargne est bloquée jusqu'à la retraite sauf cas de déblocage anticipé et la sortie est imposée. La pertinence dépend de la situation personnelle.",
+      a: "Oui, et il est surtout intéressant pour un médecin fortement imposé, car les versements peuvent être déductibles dans des limites fixées par la loi. En échange, l'épargne est bloquée jusqu'à la retraite sauf cas de déblocage anticipé, la sortie est imposée et le capital n'est pas garanti.",
     },
     {
       q: "Exercer en société modifie-t-il la retraite d'un médecin ?",
-      a: "Selon la CARMF, le gérant majoritaire d'une société d'exercice relève de la CARMF pour l'ensemble de ses activités, tandis que le gérant minoritaire ou égalitaire y relève pour son activité médicale seulement. La forme de rémunération influence donc l'assiette des cotisations et les droits acquis.",
+      a: "Oui, car le mode de rémunération change le revenu soumis à cotisations, donc les droits. Selon la CARMF, le gérant majoritaire d'une société d'exercice relève d'elle pour toutes ses activités ; le gérant minoritaire ou égalitaire, pour son activité médicale seulement.",
     },
   ],
 };

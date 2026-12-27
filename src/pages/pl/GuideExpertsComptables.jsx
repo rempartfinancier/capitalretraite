@@ -24,68 +24,68 @@ export default function GuideExpertsComptables() {
     <>
       <EnTetePL
         h1={meta.h1 || meta.title}
-        sub="Un régime de base commun aux libéraux géré par la CAVEC, une complémentaire en points par classes de cotisation et une prévoyance : comment s'articulent ces étages et où l'épargne personnelle peut intervenir."
+        sub="À la CAVEC, votre revenu vous place dans l'une des neuf classes de la complémentaire. Barème 2026 complet, points obtenus, âge de départ et règles propres aux associés de cabinet."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            Un expert-comptable ou un commissaire aux comptes cotise à la CAVEC : régime de base (8,73 % des revenus jusqu'à {euros(C.pass)} en {C.annee}), complémentaire en points à cotisation forfaitaire selon neuf classes (de {euros(classeA[3])} à {euros(classeI[3])} par an) et prévoyance. La valeur du point complémentaire est de {fr(C.complementaire.valeurPoint, 4)} € en {C.annee}, selon la CAVEC. Une épargne personnelle peut être étudiée en complément, avec ses contreparties.
+            experts-comptables et commissaires aux comptes cotisent à la CAVEC. La retraite de base prélève 8,73 % des revenus jusqu'à {euros(C.pass)} en {C.annee}. La complémentaire fonctionne par classes : neuf cotisations forfaitaires, de {euros(classeA[3])} à {euros(classeI[3])} par an, converties en points qui valent chacun {fr(C.complementaire.valeurPoint, 4)} € de pension annuelle en {C.annee}, selon la CAVEC. Une prévoyance obligatoire complète l'ensemble.
           </EnBref>
           <Sommaire
             items={[
-              ["caisse", "Quelle caisse gère la retraite d'un expert-comptable ?"],
-              ["base", "Comment fonctionne le régime de base ?"],
-              ["complementaire", "Comment fonctionne la retraite complémentaire ?"],
-              ["cotisations", "Combien cotise un expert-comptable en 2026 ?"],
-              ["depart", "À quel âge et dans quelles conditions partir ?"],
-              ["prevoyance", "Que couvre la prévoyance invalidité-décès ?"],
-              ["cumul", "Peut-on cumuler retraite et activité ?"],
-              ["reversion", "Que devient la retraite en cas de décès ?"],
-              ["societe", "Société d'expertise comptable : quel effet sur la retraite ?"],
-              ["epargne", "Quelles pistes d'épargne étudier en complément ?"],
-              ["cabinet", "Quel lien avec la cession du cabinet ?"],
+              ["caisse", "Que gère la CAVEC, et pour qui ?"],
+              ["base", "Combien rapporte le régime de base ?"],
+              ["complementaire", "Comment les classes de la complémentaire donnent-elles des points ?"],
+              ["cotisations", "Quelle classe pour quel revenu en 2026 ?"],
+              ["depart", "Pourquoi 65 et 67 ans comptent-ils tous les deux ?"],
+              ["prevoyance", "Que verse la prévoyance en cas d'arrêt ou de décès ?"],
+              ["cumul", "Peut-on garder des missions après la retraite ?"],
+              ["reversion", "Que touche le conjoint en cas de décès ?"],
+              ["societe", "Associé d'une société d'expertise comptable : qu'est-ce qui change ?"],
+              ["epargne", "Où placer l'épargne de complément ?"],
+              ["cabinet", "Peut-on compter sur la vente du cabinet ?"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
           />
 
           <Definition terme="CAVEC">
-            Caisse d'assurance vieillesse des experts-comptables et des commissaires aux comptes, organisme de protection sociale de la profession : elle recouvre les cotisations et verse les pensions de retraite de base et complémentaire, ainsi que les prestations d'invalidité et de décès.
+            Caisse d'assurance vieillesse des experts-comptables et des commissaires aux comptes. Elle encaisse les cotisations et verse les pensions de base et complémentaire, ainsi que les prestations d'invalidité et de décès.
           </Definition>
 
-          <h2 id="caisse">Quelle caisse gère la retraite d'un expert-comptable ?</h2>
+          <h2 id="caisse">Que gère la CAVEC, et pour qui ?</h2>
           <Reponse>
-            La retraite d'un expert-comptable ou d'un commissaire aux comptes est gérée par la CAVEC. Elle verse la retraite complémentaire propre à la profession, en points, et la prévoyance invalidité-décès. Pour le régime de base, qui relève de la CNAVPL commune aux libéraux, elle assure la gestion des affiliés de la profession.
+            La CAVEC gère toute la retraite obligatoire des experts-comptables et des commissaires aux comptes. La complémentaire en points et la prévoyance invalidité-décès lui sont propres. Le régime de base, lui, relève de la CNAVPL et suit les mêmes règles pour tous les libéraux ; la CAVEC s'en occupe pour ses affiliés.
           </Reponse>
           <p>
-            L'architecture reste celle des professions libérales réglementées : un régime de base calculé selon des règles communes, puis un régime complémentaire propre à la caisse. La CAVEC compte environ 22 000 cotisants et plus de 11 000 retraités, selon les chiffres clés de son site (non datés : ordre de grandeur à vérifier auprès de la caisse). Aucune pension moyenne versée par la CAVEC n'a été retrouvée dans ses publications consultées. Pour situer la CAVEC parmi les autres caisses, voir le <LienPL slug="comparatif-caisses-retraite-liberaux" />.
+            La caisse compte environ 22 000 cotisants et plus de 11 000 retraités, d'après les chiffres clés de son site, qui ne sont pas datés. Nous n'avons pas trouvé de pension moyenne dans ses publications. Pour la comparer aux autres caisses, voir le <LienPL slug="comparatif-caisses-retraite-liberaux" />.
           </p>
 
-          <h2 id="base">Comment fonctionne le régime de base ?</h2>
+          <h2 id="base">Combien rapporte le régime de base ?</h2>
           <Reponse>
-            Le régime de base fonctionne en points : chaque année, la cotisation, proportionnelle au revenu dans la limite d'un plafond, donne des points. La pension annuelle est égale au total des points multiplié par la valeur du point, soit {fr(C.base.valeurPoint, 4)} € au 1er janvier {C.annee}, avec une éventuelle décote ou surcote.
+            Un point de base rapporte {fr(C.base.valeurPoint, 4)} € de pension annuelle au 1er janvier {C.annee}. Vos cotisations, proportionnelles au revenu dans la limite d'un plafond, donnent des points chaque année. Au départ, la caisse multiplie leur total par la valeur du point, puis applique le cas échéant une décote ou une surcote.
           </Reponse>
           <p>
-            Selon la CAVEC, un trimestre est validé par tranche de {euros(C.base.revenuTrimestre)} de revenu, dans la limite de quatre trimestres par an. La cotisation de base {C.annee} comporte deux tranches : {fr(C.base.tauxT1)} % du revenu jusqu'à {euros(C.pass)} (un plafond annuel de la sécurité sociale, PASS), puis {fr(C.base.tauxT2)} % jusqu'à {euros(C.base.plafondT2)} (cinq PASS). Elle ne peut être inférieure à {euros(C.base.cotisationMin)} ni supérieure à {euros(C.base.cotisationMax)}. À titre d'arithmétique, le maximum de la première tranche est {euros(Math.round(baseT1Max))} et celui de la seconde {euros(Math.round(baseT2Max))}. Le détail des étages de cotisation de l'ensemble des libéraux figure dans <LienPL slug="cotisations-retraite-liberaux-regimes" />.
+            La cotisation {C.annee} est de {fr(C.base.tauxT1)} % du revenu jusqu'à {euros(C.pass)}, soit un plafond annuel de la sécurité sociale (PASS), puis de {fr(C.base.tauxT2)} % jusqu'à {euros(C.base.plafondT2)} (cinq PASS). Elle ne peut pas descendre sous {euros(C.base.cotisationMin)} ni dépasser {euros(C.base.cotisationMax)}. Par le calcul, la première tranche atteint au plus {euros(Math.round(baseT1Max))} et la seconde {euros(Math.round(baseT2Max))}. Selon la CAVEC, {euros(C.base.revenuTrimestre)} de revenu valident un trimestre, avec un maximum de quatre par an. Ces règles sont communes à tous les libéraux : voir <LienPL slug="cotisations-retraite-liberaux-regimes" />.
           </p>
 
-          <h2 id="complementaire">Comment fonctionne la retraite complémentaire ?</h2>
+          <h2 id="complementaire">Comment les classes de la complémentaire donnent-elles des points ?</h2>
           <Reponse>
-            La retraite complémentaire de la CAVEC fonctionne en points. L'expert-comptable choisit ou se voit attribuer l'une de neuf classes (A à I) selon son revenu : la cotisation est forfaitaire pour chaque classe et donne un nombre de points fixe. La pension annuelle est égale aux points multipliés par la valeur de service du point.
+            Chaque classe, de A à I, correspond à une cotisation forfaitaire et à un nombre de points fixe. Votre revenu détermine votre classe, mais vous pouvez en choisir une plus élevée. À la retraite, la pension annuelle est égale au total de vos points multiplié par la valeur de service du point.
           </Reponse>
           <Definition terme="Valeur de service et prix d'achat du point">
-            la valeur de service est le montant annuel versé par point acquis ; le prix d'achat est la somme nécessaire pour l'obtenir. Les deux sont fixés chaque année par la CAVEC.
+            la première est la pension annuelle que rapporte un point ; le second, la somme à cotiser pour l'obtenir. La CAVEC fixe les deux chaque année.
           </Definition>
           <p>
-            En {C.annee}, la valeur de service du point est de {fr(C.complementaire.valeurPoint, 4)} € (en hausse de 1 % sur 2025) et son prix d'achat de {fr(C.complementaire.prixPoint, 3)} € (+ 2 %), d'après l'actualité CAVEC du 12 janvier {C.annee}. La CAVEC affiche un rendement de {fr(C.complementaire.rendementPct)} %, avec une baisse programmée vers {fr(C.complementaire.rendementCiblePct)} % à 65 ans d'ici {C.complementaire.cibleAnnee}. Ce rendement est un indicateur de gestion du régime, pas un rendement garanti pour le cotisant, et il peut évoluer.
+            En {C.annee}, un point s'achète {fr(C.complementaire.prixPoint, 3)} € (+ 2 % sur un an) et rapporte {fr(C.complementaire.valeurPoint, 4)} € par an (+ 1 % sur 2025), d'après l'actualité CAVEC du 12 janvier {C.annee}. Le prix monte donc plus vite que la pension servie. C'est voulu : la caisse affiche un rendement de {fr(C.complementaire.rendementPct)} % et prévoit de le ramener vers {fr(C.complementaire.rendementCiblePct)} % à 65 ans d'ici {C.complementaire.cibleAnnee}. Ce rendement compare la valeur du point à son prix. Il sert à piloter le régime et n'a rien de garanti pour le cotisant.
           </p>
           <p>
-            <strong>Exemple illustratif (hypothèses : barème {C.annee}, pas un cas réel).</strong> Une année cotisée en classe D ({euros(classeD[3])}) donne {nb(classeD[4])} points, soit environ {euros(Math.round(pensionClasseD))} de pension annuelle brute à la valeur de point {C.annee}, soit un prix moyen d'environ {fr(coutPointClasseD, 2)} € par point. En classe C ({euros(classeC[3])}), {nb(classeC[4])} points correspondent à environ {euros(Math.round(pensionClasseC))}. Ces valeurs évoluent chaque année : ce calcul n'est ni une projection ni une garantie de pension future.
+            <strong>Exemple avec le barème {C.annee}.</strong> Une année cotisée en classe C coûte {euros(classeC[3])} et donne {nb(classeC[4])} points, soit environ {euros(Math.round(pensionClasseC))} de pension annuelle brute. En classe D, {euros(classeD[3])} donnent {nb(classeD[4])} points et environ {euros(Math.round(pensionClasseD))} de pension. Le point y revient à environ {fr(coutPointClasseD, 2)} €, à peu près le même prix que dans les autres classes : cotiser plus haut achète davantage de points, sans remise. Le calcul vaut pour la valeur du point de {C.annee}, qui change chaque année.
           </p>
 
-          <h2 id="cotisations">Combien cotise un expert-comptable en 2026 ?</h2>
+          <h2 id="cotisations">Quelle classe pour quel revenu en 2026 ?</h2>
           <Reponse>
-            En {C.annee}, un expert-comptable libéral cotise à la base (8,73 % du revenu jusqu'à un PASS, puis 1,87 % jusqu'à cinq PASS), à la complémentaire (cotisation forfaitaire de {euros(classeA[3])} à {euros(classeI[3])} selon la classe) et à la prévoyance (de {euros(C.prevoyance.classe1)} à {euros(C.prevoyance.classe4)} par an selon la classe).
+            Le revenu de 2025 fixe la classe de {C.annee}, de A ({euros(classeA[3])} par an) à I ({euros(classeI[3])}). À cette cotisation s'ajoutent la base, à 8,73 % du revenu jusqu'à un PASS puis 1,87 % jusqu'à cinq PASS, et la prévoyance, de {euros(C.prevoyance.classe1)} à {euros(C.prevoyance.classe4)} par an.
           </Reponse>
           <Tableau
             legende={`Barème CAVEC ${C.annee} : classes de la retraite complémentaire, selon le revenu 2025 (source : CAVEC)`}
@@ -98,81 +98,86 @@ export default function GuideExpertsComptables() {
             ])}
           />
           <p>
-            Selon la CAVEC, il est possible d'opter pour une classe supérieure à celle correspondant au revenu, et la cotisation complémentaire des experts-comptables salariés est fixe, en classe C ({euros(C.complementaire.salarieCotisation)}), quel que soit leur salaire. Les classes et leurs tranches ont été remaniées en {C.annee}, avec la création de la classe I, et l'assiette sociale des travailleurs non salariés a été réformée la même année : les tranches de revenu ne sont donc pas comparables à celles des années précédentes. Une cotisation de classe élevée acquiert plus de points mais coûte aussi plus cher : le choix dépend de la situation de chacun, et la part de cotisation déductible du revenu est examinée dans <LienPL slug="deduction-fiscale-retraite-liberaux" />.
+            Les seuils comptent : le passage d'une tranche à l'autre augmente la cotisation d'un coup, et les points avec elle. Ne comparez pas ces tranches à celles des années passées. En {C.annee}, la CAVEC a remanié ses classes et créé la classe I, l'année même où l'assiette sociale des travailleurs non salariés était réformée.
+          </p>
+          <p>
+            Vous pouvez opter pour une classe supérieure à la vôtre, selon la CAVEC. Avant de le faire, comparez ce surcoût à un versement sur un PER : dans un cas vous achetez une rente à vie, dans l'autre vous gardez un capital, avec un risque de perte. La part de cotisation déductible est expliquée dans <LienPL slug="deduction-fiscale-retraite-liberaux" />. Les experts-comptables salariés, eux, cotisent toujours en classe C ({euros(C.complementaire.salarieCotisation)}), quel que soit leur salaire.
           </p>
 
-          <h2 id="depart">À quel âge et dans quelles conditions partir ?</h2>
+          <h2 id="depart">Pourquoi 65 et 67 ans comptent-ils tous les deux ?</h2>
           <Reponse>
-            Pour le régime de base, l'âge légal progresse de 62 à {C.ageLegalNes1969} ans selon l'année de naissance ({C.ageLegalNes1969} ans à partir de la génération 1969, avec {C.trimestresNes1969} trimestres pour le taux plein). Le taux plein est automatique à {C.ageTauxPleinAuto} ans. La complémentaire est à taux plein à {C.complAgeTauxPlein} ans, avec une minoration en cas de départ plus tôt.
+            La complémentaire est à taux plein dès {C.complAgeTauxPlein} ans, alors que la base ne l'est automatiquement qu'à {C.ageTauxPleinAuto} ans. Avant, la base exige l'âge légal, de 62 à {C.ageLegalNes1969} ans selon la génération, et assez de trimestres : {C.trimestresNes1969} pour les personnes nées à partir de 1969, qui partent à {C.ageLegalNes1969} ans.
           </Reponse>
           <p>
-            Pour la base, la décote est de {fr(C.decotePct)} % par trimestre manquant et la surcote de {fr(C.surcotePct)} % par trimestre supplémentaire. Pour la complémentaire, la CAVEC indique une minoration de {C.complMinoration.map(([age, m]) => `${m} % à ${age} ans`).join(", ")}, et une majoration de {fr(C.majorationComplPct)} % par trimestre après {C.complAgeTauxPlein} ans, plafonnée à 25 %. La retraite complémentaire n'est pas versée automatiquement : la demande est à faire plusieurs mois avant la date souhaitée. Le barème d'âge légal est repris ici de façon synthétique (62 à 64 ans) d'après une page de la CAVEC non datée : le tableau par génération se vérifie auprès de la caisse. Des départs anticipés existent (carrière longue, inaptitude, handicap), sous conditions propres à chaque régime. Pour les mécanismes généraux, voir notre guide sur <Link to="/guide/surcote-decote-retraite">la surcote et la décote</Link> et celui sur <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">l'âge de départ et la durée d'assurance</Link>. Pour estimer le niveau de pension, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />.
+            À la base, chaque trimestre manquant coûte {fr(C.decotePct)} % et chaque trimestre supplémentaire rapporte {fr(C.surcotePct)} %. À la complémentaire, la CAVEC applique une minoration de {C.complMinoration.map(([age, m]) => `${m} % à ${age} ans`).join(", ")}. Après {C.complAgeTauxPlein} ans, la majoration est de {fr(C.majorationComplPct)} % par trimestre, plafonnée à 25 %.
+          </p>
+          <p>
+            Pensez à demander la complémentaire plusieurs mois avant la date voulue, car elle n'est pas versée automatiquement. Des départs anticipés existent pour carrière longue, inaptitude ou handicap, avec des conditions propres à chaque régime. L'âge légal indiqué ici (62 à 64 ans) vient d'une page non datée de la CAVEC : demandez-lui le tableau de votre génération. Le calcul général est dans nos guides sur <Link to="/guide/surcote-decote-retraite">la surcote et la décote</Link> et sur <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">l'âge de départ et la durée d'assurance</Link>. Pour les montants, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />.
           </p>
 
-          <h2 id="prevoyance">Que couvre la prévoyance invalidité-décès ?</h2>
+          <h2 id="prevoyance">Que verse la prévoyance en cas d'arrêt ou de décès ?</h2>
           <Reponse>
-            La CAVEC propose une prévoyance en quatre classes, selon le revenu : en cas de décès, un capital (de {euros(C.prevoyance.capitalDeces1)} à {euros(C.prevoyance.capitalDeces4)} selon la classe) ; en cas d'invalidité, une rente et des indemnités journalières de {euros(C.prevoyance.ijJour)} par jour, du premier au {C.prevoyance.ijJoursMax}e jour d'arrêt.
+            En cas d'arrêt de travail, {euros(C.prevoyance.ijJour)} par jour, du premier au {C.prevoyance.ijJoursMax}e jour. En cas d'invalidité, une rente. En cas de décès, un capital de {euros(C.prevoyance.capitalDeces1)} à {euros(C.prevoyance.capitalDeces4)} selon la classe. Il existe quatre classes de prévoyance, attribuées d'après le revenu, et chacune a sa propre cotisation annuelle.
           </Reponse>
           <p>
-            La cotisation annuelle va de {euros(C.prevoyance.classe1)} à {euros(C.prevoyance.classe4)} selon la classe. Les indemnités sont limitées dans la durée, avec un relais par le régime de base au-delà, selon la CAVEC. La page de la CAVEC consultée affiche encore des montants 2025 pour certains éléments de la prévoyance, et indique des cotisations inchangées en 2026 : les montants de capitaux et d'indemnités cités ici proviennent de son actualité du 12 janvier 2026 et sont à confirmer auprès de la caisse. Ces garanties ne remplacent pas nécessairement une prévoyance individuelle ajustée au niveau de revenu et de charges, qui est un sujet distinct de la retraite.
+            La cotisation va de {euros(C.prevoyance.classe1)} à {euros(C.prevoyance.classe4)} par an. Au-delà de la durée couverte par la CAVEC, le régime de base prend le relais, selon la caisse. Comparez ces indemnités à ce que votre cabinet coûte chaque mois (loyer, salaires, logiciels) : si elles ne suffisent pas, une prévoyance individuelle peut combler la différence. Une réserve sur les montants : la page prévoyance de la CAVEC affiche encore des chiffres de 2025 pour certaines garanties, avec des cotisations inchangées en 2026. Les nôtres viennent de son actualité du 12 janvier 2026.
           </p>
 
-          <h2 id="cumul">Peut-on cumuler retraite et activité ?</h2>
+          <h2 id="cumul">Peut-on garder des missions après la retraite ?</h2>
           <Reponse>
-            Oui, sous conditions. Selon la CAVEC, l'expert-comptable doit rester inscrit à l'Ordre. Si toutes ses retraites sont liquidées à taux plein, le cumul est sans plafond de revenus ; sinon, les revenus d'activité sont limités à un PASS ({euros(C.pass)} en {C.annee}). Les cotisations restent dues tant que l'inscription est maintenue.
+            Oui, à condition de rester inscrit à l'Ordre, selon la CAVEC, et de continuer à payer les cotisations tant que dure l'inscription. Si toutes vos retraites sont liquidées à taux plein, vos revenus ne sont pas plafonnés. Sinon, ils sont limités à un PASS, soit {euros(C.pass)} en {C.annee}.
           </Reponse>
           <p>
-            Depuis le 1er juillet 2025, la CAVEC indique qu'un cumul peut ouvrir de nouveaux droits en complémentaire, dans la limite des points d'une classe D ({nb(classeD[4])} points) ; les droits supplémentaires en base sont également plafonnés. Après la seconde liquidation, plus aucun nouveau droit n'est acquis. Ce dispositif est en évolution : la réforme du cumul prévue par la loi de financement de la sécurité sociale pour 2026 (plafonds) peut modifier ces règles, et la CAVEC n'avait pas publié sa fiche mise à jour lors de la rédaction. À confirmer auprès de la CAVEC avant toute décision. Voir aussi <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">notre guide du cumul emploi-retraite</Link>.
+            Depuis le 1er juillet 2025, ces cotisations peuvent ouvrir de nouveaux droits à la complémentaire, dans la limite des points d'une classe D ({nb(classeD[4])} points), indique la CAVEC. Les nouveaux droits à la base sont eux aussi plafonnés, et rien ne s'ajoute après la seconde liquidation. La loi de financement de la sécurité sociale pour 2026 prévoit une réforme du cumul qui peut modifier ces plafonds. La CAVEC n'avait pas mis sa fiche à jour quand nous avons écrit cette page : appelez-la avant de fixer une date. Les règles générales sont dans <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">notre guide du cumul emploi-retraite</Link>.
           </p>
 
-          <h2 id="reversion">Que devient la retraite en cas de décès ?</h2>
+          <h2 id="reversion">Que touche le conjoint en cas de décès ?</h2>
           <Reponse>
-            Un conjoint marié peut, sous conditions, percevoir une pension de réversion : {C.reversion.complementairePct} % de la pension complémentaire pour les points acquis depuis 2009, et {C.reversion.basePct} % de la pension de base sous condition de ressources, selon la CAVEC. Un mariage d'au moins {C.reversion.mariageMinAns} ans est en principe exigé, et le remariage met fin au droit.
+            Selon la CAVEC, le conjoint marié peut recevoir {C.reversion.complementairePct} % de la complémentaire, pour les points acquis depuis 2009, et {C.reversion.basePct} % de la pension de base si ses ressources ne dépassent pas un plafond. Il faut en principe au moins {C.reversion.mariageMinAns} ans de mariage. Un remariage met fin au droit.
           </Reponse>
           <p>
-            Le PACS et le concubinage n'ouvrent pas droit à la réversion. La CAVEC propose aussi une cotisation facultative du conjoint, qui permet une réversion à 100 % pour les années concernées. L'âge d'ouverture du droit à la réversion de base (les guides de la CAVEC consultés ne donnent pas la même indication) et le plafond de ressources ne sont pas indiqués ici : ils sont à vérifier dans le guide de la réversion de la CAVEC, selon la situation.
+            Le PACS et le concubinage ne donnent aucun droit à la réversion. Les couples mariés peuvent verser une cotisation facultative du conjoint, qui porte la réversion à 100 % pour les années concernées. Nous n'indiquons ni l'âge minimal pour la réversion de base, car les guides de la CAVEC ne donnent pas tous la même indication, ni le plafond de ressources. Les deux sont à demander à la caisse.
           </p>
 
-          <h2 id="societe">Société d'expertise comptable : quel effet sur la retraite ?</h2>
+          <h2 id="societe">Associé d'une société d'expertise comptable : qu'est-ce qui change ?</h2>
           <Reponse>
-            Exercer en société d'expertise comptable ne supprime pas l'affiliation à la CAVEC, mais peut changer l'assiette des cotisations et donc des droits. La répartition entre rémunération et dividendes, et le statut de l'associé, modifient la base de cotisation. Ce point est à examiner avec la caisse et son expert-comptable.
+            Vous restez affilié à la CAVEC, mais vos cotisations ne portent plus forcément sur la même somme. La forme de la société, le statut social de l'associé et le partage entre rémunération et dividendes modifient l'assiette, donc les points acquis. Faites confirmer votre assiette par la caisse avant de changer votre rémunération.
           </Reponse>
           <p>
-            La CAVEC a indiqué qu'une nouvelle assiette s'applique en {C.annee} pour les associés gérants majoritaires, fondée sur la rémunération et complétée par les dividendes, selon son actualité du 6 mai {C.annee}. Cette assiette est présentée ici de façon générale : sa formulation exacte est à lire dans l'actualité de la CAVEC. Le détail dépend de la forme de la société et du statut social. La valorisation d'un droit de présentation à la cession et les spécificités des commissaires aux comptes ne sont pas détaillées, faute de source de la CAVEC. Les mécanismes généraux (SELARL, SASU, EURL) sont traités dans <LienPL slug="societe-exercice-selarl-sasu-retraite" />.
+            Pour les associés gérants majoritaires, une nouvelle assiette s'applique en {C.annee} : elle part de la rémunération et y ajoute les dividendes, selon l'actualité de la CAVEC du 6 mai {C.annee}, à lire pour la formule exacte. Un gérant qui se versait peu de rémunération et beaucoup de dividendes a donc intérêt à refaire son calcul. Les règles des SELARL, SASU et EURL sont dans <LienPL slug="societe-exercice-selarl-sasu-retraite" />. Faute de source de la CAVEC, nous ne traitons ni la valeur du droit de présentation lors d'une cession, ni les particularités des commissaires aux comptes.
           </p>
 
-          <h2 id="epargne">Quelles pistes d'épargne étudier en complément ?</h2>
+          <h2 id="epargne">Où placer l'épargne de complément ?</h2>
           <Reponse>
-            Selon la situation, un expert-comptable peut étudier le plan d'épargne retraite individuel, l'assurance-vie, l'immobilier ou l'épargne détenue dans sa société. Chaque support a ses contreparties : blocage pour le PER, fiscalité de sortie, frais, risque de perte en capital. Le Madelin n'est plus souscriptible depuis le 1er octobre 2020.
+            Sur un PER si vous êtes fortement imposé et que l'argent peut rester bloqué, sur une assurance-vie si vous voulez pouvoir le reprendre, dans l'immobilier ou dans votre société. Tous comportent des frais, un impôt et, selon les supports, un risque de perte. Le Madelin n'est plus souscriptible depuis le 1er octobre 2020.
           </Reponse>
           <Tableau
-            legende="Panorama général des pistes (informatif, hors recommandation)"
-            colonnes={["Piste", "Ce qu'elle permet", "Contreparties à examiner"]}
+            legende="Quatre façons d'épargner à côté de la CAVEC"
+            colonnes={["Solution", "Intérêt", "Limites"]}
             lignes={[
               ["PER individuel", "Versements en principe déductibles du revenu imposable dans des plafonds ; sortie en capital ou en rente", "Épargne bloquée jusqu'à la retraite sauf cas de déblocage prévus par la loi ; imposition à la sortie ; frais et risque de perte en capital sur les unités de compte"],
-              ["Assurance-vie", "Enveloppe souple avec un cadre fiscal et successoral spécifique", "Pas de déduction à l'entrée ; frais ; capital non garanti sur les unités de compte ; fiscalité des gains au rachat"],
-              ["Immobilier (SCPI, LMNP…)", "Diversification patrimoniale, revenus potentiels", "Illiquidité, vacance, frais, fiscalité, risque de perte en capital"],
-              ["Épargne en société", "Selon la structure, loger une partie de l'épargne dans la société", "Fiscalité et traitement social spécifiques ; dépend du statut de l'associé"],
+              ["Assurance-vie", "Argent disponible, avec un régime fiscal et successoral propre", "Pas de déduction à l'entrée ; frais ; capital non garanti sur les unités de compte ; fiscalité des gains au rachat"],
+              ["Immobilier (SCPI, LMNP…)", "Des loyers possibles, sur un autre marché que les actions", "Illiquidité, vacance, frais, fiscalité, risque de perte en capital"],
+              ["Épargne en société", "Garder une partie de l'épargne dans la société, si sa forme s'y prête", "Fiscalité et traitement social spécifiques ; dépend du statut de l'associé"],
             ]}
           />
           <p>
-            Les cotisations obligatoires à la CAVEC sont des charges professionnelles ; l'épargne volontaire est un sujet distinct, avec ses propres plafonds. Les règles du PER pour les indépendants sont présentées dans <LienPL slug="per-madelin-liberaux" />, et notre guide <Link to="/guide/retraite-independants-per-ou-madelin">PER ou Madelin pour un indépendant</Link> précise le sort d'un ancien contrat. Une simulation indicative est possible avec le <Link to="/simulateur-retraite">simulateur retraite</Link>.
+            Les cotisations à la CAVEC passent en charges professionnelles. L'épargne volontaire a ses propres plafonds de déduction, présentés dans <LienPL slug="per-madelin-liberaux" />. Si vous avez un ancien contrat, notre guide <Link to="/guide/retraite-independants-per-ou-madelin">PER ou Madelin pour un indépendant</Link> explique ce que vous pouvez en faire. Et pour savoir combien épargner, partez du <Link to="/simulateur-retraite">simulateur retraite</Link>.
           </p>
 
-          <h2 id="cabinet">Quel lien avec la cession du cabinet ?</h2>
+          <h2 id="cabinet">Peut-on compter sur la vente du cabinet ?</h2>
           <Reponse>
-            Le produit d'une cession de cabinet peut compléter les revenus de retraite, mais il reste incertain : il dépend d'un repreneur, du mode de transmission, de la valorisation et de la fiscalité. Il est prudent de ne pas le compter comme acquis dans une estimation de pension et de l'examiner séparément.
+            Pas entièrement. Le prix dépend du repreneur, de la valeur retenue, de la façon de transmettre et de l'impôt sur la plus-value. Tant que rien n'est signé, mieux vaut calculer votre retraite sans cette somme, puis regarder à part ce qu'elle pourrait ajouter. Une vente retardée d'un an ne doit pas bloquer votre départ.
           </Reponse>
           <p>
-            La cession (de clientèle ou de titres), l'intégration d'un collaborateur ou un retrait progressif ont des effets sur l'imposition, la période de cumul éventuelle et la date de départ. Ces points relèvent de conseils juridiques et fiscaux spécialisés. Les principes généraux sont exposés dans <LienPL slug="transmission-cabinet-patientele-retraite" />.
+            Vendre la clientèle ou les titres, faire entrer un collaborateur au capital, se retirer par étapes : chaque choix joue sur l'impôt, sur la date de départ et sur la période de cumul. Faites-les examiner par un avocat ou un confrère fiscaliste. Les principes sont dans <LienPL slug="transmission-cabinet-patientele-retraite" />.
           </p>
 
           <ARetenir
             points={[
-              `Le régime de base (${fr(C.base.tauxT1)} % jusqu'à ${euros(C.pass)}, puis ${fr(C.base.tauxT2)} %) est complété par une retraite en points à cotisation forfaitaire par classe : le choix de classe pèse sur le coût et sur les droits.`,
-              "Les valeurs du point et les classes sont fixées chaque année par la CAVEC : les exemples chiffrés sont arithmétiques, pas des projections.",
-              "Le rendement affiché par la CAVEC est un indicateur de gestion, programmé à la baisse : il n'est pas garanti pour le cotisant.",
-              "Toute épargne complémentaire a ses contreparties (blocage, fiscalité, frais, risque de perte en capital) et dépend de la situation de chacun.",
+              "Votre classe dépend du revenu de l'année précédente. Une classe plus haute coûte plus cher et donne plus de points, à un prix du point presque identique.",
+              "Le rendement de la complémentaire doit baisser d'ici dix ans : les points achetés demain rapporteront un peu moins, à cotisation égale.",
+              `La complémentaire est à taux plein à ${C.complAgeTauxPlein} ans, la base à ${C.ageTauxPleinAuto} ans si les trimestres manquent.`,
             ]}
           />
           <EncadreConformitePL />

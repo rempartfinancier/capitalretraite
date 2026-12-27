@@ -7,7 +7,7 @@ export default {
   h1: "Retraite d'un cadre : Agirc-Arrco, points et épargne à prévoir",
   label: "Retraite d'un cadre",
   resume:
-    "Retraite de base plafonnée, points Agirc-Arrco des tranches 1 et 2, tranche C historique, ordres de grandeur illustratifs et leviers d'épargne pour un cadre du privé.",
+    "Une base plafonnée, des points Agirc-Arrco qui font la différence : comment ils se calculent, ce que devient la tranche C et quelle part du salaire un cadre garde à la retraite.",
   datePublished: "2026-12-06",
   faq: [
     {
@@ -24,15 +24,15 @@ export default {
     },
     {
       q: "Comment connaître mon nombre de points ?",
-      a: "Le relevé de carrière et de points est disponible sur l'espace personnel d'info-retraite.fr ou sur celui de l'Agirc-Arrco. Il détaille les points par année et par tranche. Il est utile de le vérifier régulièrement pour repérer une année manquante.",
+      a: "Le relevé de carrière et de points est disponible sur l'espace personnel d'info-retraite.fr ou sur celui de l'Agirc-Arrco. Il détaille les points par année et par tranche. Vérifiez-le de temps en temps : une année manquante se corrige plus facilement tôt que tard.",
     },
     {
       q: "L'épargne retraite est-elle obligatoire pour un cadre ?",
-      a: "Non. Seuls les régimes de base et complémentaire sont obligatoires. Une épargne complémentaire (PER, assurance-vie, immobilier) est un choix personnel, qui dépend de l'écart attendu entre pension et train de vie, de l'horizon et de la tolérance au risque.",
+      a: "Non. Seuls les régimes de base et complémentaire sont obligatoires. Épargner en plus (PER, assurance-vie, immobilier) reste votre choix. Il dépend de l'écart entre votre future pension et votre train de vie, du temps qui vous reste et du risque que vous acceptez.",
     },
     {
       q: "Un taux de remplacement de 70 % est-il garanti ?",
-      a: "Non. Le taux de remplacement dépend de la carrière, des salaires, de l'âge de départ et des paramètres futurs des régimes, qui évoluent. Les montants d'une page comme celle-ci sont des ordres de grandeur illustratifs, jamais une promesse de pension.",
+      a: "Non. Il dépend de la carrière, des salaires, de l'âge de départ et de règles qui changeront encore. En général, plus le salaire dépasse le plafond de la Sécurité sociale, plus ce taux baisse. Les montants de cette page illustrent un calcul et ne promettent aucune pension.",
     },
     {
       q: "Les cadres dirigeants ont-ils des règles différentes ?",

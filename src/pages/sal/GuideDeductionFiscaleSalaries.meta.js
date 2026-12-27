@@ -7,7 +7,7 @@ export default {
   h1: "Déduire ses versements retraite quand on est salarié",
   label: "Déduction fiscale du salarié",
   resume:
-    "Plafond de déduction du PER d'un salarié, reports, plafond du couple, effet de l'abondement et des cotisations obligatoires, case 6NS et rôle de la tranche marginale.",
+    "Combien un salarié peut déduire en versant sur un PER, ce que l'employeur a déjà utilisé du plafond, les reports, la case 6NS et les cas où il vaut mieux ne pas déduire.",
   datePublished: "2026-12-06",
   faq: [
     {
@@ -20,11 +20,11 @@ export default {
     },
     {
       q: "Peut-on reporter un plafond de déduction non utilisé ?",
-      a: "Oui. Le plafond non utilisé se reporte sur les années suivantes : trois ans pour les plafonds de 2023 à 2025, cinq ans à partir de celui de 2026 d'après les textes vus. Le plafond de l'année est consommé en premier, puis le plus ancien reportable (CGI, art. 163 quatervicies).",
+      a: "Oui. Le plafond non utilisé se reporte sur les années suivantes : trois ans pour les plafonds de 2023 à 2025, cinq ans à partir de celui de 2026, selon les textes en vigueur. Le plafond de l'année est consommé en premier, puis le plus ancien reportable (CGI, art. 163 quatervicies).",
     },
     {
       q: "Un couple peut-il mutualiser ses plafonds de déduction ?",
-      a: "Oui, pour les époux et partenaires de Pacs soumis à imposition commune, sur option à la déclaration : chacun peut utiliser tout ou partie du plafond de l'autre. Cela permet d'absorber un versement supérieur au plafond individuel, selon la situation de chaque membre du couple (Service-public F34982).",
+      a: "Oui, pour les époux et partenaires de Pacs soumis à imposition commune, sur option à la déclaration : chacun peut utiliser tout ou partie du plafond de l'autre. C'est utile quand l'un veut verser plus que son propre plafond et que l'autre n'a pas rempli le sien (Service-public F34982).",
     },
     {
       q: "Faut-il obligatoirement déduire ses versements du revenu imposable ?",
@@ -32,11 +32,11 @@ export default {
     },
     {
       q: "Où déclarer les versements déduits dans la déclaration de revenus ?",
-      a: "Sur la déclaration annuelle, dans la case 6NS pour le titulaire du plan (6NT pour le conjoint, 6NU pour une personne à charge), à partir des montants versés dans l'année. Le détail pas à pas est traité dans le guide dédié à la déclaration des versements PER (impots.gouv.fr).",
+      a: "Sur la déclaration annuelle, dans la case 6NS pour le titulaire du plan (6NT pour le conjoint, 6NU pour une personne à charge), à partir des montants versés dans l'année. Vérifiez les montants préremplis avant de valider (impots.gouv.fr).",
     },
     {
       q: "La déduction à l'entrée est-elle un gain d'impôt définitif ?",
-      a: "Non. C'est un report d'imposition : les sommes déduites sont taxées à la sortie, au barème de l'impôt sur le revenu pour le capital, avec un taux qui dépendra de la situation du retraité. L'intérêt varie donc selon l'écart entre la tranche marginale d'aujourd'hui et celle de la retraite.",
+      a: "Non. C'est un report d'imposition : les sommes déduites sont taxées à la sortie, au barème de l'impôt sur le revenu pour le capital, avec un taux qui dépendra de la situation du retraité. Vous y gagnez surtout si votre tranche marginale est plus basse à la retraite qu'aujourd'hui.",
     },
     {
       q: "Jusqu'à quel âge les versements restent-ils déductibles ?",

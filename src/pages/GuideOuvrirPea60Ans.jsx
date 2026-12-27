@@ -91,11 +91,11 @@ export default function GuideOuvrirPea60Ans() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · PEA</span>
+          <span className="eyebrow">PEA</span>
           <h1>Ouvrir un PEA à 60 ans ou plus : est-ce encore utile ?</h1>
           <p className="sub">
-            Pas d'âge limite, mais un seuil de {delai} ans qui change tout : quand l'ouverture a un
-            sens, comment ouvrir, quels plafonds, et un exemple chiffré. Mis à jour en {maj}.
+            Oui, si vous pouvez laisser l'argent investi au moins {delai} ans. Nous détaillons les
+            règles, les étapes et un exemple chiffré à {H.ageOuverture} ans. Mis à jour en {maj}.
           </p>
         </div>
       </section>
@@ -103,15 +103,13 @@ export default function GuideOuvrirPea60Ans() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> on peut ouvrir un PEA à tout âge à partir de {ageMin} ans :
-              aucun âge maximum n'existe. L'enjeu est ailleurs : l'exonération d'impôt sur le
-              revenu sur les gains ne joue qu'après {delai} ans, et un retrait avant ce seuil
-              clôture en principe le plan. Ouvert à {H.ageOuverture} ans, un PEA atteint ce seuil à{" "}
-              {H.ageOuverture + delai} ans. Dans l'exemple de ce guide, le même gain de{" "}
-              {euros(gainsPlan)} supporte {euros(totalPeaApres)} de prélèvements dans un PEA de plus de{" "}
-              {delai} ans, contre {euros(totalCto)} sur un compte-titres ordinaire, sans que cela
-              préjuge d'aucun rendement. L'intérêt dépend donc de l'horizon, du risque que vous
-              acceptez et de vos frais.
+              <strong>L'essentiel :</strong> on peut ouvrir un PEA à tout âge à partir de {ageMin} ans,
+              sans âge maximum. Les gains ne sont exonérés d'impôt sur le revenu qu'après {delai} ans,
+              et un retrait avant ce seuil clôture en principe le plan. Ouvert à {H.ageOuverture} ans,
+              un PEA atteint ce seuil à {H.ageOuverture + delai} ans. Dans notre exemple, un gain de{" "}
+              {euros(gainsPlan)} supporte alors {euros(totalPeaApres)} de prélèvements, contre{" "}
+              {euros(totalCto)} sur un compte-titres ordinaire. Ouvrez-en un si vous n'aurez pas besoin
+              de l'argent avant, si vous acceptez qu'il puisse baisser et si les frais sont bas.
             </p>
           </div>
 
@@ -119,57 +117,57 @@ export default function GuideOuvrirPea60Ans() {
             <strong>Sommaire</strong>
             <ol>
               <li><a href="#age">Y a-t-il un âge limite pour ouvrir un PEA ?</a></li>
-              <li><a href="#horizon">Pourquoi l'horizon de {delai} ans est-il décisif à 60 ans ?</a></li>
-              <li><a href="#existant">J'ai déjà un PEA, ou je l'ai ouvert avant : que change la date ?</a></li>
+              <li><a href="#horizon">Pourquoi faut-il attendre {delai} ans ?</a></li>
+              <li><a href="#existant">Et si vous avez déjà un PEA ?</a></li>
               <li><a href="#etapes">Comment ouvrir un PEA, étape par étape ?</a></li>
-              <li><a href="#plafonds">Quels plafonds, et le PEA-PME ?</a></li>
+              <li><a href="#plafonds">Quels plafonds pour le PEA et le PEA-PME ?</a></li>
               <li><a href="#exemple">Un exemple chiffré à 62 ans</a></li>
               <li><a href="#sortie">Retraits, rente, décès : que prévoir ?</a></li>
               <li><a href="#choisir">Comment choisir l'établissement ?</a></li>
-              <li><a href="#documents">Documents, délais et check-list</a></li>
-              <li><a href="#tableau">Quand ça vaut le coup, quand éviter</a></li>
-              <li><a href="#pieges">Pièges fréquents</a></li>
+              <li><a href="#documents">Documents, délais et points à vérifier</a></li>
+              <li><a href="#tableau">Pour qui, et pour qui pas</a></li>
+              <li><a href="#pieges">Erreurs fréquentes</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Notre avis</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Prenons un cas composite, sans lien avec une personne réelle : un retraité de{" "}
-            {H.ageOuverture} ans qui a sous la main une somme issue de la vente d'un bien et se dit
-            que « l'âge est passé » pour un PEA. Il a pourtant, selon son projet, plusieurs
-            années devant lui, et un compte-titres ordinaire taxe chaque gain à chaque vente. La
-            question n'est pas « ai-je l'âge ? » mais « puis-je laisser cet argent investi au
-            moins {delai} ans, en acceptant les variations ? ».
+            Imaginons un retraité de {H.ageOuverture} ans qui vient de vendre un bien et se dit que
+            « l'âge est passé » pour un PEA. Selon ses projets, il a pourtant plusieurs années
+            devant lui, et un compte-titres ordinaire taxe chaque gain à chaque vente. Son âge
+            compte moins que la réponse à cette question : peut-il laisser cet argent investi au
+            moins {delai} ans, et le voir varier sans s'affoler ?
           </p>
           <p>
-            Pour les aspects de choix d'un courtier ou d'une banque, voir{" "}
-            <a href="/guide/pea-en-ligne-comment-choisir-pour-la-retraite">notre guide du PEA en ligne</a> ;
-            pour les retraits et la rente,{" "}
-            <a href="/guide/sortir-du-pea-a-la-retraite-retrait-rente">le guide sur la sortie du PEA</a> ;
-            pour les limites de l'enveloppe,{" "}
-            <a href="/guide/inconvenients-du-pea">les inconvénients du PEA</a>. Ici, l'angle est
-            celui de la décision : ouvrir ou non, passé 60 ans.
+            Cette page vous aide à décider s'il faut ouvrir un PEA passé 60 ans. Si c'est déjà
+            décidé, passez au choix de l'établissement avec{" "}
+            <a href="/guide/pea-en-ligne-comment-choisir-pour-la-retraite">notre guide du PEA en ligne</a>.
+            Les retraits et la rente sont traités dans{" "}
+            <a href="/guide/sortir-du-pea-a-la-retraite-retrait-rente">le guide sur la sortie du PEA</a>,
+            et les défauts du produit dans{" "}
+            <a href="/guide/inconvenients-du-pea">les inconvénients du PEA</a>.
           </p>
 
           <h2 id="age">Y a-t-il un âge limite pour ouvrir un PEA ?</h2>
           <p>
             Non. Il faut être majeur ({ageMin} ans), avoir son domicile fiscal en France, et ne détenir
             qu'un seul PEA classique (un PEA-PME peut s'y ajouter). Aucun âge maximum n'est
-            prévu, et être déjà retraité n'empêche pas d'ouvrir un plan. Sur le plan juridique, rien
-            ne change à 60, 65 ou 70 ans ; ce sont l'horizon, la tolérance au risque et la
-            transmission qui pèsent.
+            prévu, et être déjà retraité n'empêche pas d'ouvrir un plan. Les règles sont les mêmes à
+            60, 65 ou 70 ans. Avec l'âge, il faut surtout regarder de plus près quand vous aurez
+            besoin de l'argent, quelle baisse vous pouvez supporter et ce que vous voulez
+            transmettre.
           </p>
 
-          <h2 id="horizon">Pourquoi l'horizon de {delai} ans est-il décisif à 60 ans ?</h2>
+          <h2 id="horizon">Pourquoi faut-il attendre {delai} ans ?</h2>
           <p>
-            L'avantage fiscal du PEA tient à l'ancienneté : après {delai} ans, les gains ne
-            supportent plus d'impôt sur le revenu, mais seulement des prélèvements sociaux. Avant ce
+            Parce que l'avantage fiscal vient avec l'ancienneté du plan. Après {delai} ans, les gains
+            supportent seulement les prélèvements sociaux, sans impôt sur le revenu. Avant ce
             seuil, un retrait entraîne en principe la clôture du plan, avec imposition des gains,
             sauf cas de déblocage prévus par la loi (par exemple licenciement, invalidité ou mise à
             la retraite anticipée du titulaire ou de son conjoint). Le
-            tableau montre à quel âge le seuil tombe selon l'âge d'ouverture.
+            tableau indique à quel âge vous atteindrez ce seuil.
           </p>
           <div className="table-scroll">
             <table>
@@ -177,7 +175,7 @@ export default function GuideOuvrirPea60Ans() {
                 <tr>
                   <th>Âge à l'ouverture</th>
                   <th>Seuil de {delai} ans atteint à</th>
-                  <th>Lecture</th>
+                  <th>Ce que cela implique</th>
                 </tr>
               </thead>
               <tbody>
@@ -187,8 +185,8 @@ export default function GuideOuvrirPea60Ans() {
                     <td>{a + delai} ans</td>
                     <td>
                       {a + delai <= 70
-                        ? "Horizon cohérent avec une retraite active, si l'argent n'est pas nécessaire avant"
-                        : "Horizon plus long : poche à proportionner, sans attendre l'échéance pour la liquidité"}
+                        ? "Adapté à une retraite active, si l'argent n'est pas nécessaire avant"
+                        : "N'y mettez qu'une partie de votre épargne, et gardez le reste disponible ailleurs"}
                     </td>
                   </tr>
                 ))}
@@ -196,23 +194,23 @@ export default function GuideOuvrirPea60Ans() {
             </table>
           </div>
           <p>
-            Cela ne dit pas qu'il faut attendre {delai} ans pour utiliser l'argent : on peut
-            retirer plus tôt, au prix de la clôture et de la fiscalité des gains (exemple chiffré
-            plus bas). Cela dit que la partie des fonds qu'on n'utilisera pas avant {delai} ans est
-            celle qui profite pleinement du PEA.
+            L'argent n'est pas bloqué pour autant. Vous pouvez le retirer plus tôt, mais le plan est
+            alors clôturé et les gains imposés (exemple chiffré plus bas). Mettez donc dans le PEA
+            la somme dont vous n'aurez pas besoin avant {delai} ans, et le reste ailleurs.
           </p>
 
-          <h2 id="existant">J'ai déjà un PEA, ou je l'ai ouvert avant : que change la date ?</h2>
+          <h2 id="existant">Et si vous avez déjà un PEA ?</h2>
           <p>
-            L'ancienneté se compte à partir de la date du premier versement sur le plan, et
-            elle est conservée en cas de transfert vers un autre établissement. Si vous avez déjà un
-            PEA de plus de {delai} ans, inutile d'en ouvrir un second : il est interdit, et le plan
-            existant permet de nouveaux versements dans la limite du plafond. Si vous n'en avez pas,
-            ouvrir maintenant fait démarrer le décompte. Un PEA-PME, plan distinct, a sa propre
-            date d'ouverture. Depuis la loi Pacte de 2019, un retrait partiel après {delai} ans ne
-            ferme plus le plan et n'empêche plus de nouveaux versements ; seul un retrait total le
-            clôture. Voir aussi{" "}
-            <a href="/guide/transferer-son-pea-procedure-frais">le transfert de PEA</a>.
+            Gardez-le. En ouvrir un second est interdit, et vous pouvez continuer à verser sur
+            l'ancien dans la limite du plafond. L'ancienneté se compte à partir du premier versement :
+            un vieux PEA presque vide a donc de la valeur s'il a déjà plus de {delai} ans. S'il est
+            trop cher, changez d'établissement sans perdre cette date grâce au{" "}
+            <a href="/guide/transferer-son-pea-procedure-frais">transfert de PEA</a>.
+          </p>
+          <p>
+            Depuis la loi Pacte de 2019, un retrait partiel après {delai} ans ne ferme plus le plan et
+            n'empêche plus de nouveaux versements ; seul un retrait total le clôture. Le PEA-PME est
+            un plan distinct, avec sa propre date d'ouverture.
           </p>
 
           <h2 id="etapes">Comment ouvrir un PEA, étape par étape ?</h2>
@@ -222,7 +220,7 @@ export default function GuideOuvrirPea60Ans() {
               personne.
             </li>
             <li>
-              <strong>Définir l'horizon et le montant</strong> : la somme qui ne servira pas avant{" "}
+              <strong>Fixer le montant</strong> : la somme qui ne servira pas avant{" "}
               {delai} ans, en gardant votre réserve de précaution à part.
             </li>
             <li>
@@ -245,24 +243,24 @@ export default function GuideOuvrirPea60Ans() {
             </li>
           </ol>
 
-          <h2 id="plafonds">Quels plafonds, et le PEA-PME ?</h2>
+          <h2 id="plafonds">Quels plafonds pour le PEA et le PEA-PME ?</h2>
           <p>
             Le PEA classique est plafonné à {euros(plafond)} de versements, hors gains. Le PEA-PME
             dispose d'un plafond propre, avec un plafond cumulé de {euros(plafondCumule)} pour les
             deux plans, soit au moins {euros(plafondPme)} de capacité supplémentaire une fois le PEA
             classique rempli. Le PEA-PME est investi
             dans des petites et moyennes entreprises : le risque est plus élevé et la liquidité des
-            titres plus faible. À 60 ans ou plus, il ne se justifie, s'il se justifie, que pour une
-            petite part de l'ensemble.
+            titres plus faible. À 60 ans ou plus, réservez-lui au mieux une petite part de votre
+            épargne. Beaucoup peuvent s'en passer.
           </p>
 
           <h2 id="exemple">Un exemple chiffré à {H.ageOuverture} ans</h2>
           <div className="note">
             <p>
-              Exemple illustratif, composite : un PEA ouvert à {H.ageOuverture} ans, alimenté de{" "}
-              {euros(H.versements)} au total. Les valeurs du plan ({euros(H.valeurAvant5Ans)} à 4 ans,{" "}
-              {euros(H.valeurApres5Ans)} à {delai} ans) sont des hypothèses de calcul : elles ne
-              traduisent ni un rendement attendu ni une projection. Les taux sont ceux de{" "}
+              Exemple fictif : un PEA ouvert à {H.ageOuverture} ans, sur lequel{" "}
+              {euros(H.versements)} ont été versés au total. Nous supposons qu'il vaut{" "}
+              {euros(H.valeurAvant5Ans)} à 4 ans et {euros(H.valeurApres5Ans)} à {delai} ans, pour les
+              besoins du calcul, sans que ce soit un rendement attendu. Les taux sont ceux de{" "}
               {maj} : {pct(tauxPS)} de prélèvements sociaux et {pct(tauxIR)} d'impôt sur le revenu
               avant {delai} ans.
             </p>
@@ -304,20 +302,20 @@ export default function GuideOuvrirPea60Ans() {
             </table>
           </div>
           <p>
-            L'écart fiscal entre C et le PEA est de {euros(ecartFiscal)} dans cet exemple. Il ne
-            compte que si les frais ne le grignotent pas : des droits de garde au plafond légal
+            Le PEA fait économiser {euros(ecartFiscal)} de prélèvements par rapport au compte-titres.
+            Les frais peuvent en reprendre l'essentiel. Des droits de garde au plafond légal
             de {pct(gardeMaxPct)} par an sur {euros(H.versements)} coûtent {euros(de(H.versements, gardeMaxPct))} par an,
-            soit {euros(gardeCumulMax)} sur {delai} ans à encours constant. Le solde tombe alors à{" "}
-            {euros(solde)}. Avec des frais de garde nuls, l'écart est entier ; avec des gains plus
-            faibles, voire négatifs, l'avantage disparaît et la perte en capital reste possible.
-            D'où l'importance de comparer les frais avant d'ouvrir.
+            soit {euros(gardeCumulMax)} sur {delai} ans à encours constant, et il ne reste que{" "}
+            {euros(solde)} d'avantage. Choisissez donc un établissement sans droits de garde si vous
+            le pouvez. Avec des gains plus faibles, l'économie se réduit ; si le plan est en perte,
+            elle disparaît et vous avez perdu une partie du capital.
           </p>
 
           <h2 id="sortie">Retraits, rente, décès : que prévoir ?</h2>
           <ul>
             <li>
-              <strong>Retraits après {delai} ans</strong> : possibles par fractions, sans clôture,
-              avec versements possibles ensuite (exemple A).
+              <strong>Retraits après {delai} ans</strong> : vous retirez ce que vous voulez, sans
+              fermer le plan, et vous pouvez encore verser ensuite (exemple A).
             </li>
             <li>
               <strong>Rente viagère</strong> : seul un PEA ouvert auprès d'un assureur (PEA
@@ -326,7 +324,8 @@ export default function GuideOuvrirPea60Ans() {
               premier versement ({fractionRente} % si la rente débute {trancheRvto.libelle}), supporte les
               prélèvements sociaux. Avec le
               taux de conversion indicatif de {pct(tauxConversion)} à 65 ans, {euros(H.valeurApres5Ans)} donneraient
-              environ {euros(renteAnnuelle)} par an, sans garantie et sans capital transmissible.
+              environ {euros(renteAnnuelle)} par an. Le taux n'est pas garanti et le capital ne se
+              transmet plus.
             </li>
             <li>
               <strong>Décès</strong> : le PEA est clôturé et sa valeur entre dans la succession ;
@@ -337,20 +336,22 @@ export default function GuideOuvrirPea60Ans() {
 
           <h2 id="choisir">Comment choisir l'établissement ?</h2>
           <p>
-            Quatre postes comptent : les frais de courtage par ordre, les droits de garde (plafonnés
+            Demandez la grille tarifaire écrite et regardez d'abord les droits de garde, plafonnés
             par la loi à {pct(gardeMaxPct)} par an de la valeur du plan, plus un forfait selon les
-            lignes), les frais de transfert et de clôture, et l'étendue des titres accessibles. Les
-            frais d'ouverture sont de l'ordre de {euros(fraisOuvertureMax)} au plus. Comparez la
-            grille tarifaire écrite, pas la publicité. Un PEA en gestion pilotée coûte plus cher mais
-            évite de choisir soi-même les titres : à peser selon votre goût pour le suivi. Voir{" "}
-            <a href="/guide/pea-banque-ou-courtier">banque ou courtier</a>.
+            lignes. Comparez ensuite les frais de courtage par ordre, les frais de transfert et de
+            clôture, et le choix de titres proposé. Les frais d'ouverture, de l'ordre
+            de {euros(fraisOuvertureMax)} au plus, ne doivent pas décider pour vous. La gestion pilotée
+            coûte plus cher ; elle se justifie si vous ne voulez pas choisir vos titres vous-même.
+            Pour aller plus loin, lisez{" "}
+            <a href="/guide/pea-banque-ou-courtier">PEA : banque ou courtier</a>.
           </p>
 
-          <h2 id="documents">Documents, délais et check-list</h2>
+          <h2 id="documents">Documents, délais et points à vérifier</h2>
           <p>
-            Pièce d'identité, justificatif de domicile, RIB, et, selon l'établissement, un avis
-            d'imposition pour justifier du domicile fiscal. L'ouverture en ligne prend en général de
-            quelques jours à quelques semaines. Avant de signer :
+            Préparez une pièce d'identité, un justificatif de domicile, un RIB et, selon
+            l'établissement, un avis d'imposition pour justifier du domicile fiscal. L'ouverture en
+            ligne prend en général de quelques jours à quelques semaines. Avant de signer, vérifiez
+            chaque point :
           </p>
           <ul>
             <li>Je n'ai pas déjà de PEA classique.</li>
@@ -361,7 +362,7 @@ export default function GuideOuvrirPea60Ans() {
             <li>J'ai prévu comment transmettre : le PEA est clôturé au décès.</li>
           </ul>
 
-          <h2 id="tableau">Quand ça vaut le coup, quand éviter</h2>
+          <h2 id="tableau">Pour qui, et pour qui pas</h2>
           <div className="table-scroll">
             <table>
               <thead>
@@ -395,14 +396,14 @@ export default function GuideOuvrirPea60Ans() {
             </table>
           </div>
 
-          <h2 id="pieges">Pièges fréquents</h2>
+          <h2 id="pieges">Erreurs fréquentes</h2>
           <ul>
             <li>
-              <strong>Croire qu'il est « trop tard »</strong> : aucun âge limite n'existe, seul
-              l'horizon compte.
+              <strong>Croire qu'il est « trop tard »</strong>, alors qu'aucun âge limite n'existe.
             </li>
             <li>
-              <strong>Ouvrir un second PEA</strong> : c'est interdit.
+              <strong>Ouvrir un second PEA</strong> en oubliant celui qui dort dans une autre banque :
+              c'est interdit.
             </li>
             <li>
               <strong>Retirer avant {delai} ans</strong> sans mesurer la clôture et l'impôt sur les
@@ -412,11 +413,10 @@ export default function GuideOuvrirPea60Ans() {
               <strong>Choisir sur la publicité</strong> sans lire les frais de garde.
             </li>
             <li>
-              <strong>Surestimer l'avantage fiscal</strong> : il ne s'applique qu'aux gains, qui ne
-              sont pas garantis.
+              <strong>Surestimer l'avantage fiscal</strong> : sans gains, il n'y a rien à exonérer.
             </li>
             <li>
-              <strong>Oublier le sort au décès</strong> : le plan est clôturé et ne transmet pas.
+              <strong>Compter sur le PEA pour transmettre</strong> : il est clôturé au décès.
             </li>
           </ul>
 
@@ -430,21 +430,21 @@ export default function GuideOuvrirPea60Ans() {
 
           <h3>Peut-on ouvrir un PEA à 65 ans ou à 70 ans ?</h3>
           <p>
-            Oui, dans les mêmes conditions. Le seuil de {delai} ans tombera alors à{" "}
-            {65 + delai} ou {70 + delai} ans : la décision tient à l'horizon, pas à l'âge.
+            Oui, dans les mêmes conditions. Vous atteindrez le seuil de {delai} ans à{" "}
+            {65 + delai} ou {70 + delai} ans. N'y placez que l'argent dont vous n'aurez pas besoin
+            d'ici là.
           </p>
 
           <h3>Un retraité peut-il ouvrir un PEA ?</h3>
           <p>
-            Oui, la retraite ne l'empêche pas. L'ouverture se fait dans les mêmes conditions, avec
-            les mêmes pièces.
+            Oui, avec les mêmes conditions et les mêmes pièces qu'un actif.
           </p>
 
           <h3>Quel est l'intérêt d'un PEA à 60 ans ?</h3>
           <p>
-            Après {delai} ans, les gains ne supportent plus d'impôt sur le revenu, seulement des
-            prélèvements sociaux. L'intérêt dépend des gains réellement réalisés, qui ne sont pas
-            garantis, et des frais.
+            Payer moins d'impôt sur des actions que vous comptez garder. Après {delai} ans, les gains
+            supportent seulement les prélèvements sociaux. Encore faut-il qu'il y ait des gains, ce
+            que rien ne garantit, et que les frais ne les absorbent pas.
           </p>
 
           <h3>Que se passe-t-il si je retire de l'argent avant 5 ans ?</h3>
@@ -456,8 +456,9 @@ export default function GuideOuvrirPea60Ans() {
 
           <h3>PEA ou assurance-vie à 60 ans : lequel choisir ?</h3>
           <p>
-            Ils ne se substituent pas : le PEA suppose des actions et un seuil de {delai} ans,
-            l'assurance-vie est plus souple et transmet mieux. Voir{" "}
+            L'assurance-vie si vous voulez surtout transmettre ou garder une part garantie : elle est
+            plus souple. Le PEA si vous voulez investir en actions pour plus de {delai} ans et
+            dépenser cet argent vous-même. Beaucoup ont intérêt à détenir les deux : voir{" "}
             <a href="/guide/pea-ou-assurance-vie">PEA ou assurance-vie</a>.
           </p>
 
@@ -469,9 +470,9 @@ export default function GuideOuvrirPea60Ans() {
 
           <h3>Le PEA peut-il me donner un revenu à la retraite ?</h3>
           <p>
-            Par retraits partiels après {delai} ans, ou par rente viagère pour un PEA « assurance ».
-            Aucun revenu n'est garanti
-            : tout dépend des marchés et de la durée.
+            Oui, par des retraits partiels après {delai} ans, ou par une rente viagère pour un PEA
+            « assurance ». Avec des retraits, rien n'est garanti : la durée de votre capital dépend
+            des marchés et des sommes que vous retirez.
           </p>
 
           <h3>Quels sont les risques d'un PEA ouvert à 60 ans ou plus ?</h3>
@@ -479,24 +480,24 @@ export default function GuideOuvrirPea60Ans() {
             Le PEA est investi en actions : sa valeur peut baisser, y compris sous le montant versé.
             Un retrait avant {delai} ans clôture en principe le plan. Les frais de garde et de
             courtage réduisent l'avantage fiscal, et le plan est clôturé au décès, sans abattement
-            successoral propre à l'enveloppe.
+            successoral particulier.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Notre avis</h2>
           <p>
-            Passé 60 ans, un PEA ne se juge pas à l'âge mais à l'horizon, aux frais et à votre
-            aptitude à supporter des variations. Dans l'exemple, ouvrir à {H.ageOuverture} ans
-            ouvre l'exonération à {H.ageOuverture + delai} ans ; si l'argent est nécessaire plus tôt, ou
-            si les frais de garde sont élevés, l'avantage fond. Le PEA gagne à être un étage d'un
-            ensemble, pas la seule enveloppe.
+            À {H.ageOuverture} ans, ouvrir un PEA nous paraît utile pour qui détient déjà des
+            actions, ou veut en acheter, et peut attendre {H.ageOuverture + delai} ans avant d'y
+            toucher. Prenez un établissement sans droits de garde et gardez une assurance-vie à côté
+            pour la partie prudente et la transmission. Si l'argent doit servir dans les deux ou
+            trois ans, laissez-le hors des actions.
           </p>
           <p>
-            Pour la vue d'ensemble, voir{" "}
-            <a href="/strategies/pea-retraite">la stratégie PEA retraite</a>,{" "}
-            <a href="/guide/meilleure-enveloppe-retraite">le comparatif des enveloppes</a> et{" "}
-            <a href="/simulateur-retraite">le simulateur de retraite</a>. Pour confronter ces pistes
-            à votre situation, le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>{" "}
-            sert à poser le cadre avant de décider.
+            Pour situer le PEA parmi les autres placements, voyez{" "}
+            <a href="/strategies/pea-retraite">le PEA pour la retraite</a> et{" "}
+            <a href="/guide/meilleure-enveloppe-retraite">notre comparatif PER, PEA et assurance-vie</a>.
+            Le <a href="/simulateur-retraite">simulateur de retraite</a> estime ce qu'il vous
+            manquera, et nous pouvons en parler lors d'un{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>.
           </p>
 
           <h2 id="aller-plus-loin">Pour aller plus loin</h2>
@@ -509,10 +510,9 @@ export default function GuideOuvrirPea60Ans() {
             <li><a href="/retraite-par-capitalisation">Retraite par capitalisation : le cadre général</a></li>
           </ul>
           <p>
-            Selon votre statut, les espaces <a href="/salaries">salariés</a>,{" "}
-            <a href="/independants">indépendants</a> et{" "}
-            <a href="/professions-liberales">professions libérales</a> situent le PEA dans une
-            préparation de retraite.
+            Nous avons aussi des guides par statut :{" "}
+            <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a>.
           </p>
 
           <h2 id="sources">Sources officielles</h2>
@@ -529,20 +529,18 @@ export default function GuideOuvrirPea60Ans() {
 
           <div className="note">
             <p>
-              Cette analyse est générale et ne constitue pas un conseil personnalisé : elle se
-              limite à une piste de réflexion à examiner cas par cas. Les règles, plafonds et taux
-              cités sont ceux en vigueur en {maj} et peuvent évoluer (en particulier le taux des
-              prélèvements sociaux selon la date d'acquisition des gains). L'exemple est un
-              composite pédagogique : les valeurs du plan sont des hypothèses de calcul, sans
-              promesse de rendement. Un PEA investi en actions présente un risque de perte en
-              capital ; les performances passées ne préjugent pas des performances futures.
+              Cette analyse est générale et ne constitue pas un conseil personnalisé. Les règles,
+              plafonds et taux cités sont ceux en vigueur en {maj} et peuvent évoluer (en particulier
+              le taux des prélèvements sociaux selon la date d'acquisition des gains). Un PEA investi
+              en actions présente un risque de perte en capital ; les performances passées ne
+              préjugent pas des performances futures.
             </p>
           </div>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Ouvrir un PEA après 60 ans se décide selon votre horizon, vos frais et votre transmission." />
+      <CtaBanner title="PEA ou assurance-vie après 60 ans ? Posez-nous la question" />
     </>
   );
 }

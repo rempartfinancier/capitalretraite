@@ -7,12 +7,12 @@ export default {
   h1: "Retraite d'un expert-comptable : CAVEC et épargne",
   label: "Retraite d'un expert-comptable : CAVEC et épargne",
   resume:
-    "Comment fonctionne la retraite d'un expert-comptable ou d'un commissaire aux comptes à la CAVEC (base, complémentaire en points par classes, prévoyance) et quelles pistes d'épargne étudier en complément.",
+    "Les neuf classes de la complémentaire CAVEC, ce que rapporte chaque point, l'âge de départ, le cumul et la réversion, pour un expert-comptable ou un commissaire aux comptes.",
   datePublished: "2026-12-05",
   faq: [
     {
       q: "Quelle caisse gère la retraite des experts-comptables ?",
-      a: "La CAVEC (Caisse d'assurance vieillesse des experts-comptables et des commissaires aux comptes) gère la retraite complémentaire propre à la profession et la prévoyance invalidité-décès. Elle assure aussi, par délégation, la gestion du régime de base des professions libérales (CNAVPL) pour ses affiliés, selon son site officiel.",
+      a: "La CAVEC, Caisse d'assurance vieillesse des experts-comptables et des commissaires aux comptes. Elle gère la complémentaire et la prévoyance invalidité-décès de la profession. Selon son site, elle s'occupe aussi, par délégation, du régime de base des professions libérales (CNAVPL) pour ses affiliés.",
     },
     {
       q: "Comment est calculée la cotisation de base d'un expert-comptable en 2026 ?",
@@ -20,19 +20,19 @@ export default {
     },
     {
       q: "Comment fonctionne la retraite complémentaire de la CAVEC ?",
-      a: "Elle fonctionne en points, avec neuf classes de cotisation (A à I) en 2026. La cotisation est forfaitaire pour chaque classe, déterminée par le revenu 2025 : de 898 € (classe A, 54 points) à 30 616 € (classe I, 1 841 points). La valeur de service du point est de 1,3850 € en 2026.",
+      a: "Votre revenu de 2025 vous place dans une classe, de A à I, qui fixe à la fois la cotisation et les points de 2026 : 898 € pour 54 points en classe A, 30 616 € pour 1 841 points en classe I. Chaque point donne 1,3850 € de pension par an à la valeur de 2026.",
     },
     {
       q: "À quel âge un expert-comptable peut-il partir à la retraite ?",
-      a: "L'âge légal du régime de base va de 62 à 64 ans selon l'année de naissance, avec 64 ans à partir de la génération 1969 et 172 trimestres pour le taux plein ; le taux plein est automatique à 67 ans. La complémentaire est à taux plein à 65 ans, avec une minoration en cas de départ plus tôt.",
+      a: "À la base, entre 62 et 64 ans selon l'année de naissance. À partir de la génération 1969, il faut 64 ans et 172 trimestres pour le taux plein, qui devient automatique à 67 ans. La complémentaire est à taux plein à 65 ans ; partir plus tôt entraîne une minoration.",
     },
     {
       q: "Peut-on cumuler retraite et activité d'expert-comptable ?",
-      a: "Oui, sous conditions. Selon la CAVEC, il faut rester inscrit à l'Ordre. Si toutes les retraites sont liquidées à taux plein, le cumul est sans plafond de revenus ; sinon les revenus d'activité sont plafonnés à un PASS. Les cotisations restent dues tant que l'inscription est maintenue. Les règles ont évolué : à confirmer auprès de la CAVEC.",
+      a: "Oui, en restant inscrit à l'Ordre et en continuant à cotiser, selon la CAVEC. Les revenus ne sont pas plafonnés si toutes vos retraites sont liquidées à taux plein ; sinon, ils sont limités à un PASS. Ces règles ont changé récemment : demandez confirmation à la caisse.",
     },
     {
       q: "Que prévoit la CAVEC en cas d'invalidité ou de décès ?",
-      a: "La CAVEC propose un régime de prévoyance en quatre classes (cotisation 2026 de 288 € à 828 € par an selon le revenu), qui prévoit un capital en cas de décès, une rente d'invalidité et des indemnités journalières (130 € par jour du 1er au 90e jour d'arrêt). Les montants dépendent de la classe.",
+      a: "Un capital en cas de décès, une rente en cas d'invalidité et des indemnités de 130 € par jour, du 1er au 90e jour d'arrêt. Il existe quatre classes, attribuées selon le revenu, pour une cotisation 2026 de 288 € à 828 € par an. Les montants dépendent de la classe.",
     },
     {
       q: "Quelle est la pension de réversion à la CAVEC ?",
@@ -40,7 +40,7 @@ export default {
     },
     {
       q: "Quelle épargne étudier en complément de la retraite CAVEC ?",
-      a: "Selon la situation, on peut étudier le plan d'épargne retraite individuel, l'assurance-vie, l'immobilier ou l'épargne logée dans la société d'expertise comptable. Chaque solution a ses contreparties : blocage, fiscalité, frais, risque de perte en capital. Le Madelin n'est plus souscriptible depuis le 1er octobre 2020.",
+      a: "Un PER si vous êtes fortement imposé et pouvez bloquer l'argent, une assurance-vie si vous voulez y garder accès, de l'immobilier, ou une épargne conservée dans la société d'expertise comptable. Regardez les frais, l'impôt et le risque de perte en capital. Le Madelin n'est plus souscriptible depuis le 1er octobre 2020.",
     },
   ],
 };

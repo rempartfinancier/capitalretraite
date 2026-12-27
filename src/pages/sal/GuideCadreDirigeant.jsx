@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../../components/Layout.jsx";
-import { ARetenir, Definition, EnBref, FaqSection, Reponse, Sommaire, Sources, Tableau } from "../../components/Contenu.jsx";
+import { Definition, EnBref, FaqSection, Reponse, Sommaire, Sources, Tableau } from "../../components/Contenu.jsx";
 import { EncadreConformiteSal, EnTeteSal, LiensSal, LienSal } from "../../components/Sal.jsx";
 import { LienInd } from "../../components/Ind.jsx";
 import { AGIRC_ARRCO as A, PER_PLAFOND as P, euros, pct } from "../../components/hypotheses.js";
@@ -23,6 +23,7 @@ const ligne = (s) => {
   const c = compl(s);
   return [euros(s), euros(b), euros(c), euros(b + c), pct(Math.round(((b + c) / s) * 100)), euros(s - b - c)];
 };
+const tauxTheorique = (s) => pct(Math.round(((base(s) + compl(s)) / s) * 100));
 const plafondDeduction = Math.round(P.multiplePassMaximum * P.pass2025 * (P.tauxRevenusActivite / 100));
 
 const sources = [
@@ -40,42 +41,42 @@ export default function GuideCadreDirigeant() {
     <>
       <EnTeteSal
         h1={meta.h1 || meta.title}
-        sub="Pourquoi la pension d'un cadre dirigeant représente une part plus faible de son dernier revenu, et quels dispositifs d'entreprise ou personnels peuvent compléter, avec leurs contreparties."
+        sub="Au-delà d'un certain salaire, ce que vous gagnez en plus n'ouvre aucun droit à la retraite. Combien il vous manquera, ce que votre entreprise a peut-être déjà prévu, et ce que vous pouvez ajouter."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            Pour un cadre dirigeant salarié, la pension de base ne tient compte que du salaire jusqu'à {euros(A.pass2026)} en {C.anneeReference}, et la complémentaire Agirc-Arrco que jusqu'à {euros(plafondT2)}. L'écart avec le dernier revenu est donc plus marqué qu'ailleurs. Des dispositifs supplémentaires (article 83, PER obligatoire, article 39) peuvent exister dans l'entreprise ; leur niveau dépend du contrat.
+            La retraite de base d'un cadre dirigeant salarié ignore tout ce qu'il gagne au-dessus de {euros(A.pass2026)} en {C.anneeReference}, et l'Agirc-Arrco s'arrête à {euros(plafondT2)}. Plus la rémunération est haute, plus la chute est forte à la retraite. Certaines entreprises la compensent en partie (article 83, PER obligatoire, article 39), à un niveau qui dépend du contrat.
           </EnBref>
           <Sommaire
             items={[
-              ["statut", "Qui est cadre dirigeant, et qui ne l'est pas ?"],
-              ["plafonds", "Pourquoi la pension plafonne-t-elle par rapport au revenu ?"],
-              ["ecart", "Quel écart entre dernier revenu et pension ?"],
-              ["supplementaire", "Quelles retraites supplémentaires d'entreprise existent ?"],
-              ["perso", "Quelle épargne personnelle comparer ?"],
-              ["fiscalite", "Comment la fiscalité des hauts revenus joue-t-elle ?"],
-              ["avant", "Que vérifier avant de décider ?"],
+              ["statut", "Cadre dirigeant ou mandataire social ?"],
+              ["plafonds", "Le salaire qui ne compte plus pour la retraite"],
+              ["ecart", "Combien il manquera à la retraite"],
+              ["supplementaire", "Article 83, article 39 : ce que l'entreprise a pu prévoir"],
+              ["perso", "Compléter par vous-même"],
+              ["fiscalite", "PER et hauts revenus : ce que l'impôt change"],
+              ["avant", "Les documents à réunir"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
           />
 
           <Definition terme="Cadre dirigeant">
-            Salarié qui, selon l'article L3111-2 du Code du travail, dispose de responsabilités importantes, d'une grande indépendance dans son emploi du temps, d'un pouvoir de décision largement autonome et d'une rémunération parmi les plus élevées de l'entreprise, sans être mandataire social.
+            selon l'article L3111-2 du Code du travail, un salarié qui a des responsabilités importantes, une grande indépendance dans son emploi du temps, un pouvoir de décision largement autonome et l'une des rémunérations les plus élevées de l'entreprise. Il n'est pas mandataire social.
           </Definition>
 
-          <h2 id="statut">Qui est cadre dirigeant, et qui ne l'est pas ?</h2>
+          <h2 id="statut">Cadre dirigeant ou mandataire social ?</h2>
           <Reponse>
-            Le cadre dirigeant est un salarié défini par le Code du travail (article L3111-2) : autonomie, pouvoir de décision, rémunération élevée. Pour la retraite, il relève du régime général et de l'Agirc-Arrco comme les autres cadres. Le président de SAS ou le gérant assimilé salarié est mandataire social : son statut est distinct.
+            Vous êtes cadre dirigeant si vous avez un contrat de travail et répondez aux critères de l'article L3111-2. Pour la retraite, vous dépendez alors du régime général et de l'Agirc-Arrco, comme tout autre cadre. Un président de SAS ou un gérant assimilé salarié est mandataire social : son statut est différent.
           </Reponse>
           <p>
-            La qualification est examinée au cas par cas par le juge et ne se déduit pas du seul intitulé du poste. Le dirigeant mandataire social, lui, est traité dans <LienInd slug="dirigeant-assimile-salarie-retraite" />. Les mécanismes communs à tous les cadres sont détaillés dans <LienSal slug="cadres-retraite-agirc-arrco-epargne" />.
+            L'intitulé du poste ne suffit pas : en cas de litige, le juge regarde la réalité des fonctions, au cas par cas. Si vous êtes mandataire social, cette page n'est pas la bonne ; lisez plutôt <LienInd slug="dirigeant-assimile-salarie-retraite" />. Et pour les règles communes à tous les cadres, points compris, voyez <LienSal slug="cadres-retraite-agirc-arrco-epargne">la retraite d'un cadre</LienSal>.
           </p>
 
-          <h2 id="plafonds">Pourquoi la pension plafonne-t-elle par rapport au revenu ?</h2>
+          <h2 id="plafonds">Le salaire qui ne compte plus pour la retraite</h2>
           <Reponse>
-            La pension de base est calculée sur un salaire retenu dans la limite du plafond de la Sécurité sociale, soit {euros(A.pass2026)} en 2026. La complémentaire attribue des points jusqu'à {A.multiplePassTranche2} plafonds, soit {euros(plafondT2)}. La part de rémunération au-delà de ces seuils n'ouvre plus de droits à pension dans ces régimes.
+            Il y a deux seuils. La pension de base ne retient votre salaire que jusqu'au plafond de la Sécurité sociale, {euros(A.pass2026)} en 2026. L'Agirc-Arrco donne des points jusqu'à {A.multiplePassTranche2} plafonds, soit {euros(plafondT2)}. Ce que vous gagnez au-dessus n'ouvre plus aucun droit à pension dans ces deux régimes.
           </Reponse>
           <Tableau
             legende={`Plafonds applicables en ${C.anneeReference} (Agirc-Arrco, circulaire 2025-16-SG-DRJ ; service-public.gouv.fr, fiches F15396 et F21552)`}
@@ -88,25 +89,25 @@ export default function GuideCadreDirigeant() {
             ]}
           />
 
-          <h2 id="ecart">Quel écart entre dernier revenu et pension ?</h2>
+          <h2 id="ecart">Combien il manquera à la retraite</h2>
           <Reponse>
-            L'écart augmente avec la rémunération, car le revenu d'activité peut dépasser nettement les tranches qui ouvrent des droits. Dans l'exemple théorique ci-dessous, la pension ne représente qu'une fraction décroissante du salaire. C'est un ordre de grandeur illustratif, non une projection ni une pension garantie.
+            Dans notre calcul, la pension représente {tauxTheorique(C.salairesIllustration[0])} d'un salaire de {euros(C.salairesIllustration[0])}, et {tauxTheorique(C.salairesIllustration[2])} d'un salaire de {euros(C.salairesIllustration[2])}. L'hypothèse est favorable : {C.dureeCarriereAnnees} ans au même salaire et au taux plein. Si votre salaire a progressé peu à peu, la part sera plus faible encore par rapport au dernier revenu.
           </Reponse>
           <Tableau
-            legende={`Ordre de grandeur théorique, annuel brut, en valeurs ${C.anneeReference} — hypothèses : salaire brut constant sur toute la carrière (parts variables et primes incluses), ${C.dureeCarriereAnnees} années de cotisation à taux plein, points valorisés à la valeur de service actuelle (${A.valeurServicePoint.toLocaleString("fr-FR", { minimumFractionDigits: 4 })} €), sans revalorisation ni prélèvements`}
+            legende={`Calcul théorique, annuel brut, en valeurs ${C.anneeReference}. Hypothèses : salaire brut constant sur toute la carrière (parts variables et primes incluses), ${C.dureeCarriereAnnees} années de cotisation à taux plein, points valorisés à la valeur de service actuelle (${A.valeurServicePoint.toLocaleString("fr-FR", { minimumFractionDigits: 4 })} €), sans revalorisation ni prélèvements`}
             colonnes={["Salaire brut annuel", "Retraite de base", "Complémentaire", "Total", "Taux théorique", "Écart annuel"]}
             lignes={C.salairesIllustration.map(ligne)}
           />
           <p>
-            La pension réelle dépend du salaire moyen des meilleures années, des trimestres validés, de l'âge de départ et des règles futures. Le <Link to="/simulateur-retraite">simulateur de retraite</Link> permet de tester d'autres hypothèses ; voir aussi <LienSal slug="pension-moyenne-taux-remplacement-salaries" />.
+            Votre pension dépendra du salaire moyen de vos meilleures années, de vos trimestres, de votre âge de départ et des règles en vigueur ce jour-là. Refaites le calcul avec vos chiffres dans le <Link to="/simulateur-retraite">simulateur de retraite</Link>, ou comparez avec les <LienSal slug="pension-moyenne-taux-remplacement-salaries">taux de remplacement officiels</LienSal>.
           </p>
 
-          <h2 id="supplementaire">Quelles retraites supplémentaires d'entreprise existent ?</h2>
+          <h2 id="supplementaire">Article 83, article 39 : ce que l'entreprise a pu prévoir</h2>
           <Reponse>
-            Deux familles existent. Les dispositifs à cotisations définies (article 83, devenu PER obligatoire) constituent un capital ou une rente selon les sommes versées. Les régimes à prestations définies (article 39) promettent un niveau de rente sous condition, mais sont fermés aux nouveaux adhérents depuis le {C.dateFermetureArticle39}.
+            Avec un article 83, devenu PER obligatoire, on sait ce qui est versé : la rente ou le capital dépend ensuite des cotisations et des placements. Avec un article 39, c'est le niveau de rente qui est promis, sous condition. Ces régimes sont fermés aux nouveaux adhérents depuis le {C.dateFermetureArticle39}.
           </Reponse>
           <Tableau
-            legende="Repères — le règlement du contrat ou du régime fait foi"
+            legende="Les trois dispositifs d'entreprise. Le règlement du contrat ou du régime fait foi."
             colonnes={["Dispositif", "Principe", "Points d'attention"]}
             lignes={[
               ["Article 83 / PER obligatoire", "Cotisations définies versées par l'entreprise, parfois par le salarié, pour une catégorie de personnel", `Contrats souscrits avant le ${C.dateLimiteArticle83} pouvant subsister ; sortie en rente par principe, déblocage anticipé limité ; valeur dépendante des supports et des frais`],
@@ -115,15 +116,15 @@ export default function GuideCadreDirigeant() {
             ]}
           />
           <p>
-            La fermeture des régimes article 39 aux nouveaux adhérents et le gel des droits résultent de l'ordonnance n° 2019-697 du 3 juillet 2019 (voir les sources) ; les droits de chaque bénéficiaire se lisent dans le règlement du régime. Le mécanisme de l'article 83 est détaillé dans <LienSal slug="article-83-per-obligatoire-salarie" />. Les droits acquis lors d'un départ de l'entreprise ou d'un changement de poste doivent être demandés par écrit à l'organisme gestionnaire.
+            La fermeture des régimes article 39 et le gel des droits viennent de l'ordonnance n° 2019-697 du 3 juillet 2019. Si vous en bénéficiez, vos droits se lisent dans le règlement du régime, et la condition de présence au départ mérite toute votre attention : quitter l'entreprise trop tôt peut vous faire perdre cette rente. Pour l'article 83, voyez le guide <LienSal slug="article-83-per-obligatoire-salarie">article 83 et PER obligatoire</LienSal>. Avant de changer de poste ou d'employeur, demandez par écrit à l'organisme gestionnaire l'état de vos droits acquis.
           </p>
 
-          <h2 id="perso">Quelle épargne personnelle comparer ?</h2>
+          <h2 id="perso">Compléter par vous-même</h2>
           <Reponse>
-            Selon la situation, le PER individuel, l'assurance-vie et l'immobilier se comparent sur la déductibilité, la liquidité, les frais et le risque. Le PER déduit les versements du revenu imposable mais bloque l'épargne jusqu'à la retraite, sauf cas prévus. L'assurance-vie reste disponible, sans déduction à l'entrée.
+            Avec une tranche d'imposition élevée, le PER est le premier à étudier : vos versements se déduisent du revenu imposable, dans la limite d'un plafond. L'argent est en revanche bloqué jusqu'à la retraite, sauf cas prévus. L'assurance-vie ne fait rien déduire mais reste disponible, et l'immobilier peut apporter des loyers.
           </Reponse>
           <Tableau
-            legende="Repères de comparaison, non exhaustifs — chaque solution comporte un risque de perte en capital ou de moindre liquidité"
+            legende="Trois façons de compléter sa pension, avec leur contrepartie"
             colonnes={["Solution", "Atout possible", "Contrepartie"]}
             lignes={[
               ["PER individuel", "Versements déductibles dans la limite du plafond ; sortie en rente ou en capital", "Blocage hors cas prévus, imposition à la sortie, frais, risque de perte en capital"],
@@ -132,36 +133,35 @@ export default function GuideCadreDirigeant() {
             ]}
           />
           <p>
-            Détails : <LienSal slug="per-individuel-salarie" /> et <LienSal slug="comparatif-per-assurance-vie-immobilier-salaries" />. Pour arbitrer selon l'âge et la tranche d'imposition, voir <Link to="/guide/per-ou-assurance-vie-selon-age-et-tmi">PER ou assurance-vie selon l'âge et la TMI</Link>.
+            Le guide <Link to="/guide/per-ou-assurance-vie-selon-age-et-tmi">PER ou assurance-vie selon l'âge et la TMI</Link> aide à choisir entre les deux premiers. Les frais et les cas de déblocage du <LienSal slug="per-individuel-salarie">PER individuel</LienSal> ont leur propre page, et le <LienSal slug="comparatif-per-assurance-vie-immobilier-salaries">comparatif complet</LienSal> ajoute le PEA et l'épargne salariale.
           </p>
 
-          <h2 id="fiscalite">Comment la fiscalité des hauts revenus joue-t-elle ?</h2>
+          <h2 id="fiscalite">PER et hauts revenus : ce que l'impôt change</h2>
           <Reponse>
-            Pour un cadre dirigeant, la tranche marginale d'imposition est souvent élevée, ce qui augmente l'effet d'une déduction à l'entrée. À l'inverse, les revenus très élevés peuvent être soumis à la contribution exceptionnelle sur les hauts revenus. Les versements PER sont déductibles dans la limite d'un plafond, imposés à la sortie.
+            Plus votre tranche marginale est haute, plus chaque euro versé sur un PER réduit l'impôt de l'année. Il sera imposé à la sortie, souvent à un moment où vos revenus auront baissé. Deux limites à connaître : le plafond de déduction, et la contribution exceptionnelle qui peut frapper les revenus très élevés.
           </Reponse>
           <p>
-            Le plafond de déduction est de {pct(P.tauxRevenusActivite)} des revenus d'activité de l'année précédente, retenus dans la limite de {P.multiplePassMaximum} fois le PASS, soit au maximum {euros(plafondDeduction)} pour les versements de 2026 (PASS 2025 de {euros(P.pass2025)}). Un plafond plancher existe pour les faibles revenus, et les plafonds non utilisés sont reportables. La contribution exceptionnelle sur les hauts revenus est prévue par l'article 223 sexies du Code général des impôts ; son application dépend du revenu fiscal de référence et de la composition du foyer, et ses seuils se lisent chaque année sur impots.gouv.fr. Une part des cotisations vieillesse est prélevée sur la totalité du salaire, y compris au-delà des plafonds, sans ouvrir de droits supplémentaires : le détail figure sur le bulletin de paie. Les règles d'imposition minimale des très hauts revenus évoluent : se référer aux textes en vigueur. Voir <LienSal slug="deduction-fiscale-retraite-salaries" /> et le <Link to="/guide/plafond-per-versement-avant-31-decembre-2026">plafond PER et la date limite de versement</Link>.
+            Le plafond est de {pct(P.tauxRevenusActivite)} des revenus d'activité de l'année précédente, retenus dans la limite de {P.multiplePassMaximum} fois le PASS. Pour les versements de 2026, il ne peut donc pas dépasser {euros(plafondDeduction)} (PASS 2025 de {euros(P.pass2025)}). Les plafonds non utilisés sont reportables, ce qui aide à absorber un bonus ou une année exceptionnelle. Un minimum existe aussi pour les faibles revenus. Le détail est dans <LienSal slug="deduction-fiscale-retraite-salaries">la déduction fiscale du salarié</LienSal> et dans <Link to="/guide/plafond-per-versement-avant-31-decembre-2026">plafond PER et date limite de versement</Link>.
+          </p>
+          <p>
+            La contribution exceptionnelle sur les hauts revenus est prévue par l'article 223 sexies du Code général des impôts. Elle dépend du revenu fiscal de référence et de la composition du foyer ; ses seuils se lisent chaque année sur impots.gouv.fr. Les règles d'imposition minimale des très hauts revenus bougent elles aussi, vérifiez-les au moment de déclarer.
+          </p>
+          <p>
+            Dernier point, visible sur votre bulletin de paie : une part des cotisations vieillesse est prélevée sur la totalité du salaire, y compris au-dessus des plafonds. Elle n'ouvre aucun droit supplémentaire.
           </p>
 
-          <h2 id="avant">Que vérifier avant de décider ?</h2>
+          <h2 id="avant">Les documents à réunir</h2>
           <Reponse>
-            Avant d'épargner, il est utile de situer l'écart attendu entre pension et revenu souhaité, de rassembler les contrats d'entreprise existants (article 83, PER obligatoire, article 39), de vérifier les conditions de présence et de sortie, puis de comparer les contreparties de chaque solution. L'analyse dépend de chaque situation.
+            Avant de verser où que ce soit, retrouvez les contrats de retraite souscrits par vos employeurs, actuels et passés, et lisez leurs conditions de présence et de sortie. Estimez ensuite l'écart entre vos pensions et le revenu que vous voulez garder. Vous saurez alors quelle somme il reste à constituer.
           </Reponse>
           <ul>
-            <li>Relevé de carrière et de points sur <Link to="/simulateur-retraite">info-retraite.fr et le simulateur</Link> : années manquantes, points acquis.</li>
-            <li>Règlement et notice des contrats d'entreprise : conditions d'ancienneté, de présence au départ, de sortie en rente ou capital.</li>
-            <li>Parts variables, actions gratuites, indemnités : leur traitement retraite et fiscal diffère.</li>
-            <li>Un échange personnalisé peut être réalisé dans le cadre d'un <LienSal slug="offre-bilan-retraite-salaries" />.</li>
+            <li>Votre relevé de carrière et de points, sur info-retraite.fr : cherchez les années manquantes, puis faites une première estimation dans le <Link to="/simulateur-retraite">simulateur</Link>.</li>
+            <li>Le règlement et la notice de chaque contrat d'entreprise : ancienneté exigée, présence au départ, sortie en rente ou en capital.</li>
+            <li>Le détail de votre rémunération : parts variables, actions gratuites et indemnités n'ont pas le même traitement, ni pour la retraite ni pour l'impôt.</li>
+            <li>Si vous préférez faire ce tri à deux, c'est l'objet du <LienSal slug="offre-bilan-retraite-salaries">bilan retraite pour salariés</LienSal>.</li>
           </ul>
 
-          <ARetenir
-            points={[
-              `Retraite de base : salaire retenu jusqu'à ${euros(A.pass2026)} en 2026 ; complémentaire : jusqu'à ${euros(plafondT2)}.`,
-              "L'écart entre dernier revenu et pension croît avec la rémunération ; les taux présentés sont théoriques, ni projection ni promesse.",
-              "Article 83 et article 39 sont des dispositifs d'entreprise aux règles propres : le contrat fait foi.",
-              "Toute épargne personnelle comporte des contreparties : blocage, frais, fiscalité, risque de perte en capital.",
-            ]}
-          />
+          
           <EncadreConformiteSal />
           <FaqSection items={meta.faq} />
           <Sources sources={sources} consultees="décembre 2026" />
@@ -185,7 +185,7 @@ export default function GuideCadreDirigeant() {
           <AuthorBox />
         </div>
       </section>
-      <CtaBanner title="Un échange de 15 minutes pour situer votre retraite de cadre dirigeant." />
+      <CtaBanner title="Cadre dirigeant : 15 minutes pour chiffrer ce qui manquera." />
     </>
   );
 }

@@ -83,12 +83,11 @@ export default function GuideTransfererPea() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide action · PEA et retraite</span>
+          <span className="eyebrow">PEA</span>
           <h1>Transférer son PEA : procédure, délais et frais à comparer</h1>
           <p className="sub">
-            Comment changer d'établissement sans clôturer son plan ni perdre son ancienneté :
-            étapes, documents, frais de transfert, pièges, et un calcul pour savoir si l'opération
-            vaut son coût. Mis à jour en novembre 2026.
+            Comment changer d'établissement sans clôturer votre plan ni perdre son ancienneté, et
+            comment calculer si l'opération en vaut la peine. Mis à jour en novembre 2026.
           </p>
         </div>
       </section>
@@ -96,15 +95,14 @@ export default function GuideTransfererPea() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> transférer un PEA, ce n'est ni le clôturer ni le
-              rouvrir. Le plan passe d'un établissement à l'autre avec ses titres, ses espèces et
-              sa date d'ouverture, donc son ancienneté de {delaiAns} ans. La demande se fait
-              auprès de l'établissement d'accueil, qui organise le transfert. Le coût propre à
-              l'opération est un frais de transfert plafonné par la réglementation :{" "}
-              {euros(plafondLigne)} par ligne de titres cotés ({euros(T.fraisTransfertParLigneNonCote)}{" "}
-              pour un titre non coté), {euros(plafondTotal)} au total au maximum. Dans l'exemple chiffré de ce guide, ces frais sont amortis en
-              environ {moisAmortissement} mois. Le principal piège est de clôturer ou de retirer
-              avant l'arrivée du plan.
+              <strong>L'essentiel :</strong> un PEA transféré garde ses titres, ses espèces et sa date
+              d'ouverture, donc l'ancienneté acquise pour le seuil de {delaiAns} ans. Adressez-vous à
+              l'établissement d'accueil, qui organise le transfert, et surtout ne clôturez rien et ne
+              retirez rien avant l'arrivée du plan. Les frais de transfert sont plafonnés par la
+              réglementation à {euros(plafondLigne)} par ligne de titres cotés
+              ({euros(T.fraisTransfertParLigneNonCote)} pour un titre non coté)
+              et {euros(plafondTotal)} au total. Dans notre exemple, ils sont amortis en
+              environ {moisAmortissement} mois.
             </p>
           </div>
 
@@ -114,55 +112,50 @@ export default function GuideTransfererPea() {
               <li><a href="#principe">Peut-on transférer son PEA sans le clôturer ni perdre son ancienneté ?</a></li>
               <li><a href="#etapes">Quelles sont les étapes d'un transfert de PEA ?</a></li>
               <li><a href="#documents">Quels documents fournir et quels délais prévoir ?</a></li>
-              <li><a href="#frais">Quels frais comparer : transfert, clôture, frais courants ?</a></li>
-              <li><a href="#exemple">Le transfert vaut-il son coût ? Un exemple chiffré</a></li>
+              <li><a href="#frais">Quels frais comparer ?</a></li>
+              <li><a href="#exemple">Le transfert est-il rentable ? Un exemple chiffré</a></li>
               <li><a href="#titres">Quels titres ne se transfèrent pas ?</a></li>
-              <li><a href="#pieges">Quels pièges éviter ?</a></li>
-              <li><a href="#tableau">Transférer ou rester : quand ça vaut le coup</a></li>
-              <li><a href="#checklist">Check-list avant de lancer le transfert</a></li>
+              <li><a href="#pieges">Quelles erreurs éviter ?</a></li>
+              <li><a href="#tableau">Transférer ou rester ?</a></li>
+              <li><a href="#checklist">À vérifier avant de lancer le transfert</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Notre avis</a></li>
               <li><a href="#aller-plus-loin">Pour aller plus loin</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Beaucoup de détenteurs de PEA découvrent leur grille tarifaire des années après
-            l'ouverture : droits de garde annuels, courtage par ordre, fonds maison. Puis vient
-            l'idée de changer d'établissement, et avec elle la peur de « tout perdre » : l'ancienneté
-            de {delaiAns} ans, qui conditionne l'exonération d'impôt sur le revenu, et les
-            gains accumulés.
+            On découvre souvent ce que coûte son PEA des années après l'avoir ouvert : droits de
+            garde annuels, courtage à chaque ordre, fonds maison. On pense alors à changer
+            d'établissement, puis on renonce de peur de perdre les gains accumulés et l'ancienneté
+            de {delaiAns} ans, qui donne droit à l'exonération d'impôt sur le revenu. Un transfert
+            bien fait conserve les deux.
           </p>
           <p>
-            Prenons un profil illustratif, sans lien avec un cas réel : un cadre de 52 ans, PEA
-            ouvert il y a neuf ans dans sa banque de détail, {euros(T.valeurPlan)} investis
-            sur {T.nombreLignes} lignes. Il alimente son plan de {euros(T.versementMensuel)} par mois
-            et vise la retraite dans une douzaine d'années. Sa question n'est pas « quel est le
-            meilleur établissement ? » mais « comment déménager mon plan sans casser son
-            ancienneté, et combien cela coûte-t-il ? ».
+            Notre exemple sera un cadre fictif de 52 ans. Son PEA a neuf ans, il est dans sa banque
+            de détail et contient {euros(T.valeurPlan)} répartis sur {T.nombreLignes} lignes. Il y
+            verse {euros(T.versementMensuel)} par mois et compte partir à la retraite dans une
+            douzaine d'années.
           </p>
           <p>
-            Ce guide décrit la procédure, les frais à comparer et les pièges courants. Il ne
-            recommande aucun établissement : comparer les offres relève d'un choix personnel, que
-            notre guide{" "}
-            <a href="/guide/pea-banque-ou-courtier">PEA : banque ou courtier</a> aide à structurer.
+            Nous ne recommandons ici aucun établissement. Pour choisir le vôtre, lisez{" "}
+            <a href="/guide/pea-banque-ou-courtier">PEA : banque ou courtier</a>.
           </p>
 
           <h2 id="principe">Peut-on transférer son PEA sans le clôturer ni perdre son ancienneté ?</h2>
           <p>
-            Oui : un PEA se transfère d'un établissement à un autre sans être clôturé, et conserve
-            sa date d'ouverture. Le délai de {delaiAns} ans court à partir du premier versement
-            (Service-Public.gouv.fr, fiche F2385) : c'est cette date qui voyage avec le plan, pas
-            celle de l'arrivée chez le nouvel établissement.
+            Oui. Un PEA passe d'un établissement à un autre sans être clôturé et conserve sa date
+            d'ouverture. Le délai de {delaiAns} ans court à partir du premier versement
+            (Service-Public.gouv.fr, fiche F2385), et le changement d'établissement n'y touche pas.
           </p>
           <p>
-            La nuance est importante. Le transfert déplace un plan existant ; il n'ouvre pas un
-            second PEA. La loi interdit de détenir plusieurs PEA classiques (bancaire ou assurance)
-            en même temps, ce qui explique pourquoi l'établissement d'accueil vous demande si vous
-            en détenez déjà un. Si vous ouvrez un PEA neuf puis clôturez l'ancien, vous repartez à
-            zéro pour l'ancienneté, et la clôture avant {delaiAns} ans déclenche l'imposition des
-            gains au taux de {pct(FISCALITE.pfuIR)}, en plus des prélèvements sociaux (fiche F22449).
+            Il faut pour cela demander un transfert, et non ouvrir un nouveau plan. La loi interdit
+            de détenir plusieurs PEA classiques (bancaire ou assurance) en même temps, et
+            l'établissement d'accueil vous demandera si vous en avez déjà un. Si vous fermez l'ancien
+            pour en ouvrir un neuf, vous repartez à zéro pour l'ancienneté. Et si l'ancien avait
+            moins de {delaiAns} ans, sa clôture déclenche l'imposition des gains au taux
+            de {pct(FISCALITE.pfuIR)}, en plus des prélèvements sociaux (fiche F22449).
           </p>
           <p>
             Un PEA-PME-ETI, qui peut coexister avec un PEA classique, se transfère de la même façon,
@@ -173,8 +166,8 @@ export default function GuideTransfererPea() {
 
           <h2 id="etapes">Quelles sont les étapes d'un transfert de PEA ?</h2>
           <p>
-            Le transfert se pilote depuis l'établissement d'accueil, qui contacte lui-même
-            l'établissement d'origine. Six étapes suffisent, dans cet ordre.
+            Tout part de l'établissement d'accueil, qui contacte lui-même l'établissement d'origine.
+            Suivez ces six étapes dans l'ordre.
           </p>
           <ol>
             <li>
@@ -185,11 +178,11 @@ export default function GuideTransfererPea() {
             </li>
             <li>
               <strong>Vérifier l'éligibilité de vos lignes chez l'accueil.</strong> Une ligne que
-              l'établissement d'accueil ne sait pas conserver ne pourra pas voyager (voir plus bas).
-              Mieux vaut le savoir avant de commencer.
+              l'établissement d'accueil ne sait pas conserver ne pourra pas être transférée (voir plus
+              bas). Mieux vaut le savoir avant de commencer.
             </li>
             <li>
-              <strong>Choisir l'établissement d'accueil et demander le transfert, pas l'ouverture.</strong>{" "}
+              <strong>Choisir l'établissement d'accueil et demander un transfert.</strong>{" "}
               Précisez dans votre dossier que vous détenez déjà un PEA et que vous voulez le
               transférer. Selon les établissements, un formulaire de transfert se signe en ligne ou
               sur papier.
@@ -213,9 +206,8 @@ export default function GuideTransfererPea() {
 
           <h2 id="documents">Quels documents fournir et quels délais prévoir ?</h2>
           <p>
-            Le dossier d'un transfert est plus léger que celui d'une ouverture, mais l'établissement
-            d'accueil applique malgré tout ses obligations de connaissance du client. En pratique,
-            comptez sur les pièces suivantes.
+            Le dossier est plus léger que pour une ouverture. L'établissement d'accueil doit quand
+            même vérifier qui vous êtes et vous demandera en général :
           </p>
           <ul>
             <li>une pièce d'identité en cours de validité et un justificatif de domicile ;</li>
@@ -230,17 +222,16 @@ export default function GuideTransfererPea() {
             <li>un RIB du compte de rattachement, pour les versements futurs.</li>
           </ul>
           <p>
-            Côté délais, la durée dépend de l'établissement d'origine, du nombre de lignes et de leur
-            nature. L'ordre de grandeur courant est de {T.delaiIndicatifSemaines} semaines,
-            davantage si une ligne pose problème (à confirmer auprès de vos deux établissements). Ne
-            planifiez pas de transfert au moment où vous avez besoin de vendre : le plan est gelé le
-            temps de l'opération.
+            Le transfert prend couramment {T.delaiIndicatifSemaines} semaines, davantage si une ligne
+            pose problème. Tout dépend de l'établissement d'origine, du nombre de lignes et de leur
+            nature : demandez une estimation des deux côtés. Et ne lancez pas l'opération si vous
+            devez vendre bientôt, car le plan est gelé jusqu'à son arrivée.
           </p>
 
-          <h2 id="frais">Quels frais comparer : transfert, clôture, frais courants ?</h2>
+          <h2 id="frais">Quels frais comparer ?</h2>
           <p>
-            Trois catégories de frais se confondent souvent, alors qu'elles ne se déclenchent pas au
-            même moment. Les distinguer évite de payer deux fois.
+            On confond souvent les frais de transfert, payés une fois, les frais de clôture, qui ne
+            vous concernent pas, et les frais courants, que vous payez chaque année.
           </p>
           <div className="table-scroll">
             <table>
@@ -277,34 +268,32 @@ export default function GuideTransfererPea() {
                     Droits de garde (jusqu'à {pct(ENRICH_EPPEA_PEA.fraisTenueCompteMaxPct)} par an de
                     la valeur du plan, plus {euros(T.droitsGardeMajorationParLigneCote)} au plus par ligne
                     de titres cotés, selon le plafond de référence), courtage par ordre (jusqu'à{" "}
-                    {pct(ENRICH_EPPEA_PEA.fraisOrdreEnLignePct)} en ligne), frais des supports. C'est
-                    là que se joue la vraie économie.
+                    {pct(ENRICH_EPPEA_PEA.fraisOrdreEnLignePct)} en ligne), frais des supports. Un
+                    transfert sert d'abord à les réduire.
                   </td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p>
-            Pour comparer, demandez à chaque établissement sa grille de tarifs sur trois lignes :
-            droits de garde annuels, courtage selon le canal, et frais de transfert sortant. Un
-            établissement qui affiche zéro frais de tenue de compte compense parfois sur le
-            courtage ou sur les supports : comparez le coût total sur votre profil de versements,
-            pas un tarif isolé.
+            Demandez à chaque établissement ses droits de garde annuels, son courtage (en ligne, au
+            téléphone, en agence) et ses frais de transfert sortant. Celui qui affiche zéro frais de
+            tenue de compte se rattrape parfois sur le courtage ou sur les fonds. Calculez donc ce
+            que vous paieriez en un an avec vos propres versements.
           </p>
 
-          <h2 id="exemple">Le transfert vaut-il son coût ? Un exemple chiffré</h2>
+          <h2 id="exemple">Le transfert est-il rentable ? Un exemple chiffré</h2>
           <div className="note">
             <p>
-              Les deux grilles ci-dessous sont fictives et ne correspondent à aucun établissement.
-              Elles servent à illustrer la mécanique, pas à promettre une économie. Les frais de
-              transfert retenus sont ceux du plafond de référence ; votre facture réelle peut être
-              inférieure.
+              Les deux grilles tarifaires ci-dessous sont fictives et ne correspondent à aucun
+              établissement. Les frais de transfert retenus sont au plafond ; votre facture réelle
+              peut être inférieure.
             </p>
           </div>
           <p>
-            Reprenons le PEA illustratif de {euros(T.valeurPlan)} sur {T.nombreLignes} lignes, alimenté
-            de {euros(T.versementMensuel)} par mois, soit {euros(achatsAnnuels)} d'achats par an. Une
-            grille « haute » (proche des plafonds) est comparée à une grille « basse ».
+            Reprenons notre cadre, avec {euros(T.valeurPlan)} sur {T.nombreLignes} lignes
+            et {euros(T.versementMensuel)} versés par mois, soit {euros(achatsAnnuels)} d'achats par an.
+            Nous comparons une grille « haute », proche des plafonds, à une grille « basse ».
           </p>
           <div className="table-scroll">
             <table>
@@ -337,25 +326,25 @@ export default function GuideTransfererPea() {
             </table>
           </div>
           <p>
-            L'écart est de {eur(economieAnnuelle)} par an. Les frais de transfert au plafond de
-            référence représentent {T.nombreLignes} × {euros(plafondLigne)} ={" "}
-            {euros(T.nombreLignes * plafondLigne)}, dans la limite de {euros(plafondTotal)} :{" "}
-            {euros(fraisTransfert)} retenus. Ils sont donc amortis en environ{" "}
-            {moisAmortissement} mois ({euros(fraisTransfert)} ÷ {eur(economieAnnuelle)} × 12) ; sur
-            5 ans, l'écart net serait de {eur(economie5Ans)}.
+            L'écart est de {eur(economieAnnuelle)} par an. Les frais de transfert sont de{" "}
+            {T.nombreLignes} × {euros(plafondLigne)} ={" "}
+            {euros(T.nombreLignes * plafondLigne)}, sous la limite de {euros(plafondTotal)}. Les{" "}
+            {euros(fraisTransfert)} payés sont donc amortis en environ{" "}
+            {moisAmortissement} mois ({euros(fraisTransfert)} ÷ {eur(economieAnnuelle)} × 12). Sur
+            5 ans, notre cadre économiserait {eur(economie5Ans)}, frais de transfert déduits.
           </p>
           <p>
-            Limites du calcul : il suppose une valeur de plan et un rythme d'ordres constants, ignore
-            les frais des supports (qui pèsent souvent davantage que les frais de l'enveloppe) et ne
-            dit rien de la qualité du service. Sur un plan de petite taille, ou si votre grille
-            actuelle est déjà basse, l'écart peut être trop mince pour justifier l'effort.
+            Ce calcul suppose que la valeur du plan et le rythme des ordres ne bougent pas. Il laisse
+            de côté les frais des fonds, qui pèsent souvent davantage que ceux du PEA lui-même, et la
+            qualité du service. Si votre plan est petit ou votre grille actuelle déjà basse,
+            l'économie peut être trop mince pour justifier l'effort.
           </p>
 
           <h2 id="titres">Quels titres ne se transfèrent pas ?</h2>
           <p>
             Un PEA ne peut contenir que des titres éligibles, dont la liste est fixée par la loi
-            (fiche F2385). Mais éligible au PEA ne veut pas dire conservable chez tous les
-            établissements.
+            (fiche F2385). Tous les établissements ne savent pourtant pas conserver tous les titres
+            éligibles. Trois cas posent problème :
           </p>
           <ul>
             <li>
@@ -373,19 +362,18 @@ export default function GuideTransfererPea() {
             </li>
           </ul>
           <p>
-            Bonne nouvelle : à l'intérieur du PEA, vendre un titre ne déclenche aucune imposition
-            tant que l'argent reste dans le plan. Solder une ligne non transférable avant le
-            transfert est donc fiscalement neutre ; l'espèce voyage avec le plan. Le risque est
-            ailleurs : vendre un jour donné fige un prix de marché, et peut vous faire sortir du
-            marché le temps du transfert. Un investissement en actions comporte un risque de perte
-            en capital : un transfert ne le réduit pas.
+            À l'intérieur du PEA, vendre un titre ne déclenche aucune imposition tant que l'argent
+            reste dans le plan. Vous pouvez donc vendre une ligne non transférable sans payer
+            d'impôt, et l'argent sera transféré avec le reste. En revanche, vous vendez au prix du
+            jour et cette somme n'est plus investie jusqu'à la fin de l'opération. Si le marché monte
+            entre-temps, vous n'en profitez pas.
           </p>
 
-          <h2 id="pieges">Quels pièges éviter ?</h2>
+          <h2 id="pieges">Quelles erreurs éviter ?</h2>
           <ul>
             <li>
-              <strong>Clôturer l'ancien PEA « pour le rouvrir ailleurs ».</strong> C'est l'erreur
-              coûteuse : perte de l'ancienneté et, avant {delaiAns} ans, imposition des gains.
+              <strong>Clôturer l'ancien PEA « pour le rouvrir ailleurs ».</strong> C'est la plus
+              coûteuse : vous perdez l'ancienneté et, avant {delaiAns} ans, vos gains sont imposés.
             </li>
             <li>
               <strong>Demander un retrait pendant le transfert.</strong> Un retrait avant {delaiAns}{" "}
@@ -397,8 +385,8 @@ export default function GuideTransfererPea() {
               avez déjà un ; une réponse inexacte crée un risque de régularisation.
             </li>
             <li>
-              <strong>Ignorer les frais des supports.</strong> Changer d'enveloppe sans changer de
-              fonds laisse l'essentiel des coûts en place.
+              <strong>Garder les mêmes fonds chers.</strong> Changer d'établissement sans changer de
+              fonds laisse la plus grosse partie des coûts en place.
             </li>
             <li>
               <strong>Transférer en toute fin d'année sans vérifier les documents fiscaux.</strong>{" "}
@@ -411,41 +399,41 @@ export default function GuideTransfererPea() {
             </li>
           </ul>
 
-          <h2 id="tableau">Transférer ou rester : quand ça vaut le coup</h2>
+          <h2 id="tableau">Transférer ou rester ?</h2>
           <div className="table-scroll">
             <table>
               <thead>
                 <tr>
-                  <th>Situation</th>
-                  <th>Piste de réflexion</th>
+                  <th>Votre cas</th>
+                  <th>Notre avis</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
                   <td>Droits de garde et courtage élevés, plan de plusieurs dizaines de milliers d'euros, versements réguliers</td>
-                  <td>Le transfert a de bonnes chances d'être amorti en quelques mois : à chiffrer sur vos propres montants.</td>
+                  <td>Faites le calcul : le transfert a de bonnes chances d'être amorti en quelques mois.</td>
                 </tr>
                 <tr>
                   <td>Majorité des avoirs en fonds propres à votre banque</td>
-                  <td>Le coût réel est celui des supports : un transfert sans arbitrage n'apporte presque rien.</td>
+                  <td>Ce sont les fonds qui vous coûtent cher : transférer sans en changer n'apporte presque rien.</td>
                 </tr>
                 <tr>
                   <td>Petit plan, grille déjà modérée</td>
-                  <td>L'économie annuelle peut être inférieure aux frais de transfert : rester est défendable.</td>
+                  <td>Restez, sauf mauvaise surprise dans le calcul : l'économie annuelle peut être inférieure aux frais de transfert.</td>
                 </tr>
                 <tr>
                   <td>Besoin de vendre ou de retirer dans les semaines qui viennent</td>
-                  <td>Reporter : le plan est gelé pendant l'opération.</td>
+                  <td>Reportez : le plan est gelé pendant l'opération.</td>
                 </tr>
                 <tr>
                   <td>Plan proche de {delaiAns} ans, envie d'un autre établissement</td>
-                  <td>Transférer reste possible sans perdre l'ancienneté ; clôturer, non.</td>
+                  <td>Transférez sans attendre si vous le souhaitez, l'ancienneté est conservée. Ne clôturez surtout pas.</td>
                 </tr>
               </tbody>
             </table>
           </div>
 
-          <h2 id="checklist">Check-list avant de lancer le transfert</h2>
+          <h2 id="checklist">À vérifier avant de lancer le transfert</h2>
           <ol>
             <li>J'ai relevé la valeur du plan, mes versements totaux et la date d'ouverture.</li>
             <li>J'ai la grille tarifaire de l'établissement actuel et celle de l'accueil.</li>
@@ -460,9 +448,8 @@ export default function GuideTransfererPea() {
 
           <h3>Peut-on transférer son PEA d'une banque vers un courtier en ligne ?</h3>
           <p>
-            Oui, le sens du transfert n'a pas d'importance : banque vers courtier, courtier vers
-            banque ou entre deux courtiers. La procédure est la même, et la date d'ouverture est
-            conservée.
+            Oui, et la procédure est la même dans tous les sens : de la banque au courtier, du
+            courtier à la banque ou entre deux courtiers. La date d'ouverture est conservée.
           </p>
 
           <h3>Transférer son PEA fait-il perdre l'antériorité de 5 ans ?</h3>
@@ -482,16 +469,16 @@ export default function GuideTransfererPea() {
 
           <h3>Combien de temps dure un transfert de PEA ?</h3>
           <p>
-            Comptez en général {T.delaiIndicatifSemaines} semaines, parfois plus si certaines lignes
-            demandent un traitement particulier. Ce n'est pas une durée garantie : demandez
-            l'estimation à vos deux établissements.
+            En général {T.delaiIndicatifSemaines} semaines, parfois plus si certaines lignes
+            demandent un traitement particulier. Vos deux établissements peuvent vous donner une
+            estimation, sans s'engager sur une date.
           </p>
 
           <h3>Que devient le contenu de mon PEA pendant le transfert ?</h3>
           <p>
-            Les titres restent détenus, mais le plan est en principe gelé : pas d'achat, pas de
-            vente, pas de versement. Les cours continuent de varier, ce qui signifie que vous
-            gardez le risque de marché sans pouvoir réagir.
+            Vos titres restent à vous, mais le plan est en principe gelé : ni achat, ni vente, ni
+            versement. Les cours continuent de varier, et vous ne pouvez pas réagir si le marché
+            baisse.
           </p>
 
           <h3>Peut-on transférer un PEA-PME ?</h3>
@@ -505,41 +492,37 @@ export default function GuideTransfererPea() {
             Le transfert déplace le plan intact, avec son ancienneté. La clôture met fin au plan :
             avant {delaiAns} ans, les gains sont imposés à {pct(FISCALITE.pfuIR)} en plus des
             prélèvements sociaux ; après {delaiAns} ans, l'impôt sur le revenu est nul, mais vous
-            perdez l'enveloppe.
+            n'avez plus de PEA et devrez repartir de zéro.
           </p>
 
           <h3>Peut-on transférer un PEA assurance vers un PEA bancaire ?</h3>
           <p>
             Les règles d'un PEA assurance (géré par un assureur) diffèrent de celles d'un PEA
-            bancaire, et la faisabilité dépend des deux établissements. Renseignez-vous avant
-            toute démarche et n'engagez aucune clôture tant que vous n'avez pas une confirmation
+            bancaire, et c'est aux deux établissements de dire si le transfert est possible. Posez-leur
+            la question en premier, et ne clôturez rien tant que vous n'avez pas une confirmation
             écrite.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Notre avis</h2>
           <p>
-            Transférer son PEA est une opération administrative, pas un arbitrage de placement :
-            elle n'a d'intérêt que si elle réduit des frais qui pèsent chaque année, et elle ne
-            doit jamais passer par une clôture. Dans le cas illustratif de ce guide, quelques
-            mois suffisent à amortir le coût du transfert ; avec un petit plan ou une grille déjà
-            basse, ce n'est pas garanti.
+            Si vous payez des droits de garde sur un PEA de plusieurs dizaines de milliers d'euros,
+            un transfert a de bonnes chances d'être rentable. Le calcul prend dix minutes avec vos
+            relevés, et beaucoup de gens restent des années sur une grille chère faute de l'avoir
+            fait. Avec un petit plan ou des tarifs déjà bas, restez où vous êtes.
           </p>
           <p>
-            Ne pas faire ce calcul a deux coûts opposés : rester des années sur une grille chère
-            par inertie, ou payer un transfert pour une économie qui ne le justifie pas. Le calcul
-            prend dix minutes avec vos relevés.
+            Profitez-en pour revoir ce que contient le plan, car les fonds coûtent souvent plus que
+            le compte : notre guide <a href="/guide/etf-ou-fonds-actifs">ETF ou fonds actifs</a> vous
+            y aidera.
           </p>
           <p>
-            Si le transfert est décidé, la question suivante est de savoir quoi mettre dans le PEA
-            : voir <a href="/guide/etf-ou-fonds-actifs">ETF ou fonds actifs</a>. Et si vous
-            hésitez sur le rôle du PEA dans votre retraite, découvrez d'abord la logique de la{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>, testez votre
-            situation avec le <a href="/simulateur-retraite">simulateur retraite</a>, puis
-            utilisez le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> pour
-            poser ce cadre avant toute décision. Les{" "}
-            <a href="/independants">indépendants</a>, les{" "}
-            <a href="/professions-liberales">professions libérales</a> et les{" "}
-            <a href="/salaries">salariés</a> disposent chacun d'un espace dédié.
+            Si vous vous demandez quelle place donner au PEA dans votre retraite, commencez par nos
+            guides sur la <a href="/retraite-par-capitalisation">retraite par capitalisation</a> et
+            le <a href="/simulateur-retraite">simulateur retraite</a>. Nous pouvons aussi en parler
+            lors d'un <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>. D'autres
+            pages s'adressent aux <a href="/independants">indépendants</a>, aux{" "}
+            <a href="/professions-liberales">professions libérales</a> et aux{" "}
+            <a href="/salaries">salariés</a>.
           </p>
 
           <h2 id="aller-plus-loin">Pour aller plus loin</h2>
@@ -560,7 +543,7 @@ export default function GuideTransfererPea() {
               <a href="/guide/investir-100000-euros-pour-la-retraite">Investir 100 000 € pour la retraite</a>
             </li>
             <li>
-              <a href="/strategies/pea-retraite">Notre page stratégie : PEA et retraite</a>
+              <a href="/strategies/pea-retraite">Le PEA pour la retraite</a>
             </li>
           </ul>
 
@@ -580,17 +563,16 @@ export default function GuideTransfererPea() {
             <p>
               Cette analyse est générale et ne constitue pas un conseil personnalisé : seules les
               conditions communiquées par vos établissements font foi. Les plafonds de frais cités
-              sont des maxima réglementaires et les délais des ordres de grandeur à confirmer ; les cas chiffrés sont des
-              illustrations pédagogiques qui reposent sur des grilles fictives. Un PEA investi en
-              actions présente un risque de perte en capital, et les performances passées ne
-              préjugent pas des performances futures.
+              sont des maxima réglementaires, et les délais des ordres de grandeur. Un PEA investi en
+              actions présente un risque de perte en capital, que le transfert ne réduit pas ; les
+              performances passées ne préjugent pas des performances futures.
             </p>
           </div>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Changer d'établissement se calcule. Bien placer son PEA se construit." />
+      <CtaBanner title="Un doute sur les frais de votre PEA ? Regardons-les ensemble" />
     </>
   );
 }

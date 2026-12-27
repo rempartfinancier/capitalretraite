@@ -10,21 +10,21 @@ export default function GuideGirardinIndustriel() {
     <>
       <EnTetePL
         h1={meta.h1 || meta.title}
-        sub="Une réduction d'impôt outre-mer risquée et illiquide : ce qu'elle est, à qui elle peut s'adresser et pourquoi elle ne prépare pas la retraite."
+        sub="Vous versez une somme que vous ne reverrez pas, en échange d'une réduction d'impôt qui n'est pas garantie. Le fonctionnement, les risques et les professions qui doivent interroger leur ordre avant de signer."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            Le Girardin industriel (article {C.articleDispositif} du CGI) est un dispositif de réduction d'impôt qui repose sur un investissement productif outre-mer. Le capital apporté peut être perdu en totalité, l'avantage fiscal n'est pas garanti et l'argent est immobilisé. C'est un produit de défiscalisation, non une solution de retraite. Cette page est informative : elle ne constitue pas un conseil personnalisé.
+            le Girardin industriel (article {C.articleDispositif} du CGI) donne droit à une réduction d'impôt sur le revenu contre un investissement productif outre-mer. Le capital apporté peut être perdu en totalité, l'avantage fiscal n'est pas garanti et l'argent est immobilisé. C'est un produit de défiscalisation, qui ne prépare pas la retraite. Cette page est informative : elle ne constitue pas un conseil personnalisé.
           </EnBref>
           <Sommaire
             items={[
-              ["principe", "Comment fonctionne le Girardin industriel ?"],
-              ["public", "Qui peut y souscrire et pour quel profil ?"],
-              ["risques", "Quels sont les risques ?"],
-              ["statut", "Un statut réglementé est-il compatible ?"],
+              ["principe", "Où va l'argent versé ?"],
+              ["public", "À qui le Girardin industriel peut-il convenir ?"],
+              ["risques", "Que peut-on perdre ?"],
+              ["statut", "Les professions réglementées peuvent-elles souscrire ?"],
               ["retraite", "Pourquoi n'est-ce pas une solution de retraite ?"],
-              ["conseil", "Comment aborder la souscription ?"],
+              ["conseil", "Que vérifier avant de signer ?"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
@@ -34,68 +34,68 @@ export default function GuideGirardinIndustriel() {
             nom courant du dispositif de réduction d'impôt sur le revenu prévu à l'article {C.articleDispositif} du CGI pour certains investissements productifs réalisés outre-mer, le plus souvent par l'intermédiaire d'une société qui acquiert du matériel donné en location à un exploitant local.
           </Definition>
 
-          <h2 id="principe">Comment fonctionne le Girardin industriel ?</h2>
+          <h2 id="principe">Où va l'argent versé ?</h2>
           <Reponse>
-            L'investisseur apporte des fonds à une société qui acquiert du matériel professionnel, loué à une entreprise exploitante outre-mer. En contrepartie, il peut bénéficier d'une réduction d'impôt sur le revenu si les conditions du dispositif sont respectées. Le capital n'est pas conçu pour être restitué : l'opération relève de la fiscalité, non de l'épargne.
+            À une société qui achète du matériel professionnel et le loue à une entreprise installée outre-mer. En échange, l'investisseur peut obtenir une réduction d'impôt sur le revenu, si toutes les conditions du dispositif sont respectées. L'opération n'est pas conçue pour lui rendre son capital : son gain éventuel vient de l'impôt économisé.
           </Reponse>
           <p>
-            Le mécanisme est porté par un opérateur (le monteur), qui sélectionne les exploitants et structure l'opération. L'économie d'impôt dépend du respect de nombreuses conditions, dont certaines relèvent de l'exploitant et échappent à l'investisseur. Aucun taux d'avantage n'est présenté ici : les chiffres que l'on trouve dans les plaquettes commerciales sont des objectifs, et non des résultats acquis.
+            Un opérateur, le monteur, choisit les exploitants et organise l'opération. L'économie d'impôt tient à de nombreuses conditions, dont certaines dépendent de l'exploitant : vous n'avez aucune prise dessus. Les plaquettes commerciales affichent des taux d'avantage. Nous n'en reprenons aucun, car ce sont des objectifs que l'opération peut manquer.
           </p>
 
-          <h2 id="public">Qui peut y souscrire et pour quel profil ?</h2>
+          <h2 id="public">À qui le Girardin industriel peut-il convenir ?</h2>
           <Reponse>
-            Tout contribuable fiscalement domicilié en France et imposé à l'impôt sur le revenu peut en principe y souscrire. Le dispositif n'a de sens que pour un foyer fortement imposé, capable d'accepter la perte totale du capital et dont la situation a été étudiée avec un conseil, sous réserve de la compatibilité de son statut.
+            À un foyer fortement imposé, qui peut perdre toute la somme sans changer de vie et qui a fait étudier son dossier par un conseil. En principe, tout contribuable domicilié fiscalement en France et imposé sur le revenu peut souscrire, à condition que son statut professionnel le permette.
           </Reponse>
           <p>
-            Pour un professionnel libéral à forte tranche marginale d'imposition, l'attrait vient de l'impôt à réduire. Il faut pourtant d'abord s'assurer que la retraite est préparée par d'autres moyens : <LienPL slug="deduction-fiscale-retraite-liberaux" /> et <LienPL slug="per-madelin-liberaux" /> présentent les outils d'épargne dédiés. Un foyer dont les revenus sont irréguliers, comme c'est fréquent en libéral, doit en outre vérifier qu'il disposera bien d'un impôt suffisant à réduire.
+            Un libéral à forte tranche marginale d'imposition y voit d'abord l'impôt en moins. Avant d'y penser, assurez-vous que votre retraite est financée autrement : <LienPL slug="deduction-fiscale-retraite-liberaux" /> et <LienPL slug="per-madelin-liberaux" /> présentent des solutions qui réduisent aussi l'impôt, en gardant une épargne à votre nom. Attention également si vos revenus varient beaucoup : après une année moyenne, votre impôt pourrait être trop faible pour utiliser toute la réduction.
           </p>
 
-          <h2 id="risques">Quels sont les risques ?</h2>
+          <h2 id="risques">Que peut-on perdre ?</h2>
           <Reponse>
-            Les principaux risques sont la perte totale du capital, la remise en cause de la réduction d'impôt par l'administration, la défaillance de l'exploitant ou de l'opérateur, l'effet du plafonnement global des avantages fiscaux et l'absence de liquidité. Ils peuvent se cumuler et aucun rendement n'est garanti.
+            La somme versée, et la réduction d'impôt avec elle. Le capital peut disparaître en totalité, l'administration peut remettre en cause l'avantage, l'exploitant ou le monteur peut faire défaut, et le plafonnement des niches fiscales peut réduire le gain. Ces risques se cumulent, et l'argent ne peut pas être retiré en cours de route.
           </Reponse>
           <ul>
-            <li><strong>Perte totale du capital.</strong> Elle fait partie de la construction même du produit et doit être acceptée dès la signature.</li>
+            <li><strong>Perte totale du capital.</strong> Le produit est construit ainsi : il faut l'accepter dès la signature.</li>
             <li><strong>Requalification et reprise fiscale.</strong> Si une condition n'est pas remplie, l'administration peut remettre en cause l'avantage et réclamer l'impôt, avec intérêts de retard et, selon les cas, majorations.</li>
-            <li><strong>Défaillance de l'exploitant ou du monteur.</strong> Une cessation d'activité ou une faute dans le montage peut compromettre l'opération, sans que l'investisseur puisse agir sur sa conduite.</li>
-            <li><strong>Plafonnement des niches fiscales.</strong> Les avantages obtenus peuvent être limités par le plafonnement global (article {C.articlePlafonnement} du CGI) et par des règles propres à l'outre-mer. Les montants applicables se vérifient sur impots.gouv.fr, et ne sont pas repris ici.</li>
-            <li><strong>Liquidité nulle.</strong> Pas de rachat possible en cours d'opération ; l'argent engagé doit être durablement disponible.</li>
+            <li><strong>Défaillance de l'exploitant ou du monteur.</strong> Si l'entreprise locataire ferme ou si le montage contient une faute, l'opération peut échouer, sans que vous puissiez intervenir.</li>
+            <li><strong>Plafonnement des niches fiscales.</strong> Le plafonnement global (article {C.articlePlafonnement} du CGI) et des règles propres à l'outre-mer peuvent limiter l'avantage. Les montants à jour sont sur impots.gouv.fr.</li>
+            <li><strong>Liquidité nulle.</strong> Aucun rachat n'est possible en cours d'opération. N'engagez qu'une somme dont vous n'aurez pas besoin.</li>
           </ul>
           <p>
-            Dans le cas d'un montage en société en nom collectif, s'ajoute la responsabilité indéfinie et solidaire des associés, détaillée dans <LienPL slug="interdictions-investissement-profession-reglementee" />.
+            Si le montage passe par une société en nom collectif, vous pouvez perdre plus que votre mise : les associés y sont responsables des dettes de façon indéfinie et solidaire. Voir <LienPL slug="interdictions-investissement-profession-reglementee" />.
           </p>
 
-          <h2 id="statut">Un statut réglementé est-il compatible ?</h2>
+          <h2 id="statut">Les professions réglementées peuvent-elles souscrire ?</h2>
           <Reponse>
-            Pas nécessairement. Selon la forme de la société qui porte l'opération, l'investisseur peut acquérir la qualité de commerçant, ce que la déontologie de certaines professions réglementées ne permet pas. La compatibilité se vérifie auprès de l'ordre concerné avant toute signature, indépendamment de l'intérêt fiscal.
+            Pas toujours. Selon la société qui porte l'opération, l'investisseur peut devenir commerçant au sens de la loi, ce que la déontologie de certaines professions réglementées ne permet pas. Interrogez votre ordre avant de signer, même si l'opération est intéressante fiscalement : l'économie d'impôt ne règle pas un problème disciplinaire.
           </Reponse>
           <p>
-            Le détail, profession par profession, figure dans <LienPL slug="interdictions-investissement-profession-reglementee" />. Les produits comme le PER, l'assurance-vie ou la SCPI ne posent généralement pas cette difficulté, ce que présente <LienPL slug="assurance-vie-scpi-lmnp-liberaux" />. Le contraste est utile pour comparer.
+            Nous avons détaillé les règles profession par profession dans <LienPL slug="interdictions-investissement-profession-reglementee" />. Le PER, l'assurance-vie et la SCPI ne posent généralement pas ce problème : voir <LienPL slug="assurance-vie-scpi-lmnp-liberaux" />.
           </p>
 
           <h2 id="retraite">Pourquoi n'est-ce pas une solution de retraite ?</h2>
           <Reponse>
-            Parce qu'il ne constitue pas une épargne : le capital n'est pas restitué, aucun revenu complémentaire n'en découle et l'avantage fiscal, ponctuel, dépend de conditions externes. Une solution de retraite doit au contraire conserver le capital, ou en assurer une restitution encadrée, sous forme de rente ou de capital, à l'âge visé.
+            Parce qu'il ne reste rien à dépenser à 65 ans. Le capital n'est pas restitué, l'opération ne verse aucun revenu, et l'avantage fiscal ne joue qu'une fois, sous conditions. Un placement de retraite doit au contraire vous rendre un capital ou vous verser une rente à l'âge prévu, même s'il comporte un risque.
           </Reponse>
           <p>
-            Le PER, l'assurance-vie ou l'immobilier de rendement ont chacun des contreparties (blocage, fiscalité, frais, risque de perte), mais restent des supports d'épargne. Pour les situer, voir <LienPL slug="comparatif-per-assurance-vie-scpi-liberaux" />. Pour mesurer son écart de retraite avant toute défiscalisation, le <Link to="/simulateur-retraite">simulateur retraite</Link> donne un ordre de grandeur pédagogique.
+            Le PER, l'assurance-vie et l'immobilier locatif ont leurs défauts : blocage, impôt, frais, risque de perte. Mais ce que vous y mettez reste à vous. Nous les comparons dans <LienPL slug="comparatif-per-assurance-vie-scpi-liberaux" />. Avant toute défiscalisation, calculez ce qu'il vous manquera à la retraite avec le <Link to="/simulateur-retraite">simulateur retraite</Link>.
           </p>
 
-          <h2 id="conseil">Comment aborder la souscription ?</h2>
+          <h2 id="conseil">Que vérifier avant de signer ?</h2>
           <Reponse>
-            Par un conseil personnalisé, délivré par un professionnel habilité, qui analyse la situation fiscale, patrimoniale et professionnelle de l'investisseur, le montage, l'opérateur et la compatibilité du statut. La souscription ne devrait jamais résulter d'une lecture de page d'information, y compris de celle-ci.
+            Votre impôt, votre patrimoine et votre statut professionnel d'un côté ; le montage, l'exploitant et l'opérateur de l'autre. Cet examen revient à un professionnel habilité, dans le cadre d'un conseil personnalisé. Ne souscrivez jamais après la seule lecture d'une page d'information, y compris celle-ci, ni sous la pression de la fin d'année.
           </Reponse>
           <p>
-            Avant tout engagement, il est prudent de faire le point sur l'ensemble de sa situation : le <Link to="/bilan-retraite">bilan retraite</Link> propose un cadre pour cela, et <LienPL slug="offre-bilan-retraite-professions-liberales" /> détaille la démarche. Un échange avec un conseiller reste nécessaire pour toute opération de défiscalisation.
+            Commencez par la retraite elle-même. Le <Link to="/bilan-retraite">bilan retraite</Link> fait le point sur vos droits et votre épargne, et <LienPL slug="offre-bilan-retraite-professions-liberales" /> en présente les étapes. S'il vous reste ensuite de l'impôt à réduire et une somme que vous acceptez de perdre, la question du Girardin peut se poser avec un conseiller.
           </p>
 
           <ARetenir
+            titre="Quatre raisons de renoncer"
             points={[
-              "Le Girardin industriel est un produit de réduction d'impôt outre-mer, non une épargne ni une solution de retraite.",
-              "Le capital peut être perdu en totalité et aucun avantage fiscal ni rendement n'est garanti.",
-              "Les risques incluent la reprise fiscale, la défaillance de l'exploitant, le plafonnement des niches et l'absence de liquidité.",
-              "Certains statuts réglementés peuvent être incompatibles avec la structure retenue : à vérifier avec son ordre avant de signer.",
-              "La souscription passe par un conseil personnalisé.",
+              "Votre retraite n'est pas encore financée.",
+              "Vous pourriez avoir besoin de cette somme un jour.",
+              "Vos revenus varient trop pour être sûr d'avoir assez d'impôt à réduire.",
+              "Votre ordre professionnel n'a pas confirmé que le montage est compatible avec votre statut.",
             ]}
           />
           <EncadreConformitePL />

@@ -2,7 +2,6 @@ import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import {
   RENDEMENTS,
   FRAIS_TYPES,
-  FISCALITE,
   HYPOTHESES_MAJ,
   euros,
   pct,
@@ -37,7 +36,7 @@ export default function GuideGestionPiloteeOuLibre() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Comparatif de référence</span>
+          <span className="eyebrow">Comparatif</span>
           <h1>Gestion pilotée ou gestion libre : que choisir pour son PER ou son assurance-vie ?</h1>
         </div>
       </section>
@@ -45,181 +44,156 @@ export default function GuideGestionPiloteeOuLibre() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> la gestion pilotée délègue les choix
-              d'investissement à un gérant moyennant un surcoût de mandat, avec une allocation
-              standardisée qui se sécurise automatiquement à l'approche de la retraite ; la
-              gestion libre laisse la main à l'épargnant, sans ce surcoût, mais demande du temps
-              et des connaissances pour construire et suivre une allocation. Sur un plan d'épargne
-              retraite (PER), la gestion pilotée à horizon est le mode de gestion par défaut
-              depuis la loi PACTE — vous devez agir activement pour en sortir. Sur une
-              assurance-vie classique, c'est l'inverse : la gestion libre reste la norme, et la
-              gestion pilotée doit être choisie et souscrite via un mandat. Cette asymétrie entre
-              les deux enveloppes inverse la question à se poser selon le produit détenu.
+              <strong>L'essentiel :</strong> prenez la gestion pilotée si vous n'avez ni le temps ni
+              l'envie de suivre vos placements : un gérant choisit pour vous, contre des frais de
+              mandat supplémentaires. Préférez la gestion libre si vous êtes prêt à répartir votre
+              épargne vous-même et à la revoir une ou deux fois par an. Vérifiez d'abord où vous en
+              êtes. Sur un plan d'épargne retraite (PER), la gestion pilotée à horizon s'applique par
+              défaut depuis la loi PACTE, et c'est à vous de demander à en sortir. Sur une
+              assurance-vie classique, la gestion libre reste la norme et la gestion pilotée se
+              souscrit par un mandat.
             </p>
           </div>
           <p>
-            Un épargnant qui ouvre un PER chez son assureur ou sa banque coche rarement de case
-            « gestion ». Il répond à un questionnaire de risque, signe, et son épargne se retrouve
-            gérée selon un profil — sans qu'il ait vraiment choisi ce mode de gestion, ni même
-            toujours compris qu'un autre existait. À l'inverse, un épargnant qui détient une
-            assurance-vie depuis plusieurs années peut avoir laissé son capital dormir sur un ou
-            deux supports choisis au moment de la souscription, sans jamais avoir entendu parler
-            de gestion pilotée. Ces deux situations, à front renversé, illustrent une confusion
-            fréquente : beaucoup d'épargnants ignorent quel mode de gestion s'applique par défaut
-            à chacun de leurs contrats, et pourquoi.
+            Quand on ouvre un PER chez son assureur ou à la banque, on coche rarement une case
+            « gestion ». On répond à un questionnaire de risque, on signe, et l'épargne est gérée
+            selon un profil, sans que l'on ait toujours compris qu'il existait une autre possibilité.
+            Avec une assurance-vie, c'est souvent l'inverse : le capital dort depuis des années sur
+            un ou deux supports choisis à la souscription, et personne n'a jamais parlé de gestion
+            pilotée. Beaucoup d'épargnants ne savent donc pas quel mode de gestion s'applique à
+            chacun de leurs contrats.
           </p>
           <p>
-            La gestion pilotée (aussi appelée gestion profilée ou gestion sous mandat) et la
-            gestion libre sont les deux façons dont un contrat d'épargne — PER, assurance-vie,
-            voire compte-titres — peut être piloté au quotidien : soit vous confiez les décisions
-            d'allocation (la répartition entre grandes familles de placements) à un professionnel,
-            soit vous les prenez vous-même, support par support. Aucune des deux n'est
-            « meilleure » dans l'absolu : chacune a un coût, une mécanique et un public plus
-            adapté que l'autre.
-          </p>
-          <p>
-            Cet article détaille comment fonctionne chaque mode de gestion, pourquoi le PER et
-            l'assurance-vie inversent leur réglage par défaut, ce que coûte réellement un mandat de
-            gestion pilotée, un point de rigidité rarement expliqué, et un tableau comparatif pour
-            trancher selon votre profil.
+            Dans la gestion pilotée (aussi appelée gestion profilée ou gestion sous mandat), vous
+            confiez à un professionnel la répartition de votre épargne entre grandes familles de
+            placements. Dans la gestion libre, vous la décidez vous-même, support par support. Le
+            choix se pose pour un PER, une assurance-vie, voire un compte-titres. Nous comparons ici
+            les frais, la souplesse au moment des retraits et le travail que chaque formule vous
+            demande.
           </p>
 
           <div className="sommaire">
             <strong>Sommaire</strong>
             <ol>
-              <li><a href="#definitions">Gestion pilotée ou gestion libre : de quoi parle-t-on exactement ?</a></li>
+              <li><a href="#definitions">Comment fonctionnent la gestion libre et la gestion pilotée ?</a></li>
               <li><a href="#per-defaut">Sur un PER, pourquoi la gestion pilotée à horizon est-elle le mode par défaut ?</a></li>
               <li><a href="#av-defaut">Sur une assurance-vie, pourquoi est-ce l'inverse ?</a></li>
-              <li><a href="#cout">Combien coûte réellement la gestion pilotée ?</a></li>
-              <li><a href="#rigidite">Quel est le point de rigidité que l'on explique rarement ?</a></li>
-              <li><a href="#tableau">Gestion pilotée ou gestion libre : le tableau comparatif</a></li>
+              <li><a href="#cout">Combien coûte la gestion pilotée ?</a></li>
+              <li><a href="#rigidite">Gestion pilotée et retraits : ce que vous ne pouvez plus choisir</a></li>
+              <li><a href="#tableau">Gestion pilotée ou gestion libre : tableau comparatif</a></li>
               <li><a href="#choisir">Comment choisir selon votre profil ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Notre avis</a></li>
             </ol>
           </div>
 
-          <h2 id="definitions">Gestion pilotée ou gestion libre : de quoi parle-t-on exactement ?</h2>
+          <h2 id="definitions">Comment fonctionnent la gestion libre et la gestion pilotée ?</h2>
           <p>
-            La gestion libre consiste à choisir vous-même, au sein de la liste des supports
+            En gestion libre, vous choisissez vous-même, dans la liste des supports
             proposés par votre contrat, où placer votre épargne et dans quelles proportions : fonds
             en euros (le support garanti en capital des contrats français), unités de compte (des
             supports d'investissement dont la valeur fluctue, non garantis), fonds actions, fonds
             obligataires, ETF (des fonds cotés en bourse qui répliquent un indice à frais réduits).
-            Vous décidez seul de l'allocation initiale et de ses ajustements dans le temps —
-            personne n'intervient à votre place, et personne ne facture de frais supplémentaire
-            pour ce service.
+            Vous décidez seul de la répartition de départ et de ses ajustements. Personne
+            n'intervient à votre place, et personne ne vous facture de frais supplémentaires. Si
+            vous ne faites rien pendant dix ans, rien ne change, sauf le poids de chaque support :
+            ceux qui montent prennent peu à peu plus de place que prévu.
           </p>
           <p>
-            La gestion pilotée, elle, délègue cette responsabilité. Vous répondez à un
-            questionnaire de profil de risque (horizon de placement, tolérance aux pertes,
-            objectifs), on vous classe dans un profil type — prudent, équilibré, dynamique, parfois
-            décliné en cinq ou six paliers plus fins — et un gérant ou un algorithme réalloue votre
-            épargne entre les supports du contrat selon des règles définies à l'avance. Ce service
-            est encadré par un mandat de gestion (le contrat qui autorise le gérant à arbitrer votre
-            épargne sans vous demander votre accord à chaque mouvement) et rémunéré par un frais
-            spécifique, en plus des frais déjà présents dans le contrat et dans les fonds
-            sous-jacents.
+            En gestion pilotée, vous répondez à un questionnaire (durée du placement, tolérance aux
+            pertes, objectifs) et l'on vous classe dans un profil type : prudent, équilibré,
+            dynamique, parfois décliné en cinq ou six paliers plus fins. Un gérant ou un algorithme
+            répartit ensuite votre épargne entre les supports du contrat selon des règles définies à
+            l'avance. Vous signez pour cela un mandat de gestion, qui autorise le gérant à acheter
+            et à vendre sans vous demander votre accord à chaque mouvement. Le mandat a son propre
+            coût, en plus des frais du contrat et des fonds.
           </p>
           <p>
-            Une variante mérite d'être distinguée : la gestion pilotée « à horizon ». Elle ne se
-            contente pas d'appliquer un profil fixe, elle le fait évoluer automatiquement à mesure
-            que la date de départ à la retraite (ou l'échéance visée) se rapproche : la part
-            d'actifs risqués (actions, immobilier) diminue progressivement au profit d'actifs
-            sécurisés (fonds en euros, obligations), sans intervention de l'épargnant. C'est ce
-            mécanisme précis, imposé par défaut sur les PER depuis la loi PACTE de 2019, que la
-            section suivante détaille.
+            Dans la gestion pilotée « à horizon », le profil évolue tout seul à mesure que la
+            retraite (ou l'échéance visée) approche. La part d'actifs risqués (actions, immobilier)
+            diminue progressivement au profit d'actifs plus stables (fonds en euros, obligations),
+            sans que vous ayez rien à faire. À l'inverse, un profil fixe, « équilibré » par exemple,
+            garde la même répartition jusqu'à ce que vous en changiez. C'est la gestion à horizon
+            qui s'applique par défaut sur les PER depuis la loi PACTE de 2019.
           </p>
 
           <h2 id="per-defaut">Sur un PER, pourquoi la gestion pilotée à horizon est-elle le mode par défaut ?</h2>
           <p>
-            C'est un fait peu connu, mais central pour comprendre son propre contrat : depuis la
-            loi PACTE, la gestion pilotée à horizon est le mode de gestion appliqué par défaut à
-            tout PER (plan d'épargne retraite), sauf si l'épargnant demande explicitement à
-            basculer en gestion libre. Concrètement, à l'ouverture d'un PER, si vous ne cochez
-            aucune case particulière, votre épargne est automatiquement gérée selon un profil « horizon retraite », dont le nom et les paliers varient d'un gestionnaire à l'autre et qui se désensibilise avec le temps.
+            Parce que la loi PACTE l'a prévu ainsi, pour tout PER (plan d'épargne retraite), sauf si
+            l'épargnant demande explicitement la gestion libre. Si vous ne cochez aucune case
+            particulière à l'ouverture, votre épargne est gérée selon un profil « horizon
+            retraite », dont le nom et les paliers varient d'un gestionnaire à l'autre et qui
+            devient plus prudent avec le temps.
           </p>
           <p>
-            Le mécanisme de sécurisation progressive fonctionne par paliers, généralement définis
-            par le nombre d'années restant avant l'âge de départ déclaré : tant que l'échéance est
-            lointaine (plus de dix ans, par exemple), l'allocation reste largement investie en
-            supports dynamiques, actions notamment, pour viser un rendement de long terme — l'ordre
-            de grandeur historique des grands indices actions mondiaux se situe entre{" "}
+            Les paliers sont généralement définis par le nombre d'années restant avant l'âge de
+            départ déclaré. Tant que l'échéance est lointaine (plus de dix ans, par exemple),
+            l'épargne reste largement investie en supports dynamiques, actions notamment. Sur 20 à
+            30 ans, les grands indices actions mondiaux ont rapporté entre{" "}
             {pct(RENDEMENTS.ucActionsLongTerme.min)} et {pct(RENDEMENTS.ucActionsLongTerme.max)}{" "}
-            annualisés sur 20 à 30 ans, dividendes réinvestis, avant frais — une moyenne de très
-            long terme obtenue au prix d'années fortement négatives, et les performances passées ne
-            préjugent jamais des performances futures. À mesure que l'échéance se rapproche, la
-            part actions est vendue par tranches au profit du fonds en euros ou de fonds
-            obligataires, jusqu'à atteindre, dans la dernière ligne droite avant la retraite, une
-            allocation très majoritairement sécurisée.
+            par an, dividendes réinvestis et avant frais. Cette moyenne comprend des années
+            fortement négatives et ne préjuge pas des performances futures. À l'approche de
+            l'échéance, les actions sont vendues par tranches au profit du fonds en euros ou de
+            fonds obligataires, jusqu'à ce que l'épargne soit très majoritairement sécurisée dans les
+            dernières années avant la retraite.
           </p>
           <p>
-            Le raisonnement du législateur est cohérent : un PER est, par construction, une épargne
-            bloquée jusqu'à la retraite (sauf cas de déblocage anticipé prévus par la loi). Il est
-            donc logique de protéger mécaniquement l'épargnant contre le risque de subir une chute
-            de marché l'année précédant son départ, moment où il n'a plus le temps de laisser le
-            capital se reconstituer. La gestion pilotée à horizon répond à un vrai problème :
-            l'inertie et le manque de vigilance de la majorité des épargnants, qui ne rééquilibrent
-            jamais spontanément leur allocation avec l'âge.
+            Ce choix se défend. L'argent d'un PER est bloqué jusqu'à la retraite, sauf cas de
+            déblocage anticipé prévus par la loi. Si les marchés chutent l'année précédant le
+            départ, l'épargnant n'a plus le temps d'attendre que le capital se reconstitue. Or la
+            plupart des gens ne rééquilibrent jamais leurs placements d'eux-mêmes en vieillissant.
+            La gestion à horizon le fait pour eux, qu'ils ouvrent leur relevé ou non.
           </p>
           <p>
-            Ce mode par défaut n'est cependant pas une fatalité. Rien n'empêche un épargnant qui
-            souhaite garder la main — ou qui juge le calendrier de désensibilisation trop prudent,
-            ou au contraire trop tardif, au regard de sa propre situation — de demander le passage
-            en gestion libre, généralement en quelques clics dans l'espace client ou par un
-            courrier au gestionnaire. Notre page sur{" "}
+            Vous pouvez en sortir si vous souhaitez garder la main, ou si le calendrier vous paraît
+            trop prudent ou trop tardif par rapport à votre date de départ. Le passage en gestion
+            libre se demande généralement en quelques clics dans l'espace client ou par un courrier
+            au gestionnaire. Pour les paliers d'âge et les frais observés sur ce type de contrat,
+            lisez notre page sur{" "}
             <a href="/guide/per-bancaire-frais-gestion-horizon">
               le PER bancaire et sa gestion pilotée à horizon
-            </a>{" "}
-            détaille plus précisément les paliers d'âge et les frais observés sur ce type de
-            contrat.
+            </a>
+            .
           </p>
 
           <h2 id="av-defaut">Sur une assurance-vie, pourquoi est-ce l'inverse ?</h2>
           <p>
-            Sur une assurance-vie classique, aucune loi n'impose de mode de gestion par défaut : la
-            gestion libre reste la norme. À la souscription, l'épargnant répartit lui-même son
-            versement entre fonds en euros et unités de compte, et cette répartition ne change que
-            s'il en donne l'instruction — l'assureur n'arbitre jamais spontanément un contrat en
-            gestion libre. Pour bénéficier d'une gestion pilotée sur une assurance-vie, il faut au
-            contraire une démarche active : signer un mandat de gestion dédié, en plus du contrat
-            lui-même, ce qui matérialise le caractère optionnel — et facturé à part — de cette
-            délégation.
+            Aucune loi n'y impose de mode de gestion par défaut, et la gestion libre est restée la
+            norme. À la souscription, vous répartissez vous-même votre versement entre fonds en
+            euros et unités de compte. Cette répartition ne change que si vous en donnez
+            l'instruction : l'assureur ne touche jamais de lui-même à un contrat en gestion libre.
+            Pour passer en gestion pilotée, il faut signer un mandat de gestion en plus du contrat,
+            et ce mandat est facturé à part.
           </p>
           <p>
-            Cette asymétrie entre les deux enveloppes n'est pas un détail administratif : elle
-            inverse complètement la question que doit se poser l'épargnant. Sur un PER, la question
-            est « dois-je sortir du mode par défaut pour reprendre la main ? ». Sur une
-            assurance-vie, elle est « ai-je intérêt à activer une délégation que je n'ai pas
-            aujourd'hui ? ». Beaucoup d'épargnants, faute de le savoir, se retrouvent dans une
-            situation qu'ils n'ont jamais choisie consciemment : gérés sans l'avoir demandé sur leur
-            PER, livrés à eux-mêmes sans l'avoir décidé sur leur assurance-vie. Notre article sur{" "}
+            Sur un PER, demandez-vous donc si vous voulez reprendre la main. Sur une assurance-vie,
+            demandez-vous si vous avez intérêt à la confier à quelqu'un. Faute de le savoir, on se
+            retrouve facilement avec un PER géré sans l'avoir demandé et une assurance-vie dont
+            personne ne s'occupe. Les pièges de la gestion pilotée en assurance-vie sont détaillés
+            dans{" "}
             <a href="/guide/pourquoi-votre-assurance-vie-rapporte-peu">
               pourquoi une assurance-vie rapporte parfois si peu
-            </a>{" "}
-            détaille, à ce sujet, les pièges spécifiques de la gestion pilotée facultative en
-            assurance-vie ; nous n'y revenons pas ici en détail, mais la section suivante en
-            généralise le raisonnement aux deux enveloppes.
+            </a>
+            .
           </p>
 
-          <h2 id="cout">Combien coûte réellement la gestion pilotée ?</h2>
+          <h2 id="cout">Combien coûte la gestion pilotée ?</h2>
           <p>
-            La gestion pilotée n'est jamais gratuite. Elle ajoute une couche de frais spécifique —
-            le surcoût de mandat — au-dessus de deux étages déjà présents dans tout contrat : les
-            frais du contrat lui-même (frais de gestion annuels prélevés par l'assureur) et les
-            frais courants de chaque fonds sous-jacent (ceux que le gérant sélectionne pour
-            construire l'allocation du profil). Ce surcoût se situe, en ordre de grandeur, entre{" "}
-            {pct(FRAIS_TYPES.gestionPiloteeSurcout.min)} et {pct(FRAIS_TYPES.gestionPiloteeSurcout.max)}{" "}
-            par an de l'encours géré (ordre de grandeur de marché, estimation révisée en {HYPOTHESES_MAJ}). </p>
+            Entre {pct(FRAIS_TYPES.gestionPiloteeSurcout.min)} et{" "}
+            {pct(FRAIS_TYPES.gestionPiloteeSurcout.max)} de l'encours géré par an (ordre de grandeur
+            de marché, révisé en {HYPOTHESES_MAJ}). Ce surcoût de mandat s'ajoute à deux couches
+            déjà présentes dans tout contrat : les frais de gestion annuels prélevés par l'assureur
+            et les frais courants de chaque fonds que le gérant sélectionne.
+          </p>
           <p>
-            Pour donner une échelle concrète, prenons deux configurations typiques, en milieu de
-            fourchette et hypothèses illustratives à taux constants. Sur un contrat internet en
-            supports indiciels (ETF), les frais cumulés de contrat et de supports tournent autour
-            de {pct(fraisLibreInternet)} par an en gestion libre ; ajoutez le surcoût de mandat, et
-            le total en gestion pilotée grimpe à environ {pct(fraisPiloteeInternet)} par an. Sur un
-            contrat bancaire traditionnel investi en fonds « maison », la gestion libre revient déjà
-            à environ {pct(fraisLibreBancaire)} par an ; avec un mandat de gestion pilotée, le total
-            approche {pct(fraisPiloteeBancaire)} par an.
+            Le tableau compare deux contrats typiques, en prenant le milieu des fourchettes. Avec un
+            contrat internet investi en supports indiciels (ETF), vous payez environ{" "}
+            {pct(fraisLibreInternet)} par an en gestion libre et {pct(fraisPiloteeInternet)} avec un
+            mandat. Avec un contrat bancaire traditionnel investi en fonds « maison », la gestion
+            libre revient déjà à environ {pct(fraisLibreBancaire)} par an, et le total approche{" "}
+            {pct(fraisPiloteeBancaire)} en gestion pilotée. Dans cet exemple, un contrat internet
+            avec mandat coûte donc nettement moins cher qu'un contrat bancaire sans mandat : regardez
+            le prix du contrat avant celui de la gestion.
           </p>
           <div className="table-scroll">
             <table>
@@ -245,79 +219,69 @@ export default function GuideGestionPiloteeOuLibre() {
             </table>
           </div>
           <p>
-            Sur la durée, cet écart de frais annuels se cumule. À titre purement illustratif, à
-            hypothèse de rendement brut strictement identique — prenons{" "}
-            {pct(RENDEMENTS.ucActionsLongTerme.moyen)}, la moyenne annualisée historique des grands
-            indices actions mondiaux, qui n'est en aucun cas garantie pour l'avenir — 30 000 €
-            placés 15 ans sur un contrat internet en gestion libre à {pct(fraisLibreInternet)} de
-            frais deviendraient environ{" "}
+            Cet écart se cumule d'une année sur l'autre. Supposons le même rendement brut dans les
+            deux cas, {pct(RENDEMENTS.ucActionsLongTerme.moyen)} par an, soit la moyenne annualisée
+            historique des grands indices actions mondiaux, que rien ne garantit pour l'avenir.
+            30 000 € placés 15 ans sur un contrat internet en gestion libre à{" "}
+            {pct(fraisLibreInternet)} de frais deviendraient environ{" "}
             {euros(croissance(30000, RENDEMENTS.ucActionsLongTerme.moyen - fraisLibreInternet, 15))}
             , contre environ{" "}
             {euros(
               croissance(30000, RENDEMENTS.ucActionsLongTerme.moyen - fraisPiloteeInternet, 15)
             )}{" "}
-            avec un mandat de gestion pilotée sur le même contrat — soit près de{" "}
+            avec un mandat de gestion pilotée sur le même contrat. L'écart est de près de{" "}
             {euros(
               croissance(30000, RENDEMENTS.ucActionsLongTerme.moyen - fraisLibreInternet, 15) -
                 croissance(30000, RENDEMENTS.ucActionsLongTerme.moyen - fraisPiloteeInternet, 15)
-            )}{" "}
-            d'écart. Ce calcul est une projection théorique à taux constant, pas une promesse :
-            aucun rendement réel n'est linéaire, et les performances passées ne préjugent pas des
-            performances futures. Il illustre simplement le prix de la délégation, à comparer au
-            temps et aux connaissances qu'elle permet d'économiser.
+            )}
+            . Les rendements réels ne sont jamais aussi réguliers, mais ce calcul donne une idée du
+            prix de la délégation. À vous de le comparer au temps qu'elle vous fait gagner.
           </p>
           <p>
-            Notre analyse : ce surcoût n'est pas condamnable en soi. Il se justifie pleinement pour
-            un épargnant qui, livré à lui-même, laisserait son épargne dormir en fonds en euros
-            pendant vingt ans faute de temps ou d'appétence pour la gestion financière — une épargne laissée sans arbitrage pendant des décennies peut, selon les marchés, coûter davantage qu'un mandat. Il
-            se justifie beaucoup moins pour un épargnant déjà à l'aise avec les grandes catégories
-            de supports et disposé à consacrer quelques dizaines de minutes par an à son allocation.
+            À notre avis, ce prix se justifie si, livré à vous-même, vous laisseriez votre épargne
+            dormir en fonds en euros pendant vingt ans. Une épargne à laquelle on ne touche pas
+            pendant des décennies peut, selon les marchés, coûter plus cher qu'un mandat. Il se
+            justifie beaucoup moins si vous connaissez les grandes catégories de supports et que
+            vous acceptez d'y consacrer quelques dizaines de minutes par an. Avant de signer un
+            mandat, demandez deux chiffres par écrit : son coût annuel, et les frais courants moyens
+            des fonds utilisés dans votre profil. Le second est souvent oublié, alors qu'il peut
+            dépasser le premier.
           </p>
 
-          <h2 id="rigidite">Quel est le point de rigidité que l'on explique rarement ?</h2>
+          <h2 id="rigidite">Gestion pilotée et retraits : ce que vous ne pouvez plus choisir</h2>
           <p>
-            Au-delà du coût, la gestion pilotée a une caractéristique structurelle que peu
-            d'épargnants découvrent avant d'en avoir besoin : elle fonctionne comme un bloc. Un
-            profil piloté n'est pas une collection de lignes que vous pouvez piocher
-            individuellement ; c'est une allocation globale, et chaque mouvement — versement,
-            retrait, arbitrage automatique du gérant — s'applique proportionnellement à l'ensemble
-            des supports du profil.
+            Un profil piloté fonctionne d'un bloc, et l'on s'en aperçoit souvent le jour où l'on a
+            besoin de l'argent. Vous ne pouvez pas y choisir une ligne plutôt qu'une autre. Chaque
+            versement, chaque retrait, chaque mouvement décidé par le gérant s'applique en
+            proportion à tous les supports du profil.
           </p>
           <p>
-            Concrètement, sur un profil composé par exemple de 70 % d'actions et 30 % de fonds en
-            euros, un retrait liquide mécaniquement 70 % d'actions et 30 % de fonds en euros — quel
-            que soit le contexte de marché au moment du retrait. Si les marchés actions traversent
-            une phase de baisse au moment précis où vous avez besoin de récupérer une somme
-            (une dépense imprévue, le début de la retraite, un projet), la gestion pilotée ne vous
-            permet pas de choisir de puiser d'abord dans la poche sécurisée et de laisser la poche
-            actions se reconstituer. Ce choix, pourtant élémentaire en gestion libre — vendre en
-            priorité ce qui n'a pas baissé — est en général impossible dans un mandat qui traite le profil comme un tout indivisible (exemple illustratif ; les modalités exactes dépendent de chaque contrat).
+            Prenons un profil composé de 70 % d'actions et de 30 % de fonds en euros. Un retrait
+            vend 70 % d'actions et 30 % de fonds en euros, quel que soit l'état des marchés ce jour-là. Si les actions viennent de baisser et que vous devez récupérer une somme pour
+            une dépense imprévue ou pour vos premiers mois de retraite, vous ne pouvez pas puiser
+            d'abord dans la partie sécurisée en attendant que les actions remontent. En gestion
+            libre, c'est la première chose à faire. Dans un mandat qui traite le profil comme un
+            tout, c'est en général impossible, même si les modalités exactes dépendent de chaque
+            contrat.
           </p>
           <p>
-            Ce point est particulièrement sensible pendant la phase de décumulation (le moment où
-            l'épargne accumulée devient un revenu régulier), typiquement au moment du départ à la
-            retraite ou pendant les retraits programmés qui suivent. C'est précisément la période où
-            le calendrier des retraits devient rigide — une pension à compléter chaque mois — et où
-            la capacité d'arbitrer finement entre les poches sécurisée et dynamique prend le plus de
-            valeur. Un profil piloté figé sur des règles génériques, calées une fois pour toutes sur
-            un questionnaire répondu des années plus tôt, s'adapte mal à ce moment précis du cycle
-            de vie de l'épargne.
+            Le problème se pose surtout à la retraite, quand l'épargne sert à compléter la pension
+            chaque mois. Les retraits tombent alors à date fixe, que les marchés soient hauts ou
+            bas, et c'est là que pouvoir choisir ce que l'on vend compte le plus. Un profil réglé
+            sur un questionnaire rempli des années plus tôt s'y adapte mal. L'inconvénient est
+            moindre sur un profil à horizon arrivé à son terme, puisqu'il ne contient plus beaucoup
+            d'actions. Il reste entier sur un profil fixe « dynamique » ou « équilibré » que l'on a
+            oublié de revoir.
           </p>
           <p>
-            En gestion libre, à l'inverse, rien n'empêche de construire une politique de retrait
-            asymétrique : consommer d'abord le fonds en euros ou les obligations les années de
-            baisse des marchés actions, et inversement puiser dans la poche actions les années où
-            elle a bien performé. Cette liberté a un prix : elle suppose de suivre soi-même ses
-            supports et de prendre ces décisions au bon moment, ce qui demande du temps, des
-            connaissances, et une certaine discipline émotionnelle — l'appétit de vendre au pire
-            moment, en pleine panique de marché, n'épargne pas non plus les gestionnaires en libre.
+            En gestion libre, vous pouvez consommer d'abord le fonds en euros ou les obligations les
+            années où les actions baissent, et prendre dans les actions les années où elles ont bien
+            monté. Il faut pour cela suivre ses supports, prendre ces décisions au bon moment et
+            garder son sang-froid : la tentation de vendre au pire moment, en pleine panique, existe
+            aussi quand on gère seul.
           </p>
 
-          <h2 id="tableau">Gestion pilotée ou gestion libre : le tableau comparatif</h2>
-          <p>
-            Pour synthétiser les critères qui différencient réellement les deux modes de gestion,
-            au-delà des arguments commerciaux :
-          </p>
+          <h2 id="tableau">Gestion pilotée ou gestion libre : tableau comparatif</h2>
           <div className="table-scroll">
             <table>
               <thead>
@@ -335,7 +299,7 @@ export default function GuideGestionPiloteeOuLibre() {
                     {pct(FRAIS_TYPES.gestionPiloteeSurcout.max)} par an, en plus des frais du
                     contrat et des fonds sous-jacents
                   </td>
-                  <td>Aucun frais de délégation — seuls les frais du contrat et des fonds</td>
+                  <td>Aucun frais de délégation, seulement les frais du contrat et des fonds</td>
                 </tr>
                 <tr>
                   <td>Temps requis</td>
@@ -344,44 +308,43 @@ export default function GuideGestionPiloteeOuLibre() {
                 </tr>
                 <tr>
                   <td>Connaissances nécessaires</td>
-                  <td>Faibles — le gérant prend les décisions techniques</td>
-                  <td>Réelles — comprendre les grandes classes d'actifs et leurs risques</td>
+                  <td>Faibles : le gérant prend les décisions techniques</td>
+                  <td>Comprendre les grandes classes d'actifs et leurs risques</td>
                 </tr>
                 <tr>
                   <td>Flexibilité des retraits</td>
                   <td>
-                    Faible — retrait proportionnel sur l'ensemble des lignes du profil, quel que
-                    soit le contexte de marché
+                    Faible : retrait proportionnel sur l'ensemble des lignes du profil, quel que
+                    soit l'état des marchés
                   </td>
-                  <td>Totale — possibilité de choisir quel support liquider en priorité</td>
+                  <td>Totale : vous choisissez le support à vendre en premier</td>
                 </tr>
                 <tr>
                   <td>Sécurisation à l'approche de l'échéance</td>
                   <td>
-                    Automatique sur les profils « à horizon » — désensibilisation progressive sans
-                    intervention
+                    Automatique et progressive sur les profils « à horizon »
                   </td>
-                  <td>Manuelle — à l'épargnant de l'anticiper et de l'exécuter lui-même</td>
+                  <td>Manuelle : à vous de l'anticiper et de la faire</td>
                 </tr>
                 <tr>
                   <td>Mode par défaut sur un PER</td>
                   <td>Oui, depuis la loi PACTE (gestion pilotée à horizon)</td>
-                  <td>Non — à demander explicitement</td>
+                  <td>Non, à demander explicitement</td>
                 </tr>
                 <tr>
                   <td>Mode par défaut sur une assurance-vie classique</td>
-                  <td>Non — nécessite un mandat de gestion dédié</td>
-                  <td>Oui — norme par défaut</td>
+                  <td>Non, il faut signer un mandat de gestion</td>
+                  <td>Oui</td>
                 </tr>
                 <tr>
                   <td>Adapté à qui</td>
                   <td>
-                    Épargnants sans temps ni appétence pour le suivi financier, ou souhaitant une
-                    sécurisation automatique avant la retraite
+                    Ceux qui n'ont ni le temps ni l'envie de suivre leurs placements, ou qui veulent
+                    une sécurisation automatique avant la retraite
                   </td>
                   <td>
-                    Épargnants disposés à suivre leur allocation, à l'aise avec les grandes classes
-                    d'actifs, ou accompagnés par un conseiller pour les arbitrages
+                    Ceux qui sont prêts à suivre leurs placements et à l'aise avec les grandes
+                    classes d'actifs, ou qu'un conseiller aide à décider
                   </td>
                 </tr>
               </tbody>
@@ -390,148 +353,132 @@ export default function GuideGestionPiloteeOuLibre() {
 
           <h2 id="choisir">Comment choisir selon votre profil ?</h2>
           <p>
-            Trois questions permettent de trancher, dans la pratique. Premièrement, avez-vous
-            réellement le temps et l'envie de suivre votre allocation au moins une à deux fois par
-            an, de comprendre pourquoi un fonds obligataire baisse quand les taux montent, et de
-            décider vous-même quand alléger une ligne actions ? Si la réponse est non — ce qui est
-            parfaitement légitime, personne n'a l'obligation de se passionner pour la finance —, la
-            gestion pilotée rend un service réel, à condition d'en connaître le coût.
+            Regardez d'abord le temps que vous y consacrerez. En gestion libre, il faut revoir ses
+            placements au moins une à deux fois par an, comprendre pourquoi un fonds obligataire
+            baisse quand les taux montent et décider soi-même quand vendre une partie de ses
+            actions. Si cela ne vous intéresse pas, et vous en avez parfaitement le droit, la gestion
+            pilotée vous rendra service, à condition d'en connaître le coût.
           </p>
           <p>
-            Deuxièmement, à quelle distance êtes-vous de l'échéance qui compte — la retraite, le
-            plus souvent ? Plus l'horizon est court, plus la mécanique de sécurisation automatique
-            d'un profil piloté à horizon prend de valeur, sauf si vous êtes vous-même rigoureux pour
-            désensibiliser votre allocation en gestion libre au moment voulu.
+            Regardez ensuite la date de votre retraite. Plus elle est proche, plus la sécurisation
+            automatique d'un profil à horizon est utile, sauf si vous êtes assez rigoureux pour
+            réduire vous-même la part des actions au bon moment. Vérifiez aussi l'âge de départ
+            enregistré dans votre contrat. Le calendrier en dépend entièrement, et un âge déclaré à
+            l'ouverture n'est pas forcément celui auquel vous partirez.
           </p>
           <p>
-            Troisièmement, cette question rejoint un arbitrage plus large que celui du seul mode de
-            gestion : être accompagné par un professionnel, ou piloter seul l'ensemble de sa
-            stratégie retraite. La gestion pilotée n'est, au fond, qu'une version automatisée et
-            standardisée de cet accompagnement, sans le sur-mesure d'un conseil personnalisé. Notre
-            article{" "}
+            Demandez-vous enfin si vous voulez de l'aide pour l'ensemble de votre retraite. La
+            gestion pilotée applique la même recette à tous les épargnants d'un même profil. C'est
+            une version standardisée de l'accompagnement, qui porte sur un seul contrat et ne remplace
+            pas une réflexion sur votre impôt, vos autres placements et vos projets. Si c'est ce que
+            vous cherchez, lisez{" "}
             <a href="/guide/conseiller-ou-gerer-seul-sa-retraite">
               faut-il un conseiller, ou peut-on gérer seul sa retraite
-            </a>{" "}
-            approfondit cet arbitrage au-delà du seul choix technique traité ici.
+            </a>
+            .
           </p>
           <p>
-            Une option intermédiaire existe et mérite d'être mentionnée : rien n'empêche de
-            panacher, en gérant une partie de son épargne en libre — les convictions fortes, les
-            supports que l'on comprend bien — et en confiant le reste à un mandat pour la partie
-            que l'on souhaite déléguer. Sur un contrat qui le permet, cette approche hybride évite
-            de choisir un mode « tout ou rien ».
+            Vous pouvez aussi partager votre épargne, si le contrat le permet : gérer vous-même les
+            supports que vous comprenez bien et confier le reste à un mandat. Si vous avez deux
+            contrats, un PER piloté et une assurance-vie en gestion libre se complètent bien : le
+            premier devient prudent tout seul à l'approche de la retraite, la seconde vous laisse
+            choisir ce que vous vendez quand vous avez besoin d'argent.
           </p>
 
           <h2 id="faq">Questions fréquentes</h2>
           <h3>Peut-on changer de mode de gestion en cours de contrat ?</h3>
           <p>
-            Oui, en général, sous réserve des conditions de votre contrat. Passer de la gestion libre à la gestion pilotée
-            suppose de signer un mandat de gestion ; passer de la gestion pilotée à la gestion
-            libre suppose généralement une simple demande de résiliation du mandat, sans frais de
-            sortie particuliers la plupart du temps. Vérifiez toutefois les conditions générales de
-            votre contrat, certains établissements imposant un délai de préavis.
+            Oui, en général. Pour passer de la gestion libre à la gestion pilotée, vous signez un
+            mandat. Dans l'autre sens, une simple demande de résiliation du mandat suffit
+            généralement, sans frais de sortie particuliers la plupart du temps. Vérifiez les
+            conditions générales de votre contrat : certains établissements imposent un délai de
+            préavis.
           </p>
           <h3>La gestion pilotée garantit-elle un meilleur rendement que la gestion libre ?</h3>
           <p>
-            Non, aucune des deux formules ne garantit un rendement supérieur à l'autre. La gestion
-            pilotée garantit une méthode — une allocation professionnelle et, sur un profil à
-            horizon, une désensibilisation automatique — pas une performance. Les performances
-            passées, quel que soit le mode de gestion, ne préjugent jamais des performances futures.
+            Non, aucune des deux formules ne garantit un rendement supérieur à l'autre. Avec un
+            mandat, vous payez une méthode : une répartition décidée par un professionnel et, sur un
+            profil à horizon, une baisse automatique de la part d'actions avant l'échéance. Les
+            pertes éventuelles restent à votre charge.
           </p>
           <h3>Sur un PER, dois-je obligatoirement accepter la gestion pilotée à horizon ?</h3>
           <p>
-            Non. C'est le mode appliqué par défaut depuis la loi PACTE si vous ne faites aucune
-            démarche particulière, mais vous pouvez demander le passage en gestion libre auprès du gestionnaire de votre PER ; les modalités pratiques (délai, formulaire, éventuels frais d'arbitrage) figurent dans votre contrat.
+            Non. Elle s'applique par défaut depuis la loi PACTE si vous ne demandez rien, mais vous
+            pouvez réclamer la gestion libre au gestionnaire de votre PER. Le délai, le formulaire et
+            les éventuels frais d'arbitrage figurent dans votre contrat.
           </p>
           <h3>Une gestion pilotée à horizon convient-elle à tous les profils de PER ?</h3>
           <p>
-            Elle convient bien à un profil standard qui n'a pas de contrainte particulière de
-            calendrier. Elle convient moins bien à un épargnant qui prévoit, par exemple, un
-            cumul emploi-retraite (continuer à travailler après la liquidation) et donc un besoin
-            de capital décalé dans le temps par rapport à l'échéance générique retenue par le
-            profil ; notre guide sur{" "}
+            Elle convient bien si vous partez à l'âge prévu et utilisez votre épargne à ce
+            moment-là. Elle convient moins si vous comptez, par exemple, continuer à travailler
+            après la liquidation de votre pension (voir notre guide sur{" "}
             <a href="/guide/cumul-emploi-retraite-comment-ca-marche">
               le cumul emploi-retraite
-            </a>{" "}
-            détaille ce cas de figure.
+            </a>
+            ). Vous aurez alors besoin du capital plus tard que la date retenue par le profil, qui
+            aura vendu vos actions trop tôt.
           </p>
           <h3>La gestion pilotée coûte-t-elle le même prix sur tous les contrats ?</h3>
           <p>
-            Non, le surcoût de mandat varie sensiblement d'un établissement à l'autre, à l'intérieur
-            d'une fourchette de {pct(FRAIS_TYPES.gestionPiloteeSurcout.min)} à{" "}
-            {pct(FRAIS_TYPES.gestionPiloteeSurcout.max)} par an en ordre de grandeur. Il s'ajoute
-            toujours aux frais du contrat et des fonds sous-jacents, jamais à la place.
+            Non. Le surcoût de mandat varie sensiblement d'un établissement à l'autre, à peu près
+            entre {pct(FRAIS_TYPES.gestionPiloteeSurcout.min)} et{" "}
+            {pct(FRAIS_TYPES.gestionPiloteeSurcout.max)} par an. Il s'ajoute toujours aux frais du
+            contrat et des fonds.
           </p>
           <h3>Peut-on avoir une gestion pilotée sur un PEA ou un compte-titres ?</h3>
           <p>
             Certains établissements proposent des offres de gestion sous mandat sur PEA (plan
             d'épargne en actions) ou compte-titres, mais c'est moins répandu et moins standardisé
-            que sur le PER ou l'assurance-vie. La question du mode de gestion par défaut, elle, ne
-            se pose pas dans les mêmes termes que pour ces deux enveloppes.
+            que sur le PER ou l'assurance-vie.
           </p>
           <h3>La gestion pilotée protège-t-elle vraiment contre une baisse des marchés juste avant la retraite ?</h3>
           <p>
-            Elle réduit ce risque en diminuant mécaniquement la part d'actifs risqués à l'approche
-            de l'échéance déclarée, ce qui est son objectif premier. Elle ne l'élimine pas
-            totalement : le calendrier de désensibilisation est générique, calé sur une échéance
-            théorique, et peut être plus ou moins bien ajusté à votre situation réelle qu'un suivi
-            manuel attentif en gestion libre.
+            Elle réduit ce risque, puisqu'elle diminue la part d'actifs risqués à l'approche de
+            l'échéance déclarée. Elle ne le supprime pas : le calendrier est le même pour tous et
+            calé sur une date théorique. Si vous partez plus tôt que prévu, une part encore
+            importante de votre épargne peut se trouver en actions.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Notre avis</h2>
           <p>
-            La gestion pilotée et la gestion libre répondent à un même besoin — faire fructifier une
-            épargne retraite — par deux chemins opposés : déléguer moyennant un surcoût de{" "}
-            {pct(FRAIS_TYPES.gestionPiloteeSurcout.min)} à {pct(FRAIS_TYPES.gestionPiloteeSurcout.max)}{" "}
-            par an, ou garder la main sans ce coût mais avec le temps et les connaissances que cela
-            suppose. Aucune des deux n'est intrinsèquement supérieure ; le bon choix dépend de votre
-            disponibilité, de votre aisance avec les grandes classes d'actifs, et de la distance qui
-            vous sépare de l'échéance que vous visez.
+            Pendant les années d'épargne, la gestion pilotée est un bon choix pour qui ne s'occupera
+            pas de son contrat, surtout si le mandat est dans le bas de la fourchette de prix. Au
+            moment des retraits, nous préférons la gestion libre, parce qu'elle permet de choisir ce
+            que l'on vend. Il est donc utile de reposer la question quelques années avant le départ,
+            même si le mandat vous convenait jusque-là. Dans les deux cas, les unités de compte
+            peuvent faire perdre une partie du capital investi.
           </p>
           <p>
-            Ce qui mérite en revanche d'être clarifié, quel que soit votre choix, c'est de savoir
-            dans quel mode vous vous trouvez réellement aujourd'hui — car PER et assurance-vie
-            partent de réglages par défaut opposés, et beaucoup d'épargnants n'ont jamais vérifié
-            lequel s'applique à leurs contrats. Un PER ouvert sans démarche particulière est, par
-            défaut, en gestion pilotée à horizon ; une assurance-vie classique est, par défaut, en
-            gestion libre. Vérifier ce point sur chacun de vos contrats est un préalable simple à toute décision plus fine. Gestion libre comme gestion pilotée comportent un risque de perte en capital sur les unités de compte : aucune ne garantit le capital investi. </p>
+            Avant tout, ouvrez vos contrats et regardez quel mode s'applique. Si vous n'avez rien
+            demandé, votre PER est en gestion pilotée à horizon et votre assurance-vie classique en
+            gestion libre.
+          </p>
           <p>
-            Pour replacer ce choix dans une démarche d'ensemble, voir la présentation de la{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>, la page{" "}
-            <a href="/strategies/decumulation">décumulation</a> pour la phase de retraits, et le{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> pour situer un ordre de grandeur
-            de capital. Les salariés trouveront des repères dans l'espace{" "}
-            <a href="/salaries">salariés</a>, les indépendants dans l'espace{" "}
-            <a href="/independants">indépendants</a> et les professions libérales dans l'espace{" "}
+            Pour choisir ou changer de contrat, voyez notre page sur{" "}
+            <a href="/strategies/per">le PER</a>, notre comparatif{" "}
+            <a href="/guide/quel-est-le-meilleur-per">quel est le meilleur PER</a> et notre guide{" "}
+            <a href="/strategies/assurance-vie-retraite">assurance-vie et retraite</a>. La page{" "}
+            <a href="/strategies/decumulation">décumulation</a> traite de l'ordre et du rythme des
+            retraits.
+          </p>
+          <p>
+            Le <a href="/simulateur-retraite">simulateur de retraite</a> estime le capital que vous
+            pourriez réunir. Vous trouverez aussi le reste de nos guides sur la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>, et ceux qui
+            s'adressent aux <a href="/salaries">salariés</a>, aux{" "}
+            <a href="/independants">indépendants</a> et aux{" "}
             <a href="/professions-liberales">professions libérales</a>.
-          </p>
-          <p>
-            Une fois ce diagnostic posé, la vraie question devient stratégique : faut-il rester
-            dans le mode par défaut, en basculer, ou panacher les deux selon les enveloppes ? Cette
-            décision s'articule naturellement avec d'autres choix structurants de votre stratégie
-            retraite — le type d'enveloppe à privilégier, détaillé dans notre page{" "}
-            <a href="/strategies/per">stratégie PER</a> et notre comparatif{" "}
-            <a href="/guide/quel-est-le-meilleur-per">quel est le meilleur PER</a>, ou encore le
-            choix plus large d'être accompagné, traité dans notre article{" "}
-            <a href="/guide/conseiller-ou-gerer-seul-sa-retraite">
-              conseiller ou gérer seul sa retraite
-            </a>
-            . Sur le terrain de l'assurance-vie, notre guide{" "}
-            <a href="/strategies/assurance-vie-retraite">assurance-vie et retraite</a> replace ce
-            choix de gestion dans une vision d'ensemble de l'enveloppe.
           </p>
           <div className="note">
             <p>
-              Cette analyse est volontairement générale : elle décrit des mécanismes communs à la
-              plupart des contrats du marché, pas les spécificités du vôtre. Les frais de mandat, les
-              paliers de désensibilisation et les supports disponibles varient d'un établissement à
-              l'autre et doivent être vérifiés dans les conditions générales de votre contrat. Les
-              chiffres cités dans cet article sont des ordres de grandeur de marché ou des hypothèses
-              illustratives datées ({HYPOTHESES_MAJ}), jamais des promesses : les performances
-              passées ne préjugent pas des performances futures. Cette page ne constitue pas un
+              Cette page décrit des mécanismes communs à la plupart des contrats du marché. Les frais
+              de mandat, les paliers et les supports disponibles varient d'un établissement à l'autre
+              et se vérifient dans les conditions générales du vôtre. Les chiffres sont des ordres de
+              grandeur ou des hypothèses de calcul ({HYPOTHESES_MAJ}) ; les performances passées ne
+              préjugent pas des performances futures. Cette page ne constitue pas un
               conseil en investissement personnalisé ; un{" "}
               <a href="/bilan-retraite">bilan retraite gratuit</a> permet d'examiner vos contrats
-              réels et le mode de gestion qui s'y applique.
+              et le mode de gestion qui s'y applique.
             </p>
           </div>
           <h2 id="lire-aussi">Pour aller plus loin</h2>

@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../../components/Layout.jsx";
-import { ARetenir, Definition, EnBref, FaqSection, Reponse, Sommaire, Sources, Tableau } from "../../components/Contenu.jsx";
+import { Definition, EnBref, FaqSection, Reponse, Sommaire, Sources, Tableau } from "../../components/Contenu.jsx";
 import { EncadreConformiteSal, EnTeteSal, LiensSal, LienSal } from "../../components/Sal.jsx";
 import { V3_PER_TRANSFERT, euros } from "../../components/hypotheses.js";
 import { SAL_S07 as C } from "../../components/hypotheses-sal.js";
@@ -17,80 +17,80 @@ export default function GuideArticle83PerObligatoire() {
     <>
       <EnTeteSal
         h1={meta.h1 || meta.title}
-        sub="Un contrat de retraite imposé par l'entreprise, souvent peu visible sur le bulletin de paie : ce qu'il est, comment il se dénoue, ce qu'il devient si vous partez et ce qu'il faut vérifier."
+        sub="Vous ne l'avez pas choisi, il figure sur une ligne discrète du bulletin de paie, et il vous suivra jusqu'à la retraite. Comment il fonctionne et ce qu'il devient si vous changez d'employeur."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            le contrat article 83, devenu PER d'entreprise obligatoire, est un dispositif de retraite supplémentaire à cotisations définies auquel une catégorie de salariés est affiliée de droit. Les cotisations sont prélevées par l'entreprise, l'épargne est bloquée jusqu'à la retraite et se dénoue en principe en rente viagère. Les droits acquis restent à vous si vous quittez l'entreprise ; les nouveaux contrats article 83 ne sont plus commercialisés depuis le 1er octobre {C.anneeFermetureNouveauxContrats}.
+            un article 83, aujourd'hui PER d'entreprise obligatoire, est un contrat de retraite supplémentaire auquel votre employeur affilie d'office toute une catégorie de salariés. L'argent est bloqué jusqu'à la retraite, puis versé en principe sous forme de rente viagère. Si vous quittez l'entreprise, ce qui est acquis reste à vous. Aucun nouveau contrat article 83 n'est commercialisé depuis le 1er octobre {C.anneeFermetureNouveauxContrats}.
           </EnBref>
           <Sommaire
             items={[
-              ["definition", "Qu'est-ce qu'un contrat article 83 ou un PER obligatoire ?"],
-              ["fonctionnement", "Comment fonctionne ce contrat pour le salarié ?"],
-              ["sortie", "Comment sort-on d'un article 83 ?"],
-              ["deblocage", "Dans quels cas peut-on débloquer l'épargne avant la retraite ?"],
-              ["depart", "Que devient le contrat si l'on quitte l'entreprise ?"],
-              ["transfert", "Faut-il conserver le contrat ou le transférer vers un PER individuel ?"],
-              ["verifier", "Que vérifier dans son contrat ?"],
+              ["definition", "Article 83, PER obligatoire : de quoi parle-t-on ?"],
+              ["fonctionnement", "Ce qui est prélevé et ce que cela devient"],
+              ["sortie", "À la retraite : une rente, sauf exceptions"],
+              ["deblocage", "Récupérer l'argent avant la retraite"],
+              ["depart", "Si vous quittez l'entreprise"],
+              ["transfert", "Garder le contrat ou le transférer vers un PER individuel ?"],
+              ["verifier", "Les documents à demander et ce qu'il faut y lire"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources officielles"],
             ]}
           />
 
           <Definition terme="Article 83 / PER obligatoire">
-            L'article 83 (du code général des impôts) désigne un contrat de retraite supplémentaire à cotisations définies, obligatoire pour une catégorie de salariés d'une entreprise ; depuis la loi PACTE, ce type de contrat s'inscrit dans le PER d'entreprise obligatoire, dont les droits sont logés dans un compartiment dédié aux cotisations obligatoires.
+            contrat de retraite supplémentaire à cotisations définies, obligatoire pour une catégorie de salariés d'une entreprise. Il doit son nom à l'article 83 du code général des impôts. Depuis la loi PACTE, ce type de contrat prend la forme du PER d'entreprise obligatoire, où les droits sont logés dans un compartiment réservé aux cotisations obligatoires.
           </Definition>
           <Definition terme="Cotisations définies">
-            Dans un régime à cotisations définies, seul le montant versé est connu à l'avance, et la rente dépend de l'épargne constituée et des conditions de conversion ; à l'inverse, un régime à prestations définies, dit article 39, promet un niveau de rente fixé par avance.
+            on connaît à l'avance ce qui est versé, mais pas la rente, qui dépendra de l'épargne constituée et des conditions de conversion. Un régime à prestations définies, dit article 39, fonctionne à l'inverse : le niveau de rente est fixé par avance.
           </Definition>
 
-          <h2 id="definition">Qu'est-ce qu'un contrat article 83 ou un PER obligatoire ?</h2>
+          <h2 id="definition">Article 83, PER obligatoire : de quoi parle-t-on ?</h2>
           <Reponse>
-            Un contrat article 83 est un contrat de retraite supplémentaire d'entreprise, souscrit auprès d'un assureur, auquel tous les salariés d'une catégorie objective, par exemple les cadres, sont affiliés. Depuis la loi PACTE, il se présente sous la forme du PER d'entreprise obligatoire. Il complète la pension de base et l'Agirc-Arrco, sans les remplacer.
+            D'un même contrat sous deux noms. L'entreprise le souscrit auprès d'un assureur et y affilie tous les salariés d'une catégorie objective, par exemple les cadres. L'ancien article 83 a pris, depuis la loi PACTE, la forme du PER d'entreprise obligatoire. La rente s'ajoute à la pension de base et à l'Agirc-Arrco.
           </Reponse>
           <p>
-            L'entreprise le met en place par accord collectif, référendum ou décision unilatérale. L'employeur et, selon l'acte, le salarié cotisent : la part salariale apparaît sur le bulletin de paie. Les contrats conclus avant le 1er octobre {C.anneeFermetureNouveauxContrats} peuvent subsister ; l'entreprise peut aussi les transformer en PER d'entreprise obligatoire. Pour situer ce dispositif parmi les autres plans, voir la <LienSal slug="comparatif-per-individuel-collectif-article-83" />. Il se distingue du PER collectif, alimenté par l'épargne salariale (<LienSal slug="per-collectif-epargne-salariale-retraite" />), et du régime à prestations définies de certains cadres dirigeants (<LienSal slug="cadre-dirigeant-retraite-supplementaire" />).
+            L'entreprise le met en place par accord collectif, référendum ou décision unilatérale. L'employeur cotise et, selon l'acte, vous aussi : votre part apparaît alors sur le bulletin de paie. Les contrats conclus avant le 1er octobre {C.anneeFermetureNouveauxContrats} peuvent subsister, ou être transformés par l'entreprise en PER d'entreprise obligatoire. Ne le confondez pas avec le PER collectif, alimenté par l'épargne salariale (<LienSal slug="per-collectif-epargne-salariale-retraite" />), ni avec le régime à prestations définies de certains cadres dirigeants (<LienSal slug="cadre-dirigeant-retraite-supplementaire" />). Les trois PER sont mis côte à côte dans le <LienSal slug="comparatif-per-individuel-collectif-article-83" />.
           </p>
 
-          <h2 id="fonctionnement">Comment fonctionne ce contrat pour le salarié ?</h2>
+          <h2 id="fonctionnement">Ce qui est prélevé et ce que cela devient</h2>
           <Reponse>
-            L'affiliation est automatique dès que vous entrez dans la catégorie couverte. Les cotisations, patronales et éventuellement salariales, sont versées sur un contrat collectif ; l'épargne est investie par l'assureur sur les supports prévus. Elle reste bloquée jusqu'à la retraite, hors cas de déblocage anticipé, et se convertit en rente viagère.
+            Vous êtes affilié dès que vous entrez dans la catégorie couverte, sans démarche de votre part. L'employeur verse sa part et, le cas échéant, la vôtre sur un contrat collectif, que l'assureur investit sur les supports prévus. L'argent reste bloqué jusqu'à la retraite, hors déblocage anticipé, puis il est converti en rente viagère.
           </Reponse>
           <p>
-            Exemple illustratif (hypothèses affichées, composite sans lien avec un cas réel, aucun rendement supposé) : une cotisation salariale de {euros(C.cotisationSalarieAnnuelle)} et une cotisation patronale de {euros(C.cotisationEmployeurAnnuelle)} par an représentent {euros(cotisationsAnnuelles)} par an. Sur {C.dureeAnnees} ans, les cotisations cumulées atteignent {euros(cotisationsCumulees)}, avant frais et avant toute variation de valeur des supports. Le capital réellement constitué dépend des frais, des supports et des marchés, et peut être inférieur aux cotisations versées sur les supports en unités de compte.
+            Prenons un exemple fictif : {euros(C.cotisationSalarieAnnuelle)} par an prélevés sur votre salaire et {euros(C.cotisationEmployeurAnnuelle)} versés par l'employeur, soit {euros(cotisationsAnnuelles)} par an. Au bout de {C.dureeAnnees} ans, {euros(cotisationsCumulees)} ont été versés. C'est la somme des cotisations, avant frais et sans rendement supposé. Le capital réel dépendra des frais, des supports et des marchés ; sur des unités de compte, il peut être inférieur aux versements.
           </p>
           <p>
-            L'intérêt de principe de ce contrat est d'être financé en partie par l'employeur et de bénéficier d'un régime social et fiscal spécifique ; ses contreparties sont le blocage, la sortie en rente et la dépendance aux conditions du contrat choisi par l'entreprise. Les cotisations obligatoires n'ouvrent pas la même déduction que les versements volontaires sur un PER individuel : voir <LienSal slug="deduction-fiscale-retraite-salaries" />.
+            L'avantage tient à la part de l'employeur et à un régime social et fiscal spécifique. En face, l'argent est bloqué, il sort en rente, et c'est l'entreprise qui a choisi l'assureur et les supports. Les cotisations obligatoires n'ouvrent pas la même déduction que les versements volontaires sur un PER individuel : voir <LienSal slug="deduction-fiscale-retraite-salaries" />.
           </p>
 
-          <h2 id="sortie">Comment sort-on d'un article 83 ?</h2>
+          <h2 id="sortie">À la retraite : une rente, sauf exceptions</h2>
           <Reponse>
-            À la retraite, l'épargne est convertie en rente viagère : c'est la règle pour les droits issus de cotisations obligatoires. Une sortie en capital n'est pas possible en principe, sauf cas de déblocage anticipé et rente de très faible montant. Le montant de la rente dépend de l'épargne, de l'âge et des conditions de conversion du contrat.
+            L'épargne issue de cotisations obligatoires est convertie en rente viagère. Le capital n'est en principe pas possible, sauf déblocage anticipé ou rente de très faible montant. Ce que vous toucherez chaque mois dépend de l'épargne accumulée, de votre âge et des conditions de conversion inscrites au contrat, d'où l'intérêt de les lire tôt.
           </Reponse>
           <p>
-            Pour une rente de très faible montant, une sortie en capital est parfois permise par la réglementation : le seuil applicable se demande à l'assureur et se vérifie sur Légifrance. La rente est versée à vie ; une réversion au conjoint est possible si le contrat la prévoit, avec une rente initiale plus faible. Sur le plan fiscal, la rente issue de cotisations obligatoires est imposée comme une pension selon les règles propres à sa nature, et soumise à des prélèvements sociaux ; le détail dépend de l'origine des cotisations et du contrat. Les règles de sortie du PER individuel, qui diffèrent, sont décrites dans <Link to="/guide/fiscalite-sortie-per">fiscalité de sortie du PER</Link>.
+            Si la rente s'annonce minuscule, demandez à l'assureur le seuil sous lequel la réglementation permet un versement en capital ; il se vérifie sur Légifrance. La rente est versée à vie. Le contrat peut prévoir une réversion au conjoint, en échange d'une rente initiale plus faible. Côté impôt, elle est traitée comme une pension, selon les règles propres à sa nature, et supporte des prélèvements sociaux. Le PER individuel obéit à d'autres règles, décrites dans <Link to="/guide/fiscalite-sortie-per">fiscalité de sortie du PER</Link>.
           </p>
 
-          <h2 id="deblocage">Dans quels cas peut-on débloquer l'épargne avant la retraite ?</h2>
+          <h2 id="deblocage">Récupérer l'argent avant la retraite</h2>
           <Reponse>
-            Les cas de déblocage anticipé sont limités : décès du conjoint ou du partenaire de PACS, invalidité du titulaire, de ses enfants, du conjoint ou du partenaire, surendettement, expiration des droits à l'assurance chômage, et cessation d'activité non salariée à la suite d'une liquidation judiciaire. L'achat de la résidence principale ne figure pas parmi ces cas pour les cotisations obligatoires.
+            Seuls des accidents de la vie le permettent : décès du conjoint ou partenaire de PACS, invalidité (la vôtre, celle de vos enfants, du conjoint ou partenaire), surendettement, expiration des droits à l'assurance chômage, cessation d'activité non salariée après une liquidation judiciaire. Acheter sa résidence principale ne débloque pas les cotisations obligatoires.
           </Reponse>
           <p>
-            Cette différence avec le PER individuel et le PER collectif est une limite importante du contrat : les cotisations obligatoires ne peuvent pas être débloquées pour acheter la résidence principale. Le déblocage est une demande à adresser à l'assureur avec pièces justificatives, et reste soumis à la fiscalité et aux prélèvements sociaux applicables au cas concerné.
+            Le PER individuel et le PER collectif, eux, autorisent le déblocage pour un achat immobilier. Ne comptez donc pas sur votre article 83 dans un plan de financement. Dans les cas admis, adressez la demande à l'assureur avec les justificatifs ; la fiscalité et les prélèvements sociaux varient selon le motif.
           </p>
 
-          <h2 id="depart">Que devient le contrat si l'on quitte l'entreprise ?</h2>
+          <h2 id="depart">Si vous quittez l'entreprise</h2>
           <Reponse>
-            Vos droits acquis restent votre propriété : démission, licenciement ou rupture conventionnelle ne les font pas disparaître. Le contrat est en général conservé sans nouvelles cotisations, les versements s'arrêtant avec la sortie de la catégorie couverte. Vous pouvez demander un relevé de droits et, selon le contrat, un transfert vers un autre plan.
+            Démission, licenciement ou rupture conventionnelle ne vous font rien perdre : les droits acquis sont à vous. Les versements s'arrêtent quand vous sortez de la catégorie couverte, et le contrat est en général conservé tel quel. Vous pouvez demander un relevé de droits et, selon le contrat, un transfert vers un autre plan.
           </Reponse>
           <p>
-            Dans un contrat à cotisations définies, les droits acquis ne sont pas conditionnés à l'ancienneté ni à la présence dans l'entreprise à la retraite. Le nouvel employeur peut proposer son propre dispositif : le cumul avec un PER individuel reste possible (<LienSal slug="per-individuel-salarie" />). Si le contrat n'est plus alimenté, ses frais de gestion continuent de s'appliquer : ils se vérifient sur le relevé annuel.
+            Ces droits ne dépendent ni de votre ancienneté, ni de votre présence dans l'entreprise le jour de la retraite. Le risque est plutôt d'oublier le contrat : plus rien n'y entre, mais les frais de gestion continuent. Signalez vos changements d'adresse à l'assureur et regardez les frais sur le relevé annuel. Votre nouvel employeur peut avoir son propre dispositif, et rien n'empêche d'ouvrir en plus un PER individuel (<LienSal slug="per-individuel-salarie" />).
           </p>
 
-          <h2 id="transfert">Faut-il conserver le contrat ou le transférer vers un PER individuel ?</h2>
+          <h2 id="transfert">Garder le contrat ou le transférer vers un PER individuel ?</h2>
           <Reponse>
-            Il n'y a pas de réponse unique : le choix dépend des frais, des supports, des garanties du contrat (taux de conversion en rente, réversion) et de vos objectifs. Le transfert est encadré par la loi et n'est pas toujours possible tant que vous êtes dans l'entreprise. Comparez avant de décider : un transfert peut entraîner la perte de garanties.
+            Gardez-le si son taux de conversion en rente ou sa réversion sont garantis à de bonnes conditions, car un transfert peut les faire perdre. Le transfert se défend quand les frais sont lourds ou les supports pauvres. La loi l'encadre, et il n'est pas toujours possible tant que vous êtes dans l'entreprise.
           </Reponse>
           <Tableau
             colonnes={["Critère", "Conserver le contrat", "Transférer vers un PER individuel"]}
@@ -103,31 +103,23 @@ export default function GuideArticle83PerObligatoire() {
             legende="Éléments de comparaison, à adapter au contrat et au plan concernés (code monétaire et financier, art. L. 224-1 et s. ; consulté en décembre 2026)"
           />
           <p>
-            Les frais de transfert d'un PER vers un autre PER sont plafonnés par la loi à {V3_PER_TRANSFERT.fraisMaxPctAvantAnnees} % des droits avant {V3_PER_TRANSFERT.anneesFraisNuls} ans d'ancienneté et nuls ensuite, mais d'autres règles peuvent s'appliquer aux anciens contrats non transformés : vérifier le contrat. Les conditions de transfert depuis le compartiment des cotisations obligatoires (code monétaire et financier, art. L. 224-40 et suivants) dépendent du contrat et de la situation du salarié, notamment après son départ. Un transfert est une opération à documenter ; une étude des conditions de votre contrat peut être menée dans le cadre d'un <LienSal slug="offre-audit-contrats-salaries" />.
+            D'un PER à un autre, la loi plafonne les frais de transfert à {V3_PER_TRANSFERT.fraisMaxPctAvantAnnees} % des droits avant {V3_PER_TRANSFERT.anneesFraisNuls} ans d'ancienneté, et ils sont nuls ensuite. Un ancien contrat article 83 qui n'a pas été transformé peut suivre d'autres règles. Les conditions de transfert depuis le compartiment des cotisations obligatoires (code monétaire et financier, art. L. 224-40 et suivants) dépendent du contrat et de votre situation, notamment après votre départ. Demandez une réponse écrite à l'assureur avant de signer quoi que ce soit. Nous pouvons aussi examiner ces conditions avec vous : <LienSal slug="offre-audit-contrats-salaries" />.
           </p>
 
-          <h2 id="verifier">Que vérifier dans son contrat ?</h2>
+          <h2 id="verifier">Les documents à demander et ce qu'il faut y lire</h2>
           <Reponse>
-            Quatre points sont à contrôler dans la notice et le relevé annuel : le montant des cotisations salariale et patronale, les frais (sur versements et sur encours), les supports et la garantie éventuelle, et les conditions de la rente (taux de conversion, réversion, revalorisation). Demandez ces documents à votre employeur ou à l'assureur.
+            Demandez la notice d'information et le relevé annuel à votre employeur ou à l'assureur. Vous y trouverez les cotisations salariale et patronale, les frais (sur versements et sur encours), les supports avec leur garantie éventuelle, et les conditions de la rente : taux de conversion, réversion, revalorisation. C'est cette dernière partie qui fixe ce que vous toucherez.
           </Reponse>
           <ul>
-            <li><strong>Frais</strong> : sur un encours de {euros(C.encoursExemple)}, des frais de gestion de {pctFr(C.fraisGestionAnnuelsPct)} % par an (hypothèse d'illustration, non une référence de marché) représentent {euros(fraisAnnuels)} par an. Les frais réels figurent dans le contrat.</li>
+            <li><strong>Frais</strong> : sur un encours de {euros(C.encoursExemple)}, des frais de gestion de {pctFr(C.fraisGestionAnnuelsPct)} % par an coûtent {euros(fraisAnnuels)} chaque année. Ce taux est une hypothèse de calcul et ne reflète pas une moyenne du marché : le vôtre figure dans le contrat.</li>
             <li><strong>Rente</strong> : taux de conversion, garantie plancher, réversion au conjoint, revalorisation, et date de fixation de ces paramètres.</li>
             <li><strong>Supports</strong> : fonds en euros garanti ou non, unités de compte exposées au risque de perte en capital.</li>
             <li><strong>Documents</strong> : notice d'information, conditions générales, relevé annuel, dernier relevé de droits acquis.</li>
           </ul>
           <p>
-            Ces éléments se comparent ensuite avec les autres sources de revenus de la retraite d'un cadre (<LienSal slug="cadres-retraite-agirc-arrco-epargne" />) ou d'un non-cadre, et avec les autres solutions d'épargne : voir <Link to="/guide/faut-il-ouvrir-un-per">faut-il ouvrir un PER ?</Link> et le <Link to="/simulateur-retraite">simulateur retraite</Link> pour situer l'ordre de grandeur de la pension.
+            Une fois la rente estimée, rapprochez-la du reste de votre retraite. Pour un cadre, voyez <LienSal slug="cadres-retraite-agirc-arrco-epargne" /> ; pour estimer la pension, le <Link to="/simulateur-retraite">simulateur retraite</Link>. Si vous hésitez à épargner en plus de ce contrat, le guide <Link to="/guide/faut-il-ouvrir-un-per">faut-il ouvrir un PER ?</Link> dit dans quels cas cela vaut la peine.
           </p>
 
-          <ARetenir
-            points={[
-              "Un article 83 est un contrat à cotisations définies, obligatoire pour une catégorie de salariés ; il s'inscrit désormais dans le PER d'entreprise obligatoire.",
-              "L'épargne est bloquée jusqu'à la retraite et se dénoue en principe en rente viagère ; les déblocages anticipés sont limités, et l'achat de la résidence principale n'en fait pas partie.",
-              "En cas de départ, vos droits acquis restent à vous ; le transfert est encadré et doit se comparer sur les frais, les supports et les garanties de rente.",
-              "Demandez la notice, le relevé annuel et les conditions de rente : aucun rendement n'est garanti, et la valeur des supports peut varier.",
-            ]}
-          />
           <EncadreConformiteSal />
           <FaqSection items={meta.faq} />
           <Sources

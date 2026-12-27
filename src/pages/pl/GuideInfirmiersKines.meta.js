@@ -3,32 +3,32 @@ export default {
   type: "guide",
   title: "Retraite infirmier ou kiné libéral : la CARPIMKO",
   description:
-    "Retraite d'un infirmier, kiné ou autre auxiliaire médical libéral : régimes CARPIMKO, réforme 2026 du complémentaire, ASV, cumul et épargne.",
+    "Retraite d'un infirmier ou kiné libéral à la CARPIMKO : complémentaire à 8,7 % des revenus depuis 2026, ASV des conventionnés, remplacements, cumul et épargne.",
   h1: "Retraite d'un infirmier ou kiné libéral : la CARPIMKO",
   label: "Retraite d'un infirmier ou kiné libéral (CARPIMKO)",
   resume:
-    "Les quatre étages de la retraite d'un auxiliaire médical libéral, la réforme 2026 du régime complémentaire, l'ASV des conventionnés et les pistes pour compléter sa pension.",
+    "Ce que change la fin du forfait de la CARPIMKO en 2026, le rôle de l'ASV pour les conventionnés, et comment compléter sa pension d'infirmier ou de kiné.",
   datePublished: "2026-12-05",
   faq: [
     {
       q: "Quelle caisse gère la retraite d'un infirmier ou d'un kiné libéral ?",
-      a: "La CARPIMKO, caisse autonome de retraite et de prévoyance des infirmiers, masseurs-kinésithérapeutes, pédicures-podologues, orthophonistes et orthoptistes. Elle gère le régime complémentaire, l'ASV des conventionnés et l'invalidité-décès. Le régime de base des libéraux est géré au niveau national par la CNAVPL, la caisse assurant la collecte et le service des pensions.",
+      a: "La CARPIMKO, qui réunit infirmiers, masseurs-kinésithérapeutes, pédicures-podologues, orthophonistes et orthoptistes. Elle gère la complémentaire, l'ASV des conventionnés et l'invalidité-décès. Le régime de base relève au niveau national de la CNAVPL ; la caisse collecte les cotisations et verse les pensions.",
     },
     {
       q: "De quoi se compose la retraite d'un auxiliaire médical libéral ?",
-      a: "De trois étages de retraite et d'un volet de prévoyance : le régime de base (CNAVPL), le régime complémentaire de la CARPIMKO, l'avantage social vieillesse (ASV) pour les professionnels conventionnés, et la couverture invalidité-décès. Chaque régime fonctionne en points ou selon ses propres règles et sa propre valeur de service.",
+      a: "Du régime de base (CNAVPL), de la complémentaire de la CARPIMKO et, pour les professionnels conventionnés, de l'avantage social vieillesse (ASV). Une couverture invalidité-décès s'y ajoute, sans être une retraite. Chaque régime a ses propres règles, le plus souvent en points.",
     },
     {
       q: "Qu'a changé la réforme 2026 du régime complémentaire ?",
-      a: "Selon l'arrêté du 14 novembre 2025 et le décret n° 2025-1076, la part forfaitaire de la cotisation complémentaire est supprimée au 1er janvier 2026. Elle est remplacée par une cotisation proportionnelle de 8,7 % appliquée aux revenus compris entre 0,5 et 3 fois le plafond de la Sécurité sociale, soit entre 24 030 € et 144 180 € en 2026.",
+      a: "La part forfaitaire a disparu au 1er janvier 2026 (arrêté du 14 novembre 2025, décret n° 2025-1076). La cotisation est désormais de 8,7 % des revenus, avec une assiette comprise entre 0,5 et 3 fois le plafond de la Sécurité sociale, soit de 24 030 € à 144 180 € en 2026.",
     },
     {
       q: "Qu'est-ce que l'ASV d'un infirmier ou d'un kiné conventionné ?",
-      a: "L'avantage social vieillesse est un régime de retraite supplémentaire réservé aux professionnels conventionnés. Sa cotisation est financée en partie par le professionnel et en partie par l'Assurance maladie. Il n'existe pas pour les professionnels non conventionnés. Son montant et sa valeur de service sont fixés par la caisse : voir sa documentation officielle avant toute estimation.",
+      a: "L'avantage social vieillesse est une retraite supplémentaire réservée aux professionnels conventionnés. Ils paient une partie de la cotisation, l'Assurance maladie paie l'autre. La caisse fixe la cotisation et la valeur de service du point : consultez sa documentation avant d'estimer votre pension.",
     },
     {
       q: "Peut-on cumuler retraite et activité libérale à la CARPIMKO ?",
-      a: "Le cumul emploi-retraite est possible, dans des conditions qui dépendent de la liquidation des pensions dans tous les régimes. Le cumul intégral suppose en général d'avoir atteint le taux plein ; sinon le revenu d'activité est plafonné. Ces règles pouvant évoluer, la caisse reste la référence.",
+      a: "Oui. En général, le cumul est sans plafond si vos pensions sont liquidées dans tous les régimes et que vous avez atteint le taux plein. Sinon, votre revenu d'activité est plafonné. Les règles peuvent évoluer : demandez à la caisse celles qui valent pour votre date de départ.",
     },
     {
       q: "Un infirmier remplaçant cotise-t-il à la CARPIMKO ?",
@@ -36,11 +36,11 @@ export default {
     },
     {
       q: "La pension suffit-elle à maintenir son niveau de vie ?",
-      a: "Cela dépend du revenu, de la carrière et de l'âge de départ. Les cotisations des libéraux étant en partie plafonnées ou proportionnelles à des revenus qui varient, la pension est généralement inférieure au revenu d'activité. Un bilan des points acquis et une estimation du niveau de vie souhaité permettent de mesurer l'écart éventuel à combler.",
+      a: "En général, non : la pension d'un libéral est inférieure à son revenu d'activité, car les cotisations sont en partie plafonnées et suivent des revenus qui varient. L'écart dépend du revenu, de la carrière et de l'âge de départ. Pour le chiffrer, comparez vos points acquis au revenu que vous voulez à la retraite.",
     },
     {
       q: "Le Madelin est-il encore une solution pour compléter sa retraite ?",
-      a: "Non pour une nouvelle souscription : les contrats Madelin sont fermés aux nouvelles adhésions depuis le 1er octobre 2020. Les infirmiers et kinés libéraux peuvent ouvrir un plan d'épargne retraite (PER) individuel, dont les versements peuvent être déductibles dans certaines limites, avec un capital bloqué jusqu'à la retraite sauf cas de déblocage prévus par la loi.",
+      a: "Plus pour un nouveau contrat : les adhésions sont fermées depuis le 1er octobre 2020. Les infirmiers et kinés libéraux peuvent ouvrir un plan d'épargne retraite (PER) individuel. Les versements peuvent être déductibles dans certaines limites, et le capital reste bloqué jusqu'à la retraite, sauf cas prévus par la loi.",
     },
   ],
 };

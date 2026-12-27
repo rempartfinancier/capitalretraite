@@ -21,21 +21,21 @@ export default function GuideConsultantsFreelances() {
     <>
       <EnTetePL
         h1={meta.h1 || meta.title}
-        sub="CIPAV ou Assurance retraite ? Micro-BNC ou société ? Ce que construisent vraiment vos cotisations, et les pistes d'épargne pour compléter, avec leurs contreparties."
+        sub="La plupart des freelances ne dépendent pas de la CIPAV. Quelle est votre caisse, ce que vous rapportent vos cotisations en micro ou en société, et comment compléter."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            Un consultant ou un formateur indépendant ne relève en règle générale pas de la CIPAV : selon Service-public, les libéraux non réglementés sont rattachés au régime des indépendants, intégré au régime général. La CIPAV couvre une liste de professions réglementées (architectes, psychologues, ostéopathes…). En micro-entreprise, le taux de cotisations 2026 est de {fr(C.tauxMicroNonReglementees)} % du chiffre d'affaires hors CIPAV et de {fr(C.tauxMicroCipav)} % pour la CIPAV.
+            Consultant, formateur ou développeur, vous dépendez en règle générale du régime des indépendants, intégré au régime général. Selon Service-public, la CIPAV est réservée à une liste de professions réglementées (architectes, psychologues, ostéopathes…). En micro-entreprise, vous payez en 2026 {fr(C.tauxMicroNonReglementees)} % de votre chiffre d'affaires hors CIPAV, {fr(C.tauxMicroCipav)} % si vous en relevez. Un petit chiffre d'affaires valide des trimestres mais donne une petite pension.
           </EnBref>
           <Sommaire
             items={[
-              ["caisse", "Un consultant ou un freelance relève-t-il de la CIPAV ?"],
-              ["micro", "Quelles cotisations en micro-BNC en 2026 ?"],
-              ["droits", "Quels droits à la retraite ces cotisations construisent-elles ?"],
-              ["societe", "Micro-BNC, SASU ou EURL : quelles différences pour la retraite ?"],
-              ["vigilance", "Pourquoi surveiller le niveau de droits acquis ?"],
-              ["epargne", "Quelles solutions d'épargne pour compléter sa retraite ?"],
+              ["caisse", "CIPAV ou régime des indépendants : trouver votre caisse"],
+              ["micro", "Micro-BNC : ce que vous payez en 2026"],
+              ["droits", "Combien de trimestres et de points en échange ?"],
+              ["societe", "Micro, SASU ou EURL : l'effet sur votre retraite"],
+              ["vigilance", "Années creuses et changements de statut"],
+              ["epargne", "Épargner pour compléter"],
               ["demarche", "Par où commencer ?"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
@@ -43,15 +43,15 @@ export default function GuideConsultantsFreelances() {
           />
 
           <Definition terme="Profession libérale non réglementée">
-            Activité indépendante de service intellectuel ou de conseil (consultant, formateur, développeur, rédacteur…) qui ne relève pas d'un ordre ou d'un statut encadré par la loi ; selon Service-public, il n'existe pas de liste officielle de ces professions.
+            activité indépendante de service intellectuel ou de conseil (consultant, formateur, développeur, rédacteur…) qui ne relève ni d'un ordre ni d'un statut encadré par la loi. Selon Service-public, il n'en existe pas de liste officielle.
           </Definition>
 
-          <h2 id="caisse">Un consultant ou un freelance relève-t-il de la CIPAV ?</h2>
+          <h2 id="caisse">CIPAV ou régime des indépendants : trouver votre caisse</h2>
           <Reponse>
-            En règle générale, non. Service-public indique que les professions libérales non réglementées, comme les consultants et les formateurs, sont rattachées au régime de sécurité sociale des indépendants, intégré au régime général, et cotisent via l'Urssaf. La CIPAV, elle, couvre une liste précise de professions réglementées : le critère est l'activité exercée, pas l'étiquette « libéral ».
+            C'est votre activité qui décide, et non l'étiquette « libéral ». Consultants, formateurs et autres professions non réglementées sont en règle générale rattachés au régime de sécurité sociale des indépendants, intégré au régime général, et cotisent via l'Urssaf, selon Service-public. La CIPAV ne couvre qu'une liste précise de professions réglementées.
           </Reponse>
           <p>
-            Cette distinction repose sur les fiches Service-public citées en source ; en cas de doute sur une activité précise, la confirmation écrite de la caisse prime. L'intitulé de ce guide reprend la recherche la plus courante, mais la première vérification à faire est donc celle de sa propre affiliation : elle figure sur l'attestation d'inscription et se détermine selon l'activité déclarée (code APE). Selon la CIPAV, relèvent de son périmètre :
+            Regardez d'abord votre attestation d'inscription : la caisse y figure, déterminée par l'activité déclarée (code APE). En cas de doute, demandez une confirmation écrite, elle prime sur tout ce que vous lirez ailleurs, y compris ici. La CIPAV donne la liste des professions qu'elle couvre :
           </p>
           <ul>
             <li>architectes, architectes d'intérieur, économistes de la construction, maîtres d'œuvre, géomètres-experts ;</li>
@@ -63,12 +63,12 @@ export default function GuideConsultantsFreelances() {
             <li>guides-conférenciers.</li>
           </ul>
           <p>
-            Un psychologue, un ostéopathe ou un ingénieur-conseil relève donc de la CIPAV ; un consultant en stratégie, un formateur ou un développeur freelance relève, en règle générale, du régime des indépendants. Si l'activité est mixte ou ambiguë, la caisse d'affiliation se confirme auprès de l'Urssaf ou de la CIPAV. Pour une profession typique de la CIPAV, voir notre guide sur <LienPL slug="architectes-retraite-cipav" />.
+            Un ingénieur-conseil est donc à la CIPAV, un consultant en stratégie ou un développeur freelance en règle générale n'y est pas. Si vous mêlez deux activités, ou si la vôtre est ambiguë, posez la question à l'Urssaf ou à la CIPAV. Et si vous relevez bien de la CIPAV, notre guide sur la <LienPL slug="architectes-retraite-cipav" /> vous sera plus utile que celui-ci.
           </p>
 
-          <h2 id="micro">Quelles cotisations en micro-BNC en 2026 ?</h2>
+          <h2 id="micro">Micro-BNC : ce que vous payez en 2026</h2>
           <Reponse>
-            En micro-entreprise, les cotisations sociales sont un pourcentage du chiffre d'affaires encaissé, sans déduction de charges. Pour 2026, Service-public indique {fr(C.tauxMicroNonReglementees)} % pour les professions libérales non réglementées hors CIPAV et {fr(C.tauxMicroCipav)} % pour celles relevant de la CIPAV. L'option pour le versement libératoire de l'impôt ajoute {fr(C.versementLiberatoireBnc)} % du chiffre d'affaires.
+            Un pourcentage de ce que vous encaissez, sans déduire vos charges. En 2026, il est de {fr(C.tauxMicroNonReglementees)} % pour les professions libérales non réglementées hors CIPAV et de {fr(C.tauxMicroCipav)} % pour celles qui en relèvent, selon Service-public. Si vous choisissez le versement libératoire de l'impôt, ajoutez {fr(C.versementLiberatoireBnc)} % du chiffre d'affaires.
           </Reponse>
           <Tableau
             legende={`Micro-entrepreneur libéral, paramètres ${C.annee} (Service-public, CIPAV)`}
@@ -82,23 +82,29 @@ export default function GuideConsultantsFreelances() {
             ]}
           />
           <p>
-            <strong>Exemple illustratif</strong> (hypothèses : {euros(ca)} de chiffre d'affaires annuel, barème {C.annee}, hors versement libératoire) : cotisations d'environ {euros(cotNonReg)} hors CIPAV ou {euros(cotCipav)} avec la CIPAV ; revenu imposable après abattement de {fr(C.abattementMicroBnc, 0)} %, {euros(revenuImposable)}. Ces montants ne tiennent compte ni de la cotisation foncière des entreprises ni d'éventuelles autres cotisations obligatoires. Ces taux sont ceux publiés par Service-public à la date de consultation (décembre 2026) ; ils peuvent évoluer d'une année à l'autre et se vérifient sur le site officiel de l'Urssaf avant tout calcul. Le micro-social n'est pas une option « sans cotisation » : il simplifie le calcul, il ne dispense pas de cotiser.
+            Avec {euros(ca)} de chiffre d'affaires sur l'année et sans versement libératoire, vous versez environ {euros(cotNonReg)} de cotisations hors CIPAV, ou {euros(cotCipav)} avec la CIPAV (barème {C.annee}). Pour l'impôt, l'abattement de {fr(C.abattementMicroBnc, 0)} % ramène le revenu imposable à {euros(revenuImposable)}. Il faut encore compter la cotisation foncière des entreprises et d'éventuelles autres cotisations obligatoires. Les taux changent parfois d'une année à l'autre : ceux-ci datent de décembre 2026, l'Urssaf publie les taux en cours.
           </p>
 
-          <h2 id="droits">Quels droits à la retraite ces cotisations construisent-elles ?</h2>
+          <h2 id="droits">Combien de trimestres et de points en échange ?</h2>
           <Reponse>
-            Les cotisations valident des trimestres (régime de base) et des points (complémentaire), avec 4 trimestres au maximum par an. En micro-entreprise, le revenu cotisé est reconstitué à partir du chiffre d'affaires : en 2026, la CIPAV indique 1 trimestre par tranche de {euros(C.caParTrimestreCipav)} de chiffre d'affaires, soit 4 à partir de {euros(C.caQuatreTrimestresCipav)}.
+            Quatre trimestres au maximum par an, plus des points de complémentaire. En micro-entreprise, le revenu cotisé est reconstitué à partir du chiffre d'affaires. La CIPAV indique pour 2026 un trimestre par tranche de {euros(C.caParTrimestreCipav)} encaissés, soit quatre trimestres dès {euros(C.caQuatreTrimestresCipav)} de chiffre d'affaires.
           </Reponse>
           <p>
-            Pour les indépendants hors CIPAV, Service-public précise qu'un trimestre se valide par {C.smicHeuresTrimestre} heures de SMIC de revenu cotisé, soit {euros(C.revenuTrimestreIndep)} avec un SMIC horaire de {fr(C.smicHoraire2026, 2)} € au 1er janvier {C.annee} ; la retraite de base de ces indépendants est cotisée à {fr(C.baseIndepTaux, 2)} % jusqu'à 1 PASS ({euros(PER_PLAFOND.pass2026)}) et {fr(C.baseIndepTauxAuDela, 2)} % au-delà, avec une cotisation minimale de {euros(C.baseIndepMinimale)}. En micro-entreprise, le niveau de chiffre d'affaires nécessaire pour valider un trimestre se calcule à partir du forfait de cotisation et de la part affectée à la retraite : un simulateur officiel permet de le vérifier pour son cas ; aucun seuil de chiffre d'affaires par trimestre n'est donc avancé ici pour un micro-entrepreneur hors CIPAV, les seuils ci-dessus ne valant que pour la CIPAV.
+            Hors CIPAV, ces seuils ne valent pas. Un trimestre se valide avec {C.smicHeuresTrimestre} heures de SMIC de revenu cotisé, soit {euros(C.revenuTrimestreIndep)} au SMIC horaire de {fr(C.smicHoraire2026, 2)} € du 1er janvier {C.annee}. En micro, le chiffre d'affaires correspondant dépend du forfait de cotisation et de la part affectée à la retraite : vérifiez votre cas avec un simulateur officiel, car Service-public ne donne pas de seuil simple que nous puissions reprendre.
           </p>
           <p>
-            Côté CIPAV, la valeur de service du point du régime de base est de {C.pointBaseLiberaux.toLocaleString("fr-FR", { minimumFractionDigits: 4 })} € en {C.annee} et celle du complémentaire de {fr(C.pointCipavComplementaire, 2)} € au 1er janvier {C.annee}, selon la caisse. Un chiffre d'affaires modeste valide donc des trimestres, mais peu de points : la durée d'assurance ne dit rien du niveau de la pension. Pour les indépendants hors CIPAV, un régime complémentaire existe aussi, dont les paramètres (assiette, plafond) sont publiés avec des écarts selon les fiches consultées : ils ne sont pas repris ici et se lisent sur le site de l'Urssaf. De même, les classes et la valeur d'achat du point du complémentaire de la CIPAV se consultent dans les fiches de la caisse. Aucune pension moyenne n'est avancée ici : le niveau réel dépend de la carrière et du statut. Voir aussi <LienPL slug="cotisations-retraite-liberaux-regimes" /> pour l'architecture des régimes des libéraux et <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">l'âge de départ et la durée d'assurance</Link>.
+            Pour un indépendant qui n'est pas en micro, la retraite de base se cotise à {fr(C.baseIndepTaux, 2)} % jusqu'à 1 PASS ({euros(PER_PLAFOND.pass2026)}) et à {fr(C.baseIndepTauxAuDela, 2)} % au-delà, avec un minimum de {euros(C.baseIndepMinimale)}.
+          </p>
+          <p>
+            Valider quatre trimestres est facile. Obtenir une pension correcte l'est moins, parce que le montant dépend aussi des points. À la CIPAV, un point rapporte par an {C.pointBaseLiberaux.toLocaleString("fr-FR", { minimumFractionDigits: 4 })} € dans le régime de base en {C.annee} et {fr(C.pointCipavComplementaire, 2)} € dans le complémentaire au 1er janvier {C.annee}. Un chiffre d'affaires modeste donne une carrière complète sur le papier et peu de points.
+          </p>
+          <p>
+            Hors CIPAV, il existe aussi un régime complémentaire. Les fiches que nous avons consultées ne s'accordent pas sur son assiette et son plafond : prenez les valeurs sur le site de l'Urssaf. Les classes et le prix d'achat du point CIPAV sont dans les fiches de la caisse. Pour voir comment s'empilent les régimes, lisez <LienPL slug="cotisations-retraite-liberaux-regimes" /> ; pour le nombre de trimestres à réunir, <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">l'âge de départ et la durée d'assurance</Link>.
           </p>
 
-          <h2 id="societe">Micro-BNC, SASU ou EURL : quelles différences pour la retraite ?</h2>
+          <h2 id="societe">Micro, SASU ou EURL : l'effet sur votre retraite</h2>
           <Reponse>
-            Le statut change l'assiette des cotisations. En micro-BNC, elles portent sur le chiffre d'affaires. Le président de SASU, assimilé salarié, cotise au régime général sur sa rémunération, pas sur ses dividendes. Le gérant associé unique d'EURL, travailleur non salarié, cotise sur sa rémunération ; à l'IS, les dividendes au-delà de {C.dividendesSeuilCapitalPct} % du capital s'y ajoutent.
+            En micro-BNC, vous cotisez sur le chiffre d'affaires. En SASU, le président est assimilé salarié : il cotise au régime général sur sa rémunération, pas sur ses dividendes. En EURL, le gérant associé unique, travailleur non salarié, cotise sur sa rémunération et, à l'IS, sur les dividendes au-delà de {C.dividendesSeuilCapitalPct} % du capital.
           </Reponse>
           <Tableau
             legende="Retraite selon le statut du freelance (Service-public, fiches SAS et EURL, 2026)"
@@ -106,27 +112,30 @@ export default function GuideConsultantsFreelances() {
             lignes={[
               ["Micro-BNC", "Indépendant (ou CIPAV selon l'activité)", "Chiffre d'affaires, sans déduction de charges", "Droits proportionnels au chiffre d'affaires encaissé"],
               ["SASU", "Assimilé salarié, régime général", "Rémunération du président ; dividendes non soumis à cotisations", "Une faible rémunération entraîne de faibles droits"],
-              ["EURL (associé unique)", "Travailleur non salarié", `Rémunération ; dividendes au-delà de ${C.dividendesSeuilCapitalPct} % du capital si IS`, "Arbitrage rémunération / dividendes à examiner"],
+              ["EURL (associé unique)", "Travailleur non salarié", `Rémunération ; dividendes au-delà de ${C.dividendesSeuilCapitalPct} % du capital si IS`, "Peu de rémunération, peu de droits"],
             ]}
           />
           <p>
-            Choisir de se verser peu de rémunération et beaucoup de dividendes réduit les cotisations aujourd'hui, mais aussi les droits acquis demain : c'est un arbitrage, pas une économie sans contrepartie. Le sujet est détaillé dans <LienPL slug="societe-exercice-selarl-sasu-retraite" />.
+            Se payer surtout en dividendes fait baisser les cotisations aujourd'hui et la pension demain. En SASU, une année sans rémunération est une année sans droits à la retraite. Si vous faites ce choix, prévoyez de placer une partie de ce que vous ne versez pas en cotisations. Le guide <LienPL slug="societe-exercice-selarl-sasu-retraite" /> compare les statuts en détail.
           </p>
 
-          <h2 id="vigilance">Pourquoi surveiller le niveau de droits acquis ?</h2>
+          <h2 id="vigilance">Années creuses et changements de statut</h2>
           <Reponse>
-            Parce que les droits dépendent directement des revenus déclarés et des cotisations versées. Un freelance aux revenus irréguliers, qui démarre tard, alterne les statuts ou se rémunère peu peut valider moins de trimestres ou moins de points qu'un salarié. Aucun montant de pension ne se déduit d'un taux de cotisation : le relevé de carrière donne la situation réelle.
+            Vos droits suivent ce que vous avez déclaré et cotisé. Un freelance qui démarre tard, enchaîne les années irrégulières ou se rémunère peu peut valider moins de trimestres et de points qu'un salarié. Un taux de cotisation ne permet pas de deviner une pension : votre relevé de carrière montre la situation réelle.
           </Reponse>
           <p>
-            Les points de vigilance les plus fréquents : années à faible chiffre d'affaires qui ne valident pas 4 trimestres, changements de statut qui dispersent la carrière entre plusieurs régimes, absence de suivi du relevé de carrière. Le relevé de carrière se consulte gratuitement sur <a href="https://www.info-retraite.fr" rel="noopener noreferrer" target="_blank">info-retraite.fr</a>. La CIPAV a annoncé une évolution des règles du cumul emploi-retraite à compter du 1er janvier 2027 ; ses modalités ne sont pas détaillées ici et se consultent auprès de la caisse concernée avant de liquider. Pour un ordre de grandeur, voir notre <Link to="/simulateur-retraite">simulateur retraite</Link>, dont les résultats restent des estimations illustratives. Certaines années manquantes peuvent se rattraper : voir <LienPL slug="rachat-trimestres-points-liberaux" />.
+            Consultez ce relevé gratuitement sur <a href="https://www.info-retraite.fr" rel="noopener noreferrer" target="_blank">info-retraite.fr</a>. Cherchez les années où le chiffre d'affaires n'a pas suffi à valider 4 trimestres et vérifiez que chaque changement de statut apparaît, car la carrière se disperse alors entre plusieurs régimes. Certaines années manquantes peuvent se rattraper : voir <LienPL slug="rachat-trimestres-points-liberaux" />. Le <Link to="/simulateur-retraite">simulateur retraite</Link> donne ensuite une première estimation.
+          </p>
+          <p>
+            Si vous pensez continuer des missions après votre retraite, sachez que la CIPAV a annoncé une évolution des règles du cumul emploi-retraite à compter du 1er janvier 2027. Interrogez votre caisse avant de liquider.
           </p>
 
-          <h2 id="epargne">Quelles solutions d'épargne pour compléter sa retraite ?</h2>
+          <h2 id="epargne">Épargner pour compléter</h2>
           <Reponse>
-            Selon la situation, trois familles existent : le plan d'épargne retraite (versements déductibles dans la limite d'un plafond, capital bloqué jusqu'à la retraite sauf cas de déblocage), l'assurance-vie (disponible à tout moment, fiscalité propre) et l'investissement immobilier. Aucune ne garantit un résultat : chacune comporte des frais, une fiscalité et, selon le support, un risque de perte en capital.
+            Quand les revenus sont irréguliers, gardez d'abord de l'argent disponible : l'assurance-vie le permet. Le PER vient ensuite, si vous payez assez d'impôt pour que la déduction compte et si vous acceptez de bloquer la somme jusqu'à la retraite, sauf cas de déblocage. L'immobilier locatif est la troisième possibilité.
           </Reponse>
           <Tableau
-            legende="Solutions d'épargne retraite pour un freelance : avantages et contreparties"
+            legende="PER, assurance-vie et immobilier pour un freelance"
             colonnes={["Solution", "Intérêt", "Contreparties"]}
             lignes={[
               ["PER", "Versements déductibles du revenu imposable, dans la limite d'un plafond", "Épargne bloquée jusqu'à la retraite (hors déblocage anticipé), fiscalité à la sortie, frais, risque de perte en capital sur les unités de compte"],
@@ -135,23 +144,25 @@ export default function GuideConsultantsFreelances() {
             ]}
           />
           <p>
-            Pour un indépendant, le plafond de déduction des versements sur un PER se calcule en principe à partir des revenus professionnels : {pct(PER_PLAFOND.tauxRevenusActivite)} des revenus d'activité nets de frais de l'année précédente, retenus dans la limite de {PER_PLAFOND.multiplePassMaximum} PASS, avec un plancher de {pct(PER_PLAFOND.tauxPlancherPass)} du PASS, selon l'administration fiscale (versements à partir de 2026, voir la fiche officielle pour les règles de report et d'âge). Les contrats Madelin ne sont plus commercialisés depuis le 1er octobre 2020 ; ceux qui existent déjà peuvent se transférer vers un PER. Le comparatif des enveloppes est détaillé dans <LienPL slug="per-madelin-liberaux" /> et <LienPL slug="deduction-fiscale-retraite-liberaux" />. Voir aussi <Link to="/strategies/per">notre page sur le PER</Link> et <Link to="/guide/per-vs-assurance-vie-retraite">le comparatif PER et assurance-vie</Link>.
+            Le plafond de déduction d'un PER se calcule en principe sur vos revenus professionnels : {pct(PER_PLAFOND.tauxRevenusActivite)} des revenus d'activité nets de frais de l'année précédente, retenus dans la limite de {PER_PLAFOND.multiplePassMaximum} PASS, avec un plancher de {pct(PER_PLAFOND.tauxPlancherPass)} du PASS. C'est la règle de l'administration fiscale pour les versements à partir de 2026, et la fiche officielle précise le report des plafonds et les conditions d'âge. Voir <LienPL slug="deduction-fiscale-retraite-liberaux" /> et <Link to="/strategies/per">notre page sur le PER</Link>.
+          </p>
+          <p>
+            Les contrats Madelin ne sont plus commercialisés depuis le 1er octobre 2020. Si vous en avez un, vous pouvez le garder ou le transférer vers un PER : voir <LienPL slug="per-madelin-liberaux" />. Et si vous hésitez entre bloquer votre argent et le garder disponible, lisez <Link to="/guide/per-vs-assurance-vie-retraite">le comparatif PER et assurance-vie</Link>.
           </p>
 
           <h2 id="demarche">Par où commencer ?</h2>
           <Reponse>
-            Quatre vérifications simples ouvrent la démarche : confirmer sa caisse d'affiliation, consulter son relevé de carrière, estimer l'écart entre les droits acquis et le revenu visé à la retraite, puis comparer les solutions selon son horizon, sa fiscalité et sa tolérance au risque. Un échange avec un professionnel permet de situer sa situation, sans que cela vaille conseil personnalisé.
+            Confirmez votre caisse, puis ouvrez votre relevé de carrière. Estimez ensuite l'écart entre la pension qui se dessine et le revenu que vous voulez à la retraite. C'est seulement après que le choix d'un placement a un sens, selon votre horizon, votre impôt et les pertes que vous pouvez supporter.
           </Reponse>
           <p>
-            Ces éléments se rassemblent facilement : attestation d'affiliation, relevé de carrière, avis d'imposition, chiffre d'affaires ou rémunération des dernières années. Notre <Link to="/bilan-retraite">bilan retraite</Link> propose un cadrage structuré, sans engagement.
+            Quatre documents suffisent : attestation d'affiliation, relevé de carrière, avis d'imposition, chiffre d'affaires ou rémunération des dernières années. Vous pouvez les reprendre avec nous dans un <Link to="/bilan-retraite">bilan retraite</Link>, sans engagement.
           </p>
 
           <ARetenir
             points={[
-              "La CIPAV ne couvre qu'une liste de professions réglementées : un consultant ou un formateur relève en règle générale du régime des indépendants.",
-              "En micro-BNC, les cotisations 2026 sont de 25,6 % du chiffre d'affaires hors CIPAV et de 23,2 % avec la CIPAV, sans déduction de charges.",
-              "Le statut (micro, SASU, EURL) et l'arbitrage rémunération / dividendes changent les droits acquis : le relevé de carrière est la référence.",
-              "PER, assurance-vie, immobilier : chaque solution a ses contreparties (blocage, frais, fiscalité, risque de perte en capital).",
+              "Consultant, formateur, développeur : en règle générale, votre caisse n'est pas la CIPAV.",
+              "En micro-BNC, vous payez en 2026 25,6 % du chiffre d'affaires hors CIPAV et 23,2 % avec la CIPAV, charges non déduites.",
+              "Quatre trimestres validés ne font pas une bonne pension : regardez aussi vos points, surtout si vous vous payez en dividendes.",
             ]}
           />
           <EncadreConformitePL />

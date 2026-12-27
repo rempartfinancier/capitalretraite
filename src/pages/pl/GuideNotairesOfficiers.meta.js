@@ -7,16 +7,16 @@ export default {
   h1: "Retraite d'un notaire ou officier ministériel : CPRN, CAVOM et épargne",
   label: "Retraite d'un notaire ou officier ministériel",
   resume:
-    "Quelle caisse pour un notaire (CPRN) ou un commissaire de justice, greffier ou autre officier ministériel (CAVOM), comment se calcule la pension et quel rôle joue la cession de l'office.",
+    "Le notaire dépend de la CPRN, le commissaire de justice et le greffier de la CAVOM : calcul des droits, âge de départ et place de la vente de l'office dans la retraite.",
   datePublished: "2026-12-05",
   faq: [
     {
       q: "De quelle caisse relève la retraite d'un notaire ?",
-      a: "Un notaire titulaire est affilié à la Caisse de prévoyance et de retraite des notaires (CPRN), qui gère à la fois la retraite de base, la retraite complémentaire (sections B et C) et l'invalidité-décès. Les clercs et employés de notaire, salariés, relèvent d'un autre organisme : la CRPCEN.",
+      a: "De la CPRN, la Caisse de prévoyance et de retraite des notaires. Elle gère la retraite de base, la complémentaire (sections B et C) et l'invalidité-décès du notaire titulaire. Les clercs et employés de notaire sont salariés et relèvent d'un autre organisme, la CRPCEN.",
     },
     {
       q: "Quelle caisse pour un commissaire de justice, un greffier de tribunal de commerce ou un commissaire-priseur ?",
-      a: "Ces professionnels relèvent de la Caisse d'assurance vieillesse des officiers ministériels, officiers publics et compagnies judiciaires (CAVOM), de même que les administrateurs judiciaires et les mandataires judiciaires. La CAVOM recouvre le régime de base, dont les règles sont celles de la CNAVPL, et gère la complémentaire et l'invalidité-décès.",
+      a: "La CAVOM, Caisse d'assurance vieillesse des officiers ministériels, officiers publics et compagnies judiciaires. Elle couvre aussi les administrateurs et mandataires judiciaires. Elle recouvre le régime de base, aux règles de la CNAVPL, et gère la complémentaire et l'invalidité-décès.",
     },
     {
       q: "Comment est calculée la retraite complémentaire d'un notaire ?",
@@ -28,15 +28,15 @@ export default {
     },
     {
       q: "La vente de l'office peut-elle financer la retraite ?",
-      a: "Le prix de cession de l'office est un capital éventuel, imposé selon le régime des plus-values professionnelles, dont le montant et la date dépendent de l'office, du marché et de l'agrément du repreneur. Il ne remplace pas la pension et ne peut pas être présenté comme acquis. Un avis fiscal et juridique préalable est indispensable.",
+      a: "Elle peut y contribuer, sans remplacer la pension. Le prix et la date dépendent de l'office, du marché et de l'agrément du repreneur, et la plus-value est imposée selon le régime des plus-values professionnelles. Tant que la vente n'est pas faite, la somme n'est pas acquise. Consultez un fiscaliste et un juriste avant de vous engager.",
     },
     {
       q: "Un officier ministériel peut-il cumuler retraite et activité ?",
-      a: "La CAVOM distingue un cumul intégral, après liquidation de toutes les pensions à taux plein, et un cumul plafonné. Dans le cumul intégral, le régime complémentaire CAVOM ne crée aucun nouveau droit. La loi de financement pour 2026 modifie le cumul pour les premières pensions de base à compter du 1er janvier 2027.",
+      a: "Oui. À la CAVOM, le cumul est intégral si toutes les pensions sont liquidées à taux plein, et plafonné sinon. Même intégral, il ne crée aucun nouveau droit à la complémentaire. La loi de financement pour 2026 modifie les règles pour les premières pensions de base à compter du 1er janvier 2027.",
     },
     {
       q: "Un notaire peut-il encore souscrire un contrat Madelin ?",
-      a: "Non : les contrats Madelin ne sont plus commercialisés depuis le 1er octobre 2020. Les contrats existants restent en vigueur et peuvent être transférés vers un plan d'épargne retraite. Pour compléter sa pension, un notaire peut étudier le PER individuel ou l'assurance-vie, selon sa situation, ses objectifs et sa tolérance au risque.",
+      a: "Non, ces contrats ne sont plus commercialisés depuis le 1er octobre 2020. Un ancien contrat reste en vigueur et peut être transféré vers un plan d'épargne retraite. Pour de nouveaux versements, le PER individuel convient à une épargne bloquée et déductible, l'assurance-vie à une épargne qui doit rester accessible.",
     },
     {
       q: "Que couvre la prévoyance de la CPRN ?",

@@ -22,37 +22,37 @@ export default function GuideInfirmiersKines() {
     <>
       <EnTetePL
         h1={meta.h1}
-        sub="Les étages de la retraite d'un auxiliaire médical libéral, ce qui change en 2026 pour le régime complémentaire, et la manière de mesurer l'écart avec son revenu d'activité."
+        sub="Depuis janvier 2026, la CARPIMKO ne prélève plus de forfait pour la complémentaire : la cotisation suit vos revenus. Ce que cela change pour un infirmier, un kiné, un orthophoniste ou un podologue."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            Un infirmier, un kiné ou un autre auxiliaire médical libéral cotise à un régime de base géré par la CNAVPL, puis à la CARPIMKO pour le régime complémentaire, l'ASV (s'il est conventionné) et l'invalidité-décès. Depuis le 1er janvier {C.annee}, la cotisation complémentaire est proportionnelle aux revenus ({pc(c.tauxProportionnel2026)}), sans part forfaitaire. Ces régimes remplacent en partie seulement le revenu d'activité.
+            la CARPIMKO gère la complémentaire, l'ASV des professionnels conventionnés et l'invalidité-décès des infirmiers, kinés et autres auxiliaires médicaux libéraux. Le régime de base est celui de tous les libéraux (CNAVPL). Depuis le 1er janvier {C.annee}, la cotisation complémentaire représente {pc(c.tauxProportionnel2026)} des revenus, sans part forfaitaire. La pension reste en général inférieure au revenu d'activité.
           </EnBref>
           <Sommaire
             items={[
-              ["fonctionnement", "Comment fonctionne la retraite d'un auxiliaire médical libéral ?"],
-              ["reforme-2026", "Qu'est-ce qui change en 2026 pour le régime complémentaire ?"],
-              ["asv", "Qu'est-ce que l'ASV d'un professionnel conventionné ?"],
+              ["fonctionnement", "À quoi servent vos cotisations de retraite ?"],
+              ["reforme-2026", "Qu'est-ce qui change en 2026 pour la complémentaire ?"],
+              ["asv", "ASV : que gagne-t-on à être conventionné ?"],
               ["invalidite", "Que couvre l'invalidité-décès ?"],
-              ["depart", "À quel âge et à quelles conditions partir ?"],
-              ["cumul", "Peut-on cumuler retraite et activité, et que dit-on des remplaçants ?"],
-              ["ecart", "Comment mesurer l'écart avec son revenu et quelles pistes ?"],
+              ["depart", "Quand peut-on arrêter les tournées et les soins ?"],
+              ["cumul", "Remplacements, cumul : peut-on continuer à exercer ?"],
+              ["ecart", "Combien manquera-t-il, et comment le compléter ?"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
           />
 
           <Definition terme="CARPIMKO">
-            caisse autonome de retraite et de prévoyance des infirmiers, masseurs-kinésithérapeutes, pédicures-podologues, orthophonistes et orthoptistes libéraux, qui gère leur régime complémentaire, leur ASV et leur couverture invalidité-décès.
+            caisse autonome de retraite et de prévoyance des infirmiers, masseurs-kinésithérapeutes, pédicures-podologues, orthophonistes et orthoptistes libéraux. Elle gère leur complémentaire, leur ASV et leur couverture invalidité-décès.
           </Definition>
 
-          <h2 id="fonctionnement">Comment fonctionne la retraite d'un auxiliaire médical libéral ?</h2>
+          <h2 id="fonctionnement">À quoi servent vos cotisations de retraite ?</h2>
           <Reponse>
-            La retraite d'un auxiliaire médical libéral se compose de plusieurs régimes : le régime de base des libéraux, géré par la CNAVPL, le régime complémentaire de la CARPIMKO, l'ASV réservé aux professionnels conventionnés, et une couverture invalidité-décès. Chaque régime a ses cotisations, ses points ou règles de calcul, et sa propre valeur de service.
+            Elles financent trois pensions et une assurance. Les pensions sont celles du régime de base des libéraux, de la complémentaire de la CARPIMKO et, si vous êtes conventionné, de l'ASV. L'assurance couvre l'invalidité et le décès. Chaque régime a sa cotisation, son mode de calcul et sa valeur de service : il faut les additionner pour connaître votre pension.
           </Reponse>
           <p>
-            Le régime de base est commun à toutes les professions libérales : en {PL_S13.annee}, la cotisation est de {pc(PL_S13.tauxT1)} sur la tranche de revenus jusqu'à un plafond de la Sécurité sociale (PASS, {euros(PASS_2026)}) et de {pc(PL_S13.tauxT2)} jusqu'à {PL_S13.multiplePassT2} PASS (CNAVPL). La CARPIMKO affiche sur son site un taux arrondi à 8,7 % : l'écart avec le taux de la CNAVPL est un arrondi d'affichage, et le taux de référence reste celui du barème officiel en vigueur. Son fonctionnement est détaillé dans notre page sur les <LienPL slug="cotisations-retraite-liberaux-regimes" />.
+            Pour la base, la cotisation {PL_S13.annee} fixée par la CNAVPL est de {pc(PL_S13.tauxT1)} des revenus jusqu'à un plafond de la Sécurité sociale (PASS, {euros(PASS_2026)}), puis {pc(PL_S13.tauxT2)} jusqu'à {PL_S13.multiplePassT2} PASS. Si vous lisez 8,7 % sur le site de la CARPIMKO, c'est le même taux, arrondi. Le détail est dans <LienPL slug="cotisations-retraite-liberaux-regimes" />.
           </p>
           <Tableau
             colonnes={["Étage", "Qui le gère", "À qui il s'adresse"]}
@@ -62,84 +62,84 @@ export default function GuideInfirmiersKines() {
               ["ASV (avantage social vieillesse)", "CARPIMKO, avec participation de l'Assurance maladie", "Professionnels conventionnés"],
               ["Invalidité-décès", "CARPIMKO", "Professionnels affiliés"],
             ]}
-            legende="Architecture des régimes d'un auxiliaire médical libéral. Sources : CARPIMKO, CNAVPL."
+            legende="Qui gère quoi pour un auxiliaire médical libéral. Sources : CARPIMKO, CNAVPL."
           />
           <p>
-            Pour situer ces régimes parmi les autres caisses, voir le <LienPL slug="comparatif-caisses-retraite-liberaux" />.
+            Les médecins, les dentistes ou les pharmaciens ont leurs propres caisses, avec d'autres barèmes : voir le <LienPL slug="comparatif-caisses-retraite-liberaux" />.
           </p>
 
-          <h2 id="reforme-2026">Qu'est-ce qui change en 2026 pour le régime complémentaire ?</h2>
+          <h2 id="reforme-2026">Qu'est-ce qui change en 2026 pour la complémentaire ?</h2>
           <Reponse>
-            Selon l'arrêté du 14 novembre 2025, la cotisation forfaitaire du régime complémentaire de la CARPIMKO est supprimée depuis le 1er janvier {C.annee}. Elle est remplacée par une cotisation proportionnelle de {pc(c.tauxProportionnel2026)} appliquée aux revenus du régime de base, entre {c.assietteMinPass} et {c.assietteMaxPass} PASS. Les points sont calculés à partir de la cotisation versée.
+            Le forfait disparaît. Depuis le 1er janvier {C.annee}, l'arrêté du 14 novembre 2025 le remplace par une cotisation de {pc(c.tauxProportionnel2026)}, calculée sur les revenus du régime de base, avec une assiette comprise entre {c.assietteMinPass} et {c.assietteMaxPass} PASS. Les points dépendent de la somme versée : une petite année coûte moins cher et rapporte moins de points.
           </Reponse>
           <p>
-            Pour l'année 2025, le décret n° 2025-1076 du 10 novembre 2025 fixait encore un forfait de {euros(c.forfait2025)} et un taux de {pc(c.taux2025)}. En {C.annee}, l'assiette va de {euros(bas)} ({c.assietteMinPass} PASS) à {euros(haut)} ({c.assietteMaxPass} PASS), ce qui donne une cotisation annuelle comprise entre {euros(cotisMin)} et {euros(cotisMax)}. En l'absence de déclaration de revenus, la cotisation est calculée sur l'assiette maximale.
+            En 2025, chacun payait encore un forfait de {euros(c.forfait2025)}, plus {pc(c.taux2025)} de ses revenus (décret n° 2025-1076 du 10 novembre 2025). Ce forfait pesait surtout sur les petits revenus : temps partiel, première année, congé long. En {C.annee}, l'assiette va de {euros(bas)} ({c.assietteMinPass} PASS) à {euros(haut)} ({c.assietteMaxPass} PASS), et la cotisation annuelle de {euros(cotisMin)} à {euros(cotisMax)}. N'oubliez pas de déclarer vos revenus : sans déclaration, la caisse retient l'assiette maximale.
           </p>
           <p>
-            Ces montants reposent sur le décret et l'arrêté cités ; le site de la CARPIMKO n'a pas pu être consulté lors de la rédaction, et un décret du 29 mai 2026, entré en vigueur le 1er juillet 2026, modifie certains régimes complémentaires sans que son effet sur la CARPIMKO ait été vérifié. Avant tout calcul, il convient de recouper ces chiffres avec la page « mes cotisations » de la CARPIMKO. La valeur du point du régime complémentaire et son prix d'achat ne sont pas publiés ici : ils figurent dans les documents de la caisse.
+            Nos chiffres viennent du décret et de l'arrêté, car nous n'avons pas pu consulter le site de la CARPIMKO en écrivant cette page. Un décret du 29 mai 2026, en vigueur depuis le 1er juillet 2026, modifie aussi certains régimes complémentaires, et nous n'avons pas vérifié s'il touche la CARPIMKO. Comparez donc avec la page « mes cotisations » de la caisse. Vous y chercherez aussi le prix d'achat et la valeur du point complémentaire, que nous ne publions pas.
           </p>
           <p>
-            Exemple purement illustratif, fondé sur une hypothèse pédagogique et non sur une moyenne : pour un revenu net d'activité de {euros(C.exempleRevenu)}, la cotisation complémentaire {C.annee} serait de {euros(cotisExemple)} ({pc(c.tauxProportionnel2026)} × {euros(C.exempleRevenu)}). La cotisation suit désormais les revenus : elle augmente quand ils augmentent et baisse quand ils baissent, avec les points correspondants.
+            Pour un revenu net d'activité de {euros(C.exempleRevenu)}, pris comme exemple et non comme moyenne, la cotisation complémentaire {C.annee} serait de {euros(cotisExemple)} ({pc(c.tauxProportionnel2026)} × {euros(C.exempleRevenu)}).
           </p>
 
-          <h2 id="asv">Qu'est-ce que l'ASV d'un professionnel conventionné ?</h2>
+          <h2 id="asv">ASV : que gagne-t-on à être conventionné ?</h2>
           <Reponse>
-            L'avantage social vieillesse est un régime de retraite supplémentaire propre aux professionnels de santé conventionnés. Sa cotisation est financée à la fois par le professionnel et par l'Assurance maladie. Il n'existe pas pour un professionnel non conventionné. Les montants de cotisation et la valeur de service sont fixés par la caisse et réévalués régulièrement.
+            Une pension de plus, dont l'Assurance maladie paie une partie de la cotisation. L'ASV, ou avantage social vieillesse, est réservé aux professionnels de santé conventionnés ; sans convention, vous n'y avez pas droit. La caisse fixe la cotisation et la valeur de service du point, et les réévalue régulièrement.
           </Reponse>
           <p>
-            Le caractère conventionné est donc un critère à connaître avant toute estimation : deux auxiliaires médicaux de même revenu n'auront pas les mêmes droits selon qu'ils sont conventionnés ou non. Les barèmes de l'ASV changent selon les années ; consultez la page « mes cotisations » de la CARPIMKO et votre relevé de points avant de chiffrer votre pension.
+            À revenu égal, deux kinés n'auront donc pas les mêmes droits si l'un exerce hors convention. Si vous envisagez de vous déconventionner, comptez cette perte dans votre calcul.
           </p>
           <p>
-            Le montant de la cotisation ASV, la part prise en charge par l'Assurance maladie et la valeur du point ne sont pas chiffrés ici : aucune source officielle n'a pu être lue directement, et les montants relevés dans des extraits non officiels n'ont pas été retenus. Les chiffres de référence se trouvent auprès de la CARPIMKO.
+            Nous n'avons pas chiffré l'ASV. Aucune source officielle n'a pu être lue directement, et nous avons écarté les montants trouvés dans des extraits non officiels. La cotisation, la part prise en charge par l'Assurance maladie et la valeur du point changent selon les années : regardez la page « mes cotisations » de la CARPIMKO et votre relevé de points.
           </p>
 
           <h2 id="invalidite">Que couvre l'invalidité-décès ?</h2>
           <Reponse>
-            Le régime invalidité-décès de la CARPIMKO protège le professionnel en cas d'invalidité ou de décès : il ne génère pas de droits à la retraite. La cotisation est un montant unique : le décret 2025-1076 l'a fixée à {euros(C.invaliditeDeces2025)} pour 2025 ; la valeur 2026 est à vérifier auprès de la caisse.
+            Il protège vos revenus si vous devenez invalide, et vos proches si vous décédez. Il ne donne aucun droit à la retraite. Tout le monde paie la même somme : {euros(C.invaliditeDeces2025)} pour 2025, d'après le décret 2025-1076. Le montant de 2026 est à vérifier auprès de la caisse.
           </Reponse>
           <p>
-            Les conditions d'attribution (durée d'affiliation, taux d'incapacité, prestations versées) sont propres à la caisse. Cette couverture ne remplace pas nécessairement une prévoyance individuelle adaptée au niveau de revenu et de charges, sujet distinct de la retraite.
+            Durée d'affiliation, taux d'incapacité, prestations versées : les conditions sont propres à la CARPIMKO. Lisez-les en pensant à un cas simple, un dos ou une épaule qui vous arrête plusieurs mois. Si la caisse ne couvre pas vos charges et vos revenus, il faut une prévoyance individuelle, à traiter à part de la retraite.
           </p>
 
-          <h2 id="depart">À quel âge et à quelles conditions partir ?</h2>
+          <h2 id="depart">Quand peut-on arrêter les tournées et les soins ?</h2>
           <Reponse>
-            L'âge légal de départ progresse de 62 à 64 ans selon l'année de naissance depuis la réforme de 2023, et le taux plein s'obtient avec la durée d'assurance requise ou à un âge plus avancé. La liquidation suppose en principe d'avoir cessé son activité libérale, sauf cumul. Chaque régime se vérifie auprès de la caisse.
+            Entre 62 et 64 ans selon votre année de naissance, depuis la réforme de 2023. Pour toucher la pension à taux plein, il faut avoir la durée d'assurance requise ou attendre un âge plus avancé. En principe, vous devez avoir cessé votre activité libérale, sauf si vous choisissez le cumul emploi-retraite.
           </Reponse>
           <p>
-            Il s'agit d'une formulation générale : les âges propres à la CARPIMKO et à l'ASV (départ anticipé, inaptitude, coefficients) n'ont pas été vérifiés à la source et sont à confirmer auprès de la caisse. Un départ avant la durée d'assurance requise peut entraîner une minoration de la pension, et un report peut au contraire la majorer. Les leviers de rachat de trimestres ou de points, quand ils existent, sont présentés dans <LienPL slug="rachat-trimestres-points-liberaux" />. Pour comprendre la décote et la surcote, voir aussi notre{" "}
+            Partir sans la durée requise peut minorer la pension ; attendre peut la majorer. Dans un métier physique, la question de l'inaptitude se pose aussi, mais nous n'avons pas vérifié à la source les règles de la CARPIMKO et de l'ASV sur ce point, ni celles du départ anticipé et des coefficients : demandez-les à la caisse. Quand il vous manque des trimestres ou des points, un rachat est parfois possible : voir <LienPL slug="rachat-trimestres-points-liberaux" />. Le calcul de la minoration est dans notre{" "}
             <Link to="/guide/surcote-decote-retraite">guide sur la surcote et la décote</Link>.
           </p>
 
-          <h2 id="cumul">Peut-on cumuler retraite et activité, et que dit-on des remplaçants ?</h2>
+          <h2 id="cumul">Remplacements, cumul : peut-on continuer à exercer ?</h2>
           <Reponse>
-            Le cumul emploi-retraite est possible pour un libéral, avec des conditions qui dépendent de la liquidation de toutes les pensions et de l'atteinte du taux plein. Sans ces conditions, le revenu d'activité est plafonné. Ces règles pouvant évoluer, la caisse reste la référence à consulter.
+            Oui, un retraité peut continuer à soigner. Le cumul est sans plafond si toutes vos pensions sont liquidées et que vous avez atteint le taux plein. Dans les autres cas, votre revenu d'activité est plafonné. Ces règles peuvent évoluer : demandez à la caisse celles qui s'appliqueront à la date de votre départ.
           </Reponse>
           <p>
-            Un résumé du guide de la CNAVPL évoque une modification des règles au 1er janvier 2027 (loi de financement de la sécurité sociale) : elle n'a pas été vérifiée et n'est donc pas décrite ici. Le détail des règles, caisse par caisse, est dans <LienPL slug="cumul-emploi-retraite-liberal" />. Notre{" "}
-            <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">guide sur le cumul emploi-retraite</Link> en donne les principes généraux.
+            Un résumé du guide de la CNAVPL annonce une modification au 1er janvier 2027 (loi de financement de la sécurité sociale). Nous n'avons pas pu la vérifier et ne la décrivons donc pas. Les règles caisse par caisse sont dans <LienPL slug="cumul-emploi-retraite-liberal" />, les principes généraux dans notre{" "}
+            <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">guide sur le cumul emploi-retraite</Link>.
           </p>
           <p>
-            Les remplaçants qui exercent à titre libéral sont en principe affiliés et cotisent sur leurs revenus libéraux, comme les titulaires (affiliation à confirmer selon la situation). Les règles précises d'affiliation et d'éventuelles réductions en début d'activité varient selon le statut et la date d'installation : elles se vérifient auprès de la caisse. En fin de carrière, la cession de la patientèle ou du cabinet peut compléter la retraite : voir <LienPL slug="transmission-cabinet-patientele-retraite" />.
+            Vous remplacez un confrère ? À titre libéral, vous êtes en principe affilié et vous cotisez sur vos revenus libéraux, comme un titulaire. L'affiliation et les éventuelles réductions de début d'activité dépendent de votre statut et de votre date d'installation : faites-les confirmer par la caisse. À l'autre bout de la carrière, la cession de la patientèle ou du cabinet peut apporter un complément : voir <LienPL slug="transmission-cabinet-patientele-retraite" />.
           </p>
 
-          <h2 id="ecart">Comment mesurer l'écart avec son revenu et quelles pistes ?</h2>
+          <h2 id="ecart">Combien manquera-t-il, et comment le compléter ?</h2>
           <Reponse>
-            Pour mesurer l'écart, on compare le revenu net mensuel souhaité à la retraite avec la pension nette estimée à partir des points de chaque régime. L'objectif de maintien du niveau de vie est un choix personnel. La pension d'un libéral est généralement inférieure à son revenu d'activité, l'écart variant selon la carrière et l'âge de départ.
+            Partez du revenu net mensuel que vous souhaitez une fois à la retraite, puis retirez la pension nette estimée à partir des points de chaque régime. Le reste est à financer par vous-même. La pension d'un libéral est généralement inférieure à son revenu d'activité, avec un écart qui varie selon la carrière et l'âge de départ.
           </Reponse>
           <p>
-            À titre de repère, la DREES indique un revenu d'activité annuel moyen {" "}en 2021 de {euros(r.infirmiers)} pour les infirmiers libéraux et de {euros(r.kines)} pour les masseurs-kinésithérapeutes libéraux (euros constants, publication de septembre 2026). Ce sont des moyennes sur tous les profils, qui ne disent rien de la situation individuelle. Aucune pension moyenne officielle de la CARPIMKO n'a pu être exploitée ici ; le Conseil d'orientation des retraites relève que les pensions de cette caisse sont inférieures à celles d'autres caisses libérales, ce qui invite à examiner l'écart avec son revenu. Pour les ordres de grandeur de pension et de taux de remplacement, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />.
+            En 2021, le revenu d'activité annuel moyen était de {euros(r.infirmiers)} pour les infirmiers libéraux et de {euros(r.kines)} pour les masseurs-kinésithérapeutes libéraux, selon la DREES (euros constants, publication de septembre 2026). Côté pensions, nous n'avons pas pu exploiter de moyenne officielle de la CARPIMKO, mais le Conseil d'orientation des retraites relève qu'elles sont inférieures à celles d'autres caisses libérales. Les comparaisons disponibles sont dans <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />.
           </p>
           <p>
-            Pour compléter une pension, un auxiliaire médical libéral peut notamment ouvrir un plan d'épargne retraite individuel (PER), dont les versements peuvent être déductibles dans certaines limites (voir <LienPL slug="per-madelin-liberaux" />), ou recourir à d'autres enveloppes. Chaque solution a ses contreparties : capital bloqué jusqu'à la retraite sauf cas de déblocage prévus par la loi, fiscalité à la sortie, frais, risque de perte en capital sur les supports en unités de compte. Le Madelin n'est plus ouvert aux nouvelles souscriptions depuis le 1er octobre 2020. Le{" "}
-            <Link to="/simulateur-retraite">simulateur retraite</Link> donne un ordre de grandeur pédagogique.
+            Vous pouvez ouvrir un plan d'épargne retraite individuel (PER). Les versements peuvent être déductibles dans certaines limites (voir <LienPL slug="per-madelin-liberaux" />), ce qui intéresse surtout ceux qui paient beaucoup d'impôt. En échange, l'argent est bloqué jusqu'à la retraite, sauf cas prévus par la loi, et imposé à la sortie. Si vous pensez en avoir besoin avant, par exemple pour arrêter plus tôt, une assurance-vie reste accessible. Dans les deux cas, il y a des frais et un risque de perte en capital sur les unités de compte. Le Madelin n'est plus ouvert aux nouvelles souscriptions depuis le 1er octobre 2020. Le{" "}
+            <Link to="/simulateur-retraite">simulateur retraite</Link> vous aide à fixer un montant mensuel.
           </p>
 
           <ARetenir
+            titre="Trois vérifications à faire"
             points={[
-              "La retraite d'un auxiliaire médical libéral repose sur plusieurs régimes : base (CNAVPL), complémentaire et ASV (CARPIMKO), plus l'invalidité-décès.",
-              `Depuis le 1er janvier ${C.annee}, la cotisation complémentaire est proportionnelle aux revenus (${pc(c.tauxProportionnel2026)}), sans part forfaitaire.`,
-              "L'ASV dépend du statut conventionné : à vérifier avant toute estimation de pension.",
-              "Le relevé de points et une estimation du niveau de vie souhaité permettent de mesurer l'écart éventuel à combler.",
+              `La cotisation complémentaire de ${C.annee} : elle doit correspondre à ${pc(c.tauxProportionnel2026)} de vos revenus dans les limites de l'assiette, sans forfait.`,
+              "Vos points ASV, si vous êtes ou avez été conventionné.",
+              "Le total de vos trimestres, y compris ceux de vos années à l'hôpital ou en clinique comme salarié.",
             ]}
           />
           <EncadreConformitePL />

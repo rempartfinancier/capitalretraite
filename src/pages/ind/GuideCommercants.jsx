@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { AuthorBox, CtaBanner, RiskNotice } from "../../components/Layout.jsx";
-import { ARetenir, Definition, EnBref, FaqSection, Reponse, Sommaire, Sources, Tableau } from "../../components/Contenu.jsx";
+import { Definition, EnBref, FaqSection, Reponse, Sommaire, Sources, Tableau } from "../../components/Contenu.jsx";
 import { EncadreConformiteInd, EnTeteInd, LiensInd, LienInd } from "../../components/Ind.jsx";
 import { euros, pct, PER_PLAFOND, RETRAITE_PROGRESSIVE_CUMUL } from "../../components/hypotheses.js";
 import { PL_S11 } from "../../components/hypotheses-pl.js";
@@ -22,25 +22,25 @@ export default function GuideCommercants() {
     <>
       <EnTeteInd
         h1={meta.h1}
-        sub="Qui gère votre retraite, ce que vous cotisez, comment la pension de base et la complémentaire se calculent, et ce que l'épargne individuelle et la cession du fonds peuvent (ou non) apporter."
-      />
+        sub="Votre pension se calcule sur le revenu de votre activité, et le fonds de commerce n'y entre pas. Ce guide détaille vos cotisations 2026, le calcul de la pension, puis ce que la vente du fonds et l'épargne peuvent ajouter."
+/>
       <section className="section">
         <div className="container prose">
           <EnBref>
-            Un commerçant relève du régime des travailleurs indépendants, intégré au régime général : la retraite de base et la complémentaire sont gérées par l'Assurance retraite, les cotisations étant collectées par l'Urssaf. En 2026, les taux sont de {pct(C.tauxBaseJusquaPass)} (base) et de {pct(C.tauxRciTranche1)} (complémentaire) sur la tranche de revenu jusqu'à {euros(C.seuilRciTranche1)}. La pension de base, au maximum de {pct(C.tauxPleinBase)} du revenu moyen des {C.nbAnneesRam} meilleures années, reste inférieure au revenu d'activité : un complément individuel peut se préparer tôt, avec ses propres risques et contreparties.
+            Un commerçant cotise auprès de l'Urssaf et reçoit sa pension, base et complémentaire, de l'Assurance retraite. En 2026, il verse {pct(C.tauxBaseJusquaPass)} de son revenu pour la base et {pct(C.tauxRciTranche1)} pour la complémentaire, sur la tranche jusqu'à {euros(C.seuilRciTranche1)}. La pension de base ne dépasse pas {pct(C.tauxPleinBase)} du revenu moyen des {C.nbAnneesRam} meilleures années . Elle reste donc inférieure au revenu d'activité, d'où l'intérêt d'épargner tôt en dehors du commerce.
           </EnBref>
           <Sommaire
             items={[
-              ["qui-gere", "Qui gère la retraite d'un commerçant ?"],
-              ["cotisations", "Combien cotise un commerçant pour sa retraite en 2026 ?"],
-              ["trimestres", "Comment un commerçant valide-t-il ses trimestres ?"],
-              ["pension-base", "Comment se calcule la pension de base ?"],
-              ["complementaire", "Comment fonctionne la retraite complémentaire (RCI) ?"],
-              ["age", "À quel âge et avec quelle durée peut-on partir ?"],
-              ["niveau", "Quel niveau de pension peut-on attendre ?"],
-              ["conjoint", "Et le conjoint du commerçant ?"],
-              ["cession", "La cession du fonds de commerce peut-elle financer la retraite ?"],
-              ["epargne", "Quelles épargnes pour compléter sa retraite ?"],
+              ["qui-gere", "Vos interlocuteurs : Urssaf et Assurance retraite"],
+["cotisations", "Les cotisations retraite d'un commerçant en 2026"],
+["trimestres", "Valider quatre trimestres, même une petite année"],
+["pension-base", "Le calcul de la pension de base"],
+["complementaire", "La retraite complémentaire par points (RCI)"],
+["age", "L'âge de départ et la durée d'assurance"],
+["niveau", "Combien touchent les anciens commerçants"],
+["conjoint", "Le conjoint qui travaille au magasin"],
+["cession", "Vendre son fonds de commerce"],
+["epargne", "Épargner en dehors du commerce"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
@@ -50,21 +50,21 @@ export default function GuideCommercants() {
             personne qui exerce une activité commerciale en nom propre, sans être salariée, et dont la retraite est gérée par le régime général au titre des travailleurs indépendants, avec une retraite de base et une retraite complémentaire obligatoire.
           </Definition>
 
-          <h2 id="qui-gere">Qui gère la retraite d'un commerçant ?</h2>
-          <Reponse>
-            Depuis le 1er janvier 2020, les artisans et commerçants relèvent du régime général : l'Assurance retraite (Cnav, par les Carsat) gère leur retraite de base et leur retraite complémentaire. L'Urssaf collecte les cotisations. De nombreuses pages anciennes évoquent encore la Sécurité sociale des indépendants, qui n'est plus l'interlocuteur pour la retraite.
-          </Reponse>
+          <h2 id="qui-gere">Vos interlocuteurs : Urssaf et Assurance retraite</h2>
+<Reponse>
+L'Urssaf encaisse vos cotisations ; l'Assurance retraite (Cnav, par les Carsat) calcule et verse la base comme la complémentaire. Artisans et commerçants relèvent en effet du régime général depuis le 1er janvier 2020. Si une page vous renvoie encore à la Sécurité sociale des indépendants pour la retraite, elle est périmée.
+</Reponse>
           <p>
-            Source : DREES, « Les retraités et les retraites », édition 2026, et circulaires de l'Assurance retraite. Cet article traite du commerçant en nom propre ; le micro-entrepreneur a ses propres règles, et le dirigeant de société relève d'un autre statut : voir le <LienInd slug="comparatif-statuts-retraite-independants" /> et le <LienInd slug="regime-ssi-base-complementaire-independants" /> pour le détail commun à tous les indépendants.
+            Source : DREES, « Les retraités et les retraites », édition 2026, et circulaires de l'Assurance retraite. Nous parlons ici du commerçant en nom propre. Si vous êtes micro-entrepreneur ou si vous exploitez votre commerce en société, d'autres règles s'appliquent : voir le <LienInd slug="comparatif-statuts-retraite-independants" /> et le <LienInd slug="regime-ssi-base-complementaire-independants" /> pour le détail commun à tous les indépendants.
           </p>
 
-          <h2 id="cotisations">Combien cotise un commerçant pour sa retraite en 2026 ?</h2>
-          <Reponse>
-            Selon Service-public, un commerçant cotise 17,87 % de son revenu jusqu'à un plafond de la Sécurité sociale pour la retraite de base, et 0,72 % au-delà. La retraite complémentaire représente 8,1 % jusqu'à 44 286 € puis 9,1 % jusqu'à quatre plafonds. Les taux sont révisés régulièrement : vérifiez le barème de l'année.
-          </Reponse>
-          <p>
-            Ces taux sont ceux de Service-public ; recoupez-les sur la page Urssaf des taux et barèmes, car d'anciens taux (par exemple 17,75 %) circulent encore sur des sites tiers.
-          </p>
+          <h2 id="cotisations">Les cotisations retraite d'un commerçant en 2026</h2>
+<Reponse>
+Pour la retraite de base, 17,87 % du revenu jusqu'à un plafond de la Sécurité sociale, puis 0,72 % au-delà. Pour la complémentaire, 8,1 % jusqu'à 44 286 €, puis 9,1 % jusqu'à quatre plafonds. Ces taux viennent de Service-public et portent sur le revenu de l'activité, jamais sur le chiffre d'affaires de la boutique.
+</Reponse>
+<p>
+Les taux sont révisés régulièrement et d'anciens chiffres (17,75 %, par exemple) circulent encore : recoupez-les sur la page Urssaf des taux et barèmes de l'année.
+</p>
           <Tableau
             colonnes={["Cotisation (2026)", "Taux", "Assiette"]}
             lignes={[
@@ -77,48 +77,48 @@ export default function GuideCommercants() {
             legende="Sources : Service-public, fiche F33841 (vérifiée le 13 mai 2026) ; circulaire Cnav 2025-31 pour le seuil du RCI. Consultées en décembre 2026."
           />
           <p>
-            Depuis avril 2026, une réforme de l'assiette sociale s'applique aux cotisations définitives de 2025 et à celles des années suivantes : l'assiette est calculée sur le revenu avant déduction des cotisations, avec un abattement forfaitaire de {pct(C.abattementAssiette)} (Service-public, actualité A18879 du 20 avril 2026). Les micro-entrepreneurs sont hors de ce périmètre : voir <LienInd slug="comparatif-statuts-retraite-independants" />. Le revenu pris en compte est celui de l'activité, pas le chiffre d'affaires.
+            La base de calcul a changé en avril 2026, pour les cotisations définitives de 2025 et celles des années suivantes. On part désormais du revenu avant déduction des cotisations, avec un abattement forfaitaire de {pct(C.abattementAssiette)} (Service-public, actualité A18879 du 20 avril 2026). Les micro-entrepreneurs ne sont pas concernés : voir <LienInd slug="comparatif-statuts-retraite-independants" />.
           </p>
 
-          <h2 id="trimestres">Comment un commerçant valide-t-il ses trimestres ?</h2>
-          <Reponse>
-            Un commerçant valide un trimestre quand sa cotisation de retraite de base atteint un seuil annuel : en 2026, 322 € pour un trimestre, 644 € pour deux, 967 € pour trois et 1 289 € pour quatre, selon la circulaire Cnav 2025-33. Un faible revenu peut donc ne valider qu'une partie des quatre trimestres de l'année.
-          </Reponse>
-          <p>
-            Ces seuils de cotisation correspondent au seuil de revenu de {euros(IND_S01.revenuTrimestre)} par trimestre cotisé (150 heures de Smic) présenté dans le <LienInd slug="comparatif-statuts-retraite-independants" />. La cotisation minimale de base ({euros(C.cotisationBaseMinimale)}) valide trois trimestres, même si le revenu est très faible.
-          </p>
+          <h2 id="trimestres">Valider quatre trimestres, même une petite année</h2>
+<Reponse>
+C'est le montant de votre cotisation de base qui valide les trimestres. En 2026, il faut 322 € pour un trimestre, 644 € pour deux, 967 € pour trois et 1 289 € pour quatre (circulaire Cnav 2025-33). Une année de travaux ou de faible activité peut donc vous coûter un trimestre.
+</Reponse>
+<p>
+La cotisation minimale de base ({euros(C.cotisationBaseMinimale)}) vous assure trois trimestres, même avec un revenu très faible. Pour le quatrième, il faut dépasser ce minimum. Ces montants correspondent au seuil de revenu de {euros(IND_S01.revenuTrimestre)} par trimestre cotisé (150 heures de Smic) présenté dans le <LienInd slug="comparatif-statuts-retraite-independants" />.
+</p>
           <Tableau
             colonnes={["Trimestres validés", "Cotisation de base annuelle minimale (2026)"]}
             lignes={C.cotisationTrimestres.map(([t, m]) => [String(t), euros(m)])}
             legende="Source : circulaire Cnav 2025-33 du 23 décembre 2025. Consultée en décembre 2026."
           />
           <p>
-            Si des trimestres manquent, le rachat peut être étudié : le guide <Link to="/guide/combien-coute-rachat-trimestres-retraite">combien coûte le rachat de trimestres</Link> en décrit le coût et les limites.
+            S'il vous manque des trimestres, vous pouvez envisager un rachat : le guide <Link to="/guide/combien-coute-rachat-trimestres-retraite">combien coûte le rachat de trimestres</Link> en décrit le coût et les limites.
           </p>
 
-          <h2 id="pension-base">Comment se calcule la pension de base ?</h2>
-          <Reponse>
-            La pension de base égale le revenu annuel moyen des 25 meilleures années, plafonné au plafond de la Sécurité sociale, multiplié par le taux de pension (50 % au taux plein) et par le rapport entre trimestres validés et durée requise. Une décote ou surcote de 1,25 % par trimestre peut s'appliquer.
-          </Reponse>
+          <h2 id="pension-base">Le calcul de la pension de base</h2>
+<Reponse>
+On prend la moyenne de vos 25 meilleures années de revenu, chacune retenue dans la limite du plafond de la Sécurité sociale. On applique 50 % au taux plein, puis on multiplie par le rapport entre vos trimestres et la durée requise. Une décote ou une surcote de 1,25 % par trimestre peut s'ajouter.
+</Reponse>
+<p>
+Prenons un revenu annuel moyen de {euros(C.exempleRevenu)} sur les meilleures années et une durée d'assurance complète. Au taux plein de {pct(C.tauxPleinBase)}, la pension de base atteint environ {euros(baseExemple)} par an avant prélèvements sociaux (estimation à décembre 2026). Pour connaître votre propre montant, partez de votre relevé de carrière et du simulateur officiel de l'Assurance retraite. Le guide <LienInd slug="pension-moyenne-taux-remplacement-independants" /> met ces chiffres en regard des pensions versées.
+</p>
+
+          <h2 id="complementaire">La retraite complémentaire par points (RCI)</h2>
+<Reponse>
+Chaque année, vos cotisations achètent des points. Au départ, votre complémentaire est égale au nombre de points multiplié par la valeur de service. Au 1er janvier 2026, un point s'achète 21,726 € et rapporte 1,347 € de pension par an, selon la circulaire Cnav 2025-31. Ces deux valeurs sont révisées chaque année.
+</Reponse>
+<p>
+Reprenons le même commerçant, en supposant les valeurs du point constantes. Une cotisation de {pct(C.tauxRciTranche1)} sur {euros(C.exempleRevenu)} représente {euros(Math.round(rciCotisationAn))} par an, soit environ {nb(Math.round(pointsAn))} points ; sur {C.exempleAnnees} ans, cela ouvrirait une retraite complémentaire d'environ {euros(rciRenteAn)} par an. Un départ avant le taux plein peut réduire ce montant.
+          </p>
           <p>
-            Exemple illustratif (estimation à décembre 2026, hypothèses affichées) : un revenu annuel moyen de {euros(C.exempleRevenu)} sur les meilleures années et une durée d'assurance complète donnent, au taux plein de {pct(C.tauxPleinBase)}, une pension de base d'environ {euros(baseExemple)} par an avant prélèvements sociaux. Ce n'est ni une projection ni un cas réel : seuls le simulateur officiel de l'Assurance retraite et votre relevé de carrière donnent votre montant. Le <LienInd slug="pension-moyenne-taux-remplacement-independants" /> compare ces ordres de grandeur.
+            Avec les {euros(cotisationExemple)} de cotisation de base dus sur ce même revenu, il verse donc au total, pour sa retraite, de l'ordre de {euros(cotisationExemple + Math.round(rciCotisationAn))} par an.
           </p>
 
-          <h2 id="complementaire">Comment fonctionne la retraite complémentaire (RCI) ?</h2>
-          <Reponse>
-            La retraite complémentaire des indépendants fonctionne par points : les cotisations sont converties en points au prix d'achat, puis la pension est le nombre de points multiplié par la valeur de service. Au 1er janvier 2026, le point s'achète 21,726 € et se sert 1,347 € par an, selon la circulaire Cnav 2025-31.
-          </Reponse>
-          <p>
-            Exemple illustratif, valeurs du point supposées constantes : une cotisation de {pct(C.tauxRciTranche1)} sur {euros(C.exempleRevenu)} représente {euros(Math.round(rciCotisationAn))} par an, soit environ {nb(Math.round(pointsAn))} points ; sur {C.exempleAnnees} ans, cela ouvrirait une retraite complémentaire d'environ {euros(rciRenteAn)} par an. Les valeurs du point évoluent chaque année et un départ avant le taux plein peut réduire la complémentaire : cet ordre de grandeur n'est pas une promesse.
-          </p>
-          <p>
-            Pour un commerçant qui cotise {euros(cotisationExemple)} de retraite de base sur ce même revenu, l'effort total de cotisation retraite est donc de l'ordre de {euros(cotisationExemple + Math.round(rciCotisationAn))} par an.
-          </p>
-
-          <h2 id="age">À quel âge et avec quelle durée peut-on partir ?</h2>
-          <Reponse>
-            L'âge légal dépend de l'année de naissance : de 62 ans et 9 mois pour la génération 1964 à 64 ans à partir de 1969. Le taux plein exige aussi une durée d'assurance de 170 à 172 trimestres selon la génération, sinon une décote s'applique. À 67 ans, le taux plein est automatique.
-          </Reponse>
+          <h2 id="age">L'âge de départ et la durée d'assurance</h2>
+<Reponse>
+Vous pouvez partir entre 62 ans et 9 mois (génération 1964) et 64 ans (à partir de 1969), selon votre année de naissance. Pour toucher le taux plein, il faut aussi 170 à 172 trimestres selon la génération, faute de quoi une décote s'applique. À 67 ans, le taux plein est automatique.
+</Reponse>
           <Tableau
             colonnes={["Génération", "Âge légal de départ"]}
             lignes={RETRAITE_PROGRESSIVE_CUMUL.ageLegalParGeneration.map((g) => [g.generation, g.age])}
@@ -130,52 +130,47 @@ export default function GuideCommercants() {
             legende="Retraites prenant effet à compter du 1er septembre 2026. Source : circulaire Cnav 2026-07 du 5 mars 2026, loi de financement de la sécurité sociale pour 2026."
           />
           <p>
-            Si vous poursuivez une activité après la liquidation, les règles du cumul emploi-retraite s'appliquent : voir notre guide sur le <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">cumul emploi-retraite</Link>.
+            Si vous gardez votre commerce ou reprenez une activité une fois à la retraite, voyez d'abord les règles du <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">cumul emploi-retraite</Link>.
           </p>
 
-          <h2 id="niveau">Quel niveau de pension peut-on attendre ?</h2>
-          <Reponse>
-            Les statistiques sont anciennes et de périmètre précis. L'Insee relevait fin 2020 une pension brute moyenne de droit direct de 1 230 € par mois pour les anciens artisans et commerçants, tous régimes confondus, contre 1 540 € pour l'ensemble des retraités. Ces moyennes masquent de fortes disparités selon la carrière.
-          </Reponse>
-          <p>
-            Pour repère, la DREES (édition 2026) indique une pension brute moyenne de droit direct de {euros(C.pensionMoyenneDreesTous)} par mois pour l'ensemble des retraités résidant en France fin 2024. La moyenne des commerçants n'est pas isolée dans cette édition, et la donnée Insee de {C.pensionMoyenneInseeAnnee} n'est pas actualisée. Une moyenne n'est pas une prévision pour votre situation : voir le <Link to="/guide/estimer-sa-pension-retraite-taux-de-remplacement">guide d'estimation de la pension</Link> et le <Link to="/simulateur-retraite">simulateur retraite</Link>.
+          <h2 id="niveau">Combien touchent les anciens commerçants</h2>
+<Reponse>
+Fin 2020, les anciens artisans et commerçants touchaient en moyenne 1 230 € brut par mois de pension de droit direct, tous régimes confondus, contre 1 540 € pour l'ensemble des retraités (Insee). Le chiffre est ancien et mélange des carrières très différentes, longues et courtes, bien et mal rémunérées.
+</Reponse>
+<p>
+Il n'existe pas de moyenne plus récente propre aux commerçants : la donnée Insee de {C.pensionMoyenneInseeAnnee} n'est pas actualisée et la DREES (édition 2026) ne les isole pas. Elle indique seulement {euros(C.pensionMoyenneDreesTous)} brut par mois de droit direct pour l'ensemble des retraités résidant en France fin 2024. Pour estimer votre pension à vous, utilisez le <Link to="/guide/estimer-sa-pension-retraite-taux-de-remplacement">guide d'estimation de la pension</Link> et le <Link to="/simulateur-retraite">simulateur retraite</Link>.
           </p>
 
-          <h2 id="conjoint">Et le conjoint du commerçant ?</h2>
-          <Reponse>
-            Le conjoint qui travaille dans l'entreprise peut choisir entre trois statuts : conjoint collaborateur, conjoint salarié ou conjoint associé. Chaque statut ouvre des droits à retraite différents. Le choix du statut mérite d'être examiné tôt, car il détermine les droits propres du conjoint.
-          </Reponse>
+          <h2 id="conjoint">Le conjoint qui travaille au magasin</h2>
+<Reponse>
+Il a le choix entre trois statuts : conjoint collaborateur, conjoint salarié ou conjoint associé. Chacun ouvre des droits à retraite différents. Décidez-en tôt, car ce sont ces années de travail qui formeront la pension personnelle du conjoint, distincte de la vôtre. Le statut choisi se vérifie auprès de l'Urssaf.
+</Reponse>
+<p>
+Le guide <LienInd slug="conjoint-collaborateur-retraite" /> détaille les conditions de chaque statut, leur durée éventuelle et les droits qu'ils donnent. L'Assurance retraite peut vous confirmer les trimestres déjà acquis.
+</p>
+
+          <h2 id="cession">Vendre son fonds de commerce</h2>
+<Reponse>
+La vente du fonds peut apporter un capital, mais elle ne donne aucun droit à pension. Il faut trouver un repreneur, s'entendre sur un prix, puis payer l'impôt selon des règles propres, à voir avec un expert-comptable. Ce qui reste doit encore être placé, avec des risques et une liquidité variables.
+</Reponse>
+<p>
+Le prix d'un fonds varie fortement selon l'activité, l'emplacement et la conjoncture : aucune moyenne ne vous dira ce que vaut le vôtre. Les exonérations possibles et le calendrier de la vente sont expliqués dans <LienInd slug="cession-entreprise-fonds-de-commerce-retraite" />.
+</p>
+
+          <h2 id="epargne">Épargner en dehors du commerce</h2>
+<Reponse>
+Trois possibilités : le PER, l'assurance-vie et l'immobilier. Le PER réduit l'impôt mais bloque l'argent, et la sortie est imposée. L'assurance-vie reste disponible, avec un risque de perte sur les unités de compte. L'immobilier a ses frais et sa fiscalité. Le Madelin, lui, n'est plus commercialisé depuis le 1er octobre 2020.
+</Reponse>
           <p>
-            Les conditions de chaque statut, leur durée éventuelle et les droits associés sont détaillés dans le guide <LienInd slug="conjoint-collaborateur-retraite" />. Vérifiez-les auprès de l'Urssaf et de l'Assurance retraite.
+            Pour un travailleur non salarié, le plafond de déduction d'un versement sur un PER est de {pct(PER_PLAFOND.tauxRevenusActivite)} du bénéfice imposable retenu dans la limite de 8 PASS, auquel s'ajoutent 15 % de la fraction comprise entre 1 et 8 PASS, avec un minimum de 10 % du PASS, soit {euros(plancherPer)} pour un PASS de {euros(pass)} (CGI, art. 154 bis ; BOFiP BOI-IR-BASE-20-50-20). La déduction diminue l'impôt d'aujourd'hui, mais les sommes seront imposées à la sortie et restent bloquées jusqu'à la retraite, sauf cas de déblocage anticipé. Si la trésorerie du commerce risque d'en avoir besoin, ne les y mettez pas.
+</p>
+<p>
+Vous avez encore un Madelin ? Vous pouvez le transférer vers un PER, avec des frais plafonnés à {PL_S11.fraisTransfertMadelinMaxPct} % si le contrat a moins de {PL_S11.anneesFraisTransfertMadelin} ans : voir <LienInd slug="per-madelin-tns-independants" />.
+          </p>
+          <p>
+            Pour l'assurance-vie et l'immobilier (SCPI, location meublée), dont la valeur peut baisser, voir nos guides <Link to="/guide/per-vs-assurance-vie-retraite">PER ou assurance-vie</Link> et <Link to="/guide/scpi-ou-lmnp-pour-completer-sa-retraite">SCPI ou LMNP pour compléter sa retraite</Link>.
           </p>
 
-          <h2 id="cession">La cession du fonds de commerce peut-elle financer la retraite ?</h2>
-          <Reponse>
-            Elle peut apporter un capital, mais elle ne remplace pas la retraite. Le prix dépend d'un repreneur et du marché, il est imposé selon des règles propres et ne crée aucun droit à pension. Il doit ensuite être placé, avec des risques et une liquidité variables. Un expert-comptable valide la fiscalité de l'opération.
-          </Reponse>
-          <p>
-            L'angle « préparer la cession pour sa retraite » est traité dans <LienInd slug="cession-entreprise-fonds-de-commerce-retraite" />. Aucun prix de fonds n'est avancé ici : il varie fortement selon l'activité, l'emplacement et la conjoncture.
-          </p>
-
-          <h2 id="epargne">Quelles épargnes pour compléter sa retraite ?</h2>
-          <Reponse>
-            Le Madelin n'est plus commercialisé depuis le 1er octobre 2020 : un commerçant qui souhaite épargner à titre individuel peut recourir au PER, à l'assurance-vie ou à l'immobilier. Chaque solution a ses contreparties : blocage et fiscalité de sortie pour le PER, risque de perte en capital en unités de compte, frais et fiscalité pour les autres.
-          </Reponse>
-          <p>
-            Pour un travailleur non salarié, le plafond de déduction d'un versement sur un PER est de {pct(PER_PLAFOND.tauxRevenusActivite)} du bénéfice imposable retenu dans la limite de 8 PASS, auquel s'ajoutent 15 % de la fraction comprise entre 1 et 8 PASS, avec un minimum de 10 % du PASS, soit {euros(plancherPer)} pour un PASS de {euros(pass)} (CGI, art. 154 bis ; BOFiP BOI-IR-BASE-20-50-20). Les ouvertures de PER, les contrats Madelin existants (transfert possible, frais plafonnés à {PL_S11.fraisTransfertMadelinMaxPct} % si le contrat a moins de {PL_S11.anneesFraisTransfertMadelin} ans) et la déduction sont détaillés dans <LienInd slug="per-madelin-tns-independants" />. La déduction diminue l'impôt d'aujourd'hui mais les sommes sont imposées à la sortie, et l'épargne est bloquée jusqu'à la retraite sauf cas de déblocage anticipé.
-          </p>
-          <p>
-            L'assurance-vie et l'immobilier (SCPI, location meublée) ont des règles distinctes : voir notre guide <Link to="/guide/per-vs-assurance-vie-retraite">PER ou assurance-vie</Link> et <Link to="/guide/scpi-ou-lmnp-pour-completer-sa-retraite">SCPI ou LMNP pour compléter sa retraite</Link>. Les valeurs de ces placements fluctuent, les performances passées ne préjugent pas des performances futures, et l'adaptation à la situation de chacun demande un examen personnalisé.
-          </p>
-
-          <ARetenir
-            points={[
-              "Les commerçants relèvent du régime général : Assurance retraite pour la base et la complémentaire, Urssaf pour la collecte des cotisations.",
-              "La pension de base ne dépasse pas 50 % du revenu moyen des 25 meilleures années, plafonné au PASS, au taux plein ; la complémentaire fonctionne par points.",
-              "Le Madelin est fermé aux nouvelles souscriptions depuis le 1er octobre 2020 ; le PER est l'outil actuel, avec blocage et fiscalité de sortie.",
-              "La cession du fonds est un capital incertain, pas un droit à pension : elle se prépare avec un expert-comptable.",
-            ]}
-          />
           <EncadreConformiteInd />
           <FaqSection items={meta.faq} />
           <Sources

@@ -3,19 +3,19 @@ export default {
   type: "guide",
   title: "Retraite d'un architecte libéral : CIPAV et compléments",
   description:
-    "Retraite d'un architecte libéral à la CIPAV : régime de base, complémentaire, points, rachat de trimestres, cumul et pistes pour compléter, avec chiffres 2026.",
+    "Retraite d'un architecte libéral à la CIPAV en 2026 : cotisations, points, pension calculée pour deux revenus, rachat de trimestres, cumul et épargne.",
   label: "Retraite d'un architecte libéral : CIPAV et compléments",
   resume:
-    "Comment fonctionne la retraite d'un architecte libéral affilié à la CIPAV (base, complémentaire, points, rachat, cumul) et quelles pistes existent pour la compléter.",
+    "Ce que la CIPAV prélève sur les revenus d'un architecte libéral, la pension que cela donne pour deux niveaux de revenu, et comment la compléter.",
   datePublished: "2026-12-05",
   faq: [
     {
       q: "Un architecte libéral cotise-t-il à la CIPAV ?",
-      a: "Oui. Les architectes, architectes d'intérieur, économistes de la construction, maîtres d'œuvre et géomètres-experts figurent parmi les professions de la CIPAV. L'affiliation est automatique, d'après le code APE (7111Z pour un architecte), lors de la déclaration d'activité au guichet unique. Un architecte salarié relève, lui, du régime général.",
+      a: "Oui, comme les architectes d'intérieur, les économistes de la construction, les maîtres d'œuvre et les géomètres-experts. L'affiliation se fait automatiquement lors de la déclaration d'activité au guichet unique, d'après le code APE (7111Z pour un architecte). Un architecte salarié relève, lui, du régime général.",
     },
     {
       q: "Quels régimes de retraite obligatoires couvrent un architecte libéral ?",
-      a: "Deux étages, tous deux gérés par la CIPAV : un régime de base, commun à toutes les professions libérales (CNAVPL), et un régime complémentaire propre à la CIPAV. Un régime d'invalidité-décès obligatoire s'y ajoute. Les deux régimes de retraite fonctionnent en points, et une seule demande de retraite suffit pour les deux.",
+      a: "Un régime de base, commun à toutes les professions libérales (CNAVPL), et un régime complémentaire propre à la CIPAV. La caisse gère les deux, en points, et une seule demande de retraite suffit. S'y ajoute une couverture invalidité-décès, obligatoire elle aussi.",
     },
     {
       q: "Comment la cotisation complémentaire CIPAV se calcule-t-elle en 2026 ?",
@@ -39,11 +39,11 @@ export default {
     },
     {
       q: "La pension CIPAV suffit-elle à maintenir son niveau de vie ?",
-      a: "Pas nécessairement. La pension dépend des points acquis, donc des revenus et de la durée de carrière, et d'une valeur du point qui évolue. Le COR relève que les pensions moyennes des assurés de la CIPAV sont inférieures à celles d'autres caisses libérales. Un relevé de carrière permet de chiffrer l'écart avec son revenu actuel.",
+      a: "Pas forcément. Dans les deux exemples de cette page, elle reste sous la moitié du revenu d'activité. Le COR relève aussi que les pensions moyennes des assurés de la CIPAV sont inférieures à celles d'autres caisses libérales. Votre relevé de carrière permet de chiffrer l'écart avec votre revenu actuel.",
     },
     {
       q: "Le Madelin permet-il encore de compléter sa retraite d'architecte ?",
-      a: "Non pour une nouvelle souscription : les contrats Madelin sont fermés aux nouvelles souscriptions depuis le 1er octobre 2020. Les contrats existants peuvent continuer. Pour de nouveaux versements, les solutions relèvent du plan d'épargne retraite (PER), de l'assurance-vie ou de l'immobilier, chacune avec ses frais, ses risques et sa fiscalité.",
+      a: "Seulement si vous en avez déjà un : aucun nouveau contrat Madelin n'est ouvert depuis le 1er octobre 2020, mais les contrats existants continuent. Pour de nouveaux versements, il reste le plan d'épargne retraite (PER), l'assurance-vie ou l'immobilier, chacun avec ses frais, ses risques et sa fiscalité.",
     },
   ],
 };

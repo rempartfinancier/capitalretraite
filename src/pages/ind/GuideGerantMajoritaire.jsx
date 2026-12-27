@@ -1,6 +1,6 @@
 import { AuthorBox, CtaBanner, RiskNotice } from "../../components/Layout.jsx";
 import { Link } from "react-router-dom";
-import { ARetenir, Definition, EnBref, FaqSection, Reponse, Sommaire, Sources, Tableau } from "../../components/Contenu.jsx";
+import { Definition, EnBref, FaqSection, Reponse, Sommaire, Sources, Tableau } from "../../components/Contenu.jsx";
 import { EncadreConformiteInd, EnTeteInd, LiensInd, LienInd } from "../../components/Ind.jsx";
 import { PER_PLAFOND, euros, pct } from "../../components/hypotheses.js";
 import { PL_S11 } from "../../components/hypotheses-pl.js";
@@ -23,23 +23,23 @@ export default function GuideGerantMajoritaire() {
     <>
       <EnTeteInd
         h1={meta.h1 || meta.title}
-        sub="Le gérant majoritaire est un travailleur non salarié : sa retraite dépend de son revenu, mais aussi de la façon dont il se rémunère. Voici les repères officiels de 2026 et les leviers pour compléter sa pension."
-      />
+        sub="Avec plus de la moitié des parts, un gérant de SARL cotise comme un indépendant, dividendes compris au-delà d'un certain seuil. Les règles 2026, avec deux exemples chiffrés."
+/>
       <section className="section">
         <div className="container prose">
           <EnBref>
-            Le gérant majoritaire de SARL et le gérant associé d'EURL sont des travailleurs non salariés (TNS) affiliés au régime de retraite des indépendants. En 2026, ils cotisent {pct(C.tauxBase)} (base, jusqu'à {euros(C.pass2026)}) et {pct(C.tauxRci1)} puis {pct(C.tauxRci2)} (complémentaire RCI). Les dividendes n'entrent dans l'assiette que pour la fraction supérieure à {C.seuilDividendesPct} % du capital social détenu (Service-public, décembre 2026).
+            Le gérant majoritaire de SARL et le gérant associé d'EURL sont des travailleurs non salariés (TNS) : ils cotisent à la retraite des indépendants. En 2026, le taux est de {pct(C.tauxBase)} pour la base, jusqu'à {euros(C.pass2026)} de revenu, et de {pct(C.tauxRci1)} puis {pct(C.tauxRci2)} pour la complémentaire (RCI). Les dividendes ne comptent que pour la fraction supérieure à {C.seuilDividendesPct} % du capital social détenu (Service-public, décembre 2026).
           </EnBref>
           <Sommaire
             items={[
-              ["statut", "Qui est gérant majoritaire, et pourquoi est-ce un TNS ?"],
-              ["assiette", "Sur quoi le gérant majoritaire cotise-t-il ?"],
-              ["cotisations", "Combien cotise-t-il pour sa retraite en 2026 ?"],
-              ["dividendes", "Que changent les dividendes ?"],
-              ["droits", "Quels droits à la retraite en découlent ?"],
-              ["age", "À quel âge partir ?"],
-              ["epargne", "Comment compléter sa retraite ?"],
-              ["cession", "Et la cession des parts ?"],
+              ["statut", "Majoritaire ou minoritaire : le seuil de 50 % des parts"],
+["assiette", "Les revenus soumis à cotisation"],
+["cotisations", "Les taux de cotisation retraite en 2026"],
+["dividendes", "Dividendes : la règle des 10 % du capital"],
+["droits", "Trimestres et points acquis"],
+["age", "L'âge de départ"],
+["epargne", "PER, assurance-vie, immobilier"],
+["cession", "La vente des parts"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
@@ -49,29 +49,29 @@ export default function GuideGerantMajoritaire() {
             Gérant de SARL qui détient plus de la moitié des parts sociales, ou gérant associé d'EURL : il est travailleur non salarié (TNS), affilié au régime de retraite des indépendants, et non assimilé salarié.
           </Definition>
 
-          <h2 id="statut">Qui est gérant majoritaire, et pourquoi relève-t-il du régime des TNS ?</h2>
-          <Reponse>
-            Le gérant de SARL est majoritaire s'il détient plus de {C.seuilMajoritairePct} % des parts sociales ; l'Urssaf additionne ses parts à celles de son conjoint ou partenaire de PACS et de ses enfants mineurs. À {C.seuilMajoritairePct} % ou moins, il est minoritaire ou égalitaire et assimilé salarié. Le gérant associé d'EURL est TNS (Service-public, F38152, F37411).
-          </Reponse>
-          <p>
-            Cette frontière détermine tout le reste : un gérant majoritaire cotise au régime des indépendants, avec les règles décrites ci-dessous, alors qu'un gérant minoritaire ou égalitaire relève du régime général, comme un salarié. Les règles communes à tous les indépendants (qui gère quoi, calcul de la pension) figurent dans <LienInd slug="regime-ssi-base-complementaire-independants" />. Le cas du président de SASU ou de SAS, assimilé salarié, est présenté dans <LienInd slug="dirigeant-assimile-salarie-retraite" />, et la comparaison des statuts dans <LienInd slug="comparatif-statuts-retraite-independants" />.
+          <h2 id="statut">Majoritaire ou minoritaire : le seuil de 50 % des parts</h2>
+<Reponse>
+Comptez vos parts, puis celles de votre conjoint ou partenaire de PACS et de vos enfants mineurs : l'Urssaf les additionne. Au-delà de {C.seuilMajoritairePct} %, vous êtes gérant majoritaire, donc TNS. À {C.seuilMajoritairePct} % ou moins, vous êtes minoritaire ou égalitaire, donc assimilé salarié. Le gérant associé d'EURL est TNS (Service-public, F38152, F37411).
+</Reponse>
+<p>
+Une cession de quelques parts peut ainsi vous faire changer de régime de retraite : d'un côté celui des indépendants, décrit sur cette page, de l'autre le régime général, comme un salarié. Les règles communes à tous les indépendants (qui gère quoi, calcul de la pension) figurent dans <LienInd slug="regime-ssi-base-complementaire-independants" />. Le cas du président de SASU ou de SAS, assimilé salarié, est présenté dans <LienInd slug="dirigeant-assimile-salarie-retraite" />, et la comparaison des statuts dans <LienInd slug="comparatif-statuts-retraite-independants" />.
           </p>
           <p>
-            L'Urssaf précise aussi la prise en compte de l'usufruit et des cogérants : la situation de chaque famille d'associés peut conduire à un classement différent, à faire valider auprès de l'Urssaf ou d'un expert-comptable.
-          </p>
-
-          <h2 id="assiette">Sur quoi le gérant majoritaire cotise-t-il pour sa retraite ?</h2>
-          <Reponse>
-            Les cotisations d'un gérant majoritaire se calculent sur les revenus retenus pour l'impôt sur le revenu : pour une société à l'impôt sur les sociétés, sa rémunération et ses dividendes au-delà d'un seuil, moins les frais professionnels réels. Un abattement forfaitaire de {C.abattementAssiettePct} % s'applique depuis avril 2026. Les cotisations sont provisionnelles, puis régularisées.
-          </Reponse>
-          <p>
-            Pour 2026, les cotisations provisionnelles reposent sur le revenu 2025 ; elles sont régularisées après la déclaration des revenus 2026, au printemps 2027 (Service-public, F38152). Le gérant qui débute son activité cotise sur des montants forfaitaires pendant les deux premières années (retraite de base : {euros(C.forfaitDebutBase2026)} pour un début en 2026). Les cotisations de retraite sont versées à l'Urssaf, qui les collecte ; la pension est ensuite calculée par l'Assurance retraite.
+            Des parts en usufruit ou la présence de cogérants peuvent modifier le classement. Si c'est votre cas, faites-le valider par l'Urssaf ou par un expert-comptable.
           </p>
 
-          <h2 id="cotisations">Combien cotise un gérant majoritaire pour sa retraite en 2026 ?</h2>
-          <Reponse>
-            Sur les revenus 2025 déclarés en 2026, le gérant majoritaire cotise {pct(C.tauxBase)} pour la retraite de base jusqu'à {euros(C.pass2026)} (1 PASS), puis {pct(C.tauxBaseAuDela)} au-delà. La retraite complémentaire est cotisée {pct(C.tauxRci1)} puis {pct(C.tauxRci2)} jusqu'à {euros(C.plafondRci2)}. Une cotisation minimale de base de {euros(C.cotisationMinimaleBase)} s'applique.
-          </Reponse>
+          <h2 id="assiette">Les revenus soumis à cotisation</h2>
+<Reponse>
+Dans une société à l'impôt sur les sociétés, vous cotisez sur votre rémunération et sur vos dividendes au-delà d'un seuil, moins les frais professionnels réels : ce sont les revenus retenus pour l'impôt sur le revenu. Depuis avril 2026, un abattement forfaitaire de {C.abattementAssiettePct} % s'applique. L'Urssaf appelle des cotisations provisionnelles, puis les régularise.
+</Reponse>
+<p>
+En 2026, vous payez donc des cotisations provisionnelles fondées sur votre revenu 2025. La régularisation vient après la déclaration des revenus 2026, au printemps 2027 (Service-public, F38152) : après une bonne année, gardez de quoi la payer. Le gérant qui débute son activité cotise sur des montants forfaitaires pendant les deux premières années (retraite de base : {euros(C.forfaitDebutBase2026)} pour un début en 2026). Vous payez à l'Urssaf ; la pension sera calculée par l'Assurance retraite.
+          </p>
+
+          <h2 id="cotisations">Les taux de cotisation retraite en 2026</h2>
+<Reponse>
+Pour la retraite de base, {pct(C.tauxBase)} jusqu'à {euros(C.pass2026)} (1 PASS), puis {pct(C.tauxBaseAuDela)} au-delà. Pour la complémentaire, {pct(C.tauxRci1)} puis {pct(C.tauxRci2)} jusqu'à {euros(C.plafondRci2)}. Ces taux portent sur les revenus 2025 déclarés en 2026. Même sans revenu, la cotisation minimale de base est de {euros(C.cotisationMinimaleBase)}.
+</Reponse>
           <Tableau
             legende="Cotisations retraite d'un gérant majoritaire (TNS), barème 2026 (Service-public.gouv.fr, fiches F38152 et F33841)"
             colonnes={["Régime", "Tranche de revenu", "Taux"]}
@@ -83,60 +83,58 @@ export default function GuideGerantMajoritaire() {
             ]}
           />
           <p>
-            Les fiches officielles ne donnent pas la même limite pour la première tranche du RCI ; le détail par tranche est donc à lire dans l'avis d'appel de cotisations ou sur le simulateur de l'Urssaf. Exemple illustratif, non une projection : sur un revenu retenu de {euros(REVENU)}, la cotisation de base serait d'environ {euros(cotisBase)} et la cotisation RCI d'environ {euros(cotisRci)} (à {pct(C.tauxRci1)}), hors autres cotisations. Les barèmes sont révisés chaque année : vérifiez l'année de toute page consultée.
+            Sur un revenu retenu de {euros(REVENU)}, la cotisation de base serait d'environ {euros(cotisBase)} et la cotisation RCI d'environ {euros(cotisRci)} (à {pct(C.tauxRci1)}), hors autres cotisations.
+</p>
+<p>
+Les fiches officielles ne donnent pas la même limite pour la première tranche du RCI. Pour votre calcul, fiez-vous à l'avis d'appel de cotisations ou au simulateur de l'Urssaf. Les barèmes sont révisés chaque année.
           </p>
 
-          <h2 id="dividendes">Les dividendes comptent-ils pour la retraite du gérant majoritaire ?</h2>
-          <Reponse>
-            Seule la fraction des dividendes qui dépasse {C.seuilDividendesPct} % du capital social détenu par le dirigeant entre dans l'assiette des cotisations, et ouvre donc des droits. La part sous ce seuil n'est pas soumise à ces cotisations et ne génère pas de trimestres ni de points. Le choix entre rémunération et dividendes est détaillé dans un guide dédié.
-          </Reponse>
-          <p>
-            Exemple illustratif : pour un capital social détenu de {euros(CAPITAL)}, le seuil est de {euros(seuilDiv)}. Pour {euros(DIVIDENDES)} de dividendes versés, {euros(fractionSoumise)} entreraient dans l'assiette des cotisations, et {euros(seuilDiv)} en seraient exclus. Service-public ne cite que le capital social détenu ; d'autres sources évoquent aussi les primes d'émission et les comptes courants d'associés. Le calcul exact (sommes réellement prises en compte) est à faire confirmer auprès de l'Urssaf ou de l'expert-comptable. Les dividendes supportent par ailleurs leur propre fiscalité. Pour comparer les effets des deux modes de rémunération, voir <LienInd slug="salaire-dividendes-retraite-dirigeant" />.
+          <h2 id="dividendes">Dividendes : la règle des 10 % du capital</h2>
+<Reponse>
+Les dividendes sont soumis à cotisations pour la fraction qui dépasse {C.seuilDividendesPct} % du capital social que vous détenez, et cette fraction ouvre des droits à la retraite. En dessous du seuil, pas de cotisation, mais ni trimestre ni point non plus. Avec un petit capital social, presque tout le dividende peut donc être soumis.
+</Reponse>
+<p>
+Supposons que vous déteniez {euros(CAPITAL)} de capital social : le seuil est de {euros(seuilDiv)}. Si vous vous versez {euros(DIVIDENDES)} de dividendes, {euros(fractionSoumise)} entrent dans l'assiette des cotisations et {euros(seuilDiv)} y échappent.
+</p>
+<p>
+Service-public ne cite que le capital social détenu ; d'autres sources évoquent aussi les primes d'émission et les comptes courants d'associés. Faites confirmer les sommes prises en compte par l'Urssaf ou par votre expert-comptable. Les dividendes supportent aussi leur propre fiscalité. Pour comparer les deux façons de se rémunérer, voir <LienInd slug="salaire-dividendes-retraite-dirigeant" />.
           </p>
 
-          <h2 id="droits">Quels droits à la retraite la cotisation du gérant majoritaire ouvre-t-elle ?</h2>
-          <Reponse>
-            Les cotisations de retraite de base valident des trimestres, jusqu'à quatre par an ; la cotisation minimale de {euros(C.cotisationMinimaleBase)} permet d'en acquérir {C.trimestresCotisationMinimale}. La pension de base applique le taux plein de {C.tauxPleinPct} % au revenu moyen des {C.meilleuresAnnees} meilleures années, proratisé selon la durée d'assurance. La retraite complémentaire est calculée en points.
-          </Reponse>
-          <p>
-            Le RCI est calculé en points, multipliés par la valeur de service du point : {dec(C.valeurServicePointRci, 3)} € au 1er janvier 2026 (Service-public, F33841). Sans rémunération, le gérant majoritaire reste redevable de cotisations minimales, qui ouvrent peu de droits ; le détail de ces minimums se confirme auprès de l'Urssaf. Pour situer le niveau de pension, voir <LienInd slug="pension-moyenne-taux-remplacement-independants" />, et notre <Link to="/simulateur-retraite">simulateur de retraite</Link> pour une estimation indicative.
+          <h2 id="droits">Trimestres et points acquis</h2>
+<Reponse>
+Votre cotisation de base valide jusqu'à quatre trimestres par an ; la cotisation minimale de {euros(C.cotisationMinimaleBase)} en valide {C.trimestresCotisationMinimale}. La pension de base est égale, au taux plein, à {C.tauxPleinPct} % du revenu moyen des {C.meilleuresAnnees} meilleures années, proratisé selon la durée d'assurance. La complémentaire s'y ajoute, sous forme de points.
+</Reponse>
+<p>
+Chaque point RCI vaut {dec(C.valeurServicePointRci, 3)} € de pension annuelle au 1er janvier 2026 (Service-public, F33841). Un gérant qui ne se verse rien pendant plusieurs années paie quand même les cotisations minimales, mais n'en retire que peu de droits ; l'Urssaf vous donnera le détail de ces minimums. Pour savoir ce que touchent les anciens indépendants, voir <LienInd slug="pension-moyenne-taux-remplacement-independants" />, et notre <Link to="/simulateur-retraite">simulateur de retraite</Link> pour faire une première estimation.
           </p>
 
-          <h2 id="age">À quel âge un gérant majoritaire peut-il partir à la retraite ?</h2>
-          <Reponse>
-            L'âge légal est de 64 ans pour les personnes nées à partir du 1er janvier 1969, avec une transition progressive pour les générations précédentes. Le taux plein est automatique à {C.ageTauxPleinAuto} ans. Pour les générations nées à partir de 1966, la durée d'assurance requise pour le taux plein est de {C.dureeReferenceTrimestres} trimestres (Service-public, F33841).
-          </Reponse>
-          <p>
-            Une décote s'applique pour chaque trimestre manquant, dans la limite de 20 trimestres. Les règles de rachat de trimestres, de cumul emploi-retraite et de réforme sont traitées dans <LienInd slug="rachat-trimestres-independants" /> et <LienInd slug="cumul-emploi-retraite-independant" />. La couverture chômage d'un gérant majoritaire n'est pas traitée dans cette page : elle relève d'une étude de situation distincte.
+          <h2 id="age">L'âge de départ</h2>
+<Reponse>
+Il n'y a pas d'âge particulier pour les gérants. L'âge légal est de 64 ans si vous êtes né à partir du 1er janvier 1969, un peu moins pour les générations précédentes. Il faut {C.dureeReferenceTrimestres} trimestres pour le taux plein à partir de la génération 1966, ou attendre {C.ageTauxPleinAuto} ans (Service-public, F33841).
+</Reponse>
+<p>
+Une décote s'applique pour chaque trimestre manquant, dans la limite de 20 trimestres. Si vous avez eu des années sans rémunération, regardez <LienInd slug="rachat-trimestres-independants" />. Si vous pensez rester gérant après le départ, lisez <LienInd slug="cumul-emploi-retraite-independant" />. Nous ne traitons pas ici de la couverture chômage du gérant majoritaire.
           </p>
 
-          <h2 id="epargne">Comment un gérant majoritaire peut-il compléter sa retraite ?</h2>
-          <Reponse>
-            Il peut compléter sa pension par un plan d'épargne retraite (PER) avec déduction des versements dans une limite annuelle, par de l'assurance-vie, par de l'immobilier ou par la cession de ses parts. Chaque solution a ses contreparties : blocage de l'épargne, fiscalité de sortie, frais, risque de perte en capital ou aléa de revente.
-          </Reponse>
+          <h2 id="epargne">PER, assurance-vie, immobilier</h2>
+<Reponse>
+Pour compléter votre pension, vous pouvez verser sur un PER, déductible dans une limite annuelle, ouvrir une assurance-vie ou investir dans l'immobilier. Le PER bloque l'argent et sa sortie est imposée. Les deux autres restent plus souples, mais comportent des frais et un risque de perte. Votre bénéfice et votre trésorerie orientent le choix.
+</Reponse>
           <p>
-            <strong>PER.</strong> Le Madelin n'est plus commercialisé depuis le {PL_S11.dateFermetureMadelin}. Les versements sur un PER sont déductibles dans la limite de 10 % du bénéfice retenu jusqu'à 8 PASS, avec un plancher de {euros(PL_S11.plafondPerMinSalaries2026)} et un maximum de {euros(PL_S11.plafondPerMaxSalaries2026)} pour les versements 2026 (PASS 2025 de {euros(PER_PLAFOND.pass2025)}). Les TNS bénéficient en plus d'une déduction complémentaire de {C.complementTnsPct} % de la fraction du bénéfice comprise entre 1 et 8 PASS (BOFiP, BOI-IR-BASE-20-50-20). La déduction réduit l'impôt à l'entrée ; la sortie est imposée et l'épargne reste bloquée sauf cas de déblocage anticipé. Voir <LienInd slug="per-madelin-tns-independants" /> et <LienInd slug="deduction-fiscale-retraite-independants" />.
+            <strong>PER.</strong> Le Madelin n'est plus commercialisé depuis le {PL_S11.dateFermetureMadelin}. Les versements sur un PER sont déductibles dans la limite de 10 % du bénéfice retenu jusqu'à 8 PASS, avec un plancher de {euros(PL_S11.plafondPerMinSalaries2026)} et un maximum de {euros(PL_S11.plafondPerMaxSalaries2026)} pour les versements 2026 (PASS 2025 de {euros(PER_PLAFOND.pass2025)}). En tant que TNS, vous avez droit en plus à {C.complementTnsPct} % de la fraction du bénéfice comprise entre 1 et 8 PASS (BOFiP, BOI-IR-BASE-20-50-20). L'épargne reste bloquée jusqu'à la retraite, sauf cas de déblocage anticipé. Voir <LienInd slug="per-madelin-tns-independants" /> et <LienInd slug="deduction-fiscale-retraite-independants" />.
           </p>
           <p>
-            <strong>Assurance-vie et immobilier.</strong> L'assurance-vie n'offre pas de déduction à l'entrée ; les unités de compte peuvent perdre de la valeur. L'immobilier locatif expose à la vacance, aux travaux et à l'illiquidité. Voir notre guide <Link to="/guide/per-vs-assurance-vie-retraite">PER ou assurance-vie</Link> et <Link to="/guide/retraite-independants-per-ou-madelin">PER ou Madelin pour les indépendants</Link>.
-          </p>
-
-          <h2 id="cession">La cession des parts peut-elle financer la retraite du gérant ?</h2>
-          <Reponse>
-            La cession des parts ou de l'entreprise peut financer une partie de la retraite, mais sa valeur n'est jamais garantie : elle dépend d'un repreneur, du marché et de la fiscalité de la plus-value, à faire valider par un expert-comptable. Elle ne remplace pas une pension : il reste à placer ou à convertir le produit de vente.
-          </Reponse>
-          <p>
-            Le sujet est détaillé dans <LienInd slug="cession-entreprise-fonds-de-commerce-retraite" />. Pour situer l'ensemble de sa situation, le <Link to="/bilan-retraite">bilan retraite</Link> propose un point factuel avec un conseiller.
+            <strong>Assurance-vie et immobilier.</strong> L'assurance-vie n'offre pas de déduction à l'entrée et ses unités de compte peuvent perdre de la valeur. Avec l'immobilier locatif, prévoyez les mois sans locataire, les travaux et le temps qu'il faut pour revendre. Voir nos guides <Link to="/guide/per-vs-assurance-vie-retraite">PER ou assurance-vie</Link> et <Link to="/guide/retraite-independants-per-ou-madelin">PER ou Madelin pour les indépendants</Link>.
           </p>
 
-          <ARetenir
-            points={[
-              `Le gérant de SARL est majoritaire au-delà de ${C.seuilMajoritairePct} % des parts (famille comprise selon l'Urssaf) : il est alors TNS ; en dessous, il est assimilé salarié.`,
-              `En 2026, il cotise ${pct(C.tauxBase)} (base) et ${pct(C.tauxRci1)} puis ${pct(C.tauxRci2)} (RCI) sur ses revenus, avec une cotisation minimale de base de ${euros(C.cotisationMinimaleBase)}.`,
-              `Seuls les dividendes au-delà de ${C.seuilDividendesPct} % du capital social détenu entrent dans l'assiette : la part sous ce seuil n'ouvre pas de droits.`,
-              "Le PER permet une déduction dans une limite annuelle, avec blocage et fiscalité de sortie ; aucune épargne n'est garantie.",
-            ]}
-          />
+          <h2 id="cession">La vente des parts</h2>
+<Reponse>
+La vente de vos parts peut financer une partie de votre retraite, mais n'en faites pas votre seul plan. Il faut un acheteur, le prix suit le marché et la plus-value est imposable ; un expert-comptable vous dira combien il en restera. Cette somme devra ensuite être placée ou convertie en revenus.
+</Reponse>
+<p>
+Les conditions fiscales et les dates à respecter sont dans <LienInd slug="cession-entreprise-fonds-de-commerce-retraite" />. Le <Link to="/bilan-retraite">bilan retraite</Link> permet de faire le point avec un conseiller sur la pension, l'épargne et la valeur de la société.
+          </p>
+
           <EncadreConformiteInd />
           <FaqSection items={meta.faq} />
           <Sources
