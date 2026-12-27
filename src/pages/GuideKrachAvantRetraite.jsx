@@ -142,12 +142,10 @@ export default function GuideKrachAvantRetraite() {
       />
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide · Retraite par capitalisation · Risque de séquence</span>
+          <span className="eyebrow">Retraite par capitalisation</span>
           <h1>Krach juste avant la retraite : que se passe-t-il et que faire ?</h1>
           <p className="sub">
-            Trois baisses hypothétiques, trois moments, un même plan d'épargne : l'effet sur le
-            capital et sur la rente, l'effet de séquence au décaissement, les parades et une
-            check-list pour la baisse.
+            Ce qu'une forte baisse coûterait à votre capital et à votre rente, comment vous y préparer, et que faire si elle arrive.
           </p>
           <DatesPage publie={H.publie} modifie={H.modifie} />
         </div>
@@ -158,17 +156,13 @@ export default function GuideKrachAvantRetraite() {
             une baisse des marchés pèse d'autant plus que le capital est élevé : dans notre exemple
             de {euros(vers)} par mois pendant {an} ans, une baisse hypothétique de {g35.d} % la
             dernière année coûte {euros(g35.cas[2].perte)} sur {euros(capSans)}, contre{" "}
-            {euros(g35.cas[0].perte)} si elle survient après un an. Sept parades courantes existent, aucune
-            ne garantit le résultat.
+            {euros(g35.cas[0].perte)} si elle survient après un an. Vous pouvez réduire ce risque de sept façons, sans jamais le supprimer.
           </EnBref>
 
           <p>
-            Prenons un cas composite, sans lien avec une personne réelle : une salariée de 62 ans
+            Prenons un cas fictif : une salariée de 62 ans
             a constitué son capital pendant trente ans. À six mois de son départ, les marchés
-            chutent. Faut-il partir quand même ? Vendre ? Attendre ? Ce guide répond sans
-            alarmisme ni promesse. Les baisses utilisées ici sont des scénarios hypothétiques de
-            sensibilité, volontairement non historiques : le but est de mesurer un ordre de
-            grandeur, pas de prédire. Pour le cadre général, voir{" "}
+            chutent. Faut-il partir quand même ? Vendre ? Attendre ? Les baisses utilisées ici sont hypothétiques et ne reprennent aucun krach passé : elles donnent un ordre de grandeur. Pour une vue d'ensemble, voir{" "}
             <a href="/guide/retraite-par-capitalisation-guide-complet">le guide complet de la retraite par capitalisation</a>{" "}
             et la page <a href="/retraite-par-capitalisation">retraite par capitalisation</a>.
           </p>
@@ -182,10 +176,10 @@ export default function GuideKrachAvantRetraite() {
               ["desensibiliser", "Désensibiliser : combien cela change-t-il ?"],
               ["reserve", "Faut-il une réserve de liquidité de quelques années de retraits ?"],
               ["pendant", "Que faire pendant la baisse ?"],
-              ["pourqui", "Quand ces parades valent-elles le coup, quand les éviter ?"],
+              ["pourqui", "Quand se protéger, et quand s'en passer ?"],
               ["erreurs", "Quelles erreurs face à un krach, et quelles inconnues ?"],
               ["faq", "Questions fréquentes"],
-              ["synthese", "Que retenir de notre analyse ?"],
+              ["synthese", "Que retenir ?"],
             ]}
           />
 
@@ -228,12 +222,10 @@ export default function GuideKrachAvantRetraite() {
             ])}
           />
           <p>
-            La lecture est simple. Une baisse de {g50.d} % après {kTot} an ne retire que{" "}
+            Une baisse de {g50.d} % après {kTot} an ne retire que{" "}
             {euros(g50.cas[0].perte)} du capital final, parce que le capital était encore petit et
             que les {an - kTot} ans suivants font le reste. La même baisse la dernière année retire{" "}
-            {euros(g50.cas[2].perte)}. Ce n'est pas un jugement sur la probabilité de tels
-            épisodes, que personne ne connaît : c'est la mesure de l'exposition d'un capital au
-            moment où il est le plus gros.
+            {euros(g50.cas[2].perte)}. Personne ne connaît la probabilité de telles baisses, mais on sait à quel moment elles font le plus mal : quand le capital est au plus haut.
           </p>
 
           <VideoRempart video={VIDEOS.krach} />
@@ -266,8 +258,7 @@ export default function GuideKrachAvantRetraite() {
             La dernière colonne est une règle de trois, pas une prévision : à {pct(net)} net par
             an, compenser une baisse de {g50.d} % demande {fmt(g50.retablissement)} ans, alors que
             les marchés rebondissent parfois bien plus vite et parfois bien plus lentement.
-            L'enseignement pratique est que, près du départ, on ne mise pas sur le rebond : on
-            décide à l'avance de la part du capital qui doit être à l'abri.
+            Près du départ, ne misez pas sur le rebond : décidez à l'avance de la part du capital à mettre à l'abri.
           </p>
           <ARetenir
             points={[
@@ -310,8 +301,7 @@ export default function GuideKrachAvantRetraite() {
           />
           <p>
             Mêmes rendements, même moyenne, mêmes retraits : seul l'ordre change, et l'écart est
-            de {euros(favor.c - defav.c)} après {nbAnSeq} ans. C'est la raison d'être de la
-            gestion du décaissement, que développent{" "}
+            de {euros(favor.c - defav.c)} après {nbAnSeq} ans. L'ordre et le rythme de vos retraits comptent donc beaucoup : voyez{" "}
             <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement à la retraite</a>{" "}
             et <a href="/guide/combien-retirer-par-mois-capital-retraite">combien retirer par mois de son capital</a>.
           </p>
@@ -388,10 +378,7 @@ export default function GuideKrachAvantRetraite() {
             ])}
           />
           <p>
-            Ce tableau ne montre qu'un côté : la désensibilisation limite la perte en cas de
-            baisse, mais abaisse le rendement en cas de hausse et reste exposée à l'inflation.
-            Fixer le niveau de prudence est une question de situation (autres revenus, besoin de
-            capital, tolérance à la baisse), à examiner cas par cas.
+            En contrepartie, vous gagnez moins si les marchés montent et vous restez exposé à l'inflation. Soyez d'autant plus prudent que vous avez peu d'autres revenus, que vous aurez vite besoin du capital ou que vous supportez mal les baisses.
           </p>
 
           <h2 id="reserve">Faut-il une réserve de liquidité de quelques années de retraits ?</h2>
@@ -408,12 +395,11 @@ export default function GuideKrachAvantRetraite() {
             lignes={reserves.map((r) => [`${r.a} ans`, euros(r.montant), `${fmt(r.part)} %`])}
           />
           <p>
-            Deuxième parade au décaissement : les retraits flexibles. Dans la séquence
+            Vous pouvez aussi réduire vos retraits pendant la baisse. Dans la séquence
             défavorable ci-dessus, réduire de {K.retraitReduitPct} % les retraits pendant{" "}
             {K.anneesRetraitReduit} ans laisse {euros(flex.c)} après {nbAnSeq} ans, au lieu de{" "}
             {euros(defav.c)} : {euros(flex.c - defav.c)} de mieux, au prix d'une baisse de revenu
-            temporaire de {euros((retrait * K.retraitReduitPct) / 100)} par an. Une réserve et une
-            flexibilité se complètent : l'une finance, l'autre réduit le besoin.
+            temporaire de {euros((retrait * K.retraitReduitPct) / 100)} par an. Les deux se combinent bien : la réserve finance vos dépenses, et des retraits plus faibles la font durer.
           </p>
 
           <h2 id="pendant">Que faire pendant la baisse ?</h2>
@@ -434,7 +420,7 @@ export default function GuideKrachAvantRetraite() {
             <li>Prendre un avis, au cas par cas, avant toute décision irréversible.</li>
           </ol>
 
-          <h2 id="pourqui">Quand ces parades valent-elles le coup, quand les éviter ?</h2>
+          <h2 id="pourqui">Quand se protéger, et quand s'en passer ?</h2>
           <PourQui
             titrePour="Quand les parades ont du sens"
             titrePasPour="Quand les éviter ou les repenser"
@@ -461,32 +447,26 @@ export default function GuideKrachAvantRetraite() {
             <li>Ne pas avoir chiffré, avant, le revenu minimal acceptable à la retraite.</li>
           </ul>
           <p>
-            Ce que nous ne savons pas : si, quand et à quel niveau surviendra une baisse, combien
-            de temps elle durera, ni comment vous réagirez en la vivant. Les scénarios de ce guide
-            sont hypothétiques, sans lien avec un épisode passé précis, et aucun rendement futur
-            n'est garanti. Pour comparer ces risques aux autres limites de la capitalisation,
+            Personne ne sait si une baisse surviendra, quand, à quel niveau, ni combien de temps elle durera. Vous ne savez pas non plus comment vous réagirez en la vivant. Aucun rendement futur n'est garanti. Pour comparer ces risques aux autres limites de la capitalisation,
             voir <a href="/guide/inconvenients-retraite-par-capitalisation">les inconvénients de la retraite par capitalisation</a>.
           </p>
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Que retenir de notre analyse ?</h2>
+          <h2 id="synthese">Que retenir ?</h2>
           <p>
             Un krach juste avant la retraite est le pire moment pour un capital individuel : il
             est au maximum et ne peut plus être reconstitué. Dans notre exemple, la même baisse de{" "}
             {g35.d} % coûte {euros(g35.cas[0].perte)} après un an de plan, {euros(g35.cas[1].perte)}{" "}
-            après quinze ans et {euros(g35.cas[2].perte)} la dernière année. La réponse n'est pas
-            de prédire, mais de décider à l'avance : part du capital à l'abri, réserve de
-            quelques années de retraits, souplesse sur les retraits, possibilité de reporter le
-            départ. Aucune de ces parades n'est gratuite ni sûre.
+            après quinze ans et {euros(g35.cas[2].perte)} la dernière année. Décidez donc à l'avance de la part du capital à mettre à l'abri, gardez quelques années de retraits en réserve et prévoyez de pouvoir réduire vos retraits ou reporter votre départ. Aucune de ces précautions n'est gratuite ni sûre.
           </p>
           <p>
             Pour chiffrer votre propre situation, le{" "}
             <a href="/simulateur-retraite">simulateur de retraite</a> permet de tester d'autres
             hypothèses, le{" "}
             <a href="/guide/capital-retraite-objectif-et-construction">guide sur l'objectif et la construction du capital retraite</a>{" "}
-            en donne la méthode, et le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>{" "}
-            pose le cadre avant de décider. Les règles de départ et de cumul varient selon le statut :
+            explique la méthode, et le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>{" "}
+            permet d'en parler avant de décider. Les règles de départ et de cumul varient selon le statut :
             voir nos espaces <a href="/salaries">salariés</a>,{" "}
             <a href="/independants">indépendants</a> et{" "}
             <a href="/professions-liberales">professions libérales</a>.
@@ -534,7 +514,7 @@ export default function GuideKrachAvantRetraite() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Avant le départ, vérifions ensemble la part de votre capital exposée aux marchés." />
+      <CtaBanner title="Vous partez bientôt ? Regardons votre exposition aux marchés." />
     </>
   );
 }

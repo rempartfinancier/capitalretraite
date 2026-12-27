@@ -49,8 +49,8 @@ export default function GuideCoutPer() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide prix</span>
-          <h1>Combien coûte un PER, vraiment ?</h1>
+          <span className="eyebrow">Guide PER</span>
+          <h1>Combien coûte un PER ?</h1>
         </div>
       </section>
       <section className="section">
@@ -59,23 +59,12 @@ export default function GuideCoutPer() {
             <p>
               <strong>L'essentiel :</strong> un PER coûte, tout compris (frais de gestion annuels,
               frais des supports et, le cas échéant, surcoût de gestion pilotée), de l'ordre de{" "}
-              {pct(totalInternetEtf)} à {pct(totalBancairePilote)} par an selon le type de contrat
-              et le mode de gestion — auxquels s'ajoutent des frais sur versement et des frais
-              d'arbitrage variables selon le distributeur. Ce coût annuel, cumulé sur les dix,
-              vingt ou trente ans que dure un PER, mérite au moins autant d'attention que la
-              déduction fiscale obtenue à l'entrée.
+              {pct(totalInternetEtf)} à {pct(totalBancairePilote)} par an selon le type de contrat et le mode de gestion. S'y ajoutent des frais sur versement et des frais d'arbitrage, variables selon le distributeur. Vous paierez ces frais chaque année pendant dix, vingt ou trente ans : comparez-les avec autant de soin que la déduction fiscale.
             </p>
           </div>
 
           <p>
-            La déduction fiscale à l'entrée occupe toute la place dans les discours sur le PER
-            (Plan Épargne Retraite) : elle est visible, immédiate, facile à chiffrer sur un avis
-            d'imposition. Ce qui l'est beaucoup moins, c'est ce que le contenant coûte chaque
-            année, pendant les dix, vingt ou trente ans qui séparent l'ouverture du plan de son
-            déblocage. Notre analyse : les deux se jugent séparément, et le second point mérite
-            autant d'attention que le premier. Cet article ne revient pas sur le fonctionnement
-            complet du PER, déjà traité sur <a href="/strategies/per">notre page dédiée</a> : il
-            pose la seule grille de prix, poste par poste, chiffres à l'appui.
+            Quand on vous parle du PER (plan d'épargne retraite), on vous parle surtout de la déduction fiscale : elle se voit tout de suite sur l'avis d'imposition. Les frais, eux, sont prélevés chaque année et passent souvent inaperçus. Voici ce que vous payez, poste par poste. Pour le fonctionnement du PER, voyez <a href="/strategies/per">notre page dédiée</a>.
           </p>
           <div className="sommaire">
             <strong>Sommaire</strong>
@@ -86,8 +75,8 @@ export default function GuideCoutPer() {
               <li><a href="#arbitrage">4. Les frais d'arbitrage</a></li>
               <li><a href="#pilotee">5. Le surcoût de la gestion pilotée à horizon</a></li>
               <li><a href="#tableau">La grille récapitulative</a></li>
-              <li><a href="#cumul">Le cumul : ce que ça change sur la durée</a></li>
-              <li><a href="#checklist">Check-list : retrouver les frais réels de son PER</a></li>
+              <li><a href="#cumul">Combien coûtent ces frais au bout de vingt ou trente ans ?</a></li>
+              <li><a href="#checklist">Où trouver les frais réels de votre PER</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
             </ol>
           </div>
@@ -100,58 +89,43 @@ export default function GuideCoutPer() {
             entre {pct(FRAIS_TYPES.contratBancaireTraditionnel.entree.min)} et{" "}
             {pct(FRAIS_TYPES.contratBancaireTraditionnel.entree.max)} du montant versé (données{" "}
             {HYPOTHESES_MAJ}, à vérifier contrat par contrat) ; sur les contrats distribués en
-            ligne, il est le plus souvent nul. Sur un versement programmé pendant vingt ou trente
-            ans, ce premier étage — souvent négociable en agence, à condition de le demander — se
-            paie une fois par euro versé, alors que les postes suivants se paient chaque année sur
-            l'encours total.
+            ligne, il est le plus souvent nul. En agence, ils se négocient souvent, à condition de le demander. Vous les payez une seule fois par euro versé, alors que les postes suivants reviennent chaque année sur l'encours total.
           </p>
 
           <h2 id="gestion">2. Les frais de gestion annuels du contrat</h2>
           <p>
-            Prélevés chaque année par l'assureur ou le teneur de compte sur l'encours total du
-            plan — qu'il progresse, stagne ou recule. En réseau bancaire traditionnel, l'ordre de
-            grandeur constaté est de{" "}
+            Prélevés chaque année par l'assureur ou le teneur de compte sur l'encours total du plan, que celui-ci progresse, stagne ou recule. En réseau bancaire traditionnel, comptez de{" "}
             {pct(FRAIS_TYPES.contratBancaireTraditionnel.gestionAnnuelle.min)} à{" "}
             {pct(FRAIS_TYPES.contratBancaireTraditionnel.gestionAnnuelle.max)} par an ; sur un
             contrat internet, il descend à{" "}
             {pct(FRAIS_TYPES.contratInternet.gestionAnnuelle.min)} à{" "}
             {pct(FRAIS_TYPES.contratInternet.gestionAnnuelle.max)} (grilles tarifaires{" "}
-            {HYPOTHESES_MAJ}, à vérifier). Sur un PER, l'écart pèse plus longtemps qu'ailleurs :
-            l'enveloppe est bloquée jusqu'à la retraite, donc ce poste se paie sur l'intégralité de
-            l'horizon de détention, sans possibilité de sortir plus tôt pour y échapper.
+            {HYPOTHESES_MAJ}, à vérifier). Sur un PER, l'écart pèse longtemps, puisque l'argent est bloqué jusqu'à la retraite.
           </p>
 
           <h2 id="supports">3. Les frais des supports</h2>
           <p>
-            Cet étage ne figure jamais dans la grille tarifaire du contrat, mais dans le{" "}
+            Ces frais ne figurent jamais dans la grille tarifaire du contrat, mais dans le{" "}
             <a href="https://www.amf-france.org/fr/espace-epargnants/comprendre-les-produits-financiers/document-dinformations-cles-dic" target="_blank" rel="noopener noreferrer">
               DIC (document d'informations clés)
             </a>
-            , la fiche standardisée européenne de deux ou trois pages
-            que chaque fonds doit publier — cherchez la ligne « frais courants ». Un fonds
+            , la fiche standardisée européenne de deux ou trois pages que chaque fonds doit publier. Cherchez la ligne « frais courants ». Un fonds
             « maison » classique, proposé par la société de gestion du même groupe que
             l'établissement distributeur, facture en ordre de grandeur{" "}
             {pct(FRAIS_TYPES.contratBancaireTraditionnel.fraisSupports.min)} à{" "}
-            {pct(FRAIS_TYPES.contratBancaireTraditionnel.fraisSupports.max)} par an. Un ETF (un
-            fonds coté en bourse qui réplique un indice plutôt que de tenter de le battre) facture
-            un travail comparable pour {pct(FRAIS_TYPES.etf.fraisCourants.min)} à{" "}
-            {pct(FRAIS_TYPES.etf.fraisCourants.max)}. L'écart ne se lit nulle part dans la
-            documentation commerciale du plan : il faut ouvrir le DIC de chaque support détenu, un
-            par un.
+            {pct(FRAIS_TYPES.contratBancaireTraditionnel.fraisSupports.max)} par an. Un ETF (un fonds coté en bourse qui réplique un indice plutôt que de tenter de le battre) facture {pct(FRAIS_TYPES.etf.fraisCourants.min)} à{" "}
+            {pct(FRAIS_TYPES.etf.fraisCourants.max)}. La documentation commerciale ne le dit pas : ouvrez le DIC de chaque support détenu.
           </p>
 
           <h2 id="arbitrage">4. Les frais d'arbitrage</h2>
           <p>
-            L'arbitrage, c'est le fait de déplacer une partie de l'épargne d'un support vers un
+            Arbitrer, c'est déplacer une partie de l'épargne d'un support vers un
             autre à l'intérieur du même plan, sans rachat ni fiscalité au passage. En réseau
             bancaire traditionnel, ce mouvement coûte encore parfois de{" "}
             {pct(FRAIS_TYPES.contratBancaireTraditionnel.arbitrage.min)} à{" "}
             {pct(FRAIS_TYPES.contratBancaireTraditionnel.arbitrage.max)} du montant déplacé ; en
             ligne, il est le plus souvent gratuit et illimité. Sur un plan bloqué plusieurs
-            décennies, un frais d'arbitrage même modeste dissuade de rééquilibrer au bon moment —
-            un frein comportemental autant que financier, alors que la désensibilisation
-            progressive vers des supports plus prudents à l'approche de la retraite est, par
-            construction, l'un des mouvements les plus fréquents d'un PER.
+            décennies, un frais d'arbitrage même modeste dissuade de rééquilibrer au bon moment. C'est gênant, car vous devrez justement passer vers des supports plus prudents à l'approche de la retraite.
           </p>
 
           <h2 id="pilotee">5. Le surcoût de la gestion pilotée à horizon</h2>
@@ -161,10 +135,7 @@ export default function GuideCoutPer() {
             progressivement vers des supports prudents à mesure que la retraite approche. Ce mode
             de gestion ajoute son propre surcoût de mandat, de l'ordre de{" "}
             {pct(FRAIS_TYPES.gestionPiloteeSurcout.min)} à {pct(FRAIS_TYPES.gestionPiloteeSurcout.max)}{" "}
-            par an (données {HYPOTHESES_MAJ}, à vérifier), en plus des frais des fonds de la ligne
-            3 — il s'ajoute à la grille, il ne la remplace pas. Nous ne reprenons pas ici l'analyse
-            de fond sur la rigidité de ce mode de gestion et sa pertinence à l'approche de la
-            retraite : elle est développée dans{" "}
+            par an (données {HYPOTHESES_MAJ}, à vérifier), en plus des frais des fonds. Ses avantages et ses limites sont expliqués dans{" "}
             <a href="/guide/per-bancaire-frais-gestion-horizon">
               notre article sur le PER bancaire, la gestion pilotée et les frais
             </a>
@@ -237,29 +208,22 @@ export default function GuideCoutPer() {
           </div>
           <p>
             Toutes ces fourchettes sont des ordres de grandeur de marché, révisés en{" "}
-            {HYPOTHESES_MAJ} — à vérifier contrat par contrat, chaque assureur, banque et
-            distributeur pratiquant sa propre grille.
+            {HYPOTHESES_MAJ}. Chaque assureur, banque et distributeur a sa propre grille : vérifiez la vôtre.
           </p>
 
-          <h2 id="cumul">Le cumul : ce que ça change sur la durée</h2>
+          <h2 id="cumul">Combien coûtent ces frais au bout de vingt ou trente ans ?</h2>
           <p>
             Additionnez la gestion annuelle du contrat, les frais des supports, et le surcoût de
             gestion pilotée quand elle s'applique par défaut : un PER de réseau traditionnel investi
             en fonds maison et en gestion pilotée cumule couramment de l'ordre de{" "}
             {pct(totalBancairePilote)} de frais annuels tout compris, quand un PER en ligne investi
-            en ETF, en gestion libre, revient autour de {pct(totalInternetEtf)}. L'écart ne change
-            rien au risque pris ni à la qualité de l'allocation ; il change uniquement ce qui reste
-            dans le plan chaque année, pendant toute la durée où l'argent y est bloqué.
+            en ETF, en gestion libre, revient autour de {pct(totalInternetEtf)}. Cet écart est prélevé tous les ans, tant que l'argent est bloqué.
           </p>
           <div className="note">
             <p>
-              <strong>Avertissement :</strong> l'exemple qui suit est purement illustratif et
-              pédagogique. Il isole le seul effet des frais annuels, à l'exclusion de tout
+              <strong>À savoir :</strong> l'exemple qui suit isole le seul effet des frais annuels, à l'exclusion de tout
               rendement des supports (positif ou négatif), sur un versement mensuel constant de{" "}
-              {euros(SIMU_DEFAUTS.versementMensuel)} pendant {SIMU_DEFAUTS.dureeAnnees} ans. Ce
-              n'est ni une projection ni une promesse de performance : dans la réalité, le
-              rendement des supports se cumule (ou se soustrait) à cet effet de frais, dans un sens
-              qui ne peut pas être anticipé.
+              {euros(SIMU_DEFAUTS.versementMensuel)} pendant {SIMU_DEFAUTS.dureeAnnees} ans. Ce n'est ni une projection ni une promesse de performance : dans la réalité, le rendement des supports s'ajoute à cet effet ou s'en retranche.
             </p>
           </div>
           <p>
@@ -267,24 +231,17 @@ export default function GuideCoutPer() {
             pilotée ({pct(totalBancairePilote)} de frais annuels tout compris) verrait environ{" "}
             {euros(fraisCumulesBancaire)} prélevés au titre des seuls frais sur la période, contre
             environ {euros(fraisCumulesInternet)} pour un PER en ligne investi en ETF, en gestion
-            libre ({pct(totalInternetEtf)} de frais annuels). L'écart entre les deux, de l'ordre de{" "}
-            {euros(fraisCumulesBancaire - fraisCumulesInternet)}, donne un ordre de grandeur de ce
-            que représente un écart de frais de ce type une fois cumulé et composé chaque année —
-            à comparer, au cas par cas, à l'avantage retiré de la déduction fiscale à l'entrée.
+            libre ({pct(totalInternetEtf)} de frais annuels). L'écart entre les deux est de l'ordre de{" "}
+            {euros(fraisCumulesBancaire - fraisCumulesInternet)}. Comparez-le à ce que la déduction fiscale vous rapporte.
           </p>
           <p>
-            Ce point mérite d'être approfondi avec ses propres chiffres plutôt qu'avec cet exemple
-            générique — nos simulateurs dédiés sur <a href="/strategies/per">la page stratégie PER</a> et sur{" "}
+            Pour faire le calcul avec vos propres chiffres, essayez nos simulateurs sur <a href="/strategies/per">la page stratégie PER</a> et sur{" "}
             <a href="/guide/per-bancaire-frais-gestion-horizon">
               notre article sur le PER bancaire
-            </a>{" "}
-            permettent de tester son propre montant, sa propre durée et d'intégrer une hypothèse de
-            rendement. Ce n'est pas un argument contre le PER ; c'est un rappel que la déduction et le
-            contenant se jugent sur deux échelles différentes, et qu'aucune des deux ne dispense de
-            regarder l'autre.
+            </a>{" "} : montant, durée et hypothèse de rendement se règlent.
           </p>
 
-          <h2 id="checklist">Check-list : où trouver les frais réels de son PER</h2>
+          <h2 id="checklist">Où trouver les frais réels de votre PER</h2>
           <ol>
             <li>
               <strong>Sortez le relevé annuel de situation.</strong> L'assureur ou le teneur de
@@ -296,9 +253,7 @@ export default function GuideCoutPer() {
               de gestion annuelle et d'arbitrage y figurent noir sur blanc, dans un tableau dédié.
             </li>
             <li>
-              <strong>Ouvrez le DIC de chaque support détenu.</strong> C'est le seul endroit où
-              trouver les « frais courants » de chaque fonds — celui que la grille du contrat ne
-              montre jamais.
+              <strong>Ouvrez le DIC de chaque support détenu.</strong> C'est le seul endroit où trouver les « frais courants » de chaque fonds.
             </li>
             <li>
               <strong>Vérifiez si le plan est en gestion pilotée ou en gestion libre.</strong> La
@@ -306,9 +261,7 @@ export default function GuideCoutPer() {
               surcoût séparément.
             </li>
             <li>
-              <strong>Additionnez les postes</strong> et comparez le total à la grille ci-dessus :
-              c'est ce chiffre, et lui seul, qu'il faut mettre en face de la déduction obtenue à
-              l'entrée.
+              <strong>Additionnez les postes</strong> et comparez le total à la grille ci-dessus, puis à la déduction obtenue à l'entrée.
             </li>
           </ol>
 
@@ -321,11 +274,7 @@ export default function GuideCoutPer() {
           <h3>Le PER a-t-il des frais de sortie ou de transfert ?</h3>
           <p>
             Un transfert vers un autre PER peut être soumis à des frais, plafonnés par la loi et
-            généralement nuls après cinq ans de détention ou lorsque le contrat a été ouvert
-            depuis peu chez un même distributeur — les conditions précises figurent dans les
-            conditions générales du contrat. La sortie en capital ou en rente à la retraite n'est,
-            elle, pas un « frais » au sens de cet article : elle relève de la fiscalité de sortie,
-            traitée sur <a href="/strategies/per">notre page dédiée au PER</a>.
+            généralement nuls après cinq ans de détention ou lorsque le contrat a été ouvert depuis peu chez un même distributeur. Les conditions précises figurent dans les conditions générales du contrat. À la sortie, en capital ou en rente, c'est surtout l'impôt qui compte : voir <a href="/strategies/per">notre page dédiée au PER</a>.
           </p>
           <h3>Les frais d'un PER sont-ils négociables ?</h3>
           <p>
@@ -336,10 +285,7 @@ export default function GuideCoutPer() {
           </p>
           <h3>Un PER moins cher est-il toujours préférable ?</h3>
           <p>
-            Pas nécessairement : un contrat plus cher peut se justifier par un accompagnement ou
-            une gestion pilotée dont la valeur ajoutée dépasse le surcoût facturé. Mais cela doit
-            se vérifier au cas par cas, pas se présumer — c'est tout l'objet de la grille et de la
-            check-list de cet article.
+            Le plus souvent, oui, à supports comparables. Un contrat plus cher peut se justifier par un accompagnement ou une gestion pilotée qui vous sert vraiment. Demandez alors ce que vous obtenez en échange du surcoût.
           </p>
           <h3>Comment savoir si mon PER est en gestion pilotée ou en gestion libre ?</h3>
           <p>
@@ -362,18 +308,13 @@ export default function GuideCoutPer() {
           </p>
 
           <p>
-            Un mauvais contrat déductible reste un mauvais contrat. La déduction fiscale à l'entrée
-            ne compense pas des frais élevés sur la durée : elle allège la facture fiscale d'une
-            année, quand les frais du contenant se paient chaque année suivante, jusqu'au
-            déblocage. Juger un PER à sa seule ligne de déduction, c'est ne regarder qu'une moitié
-            du prix. Notre guide sur{" "}
+            Un mauvais contrat déductible reste un mauvais contrat. La déduction allège votre impôt une année ; les frais, eux, reviennent tous les ans jusqu'au déblocage. Notre guide sur{" "}
             <a href="/guide/quel-est-le-meilleur-per">quel est le meilleur PER</a> et notre article
             sur{" "}
             <a href="/guide/combien-coute-un-conseiller-en-gestion-de-patrimoine">
               le coût d'un conseiller en gestion de patrimoine
             </a>{" "}
-            permettent d'aller plus loin sur les critères de choix et la valeur d'un accompagnement
-            en face de ces frais.
+            vous aideront à choisir.
           </p>
 
           <div className="note">
@@ -392,7 +333,7 @@ export default function GuideCoutPer() {
             </p>
           </div>
           <p>
-            Pour prolonger cette lecture : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a>, le <a href="/simulateur-retraite">simulateur de retraite</a> pour chiffrer un ordre de grandeur selon vos propres hypothèses, le <a href="/bilan-retraite">bilan retraite</a> pour faire le point sur votre situation et les espaces dédiés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+            Voir aussi le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a>, le <a href="/simulateur-retraite">simulateur de retraite</a> pour chiffrer un ordre de grandeur selon vos propres hypothèses, le <a href="/bilan-retraite">bilan retraite</a> pour faire le point sur votre situation et les espaces dédiés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
           </p>
           <AuthorBox />
           <RiskNotice />

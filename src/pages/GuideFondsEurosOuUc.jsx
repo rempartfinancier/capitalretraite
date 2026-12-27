@@ -46,7 +46,7 @@ export default function GuideFondsEurosOuUc() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide · Protéger son épargne · Assurance-vie</span>
+          <span className="eyebrow">Assurance-vie</span>
           <h1>Fonds en euros ou unités de compte : où est vraiment le risque ?</h1>
           <p className="sub">
             Publié le {V.maj} · mis à jour le {V.maj}
@@ -65,10 +65,7 @@ export default function GuideFondsEurosOuUc() {
           </EnBref>
 
           <p>
-            Le fonds en euros est souvent présenté comme le support « sûr » de l'assurance-vie, et l'unité de compte
-            comme le support « risqué ». La réalité est plus nuancée : chacun comporte des risques de natures
-            différentes, et aucun n'est exempt de limites. Ce guide indique qui garantit quoi, où se situe le risque
-            et ce qu'il en coûte, avec un exemple recalculé après inflation. Il complète la page{" "}
+            On dit le fonds en euros « sûr » et l'unité de compte « risquée ». En réalité, les deux ont leurs risques, mais pas les mêmes : le premier peut perdre face à l'inflation, la seconde quand les marchés baissent. Voir aussi la page{" "}
             <a href="/proteger-son-epargne">Protéger son épargne</a>, les{" "}
             <a href="/guide/risques-assurance-vie">risques de l'assurance-vie</a> et le{" "}
             <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet de la retraite par capitalisation</a>.
@@ -85,7 +82,7 @@ export default function GuideFondsEurosOuUc() {
               ["frais", "Quel est l'effet des frais ?"],
               ["pour-qui", "Quel support selon quelle situation ?"],
               ["faq", "Questions fréquentes"],
-              ["synthese", "Notre analyse, en synthèse"],
+              ["synthese", "À retenir"],
             ]}
           />
 
@@ -97,7 +94,7 @@ export default function GuideFondsEurosOuUc() {
             assureur.
           </Reponse>
           <p>
-            Concrètement, chaque année, l'assureur inscrit les gains au contrat : ils sont alors acquis et ne peuvent
+            Chaque année, l'assureur inscrit les gains au contrat : ils sont alors acquis et ne peuvent
             plus être repris, d'où l'effet « cliquet ». Le taux, lui, change chaque année et n'est pas promis à
             l'avance. Les investissements sous-jacents sont surtout des obligations et d'autres actifs gérés par
             l'assureur, qui constitue aussi des réserves pour lisser les rendements.
@@ -137,7 +134,7 @@ export default function GuideFondsEurosOuUc() {
             données passées : elles ne disent rien des taux ni de l'inflation à venir.
           </p>
           <p>
-            <strong>Exemple illustratif, sans lien avec un cas réel.</strong> Un capital de {euros(CAP)} placé {ANS}{" "}
+            <strong>Exemple fictif.</strong> Un capital de {euros(CAP)} placé {ANS}{" "}
             ans à {pct(RDT)} par an, constant et net de frais de gestion (hypothèse d'école, avant fiscalité), atteint{" "}
             {euros(capitalNominal)}. Rapporté en euros d'aujourd'hui selon l'inflation moyenne :
           </p>
@@ -232,9 +229,7 @@ export default function GuideFondsEurosOuUc() {
 
           <h2 id="pour-qui">Quel support selon quelle situation ?</h2>
           <Reponse>
-            Il n'existe pas de bonne réponse générale : le choix dépend de l'horizon, de la capacité à supporter une
-            baisse et des besoins de liquidité. Les situations ci-dessous sont des cas composites fictifs destinés à
-            illustrer le raisonnement, pas des recommandations.
+            Choisissez plutôt le fonds en euros pour l'argent dont vous aurez besoin bientôt ou si vous supportez mal les baisses. Les unités de compte conviennent mieux à l'argent que vous ne toucherez pas avant longtemps. Ces repères sont généraux et ne remplacent pas une recommandation personnelle.
           </Reponse>
           <PourQui
             pour={[
@@ -247,8 +242,7 @@ export default function GuideFondsEurosOuUc() {
             ]}
           />
           <p>
-            Selon votre situation, une répartition entre supports peut être envisagée ; voir les cas d'illustration du
-            guide <a href="/guide/securiser-son-capital-avant-la-retraite-glissement-progressif">sécuriser son capital avant la retraite</a>{" "}
+            Beaucoup d'épargnants combinent les deux ; voir les exemples du guide <a href="/guide/securiser-son-capital-avant-la-retraite-glissement-progressif">sécuriser son capital avant la retraite</a>{" "}
             et la <a href="/guide/mon-epargne-est-elle-protegee-checklist">check-list de protection de l'épargne</a>.
           </p>
 
@@ -264,20 +258,15 @@ export default function GuideFondsEurosOuUc() {
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">À retenir</h2>
           <p>
-            Le fonds en euros réduit le risque de marché, mais déplace le risque vers l'assureur et vers le pouvoir
-            d'achat. L'unité de compte porte le risque de marché en contrepartie d'un potentiel de rendement plus
-            élevé, sans promesse. L'euro-croissance se situe entre les deux, avec une garantie dépendant de la durée. Le
-            plus utile est de savoir, pour chaque somme, qui garantit quoi et sur quel délai, plutôt que de
-            chercher un support sans risque, qui n'existe pas.
+            Le fonds en euros vous protège des baisses de marché, mais dépend de la solidité de l'assureur et peut perdre en pouvoir d'achat. L'unité de compte peut rapporter davantage, sans promesse, et peut aussi baisser. L'euro-croissance se situe entre les deux, avec une garantie qui dépend de la durée. Aucun support n'est sans risque : pour chaque somme, sachez qui garantit quoi et jusqu'à quand.
           </p>
           <p>
-            Pour situer ces notions dans votre situation, vous pouvez utiliser le{" "}
+            Pour votre propre cas, vous pouvez utiliser le{" "}
             <a href="/simulateur-retraite">simulateur de retraite</a>, puis, si vous le souhaitez, un{" "}
             <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>. La page{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> replace ces supports dans l'ensemble
-            des enveloppes, et les espaces <a href="/salaries">salariés</a>,{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> présente les autres placements, et les espaces <a href="/salaries">salariés</a>,{" "}
             <a href="/independants">indépendants</a> et{" "}
             <a href="/professions-liberales">professions libérales</a> en détaillent les usages
             selon le statut.
@@ -310,7 +299,7 @@ export default function GuideFondsEurosOuUc() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Faire le point sur la protection de votre épargne : un point de départ pour votre bilan retraite." />
+      <CtaBanner title="Votre épargne est-elle bien protégée ? Parlons-en." />
     </>
   );
 }

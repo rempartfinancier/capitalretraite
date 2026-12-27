@@ -211,9 +211,8 @@ export default function GuidePeaOuPer() {
             Notre guide{" "}
             <a href="/guide/meilleure-enveloppe-retraite">quelle est la meilleure enveloppe pour la retraite ?</a>{" "}
             les compare à l'assurance-vie, au compte-titres et à l'immobilier. Vous pouvez aussi lire notre présentation de la{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>, testez
-            votre situation avec le <a href="/simulateur-retraite">simulateur retraite</a>{" "}
-            (estimation indicative) ou demandez un <a href="/bilan-retraite">bilan retraite</a>.
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>, tester votre situation avec le <a href="/simulateur-retraite">simulateur retraite</a>{" "}
+            (estimation indicative) ou demander un <a href="/bilan-retraite">bilan retraite</a>.
             Les situations des <a href="/salaries">salariés</a>, des{" "}
             <a href="/independants">indépendants</a> et des{" "}
             <a href="/professions-liberales">professions libérales</a> y sont traitées

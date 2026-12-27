@@ -94,12 +94,10 @@ export default function GuideAvisPer() {
       <ArticleJsonLd path={PATH} titre={TITRE} description={DESCRIPTION} publie={V6_BIG5.publie} modifie={V6_BIG5.modifie} faq={FAQ} />
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Avis · Épargne retraite · Retraite par capitalisation</span>
+          <span className="eyebrow">Notre avis</span>
           <h1>Avis sur le PER pour la retraite : ce que disent les chiffres</h1>
           <p className="sub">
-            Pourquoi les avis en ligne sont de mauvais juges, une grille éditoriale en 5 critères,
-            les chiffres d'adoption officiels et les limites de l'exercice. Aucun produit nommé,
-            aucun témoignage : une méthode que vous pouvez refaire.
+            Nous notons le PER sur 5 critères, chiffres officiels à l'appui. Aucun produit nommé, aucun témoignage : vous pouvez refaire le calcul vous-même.
           </p>
           <DatesPage publie={V6_BIG5.publie} modifie={V6_BIG5.modifie} />
         </div>
@@ -114,11 +112,7 @@ export default function GuideAvisPer() {
             {DATE_NOTATION}, sans produit nommé.
           </EnBref>
           <p>
-            Vous tapez « avis PER retraite » dans un moteur de recherche et vous obtenez des notes,
-            des étoiles et des témoignages sur des contrats précis. Cette page fait autre chose :
-            elle juge l'<strong>enveloppe PER</strong> elle-même, avec une méthode publiée, et vous
-            explique ce que ces avis peuvent ou non vous apprendre. Les chiffres et profils sont des
-            illustrations composites, sans lien avec un cas réel.
+            Quand vous cherchez « avis PER retraite », vous trouvez surtout des étoiles et des témoignages sur des contrats précis. Ici, nous jugeons le <strong>PER</strong> lui-même, avec une méthode publiée. Les exemples chiffrés sont fictifs.
           </p>
           <Sommaire
             items={[
@@ -134,7 +128,7 @@ export default function GuideAvisPer() {
               ["methode", "Quelle méthode, et quelles limites ?"],
               ["conflits", "Quels conflits d'intérêts devez-vous connaître ?"],
               ["faq", "Questions fréquentes"],
-              ["synthese", "Que retenir de notre analyse ?"],
+              ["synthese", "Que retenir ?"],
             ]}
           />
 
@@ -149,12 +143,11 @@ export default function GuideAvisPer() {
           <ol>
             <li>
               <strong>Biais de sélection</strong> : on écrit un avis quand on est très content ou
-              très mécontent. La majorité silencieuse, qui n'a eu ni gain spectaculaire ni problème,
-              est absente.
+              très mécontent. Ceux qui n'ont eu ni gain spectaculaire ni problème n'écrivent pas.
             </li>
             <li>
               <strong>Affiliation</strong> : certains sites de comparaison perçoivent une commission
-              lorsqu'un lecteur souscrit. Leur classement peut refléter ce que l'on leur verse. Un
+              lorsqu'un lecteur souscrit. Leur classement peut refléter ce qu'on leur verse. Un
               site qui note des produits nommés doit afficher clairement comment il est rémunéré.
             </li>
             <li>
@@ -169,10 +162,7 @@ export default function GuideAvisPer() {
             </li>
           </ol>
           <p>
-            Ces avis peuvent néanmoins renseigner sur le <em>service</em> (qualité de l'espace en
-            ligne, délai de traitement d'un transfert). C'est un signal secondaire, à vérifier dans
-            les conditions contractuelles. Pour lire un classement de contrats avec distance, voyez
-            aussi <a href="/guide/quel-est-le-meilleur-per">pourquoi nous ne publions pas de
+            Ces avis restent utiles pour juger le <em>service</em> : qualité de l'espace en ligne, délai de traitement d'un transfert. Voyez aussi <a href="/guide/quel-est-le-meilleur-per">pourquoi nous ne publions pas de
             classement du « meilleur PER »</a>.
           </p>
 
@@ -191,17 +181,12 @@ export default function GuideAvisPer() {
             est imposée.
           </Definition>
           <p>
-            Ces chiffres sont repris de la publication de la DG Trésor, consultée en
-            décembre 2026. Ils montrent
-            que le PER est largement entré dans les habitudes d'épargne. Ils ne disent pas combien
-            de titulaires versent régulièrement, ni quels frais ils paient, ni s'ils auraient été
-            mieux servis par une autre enveloppe : l'encours additionne des profils très différents.
+            Le PER est donc largement entré dans les habitudes d'épargne (publication consultée en décembre 2026). Mais on ne sait pas combien de titulaires versent régulièrement, quels frais ils paient, ni si un autre placement leur aurait mieux convenu.
           </p>
           <p>
-            Pour rapprocher ces chiffres de votre décision, la page sur{" "}
+            Pour décider, la page sur{" "}
             <a href="/guide/combien-coute-un-per">le coût d'un PER</a> détaille les frais, et celle
-            sur <a href="/guide/per-vs-assurance-vie-retraite">PER ou assurance-vie</a> compare les
-            deux enveloppes.
+            sur <a href="/guide/per-vs-assurance-vie-retraite">PER ou assurance-vie</a> compare les deux.
           </p>
 
           <h2 id="grille">Comment notons-nous le PER sur 5 critères ?</h2>
@@ -227,10 +212,8 @@ export default function GuideAvisPer() {
             lignes={CRITERES.map((c) => [c.label, ...Object.values(PROFILS).map((p) => pct(p.poids[c.id]))])}
           />
           <p>
-            La pondération traduit une idée simple : pour une TMI élevée, l'avantage fiscal à
-            l'entrée pèse davantage ; pour une TMI faible, la possibilité de récupérer son argent et
-            la modicité des frais comptent plus. Ces poids sont un choix éditorial, discutable, que
-            nous rendons visible pour que vous puissiez refaire le calcul avec les vôtres.
+            Pour une TMI élevée, l'avantage fiscal à
+            l'entrée pèse davantage ; pour une TMI faible, la possibilité de récupérer son argent et des frais bas comptent plus. Ces poids sont notre choix : vous pouvez refaire le calcul avec les vôtres.
           </p>
 
           <h2 id="notes">Quelles notes pour le PER, critère par critère ?</h2>
@@ -279,7 +262,7 @@ export default function GuideAvisPer() {
           />
           <ARetenir
             points={[
-              "Le PER est une enveloppe fiscale et contractuelle, pas un rendement : la performance vient des supports choisis.",
+              "Le PER n'a pas de rendement propre : la performance vient des supports choisis.",
               "Son atout fiscal tient à l'écart de TMI entre l'entrée et la sortie, pas au simple fait de déduire.",
               "Son défaut principal est la disponibilité : il se prête mal à une épargne dont on pourrait avoir besoin avant la retraite.",
             ]}
@@ -302,7 +285,7 @@ export default function GuideAvisPer() {
             ])}
           />
           <p>
-            L'écart tient à une seule idée : la déduction de {pct(H.tmiEntreePct)} sur un versement
+            La déduction de {pct(H.tmiEntreePct)} sur un versement
             vaut davantage qu'une déduction de {pct(H.tmiSortieBassePct)}, mais la sortie est taxée
             à la TMI future. Pour comparer selon l'âge, lisez{" "}
             <a href="/guide/per-ou-assurance-vie-selon-age-et-tmi">PER ou assurance-vie selon
@@ -317,7 +300,7 @@ export default function GuideAvisPer() {
             de TMI décide.
           </Reponse>
           <p>
-            Hypothèses (illustration composite, non une prévision) : versement de{" "}
+            Hypothèses (exemple fictif) : versement de{" "}
             {euros(H.versementMensuel)} par mois pendant {H.dureeAnnees} ans, rendement brut de{" "}
             {pct(H.rendementBrutPct)} par an, frais annuels totaux de {pct(H.fraisAnnuelsPct)}, soit
             {" "}{pct(tauxNet)} net. Toutes les cotisations sont supposées déduites à {pct(H.tmiEntreePct)}.
@@ -332,11 +315,7 @@ export default function GuideAvisPer() {
             lignes={scenarios.map((s) => [pct(s.tmi), euros(economieEntree), euros(s.impotVersements), signe(s.avantage)])}
           />
           <p>
-            Lecture : l'avantage net est positif quand la TMI baisse (retraité moins imposé), nul
-            quand elle est identique et négatif si elle monte. Il s'ajoute, ou non, au rendement des
-            supports ; il ne remplace pas la question des frais. Le calcul laisse de côté les
-            éventuelles réductions ou majorations liées au quotient familial ou aux autres revenus de
-            retraite, d'où le « cas par cas » : simulez le vôtre avec{" "}
+            Vous gagnez si votre TMI baisse à la retraite, vous perdez si elle monte. Il faut encore y ajouter le rendement des supports et retirer les frais. Le calcul laisse de côté le quotient familial et vos autres revenus de retraite : pour votre cas, essayez{" "}
             <a href="/simulateur-retraite">le simulateur retraite</a>.
           </p>
 
@@ -424,27 +403,22 @@ export default function GuideAvisPer() {
             vous faites appel à un accompagnement, sa rémunération éventuelle vous est communiquée
             avant tout engagement. Nous vous invitons à comparer notre grille à d'autres sources, notamment
             celles de l'<a href="https://www.amf-france.org/fr/espace-epargnants" target="_blank" rel="noopener noreferrer">AMF</a>.
-            Notre démarche est détaillée dans la page sur{" "}
+            Voir aussi{" "}
             <a href="/guide/combien-coute-un-conseiller-en-gestion-de-patrimoine">le coût d'un conseiller en gestion de patrimoine</a>.
           </p>
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Que retenir de notre analyse ?</h2>
+          <h2 id="synthese">Que retenir ?</h2>
           <p>
-            Le PER tend à être pertinent quand trois conditions sont réunies : une TMI élevée à
-            l'entrée, une TMI plus basse prévisible à la sortie et une épargne réellement
-            disponible à la retraite. Il obtient {noteTexte(notePer)} sur notre grille neutre,
-            {" "}{noteTexte(notePerHaute)} pour une TMI élevée et {noteTexte(notePerBasse)} pour une
-            TMI faible : un écart qui montre que la bonne question n'est pas « quel PER ? » mais « un
-            PER pour qui, et à quel coût ? ». Les avis en ligne ne répondent pas à cette question.
+            Le PER est intéressant si votre TMI est élevée aujourd'hui, si elle a des chances de baisser à la retraite et si vous n'avez pas besoin de cet argent d'ici là. Il obtient {noteTexte(notePer)} sur notre grille neutre,
+            {" "}{noteTexte(notePerHaute)} pour une TMI élevée et {noteTexte(notePerBasse)} pour une TMI faible. Avant de comparer les contrats, vérifiez donc que le PER vous convient ; regardez les frais ensuite.
           </p>
           <p>
-            Pour replacer cette enveloppe dans un plan complet, voyez le{" "}
+            Pour aller plus loin, voyez le{" "}
             <a href="/guide/retraite-par-capitalisation-guide-complet">guide de la retraite par
-            capitalisation</a>, le <a href="/retraite-par-capitalisation">hub dédié</a> et{" "}
-            <a href="/strategies/per">la stratégie PER</a>. Pour confronter ces pistes à votre
-            situation, le <a href="/bilan-retraite">bilan retraite gratuit</a> est un point de départ.
+            capitalisation</a>, <a href="/retraite-par-capitalisation">notre page sur la capitalisation</a> et{" "}
+            <a href="/strategies/per">la stratégie PER</a>. Vous pouvez aussi nous en parler lors d'un <a href="/bilan-retraite">bilan retraite gratuit</a>.
           </p>
 
           <LiensConnexes
@@ -473,13 +447,13 @@ export default function GuideAvisPer() {
             </p>
           </div>
           <p>
-            Pour prolonger cette lecture : les espaces dédiés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+            Voir aussi les espaces dédiés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
           </p>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Avant de choisir un PER, comparez votre TMI d'entrée et de sortie avec un regard extérieur." />
+      <CtaBanner title="Le PER est-il fait pour vous ? Parlons-en." />
     </>
   );
 }

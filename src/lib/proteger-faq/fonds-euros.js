@@ -3,11 +3,11 @@ import { V7_PROTEGER as V, euros, pct } from "../../components/hypotheses.js";
 export const FAQ = [
   {
     q: "Le fonds en euros est-il garanti ?",
-    a: "Le capital d'un fonds en euros est garanti par l'assureur, pas par l'État, dans les conditions du contrat. Cette garantie vaut tant que l'assureur est solvable. S'il fait défaillance, le Fonds de garantie des assurances de personnes (FGAP) intervient dans une limite par personne et par assureur. Le rendement, lui, n'est pas garanti d'une année sur l'autre.",
+    a: "Le capital d'un fonds en euros est garanti par l'assureur, pas par l'État, dans les conditions du contrat. Cette garantie vaut tant que l'assureur est solvable. S'il est défaillant, le Fonds de garantie des assurances de personnes (FGAP) intervient dans une limite par personne et par assureur. Le rendement, lui, n'est pas garanti d'une année sur l'autre.",
   },
   {
     q: "Peut-on perdre de l'argent sur un fonds en euros ?",
-    a: "Le capital est garanti par l'assureur selon les conditions du contrat, qui peuvent prévoir des frais sur versements : la valeur de départ s'apprécie donc après ces frais. Le capital net peut aussi perdre en pouvoir d'achat si l'inflation dépasse le rendement. Enfin, le risque d'un assureur défaillant existe, il est rare et encadré par le FGAP dans la limite de son plafond.",
+    a: "Le capital est garanti par l'assureur selon les conditions du contrat, qui peuvent prévoir des frais sur versements : la valeur de départ s'apprécie donc après ces frais. Le capital net peut aussi perdre en pouvoir d'achat si l'inflation dépasse le rendement. Enfin, l'assureur peut faire défaut : c'est rare, et le FGAP vous indemnise alors dans la limite de son plafond.",
   },
   {
     q: "Quelle est la différence entre fonds en euros et unités de compte ?",
@@ -23,7 +23,7 @@ export const FAQ = [
   },
   {
     q: "Que se passe-t-il pour mon fonds en euros si l'assureur fait faillite ?",
-    a: `La garantie de l'assureur cède alors la place à celle du FGAP, qui prend pour base la valeur de rachat et plafonne l'indemnité à ${euros(V.fgapPlafond)} par personne et par assureur défaillant (site consulté en décembre 2026). Le fonds règle le liquidateur dans les ${V.fgapDelaiMois} mois suivant sa demande. Détenir des contrats chez deux assureurs donne deux plafonds.`,
+    a: `Le FGAP prend alors le relais. Il part de la valeur de rachat et plafonne l'indemnité à ${euros(V.fgapPlafond)} par personne et par assureur défaillant (site consulté en décembre 2026). Le fonds règle le liquidateur dans les ${V.fgapDelaiMois} mois suivant sa demande. Détenir des contrats chez deux assureurs donne deux plafonds.`,
   },
   {
     q: "Les frais réduisent-ils le rendement d'un fonds en euros ?",

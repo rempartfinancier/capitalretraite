@@ -82,8 +82,7 @@ export default function GuideAvFondsEurosUc55Ans() {
           <span className="eyebrow">Assurance-vie · dix ans avant la retraite</span>
           <h1>Assurance-vie à 55 ans : fonds euros ou unités de compte ?</h1>
           <p className="sub">
-            Garantie du capital, risque de perte, horizon réel : comment raisonner quand la retraite
-            approche mais que l'argent devra durer trente ans. Mis à jour en novembre 2026.
+            La retraite approche, mais l'argent devra peut-être durer trente ans. Voici comment répartir votre contrat. Mis à jour en novembre 2026.
           </p>
         </div>
       </section>
@@ -96,45 +95,39 @@ export default function GuideAvFondsEurosUc55Ans() {
               la dernière somme qui sera retirée, parfois {horizonTotal} ans plus tard. Le fonds en euros
               garantit le capital (net de frais) mais pas son rendement, et son rendement passé n'a
               pas toujours suffi à compenser l'inflation. Les unités de compte n'offrent aucune
-              garantie en capital. La question utile n'est donc pas « fonds euros ou unités de compte »
-              pour tout le contrat, mais « à quel horizon chaque somme sera-t-elle utilisée ».
+              garantie en capital. Gardez donc en fonds en euros ce que vous retirerez dans les premières années, et réservez les unités de compte à l'argent dont vous n'aurez pas besoin avant longtemps.
             </p>
           </div>
 
           <p>
-            Passé la cinquantaine, deux réflexes s'opposent. Le premier consiste à tout sécuriser
-            « puisque la retraite approche ». Le second à rester investi comme à 40 ans. Aucun des deux
-            ne répond à la bonne question, parce que la retraite n'est pas la fin de l'horizon de
-            placement : c'est le début de la période pendant laquelle l'épargne est consommée.
+            Passé la cinquantaine, certains sécurisent tout « puisque la retraite approche », d'autres restent investis comme à 40 ans. Les deux oublient que la retraite est le début de la période où l'on dépense son épargne, et qu'elle peut durer longtemps.
           </p>
           <p>
-            Prenons une situation illustrative et composite, qui ne correspond à aucun cas réel :
-            Hélène, {A.ageActuel} ans, a placé presque tout son contrat d'assurance-vie sur le fonds en euros
+            Prenons un cas fictif : Hélène, {A.ageActuel} ans, a placé presque tout son contrat d'assurance-vie sur le fonds en euros
             depuis des années, par prudence. Elle envisage de partir vers {E.ageDepart} ans et se demande s'il est
             trop tard pour introduire des unités de compte, ou s'il faut au contraire en retirer le peu
-            qu'elle détient. Cet article donne des repères de raisonnement, sans proposer d'allocation chiffrée :
-            celle-ci dépend de votre situation, de votre tolérance au risque et de vos autres revenus.
+            qu'elle détient. Nous donnons ici des repères, sans pourcentage tout fait : la bonne répartition dépend de votre tolérance au risque et de vos autres revenus.
           </p>
 
           <div className="sommaire">
             <strong>Sommaire</strong>
             <ol>
-              <li><a href="#garantie">Garantie en capital ou risque de perte : que change vraiment le choix ?</a></li>
-              <li><a href="#horizon">Quel est le véritable horizon d'un contrat à 55 ans ?</a></li>
+              <li><a href="#garantie">Garantie en capital ou risque de perte : que change le choix ?</a></li>
+              <li><a href="#horizon">Combien de temps l'argent restera-t-il placé à 55 ans ?</a></li>
               <li><a href="#inflation">Un fonds en euros suffit-il à préserver le pouvoir d'achat ?</a></li>
               <li><a href="#sequence">Pourquoi le risque se concentre-t-il autour du départ en retraite ?</a></li>
-              <li><a href="#repartition">Comment répartir par horizon, sans allocation toute faite ?</a></li>
+              <li><a href="#repartition">Comment répartir selon la date des retraits ?</a></li>
               <li><a href="#pilotee">La gestion pilotée à horizon est-elle une réponse ?</a></li>
               <li><a href="#frais">Quels frais comparer avant d'arbitrer ?</a></li>
               <li><a href="#fiscalite">Quelle fiscalité à 8 ans de contrat ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Notre avis</a></li>
               <li><a href="#plus-loin">Pour aller plus loin</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
-          <h2 id="garantie">Garantie en capital ou risque de perte : que change vraiment le choix ?</h2>
+          <h2 id="garantie">Garantie en capital ou risque de perte : que change le choix ?</h2>
           <p>
             Sur le fonds en euros, l'assureur s'engage sur le capital : les sommes versées, nettes des
             frais de gestion du contrat, ne baissent pas, et les intérêts de chaque année sont en principe
@@ -142,21 +135,19 @@ export default function GuideAvFondsEurosUc55Ans() {
             c'est le rendement futur : il est annoncé après coup, chaque année, et peut varier d'un
             exercice à l'autre. Les fourchettes retenues sur ce site pour le fonds en euros vont de{" "}
             {pct1(RENDEMENTS.fondsEuros.min)} à {pct1(RENDEMENTS.fondsEuros.max)} par an (rendement constaté sur la
-            période {RENDEMENTS.fondsEuros.periode}) : ce sont des constats passés, pas des promesses.
+            période {RENDEMENTS.fondsEuros.periode}), sans garantie pour la suite.
           </p>
           <p>
             Cette garantie repose sur la solidité de l'assureur. En cas de défaillance, le fonds de
             garantie des assurances de personnes intervient, dans la limite de{" "}
             {euros(GARANTIES.fgapPlafondParAssureParAssureur)} par assuré et par assureur ; le plafond en
-            vigueur se vérifie auprès du fonds de garantie. Sur de grosses sommes, la diversification des
-            assureurs fait donc partie de la réflexion.
+            vigueur se vérifie auprès du fonds de garantie. Si vous avez de grosses sommes à placer, répartissez-les entre plusieurs assureurs.
           </p>
           <p>
             Sur les unités de compte, l'assureur ne garantit que le nombre de parts, pas leur valeur : le
             capital peut être inférieur au montant versé, y compris à l'approche de la retraite. En
             contrepartie, les supports investis en actions ont, sur de très longues périodes passées, donné
-            des résultats supérieurs, mais avec des années négatives. Le tableau ci-dessous compare les deux
-            logiques ; il ne désigne pas un gagnant.
+            des résultats supérieurs, mais avec des années négatives.
           </p>
           <div className="table-scroll">
             <table>
@@ -202,21 +193,17 @@ export default function GuideAvFondsEurosUc55Ans() {
             </table>
           </div>
 
-          <h2 id="horizon">Quel est le véritable horizon d'un contrat à 55 ans ?</h2>
+          <h2 id="horizon">Combien de temps l'argent restera-t-il placé à 55 ans ?</h2>
           <p>
-            L'erreur la plus répandue est de confondre la date de départ à la retraite avec la fin de
-            l'horizon de placement. Avec un départ à {E.ageDepart} ans, la phase de constitution dure{" "}
-            {horizonConstitution} ans. Mais si l'on retient, comme dans nos exemples, une retraite de{" "}
+            On croit souvent que tout l'argent sera utilisé à la date du départ. Or, avec un départ à {E.ageDepart} ans, la phase de constitution dure{" "}
+            {horizonConstitution} ans. Si la retraite dure ensuite, comme dans nos exemples,{" "}
             {E.dureeRetraiteAnnees} ans, les derniers euros du contrat ne seront consommés que vers{" "}
             {ageFinHorizon} ans, soit dans {horizonTotal} ans. Selon l'âge légal de votre génération (rappelé
             dans <a href="/guide/age-de-depart-retraite-trimestres-duree-assurance">notre article sur l'âge de
             départ et la durée d'assurance</a>), le départ peut se situer un peu avant ou après cet âge.
           </p>
           <p>
-            En pratique, un contrat de {A.ageActuel} ans ne finance pas un seul besoin, mais une suite de
-            besoins étalés dans le temps : les premières années de retraite, les dépenses de milieu de
-            retraite, puis les dépenses de fin de vie et la transmission éventuelle. Chacun a son propre
-            horizon. C'est cette lecture « par poches » qui permet de dépasser l'alternative binaire.
+            À {A.ageActuel} ans, votre contrat devra donc financer des dépenses étalées dans le temps : les premières années de retraite, le milieu de la retraite, puis la fin de vie et une éventuelle transmission. Répartissez votre épargne en fonction de ces échéances.
           </p>
 
           <h2 id="inflation">Un fonds en euros suffit-il à préserver le pouvoir d'achat ?</h2>
@@ -248,9 +235,7 @@ export default function GuideAvFondsEurosUc55Ans() {
           </div>
           <div className="note">
             <p>
-              Illustration purement pédagogique, qui ne correspond à aucun cas réel et ne constitue pas
-              une prévision : un même taux est supposé constant pendant {horizonTotal} ans, ce qui n'arrive
-              jamais. Elle montre seulement qu'un rendement proche ou inférieur à l'inflation laisse le
+              Ce n'est pas une prévision : un même taux est supposé constant pendant {horizonTotal} ans, ce qui n'arrive jamais. Un rendement proche ou inférieur à l'inflation laisse le
               pouvoir d'achat stable ou en baisse, tandis qu'un rendement supérieur le fait progresser
               modérément. Le capital en euros reste garanti dans tous les cas.
             </p>
@@ -264,7 +249,7 @@ export default function GuideAvFondsEurosUc55Ans() {
             à rendements annuels identiques, l'ordre dans lequel ils surviennent change le capital final.
           </p>
           <p>
-            Illustration sur {euros(RC.capitalIllustratif)} avec un retrait annuel fixe de{" "}
+            Prenons {euros(RC.capitalIllustratif)} avec un retrait annuel fixe de{" "}
             {euros(RC.retraitAnnuelSequence)} pendant {RC.sequenceDefavorable.length} ans. Les deux séries
             de rendements sont les mêmes, mais inversées : la première débute par les mauvaises années, la
             seconde les subit à la fin.
@@ -290,26 +275,20 @@ export default function GuideAvFondsEurosUc55Ans() {
             </table>
           </div>
           <p>
-            L'écart entre les deux lignes, obtenu sans changer le moindre rendement moyen, explique pourquoi
-            la réflexion sur la répartition se concentre sur les années qui précèdent et suivent le départ.
-            Ce n'est pas un argument pour tout sécuriser : c'est un argument pour que les sommes que l'on
-            retirera dans les premières années ne dépendent pas de l'état des marchés ce jour-là.
+            Les rendements sont les mêmes, et pourtant l'écart est net. Inutile pour autant de tout sécuriser : mettez à l'abri les sommes que vous retirerez dans les premières années, pour ne pas dépendre des marchés à ce moment-là.
           </p>
 
-          <h2 id="repartition">Comment répartir par horizon, sans allocation toute faite ?</h2>
+          <h2 id="repartition">Comment répartir selon la date des retraits ?</h2>
           <p>
-            Il n'existe pas de proportion qui convienne à tous, et nous n'en recommandons aucune. En revanche, la
-            logique par horizon est un cadre de réflexion : on associe chaque poche d'épargne à la date à laquelle
-            elle sera probablement utilisée, puis on se demande quel niveau de fluctuation cette poche peut
-            supporter à cette date.
+            Aucune proportion ne convient à tous. Partez plutôt de la date à laquelle vous utiliserez chaque somme, puis demandez-vous quelle baisse elle pourrait subir sans vous gêner à ce moment-là.
           </p>
           <div className="table-scroll">
             <table>
               <thead>
                 <tr>
-                  <th>Usage prévu de la poche</th>
+                  <th>Usage prévu</th>
                   <th>Horizon</th>
-                  <th>Logique de principe</th>
+                  <th>Repère</th>
                 </tr>
               </thead>
               <tbody>
@@ -332,27 +311,20 @@ export default function GuideAvFondsEurosUc55Ans() {
             </table>
           </div>
           <p>
-            Ce tableau décrit un raisonnement, pas une allocation. Une personne qui dispose d'une pension
-            confortable et d'autres actifs n'aura pas la même capacité à encaisser une baisse que quelqu'un
-            dont l'assurance-vie constitue l'essentiel du complément. Pour traduire ces poches en revenus, voir
-            notre guide sur{" "}
+            Si vous avez une pension confortable et d'autres placements, vous pouvez prendre plus de risque. Si l'assurance-vie constitue l'essentiel de votre complément, soyez plus prudent. Pour convertir ce capital en revenus, voir notre guide sur{" "}
             <a href="/guide/combien-retirer-par-mois-capital-retraite">combien retirer par mois d'un capital de retraite</a>{" "}
             et celui sur{" "}
-            <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement des enveloppes</a>.
+            <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement de vos placements</a>.
           </p>
 
           <h2 id="pilotee">La gestion pilotée à horizon est-elle une réponse ?</h2>
           <p>
             La gestion pilotée, ou gestion à horizon, confie à un gérant le soin de faire évoluer
             l'allocation du contrat. Dans sa version « horizon », la part exposée aux marchés est en principe
-            réduite à mesure que la date cible approche. C'est une façon automatique d'appliquer la logique par
-            horizon décrite plus haut. Elle présente deux limites : l'horizon du mandat est choisi à la
-            souscription et peut ne pas coïncider avec votre horizon réel de décaissement ; et le mandat a un
-            coût propre, qui s'ajoute aux frais du contrat et des supports.
+            réduite à mesure que la date cible approche. C'est pratique, avec deux limites : l'horizon du mandat est choisi à la souscription et peut ne pas correspondre à la date réelle de vos retraits ; et le mandat a un coût propre, qui s'ajoute aux frais du contrat et des supports.
           </p>
           <p>
-            Comparer un mandat et un contrat géré seul suppose de lire l'allocation cible à chaque étape, pas
-            seulement la dénomination commerciale du profil. Notre comparatif{" "}
+            Avant de signer, lisez l'allocation prévue à chaque étape : le nom commercial du profil ne dit pas grand-chose. Notre comparatif{" "}
             <a href="/guide/gestion-pilotee-ou-gestion-libre">gestion pilotée ou gestion libre</a>{" "}
             détaille les critères de choix.
           </p>
@@ -387,7 +359,7 @@ export default function GuideAvFondsEurosUc55Ans() {
             les gains.
           </p>
           <p>
-            Ces règles ont une conséquence sur la répartition : arbitrer entre fonds en euros et unités de compte à
+            Arbitrer entre fonds en euros et unités de compte à
             l'intérieur du contrat ne déclenche pas d'impôt, alors qu'un rachat suivi d'un réinvestissement hors
             contrat en déclenche. Pour la transmission, les capitaux versés avant 70 ans bénéficient en principe d'un
             abattement de {euros(TRANSMISSION.abattementSuccessionAvParBeneficiaire)} par bénéficiaire (art. 990 I du code
@@ -398,7 +370,7 @@ export default function GuideAvFondsEurosUc55Ans() {
           <h2 id="faq">Questions fréquentes</h2>
           <h3>Faut-il passer son assurance-vie en fonds euros à 55 ans ?</h3>
           <p>
-            Pas systématiquement. Tout dépend de la date à laquelle chaque somme sera utilisée. Les sommes
+            Pas en totalité. Les sommes
             qui financeront les premières années de retraite justifient plutôt de la stabilité ; celles qui ne
             serviront que dans vingt ou trente ans peuvent supporter des fluctuations. Un passage intégral en
             fonds en euros supprime le risque de perte en capital, mais expose à un rendement potentiellement
@@ -413,10 +385,7 @@ export default function GuideAvFondsEurosUc55Ans() {
           </p>
           <h3>Quelle part d'unités de compte à 55 ans ?</h3>
           <p>
-            Il n'existe pas de pourcentage valable pour tous, et nous n'en indiquons pas. La part dépend de
-            l'horizon d'utilisation de chaque poche, de vos autres revenus à la retraite, de votre capacité à
-            subir une baisse sans devoir vendre, et de votre tolérance au risque. Un échange avec un
-            professionnel agréé permet de la déterminer cas par cas.
+            Aucun pourcentage ne vaut pour tous. Partez de la somme que vous comptez retirer dans les premières années de retraite et gardez-la à l'abri. Pour le reste, la part dépend de vos autres revenus, de votre capacité à subir une baisse sans devoir vendre et de votre tolérance au risque. Un professionnel agréé peut vous aider à la fixer.
           </p>
           <h3>Un fonds en euros bat-il l'inflation ?</h3>
           <p>
@@ -440,8 +409,7 @@ export default function GuideAvFondsEurosUc55Ans() {
           <h3>Que faire si le contrat a moins de 8 ans à 55 ans ?</h3>
           <p>
             Les gains éventuellement retirés avant huit ans sont imposés selon le régime applicable à l'ancienneté
-            du contrat, sans l'abattement annuel. Il est souvent utile de planifier les rachats après la huitième
-            année quand c'est possible, sans que cela doive primer sur un besoin réel de liquidités.
+            du contrat, sans l'abattement annuel. Attendez la huitième année pour vos rachats si vous le pouvez, mais ne vous privez pas d'un argent dont vous avez besoin.
           </p>
           <h3>Comment l'assurance-vie s'articule-t-elle avec les autres enveloppes à la retraite ?</h3>
           <p>
@@ -449,22 +417,15 @@ export default function GuideAvFondsEurosUc55Ans() {
             Voir notre comparatif de <a href="/guide/meilleure-enveloppe-retraite">la meilleure enveloppe pour la retraite</a>.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Notre avis</h2>
           <p>
-            À {A.ageActuel} ans, le choix entre fonds en euros et unités de compte n'est pas un choix de
-            contrat, mais un choix par poche : chaque somme est associée à la date où elle sera utilisée.
-            La garantie du capital protège de la baisse nominale, pas de l'érosion monétaire ; les unités de compte
-            peuvent corriger cette érosion sur le long terme, au prix d'une perte en capital possible et d'un
-            risque particulier au moment des premiers retraits.
+            À {A.ageActuel} ans, gardez les deux, chacun pour un usage. Le fonds en euros pour les sommes que vous retirerez dans les premières années : elles ne baisseront pas. Les unités de compte pour l'argent dont vous n'aurez pas besoin avant longtemps : elles peuvent compenser l'inflation, au prix d'une perte en capital possible.
           </p>
           <p>
-            Le plus utile est de poser trois données : le montant que vous voulez pouvoir retirer dans les
-            premières années, les autres ressources qui existeront à ce moment, et le niveau de baisse que vous
-            supporteriez sans changer vos dépenses. Notre{" "}
+            Pour fixer la répartition, notez trois choses : le montant que vous voulez pouvoir retirer dans les premières années, vos autres ressources à ce moment-là, et la baisse que vous supporteriez sans changer vos dépenses. Notre{" "}
             <a href="/simulateur-retraite">simulateur de retraite</a> aide à chiffrer l'écart à combler, et le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet de replacer l'assurance-vie dans
-            l'ensemble de vos actifs. Notre page{" "}
-            <a href="/strategies/assurance-vie-retraite">stratégie assurance-vie pour la retraite</a> complète ce cadre.
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet de regarder l'ensemble de vos placements. Notre page{" "}
+            <a href="/strategies/assurance-vie-retraite">stratégie assurance-vie pour la retraite</a> va plus loin.
           </p>
 
           <h2 id="plus-loin">Pour aller plus loin</h2>
@@ -498,13 +459,13 @@ export default function GuideAvFondsEurosUc55Ans() {
             </p>
           </div>
           <p>
-            Pour prolonger cette lecture : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a> et les espaces dédiés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+            Voir aussi le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a> et les espaces dédiés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
           </p>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Fonds euros ou unités de compte : replacez votre contrat dans un bilan retraite global." />
+      <CtaBanner title="Votre assurance-vie est-elle bien répartie ? Parlons-en." />
     </>
   );
 }

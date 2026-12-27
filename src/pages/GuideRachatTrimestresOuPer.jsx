@@ -84,11 +84,10 @@ export default function GuideRachatTrimestresOuPer() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Comparatif · décision</span>
+          <span className="eyebrow">Comparatif</span>
           <h1>Rachat de trimestres ou PER : que choisir pour compléter sa retraite ?</h1>
           <p className="sub">
-            Deux déductions fiscales à l'entrée, deux logiques à la sortie : une pension viagère
-            ou un capital. Comparaison chiffrée sur un cas fictif. Mis à jour en {X.maj}.
+            Les deux réduisent votre impôt. L'un augmente votre pension à vie, l'autre vous constitue un capital. Comparaison chiffrée sur un cas fictif. Mis à jour en {X.maj}.
           </p>
         </div>
       </section>
@@ -96,17 +95,12 @@ export default function GuideRachatTrimestresOuPer() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> le rachat de trimestres achète un morceau de pension
-              viagère du régime général, fixé par les règles de calcul en vigueur mais non
-              transmissible et irréversible ; le PER constitue un capital (ou une rente) dont le
-              montant dépend des supports et reste lié à un risque de perte en capital. Sur
+              <strong>L'essentiel :</strong> le rachat de trimestres augmente à vie votre pension du régime général, mais il est irréversible et ne se transmet pas. Le PER constitue un capital (ou une rente) dont le montant dépend des supports, avec un risque de perte en capital. Sur
               l'exemple fictif de ce guide, un versement de {euros(devis)} coûte, net de déduction,
               {" "}{euros(coutNet)} pour le rachat et {euros(coutNetPer)} pour le PER (la déduction
               du rachat passe par le salaire, avant l'abattement de {abattement} %) ; le rachat donne {euros(gainMensuelBrut)} bruts par mois à vie, le PER entre{" "}
               {euros(scenariosPer[0].mensuel)} et {euros(scenariosPer[scenariosPer.length - 1].mensuel)} par mois pendant{" "}
-              {X.dureeDecaissementAns} ans selon un rendement hypothétique. Aucun des deux ne
-              « gagne » en général : tout dépend de l'objectif, de l'âge, du devis réel et de la
-              longévité.
+              {X.dureeDecaissementAns} ans selon un rendement hypothétique. Commencez par le rachat s'il efface une décote à bon prix ; sinon, le PER est plus souple.
             </p>
           </div>
 
@@ -121,7 +115,7 @@ export default function GuideRachatTrimestresOuPer() {
               <li><a href="#pieges">Quels pièges éviter ?</a></li>
               <li><a href="#quand">Quand privilégier l'un ou l'autre</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Notre avis</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
@@ -129,15 +123,12 @@ export default function GuideRachatTrimestresOuPer() {
           <h2 id="question">Pourquoi hésiter entre les deux ?</h2>
           <p>
             Imaginons Paul, {X.ageExemple} ans, qui a identifié {X.trimestresRachetesExemple}{" "}
-            trimestres manquants et souhaite partir à {X.ageDepartExemple} ans (cas composite, sans
-            lien avec une situation réelle). Il dispose d'une somme à placer, il est assez imposé
+            trimestres manquants et souhaite partir à {X.ageDepartExemple} ans (cas fictif). Il dispose d'une somme à placer, il est assez imposé
             pour apprécier une déduction, et on lui présente deux options : racheter des
-            trimestres ou verser sur un PER. Les deux réduisent l'impôt l'année du versement ; les
-            deux préparent la retraite. Ressemblance trompeuse : ce qu'on obtient en échange n'a
-            pas la même nature.
+            trimestres ou verser sur un PER. Les deux réduisent l'impôt l'année du versement, mais il n'obtiendra pas du tout la même chose en échange.
           </p>
           <p>
-            Ce guide aide à <strong>trancher</strong>. La procédure détaillée du rachat est dans{" "}
+            La procédure détaillée du rachat est dans{" "}
             <a href="/guide/racheter-des-trimestres-demarche-option-deduction">notre guide sur la démarche de rachat</a>,
             le prix d'un trimestre dans{" "}
             <a href="/guide/combien-coute-rachat-trimestres-retraite">notre guide sur le coût</a>.
@@ -215,15 +206,13 @@ export default function GuideRachatTrimestresOuPer() {
             </table>
           </div>
           <p>
-            Un point clé : le rachat répond à un manque précis (décote, durée d'assurance). S'il
-            n'y a rien à racheter, la question ne se pose pas. À l'inverse, le PER n'a aucun
-            objectif imposé : il sert un besoin de revenu complémentaire, à doser librement.
+            Le rachat répond à un manque précis (décote, durée d'assurance). S'il ne vous manque rien, la question ne se pose pas. Le PER, lui, sert à vous constituer un revenu complémentaire, au rythme que vous choisissez.
           </p>
 
           <h2 id="exemple">Exemple chiffré : {euros(devis)} dans l'un ou dans l'autre</h2>
           <div className="note">
             <p>
-              <strong>Illustration fictive, sans promesse.</strong> Le devis de rachat est un
+              <strong>Exemple fictif, sans promesse.</strong> Le devis de rachat est un
               montant inventé : le prix réel vient du simulateur officiel. Les rendements du PER
               sont des scénarios d'école, nets de frais, qui ne constituent ni une prévision ni une
               garantie. Tous les montants sont avant impôt et prélèvements sociaux à la sortie.
@@ -231,8 +220,7 @@ export default function GuideRachatTrimestresOuPer() {
           </div>
           <p>
             Paul verse {euros(devis)} (devis pour {X.trimestresRachetesExemple} trimestres, ou
-            versement sur PER), avec une tranche marginale de {X.tmiEntree} %. Les deux
-            déductions ne pèsent pas tout à fait pareil :
+            versement sur PER), avec une tranche marginale de {X.tmiEntree} %. L'économie d'impôt n'est pas tout à fait la même :
           </p>
           <ul>
             <li>
@@ -329,13 +317,7 @@ export default function GuideRachatTrimestresOuPer() {
           <h3>Ce que montre la comparaison</h3>
           <p>
             Sur {X.dureeDecaissementAns} ans, le rachat verse {euros(gainMensuelBrut)} × {moisDecaissement}{" "}
-            mois = {euros(cumulRachat)} bruts, puis continue : c'est le seul des deux à se poursuivre
-            au-delà. Le PER, lui, a épuisé son capital au bout de {X.dureeDecaissementAns} ans mais
-            peut avoir été transmis en cas de décès avant, ou rapporter davantage (ou moins) selon
-            les marchés. Dans un scénario à 0 %, le PER ne fait que restituer la somme versée,
-            étalée ; avec un rendement positif, il la dépasse, avec un risque de perte en capital en
-            sens inverse. Aucun de ces chiffres n'est un résultat à attendre : ils servent à voir
-            ce qui fait basculer l'arbitrage (longévité, rendement, âge, transmission).
+            mois = {euros(cumulRachat)} bruts, puis continue aussi longtemps que Paul vit. Le PER, lui, est épuisé au bout de {X.dureeDecaissementAns} ans. En revanche, il peut être transmis si Paul décède avant, et rapporter plus ou moins selon les marchés. À 0 % de rendement, il restitue la somme versée, étalée dans le temps ; avec un rendement positif, il la dépasse ; si les marchés baissent, il peut rendre moins. Plus Paul vit longtemps, plus le rachat l'emporte. S'il veut transmettre, le PER a l'avantage.
           </p>
 
           <h2 id="demarche">Comment décider, étape par étape ?</h2>
@@ -356,23 +338,19 @@ export default function GuideRachatTrimestresOuPer() {
               coût, comme dans l'exemple ci-dessus.
             </li>
             <li>
-              <strong>Comparer à un versement PER équivalent</strong> sur des scénarios prudents,
-              sans retenir le plus favorable.
+              <strong>Comparer à un versement PER équivalent</strong>, avec des rendements prudents.
             </li>
             <li>
-              <strong>Peser les critères non chiffrés</strong> : liquidité, transmission, besoin de
-              revenu viager, tolérance au risque.
+              <strong>Penser au reste</strong> : besoin de garder l'argent disponible, envie de transmettre, sécurité d'un revenu à vie, tolérance au risque.
             </li>
             <li>
-              <strong>Décider cas par cas</strong>, éventuellement avec un regard extérieur.
+              <strong>Décider</strong>, en demandant un deuxième avis si vous hésitez.
             </li>
           </ol>
 
           <h2 id="cumuler">Peut-on cumuler les deux ?</h2>
           <p>
-            Oui, et c'est souvent la piste la plus naturelle : racheter les trimestres qui effacent
-            une décote chiffrée, puis alimenter un PER pour le complément de revenu. Deux limites :
-            l'économie d'impôt est calculée à votre tranche marginale, qui diminue à mesure que vous
+            Oui, et c'est souvent la meilleure solution : rachetez les trimestres qui effacent une décote, puis alimentez un PER pour compléter vos revenus. Deux limites : l'économie d'impôt est calculée à votre tranche marginale, qui diminue à mesure que vous
             déduisez ; et chaque déduction a ses règles et ses plafonds. L'ordre de décaissement
             ensuite est traité dans{" "}
             <a href="/guide/ordre-de-decaissement-retraite">notre guide sur l'ordre de décaissement</a>.
@@ -380,7 +358,7 @@ export default function GuideRachatTrimestresOuPer() {
 
           <h2 id="pieges">Quels pièges éviter ?</h2>
           <ul>
-            <li><strong>Comparer un devis à un rendement.</strong> Les deux ne sont pas du même ordre : un gain viager contre un capital risqué.</li>
+            <li><strong>Comparer un devis à un rendement.</strong> Le rachat donne un revenu à vie, le PER un capital qui peut baisser.</li>
             <li><strong>Prendre le scénario favorable.</strong> Un rendement hypothétique n'est pas une promesse.</li>
             <li><strong>Négliger la longévité.</strong> Elle fait basculer le rachat de perdant à gagnant, mais personne ne la connaît à l'avance.</li>
             <li><strong>Oublier la fiscalité de sortie du PER.</strong> Le capital déduit à l'entrée est imposé à la sortie ; voir <a href="/guide/fiscalite-sortie-per">la fiscalité de sortie</a>.</li>
@@ -392,7 +370,7 @@ export default function GuideRachatTrimestresOuPer() {
           <div className="table-scroll">
             <table>
               <thead>
-                <tr><th>Le rachat tend à valoir le coup quand…</th><th>Le PER tend à valoir le coup quand…</th></tr>
+                <tr><th>Le rachat vaut le coup quand…</th><th>Le PER vaut le coup quand…</th></tr>
               </thead>
               <tbody>
                 <tr>
@@ -405,7 +383,7 @@ export default function GuideRachatTrimestresOuPer() {
                 </tr>
                 <tr>
                   <td>Vous retenez l'hypothèse d'une retraite longue, que personne ne peut garantir</td>
-                  <td>Vous avez un plafond de déduction disponible et un TMI élevé aujourd'hui, plus bas demain</td>
+                  <td>Vous avez un plafond de déduction disponible et une TMI élevée aujourd'hui, plus basse demain</td>
                 </tr>
               </tbody>
             </table>
@@ -419,8 +397,7 @@ export default function GuideRachatTrimestresOuPer() {
 
           <h3>Rachat de trimestres ou PER, lequel est le plus rentable ?</h3>
           <p>
-            Cela dépend du devis réel, de la durée de perception de la pension et des rendements du
-            PER, qui sont incertains. L'exemple de ce guide montre la méthode, pas un résultat.
+            Le rachat, si vous vivez longtemps et si le devis est bas par rapport au gain de pension. Le PER, si ses supports progressent bien, ce que personne ne peut garantir. Demandez votre devis réel et refaites le calcul de ce guide avec vos chiffres.
           </p>
 
           <h3>Le rachat de trimestres est-il plus avantageux fiscalement qu'un PER ?</h3>
@@ -433,7 +410,7 @@ export default function GuideRachatTrimestresOuPer() {
 
           <h3>Peut-on faire un rachat de trimestres et alimenter un PER la même année ?</h3>
           <p>
-            Oui, ce sont deux démarches indépendantes. L'économie d'impôt totale dépend de votre
+            Oui, l'un n'empêche pas l'autre. L'économie d'impôt totale dépend de votre
             revenu imposable et des plafonds applicables.
           </p>
 
@@ -447,8 +424,7 @@ export default function GuideRachatTrimestresOuPer() {
           <h3>Vaut-il mieux racheter des trimestres ou continuer à travailler ?</h3>
           <p>
             Travailler plus longtemps ajoute des trimestres et peut ouvrir une surcote, sans
-            versement ; voir <a href="/guide/surcote-decote-retraite">surcote et décote</a>. Les deux
-            options se comparent sur votre cas.
+            versement ; voir <a href="/guide/surcote-decote-retraite">surcote et décote</a>. Si votre santé et votre emploi le permettent, comparez cette option avant de payer un rachat.
           </p>
 
           <h3>À partir de quel âge racheter des trimestres ?</h3>
@@ -460,27 +436,21 @@ export default function GuideRachatTrimestresOuPer() {
 
           <h3>Un PER peut-il compenser des trimestres manquants ?</h3>
           <p>
-            Il ne remplace pas les trimestres : il ne change pas la décote. Il peut seulement
-            compenser en partie le manque de revenu par un capital ou une rente.
+            Non, il ne change rien à la décote. Il peut seulement compenser une partie du manque de revenu, par un capital ou une rente.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Notre avis</h2>
           <p>
-            Le rachat de trimestres est un outil ciblé : il ne vaut que s'il efface un manque réel,
-            et son rendement se lit en années de pension. Le PER est un outil plus ouvert : il
-            offre souplesse, transmission et un résultat incertain. La déduction à l'entrée, qui les
-            rapproche, ne suffit pas à les départager.
+            Regardez d'abord s'il vous manque des trimestres. Si le rachat efface une vraie décote et que le prix se récupère en un nombre d'années raisonnable, commencez par là. Dans les autres cas, le PER est plus souple et se transmet, avec un résultat incertain. Ne choisissez pas sur la seule déduction : les deux y donnent droit.
           </p>
           <p>
             Pour poser vos propres chiffres, utilisez le{" "}
             <a href="/simulateur-retraite">simulateur de retraite</a> et lisez notre{" "}
             <a href="/guide/preparer-sa-retraite-guide-complet">guide complet pour préparer sa retraite</a>.
-            Un <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet de comparer
-            les deux pistes cas par cas. Le choix varie selon le statut : voir les espaces{" "}
+            Un <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet de comparer les deux. Le choix varie selon le statut : voir les espaces{" "}
             <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
             <a href="/professions-liberales">professions libérales</a>, ainsi que la page{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> pour situer le PER
-            parmi les autres supports. Le PER comme les unités de compte comportent un risque de perte
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> pour comparer le PER aux autres placements. Le PER comme les unités de compte comportent un risque de perte
             en capital, et les règles de rachat de trimestres peuvent évoluer.
           </p>
 
@@ -517,7 +487,7 @@ export default function GuideRachatTrimestresOuPer() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Rachat de trimestres ou PER : on compare les deux sur votre situation, chiffres à l'appui." />
+      <CtaBanner title="Rachat de trimestres ou PER ? Comparons les deux avec vos chiffres." />
     </>
   );
 }

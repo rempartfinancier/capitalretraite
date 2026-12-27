@@ -120,11 +120,10 @@ export default function GuidePerOuAvSelonAgeTmi() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Comparatif chiffré · PER et assurance-vie</span>
+          <span className="eyebrow">Comparatif</span>
           <h1>PER ou assurance-vie : que choisir selon votre âge et votre TMI ?</h1>
           <p className="sub">
-            Économie d'impôt à l'entrée, impôt à la sortie, ancienneté du contrat : une grille de
-            lecture chiffrée pour {profils.map((p) => p.age).join(", ")} ans, avec cinq TMI.
+            Économie d'impôt à l'entrée, impôt à la sortie, ancienneté du contrat : les calculs pour {profils.map((p) => p.age).join(", ")} ans, avec cinq TMI.
             Mis à jour en {maj}.
           </p>
         </div>
@@ -133,60 +132,48 @@ export default function GuidePerOuAvSelonAgeTmi() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> le PER ne « rapporte » vraiment que si votre tranche
+              <strong>L'essentiel :</strong> le PER n'est intéressant que si votre tranche
               marginale d'imposition (TMI) à l'entrée dépasse celle que vous aurez à la sortie. Pour {euros(V)} versés, la déduction vaut {euros(economieEntree(tmiMoyenne))} à{" "}
               {pct(tmiMoyenne)} et {euros(economieEntree(tmiHaute))} à {pct(tmiHaute)}, mais
               ces versements seront imposés au barème à la retraite et les gains du PER
-              supportent {pct(tauxPFU)} d'impôt et {pct(psPer)} de prélèvements sociaux. Dans
-              l'illustration de ce guide, l'avantage du PER sur l'assurance-vie ouverte depuis{" "}
+              supportent {pct(tauxPFU)} d'impôt et {pct(psPer)} de prélèvements sociaux. Dans l'exemple de ce guide, l'avantage du PER sur l'assurance-vie ouverte depuis{" "}
               {duree} ans va de {euros(avantage(tmis[0], tmiMoyenne, gainsAv8))} à{" "}
-              {euros(avantage(tmis[4], tmiBasse, gainsAv8))} selon les TMI. L'âge intervient
-              surtout par la durée de détention : elle conditionne le régime de l'assurance-vie
-              et le temps pendant lequel l'épargne est bloquée.
+              {euros(avantage(tmis[4], tmiBasse, gainsAv8))} selon les TMI. L'âge joue surtout sur la durée : celle pendant laquelle le PER bloque votre argent, et celle qui donne à l'assurance-vie sa fiscalité réduite.
             </p>
           </div>
 
           <div className="sommaire">
             <strong>Sommaire</strong>
             <ol>
-              <li><a href="#principe">Pourquoi l'âge et la TMI décident-ils plus que le produit ?</a></li>
+              <li><a href="#principe">Pourquoi l'âge et la TMI comptent-ils autant ?</a></li>
               <li><a href="#tableau">Combien le PER fait-il économiser selon la TMI d'entrée et de sortie ?</a></li>
               <li><a href="#exemple">Un cas détaillé, ligne par ligne</a></li>
               <li><a href="#ages">Que change l'âge : 35, 45, 55 ou 60 ans ?</a></li>
               <li><a href="#tmi">Que faire selon votre TMI ?</a></li>
               <li><a href="#limites">Ce que ce calcul ne dit pas</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Notre avis</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            « PER ou assurance-vie ? » est une question qui se pose presque toujours mal. On la
-            formule comme un match entre deux produits, alors que les deux enveloppes servent des
-            logiques fiscales différentes : l'un accorde un avantage tout de suite et le reprend
-            plus tard, l'autre n'offre rien à l'entrée mais traite plutôt bien les gains après{" "}
-            {duree} ans. Le résultat dépend donc de deux nombres que vous connaissez déjà, ou
+            Le PER vous fait gagner de l'impôt tout de suite et le reprend plus tard. L'assurance-vie n'offre rien à l'entrée, mais les gains sont peu imposés après{" "}
+            {duree} ans. Pour choisir, partez de deux nombres que vous connaissez déjà, ou
             que vous pouvez estimer : votre TMI aujourd'hui et votre TMI probable à la retraite.
           </p>
           <p>
-            Ce guide ne refait pas le{" "}
-            <a href="/guide/per-vs-assurance-vie-retraite">comparatif général PER et assurance-vie</a>,
-            ni l'analyse de la{" "}
-            <a href="/guide/fiscalite-sortie-per">fiscalité de sortie du PER</a>. Il isole une
-            seule question : à quel âge, et avec quelle TMI, l'écart devient-il favorable à
-            l'un ou à l'autre ? Les chiffres sont calculés pour {euros(V)} versés, ce qui permet
-            de les mettre à l'échelle de votre propre versement. Ce sont des illustrations,
-            sans lien avec un cas réel, et pas des prévisions.
+            Pour une vue d'ensemble, voyez le{" "}
+            <a href="/guide/per-vs-assurance-vie-retraite">comparatif général PER et assurance-vie</a> et la{" "}
+            <a href="/guide/fiscalite-sortie-per">fiscalité de sortie du PER</a>. Ici, nous regardons à quel âge et avec quelle TMI l'un prend l'avantage sur l'autre. Les chiffres sont calculés pour {euros(V)} versés : adaptez-les à votre propre versement. Ce sont des exemples fictifs, pas des prévisions.
           </p>
 
-          <h2 id="principe">Pourquoi l'âge et la TMI décident-ils plus que le produit ?</h2>
+          <h2 id="principe">Pourquoi l'âge et la TMI comptent-ils autant ?</h2>
           <p>
-            Le PER déplace l'impôt dans le temps. Les versements volontaires sont déductibles du
+            Avec le PER, vous payez l'impôt plus tard. Les versements volontaires sont déductibles du
             revenu imposable dans la limite de votre plafond (voir le{" "}
             <a href="/guide/plafond-per-versement-avant-31-decembre-2026">guide sur le plafond de déduction</a>),
-            à la condition de ne pas dépasser {ageFinDeduction} ans : depuis le 1er janvier
-            2026, ils ne sont plus déductibles au-delà. Vous économisez donc votre TMI sur chaque
+            jusqu'à {ageFinDeduction} ans : depuis le 1er janvier 2026, ils ne sont plus déductibles au-delà. Vous économisez donc votre TMI sur chaque
             euro versé. À la sortie en capital, la part correspondant à ces versements entre dans
             le revenu imposable de l'année, au barème, sans prélèvements sociaux ; la part de
             gains est soumise au prélèvement forfaitaire, soit {pct(tauxPFU)} d'impôt, plus{" "}
@@ -202,16 +189,13 @@ export default function GuidePerOuAvSelonAgeTmi() {
             <a href="/guide/rachat-partiel-assurance-vie-imposition">rachat partiel d'assurance-vie</a>.
           </p>
           <p>
-            Deux notions suffisent donc : l'écart entre TMI d'entrée et TMI de sortie pour le PER,
-            et l'ancienneté du contrat à la date des retraits pour l'assurance-vie. L'âge agit
-            sur les deux, mais indirectement.
+            Retenez deux choses : pour le PER, l'écart entre votre TMI d'aujourd'hui et celle de la retraite ; pour l'assurance-vie, l'ancienneté du contrat au moment des retraits.
           </p>
 
           <h2 id="tableau">Combien le PER fait-il économiser selon la TMI d'entrée et de sortie ?</h2>
           <p>
             Le tableau compare {euros(V)} versés sur un PER avec {euros(V)} placés sur une
-            assurance-vie ouverte depuis au moins {duree} ans à la sortie. Hypothèse de calcul,
-            identique pour les deux enveloppes : les gains représentent {pct(PER_AV_AGE_TMI.gainsIllustratifsPct)} du
+            assurance-vie ouverte depuis au moins {duree} ans à la sortie. Hypothèse, identique pour les deux : les gains représentent {pct(PER_AV_AGE_TMI.gainsIllustratifsPct)} du
             versement à la sortie, soit {euros(G)} de gains. Ce n'est pas un rendement attendu ni
             garanti : le résultat réel peut être très différent, y compris négatif. La colonne
             « avantage » se lit ainsi : économie d'impôt à l'entrée, moins l'impôt de sortie sur
@@ -251,20 +235,17 @@ export default function GuidePerOuAvSelonAgeTmi() {
             </table>
           </div>
           <p>
-            Un avantage négatif ne signifie pas que le PER est « mauvais » : il indique que
-            l'économie d'impôt ne compense pas, dans ce scénario, le coût fiscal de sortie. Trois
-            lectures ressortent. À une TMI d'entrée de {pct(tmis[0])}, la déduction ne rapporte
+            Un avantage négatif signifie que l'économie d'impôt ne compense pas l'impôt de sortie. À une TMI d'entrée de {pct(tmis[0])}, la déduction ne rapporte
             rien : le PER est fiscalement perdant dans toutes les colonnes. À {pct(tmiBasse)}, il
             est perdant dans les deux colonnes ; il ne s'en sortirait qu'avec une sortie à {pct(tmis[0])}
             (cas non reproduit dans le tableau). À {pct(tmiMoyenne)} et au-dessus, le
             PER reste favorable tant que la TMI de retraite est inférieure d'environ{" "}
             {r2(tmiMoyenne - pointMort(tmiMoyenne)).toLocaleString("fr-FR")} points au moins à
-            celle de l'entrée ; en deçà de cet écart, c'est l'assurance-vie qui l'emporte, dans
-            cette convention de calcul.
+            celle de l'entrée ; en deçà de cet écart, l'assurance-vie l'emporte.
           </p>
           <div className="note">
             <p>
-              Convention à garder en tête : ce tableau compte l'économie d'impôt d'entrée pour sa
+              Ce tableau compte l'économie d'impôt d'entrée pour sa
               valeur nominale, sans la faire fructifier, ce qui désavantage le PER. Si cette
               économie était elle-même placée sur une assurance-vie de plus de {duree} ans avec la
               même hypothèse de gains, l'avantage du PER augmenterait de{" "}
@@ -281,14 +262,12 @@ export default function GuidePerOuAvSelonAgeTmi() {
             Si l'assurance-vie a moins de {duree} ans au moment des retraits, ses gains sont
             taxés à {pct(r2(tauxPFU + psAv))} au total ({euros(gainsAvMoins8)} sur {euros(G)} de
             gains) au lieu de {euros(gainsAv8)} : l'avantage du PER s'améliore alors de{" "}
-            {euros(r2(gainsAv8 - gainsAvMoins8) * -1)} par {euros(V)} dans toutes les cases. C'est
-            un point important pour les épargnants qui ouvrent un contrat tard.
+            {euros(r2(gainsAv8 - gainsAvMoins8) * -1)} par {euros(V)} dans toutes les cases. Pensez-y si vous ouvrez un contrat tard.
           </p>
 
           <h2 id="exemple">Un cas détaillé, ligne par ligne</h2>
           <p>
-            Profil illustratif : un cadre imposé à {pct(casEntree)} pendant sa vie active, qui
-            anticipe une TMI de {pct(casSortie)} à la retraite. Il compare {euros(V)} versés sur
+            Prenons un cadre imposé à {pct(casEntree)} pendant sa vie active, qui prévoit une TMI de {pct(casSortie)} à la retraite. Il compare {euros(V)} versés sur
             un PER et {euros(V)} placés sur une assurance-vie de plus de {duree} ans.
           </p>
           <div className="table-scroll">
@@ -350,8 +329,7 @@ export default function GuidePerOuAvSelonAgeTmi() {
             l'écart de TMI : {euros(casEco)} économisés au départ, {euros(casImpotVers)} repris à
             la sortie, dont il faut encore retrancher {euros(casSurcout)} de fiscalité
             supplémentaire sur les gains. Si la TMI de retraite était identique à celle de
-            l'entrée, l'avantage deviendrait négatif de {euros(casSurcout)} dans cette convention
-            (économie d'impôt non replacée), et légèrement positif si l'économie était placée :
+            l'entrée, l'avantage deviendrait négatif de {euros(casSurcout)} si l'économie d'impôt n'est pas replacée, et légèrement positif si l'économie était placée :
             l'écart serait alors trop mince pour justifier à lui seul une épargne bloquée. Les montants ci-dessus ne tiennent
             pas compte du fractionnement de la sortie, de l'option pour le barème sur les gains, ni
             des frais propres à chaque contrat.
@@ -373,7 +351,7 @@ export default function GuidePerOuAvSelonAgeTmi() {
                   <th>Années avant {ageDepart} ans</th>
                   <th>Assurance-vie à {ageDepart} ans</th>
                   <th>Fiscalité des gains retirés à {ageDepart} ans ({euros(G)} de gains)</th>
-                  <th>Piste de réflexion</th>
+                  <th>Notre avis</th>
                 </tr>
               </thead>
               <tbody>
@@ -391,7 +369,7 @@ export default function GuidePerOuAvSelonAgeTmi() {
                       {p.age <= profils[1].age
                         ? "Le temps joue pour l'assurance-vie, souple et débloquable ; le PER se justifie surtout si la TMI est élevée."
                         : p.avAnciennete
-                        ? "Les deux enveloppes sont envisageables ; la TMI de sortie compte davantage que l'âge."
+                        ? "Les deux sont possibles ; la TMI de sortie compte davantage que l'âge."
                         : "L'assurance-vie ouverte tard est moins bien traitée : l'écart en faveur du PER se creuse."}
                     </td>
                   </tr>
@@ -400,16 +378,12 @@ export default function GuidePerOuAvSelonAgeTmi() {
             </table>
           </div>
           <p>
-            Pour un profil de {profils[0].age} ans, l'enjeu n'est pas le choix de l'enveloppe mais
-            la liquidité : {profils[0].horizon} ans d'épargne bloquée, hors cas de déblocage
-            anticipé, sont une contrainte réelle, alors que les carrières évoluent et que la TMI
-            de retraite est très incertaine. La section de notre guide sur{" "}
+            Pour un profil de {profils[0].age} ans, la question est surtout de savoir si vous pouvez bloquer votre argent {profils[0].horizon} ans, hors cas de déblocage anticipé, alors que votre carrière va évoluer et que votre TMI de retraite est très incertaine. Notre guide sur{" "}
             <a href="/guide/a-quel-age-commencer-per">l'âge pour commencer un PER</a> détaille ce
             point.
           </p>
           <p>
-            À {profils[1].age} ans, l'horizon permet encore aux deux enveloppes de produire leurs
-            effets. Si la TMI est de {pct(tmiHaute)} ou plus, la déduction pèse lourd ; elle pèse
+            À {profils[1].age} ans, il reste assez de temps pour l'un comme pour l'autre. Si la TMI est de {pct(tmiHaute)} ou plus, la déduction pèse lourd ; elle pèse
             peu si elle est de {pct(tmiBasse)}.
           </p>
           <p>
@@ -422,46 +396,39 @@ export default function GuidePerOuAvSelonAgeTmi() {
           <p>
             À {profils[3].age} ans, un contrat ouvert aujourd'hui aura seulement {profils[3].horizon} ans
             d'ancienneté au départ : sans contrat plus ancien, retirer des gains avant {duree} ans
-            les expose à {pct(tauxPFU)} d'impôt. Le PER peut alors se défendre avec une TMI haute,
-            à condition d'accepter l'indisponibilité de l'épargne jusqu'à la liquidation et de
-            vérifier que la sortie ne sera pas imposée à une TMI équivalente. Autre repère : les
-            versements cessent d'être déductibles à {ageFinDeduction} ans, soit{" "}
+            les expose à {pct(tauxPFU)} d'impôt. Avec une TMI haute, le PER devient alors intéressant, si vous acceptez de bloquer l'argent jusqu'à la liquidation et si votre TMI doit baisser à la retraite. Notez aussi que les versements cessent d'être déductibles à {ageFinDeduction} ans, soit{" "}
             {profils[3].anneesDeduction} ans de marge à partir de {profils[3].age} ans.
           </p>
 
           <h2 id="tmi">Que faire selon votre TMI ?</h2>
           <p>
-            Ces pistes de réflexion sont générales ; elles ne constituent pas un conseil
+            Ces repères sont généraux ; ils ne constituent pas un conseil
             personnalisé.
           </p>
           <ul>
             <li>
               <strong>TMI de {pct(tmis[0])}</strong> : la déduction ne rapporte rien. L'assurance-vie
-              (ou un PEA) est en général plus cohérente, sauf objectif spécifique.
+              (ou un PEA) convient presque toujours mieux.
             </li>
             <li>
               <strong>TMI de {pct(tmiBasse)}</strong> : l'économie ({euros(economieEntree(tmiBasse))} pour{" "}
               {euros(V)}) reste inférieure au surcoût de sortie dès que la TMI de retraite est
-              équivalente. Le PER n'a de sens que dans des cas particuliers, par exemple un pic
-              de revenu ponctuel.
+              équivalente. Sauf cas particulier, passez votre tour.
             </li>
             <li>
-              <strong>TMI de {pct(tmiMoyenne)}</strong> : zone charnière. Tout dépend de la TMI
-              anticipée à la retraite : si elle est de {pct(tmiBasse)}, le PER l'emporte ; si
+              <strong>TMI de {pct(tmiMoyenne)}</strong> : regardez votre TMI probable à la retraite. Si elle est de {pct(tmiBasse)}, le PER l'emporte ; si
               elle reste proche de {pct(tmiMoyenne)}, l'assurance-vie fait jeu égal ou mieux.
             </li>
             <li>
               <strong>TMI de {pct(tmiHaute)} ou {pct(tmis[4])}</strong> : l'économie d'entrée
               ({euros(economieEntree(tmiHaute))} à {euros(economieEntree(tmis[4]))}) laisse une
-              marge importante, même avec une sortie à {pct(tmiMoyenne)}. C'est le cas où le PER
-              est le plus souvent étudié, dans la limite du plafond et en gardant une épargne
-              disponible à côté.
+              marge importante, même avec une sortie à {pct(tmiMoyenne)}. C'est là que le PER est le plus utile, dans la limite du plafond et en gardant une épargne disponible à côté.
             </li>
           </ul>
           <p>
-            Pour choisir parmi toutes les enveloppes (PEA, immobilier, etc.), consultez{" "}
+            Pour comparer avec les autres placements (PEA, immobilier, etc.), consultez{" "}
             <a href="/guide/meilleure-enveloppe-retraite">le guide sur la meilleure enveloppe pour la retraite</a>.
-            Une fois constituées, l'ordre de retrait compte aussi :{" "}
+            À la retraite, l'ordre des retraits compte aussi :{" "}
             <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement à la retraite</a> explique
             comment éviter de cumuler les deux fiscalités la même année.
           </p>
@@ -469,8 +436,7 @@ export default function GuidePerOuAvSelonAgeTmi() {
           <h2 id="limites">Ce que ce calcul ne dit pas</h2>
           <ul>
             <li>
-              <strong>Le rendement</strong> : il est supposé identique pour les deux enveloppes,
-              ce qui ne dit rien de leurs supports. Les unités de compte présentent un risque de
+              <strong>Le rendement</strong> : il est supposé identique pour les deux. En réalité, il dépend des supports choisis. Les unités de compte présentent un risque de
               perte en capital, et un fonds en euros ne protège pas contre l'inflation.
             </li>
             <li>
@@ -479,8 +445,7 @@ export default function GuidePerOuAvSelonAgeTmi() {
               anticipé prévus par la loi.
             </li>
             <li>
-              <strong>La transmission</strong> : le traitement successoral diffère entre les
-              deux enveloppes et n'est pas couvert ici.
+              <strong>La transmission</strong> : les règles de succession sont différentes et ne sont pas traitées ici.
             </li>
             <li>
               <strong>La TMI réelle de sortie</strong> : une sortie en capital massive peut
@@ -503,10 +468,7 @@ export default function GuidePerOuAvSelonAgeTmi() {
 
           <h3>PER ou assurance-vie : lequel choisir à 35 ans ?</h3>
           <p>
-            Il n'y a pas de réponse générale. À {profils[0].age} ans, la contrainte principale du
-            PER est le blocage de l'épargne pendant {profils[0].horizon} ans environ. Si votre
-            TMI est basse ou si vous n'avez pas encore d'épargne de précaution, l'assurance-vie
-            reste plus souple. Avec une TMI de {pct(tmiHaute)} ou plus, l'avantage d'entrée peut
+            Le plus souvent, l'assurance-vie, surtout si votre TMI est basse ou si vous n'avez pas encore d'épargne de précaution. À {profils[0].age} ans, un PER bloque votre argent {profils[0].horizon} ans environ. Avec une TMI de {pct(tmiHaute)} ou plus, l'avantage d'entrée peut
             justifier un PER pour une partie de l'épargne.
           </p>
 
@@ -520,7 +482,7 @@ export default function GuidePerOuAvSelonAgeTmi() {
 
           <h3>À quelle TMI le PER devient-il intéressant ?</h3>
           <p>
-            Dans l'illustration de ce guide, avec une sortie à {pct(tmiBasse)}, le PER devient
+            Dans l'exemple de ce guide, avec une sortie à {pct(tmiBasse)}, le PER devient
             favorable à partir d'une TMI d'entrée de {pct(tmiMoyenne)}. À {pct(tmiBasse)}, il ne l'est
             pas, sauf sortie à {pct(tmis[0])}. Ces résultats dépendent des hypothèses retenues
             et ne remplacent pas un calcul sur votre situation.
@@ -531,8 +493,7 @@ export default function GuidePerOuAvSelonAgeTmi() {
             Le PER perd alors l'essentiel de son avantage : l'économie d'entrée est reprise à la
             sortie, et le surcoût fiscal sur les gains ({euros(casSurcout)} dans notre exemple)
             reste à votre charge ; seul le placement de l'économie d'impôt dans l'intervalle peut
-            compenser une partie de cet écart. L'épargne est de plus bloquée pendant la durée du plan. Dans ce cas,
-            l'assurance-vie est souvent plus cohérente.
+            compenser une partie de cet écart. L'épargne est de plus bloquée pendant la durée du plan. Dans ce cas, préférez l'assurance-vie.
           </p>
 
           <h3>L'assurance-vie est-elle toujours exonérée après {duree} ans ?</h3>
@@ -545,10 +506,8 @@ export default function GuidePerOuAvSelonAgeTmi() {
 
           <h3>Peut-on combiner PER et assurance-vie ?</h3>
           <p>
-            Oui, et c'est fréquent : le PER peut capter la déduction sur la partie de revenus
-            imposée à la TMI la plus haute, tandis que l'assurance-vie garde la souplesse et une
-            fiscalité de sortie lissable. La répartition dépend de votre situation ; le{" "}
-            <a href="/bilan-retraite">bilan retraite</a> sert à la situer.
+            Oui, et c'est fréquent : le PER pour déduire la partie de vos revenus imposée à la TMI la plus haute, l'assurance-vie pour garder de l'argent disponible et étaler l'impôt à la sortie. Pour en discuter, vous pouvez demander un{" "}
+            <a href="/bilan-retraite">bilan retraite</a>.
           </p>
 
           <h3>Jusqu'à quel âge peut-on déduire ses versements PER ?</h3>
@@ -568,10 +527,9 @@ export default function GuidePerOuAvSelonAgeTmi() {
             abattement.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Notre avis</h2>
           <p>
-            La décision tient en une soustraction : TMI d'entrée moins TMI de sortie, avec un
-            seuil à dépasser pour couvrir le surcoût fiscal des gains du PER. À {pct(tmiHaute)}{" "}
+            Faites la soustraction : TMI d'aujourd'hui moins TMI de la retraite. Plus l'écart est grand, plus le PER est intéressant. À {pct(tmiHaute)}{" "}
             ou {pct(tmis[4])} à l'entrée et une sortie à {pct(tmiBasse)}, l'économie
             est nette ; à {pct(tmis[0])} ou {pct(tmiBasse)}, elle est faible ou nulle. L'âge, lui,
             détermine surtout combien de temps l'épargne restera bloquée et quelle ancienneté
@@ -579,22 +537,15 @@ export default function GuidePerOuAvSelonAgeTmi() {
           </p>
           <p>
             L'erreur la plus fréquente est de choisir sur la seule économie d'impôt de l'année,
-            sans estimer la TMI de retraite ni garder une épargne disponible. L'autre est
-            d'écarter l'assurance-vie sans voir qu'un contrat ancien offre un régime de sortie
-            favorable.
+            sans estimer la TMI de retraite ni garder une épargne disponible. L'autre est d'oublier un vieux contrat d'assurance-vie, dont les gains sont pourtant peu imposés à la sortie.
           </p>
           <p>
-            Pour replacer ce raisonnement dans votre trajectoire (pensions attendues, épargne
-            existante, TMI projetée), le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet de poser le
-            cadre avant toute décision. Vous pouvez aussi estimer votre besoin de revenu
+            Un <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet de faire le point sur vos pensions attendues, votre épargne et votre TMI future. Vous pouvez aussi estimer votre besoin de revenu
             complémentaire avec le <a href="/simulateur-retraite">simulateur retraite</a>{" "}
-            (estimation indicative) et situer ces deux enveloppes dans la logique de la{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>. Les marges de
-            manœuvre diffèrent selon que vous êtes <a href="/salaries">salarié</a>,{" "}
+            (estimation indicative) et lire notre page sur la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>. Les possibilités diffèrent selon que vous êtes <a href="/salaries">salarié</a>,{" "}
             <a href="/independants">indépendant</a> ou{" "}
-            <a href="/professions-liberales">profession libérale</a>. Aucune de ces enveloppes ne
-            garantit de rendement, et les unités de compte comportent un risque de perte en
+            <a href="/professions-liberales">profession libérale</a>. Ni le PER ni l'assurance-vie ne garantissent de rendement, et les unités de compte comportent un risque de perte en
             capital.
           </p>
 
@@ -629,7 +580,7 @@ export default function GuidePerOuAvSelonAgeTmi() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="L'écart de TMI se calcule. Le bon dosage entre PER et assurance-vie se construit." />
+      <CtaBanner title="PER ou assurance-vie, vous hésitez encore ? Parlons-en." />
     </>
   );
 }

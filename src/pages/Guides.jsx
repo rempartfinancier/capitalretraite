@@ -147,7 +147,7 @@ const categories = [
       },
       {
         to: "/guide/per-vs-assurance-vie-retraite",
-        title: "PER ou assurance-vie pour la retraite : le vrai comparatif",
+        title: "PER ou assurance-vie pour la retraite : le comparatif",
         text: "Payer moins d'impôt au versement ou à la sortie, récupérer son argent, transmettre : les deux contrats comparés point par point.",
       },
       {
@@ -238,7 +238,7 @@ const categories = [
       },
       {
         to: "/guide/combien-coute-un-per",
-        title: "Combien coûte un PER, vraiment ?",
+        title: "Combien coûte un PER ?",
         text: "Tous les frais, un par un, du versement à la sortie.",
       },
       {
