@@ -132,7 +132,7 @@ export default function GuideMeilleuresFacons() {
           <ArticleJsonLd
             path="/guide/meilleures-facons-de-capitaliser-pour-sa-retraite-selon-son-profil"
             titre="Meilleures façons de capitaliser pour sa retraite : selon votre profil"
-            description="Cinq profils composites chiffrés (cadre, fonctionnaire, indépendant, proche du départ, couple) : placements à étudier, ordre de priorité, limites."
+            description="Cinq profils fictifs chiffrés (cadre, fonctionnaire, indépendant, proche du départ, couple) : placements à étudier, ordre de priorité, limites."
             publie={B.publie}
             modifie={B.modifie}
             faq={FAQ}

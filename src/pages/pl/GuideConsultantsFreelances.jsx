@@ -10,7 +10,7 @@ import meta from "./GuideConsultantsFreelances.meta.js";
 const fr = (n, d = 1) => n.toLocaleString("fr-FR", { minimumFractionDigits: d, maximumFractionDigits: d });
 
 export default function GuideConsultantsFreelances() {
-  // Exemple illustratif : chiffre d'affaires annuel de 40 000 € en micro-BNC
+  // Exemple fictif : chiffre d'affaires annuel de 40 000 € en micro-BNC
   const ca = 40000;
   const cotCipav = (ca * C.tauxMicroCipav) / 100;
   const cotNonReg = (ca * C.tauxMicroNonReglementees) / 100;

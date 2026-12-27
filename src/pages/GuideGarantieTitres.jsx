@@ -211,7 +211,7 @@ colonnes={["Compte ou plan", "Espèces", "Titres", "Point à vérifier"]}
             plafond. Si le portefeuille était réparti à parts égales entre deux établissements, chacun aurait son propre plafond.
           </Reponse>
           <p>
-            <strong>Exemple illustratif, sans lien avec un cas réel.</strong> Hypothèses : un seul titulaire, des titres
+            <strong>Exemple fictif.</strong> Hypothèses : un seul titulaire, des titres
             éligibles, aucune espèce, une indisponibilité constatée, plafond de {euros(PLAFOND_TITRES)} par établissement.
             Calcul : montant indemnisé = minimum (valeur des titres ; {euros(PLAFOND_TITRES)}), par établissement. Nous avons volontairement pris un cas extrême, où aucun titre ne pourrait être rendu.
           </p>

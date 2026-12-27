@@ -52,7 +52,7 @@ export default function GuideDeductionFiscaleSalaries() {
             Pour vos versements de 2026, ce sont les revenus de 2025 qui servent de base, après déduction des frais professionnels ({PER_PLAFOND.tauxAbattementFraisProfessionnels} % forfaitaires ou frais réels). Le plafond de la sécurité sociale retenu est aussi celui de 2025, {euros(PER_PLAFOND.pass2025)}, d'où le minimum de {euros(plancher)} et le maximum de {euros(maximum)}. Vous n'avez pas à refaire le calcul : l'administration l'indique sur l'avis d'impôt, dans la rubrique des plafonds d'épargne retraite.
           </p>
           <Tableau
-            legende="Exemple illustratif (hypothèses : revenu d'activité net de frais de l'année précédente de 60 000 €, aucune autre cotisation retraite d'entreprise)"
+            legende="Exemple fictif (hypothèses : revenu d'activité net de frais de l'année précédente de 60 000 €, aucune autre cotisation retraite d'entreprise)"
             colonnes={["Élément", "Montant"]}
             lignes={[
               ["Revenu d'activité net de frais de l'année précédente", euros(C.salaireExemple)],
@@ -73,7 +73,7 @@ export default function GuideDeductionFiscaleSalaries() {
             Reprenons le salarié de l'exemple précédent, dont l'entreprise cotise à un régime obligatoire et abonde un PER collectif. Le tableau simplifie : le BOFiP précise les montants exacts à retenir (cotisations obligatoires, part salariale, abondement) et l'ordre dans lequel ils s'imputent.
           </p>
           <Tableau
-            legende="Exemple illustratif simplifié (mêmes hypothèses de revenu que ci-dessus ; montants fictifs)"
+            legende="Exemple fictif simplifié (mêmes hypothèses de revenu que ci-dessus ; montants fictifs)"
             colonnes={["Élément", "Montant"]}
             lignes={[
               ["Plafond brut", euros(plafondBrut)],
@@ -118,7 +118,7 @@ export default function GuideDeductionFiscaleSalaries() {
             Multipliez le versement déduit par votre tranche marginale : vous avez l'économie d'impôt de l'année. Sur le même versement, elle est près de quatre fois plus forte à 41 % qu'à 11 %. Les sommes déduites seront imposées à la sortie, à un taux qui dépendra de vos revenus de retraité.
           </Reponse>
           <Tableau
-            legende={`Exemple illustratif : versement de ${euros(C.versementExemple)} entièrement déduit, sans autre revenu ni hypothèse de rendement`}
+            legende={`Exemple fictif : versement de ${euros(C.versementExemple)} entièrement déduit, sans autre revenu ni hypothèse de rendement`}
             colonnes={["Tranche marginale", "Économie d'impôt immédiate"]}
             lignes={C.tmiComparees.map((t) => [`${t} %`, euros(economie(t))])}
           />

@@ -71,7 +71,7 @@ const categories = [
       {
         to: "/guide/investir-100000-euros-pour-la-retraite",
         title: "Investir 100 000 € pour la retraite : démarche selon l'âge",
-        text: "Comment répartir 100 000 € entre PER, assurance-vie, PEA et immobilier : sept étapes et trois profils composites (45, 55 et 62 ans).",
+        text: "Comment répartir 100 000 € entre PER, assurance-vie, PEA et immobilier : sept étapes et trois profils fictifs (45, 55 et 62 ans).",
       },
     ],
   },
@@ -614,7 +614,7 @@ const categories = [
       {
         to: "/guide/rachat-trimestres-pieges-delai-amortissement-cas-chiffres",
         title: "Rachat de trimestres : 6 pièges et délai d'amortissement",
-        text: "En combien d'années un rachat est-il remboursé ? Six pièges et trois leviers comparés sur des cas chiffrés.",
+        text: "En combien d'années un rachat est-il remboursé ? Six pièges et trois solutions comparées sur des cas chiffrés.",
       },
       {
         to: "/guide/age-de-depart-retraite-trimestres-duree-assurance",
@@ -821,7 +821,7 @@ const categories = [
       {
         to: "/guide/meilleures-facons-de-capitaliser-pour-sa-retraite-selon-son-profil",
         title: "Meilleures façons de capitaliser pour sa retraite selon son profil",
-        text: "Cinq profils composites chiffrés, avec un ordre de priorité entre placements et les limites de la méthode.",
+        text: "Cinq profils fictifs chiffrés, avec un ordre de priorité entre placements et les limites de la méthode.",
       },
       {
         to: "/guide/choisir-per-assurance-vie-courtier-pea-scpi-grille-de-notation",

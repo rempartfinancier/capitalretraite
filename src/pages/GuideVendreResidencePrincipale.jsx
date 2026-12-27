@@ -278,7 +278,7 @@ export default function GuideVendreResidencePrincipale() {
           <h2 id="exemple">Exemple chiffré : deux scénarios</h2>
           <div className="note">
             <p>
-              Exemple purement illustratif, sans lien avec un cas réel. Hypothèses : résidence principale
+              Exemple fictif. Hypothèses : résidence principale
               vendue {euros(V.prixVente)}, {pctFr(V.fraisAgenceVentePct)} d'honoraires d'agence à la charge
               du vendeur, {euros(V.diagnosticsDemenagement)} de diagnostics et de déménagement, plus
               petit logement ancien acheté {euros(V.prixRachat)} avec {pctFr(V.fraisNotaireAnciennePct)} de frais

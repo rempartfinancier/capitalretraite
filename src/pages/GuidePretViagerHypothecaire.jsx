@@ -238,7 +238,7 @@ export default function GuidePretViagerHypothecaire() {
           <h2 id="exemple">Exemple chiffré : ce que devient la dette</h2>
           <div className="note">
             <p>
-              Exemple purement illustratif, sans lien avec un cas réel ni avec une offre.
+              Exemple fictif ni avec une offre.
               Hypothèses : maison de {euros(P.valeurBien)}, emprunteuse de {P.agePret} ans, prêt
               classique égal à {P.pretPctValeur} % de la valeur (dans la fourchette citée ci-dessus),
               taux annuel de {pct1(P.tauxAnnuelCapitalise)} avec capitalisation, durée de{" "}

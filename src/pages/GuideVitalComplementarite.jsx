@@ -291,7 +291,7 @@ export default function GuideVitalComplementarite() {
           <Tableau
             colonnes={["Hypothèse de pension", "Pension mensuelle", "Écart par rapport à " + euros(CIBLE), `Capital requis (${DUREE} ans, scénario ${M.libelle})`, `Effort mensuel sur ${HORIZON} ans`]}
             lignes={lignesEcart}
-            legende="Exemple illustratif, sans lien avec un cas réel. Euros constants, avant impôts et prélèvements. Calcul : capitalPourRente puis versementPourCapital."
+            legende="Exemple fictif. Euros constants, avant impôts et prélèvements. Calcul : capitalPourRente puis versementPourCapital."
           />
           <p>
             Avec un rendement réel nul, le même écart de {euros(ECART_70)} par mois exigerait {euros(capital(ECART_70, D))} de capital et {euros(effort(ECART_70, D))} d'épargne mensuelle

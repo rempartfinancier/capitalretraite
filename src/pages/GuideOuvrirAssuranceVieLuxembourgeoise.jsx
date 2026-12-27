@@ -130,7 +130,7 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
           </div>
 
           <p>
-            Prenons un cas composite, sans lien avec une personne réelle : un couple de
+            Prenons un cas fictif : un couple de
             cinquante-huit ans qui vend une entreprise familiale et dispose de {euros(capital)} à
             placer. Leur conseiller leur parle d'un contrat « au Luxembourg ». Ils veulent savoir à
             qui s'adresser, quels papiers réunir, que déclarer à l'administration, et ce que cela

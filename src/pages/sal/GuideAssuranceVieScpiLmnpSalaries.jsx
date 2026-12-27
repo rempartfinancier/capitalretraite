@@ -75,7 +75,7 @@ export default function GuideAssuranceVieScpiLmnpSalaries() {
             Prenons un contrat qui vaut {euros(av.valeurContrat)}, dont {euros(av.primes)} versés, et un retrait de {euros(av.rachat)} :
           </p>
           <Tableau
-            legende={`Exemple illustratif, ${C.maj} : rachat partiel d'un contrat de plus de ${AV_RACHAT.dureeTauxReduitAnnees} ans, personne seule, primes versées après le ${AV_RACHAT.datePivotPrimes}, prélèvements sociaux supposés non encore prélevés`}
+            legende={`Exemple fictif, ${C.maj} : rachat partiel d'un contrat de plus de ${AV_RACHAT.dureeTauxReduitAnnees} ans, personne seule, primes versées après le ${AV_RACHAT.datePivotPrimes}, prélèvements sociaux supposés non encore prélevés`}
             colonnes={["Hypothèse ou résultat", "Valeur"]}
             lignes={[
               ["Valeur du contrat / primes versées", `${euros(av.valeurContrat)} / ${euros(av.primes)}`],
@@ -98,7 +98,7 @@ export default function GuideAssuranceVieScpiLmnpSalaries() {
             L'année 2025 montre bien les deux faces du placement. Selon l'ASPIM, les SCPI ont distribué {m.tauxDistribution2025} % en moyenne, et le prix de part moyen a varié de {String(m.variationPrixPart2025).replace(".", ",")} % dans le même temps. Fin 2025, les parts en attente de retrait représentaient {m.partsEnAttente2025Md} milliard d'euros, soit {m.partsEnAttente2025Pct} % de la capitalisation . Leurs porteurs voulaient sortir et n'avaient pas encore pu. Avant de souscrire, lisez dans le document d'informations clés (DIC) de la SCPI son indicateur de risque, de 1 à {m.dicIndicateurRisqueEchelle}, et la durée de détention recommandée.
           </p>
           <Tableau
-            legende={`Exemple illustratif, ${C.maj} : effet des frais de souscription et d'une baisse du prix de part, hors loyers perçus`}
+            legende={`Exemple fictif, ${C.maj} : effet des frais de souscription et d'une baisse du prix de part, hors loyers perçus`}
             colonnes={["Hypothèse ou résultat", "Valeur"]}
             lignes={[
               ["Somme versée à la souscription", euros(sc.versement)],
@@ -120,7 +120,7 @@ export default function GuideAssuranceVieScpiLmnpSalaries() {
             Le micro-BIC est ouvert sous un seuil de recettes : {euros(V3_REG_LOCATIFS.microBicLongueDureeRevenus2026)} pour les revenus 2026 en location meublée de longue durée ou de tourisme classé, selon Service-public F32744. L'abattement est de {abattMicro} %. Au-dessus du seuil, ou si vous le demandez, le régime réel permet de déduire les charges et d'amortir le bien. Il devient intéressant quand vos charges et l'amortissement dépassent l'abattement. Un déficit ne s'impute que sur des revenus meublés non professionnels, pendant {IMMO.lmnp.deficitReportAnnees} ans. Au-delà de {euros(IMMO.lmnp.seuilRecettesLmp)} de recettes, si elles dépassent les autres revenus d'activité du foyer, vous devenez loueur professionnel (LMP), avec d'autres règles.
           </p>
           <Tableau
-            legende={`Exemple illustratif, ${C.maj} : micro-BIC, loyers de ${euros(lm.recettesAnnuelles)} par an, tranche marginale de ${lm.tmiPct} %, avant charges réelles et sans projection`}
+            legende={`Exemple fictif, ${C.maj} : micro-BIC, loyers de ${euros(lm.recettesAnnuelles)} par an, tranche marginale de ${lm.tmiPct} %, avant charges réelles et sans projection`}
             colonnes={["Hypothèse ou résultat", "Valeur"]}
             lignes={[
               ["Loyers meublés annuels", euros(lm.recettesAnnuelles)],

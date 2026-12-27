@@ -245,7 +245,7 @@ et, pour le contexte général,{" "}
             À taux de cotisation, salaires et règles inchangés, la pension moyenne évoluerait comme le ratio cotisants/retraités. C'est un calcul d'école : dans les faits, le système s'ajuste. Les projections du COR sont d'ailleurs bien moins sévères que cette simple règle de trois, comme le montre l'exemple ci-dessous.
           </Reponse>
           <p>
-            <strong>Exemple illustratif, sans lien avec un cas réel.</strong> Prenons une pension de{" "}
+            <strong>Exemple fictif.</strong> Prenons une pension de{" "}
             {euros(PENSION_ILLUSTRATIVE)} par mois. Si le ratio passait de {dec(C[2025])} à {dec(C[2070])} sans aucun
             ajustement, la pension équilibrée par les mêmes cotisations serait multipliée par {dec(facteurRatio, 2)}{" "}
             ({dec(C[2070])} / {dec(C[2025])}), soit environ {euros(pensionSiRienNeBouge)} par mois, une baisse d'environ{" "}
@@ -284,7 +284,7 @@ colonnes={["Option", "Effet recherché", "Limite ou contrepartie"]}
             Le ratio ne vous dira pas combien épargner, mais il donne une raison de ne pas dépendre d'un seul revenu. Votre épargne ne repose pas sur le nombre de cotisants. Elle dépend des marchés, de l'inflation, des frais et de votre durée de vie. Les deux se complètent.
           </Reponse>
           <p>
-            <strong>Exemple illustratif, sans lien avec un cas réel.</strong> Une personne perçoit un revenu d'activité de {euros(REVENU_ILLUSTRATIF)} par mois. Avec la pension relative du COR, la pension moyenne
+            <strong>Exemple fictif.</strong> Une personne perçoit un revenu d'activité de {euros(REVENU_ILLUSTRATIF)} par mois. Avec la pension relative du COR, la pension moyenne
             correspondante serait de {euros(pensionRel2025)} par mois à {pct(P[2025])} du revenu, et de{" "}
             {euros(pensionRel2070)} par mois à {pct(P[2070])}, soit un écart de {euros(ecart)} par mois en euros
             constants. Ce chiffre vient de deux moyennes : votre propre pension sera différente.

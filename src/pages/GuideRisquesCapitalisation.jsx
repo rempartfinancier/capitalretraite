@@ -162,7 +162,7 @@ export default function GuideRisquesCapitalisation() {
             ne participeront pas au rebond.
           </p>
           <p>
-            <strong>Exemple illustratif, sans lien avec un cas réel.</strong> Un capital de {euros(CAP)}, un
+            <strong>Exemple fictif.</strong> Un capital de {euros(CAP)}, un
             retrait fixe de {euros(RETRAIT)} par an, non revalorisé, en début d'année, puis le rendement de l'année.
             Deux séquences de dix rendements annuels nominaux, purement illustratives et non historiques : mêmes valeurs,
             ordre inversé, donc même moyenne arithmétique ({pct(CALCULS_RISQUES.moyenne)} par an).
@@ -245,7 +245,7 @@ Prendre moins de risque de marché réduit aussi, en général, le rendement att
             Les frais sont soustraits du rendement réel.
           </Reponse>
           <p>
-            <strong>Exemple illustratif, sans lien avec un cas réel.</strong> Hypothèses : versement de{" "}
+            <strong>Exemple fictif.</strong> Hypothèses : versement de{" "}
             {euros(REF)} par mois pendant {DUREE} ans (total versé : {euros(totalVerse)}), rendement brut de {pct(BRUT)} par
             an avant inflation, inflation de {pct(INFL)}, soit environ {pct(r1(((1 + BRUT / 100) / (1 + INFL / 100) - 1) * 100))} de
             rendement réel avant frais, et trois niveaux de frais annuels totaux (contrat, supports, mandat éventuel). On soustrait simplement les frais de ce rendement réel, ce qui est une approximation.

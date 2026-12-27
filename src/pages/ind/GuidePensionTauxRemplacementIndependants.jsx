@@ -8,7 +8,7 @@ import meta from "./GuidePensionTauxRemplacementIndependants.meta.js";
 const nb = (n) => Math.round(n).toLocaleString("fr-FR");
 const dec1 = (n) => n.toLocaleString("fr-FR", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 
-// Exemple illustratif : valeurs dérivées des paramètres officiels 2026 et de l'hypothèse de revenu affichée dans la page.
+// Exemple fictif : valeurs dérivées des paramètres officiels 2026 et de l'hypothèse de revenu affichée dans la page.
 const annees = C.exempleTrimestres / 4;
 const ram = Math.min(C.exempleRevenuAnnuel, C.plafondRam);
 const baseMois = (ram * (C.tauxPlein / 100) * (C.exempleTrimestres / C.dureeRequise)) / 12;

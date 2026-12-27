@@ -10,7 +10,7 @@ const pct = (n) => n.toLocaleString("fr-FR", { maximumFractionDigits: 2 }) + " %
 const [ageA, seulA] = C.bareme[0];
 const [ageB, seulB] = C.bareme[3];
 
-// Exemple illustratif : décote évitée par un rachat de trimestres « seuls »
+// Exemple fictif : décote évitée par un rachat de trimestres « seuls »
 const E = C.exemple;
 const ligneExemple = C.bareme.find(([a]) => a === E.age);
 const coutTotal = ligneExemple[1] * E.trimestres;

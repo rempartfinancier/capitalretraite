@@ -6,7 +6,7 @@ import { PER_PLAFOND as PP, REGIME_GENERAL as RG, V4_RACHAT_TRIMESTRES as R, eur
 import { SAL_S12 as C } from "../../components/hypotheses-sal.js";
 import meta from "./GuideRachatTrimestresSalaries.meta.js";
 
-// Exemple illustratif (hypothèses affichées dans la page) : aucun tarif réel, aucun rendement.
+// Exemple fictif (hypothèses affichées dans la page) : aucun tarif réel, aucun rendement.
 const economieFiscale = (C.devisFictifExemple * (100 - PP.tauxAbattementFraisProfessionnels) * C.tmiExemple) / 10000;
 // Décote du régime général par trimestre manquant : valeur retenue pour l'exemple (à reconfirmer sur Service-public, fiche F14043).
 const DECOTE_TRIMESTRE_PCT = 0.625;

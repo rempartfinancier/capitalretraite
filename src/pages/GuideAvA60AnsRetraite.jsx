@@ -323,7 +323,7 @@ export default function GuideAvA60AnsRetraite() {
           </p>
           <div className="note">
             <p>
-              Exemple illustratif, sans lien avec un cas réel : un contrat ouvert avec{" "}
+              Exemple fictif : un contrat ouvert avec{" "}
               {euros(versement)} de primes vaut {euros(valeurContrat)}, soit {euros(gainsContrat)} de
               gains (hypothèse de calcul). Le titulaire, seul, rachète{" "}
               {euros(rachat)}. Ce rachat contient {euros(rachat)} × {euros(gainsContrat)} ÷{" "}

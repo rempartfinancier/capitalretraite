@@ -93,7 +93,7 @@ export default function GuideRachatsProgrammesAv() {
           </div>
 
           <p>
-            Prenons un exemple composite, qui ne correspond à aucun cas réel. Hélène, 64 ans, vient de
+            Prenons un exemple fictif. Hélène, 64 ans, vient de
             prendre sa retraite. Elle détient un contrat d'assurance-vie de{" "}
             {euros(valeur)}, ouvert depuis plus de {duree} ans, dont les primes non remboursées
             s'élèvent à {euros(primes)}. Sa pension couvre la plus grande partie de ses dépenses, mais

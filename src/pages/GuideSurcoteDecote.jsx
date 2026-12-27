@@ -12,7 +12,7 @@ const decoteMaximalePct =
   REGIME_GENERAL.decoteParTrimestre * REGIME_GENERAL.decotePlafondTrimestres;
 
 export default function GuideSurcoteDecote() {
-  // Exemple illustratif : trimestres manquants / trimestres travaillés en plus.
+  // Exemple fictif : trimestres manquants / trimestres travaillés en plus.
   const trimestresManquantsExemple = 6;
   const trimestresSurcoteExemple = 8;
 

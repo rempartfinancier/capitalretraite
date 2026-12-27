@@ -345,7 +345,7 @@ colonnes={["Option", "Effet attendu", "Contrepartie"]}
           </Reponse>
           <div className="note">
             <p>
-              Exemple illustratif, sans lien avec un cas réel. Hypothèses : complément visé de{" "}
+              Exemple fictif. Hypothèses : complément visé de{" "}
               {euros(COMPLEMENT)} par mois en euros constants (pouvoir d'achat d'aujourd'hui) ;
               versé de {AGE_DEPART} ans pendant {DUREE} ans ; épargne débutée à {AGE_DEBUT} ans, versements
               mensuels constants pendant {ANNEES_EPARGNE} ans ; rendement réel net de frais et

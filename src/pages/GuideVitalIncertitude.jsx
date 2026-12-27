@@ -270,7 +270,7 @@ colonnes={["Paramètre", "Ce qui est fixé aujourd'hui", "Précédent connu", "O
             environ {euros(cas10.capM)} au départ, soit {euros(cas10.effort)} d'épargne mensuelle pendant {HORIZON} ans. Ce rendement n'est pas garanti.
           </Reponse>
           <p>
-            <strong>Exemple illustratif, sans lien avec un cas réel.</strong> Nous partons de la pension moyenne de droit
+            <strong>Exemple fictif.</strong> Nous partons de la pension moyenne de droit
             direct ({euros(PENSION)} bruts par mois, DREES 2026). Nous supposons que la pension réellement versée est
             inférieure de {ECARTS.map((e) => pct(e)).join(", ").replace(/, ([^,]*)$/, " ou $1")} à celle que vous attendiez, par exemple à
             cause d'une durée plus longue, d'un âge décalé ou d'une indexation plus faible. Nous calculons le capital à

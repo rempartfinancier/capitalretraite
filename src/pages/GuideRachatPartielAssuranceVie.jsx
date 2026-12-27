@@ -192,7 +192,7 @@ export default function GuideRachatPartielAssuranceVie() {
             notion que les relevés n'expliquent presque jamais, la part de gains.
           </p>
           <p>
-            Imaginons une cadre de 63 ans (profil illustratif, sans lien avec un cas réel) qui prépare son
+            Imaginons une cadre de 63 ans (profil fictif) qui prépare son
             départ et veut compléter sa pension par des retraits réguliers sur un contrat ouvert il y a
             une dizaine d'années. Elle veut savoir une chose : sur ce qu'elle retire, combien lui
             restera-t-il ?
@@ -225,7 +225,7 @@ export default function GuideRachatPartielAssuranceVie() {
                 <tr>
                   <th>Étape</th>
                   <th>Calcul</th>
-                  <th>Exemple illustratif</th>
+                  <th>Exemple fictif</th>
                 </tr>
               </thead>
               <tbody>

@@ -10,7 +10,7 @@ import meta from "./GuideArtisans.meta.js";
 const dec = (n, d = 2) => n.toLocaleString("fr-FR", { minimumFractionDigits: d, maximumFractionDigits: d });
 const eur2 = (n) => `${dec(n, 3).replace(/0$/, "")} €`;
 
-// Exemple illustratif : revenu constant, aucune revalorisation, carrière complète (hypothèses affichées dans la page).
+// Exemple fictif : revenu constant, aucune revalorisation, carrière complète (hypothèses affichées dans la page).
 const REVENU = 35000;
 const cotisBase = REVENU * (C.tauxBase / 100);
 const cotisRci = REVENU * (C.tauxRci1 / 100);

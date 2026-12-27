@@ -162,7 +162,7 @@ export default function GuideAvApres8Ans() {
             part de gains, une rente sur une fraction forfaitaire de son montant.
           </p>
           <p>
-            Pour comparer les deux, nous prenons un profil illustratif, sans lien avec un cas réel :
+            Pour comparer les deux, nous prenons un profil fictif :
             une personne seule proche de la retraite, dont le contrat ouvert il y a une dizaine
             d'années doit compléter la pension. Sous quelle forme récupérer l'argent, et avec quel
             impôt ? Les calculs sont à refaire avec vos chiffres.

@@ -123,7 +123,7 @@ export default function GuideTransfererAssuranceVie() {
           </div>
 
           <p>
-            Prenons Marc, 58 ans, un profil composite sans lien avec une personne réelle. Il
+            Prenons Marc, 58 ans, un profil fictif. Il
             détient depuis dix ans un contrat bancaire dont les frais lui paraissent élevés et
             dont le fonds en euros rapporte peu. Il a repéré un contrat en ligne moins cher et
             voudrait y « transférer » son épargne, comme on change d'opérateur téléphonique.

@@ -25,7 +25,7 @@ const nb = (n) => n.toLocaleString("fr-FR");
 export default function ComparatifCaisses() {
   const pass = PER_PLAFOND.pass2026;
   const rev = C.exempleRevenu;
-  // Exemple illustratif : cotisation complémentaire 2026 pour un revenu net de référence
+  // Exemple fictif : cotisation complémentaire 2026 pour un revenu net de référence
   const exCarmf = (rev * S01.complementaire.taux) / 100;
   const exCipav = (pass * S03.complementaire.taux1) / 100 + ((rev - pass) * S03.complementaire.taux2) / 100;
   const exCavom = (rev * S08.cavom.complementaireLiberal) / 100;
