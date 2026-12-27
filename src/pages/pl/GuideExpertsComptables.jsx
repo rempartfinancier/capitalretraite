@@ -58,7 +58,7 @@ export default function GuideExpertsComptables() {
             La CAVEC gère toute la retraite obligatoire des experts-comptables et des commissaires aux comptes. La complémentaire en points et la prévoyance invalidité-décès lui sont propres. Le régime de base, lui, relève de la CNAVPL et suit les mêmes règles pour tous les libéraux ; la CAVEC s'en occupe pour ses affiliés.
           </Reponse>
           <p>
-            La caisse compte environ 22 000 cotisants et plus de 11 000 retraités, d'après les chiffres clés de son site, qui ne sont pas datés. Nous n'avons pas trouvé de pension moyenne dans ses publications. Pour la comparer aux autres caisses, voir le <LienPL slug="comparatif-caisses-retraite-liberaux" />.
+            La caisse compte environ 22 000 cotisants et plus de 11 000 retraités, d'après les chiffres clés de son site, qui ne sont pas datés. Nous n'avons pas trouvé de pension moyenne dans ses publications. Pour la comparer aux autres caisses, voir le <LienPL slug="comparatif-caisses-retraite-liberaux">comparatif des caisses de retraite des libéraux</LienPL>.
           </p>
 
           <h2 id="base">Combien rapporte le régime de base ?</h2>

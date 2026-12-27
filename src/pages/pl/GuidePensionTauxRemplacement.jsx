@@ -100,7 +100,7 @@ export default function GuidePensionTauxRemplacement() {
             legende="Pensions de base et complémentaires, scénario de référence du COR (juin 2026), hors situation individuelle. Source : COR, rapport annuel de juin 2026, tableau 3.3."
           />
           <p>
-            Deux enseignements prudents. Le taux du médecin progresse fortement quand le départ est repoussé, parce que la pension est alors calculée sur une carrière complète sans décote. Et le taux de remplacement n'est pas une valeur unique : il varie avec l'âge de départ, le niveau de revenu et la caisse. Le COR ne publie pas, dans les documents consultés, de taux pour les libéraux autres que le médecin ; aucun taux n'est donc avancé ici pour d'autres professions. Ce cas type ne vaut que pour une carrière complète, des hypothèses de revenus et des règles de cotisation données : un avocat, un infirmier, un architecte ou un consultant relèvent de caisses aux règles différentes. Pour ces profils, voir le <LienPL slug="comparatif-caisses-retraite-liberaux" />.
+            Deux enseignements prudents. Le taux du médecin progresse fortement quand le départ est repoussé, parce que la pension est alors calculée sur une carrière complète sans décote. Et le taux de remplacement n'est pas une valeur unique : il varie avec l'âge de départ, le niveau de revenu et la caisse. Le COR ne publie pas, dans les documents consultés, de taux pour les libéraux autres que le médecin ; aucun taux n'est donc avancé ici pour d'autres professions. Ce cas type ne vaut que pour une carrière complète, des hypothèses de revenus et des règles de cotisation données : un avocat, un infirmier, un architecte ou un consultant relèvent de caisses aux règles différentes. Pour ces profils, voir le <LienPL slug="comparatif-caisses-retraite-liberaux">comparatif des caisses de retraite des libéraux</LienPL>.
           </p>
 
           <h2 id="estimer">Comment estimer sa pension de libéral ?</h2>
@@ -160,7 +160,7 @@ export default function GuidePensionTauxRemplacement() {
               <strong>Poursuivre une activité</strong> : voir <LienPL slug="cumul-emploi-retraite-liberal" />, dont les règles varient selon les caisses.
             </li>
             <li>
-              <strong>Épargne retraite et enveloppes</strong> : le <LienPL slug="per-madelin-liberaux" /> et le <LienPL slug="comparatif-per-assurance-vie-scpi-liberaux" /> présentent les mécanismes, leurs avantages fiscaux éventuels, leurs contraintes de blocage et leurs risques. Tout placement peut entraîner une perte en capital.
+              <strong>Épargne retraite et enveloppes</strong> : le <LienPL slug="per-madelin-liberaux" /> et le <LienPL slug="comparatif-per-assurance-vie-scpi-liberaux">comparatif PER, assurance-vie, SCPI et LMNP</LienPL> présentent les mécanismes, leurs avantages fiscaux éventuels, leurs contraintes de blocage et leurs risques. Tout placement peut entraîner une perte en capital.
             </li>
             <li>
               <strong>Faire le point</strong> : un échange de cadrage permet de situer sa pension estimée, son horizon et ses contraintes, voir <LienPL slug="offre-bilan-retraite-professions-liberales" />.

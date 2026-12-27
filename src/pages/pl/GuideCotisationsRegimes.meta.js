@@ -6,7 +6,7 @@ export default {
     "Comment se calculent les cotisations retraite d'un libéral en 2026 : régime de base CNAVPL, complémentaire de la caisse, ASV et invalidité-décès.",
   label: "Cotisations retraite d'un libéral : base, complémentaire, ASV",
   resume:
-    "L'architecture des régimes de retraite des libéraux (base CNAVPL, complémentaire, ASV, invalidité-décès) et la façon dont cotisations et droits se calculent.",
+    "Base CNAVPL, complémentaire, ASV, invalidité-décès : à quoi sert chaque cotisation d'un libéral et comment les droits se calculent.",
   datePublished: "2026-12-05",
   faq: [
     {
@@ -35,11 +35,11 @@ export default {
     },
     {
       q: "Le régime complémentaire pèse-t-il beaucoup dans la pension d'un libéral ?",
-      a: "D'après la CNAVPL, les régimes complémentaires représentent environ 70 % du montant des pensions versées aux libéraux. Leur poids dépend toutefois des caisses et des niveaux de revenu : la part de chaque étage se vérifie sur le relevé de points de la caisse concernée.",
+      a: "D'après la CNAVPL, les régimes complémentaires représentent environ 70 % du montant des pensions versées aux libéraux. Leur poids dépend de la caisse et du revenu : votre relevé de points vous donnera la part de chaque régime.",
     },
     {
       q: "Où trouver les cotisations exactes de ma caisse pour l'année en cours ?",
-      a: "Sur le site officiel de la section professionnelle concernée (par exemple CARMF, CARCDSF, CARPIMKO, CIPAV, CNBF) et sur la fiche de la CNAVPL pour le régime de base. Les barèmes sont révisés chaque année : seul le barème de l'année en cours fait foi.",
+      a: "Sur le site officiel de la section professionnelle concernée (par exemple CARMF, CARCDSF, CARPIMKO, CIPAV, CNBF) et sur la fiche de la CNAVPL pour le régime de base. Les barèmes changent chaque année : vérifiez la date de celui que vous lisez.",
     },
   ],
 };

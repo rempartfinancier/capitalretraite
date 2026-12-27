@@ -63,7 +63,7 @@ export default function GuideConsultantsFreelances() {
             <li>guides-conférenciers.</li>
           </ul>
           <p>
-            Un ingénieur-conseil est donc à la CIPAV, un consultant en stratégie ou un développeur freelance en règle générale n'y est pas. Si vous mêlez deux activités, ou si la vôtre est ambiguë, posez la question à l'Urssaf ou à la CIPAV. Et si vous relevez bien de la CIPAV, notre guide sur la <LienPL slug="architectes-retraite-cipav" /> vous sera plus utile que celui-ci.
+            Un ingénieur-conseil est donc à la CIPAV, un consultant en stratégie ou un développeur freelance en règle générale n'y est pas. Si vous mêlez deux activités, ou si la vôtre est ambiguë, posez la question à l'Urssaf ou à la CIPAV. Et si vous relevez bien de la CIPAV, notre guide sur la <LienPL slug="architectes-retraite-cipav">retraite d\'un architecte libéral</LienPL> vous sera plus utile que celui-ci.
           </p>
 
           <h2 id="micro">Micro-BNC : ce que vous payez en 2026</h2>

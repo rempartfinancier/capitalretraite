@@ -45,7 +45,7 @@ export default function GuideNotairesOfficiers() {
             Un notaire titulaire relève de la CPRN, la Caisse de prévoyance et de retraite des notaires. Les commissaires de justice, anciens huissiers, les commissaires-priseurs, les greffiers de tribunaux de commerce, les administrateurs et mandataires judiciaires relèvent de la CAVOM. Les clercs et employés de notaire, eux, sont salariés et dépendent de la CRPCEN.
           </Reponse>
           <p>
-            Le notaire a donc un seul interlocuteur pour sa retraite et sa prévoyance. La CRPCEN, elle, ne concerne que les salariés des offices : si vous avez été clerc avant de vous installer, demandez-lui directement ce que ces années vous donnent, car nous ne détaillons pas ses règles. Pour situer la CPRN et la CAVOM parmi les autres caisses, voir le <LienPL slug="comparatif-caisses-retraite-liberaux" />.
+            Le notaire a donc un seul interlocuteur pour sa retraite et sa prévoyance. La CRPCEN, elle, ne concerne que les salariés des offices : si vous avez été clerc avant de vous installer, demandez-lui directement ce que ces années vous donnent, car nous ne détaillons pas ses règles. Pour situer la CPRN et la CAVOM parmi les autres caisses, voir le <LienPL slug="comparatif-caisses-retraite-liberaux">comparatif des caisses de retraite des libéraux</LienPL>.
           </p>
           <Tableau
             legende="Qui cotise où (sources : CPRN et CAVOM, 2026)"

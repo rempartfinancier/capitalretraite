@@ -41,7 +41,7 @@ export default function ComparatifCaisses() {
       <section className="section">
         <div className="container prose">
           <EnBref>
-            Les libéraux n'ont pas une caisse mais dix, une par profession ou groupe de professions. Presque toutes partagent le même régime de base ({pc(S13.tauxT1)} jusqu'à 1 PASS puis {pc(S13.tauxT2)} jusqu'à {S13.multiplePassT2} PASS en {S13.annee}, selon la CNAVPL) ; c'est le régime complémentaire, l'ASV et la prévoyance qui diffèrent. L'affiliation découle de la profession : il s'agit de comprendre les écarts, pas de choisir une caisse.
+            Ce guide compare dix caisses de libéraux, une par profession ou groupe de professions. Presque toutes partagent le même régime de base ({pc(S13.tauxT1)} jusqu'à 1 PASS puis {pc(S13.tauxT2)} jusqu'à {S13.multiplePassT2} PASS en {S13.annee}, selon la CNAVPL). Le complémentaire, l'ASV et la prévoyance, eux, changent de l'une à l'autre. Vous ne choisissez pas la vôtre : elle dépend de votre profession.
           </EnBref>
           <Sommaire
             items={[
@@ -53,7 +53,7 @@ export default function ComparatifCaisses() {
               ["prevoyance", "Que couvre l'invalidité-décès selon la caisse ?"],
               ["age", "Comment l'âge de départ varie-t-il selon la caisse ?"],
               ["choix", "Peut-on choisir ou changer de caisse ?"],
-              ["exemple", "Un même revenu, des logiques de cotisation différentes"],
+              ["exemple", "Exemple : ce que cotise un même revenu selon la caisse"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
@@ -65,7 +65,7 @@ export default function ComparatifCaisses() {
 
           <h2 id="caisses">Quelles sont les caisses de retraite des professions libérales ?</h2>
           <Reponse>
-            Chaque profession libérale réglementée relève d'une caisse : la CARMF pour les médecins, la CNBF pour les avocats, la Cipav pour les architectes et d'autres professions, la CAVEC pour les experts-comptables, la CARPIMKO pour les auxiliaires médicaux, puis la CAVP, la CARPV, la CPRN, la CAVOM et la CARCDSF. Le tableau situe chacune.
+            Chaque profession libérale réglementée relève d'une caisse : la CARMF pour les médecins, la CNBF pour les avocats, la Cipav pour les architectes et d'autres professions, la CAVEC pour les experts-comptables, la CARPIMKO pour les auxiliaires médicaux, puis la CAVP, la CARPV, la CPRN, la CAVOM et la CARCDSF. Retrouvez la vôtre dans le tableau.
           </Reponse>
           <Tableau
             colonnes={["Caisse", "Professions couvertes", "Guide détaillé", "Site officiel"]}
@@ -78,7 +78,7 @@ export default function ComparatifCaisses() {
             legende="Caisses de retraite des professions libérales, périmètre et sites officiels (consultés en décembre 2026). Contacts, adresses et espaces personnels : voir le site de chaque caisse."
           />
           <p>
-            Les régimes gérés ne sont pas les mêmes partout : la CARMF et la CARPIMKO gèrent un ASV pour les conventionnés, la CARCDSF une PCV, la CAVP un régime de prestations complémentaires pour les biologistes conventionnés, tandis que la CAVEC, la CARPV, la Cipav, la CPRN et la CAVOM s'en tiennent à la base, au complémentaire et à la prévoyance. L'architecture générale est détaillée dans <LienPL slug="cotisations-retraite-liberaux-regimes" />.
+            Les régimes gérés ne sont pas les mêmes partout : la CARMF et la CARPIMKO gèrent un ASV pour les conventionnés, la CARCDSF une PCV, la CAVP un régime de prestations complémentaires pour les biologistes conventionnés, tandis que la CAVEC, la CARPV, la Cipav, la CPRN et la CAVOM s'en tiennent à la base, au complémentaire et à la prévoyance. Le rôle de chaque régime est expliqué dans notre guide sur les <LienPL slug="cotisations-retraite-liberaux-regimes">cotisations retraite d'un libéral</LienPL>.
           </p>
 
           <h2 id="base">Que partagent toutes ces caisses : le régime de base ?</h2>
@@ -102,15 +102,15 @@ export default function ComparatifCaisses() {
             legende={`Régime de base en ${S13.annee} : chaque caisse publie ses propres seuils et minima ; leur présentation diffère d'une caisse à l'autre (sources : CNAVPL et pages officielles des caisses).`}
           />
           <p>
-            Les cotisations minimales et forfaits du tableau ne sont pas strictement comparables : chaque caisse publie ses propres seuils d'assiette et sa propre présentation, si bien que des écarts de quelques dizaines d'euros peuvent s'expliquer par des définitions différentes plutôt que par une règle plus favorable. Le montant exact à payer figure sur l'appel de cotisation de la caisse. De même, le nombre maximal de points acquis dans le régime de base n'est pas affiché pour toutes les caisses : seul le plafond de la CPRN est cité ici, les autres se lisent sur leurs pages officielles.
+            Ne vous arrêtez pas aux écarts de quelques dizaines d'euros entre les minima : ils viennent le plus souvent de définitions différentes, chaque caisse publiant ses propres seuils d'assiette. Le montant que vous devez figure sur votre appel de cotisation. Le nombre maximal de points du régime de base n'est donné ici que pour la CPRN ; pour les autres caisses, il se lit sur leurs pages officielles.
           </p>
           <p>
-            Les droits du régime de base s'expriment en points et en trimestres validés : en {S13.annee}, un trimestre est validé à partir de {euros(S04.base.revenuTrimestre)} de revenu net d'activité (selon la CAVEC et la CARPV). Le mécanisme de calcul est expliqué dans <LienPL slug="cotisations-retraite-liberaux-regimes" />, et les possibilités de rachat dans <LienPL slug="rachat-trimestres-points-liberaux" />.
+            Les droits du régime de base s'expriment en points et en trimestres validés : en {S13.annee}, un trimestre est validé à partir de {euros(S04.base.revenuTrimestre)} de revenu net d'activité (selon la CAVEC et la CARPV). Le calcul est expliqué dans le guide des <LienPL slug="cotisations-retraite-liberaux-regimes">cotisations retraite d'un libéral</LienPL>. S'il vous manque des trimestres, voyez le <LienPL slug="rachat-trimestres-points-liberaux">rachat de trimestres et de points</LienPL>.
           </p>
 
           <h2 id="complementaire">Pourquoi les régimes complémentaires diffèrent-ils autant ?</h2>
           <Reponse>
-            Chaque caisse fixe librement son régime complémentaire : pourcentage du revenu, classes forfaitaires, tranches, ou mélange de répartition et de capitalisation. Les cotisations appelées varient donc dans de fortes proportions pour un même revenu, sans que cela dise quoi que ce soit de la pension finale, qui dépend des points acquis, de leur prix et de leur valeur de service.
+            Chaque caisse fixe librement son régime complémentaire : pourcentage du revenu, classes forfaitaires, tranches, ou mélange de répartition et de capitalisation. Pour un même revenu, les cotisations varient donc beaucoup d'une caisse à l'autre. Cela ne dit rien de la pension finale, qui dépend des points acquis, de leur prix et de leur valeur de service.
           </Reponse>
           <Tableau
             colonnes={["Caisse", "Mécanisme de cotisation complémentaire 2026"]}
@@ -129,12 +129,12 @@ export default function ComparatifCaisses() {
             legende="Régime complémentaire des caisses en 2026 (pages officielles des caisses, consultées en décembre 2026). Les assiettes (revenus de l'année N-1 ou N-2) varient selon la caisse."
           />
           <p>
-            Ces écarts reflètent des histoires et des équilibres démographiques propres à chaque profession. Ils n'indiquent ni une caisse plus généreuse ni une moins bien gérée : une cotisation plus élevée finance aussi un nombre de points différent, valorisé différemment. Pour chiffrer sa situation, voir le guide de sa profession, par exemple <LienPL slug="medecins-retraite-carmf" />, <LienPL slug="avocats-retraite-cnbf" /> ou <LienPL slug="architectes-retraite-cipav" />.
+            Chaque profession a son histoire et sa démographie, d'où ces écarts. Une caisse qui appelle davantage n'est ni plus généreuse ni moins bien gérée : la cotisation achète un autre nombre de points, qui n'ont pas la même valeur. Pour chiffrer votre cas, partez du guide de votre profession, par exemple <LienPL slug="medecins-retraite-carmf">médecin</LienPL>, <LienPL slug="avocats-retraite-cnbf">avocat</LienPL> ou <LienPL slug="architectes-retraite-cipav">architecte</LienPL>.
           </p>
 
           <h2 id="point">Peut-on comparer les valeurs de point d'une caisse à l'autre ?</h2>
           <Reponse>
-            Non, pas directement. Un point n'a pas la même valeur d'une caisse à l'autre : le prix d'achat et la valeur de service sont fixés indépendamment, avec des écarts qui vont de moins de deux euros à plusieurs dizaines d'euros par point. Seul le rapport entre la cotisation versée et la pension acquise, caisse par caisse, est significatif.
+            Non, pas directement. Chaque caisse fixe le prix d'achat et la valeur de service de son point, qui vont de moins de deux euros à plusieurs dizaines d'euros. Un point cher n'est donc pas un bon point en soi. Regardez plutôt, dans votre caisse, la pension que vous rapporte chaque euro cotisé.
           </Reponse>
           <Tableau
             colonnes={["Caisse", "Valeur de service du point complémentaire 2026", "Prix d'achat 2026 (si publié dans nos guides)"]}
@@ -151,7 +151,7 @@ export default function ComparatifCaisses() {
             legende="Valeurs de point au 1er janvier 2026 (pages officielles des caisses). Chiffres non comparables entre eux : chaque point a sa propre définition. Valeurs non reprises ici : voir le guide de la caisse concernée."
           />
           <p>
-            Pour le régime de base, en revanche, le point est commun à la plupart des caisses : {eur(S13.valeurPoint2026, 4)} au 1er janvier {S13.annee} (CNAVPL). La façon dont cotisations et points se transforment en pension est décrite dans <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />.
+            Pour le régime de base, en revanche, le point est commun à la plupart des caisses : {eur(S13.valeurPoint2026, 4)} au 1er janvier {S13.annee} (CNAVPL). Pour passer des points à une pension, suivez notre guide <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />.
           </p>
 
           <h2 id="asv">Quelles professions ont un ASV ou une PCV ?</h2>
@@ -169,7 +169,7 @@ export default function ComparatifCaisses() {
             legende="ASV et PCV : régimes propres aux professionnels de santé conventionnés (pages officielles des caisses, 2026). Aucun équivalent à la CNBF, la CAVEC, la Cipav, la CARPV, la CPRN ou la CAVOM."
           />
           <p>
-            Ces régimes sont cités dans <LienPL slug="infirmiers-kines-retraite-carpimko" />, <LienPL slug="dentistes-sages-femmes-retraite-carcdsf" /> et <LienPL slug="pharmaciens-retraite-cavp" />. Le statut conventionné conditionne le droit à ces prestations : il se vérifie auprès de la caisse.
+            Ces régimes sont présentés dans les guides <LienPL slug="infirmiers-kines-retraite-carpimko">infirmiers et kinés</LienPL>, <LienPL slug="dentistes-sages-femmes-retraite-carcdsf">dentistes et sages-femmes</LienPL> et <LienPL slug="pharmaciens-retraite-cavp">pharmaciens</LienPL>. Sans conventionnement, pas de droit à ces prestations : vérifiez le vôtre auprès de la caisse.
           </p>
 
           <h2 id="prevoyance">Que couvre l'invalidité-décès selon la caisse ?</h2>
@@ -193,7 +193,7 @@ export default function ComparatifCaisses() {
             legende="Invalidité-décès des caisses (pages officielles, 2026 sauf mention contraire)."
           />
           <p>
-            Les niveaux de garantie et les conditions de déclenchement se vérifient auprès de chaque caisse ; la place de la prévoyance dans l'ensemble est abordée dans <LienPL slug="cotisations-retraite-liberaux-regimes" />.
+            Lisez les conditions de votre caisse avant de vous croire couvert : certaines rentes ne se déclenchent qu'à un taux d'invalidité élevé. La place de la prévoyance dans l'ensemble est expliquée dans le guide des <LienPL slug="cotisations-retraite-liberaux-regimes">cotisations retraite d'un libéral</LienPL>.
           </p>
 
           <h2 id="age">Comment l'âge de départ varie-t-il selon la caisse ?</h2>
@@ -217,20 +217,20 @@ export default function ComparatifCaisses() {
             legende="Règles de départ et ajustements publiés par les caisses (pages officielles, 2026). La CNBF indique ici ses règles de base, régime propre."
           />
           <p>
-            Ces règles pouvant évoluer, chaque caisse reste la référence ; les règles de complémentaire de la CARPIMKO et de la CNBF ne sont pas détaillées dans le tableau, d'où les renvois vers leurs guides. Pour situer l'ensemble de l'espace, voir la page <Link to="/professions-liberales">Retraite des professions libérales</Link>. Pour la mécanique de décote et de surcote, voir le <Link to="/guide/surcote-decote-retraite">guide sur la surcote et la décote</Link> ; pour travailler après la liquidation, <LienPL slug="cumul-emploi-retraite-liberal" />.
+            Pour la complémentaire de la CARPIMKO et de la CNBF, reportez-vous à leurs guides, accessibles depuis la page <Link to="/professions-liberales">Retraite des professions libérales</Link>. Ces règles changent : vérifiez-les auprès de votre caisse avant de fixer une date. Voir aussi notre <Link to="/guide/surcote-decote-retraite">guide sur la surcote et la décote</Link> et, si vous comptez travailler après votre départ, le <LienPL slug="cumul-emploi-retraite-liberal">cumul emploi-retraite d'un libéral</LienPL>.
           </p>
 
           <h2 id="choix">Peut-on choisir ou changer de caisse ?</h2>
           <Reponse>
-            En principe, non : l'affiliation découle de la profession exercée et non d'une préférence. Un libéral dont l'activité n'est pas rattachée à une caisse de profession réglementée relève du régime général des indépendants. Les règles d'affiliation se vérifient auprès de la CNAVPL ou de la caisse concernée ; il ne s'agit pas d'un levier d'optimisation.
+            En principe, non : votre profession détermine votre caisse, et on n'en change pas pour cotiser moins. Un libéral dont l'activité n'est pas rattachée à une caisse de profession réglementée relève du régime général des indépendants. En cas de doute, demandez à la CNAVPL ou à la caisse concernée.
           </Reponse>
           <p>
-            Le cas fréquent est celui des consultants, formateurs ou freelances, dont le rattachement à la Cipav ou au régime général dépend de l'activité exacte : voir <LienPL slug="consultants-freelances-retraite-cipav" />. Le choix de l'exercice en société (SELARL, SASU) peut modifier la base de cotisation sans changer de caisse : voir <LienPL slug="societe-exercice-selarl-sasu-retraite" />.
+            Les consultants, formateurs et freelances sont ceux qui se posent le plus souvent la question : selon leur activité exacte, ils relèvent de la Cipav ou du régime général (voir <LienPL slug="consultants-freelances-retraite-cipav">le guide des consultants et freelances</LienPL>). Exercer en société (SELARL, SASU) peut modifier la base de cotisation sans changer de caisse : voir <LienPL slug="societe-exercice-selarl-sasu-retraite" />.
           </p>
 
-          <h2 id="exemple">Un même revenu, des logiques de cotisation différentes</h2>
+          <h2 id="exemple">Exemple : ce que cotise un même revenu selon la caisse</h2>
           <Reponse>
-            Pour un même revenu net de {euros(rev)}, la cotisation complémentaire 2026 varie de plusieurs milliers d'euros selon la logique de la caisse : proportionnelle, par tranches ou par classes forfaitaires. L'exemple ci-dessous est illustratif. Il montre des mécanismes différents, pas un classement, car la cotisation finance des points de valeur différente.
+            Pour un même revenu net de {euros(rev)}, la cotisation complémentaire 2026 varie de plusieurs milliers d'euros selon le mode de calcul de la caisse : proportionnel, par tranches ou par classes forfaitaires. N'y voyez pas un classement : chaque cotisation achète des points de valeur différente.
           </Reponse>
           <Tableau
             colonnes={["Caisse", "Calcul", "Cotisation complémentaire 2026"]}
@@ -244,7 +244,7 @@ export default function ComparatifCaisses() {
             legende={`Hypothèse pédagogique : revenu net d'activité de ${euros(rev)}, barèmes 2026, hors régime de base, ASV et invalidité-décès. Ce n'est ni une projection ni une moyenne ; les assiettes réelles (année N-1 ou N-2, plafonds) peuvent différer.`}
           />
           <p>
-            Ces cotisations obligatoires sont en général déductibles du revenu imposable, ce qui réduit leur coût net : voir <LienPL slug="deduction-fiscale-retraite-liberaux" />. Pour estimer votre cas, le <Link to="/simulateur-retraite">simulateur retraite</Link> et le <Link to="/bilan-retraite">bilan retraite</Link> offrent un ordre de grandeur pédagogique. Au-delà des régimes obligatoires, l'épargne individuelle (PER notamment) obéit à ses propres contreparties : blocage, fiscalité de sortie, frais et risque de perte en capital selon les supports (<LienPL slug="per-madelin-liberaux" />).
+            Ces cotisations obligatoires sont en général déductibles du revenu imposable, ce qui réduit leur coût net : voir <LienPL slug="deduction-fiscale-retraite-liberaux" />. Pour un ordre de grandeur sur votre cas, utilisez le <Link to="/simulateur-retraite">simulateur retraite</Link> ou demandez un <Link to="/bilan-retraite">bilan retraite</Link>. Si vous complétez avec un PER, gardez en tête ce qu'il impose : épargne bloquée, sortie fiscalisée, frais et risque de perte en capital selon les supports (voir <LienPL slug="per-madelin-liberaux" />).
           </p>
 
           <ARetenir
@@ -252,7 +252,7 @@ export default function ComparatifCaisses() {
               `Dix caisses, une par profession ou groupe de professions : l'affiliation découle de l'activité exercée, sans choix possible.`,
               `Le régime de base est commun à presque toutes (${pc(S13.tauxT1)} puis ${pc(S13.tauxT2)} en ${S13.annee}) ; la CNBF a un régime de base propre.`,
               `Les écarts portent sur le complémentaire, l'ASV ou la PCV et la prévoyance ; cotisations et valeurs de point ne se comparent pas directement.`,
-              `Pour estimer sa pension, se reporter au guide de sa profession et à son relevé de points, pas à la cotisation d'une autre caisse.`,
+              `Pour estimer votre pension, partez du guide de votre profession et de votre relevé de points.`,
             ]}
           />
           <EncadreConformitePL />

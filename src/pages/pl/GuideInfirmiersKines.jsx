@@ -65,7 +65,7 @@ export default function GuideInfirmiersKines() {
             legende="Qui gère quoi pour un auxiliaire médical libéral. Sources : CARPIMKO, CNAVPL."
           />
           <p>
-            Les médecins, les dentistes ou les pharmaciens ont leurs propres caisses, avec d'autres barèmes : voir le <LienPL slug="comparatif-caisses-retraite-liberaux" />.
+            Les médecins, les dentistes ou les pharmaciens ont leurs propres caisses, avec d'autres barèmes : voir le <LienPL slug="comparatif-caisses-retraite-liberaux">comparatif des caisses de retraite des libéraux</LienPL>.
           </p>
 
           <h2 id="reforme-2026">Qu'est-ce qui change en 2026 pour la complémentaire ?</h2>

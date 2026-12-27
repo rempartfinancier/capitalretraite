@@ -106,7 +106,7 @@ export default function GuideAssuranceVieScpiLmnp() {
             ]}
           />
           <p>
-            On peut en détenir plusieurs. La répartition se décide selon la date à laquelle vous aurez besoin de l'argent, la part que vous voulez garder disponible et la fiscalité de votre foyer. Pour comparer avec le PER et le PEA, voir le <LienPL slug="comparatif-per-assurance-vie-scpi-liberaux" /> et la <Link to="/guide/per-assurance-vie-pea-scpi-capitaliser-matrice-de-decision">matrice de décision PER, assurance-vie, PEA, SCPI</Link>.
+            On peut en détenir plusieurs. La répartition se décide selon la date à laquelle vous aurez besoin de l'argent, la part que vous voulez garder disponible et la fiscalité de votre foyer. Pour comparer avec le PER et le PEA, voir le <LienPL slug="comparatif-per-assurance-vie-scpi-liberaux">comparatif PER, assurance-vie, SCPI et LMNP</LienPL> et la <Link to="/guide/per-assurance-vie-pea-scpi-capitaliser-matrice-de-decision">matrice de décision PER, assurance-vie, PEA, SCPI</Link>.
           </p>
 
           <h2 id="articuler">Avec un PER ou une société d'exercice</h2>

@@ -12,7 +12,7 @@ export default {
   faq: [
     {
       q: "Les dividendes d'une SELARL ouvrent-ils des droits à la retraite ?",
-      a: "Non. Les droits à la retraite de base et complémentaire sont construits à partir de cotisations assises sur la rémunération. Pour un gérant majoritaire, seule la part des dividendes supérieure à 10 % du capital social entre dans l'assiette des cotisations sociales, selon l'Urssaf.",
+      a: "Non. Les droits à la retraite de base et complémentaire viennent des cotisations payées sur la rémunération. Pour un gérant majoritaire, seule la part des dividendes supérieure à 10 % du capital social entre dans l'assiette des cotisations sociales, selon l'Urssaf.",
     },
     {
       q: "Qu'est-ce que la règle des 10 % du capital pour les dividendes ?",
@@ -24,7 +24,7 @@ export default {
     },
     {
       q: "Les dividendes comptent-ils dans le plafond de déduction du PER ?",
-      a: "Le plafond du PER se calcule sur les revenus d'activité professionnelle (rémunération ou bénéfice). Les dividendes sont des revenus de capitaux mobiliers : ils ne constituent pas une base de calcul du plafond. La situation de chaque dirigeant se vérifie auprès de l'administration fiscale.",
+      a: "Le plafond du PER se calcule sur les revenus d'activité professionnelle (rémunération ou bénéfice). Les dividendes sont des revenus de capitaux mobiliers : ils ne constituent pas une base de calcul du plafond. Plus un dirigeant se paie en dividendes, moins il peut déduire.",
     },
     {
       q: "Peut-on encore souscrire un contrat Madelin pour un gérant de société ?",
@@ -32,11 +32,11 @@ export default {
     },
     {
       q: "Un article 83 est-il possible pour le dirigeant d'une société d'exercice ?",
-      a: "Un contrat à cotisations définies de type article 83 est un dispositif collectif, mis en place par acte juridique pour une catégorie de bénéficiaires. Son accès dépend du statut social du dirigeant et de l'acte de mise en place : il se vérifie avec l'expert-comptable ou l'assureur.",
+      a: "Un contrat à cotisations définies de type article 83 est un dispositif collectif, mis en place par acte juridique pour une catégorie de bénéficiaires. Son accès dépend du statut social du dirigeant et de l'acte de mise en place : posez la question à votre expert-comptable ou à l'assureur.",
     },
     {
       q: "Existe-t-il une structure idéale pour préparer sa retraite ?",
-      a: "Non. Le choix de la structure dépend de la profession réglementée ou non, du régime fiscal, du niveau de revenu, de la situation familiale et du projet de transmission. Aucun montage n'est meilleur dans l'absolu : une analyse personnalisée avec un expert-comptable est nécessaire.",
+      a: "Non. Tout dépend de votre profession, réglementée ou non, de votre régime fiscal, de votre revenu, de votre famille et de votre projet de vente. Faites chiffrer les options par un expert-comptable, en lui demandant d'y inclure la pension future.",
     },
   ],
 };

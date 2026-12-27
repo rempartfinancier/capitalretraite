@@ -95,7 +95,7 @@ export default function GuideActualitesReformes() {
             Oui pour le régime de base, dont l'âge légal et la durée d'assurance sont communs aux assurés. Non pour la complémentaire et l'invalidité-décès, dont chaque caisse (Cipav, CARMF, CARPIMKO, CNBF, CAVP, etc.) fixe les paramètres. Une annonce nationale ne vous dit donc pas ce que décidera la vôtre.
           </Reponse>
           <p>
-            Le <LienPL slug="comparatif-caisses-retraite-liberaux" /> montre ces écarts, et la page <LienPL slug="cotisations-retraite-liberaux-regimes" /> explique qui prélève quoi. Plusieurs seuils se calculent à partir du plafond annuel de la Sécurité sociale, fixé à {euros(C.pass2026)} en 2026. Si vous voulez dépendre un peu moins de ces règles, l'épargne individuelle est une possibilité, avec ses propres risques : voir <LienPL slug="per-madelin-liberaux" />.
+            Le <LienPL slug="comparatif-caisses-retraite-liberaux">comparatif des caisses de retraite des libéraux</LienPL> montre ces écarts, et la page <LienPL slug="cotisations-retraite-liberaux-regimes" /> explique qui prélève quoi. Plusieurs seuils se calculent à partir du plafond annuel de la Sécurité sociale, fixé à {euros(C.pass2026)} en 2026. Si vous voulez dépendre un peu moins de ces règles, l'épargne individuelle est une possibilité, avec ses propres risques : voir <LienPL slug="per-madelin-liberaux" />.
           </p>
 
           <h2 id="suivre">Où vérifier qu'une mesure s'applique</h2>

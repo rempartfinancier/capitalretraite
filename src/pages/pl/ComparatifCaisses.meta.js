@@ -12,7 +12,7 @@ export default {
   faq: [
     {
       q: "Quelle est la caisse de retraite d'un professionnel libéral ?",
-      a: "Elle dépend de la profession exercée : CARMF pour les médecins, CNBF pour les avocats, Cipav pour les architectes et plusieurs autres professions réglementées, CAVEC pour les experts-comptables, CARPIMKO pour les auxiliaires médicaux, CAVP, CARPV, CPRN, CAVOM ou CARCDSF pour les autres. La caisse se vérifie auprès de la CNAVPL ou de la caisse concernée.",
+      a: "Elle dépend de la profession exercée : CARMF pour les médecins, CNBF pour les avocats, Cipav pour les architectes et plusieurs autres professions réglementées, CAVEC pour les experts-comptables, CARPIMKO pour les auxiliaires médicaux, CAVP, CARPV, CPRN, CAVOM ou CARCDSF pour les autres. En cas de doute, demandez à la CNAVPL.",
     },
     {
       q: "Toutes les caisses des libéraux ont-elles le même régime de base ?",
@@ -24,7 +24,7 @@ export default {
     },
     {
       q: "Peut-on comparer la valeur du point de deux caisses ?",
-      a: "Non, pas directement. Un point d'une caisse ne vaut pas un point d'une autre : les prix d'achat et les valeurs de service sont fixés indépendamment, par exemple 77,14 € à la CARMF contre 2,89 € à la Cipav en 2026. La comparaison utile porte sur le rapport entre la cotisation versée et la pension acquise, caisse par caisse.",
+      a: "Non, pas directement. Un point d'une caisse ne vaut pas un point d'une autre : les prix d'achat et les valeurs de service sont fixés indépendamment, par exemple 77,14 € à la CARMF contre 2,89 € à la Cipav en 2026. Comparez plutôt la cotisation versée à la pension qu'elle rapporte, caisse par caisse.",
     },
     {
       q: "Quelles caisses proposent un ASV ou une PCV ?",
@@ -32,7 +32,7 @@ export default {
     },
     {
       q: "Peut-on changer de caisse de retraite pour cotiser moins ?",
-      a: "En principe, non : l'affiliation découle de la profession exercée et non d'un choix. Un libéral dont l'activité n'est pas rattachée à une caisse de profession réglementée relève du régime général des indépendants. Les règles d'affiliation se vérifient auprès de la CNAVPL ou de la caisse, et ne sont pas une variable d'optimisation.",
+      a: "En principe, non : c'est la profession exercée qui détermine la caisse. Un libéral dont l'activité n'est pas rattachée à une caisse de profession réglementée relève du régime général des indépendants. En cas de doute sur votre affiliation, interrogez la CNAVPL ou la caisse.",
     },
     {
       q: "À quel âge peut-on partir à la retraite selon la caisse ?",

@@ -77,7 +77,7 @@ export default function GuideAvocats() {
             Dès votre prestation de serment et votre inscription au barreau, vous êtes affilié à la CNBF, la Caisse nationale des barreaux français. Elle gère votre retraite de base, votre complémentaire et l'invalidité-décès. Elle est autonome : son régime de base n'est pas celui de la CNAVPL, commun aux autres libéraux.
           </Reponse>
           <p>
-            Un médecin ou un architecte cotise à la base commune de la CNAVPL, puis à la complémentaire de sa propre caisse. Les avocats ont gardé leur propre régime de base, qui compte en trimestres et verse un forfait. Méfiez-vous donc des simulateurs et des articles écrits pour « les libéraux » en général. Le <LienPL slug="comparatif-caisses-retraite-liberaux" /> montre ce qui sépare la CNBF des autres.
+            Un médecin ou un architecte cotise à la base commune de la CNAVPL, puis à la complémentaire de sa propre caisse. Les avocats ont gardé leur propre régime de base, qui compte en trimestres et verse un forfait. Méfiez-vous donc des simulateurs et des articles écrits pour « les libéraux » en général. Le <LienPL slug="comparatif-caisses-retraite-liberaux">comparatif des caisses de retraite des libéraux</LienPL> montre ce qui sépare la CNBF des autres.
           </p>
 
           <h2 id="base">La retraite de base : le même montant pour tous</h2>

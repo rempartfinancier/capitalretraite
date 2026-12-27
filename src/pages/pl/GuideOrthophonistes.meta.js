@@ -32,11 +32,11 @@ export default {
     },
     {
       q: "Peut-on cumuler retraite et activité d'orthophoniste ?",
-      a: "Oui, le cumul emploi-retraite est possible. Ses conditions dépendent de la liquidation des pensions et de l'atteinte du taux plein, et les règles évoluent pour les pensions prenant effet à compter du 1er janvier 2027. La CARPIMKO reste la référence pour le détail applicable.",
+      a: "Oui, le cumul emploi-retraite est possible. Ses conditions dépendent de la liquidation des pensions et de l'atteinte du taux plein, et les règles évoluent pour les pensions prenant effet à compter du 1er janvier 2027. Demandez à la CARPIMKO le détail applicable à votre date de départ.",
     },
     {
       q: "La pension suffit-elle à maintenir son niveau de vie ?",
-      a: "Cela dépend du revenu, de la carrière et de l'âge de départ. Comme les cotisations des libéraux suivent les revenus, la pension est généralement inférieure au revenu d'activité. Un bilan des points acquis et une estimation du niveau de vie souhaité permettent de chiffrer l'écart éventuel à combler.",
+      a: "Cela dépend du revenu, de la carrière et de l'âge de départ. Comme les cotisations des libéraux suivent les revenus, la pension est généralement inférieure au revenu d'activité. Faites le compte de vos points et de vos dépenses prévues : vous saurez combien il vous manquera chaque mois.",
     },
     {
       q: "Le Madelin reste-t-il ouvert pour compléter sa retraite ?",

@@ -7,12 +7,12 @@ export default {
   h1: "Profession réglementée : ce que votre statut restreint en matière de placements",
   label: "Interdictions d'investissement des professions réglementées",
   resume:
-    "Statut de commerçant, société en nom collectif, principe de non-commercialité, compérage : ce que la déontologie d'une profession réglementée peut restreindre, et pourquoi les enveloppes d'épargne usuelles ne posent pas ce problème.",
+    "Statut de commerçant, société en nom collectif, compérage : ce que la déontologie d'une profession réglementée peut interdire, et pourquoi le PER, l'assurance-vie et les SCPI ne posent pas ce problème.",
   datePublished: "2026-12-07",
   faq: [
     {
       q: "Un notaire peut-il souscrire un PER ou une assurance-vie ?",
-      a: "En principe oui : ces enveloppes d'épargne ne font pas de leur titulaire un commerçant ni un associé d'une société commerciale. Les restrictions du statut visent surtout l'exercice d'activités commerciales et la gestion de sociétés commerciales. En cas de doute, la chambre ou l'ordre compétent peut être interrogé.",
+      a: "En principe oui : ces contrats ne font de lui ni un commerçant ni un associé d'une société commerciale. Les restrictions du statut visent surtout l'exercice d'activités commerciales et la gestion de sociétés commerciales. En cas de doute, il peut interroger sa chambre.",
     },
     {
       q: "Pourquoi une société en nom collectif pose-t-elle problème ?",
@@ -36,7 +36,7 @@ export default {
     },
     {
       q: "Le PER, l'assurance-vie et les SCPI sont-ils sans risque ?",
-      a: "Non. Ils sont neutres au regard du statut de commerçant, mais le PER bloque l'épargne jusqu'à la retraite sauf cas de déblocage légaux, l'assurance-vie et les SCPI comportent des frais et un risque de perte en capital, et chaque enveloppe a sa fiscalité à la sortie.",
+      a: "Non. Ils sont neutres au regard du statut de commerçant, mais le PER bloque l'épargne jusqu'à la retraite sauf cas de déblocage légaux, l'assurance-vie et les SCPI comportent des frais et un risque de perte en capital, et chacun a sa fiscalité à la sortie.",
     },
   ],
 };

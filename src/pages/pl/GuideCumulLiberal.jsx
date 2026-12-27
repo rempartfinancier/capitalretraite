@@ -15,7 +15,7 @@ export default function GuideCumulLiberal() {
     <>
       <EnTetePL
         h1={meta.h1}
-        sub="Conditions du cumul intégral et du cumul plafonné, droits nouveaux ou non selon la caisse, retraite progressive, remplacement et changements prévus pour les retraites prises à partir de 2027."
+        sub="À quelles conditions exercer tout en touchant votre retraite, ce que cela rapporte selon votre caisse et ce qui change pour les retraites prises à partir de 2027."
       />
       <section className="section">
         <div className="container prose">
@@ -45,7 +45,7 @@ export default function GuideCumulLiberal() {
             Un libéral qui a liquidé sa retraite peut continuer d'exercer et toucher sa pension en même temps. Les règles dépendent de la situation à la liquidation : cumul intégral si toutes les retraites ont été obtenues à taux plein, cumul plafonné sinon. La caisse doit être informée de la reprise ou de la poursuite d'activité dans le mois.
           </Reponse>
           <p>
-            Le régime de base des libéraux est géré par la CNAVPL, à travers les dix sections professionnelles (CIPAV, CARMF, CARPIMKO, CAVP, CARCDSF, CAVEC, CARPV, CAVAMAC, CAVOM, CPRN). Les règles générales viennent de la loi ; chaque caisse décide ensuite de leur application à ses régimes complémentaires. Pour situer ces caisses, voir le <LienPL slug="comparatif-caisses-retraite-liberaux" />. Le dispositif général, commun à tous les régimes, est détaillé dans notre guide sur le <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">cumul emploi-retraite</Link>.
+            Le régime de base des libéraux est géré par la CNAVPL, à travers les dix sections professionnelles (CIPAV, CARMF, CARPIMKO, CAVP, CARCDSF, CAVEC, CARPV, CAVAMAC, CAVOM, CPRN). La loi fixe les règles générales ; chaque caisse décide ensuite de leur application à ses régimes complémentaires. Pour vous y retrouver, voir le <LienPL slug="comparatif-caisses-retraite-liberaux">comparatif des caisses de retraite des libéraux</LienPL>. Les règles communes à tous les régimes sont expliquées dans notre guide sur le <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">cumul emploi-retraite</Link>.
           </p>
 
           <h2 id="integral-plafonne">Cumul intégral ou plafonné : quelles conditions ?</h2>
@@ -71,12 +71,12 @@ export default function GuideCumulLiberal() {
             Oui, mais seulement en cumul intégral et une seule fois. Depuis la réforme de 2023, les cotisations versées pendant l'activité ouvrent droit à une seconde pension de base, demandée à l'arrêt de l'activité, à taux plein et sans majoration. En cumul plafonné, aucun droit nouveau n'est acquis.
           </Reponse>
           <p>
-            Cette seconde pension est plafonnée à {C.tauxPassSecondePension} % du plafond annuel de la Sécurité sociale par régime, soit {euros(secondePension)} par an en 2026 ({euros(C.pass2026)} × {C.tauxPassSecondePension} %). Les caisses ne datent pas toutes cette réforme de la même façon (1er janvier 2023 pour la Cipav et la CARMF, 1er septembre 2023 pour la CNAVPL) : la date applicable à votre situation figure sur le site de votre caisse. Le plafond de 5 % du PASS est chiffré par la Cipav et la CARMF ; la fiche CNAVPL consultée ne le détaille pas. Elle n'est pas automatique : il faut la demander. Une fois obtenue, les cotisations suivantes n'ouvrent plus de droits. L'enjeu financier reste donc limité : il s'agit d'un complément, pas d'une seconde carrière de cotisation. Pour augmenter sa pension avant de partir, d'autres leviers existent, comme le <LienPL slug="rachat-trimestres-points-liberaux" />.
+            Cette seconde pension est plafonnée à {C.tauxPassSecondePension} % du plafond annuel de la Sécurité sociale par régime, soit {euros(secondePension)} par an en 2026 ({euros(C.pass2026)} × {C.tauxPassSecondePension} %). Les caisses ne datent pas toutes cette réforme de la même façon (1er janvier 2023 pour la Cipav et la CARMF, 1er septembre 2023 pour la CNAVPL) : la date applicable à votre situation figure sur le site de votre caisse. Le plafond de 5 % du PASS est chiffré par la Cipav et la CARMF ; la fiche CNAVPL consultée ne le détaille pas. Pensez à la demander, car elle n'est pas automatique. Une fois obtenue, les cotisations suivantes n'ouvrent plus de droits. Le gain reste donc modeste : ne prolongez pas votre activité pour cette seule raison. Si vous voulez augmenter votre pension avant de partir, regardez plutôt le <LienPL slug="rachat-trimestres-points-liberaux">rachat de trimestres et de points</LienPL>.
           </p>
 
           <h2 id="caisses">Que prévoient la CIPAV, la CARMF et la CARPIMKO ?</h2>
           <Reponse>
-            Le régime de base suit les mêmes règles légales, mais les complémentaires varient selon la caisse. La Cipav a aligné ses règles : seconde pension de base et complémentaire possibles. La CARMF indique, dans son guide de juin 2026, que les cotisations complémentaires et ASV restent non attributives de droits. Pour les autres caisses, il faut interroger la caisse.
+            Le régime de base suit les mêmes règles légales, mais les complémentaires varient selon la caisse. La Cipav a aligné ses règles : seconde pension de base et complémentaire possibles. La CARMF indique, dans son guide de juin 2026, que les cotisations complémentaires et ASV restent non attributives de droits. Pour les autres, interrogez votre caisse.
           </Reponse>
           <Tableau
             colonnes={["Caisse", "Régime de base en cumul intégral", "Régimes complémentaires"]}
@@ -88,7 +88,7 @@ export default function GuideCumulLiberal() {
             legende="Situation décrite par les caisses en 2026. Sources : Cipav (fiche pratique cumul 2026), CARMF (guide du cumul, juin 2026), CNAVPL."
           />
           <p>
-            Pour les infirmiers et kinés, le régime complémentaire et l'ASV de la CARPIMKO ont leurs propres règles, et se vérifient directement auprès de la caisse (carpimko.com, rubrique « continuer mon activité libérale à la retraite ») : voir notre page <LienPL slug="infirmiers-kines-retraite-carpimko" />. Pour les médecins : <LienPL slug="medecins-retraite-carmf" />. La CARMF mentionne sur son site des évolutions annoncées pour 2027 en matière de droits nouveaux au complémentaire ; elles ne sont pas détaillées ici, son guide de juin 2026 restant la référence que nous avons lue. Dans tous les cas, la décision de chaque caisse peut changer : les montants et les droits doivent être vérifiés auprès de la caisse avant de s'engager.
+            Pour les infirmiers et kinés, le régime complémentaire et l'ASV de la CARPIMKO ont leurs propres règles, et se vérifient directement auprès de la caisse (carpimko.com, rubrique « continuer mon activité libérale à la retraite ») : voir notre page <LienPL slug="infirmiers-kines-retraite-carpimko" />. Pour les médecins : <LienPL slug="medecins-retraite-carmf" />. La CARMF annonce sur son site des évolutions pour 2027 sur les droits nouveaux au complémentaire ; nous nous en tenons ici à son guide de juin 2026. Avant de vous engager, demandez à votre caisse une réponse écrite sur les montants et les droits.
           </p>
 
           <h2 id="reforme-2027">Qu'est-ce qui change pour les retraites prises à partir de 2027 ?</h2>
@@ -99,7 +99,7 @@ export default function GuideCumulLiberal() {
             Les assurés qui perçoivent déjà une retraite de base avant cette date restent soumis aux règles antérieures. La réduction porte sur l'ensemble des retraites, de base et complémentaires ; elle ne peut pas réduire le total des retraites de plus d'{C.limiteRetenueMensuelle} chaque mois, le solde étant retenu les mois suivants. Exemple tiré de la fiche de la CNAVPL : pour un retraité de 65 ans qui perçoit 2 500 € de pension par mois et {euros(exRevenus)} de revenus dans l'année, la réduction est de {euros(exReduction)} ({C.reductionAuDelaPct} % de {euros(exRevenus - C.seuilCumul2027)}), soit {euros(exReduction / 12)} par mois pendant 12 mois.
           </p>
           <p>
-            Ces règles sont issues de la loi de financement de la Sécurité sociale pour 2026 ; les textes d'application ne sont pas tous confirmés à la date de cette page, et certaines caisses indiquent les attendre. Le seuil de {euros(C.seuilCumul2027)} est celui que la CNAVPL indique pour 2027 : il est revalorisé chaque année. Elles ne constituent pas un conseil : selon la date de départ envisagée et la situation, la comparaison entre partir tôt avec cumul et partir plus tard peut varier. Un ordre de grandeur de pension s'obtient avec notre <Link to="/simulateur-retraite">simulateur retraite</Link> ; pour situer la pension par rapport au revenu, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />.
+            Ces règles sont issues de la loi de financement de la Sécurité sociale pour 2026 ; les textes d'application ne sont pas tous confirmés à la date de cette page, et certaines caisses indiquent les attendre. Le seuil de {euros(C.seuilCumul2027)} est celui que la CNAVPL indique pour 2027 : il est revalorisé chaque année. Elles ne constituent pas un conseil : comparez, pour votre date de départ, ce que vous toucheriez en partant tôt avec un cumul et en partant plus tard. Notre <Link to="/simulateur-retraite">simulateur retraite</Link> donne un ordre de grandeur de la pension ; voir aussi <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />.
           </p>
 
           <h2 id="progressive">Retraite progressive ou cumul : quelle différence ?</h2>
@@ -115,7 +115,7 @@ export default function GuideCumulLiberal() {
             Oui, dans le cadre du cumul. Un médecin retraité peut remplacer : selon la CARMF, il relève de l'affiliation de droit commun ou, si ses honoraires bruts annuels ne dépassent pas 19 000 €, de l'offre simplifiée gérée par l'Urssaf. Il doit informer le conseil départemental de l'Ordre et maintenir son assurance de responsabilité civile professionnelle.
           </Reponse>
           <p>
-            Continuer à exercer a aussi un effet sur la cession du cabinet : la transmission de la patientèle et le calendrier de départ se préparent en amont, voir <LienPL slug="transmission-cabinet-patientele-retraite" />. Reste que le cumul est une option, pas une obligation : il dépend des revenus visés, de l'état de santé, de l'activité réelle et des règles de la caisse. Pour situer sa pension actuelle et mesurer l'écart avec son niveau de vie, un <Link to="/bilan-retraite">bilan retraite</Link> permet d'objectiver la situation.
+            Si vous comptez vendre votre cabinet, préparez les deux ensemble : continuer à exercer peut changer la date et les conditions de la cession (voir <LienPL slug="transmission-cabinet-patientele-retraite" />). Avant de décider, comparez votre pension à vos dépenses : un <Link to="/bilan-retraite">bilan retraite</Link> peut vous y aider. Vous saurez si vous continuez par envie ou par besoin.
           </p>
 
           <ARetenir

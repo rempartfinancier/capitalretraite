@@ -7,12 +7,12 @@ export default {
   h1: "Préparer sa retraite de libéral : le calendrier à 20, 10 et 5 ans",
   label: "Calendrier de préparation de la retraite d'un libéral",
   resume:
-    "Checklist factuelle par palier (20, 10 et 5 ans avant le départ) pour un professionnel libéral : relevés de carrière, rachat, épargne, cession du cabinet et demande de retraite.",
+    "Ce qu'un professionnel libéral doit vérifier 20, 10 et 5 ans avant le départ : relevés de carrière, rachat, épargne, cession du cabinet et demande de retraite.",
   datePublished: "2026-12-06",
   faq: [
     {
       q: "À quel âge faut-il commencer à préparer sa retraite quand on est libéral ?",
-      a: "Le plus tôt possible : une retraite de libéral repose sur plusieurs étages (base, complémentaire, épargne) et l'épargne profite d'autant plus du temps long qu'elle commence tôt, sans garantie de résultat. Un point de situation tous les cinq ans, puis un point annuel dans les dix dernières années, est une habitude répandue. La date de départ possible dépend de la génération et de la caisse.",
+      a: "Le plus tôt possible : votre pension viendra de la base, du complémentaire et de votre épargne, qui a besoin de temps pour grossir, sans garantie de résultat. Faites un point tous les cinq ans, puis chaque année dans les dix dernières. La date de départ possible dépend de votre génération et de votre caisse.",
     },
     {
       q: "Où trouver son relevé de carrière quand on est libéral ?",
@@ -20,23 +20,23 @@ export default {
     },
     {
       q: "Peut-on racheter des trimestres de retraite en tant que libéral ?",
-      a: "Oui, sous conditions : jusqu'à 12 trimestres au total, pour des années d'études ou des années incomplètes, pour une demande déposée avant 67 ans et à partir de 20 ans, selon la Cnav et la Cipav. Le coût dépend de l'âge et des revenus, et le rachat n'est pas toujours rentable : il se chiffre avant de décider.",
+      a: "Oui, sous conditions : jusqu'à 12 trimestres au total, pour des années d'études ou des années incomplètes, pour une demande déposée avant 67 ans et à partir de 20 ans, selon la Cnav et la Cipav. Le coût dépend de l'âge et des revenus, et le rachat n'est pas toujours rentable : demandez un devis avant de décider.",
     },
     {
       q: "Quand faire le point sur la cession de son cabinet ?",
-      a: "La transmission d'une patientèle, d'une clientèle ou d'un cabinet demande souvent plusieurs années : évaluation, recherche d'un repreneur, éventuelle période de présentation. Un premier cadrage dix ans avant le départ, puis un calendrier précis cinq ans avant, laisse le temps d'ajuster. La fiscalité de la cession dépend du statut et de la situation de chacun.",
+      a: "La transmission d'une patientèle, d'une clientèle ou d'un cabinet demande souvent plusieurs années : évaluation, recherche d'un repreneur, éventuelle période de présentation. Commencez à y réfléchir dix ans avant le départ et fixez un calendrier précis cinq ans avant. La fiscalité de la cession dépend de votre statut et de votre situation.",
     },
     {
       q: "Un PER ou un contrat Madelin à 5 ans de la retraite a-t-il encore un intérêt ?",
-      a: "Cela dépend de la situation : la déduction des versements du revenu imposable peut jouer à tout âge, mais la durée courte limite l'effet du temps sur le capital et les frais, la sortie en capital ou en rente a sa propre fiscalité. L'intérêt se mesure au cas par cas, sans promesse de résultat, et les supports présentent un risque de perte en capital.",
+      a: "Oui, surtout si votre tranche d'imposition doit baisser à la retraite : la déduction joue tout de suite. En revanche, cinq ans laissent peu de temps pour amortir les frais, et la sortie en capital ou en rente est imposée. Les supports présentent un risque de perte en capital : limitez la part des plus volatils.",
     },
     {
       q: "Quand demander sa retraite quand on est libéral ?",
-      a: "La demande se fait plusieurs mois avant la date de départ souhaitée, auprès de chaque caisse concernée ou via Info Retraite, selon les régimes. Les délais exacts varient d'une caisse à l'autre : ils se vérifient auprès de chacune, car un dossier incomplet peut retarder le premier versement.",
+      a: "La demande se fait plusieurs mois avant la date de départ souhaitée, auprès de chaque caisse concernée ou via Info Retraite, selon les régimes. Les délais varient d'une caisse à l'autre : demandez-les à chacune, et soignez le dossier, car une pièce manquante peut retarder le premier versement.",
     },
     {
       q: "Les étapes sont-elles les mêmes pour toutes les professions libérales ?",
-      a: "Non. L'âge d'ouverture des droits est commun au régime de base, mais les régimes complémentaires et les règles propres à chaque caisse diffèrent (taux de cotisation, points, âge de liquidation, retraite progressive, cumul). La checklist de cette page est un cadre général, à confronter aux règles de sa propre caisse.",
+      a: "Non. L'âge d'ouverture des droits est commun au régime de base, mais les régimes complémentaires et les règles propres à chaque caisse diffèrent (taux de cotisation, points, âge de liquidation, retraite progressive, cumul). Suivez les étapes de cette page, puis vérifiez les règles de votre caisse.",
     },
   ],
 };

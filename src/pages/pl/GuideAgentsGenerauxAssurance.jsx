@@ -46,7 +46,7 @@ export default function GuideAgentsGenerauxAssurance() {
             Trois régimes : la retraite de base (RBL), la complémentaire (RCO) et la prévoyance (RID). La CAVAMAC est la caisse des agents généraux et des mandataires non salariés de l'assurance et de la capitalisation. Contrairement à d'autres libéraux, l'agent ne passe donc pas par la CNAVPL pour sa retraite de base.
           </Reponse>
           <p>
-            Fin {s.exercice}, la caisse versait une pension à {nb(s.allocatairesDroitsPropres)} allocataires de droits propres : elle compte donc plus de retraités que de cotisants. Le <LienPL slug="comparatif-caisses-retraite-liberaux" /> la situe parmi les autres. Si les mots base, complémentaire et prévoyance ne vous sont pas familiers, commencez par <LienPL slug="cotisations-retraite-liberaux-regimes" />.
+            Fin {s.exercice}, la caisse versait une pension à {nb(s.allocatairesDroitsPropres)} allocataires de droits propres : elle compte donc plus de retraités que de cotisants. Le <LienPL slug="comparatif-caisses-retraite-liberaux">comparatif des caisses de retraite des libéraux</LienPL> la situe parmi les autres. Si les mots base, complémentaire et prévoyance ne vous sont pas familiers, commencez par <LienPL slug="cotisations-retraite-liberaux-regimes" />.
           </p>
 
           <h2 id="cotisations">Combien prélève-t-on sur les commissions en 2026 ?</h2>
