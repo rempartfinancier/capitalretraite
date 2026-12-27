@@ -68,11 +68,11 @@ export default function GuideLiquiderPerRetraite() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · PER et retraite</span>
+          <span className="eyebrow">PER et retraite</span>
           <h1>Liquider son PER à la retraite : démarche, options et fiscalité</h1>
           <p className="sub">
             Demande de liquidation, documents, capital, rente, sortie mixte ou fractionnée :
-            comment procéder et les pièges à éviter. Mis à jour en {maj}.
+            comment procéder et quels pièges éviter. Mis à jour en {maj}.
           </p>
         </div>
       </section>
@@ -86,8 +86,7 @@ export default function GuideLiquiderPerRetraite() {
               fiscalité dépend de l'origine des sommes : les versements déduits sont imposés au
               barème de l'impôt sur le revenu, les versements non déduits sont exonérés, et les
               gains des versements volontaires supportent {pct(tauxPFU)} de prélèvement forfaitaire et {pct(psPer)} de
-              prélèvements sociaux. Exemple illustratif : sur un PER de {euros(capital)}, la
-              fiscalité va de {euros(totalC)} à {euros(totalA)} selon l'origine des versements et
+              prélèvements sociaux. Par exemple, sur un PER de {euros(capital)}, la fiscalité va de {euros(totalC)} à {euros(totalA)} selon l'origine des versements et
               la manière de sortir.
             </p>
           </div>
@@ -104,23 +103,18 @@ export default function GuideLiquiderPerRetraite() {
               <li><a href="#delais">Quels délais et quels coûts ?</a></li>
               <li><a href="#pieges">Quels pièges éviter ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">À retenir</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Après des années de versements, l'idée de « sortir » son PER est souvent abordée
-            comme une formalité, jusqu'à ce que l'on lise le détail : plusieurs compartiments,
-            des options de sortie, une fiscalité différente selon que les versements ont été
-            déduits ou non. Le formulaire est court ; ce qui le précède est la partie importante.
+            Le formulaire de sortie d'un PER est court. Mais avant de le signer, il faut choisir entre plusieurs options, et l'impôt change selon le compartiment et selon que vos versements ont été déduits ou non.
           </p>
           <p>
-            Prenons un profil illustratif, sans lien avec un cas réel : un couple de 64 ans, dont
+            Prenons un cas fictif : un couple de 64 ans, dont
             l'un des conjoints liquide sa pension de base le mois prochain et détient un PER de{" "}
-            {euros(capital)} alimenté de versements déduits. Il se demande s'il vaut mieux tout
-            retirer, étaler la sortie ou choisir une rente. Ce guide décrit la démarche et les
-            conséquences de chaque option ; le détail des règles fiscales est dans{" "}
+            {euros(capital)} alimenté de versements déduits. Faut-il tout retirer, étaler la sortie ou choisir une rente ? Le détail des règles fiscales est dans{" "}
             <a href="/guide/fiscalite-sortie-per">notre guide sur la fiscalité de la sortie du PER</a>{" "}
             et les cas de déblocage avant la retraite dans{" "}
             <a href="/guide/deblocage-anticipe-per">celui sur le déblocage anticipé</a>.
@@ -131,9 +125,7 @@ export default function GuideLiquiderPerRetraite() {
             La sortie « à la retraite » est possible au plus tôt à la liquidation de votre
             pension dans un régime obligatoire, ou dès l'âge légal de départ, même si vous
             n'avez pas encore liquidé votre pension (Code monétaire et financier, art. L. 224-1).
-            Avant, les cas de déblocage anticipé sont limitativement énumérés par la loi. Hors
-            de ces cas, la demande ne peut donc pas précéder la première de ces deux dates :
-            calez les démarches, en lien avec{" "}
+            Avant, seuls les cas de déblocage anticipé prévus par la loi le permettent. Pour caler vos démarches, voyez{" "}
             <a href="/guide/demande-de-retraite-demarches-calendrier">
               notre guide sur le calendrier de la demande de retraite
             </a>
@@ -235,24 +227,22 @@ export default function GuideLiquiderPerRetraite() {
                   <td>Sortie mixte</td>
                   <td>Part en capital, part en rente</td>
                   <td>Besoin de liquidités et de revenu régulier</td>
-                  <td>Arbitrage à calibrer</td>
+                  <td>Répartition à bien doser</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p>
-            Pour arbitrer entre un revenu garanti et des retraits, voyez{" "}
+            Pour choisir entre un revenu garanti et des retraits, voyez{" "}
             <a href="/guide/rente-viagere-ou-retraits-programmes">notre comparatif rente viagère ou retraits programmés</a>
-            , et pour l'enchaînement avec vos autres enveloppes{" "}
+            , et pour savoir dans quel placement puiser d'abord,{" "}
             <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a>.
           </p>
 
           <h2 id="fiscalite">Quelle fiscalité selon les versements ?</h2>
           <p>
             La fiscalité à la sortie dépend de la nature des sommes : versements déduits,
-            versements non déduits, épargne salariale, gains. Les ordres de grandeur ci-dessous
-            sont ceux de la sortie en capital ; la rente suit un régime distinct, détaillé dans
-            notre guide de référence.
+            versements non déduits, épargne salariale, gains. Le tableau porte sur la sortie en capital ; la rente suit un régime distinct, détaillé dans notre guide sur la fiscalité de la sortie.
           </p>
           <div className="table-scroll">
             <table>
@@ -291,12 +281,11 @@ export default function GuideLiquiderPerRetraite() {
           <h2 id="exemple">Combien d'impôt ? Un exemple chiffré</h2>
           <div className="note">
             <p>
-              Exemple illustratif, composite pédagogique : un PER de {euros(capital)}, dont{" "}
+              Exemple fictif : un PER de {euros(capital)}, dont{" "}
               {euros(V)} de versements et {euros(G)} de gains. La TMI à la sortie est supposée
               à {pct(tmiHaute)} en cas de retrait en une fois, à {pct(tmiBasse)} si le capital est
               étalé sur {annees} ans ({euros(capitalAnnuelB)} par an, dont {euros(versementsAnnuelB)}{" "}
-              de versements et {euros(gainsAnnuelB)} de gains). Ces TMI sont des hypothèses : en
-              réalité, l'impôt dépend du barème et de l'ensemble de vos revenus.
+              de versements et {euros(gainsAnnuelB)} de gains). Ces TMI sont des hypothèses : l'impôt réel dépend du barème et de tous vos revenus.
             </p>
           </div>
           <div className="table-scroll">
@@ -339,13 +328,12 @@ export default function GuideLiquiderPerRetraite() {
           </div>
           <p>
             L'écart entre la première et la deuxième colonne, soit {euros(r2(totalA - totalB))},
-            vient uniquement de la TMI supposée : il illustre pourquoi le fractionnement peut
-            être intéressant, mais il n'est ni garanti ni acquis. Le capital qui reste investi
+            vient uniquement de la TMI supposée : étaler les retraits n'est intéressant que si cela vous fait vraiment rester dans une tranche plus basse. Le capital qui reste investi
             pendant le fractionnement reste exposé aux fluctuations des marchés, avec un
             risque de perte en capital.
           </p>
 
-          <h2 id="quand-ou-eviter">Quand une sortie en capital vaut-elle le coup, et quand éviter ?</h2>
+          <h2 id="quand-ou-eviter">Quand choisir une sortie en capital, et quand l'éviter ?</h2>
           <div className="table-scroll">
             <table>
               <thead>
@@ -409,9 +397,7 @@ export default function GuideLiquiderPerRetraite() {
               conditions et la fiscalité ne sont pas les mêmes.
             </li>
             <li>
-              <strong>Laisser le capital sans pilotage pendant le fractionnement</strong> :
-              l'allocation d'un PER à la retraite doit rester cohérente avec le calendrier des
-              retraits.
+              <strong>Oublier le capital restant pendant le fractionnement</strong> : sécurisez les sommes que vous allez retirer bientôt.
             </li>
           </ul>
 
@@ -462,9 +448,7 @@ export default function GuideLiquiderPerRetraite() {
 
           <h3>Rente ou capital : que choisir pour un PER ?</h3>
           <p>
-            Cela dépend de votre besoin de revenu à vie, de vos autres ressources et de votre
-            souhait de transmettre. La rente apporte un revenu régulier, le capital de la
-            souplesse. Un arbitrage mixte est possible, au cas par cas.
+            La rente si vous avez besoin d'un revenu régulier à vie, le capital si vous voulez de la souplesse ou transmettre. Vous pouvez aussi combiner les deux, par exemple une rente pour les charges fixes et du capital pour le reste.
           </p>
 
           <h3>Combien de temps pour récupérer son PER ?</h3>
@@ -476,17 +460,13 @@ export default function GuideLiquiderPerRetraite() {
           <h3>Peut-on liquider seulement une partie de son PER ?</h3>
           <p>
             Oui, sous réserve du règlement du plan : un retrait partiel en capital est possible
-            pour les compartiments qui l'autorisent, le solde restant investi et bloqué. Chaque
-            retrait est imposé selon la part de versements et de gains qu'il contient. C'est le
-            principe de la sortie fractionnée décrite plus haut.
+            pour les compartiments qui l'autorisent, le solde restant investi et bloqué. Chaque retrait est imposé selon la part de versements et de gains qu'il contient.
           </p>
 
           <h3>Que devient le PER en cas de décès avant la liquidation ?</h3>
           <p>
             Le capital est versé aux bénéficiaires désignés, selon des règles successorales et
-            fiscales propres au PER, qui dépendent notamment de l'âge au décès. La clause
-            bénéficiaire mérite donc d'être relue avant la liquidation, et le traitement exact
-            vérifié auprès de l'organisme ou d'un notaire.
+            fiscales propres au PER, qui dépendent notamment de l'âge au décès. Relisez donc votre clause bénéficiaire avant la liquidation, et vérifiez le traitement exact auprès de l'organisme ou d'un notaire.
           </p>
 
           <h3>Le choix de la sortie en rente est-il réversible ?</h3>
@@ -497,29 +477,24 @@ export default function GuideLiquiderPerRetraite() {
             <a href="/guide/inconvenients-rente-viagere">les inconvénients de la rente viagère</a>.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">À retenir</h2>
           <p>
-            Liquider un PER n'est pas un geste administratif mais un choix fiscal et patrimonial :
-            le formulaire est court, la décision ne l'est pas. Dans l'exemple de ce guide, la
+            Le choix du mode de sortie pèse lourd. Dans l'exemple de ce guide, la
             fiscalité d'un même capital de {euros(capital)} va de {euros(totalC)} à{" "}
-            {euros(totalA)} selon l'origine des versements et le rythme de sortie. Simuler avant
-            de signer coûte une heure ; l'omettre peut coûter plusieurs milliers d'euros.
+            {euros(totalA)} selon l'origine des versements et le rythme de sortie. Prenez une heure pour simuler avant de signer : l'enjeu peut atteindre plusieurs milliers d'euros.
           </p>
           <p>
-            Pour poursuivre : la{" "}
+            La{" "}
             <a href="/guide/a-quel-age-recuperer-son-capital-retraite">
               page sur l'âge de récupération du capital retraite
             </a>{" "}
             précise le calendrier, la{" "}
-            <a href="/strategies/decumulation">stratégie de décumulation</a> replace le PER dans
-            l'ensemble de vos revenus, et si votre retraite approche, le{" "}
+            <a href="/strategies/decumulation">stratégie de décumulation</a> montre comment tirer un revenu de tous vos placements, et si votre retraite approche, le{" "}
             <a href="/guide/preparer-sa-retraite-guide-complet">guide complet de préparation</a>{" "}
-            donne le cadre global. Pour examiner votre situation avec un interlocuteur,{" "}
-            <a href="/bilan-retraite">le bilan retraite gratuit de 15 minutes</a> est un point de
-            départ. Pour chiffrer l'effort de capitalisation en amont, le{" "}
+            fait le tour des étapes. Pour en parler avec quelqu'un,{" "}
+            <a href="/bilan-retraite">le bilan retraite gratuit de 15 minutes</a> est là pour cela. Si vous épargnez encore, le{" "}
             <a href="/simulateur-retraite">simulateur retraite</a> et la page{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> donnent le cadre ;
-            les règles propres à chaque statut figurent dans nos espaces{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> vous aideront ; les règles propres à chaque statut figurent dans nos espaces{" "}
             <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
             <a href="/professions-liberales">professions libérales</a>.
           </p>
@@ -560,7 +535,7 @@ export default function GuideLiquiderPerRetraite() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Liquider un PER est une décision fiscale. Elle se simule avant de se signer." />
+      <CtaBanner title="Vous allez liquider votre PER ? Parlons-en avant de signer." />
     </>
   );
 }

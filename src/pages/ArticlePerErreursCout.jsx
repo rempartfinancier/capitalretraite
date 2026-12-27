@@ -19,16 +19,14 @@ export default function ArticlePerErreursCout() {
       h1="PER : les 7 erreurs qui coûtent cher, chiffrées sur trois profils de retraités"
       toc={toc}
       faq={FAQ}
-      ctaTitle="Votre PER a-t-il déjà coûté trop cher ? Faisons le calcul ensemble."
+      ctaTitle="Un doute sur votre PER ? Parlons-en."
       resume={
         <p>
-          <strong>L'essentiel :</strong> un PER se rate rarement à l'ouverture, il se rate à la sortie ou par
-          inertie. Sept erreurs reviennent dans nos rendez-vous : verser avec une TMI trop basse, tout sortir
+          <strong>L'essentiel :</strong> les erreurs sur un PER se paient souvent à la sortie, des années après l'ouverture. Les sept plus coûteuses : verser avec une TMI trop basse, tout sortir
           en une fois, mal choisir entre déduire et ne pas déduire, garder des frais cumulés élevés, négliger
           plafonds reportables et âge de 70 ans, bloquer de l'argent dont on aura besoin, oublier la clause
           bénéficiaire. Dans notre cas chiffré, une sortie unique de 100 000 € de versements déduits coûte
-          environ 32 100 € d'impôt contre environ 11 800 € étalée sur dix ans, soit plus de 20 000 € d'écart
-          pour la même épargne. Les chiffres sont des exemples fictifs aux barèmes 2026, à revérifier.
+          environ 32 100 € d'impôt contre environ 11 800 € étalée sur dix ans, soit plus de 20 000 € d'écart pour la même épargne. Exemples fictifs, barèmes 2026.
         </p>
       }
     >
@@ -36,17 +34,11 @@ export default function ArticlePerErreursCout() {
         <p>
           Vous avez un PER, vous en envisagez un, ou votre départ à la retraite approche et la question de la
           sortie se pose. Le contrat vous a été présenté comme « fiscalement avantageux », et il l'est parfois.
-          Mais un avantage fiscal est un calcul, pas une propriété du produit : il dépend de la tranche
-          marginale d'imposition (TMI) à l'entrée, de celle à la sortie, des frais, et du mode de sortie. Les
-          erreurs naissent de là. Elles ne sont pas spectaculaires, elles sont silencieuses, et elles se
-          chiffrent en milliers d'euros.
+          Tout dépend de votre tranche marginale d'imposition (TMI) à l'entrée, de celle à la sortie, des frais et de la façon de sortir. Une erreur sur l'un de ces points passe souvent inaperçue et peut coûter des milliers d'euros.
         </p>
         <p>
-          Cet article ne reprend pas notre{" "}
-          <a href="/guide/quel-est-le-meilleur-per">guide d'achat pour choisir son PER</a> : il part du principe
-          que le contrat existe et regarde ce qui peut mal tourner. Pour la mécanique générale de la sortie,
-          voyez la <a href="/guide/fiscalite-sortie-per">fiscalité de sortie du PER</a> ; ici, nous chiffrons
-          les mauvaises décisions. Contenu mis à jour le 22 décembre 2026.
+          Si vous n'avez pas encore de contrat, commencez par notre{" "}
+          <a href="/guide/quel-est-le-meilleur-per">guide d'achat pour choisir son PER</a>. Pour les règles d'imposition, voyez la <a href="/guide/fiscalite-sortie-per">fiscalité de sortie du PER</a>. Ici, nous chiffrons les mauvaises décisions. Contenu mis à jour le 22 décembre 2026.
         </p>
       </>
 
@@ -54,9 +46,7 @@ export default function ArticlePerErreursCout() {
         <h2 id="erreur-tmi">Erreur n° 1 : verser quand la déduction ne paie pas</h2>
         <p>
           Le PER est un report d'impôt : vous déduisez aujourd'hui, vous êtes imposé demain sur le capital
-          retiré, au barème de l'impôt sur le revenu pour la part correspondant aux versements déduits. L'écart
-          entre votre TMI d'entrée et votre TMI de sortie est le seul gain réel. Si elle est identique, vous
-          avez décalé l'impôt sans l'alléger, et le PER vous a coûté de la liquidité. Si elle est plus élevée
+          retiré, au barème de l'impôt sur le revenu pour la part correspondant aux versements déduits. Vous gagnez surtout sur l'écart entre votre TMI d'entrée et votre TMI de sortie. Si elle est identique, vous avez décalé l'impôt sans l'alléger, et bloqué votre argent. Si elle est plus élevée
           à la sortie, vous avez perdu.
         </p>
         <Table
@@ -69,32 +59,27 @@ export default function ArticlePerErreursCout() {
           ]}
         />
         <p>
-          Le tableau ignore le rendement du capital, identique dans les deux mondes, et l'effet de placement de
+          Le tableau ignore le rendement du capital, identique dans les deux cas, et l'effet de placement de
           l'économie d'impôt, qui joue en faveur du PER dans les cas A, C et D. Le cas B est celui du jeune
           retraité qui, après une carrière modeste, hérite ou perçoit un loyer et se retrouve en tranche à
-          30 % : il avait déduit à 11 %. Retenez la règle de bon sens : en dessous de 30 % de TMI, un PER doit
-          se justifier autrement que par la déduction, par un abondement de l'employeur, par la rente, ou par
-          un objectif de discipline d'épargne. Dans tous les autres cas, comparez avec l'
+          30 % : il avait déduit à 11 %. En dessous de 30 % de TMI, la déduction ne suffit donc pas à justifier un PER : il faut une autre raison, comme un abondement de l'employeur, la rente ou le besoin de se forcer à épargner. Sinon, comparez avec l'
           <a href="/guide/per-ou-assurance-vie-selon-age-et-tmi">assurance-vie selon l'âge et la TMI</a> et
           avec le <a href="/guide/pea-ou-per-pour-la-retraite">PEA</a> avant de signer.
         </p>
         <p>
-          Les barèmes évoluent. À titre indicatif, nous utilisons dans cet article le barème applicable aux
+          Nous utilisons dans cet article le barème applicable aux
           revenus 2025 imposés en 2026 : 0 % jusqu'à 11 600 €, 11 % jusqu'à 29 579 €, 30 % jusqu'à 84 577 €, 41 %
-          jusqu'à 181 917 €, 45 % au-delà, par part de quotient familial. Ces seuils sont à vérifier sur
-          impots.gouv.fr avant de calculer votre propre cas.
+          jusqu'à 181 917 €, 45 % au-delà, par part de quotient familial. Les seuils à jour sont sur impots.gouv.fr.
         </p>
       </div>
 
       <div>
         <h2 id="erreur-sortie">Erreur n° 2 : tout sortir en capital la même année</h2>
         <p>
-          C'est l'erreur la plus chère parce qu'elle semble innocente : à la retraite, on veut « récupérer son
-          argent ». Or le capital d'un PER ne se compose pas d'un seul bloc fiscal. La part qui correspond aux
+          C'est l'erreur la plus chère, et elle paraît naturelle : à la retraite, on veut « récupérer son argent ». Or le capital d'un PER est imposé en deux morceaux. La part qui correspond aux
           versements déduits est ajoutée à vos autres revenus et imposée au barème, sans l'abattement de 10 %
           des pensions. La part qui correspond aux gains est soumise au prélèvement forfaitaire unique, soit
-          12,8 % d'impôt plus 18,6 % de prélèvements sociaux selon nos hypothèses 2026 (taux à vérifier). Une
-          sortie unique empile la première part sur une seule année et franchit donc les tranches.
+          12,8 % d'impôt plus 18,6 % de prélèvements sociaux selon nos hypothèses 2026 (taux à vérifier). Avec une sortie unique, toute la première part tombe la même année et vous fait changer de tranche.
         </p>
         <p>
           Prenons un retraité célibataire, une part, qui perçoit 20 000 € de revenus imposables par an. Son PER
@@ -121,11 +106,8 @@ export default function ArticlePerErreursCout() {
           règle de calcul des fractions de capital.
         </p>
         <p>
-          Deux points pratiques. D'abord, votre contrat doit autoriser le capital fractionné : c'est un critère
-          de choix que nous exigeons avant toute ouverture, comme le détaille notre guide pour{" "}
-          <a href="/guide/liquider-son-per-a-la-retraite-demarche">liquider son PER à la retraite</a>. Ensuite,
-          le choix entre capital, rente et mixte se prend à la liquidation, pas avant, et il est préférable de
-          ne pas le trancher à 40 ans. La rente, elle, est imposée comme une pension (abattement de 10 % sur la
+          Encore faut-il que votre contrat autorise le capital fractionné. Vérifiez-le avant d'ouvrir un PER ; voyez aussi notre guide pour{" "}
+          <a href="/guide/liquider-son-per-a-la-retraite-demarche">liquider son PER à la retraite</a>. Le choix entre capital, rente et mixte se fait à la liquidation : inutile de le trancher à 40 ans. La rente, elle, est imposée comme une pension (abattement de 10 % sur la
           part issue de versements déduits) : elle limite l'impôt mais ferme l'accès au capital.
         </p>
       </div>
@@ -139,9 +121,9 @@ export default function ArticlePerErreursCout() {
           probablement plus faible.
         </p>
         <p>
-          L'erreur inverse existe aussi : déduire par défaut, parce que c'est le régime appliqué quand on ne demande rien, sans avoir regardé sa tranche réelle. Le choix doit être documenté et conservé. Pour la procédure,
+          L'erreur inverse existe aussi : déduire par défaut, parce que c'est le régime appliqué quand on ne demande rien, sans avoir regardé sa tranche réelle. Pour la procédure,
           lisez <a href="/guide/declarer-versements-per-impots-case-6ns">déclarer ses versements PER, case 6NS</a>.
-          Un point mal connu : c'est à vous de pouvoir prouver, à la sortie, qu'un versement n'a pas été déduit. Gardez le justificatif de l'option, la déclaration de l'année du versement et le relevé de compte.
+          À la sortie, ce sera à vous de prouver qu'un versement n'a pas été déduit. Gardez le justificatif de l'option, la déclaration de l'année du versement et le relevé de compte.
         </p>
       </div>
 
@@ -157,11 +139,11 @@ export default function ArticlePerErreursCout() {
           les années suivantes.
         </p>
         <p>
-          Le correctif est le transfert, gratuit après cinq ans de détention du plan, plafonné à 1 % avant, avec
+          La solution est le transfert, gratuit après cinq ans de détention du plan, plafonné à 1 % avant, avec
           conservation de la date d'ouverture. Le coût réel d'un PER est détaillé dans{" "}
           <a href="/guide/combien-coute-un-per">combien coûte un PER</a> et le transfert dans{" "}
           <a href="/guide/transferer-son-per-frais-demarche">transférer son PER</a>. À 55 ou 60 ans, avec dix
-          ans devant vous, un transfert bien conduit peut être l'une des décisions les plus utiles de votre dossier retraite : à supports comparables, l'économie de frais ne dépend pas d'une hypothèse de marché.
+          ans devant vous, un transfert peut être l'une des décisions les plus rentables de votre préparation : à supports comparables, l'économie de frais ne dépend pas d'une hypothèse de marché.
         </p>
       </div>
 
@@ -178,9 +160,7 @@ export default function ArticlePerErreursCout() {
         <p>
           Le plafond figure sur votre avis d'impôt ; notre page sur le{" "}
           <a href="/guide/plafond-per-versement-avant-31-decembre-2026">plafond PER avant le 31 décembre 2026</a>{" "}
-          reprend le calcul. À la veille du 31 décembre, un versement précipité sans vérification du plafond
-          ni du produit est l'archétype de l'erreur de décembre : un contrat choisi en vingt minutes pour
-          une économie d'impôt, et gardé vingt ans.
+          reprend le calcul. À la veille du 31 décembre, méfiez-vous du contrat choisi en vingt minutes pour une économie d'impôt, et gardé vingt ans.
         </p>
       </div>
 
@@ -189,19 +169,14 @@ export default function ArticlePerErreursCout() {
         <p>
           Le PER est bloqué jusqu'à la liquidation de la pension, sauf cas légaux : acquisition de la résidence principale, décès du conjoint ou partenaire de Pacs, invalidité, affection grave d'un enfant à charge, surendettement, expiration des droits au
           chômage, cessation d'activité non salariée après liquidation judiciaire. Tout autre besoin, une
-          rénovation, un coup dur familial, un projet, ne permet pas de sortir. Le piège classique concerne les
-          retraités de 62 ou 63 ans qui ont mis 80 % de leur épargne financière dans un PER, puis découvrent
-          une dépense importante : ils n'ont plus de liquidités et doivent liquider le PER dans la tranche
-          d'imposition la plus défavorable.
+          rénovation, un coup dur familial, un projet, ne permet pas de sortir. Imaginez un retraité de 62 ou 63 ans qui a mis 80 % de son épargne financière dans un PER et doit faire face à une grosse dépense : sans autre argent disponible, il doit liquider son PER dans la tranche d'imposition la plus défavorable.
         </p>
         <p>
-          Une règle de prudence que nous appliquons : un PER ne devrait pas dépasser la part de votre épargne
-          dont vous n'aurez pas besoin avant la retraite, après constitution d'une épargne de précaution
-          équivalente à plusieurs mois de dépenses. Les règles de{" "}
-          <a href="/guide/deblocage-anticipe-per">déblocage anticipé</a> sont à connaître avant, pas après.
+          Gardez d'abord une épargne de précaution équivalente à plusieurs mois de dépenses, puis ne versez sur le PER que l'argent dont vous n'aurez pas besoin avant la retraite. Lisez les règles de{" "}
+          <a href="/guide/deblocage-anticipe-per">déblocage anticipé</a> avant de verser.
           L'
           <a href="/guide/ordre-de-decaissement-retraite">ordre de décaissement</a> entre PER, assurance-vie
-          et PEA est lui aussi une décision qui se prépare plusieurs années avant le départ.
+          et PEA se prépare lui aussi plusieurs années avant le départ.
         </p>
       </div>
 
@@ -213,7 +188,7 @@ export default function ArticlePerErreursCout() {
           prédécédés ni des petits-enfants. Un PER bancaire, lui, entre dans la succession, sans ce régime.
         </p>
         <p>
-          L'erreur la plus fréquente est de ne jamais relire la clause d'un contrat ouvert il y a des années, alors que la famille a changé. Sur ce sujet, notre guide sur la{" "}
+          Relisez la clause de vos anciens contrats, surtout si votre famille a changé depuis. Notre guide sur la{" "}
           <a href="/guide/clause-beneficiaire-assurance-vie-comment-la-rediger">clause bénéficiaire</a> donne
           la méthode ; et pour une transmission en couple, voir{" "}
           <a href="/guide/epargne-retraite-en-couple-et-transmission">épargne retraite en couple et transmission</a>.
@@ -223,8 +198,7 @@ export default function ArticlePerErreursCout() {
       <div>
         <h2 id="profils">Trois retraités, trois bilans</h2>
         <p>
-          Pour montrer l'effet cumulé, voici trois profils fictifs. Ils ne sont pas des recommandations : ils
-          illustrent comment les erreurs s'additionnent.
+          Trois profils fictifs pour mesurer ce que coûte une erreur.
         </p>
         <Table
           head={["Profil", "Situation", "Erreur principale", "Surcoût estimé", "Correctif"]}
@@ -235,43 +209,33 @@ export default function ArticlePerErreursCout() {
           ]}
         />
         <p>
-          Les surcoûts sont des ordres de grandeur d'un calcul simplifié, présentés pour fixer les idées. Votre
-          cas se chiffre avec votre avis d'imposition, votre relevé PER et les conditions générales du contrat.
+          Ces surcoûts sont des ordres de grandeur issus d'un calcul simplifié. Votre cas se chiffre avec votre avis d'imposition, votre relevé PER et les conditions générales du contrat.
         </p>
       </div>
 
       <div>
         <h2 id="actualite">Ce qui change en 2026</h2>
         <p>
-          Trois points d'actualité pèsent sur la décision. D'abord, la loi de finances pour 2026 a modifié le
-          régime de déduction des versements au-delà de 70 ans et la durée de report des plafonds, comme nous
-          le résumons ci-dessus. Ensuite, le taux des prélèvements sociaux sur les revenus du capital a été relevé à 18,6 % en 2026, avec notamment une exception pour l'assurance-vie qui reste à 17,2 % (service-public.gouv.fr, fiche F2329) : cela alourdit légèrement la sortie d'un PER par rapport à une assurance-vie. Enfin, les
-          débats récurrents sur les plafonds et les niches fiscales rappellent que l'avantage d'aujourd'hui
-          n'est pas garanti : le PER vaut surtout par ce qu'il permet de faire de l'argent après la retraite,
-          pas par la promesse d'une niche. Pour comparer les enveloppes selon votre profil, voir notre guide
+          La loi de finances pour 2026 a modifié le
+          régime de déduction des versements au-delà de 70 ans et la durée de report des plafonds, comme indiqué plus haut. Le taux des prélèvements sociaux sur les revenus du capital a été relevé à 18,6 % en 2026, avec notamment une exception pour l'assurance-vie qui reste à 17,2 % (service-public.gouv.fr, fiche F2329) : cela alourdit légèrement la sortie d'un PER par rapport à une assurance-vie. Enfin, les plafonds et les niches fiscales sont régulièrement débattus : l'avantage d'aujourd'hui n'est pas garanti. Pour comparer les placements selon votre profil, voir notre guide
           sur la <a href="/guide/meilleure-enveloppe-retraite">meilleure enveloppe pour la retraite</a>.
         </p>
         <p>
-          Points à vérifier avant toute décision : barème de l'impôt sur le revenu 2026, taux de prélèvements
-          sociaux sur les gains de PER, durée de report des plafonds, régime de déduction après 70 ans. Nous
-          les avons relus sur nos sources internes de novembre 2026, mais seul un texte officiel du jour fait
-          foi.
+          Avant de décider, vérifiez sur un texte officiel à jour le barème de l'impôt sur le revenu 2026, le taux de prélèvements sociaux sur les gains de PER, la durée de report des plafonds et le régime de déduction après 70 ans. Nos chiffres datent de novembre 2026.
         </p>
       </div>
 
       <div>
         <h2 id="conclusion">Ce qu'il faut retenir</h2>
         <p>
-          <strong>Retenir.</strong> Un PER n'est avantageux que si l'écart de TMI entre l'entrée et la sortie
-          est positif, et si la sortie est lissée. <strong>Réfléchir.</strong> Chiffrez avant de verser :
-          TMI d'entrée, TMI de sortie probable, frais cumulés, besoin de liquidités. <strong>Réagir.</strong>
-          Si un contrat existe déjà, vérifiez le fractionnement, la clause et les frais, et transférez si
-          l'écart se compte en points. <strong>Répondre.</strong> Les erreurs de cet article coûtent plus
-          cher que n'importe quel frais de gestion : elles se corrigent, mais plus tôt vaut mieux.
+          Un PER est avantageux si votre TMI baisse entre l'entrée et la sortie, et si vous étalez la
+              sortie. Avant de verser, chiffrez votre TMI actuelle, celle que vous aurez à la retraite, les
+              frais cumulés et l'argent que vous devez garder disponible. Si vous avez déjà un contrat,
+              vérifiez le fractionnement, la clause et les frais, et transférez-le si l'écart se compte en
+              points. La plupart de ces erreurs se corrigent, et le plus tôt est le mieux.
         </p>
         <p>
-          Si vous souhaitez un chiffrage sur votre situation (avis d'imposition, relevé PER, projet de
-          départ), nous vous proposons un échange de quinze minutes, gratuit et sans engagement : prenez{" "}
+          Vous voulez en parler ? L'échange dure quinze minutes, gratuit et sans engagement. Préparez votre avis d'imposition et votre relevé PER, et prenez{" "}
           <a href="/bilan-retraite">rendez-vous pour un bilan retraite</a>. Vous pouvez aussi commencer par le{" "}
           <a href="/simulateur-retraite">simulateur retraite</a> pour situer l'écart à financer, ou relire
           l'<a href="/guide/faut-il-ouvrir-un-per">arbitrage « faut-il ouvrir un PER »</a>.

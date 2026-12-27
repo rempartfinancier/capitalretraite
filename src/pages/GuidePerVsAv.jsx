@@ -83,12 +83,10 @@ export default function GuidePerVsAv() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide — comparatif PER / assurance-vie</span>
+          <span className="eyebrow">Comparatif</span>
           <h1>PER ou assurance-vie pour la retraite : lequel choisir selon votre TMI et votre horizon ?</h1>
           <p className="sub">
-            La question la plus posée en rendez-vous — et celle où les réponses toutes faites font
-            le plus de dégâts. Comparatif structuré, tableau chiffré selon la tranche d'imposition
-            et la durée, contreparties comprises. Mis à jour en {E.maj}.
+            Avantages, inconvénients et calcul chiffré selon votre tranche d'imposition et la durée. Mis à jour en {E.maj}.
           </p>
         </div>
       </section>
@@ -99,67 +97,49 @@ export default function GuidePerVsAv() {
             <p>
               <strong>Réponse courte :</strong> à partir d'une TMI (tranche marginale d'imposition) de{" "}
               {pct(FISCALITE.tmiOptions[2])}, et plus encore si votre TMI à la retraite devrait
-              être plus basse, le PER est souvent l'enveloppe fiscalement la plus avantageuse pour
-              une épargne retraite que vous pouvez immobiliser ; à {pct(FISCALITE.tmiOptions[1])} ou si
+              être plus basse, le PER est souvent le plus avantageux fiscalement, pour une épargne que vous pouvez bloquer ; à {pct(FISCALITE.tmiOptions[1])} ou si
               vous voulez garder l'accès à votre argent, l'assurance-vie est souvent plus adaptée.
               Beaucoup d'épargnants combinent les deux.
             </p>
             <p>
-              <strong>L'essentiel :</strong> le PER et l'assurance-vie ne se distinguent pas par
-              leur « performance », mais par le moment où vous payez l'impôt. Le PER déduit vos
+              <strong>L'essentiel :</strong> la différence tient au moment où vous payez l'impôt. Le PER déduit vos
               versements de votre revenu imposable aujourd'hui et taxe la sortie ; l'assurance-vie
               ne déduit rien à l'entrée mais offre une fiscalité de sortie allégée après 8 ans, avec
-              un accès à votre argent à tout moment. Il n'y a donc pas de vainqueur universel :
-              le PER est le plus favorable fiscalement quand la TMI d'entrée est élevée et l'argent
-              peut rester bloqué jusqu'à la retraite, l'assurance-vie l'emporte dès que la liquidité
-              ou la transmission comptent. Beaucoup d'épargnants combinent les deux, dans des
-              proportions qui dépendent de leur situation.
-              Si vous hésitez entre plus de deux enveloppes (PER, assurance-vie, PEA, compte-titres),
-              notre guide{" "}
-              <a href="/guide/meilleure-enveloppe-retraite">quelle est la meilleure enveloppe pour
-              préparer sa retraite ?</a> élargit la focale au-delà de ce seul duel.
+              un accès à votre argent à tout moment. Le PER l'emporte quand la TMI d'entrée est élevée et que l'argent peut rester bloqué jusqu'à la retraite, l'assurance-vie dès que la disponibilité ou la transmission comptent. Si vous hésitez aussi avec le PEA ou le compte-titres, voyez notre guide{" "}
+              <a href="/guide/meilleure-enveloppe-retraite">quelle est la meilleure enveloppe pour préparer sa retraite ?</a>
             </p>
           </div>
 
           <p>
-            Ce comparatif se concentre volontairement sur le duel PER contre assurance-vie, sans
-            élargir au PEA : c'est le PER qui capte le plus de confusions en rendez-vous, parce
-            qu'il joue sur un terrain — le calendrier fiscal, entrée contre sortie — que
-            l'assurance-vie ne connaît pas. Notre guide{" "}
-            <a href="/guide/pea-ou-per-pour-la-retraite">PEA ou PER pour la retraite</a> traite le
-            duel PEA/PER si c'est plutôt cette comparaison qui vous intéresse.
+            Vous comparez plutôt le PER au PEA ? Lisez{" "}
+            <a href="/guide/pea-ou-per-pour-la-retraite">PEA ou PER pour la retraite</a>.
           </p>
 
           <div className="sommaire">
             <strong>Sommaire</strong>
             <ol>
-              <li><a href="#calendrier">La différence fondamentale : quand payez-vous l'impôt ?</a></li>
+              <li><a href="#calendrier">Quand payez-vous l'impôt ?</a></li>
               <li><a href="#tableau">Le tableau comparatif</a></li>
               <li><a href="#tmi-horizon">PER ou assurance-vie selon la TMI et l'horizon : le calcul chiffré</a></li>
               <li><a href="#plafond">Combien le PER peut-il vous faire économiser ? Le plafond de déduction</a></li>
-              <li><a href="#profils">Quatre profils illustratifs</a></li>
+              <li><a href="#profils">Quatre exemples selon l'âge et la TMI</a></li>
               <li><a href="#limites">Les limites de ce calcul</a></li>
-              <li><a href="#cas-usage">Les cas d'usage typiques</a></li>
-              <li><a href="#dosage">Le vrai réglage : le dosage, pas le duel</a></li>
+              <li><a href="#cas-usage">Quand préférer l'un ou l'autre ?</a></li>
+              <li><a href="#dosage">Comment combiner les deux ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
             </ol>
           </div>
 
-          <h2 id="calendrier">La différence fondamentale : quand payez-vous l'impôt ?</h2>
+          <h2 id="calendrier">Quand payez-vous l'impôt ?</h2>
           <p>
             Le PER offre une déduction fiscale à l'entrée et une imposition à la sortie ;
-            l'assurance-vie fait l'inverse : aucun avantage à l'entrée, mais une fiscalité de
-            sortie douce (seuls les gains sont taxés, avec abattement après 8 ans). Tout le reste —
-            liquidité, succession, cas d'usage — découle de ce choix de calendrier fiscal.
+            l'assurance-vie fait l'inverse : aucun avantage à l'entrée, mais une fiscalité de sortie douce (seuls les gains sont taxés, avec abattement après 8 ans).
           </p>
           <p>
-            Sur les prélèvements sociaux, les deux enveloppes ne logent plus à la même enseigne
-            depuis la LFSS 2026 : le PER supporte désormais {pct(FISCALITE.prelevementsSociaux.per)}{" "}
+            Les prélèvements sociaux diffèrent aussi depuis la LFSS 2026 : le PER supporte désormais {pct(FISCALITE.prelevementsSociaux.per)}{" "}
             (comme le PEA et le compte-titres), tandis que l'assurance-vie reste à{" "}
             {pct(FISCALITE.prelevementsSociaux.assuranceVie)}, taux que la réforme n'a pas touché
-            (barèmes en vigueur en {HYPOTHESES_MAJ}). C'est un écart réel, mais secondaire face à
-            l'effet de la déduction à l'entrée ou de l'abattement à la sortie, qui pèsent
-            généralement bien plus lourd dans le calcul.
+            (barèmes en vigueur en {HYPOTHESES_MAJ}). L'écart compte peu face à la déduction à l'entrée ou à l'abattement à la sortie.
           </p>
 
           <h2 id="tableau">Le tableau comparatif</h2>
@@ -240,18 +220,14 @@ export default function GuidePerVsAv() {
           </div>
           <p>
             Les montants, abattements et taux de ce tableau sont ceux en vigueur en{" "}
-            {HYPOTHESES_MAJ} ; chaque loi de finances peut les faire évoluer, et ils doivent être
-            revérifiés avant toute décision.
+            {HYPOTHESES_MAJ} ; chaque loi de finances peut les faire évoluer.
           </p>
 
           <h2 id="tmi-horizon">PER ou assurance-vie selon la TMI et l'horizon : le calcul chiffré</h2>
           <p>
-            Pour sortir du débat de principe, voici un calcul volontairement simple, à coût réel
-            égal : {euros(E.versementPerBrut)} versés sur un PER, soit un effort réel diminué de
+            Faisons le calcul à coût réel égal : {euros(E.versementPerBrut)} versés sur un PER, soit un effort réel diminué de
             l'économie d'impôt, comparés à un versement de même effort réel sur une assurance-vie.
-            Hypothèse de croissance purement illustrative : {pct(rendement)} par an net de frais,
-            identique dans les deux enveloppes, sortie en capital en une seule fois au terme de
-            l'horizon, personne seule. Ce n'est ni une prévision ni un rendement garanti.
+            Hypothèses : une croissance de {pct(rendement)} par an net de frais, identique dans les deux cas, une sortie en capital en une seule fois au terme de la durée, une personne seule. Ce n'est ni une prévision ni un rendement garanti.
           </p>
           <div className="table-scroll">
             <table>
@@ -283,7 +259,7 @@ export default function GuidePerVsAv() {
             </table>
           </div>
           <p>
-            Lecture : tout se joue sur l'écart entre la TMI d'entrée et la TMI de sortie. Quand les
+            C'est l'écart entre la TMI d'entrée et la TMI de sortie qui décide. Quand les
             deux sont identiques et basses, le PER n'apporte rien de plus que l'assurance-vie,
             voire un peu moins sur les horizons courts, alors que celle-ci reste libre d'accès. Quand la TMI d'entrée est nettement supérieure
             à celle de sortie, le PER prend de l'avance. L'écart varie aussi avec la durée :
@@ -315,10 +291,9 @@ export default function GuidePerVsAv() {
           </div>
           <p>
             Avec des prélèvements sociaux de {pct(psPer)} pour le PER contre {pct(psAv)} pour
-            l'assurance-vie sur les gains, une part de l'avantage du PER est rognée mais
-            l'essentiel du résultat vient de la déduction. Pour affiner selon votre âge, notre guide{" "}
+            l'assurance-vie sur les gains, une part de l'avantage du PER est rognée, mais l'essentiel vient de la déduction. Pour affiner selon votre âge, notre guide{" "}
             <a href="/guide/per-ou-assurance-vie-selon-age-et-tmi">PER ou assurance-vie selon l'âge
-            et la TMI</a> prolonge ce tableau.
+            et la TMI</a> va plus loin.
           </p>
 
           <h2 id="plafond">Combien le PER peut-il vous faire économiser ? Le plafond de déduction</h2>
@@ -359,13 +334,12 @@ export default function GuidePerVsAv() {
             les modifier (report des plafonds non utilisés, cotisations d'entreprise, etc.) : le
             détail est dans notre guide{" "}
             <a href="/guide/plafond-per-versement-avant-31-decembre-2026">plafond PER et versement
-            avant le 31 décembre 2026</a>. Au-delà du plafond, l'assurance-vie prend le relais
-            naturellement, sans limite de versement.
+            avant le 31 décembre 2026</a>. Au-delà du plafond, passez à l'assurance-vie, qui n'a pas de limite de versement.
           </p>
 
-          <h2 id="profils">Quatre profils illustratifs</h2>
+          <h2 id="profils">Quatre exemples selon l'âge et la TMI</h2>
           <p>
-            Composites pédagogiques, qui ne décrivent aucun cas réel, avec un départ à{" "}
+            Exemples fictifs, avec un départ à{" "}
             {ageDepart} ans et la même hypothèse de {pct(rendement)} par an que ci-dessus. Pour le
             dernier profil, l'horizon étant inférieur à {dureeAv} ans, l'assurance-vie est supposée
             ouverte aujourd'hui : elle n'a donc pas encore l'abattement de l'après-{dureeAv} ans.
@@ -397,10 +371,7 @@ export default function GuidePerVsAv() {
             </table>
           </div>
           <p>
-            Dans tous les cas, la question de la liquidité n'apparaît pas dans ces chiffres : un
-            PER bloqué ne peut pas financer un projet imprévu, une assurance-vie le peut. C'est
-            pourquoi la répartition entre les deux se décide au cas par cas, et pas sur le seul
-            écart chiffré. Voir aussi{" "}
+            Ces chiffres ne disent rien de la disponibilité : un PER bloqué ne peut pas financer un projet imprévu, une assurance-vie le peut. Gardez-en donc une part suffisante. Voir aussi{" "}
             <a href="/strategies/assurance-vie-retraite">la stratégie assurance-vie pour la
             retraite</a>.
           </p>
@@ -414,46 +385,37 @@ export default function GuidePerVsAv() {
             <li>Les règles de succession ne sont pas chiffrées ici : elles favorisent généralement l'assurance-vie.</li>
           </ul>
 
-          <h2 id="cas-usage">Les cas d'usage typiques</h2>
+          <h2 id="cas-usage">Quand préférer l'un ou l'autre ?</h2>
           <h3>Le PER prend l'avantage quand…</h3>
           <ul>
             <li>Votre TMI actuelle est de {pct(FISCALITE.tmiOptions[2])}, {pct(FISCALITE.tmiOptions[3])} ou {pct(FISCALITE.tmiOptions[4])}, et vous anticipez une TMI plus faible à la retraite ;</li>
-            <li>Vous avez déjà une épargne disponible suffisante et pouvez immobiliser sans risque de regret ;</li>
-            <li>Vous cherchez une discipline d'épargne « sanctuarisée » pour la retraite.</li>
+            <li>Vous avez déjà une épargne disponible suffisante ;</li>
+            <li>Vous préférez une épargne à laquelle vous ne pourrez pas toucher avant la retraite.</li>
           </ul>
           <h3>L'assurance-vie prend l'avantage quand…</h3>
           <ul>
             <li>Votre TMI est de {pct(FISCALITE.tmiOptions[1])} (la déduction PER rapporte peu, et la fiscalité de sortie peut l'annuler) ;</li>
-            <li>Votre horizon ou vos projets sont incertains — mobilité, aide aux enfants, travaux ;</li>
+            <li>Vos projets sont incertains : mobilité, aide aux enfants, travaux ;</li>
             <li>La transmission fait partie de vos objectifs, avec l'abattement de{" "}
               {euros(TRANSMISSION.abattementSuccessionAvParBeneficiaire)} par bénéficiaire pour les versements avant 70 ans ;</li>
-            <li>Vous voulez pouvoir piloter vos revenus de retraite par rachats programmés, avec l'abattement annuel après 8 ans.</li>
+            <li>Vous voulez compléter vos revenus de retraite par des rachats programmés, avec l'abattement annuel après 8 ans.</li>
           </ul>
 
-          <h2 id="dosage">Le vrai réglage : le dosage, pas le duel</h2>
+          <h2 id="dosage">Comment combiner les deux ?</h2>
           <p>
-            Dans la pratique, la plupart des stratégies solides combinent les deux : le PER pour
-            capter la déduction à hauteur du plafond utile (et pas au-delà), l'assurance-vie pour
-            la souplesse, la succession et la décumulation par rachats. La bonne répartition dépend
-            de trois paramètres : votre TMI, votre horizon et votre besoin de liquidité. Le fonds
-            en euros, disponible dans les deux enveloppes, a servi en moyenne{" "}
+            Versez sur le PER ce que votre plafond permet de déduire à une TMI élevée, sans aller au-delà. Placez le reste en assurance-vie, pour garder de l'argent disponible, préparer la succession et compléter votre retraite par des rachats. Le fonds en euros, disponible dans les deux, a servi en moyenne{" "}
             {pct(RENDEMENTS.fondsEuros.moyen)} en {RENDEMENTS.fondsEuros.periode} (moyenne de
-            marché France Assureurs / ACPR, avant prélèvements sociaux) — un repère de rendement
-            prudent, à ne jamais confondre avec une promesse pour les années à venir.
+            marché France Assureurs / ACPR, avant prélèvements sociaux), sans garantie pour les années à venir.
           </p>
 
           <div className="note">
-            Ça dépend de votre TMI, de votre horizon et de votre besoin de liquidité — c'est
-            exactement ce qu'on regarde en bilan. Un bilan permet de les cadrer avant toute décision.
+            La répartition se décide avec votre TMI, votre âge et vos projets. Nous pouvons la regarder ensemble lors d'un bilan.
           </div>
 
           <h2 id="faq">Questions fréquentes</h2>
           <h3>Peut-on avoir un PER et une assurance-vie en même temps ?</h3>
           <p>
-            Oui, et c'est une configuration courante chez les épargnants qui préparent leur retraite : le PER capte la déduction fiscale sur les
-            versements les plus utiles compte tenu de la TMI, l'assurance-vie assure la souplesse
-            et la transmission. Les deux enveloppes ne sont pas concurrentes, elles sont
-            complémentaires.
+            Oui, et c'est courant : le PER pour la déduction fiscale, l'assurance-vie pour la souplesse et la transmission.
           </p>
           <h3>Le PER est-il vraiment bloqué jusqu'à la retraite ?</h3>
           <p>
@@ -465,7 +427,7 @@ export default function GuidePerVsAv() {
           </p>
           <h3>Que se passe-t-il si je change de TMI entre le versement et la retraite ?</h3>
           <p>
-            C'est précisément le pari implicite du PER : vous déduisez au taux de votre TMI
+            Le PER fait un pari sur votre TMI future : vous déduisez au taux de votre TMI
             actuelle, et vous êtes imposé au taux de votre TMI au moment du retrait. Si votre TMI
             baisse à la retraite (ce qui est fréquent, les revenus de remplacement étant souvent
             inférieurs aux revenus d'activité), l'opération est en général favorable ; si votre TMI reste
@@ -481,7 +443,7 @@ export default function GuidePerVsAv() {
           </p>
           <h3>Peut-on transférer un PER vers une assurance-vie, ou l'inverse ?</h3>
           <p>
-            Non, ce sont deux enveloppes juridiquement distinctes : on ne transfère pas l'épargne
+            Non, ce sont deux contrats distincts : on ne transfère pas l'épargne
             de l'une vers l'autre sans un rachat (PER : sortie anticipée dans les cas légaux
             uniquement) ou un retrait (assurance-vie), avec la fiscalité de sortie correspondante.
             En revanche, un PER peut être transféré vers un autre PER, alors qu'une assurance-vie
@@ -490,11 +452,7 @@ export default function GuidePerVsAv() {
           </p>
           <h3>Le PER est-il intéressant pour une TMI à {pct(FISCALITE.tmiOptions[1])} ?</h3>
           <p>
-            Rarement de façon isolée : la déduction rapporte peu à ce niveau de TMI, et rien ne
-            garantit que la TMI restera aussi basse au moment du retrait — auquel cas la fiscalité
-            de sortie peut annuler l'avantage obtenu à l'entrée. L'assurance-vie, sans avantage à
-            l'entrée mais avec une fiscalité de sortie prévisible et un abattement après 8 ans, est
-            souvent plus adaptée à ce profil.
+            Rarement. La déduction rapporte peu à ce niveau, et si votre TMI monte d'ici au retrait, l'impôt de sortie peut dépasser l'économie obtenue à l'entrée. L'assurance-vie, avec son abattement après 8 ans, est souvent plus adaptée.
           </p>
           <h3>Le PER est-il plus avantageux que l'assurance-vie pour la retraite ?</h3>
           <p>
@@ -546,46 +504,27 @@ export default function GuidePerVsAv() {
             santé et de vos objectifs de transmission : la rente sécurise un revenu à vie mais
             le capital converti n'est en principe plus disponible ni transmissible (sauf option de
             réversion), tandis que le capital reste disponible et transmissible mais expose au risque de
-            l'épuiser trop tôt. C'est un arbitrage qui se travaille au cas par cas, pas une règle
-            générale.
+            l'épuiser trop tôt. Beaucoup de retraités choisissent un mélange des deux.
           </p>
 
-          <h2>Notre analyse, en synthèse</h2>
+          <h2>Notre avis</h2>
           <p>
-            Le duel PER contre assurance-vie n'a pas de vainqueur universel, et se méfier de toute
-            réponse tranchée sur le sujet est un bon réflexe : le PER gagne sur la déduction à
-            l'entrée pour une TMI élevée, l'assurance-vie gagne sur la disponibilité et la
-            transmission. Aucune des deux enveloppes ne remplace l'autre — elles répondent à deux
-            moments différents du calendrier fiscal.
+            Si votre TMI est élevée, prenez les deux : le PER pour la déduction, l'assurance-vie pour garder de l'argent disponible et transmettre. À {pct(FISCALITE.tmiOptions[1])}, commencez par l'assurance-vie.
           </p>
           <p>
-            Choisir sans méthode comporte des risques : verser sur un PER sans estimer sa TMI de
-            sortie peut annuler l'avantage fiscal recherché, et négliger l'assurance-vie par
-            méconnaissance de sa fiscalité de sortie allégée après 8 ans prive d'une enveloppe
-            souple. Pour projeter votre propre cas, le{" "}
+            Avant de verser sur un PER, estimez votre TMI à la retraite. Le{" "}
             <a href="/simulateur-retraite">simulateur retraite</a> donne des ordres de grandeur,
             et la page <a href="/retraite-par-capitalisation">retraite par capitalisation</a>{" "}
-            replace ces enveloppes dans une démarche d'ensemble. Pour resituer ce duel dans le paysage
-            complet des enveloppes retraite, au-delà du seul PER et de la seule assurance-vie,
-            notre guide{" "}
+            présente les autres solutions. Notre guide{" "}
             <a href="/guide/meilleure-enveloppe-retraite">quelle est la meilleure enveloppe pour
-            préparer sa retraite ?</a> élargit la focale au PEA et au compte-titres. Côté
-            assurance-vie, le{" "}
+            préparer sa retraite ?</a> ajoute le PEA et le compte-titres à la comparaison. Côté assurance-vie, le{" "}
             <a href="/guide/assurance-vie-apres-8-ans-fiscalite-et-rente">guide de l'assurance-vie
             après 8 ans</a> et le{" "}
             <a href="/guide/rachat-partiel-assurance-vie-imposition">rachat partiel d'assurance-vie</a>{" "}
-            détaillent la sortie ; et si c'est
-            spécifiquement le duel PEA/PER qui vous intéresse, notre guide{" "}
-            <a href="/guide/pea-ou-per-pour-la-retraite">PEA ou PER pour la retraite</a> le traite
-            en détail.
+            détaillent la sortie.
           </p>
           <p>
-            Notre rôle n'est pas de vous orienter par défaut vers l'une ou l'autre enveloppe, mais
-            d'appliquer cette grille de lecture à votre situation réelle — votre TMI actuelle et
-            anticipée, votre horizon, votre besoin de liquidité et vos objectifs de transmission —
-            pour déterminer le bon dosage entre PER et assurance-vie. C'est ce que nous faisons
-            lors d'un <a href="/bilan-retraite">bilan retraite gratuit</a> : un échange
-            d'une quinzaine de minutes permet de cadrer la question, chiffres en main, sans engagement.
+            Vous voulez en parler ? Le <a href="/bilan-retraite">bilan retraite gratuit</a> dure une quinzaine de minutes, sans engagement.
           </p>
 
           <div className="note">
@@ -605,7 +544,7 @@ export default function GuidePerVsAv() {
         </div>
       </section>
 
-      <CtaBanner title="PER, assurance-vie… ou les deux, dans quelles proportions ?" />
+      <CtaBanner title="PER, assurance-vie ou les deux ? Parlons-en." />
     </>
   );
 }

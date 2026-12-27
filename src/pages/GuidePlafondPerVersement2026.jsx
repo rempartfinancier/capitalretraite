@@ -93,7 +93,7 @@ export default function GuidePlafondPerVersement2026() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · PER et impôt 2026</span>
+          <span className="eyebrow">PER et impôt 2026</span>
           <h1>PER : jusqu'à quand verser en 2026, et dans quelle limite déduire ?</h1>
           <p className="sub">
             Date limite, plafond, lecture de l'avis d'imposition et reports. Mis à jour le{" "}
@@ -121,33 +121,25 @@ export default function GuidePlafondPerVersement2026() {
               <li><a href="#date-limite">Jusqu'à quelle date verser sur un PER pour l'impôt sur les revenus de 2026 ?</a></li>
               <li><a href="#plafond">Quel est le plafond de déduction du PER pour un versement en 2026 ?</a></li>
               <li><a href="#avis">Où trouver son plafond PER sur l'avis d'imposition ?</a></li>
-              <li><a href="#exemples">Combien peut-on déduire ? Trois profils illustratifs</a></li>
+              <li><a href="#exemples">Combien peut-on déduire ? Trois exemples</a></li>
               <li><a href="#reports">Comment fonctionne le report des plafonds PER non utilisés ?</a></li>
               <li><a href="#economie">Quelle économie d'impôt pour 1 000 € versés sur un PER ?</a></li>
               <li><a href="#erreurs">Quelles erreurs éviter avant un versement de fin d'année ?</a></li>
               <li><a href="#2027">Le plafond PER changera-t-il en 2027 ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">À retenir avant de verser</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Chaque année, la même scène se répète entre la mi-novembre et Noël : on sait qu'un
-            versement sur un plan d'épargne retraite « fait baisser l'impôt », on a une somme de
-            côté, et l'on bute sur deux questions très concrètes. Jusqu'à quand ? Et jusqu'à
-            combien ? Verser trop tard, c'est décaler la déduction d'un an. Verser au-delà de son
-            plafond, c'est immobiliser de l'épargne jusqu'à la retraite sans l'avantage fiscal
-            attendu. Verser sans avoir regardé ses reports, c'est parfois laisser s'éteindre un
-            droit qui ne reviendra pas.
+            Vous avez une somme de côté et vous voulez réduire votre impôt avant la fin de l'année. Si vous versez trop tard, la déduction est décalée d'un an. Si vous dépassez votre plafond, vous bloquez de l'épargne jusqu'à la retraite sans l'avantage fiscal attendu. Et si vous oubliez de regarder vos reports, vous pouvez perdre un droit qui ne reviendra pas.
           </p>
           <p>
             Le plafond de déduction du PER est la limite annuelle, propre à chaque contribuable,
             dans laquelle les versements volontaires sur un plan d'épargne retraite sont retranchés
             du revenu imposable. Ce guide explique la règle en vigueur au {PER_PLAFOND.maj}, la
-            façon de lire la ligne qui vous concerne sur votre avis d'impôt, et le mécanisme des
-            reports, avec trois profils chiffrés. Il ne dit pas s'il faut verser, ni combien :
-            cela dépend de votre situation d'ensemble.
+            façon de lire la ligne qui vous concerne sur votre avis d'impôtet le fonctionnement des reports, avec trois exemples chiffrés.
           </p>
 
           <h2 id="date-limite">
@@ -162,12 +154,10 @@ export default function GuidePlafondPerVersement2026() {
             d'impôt apparaît sur l'avis d'impôt établi à l'été 2027.
           </p>
           <p>
-            En pratique, le 31 décembre est une date fiscale, pas une date de guichet. Chaque
-            gestionnaire de plan (assureur, banque, société de gestion) fixe sa propre date limite
+            En pratique, il faut s'y prendre plus tôt. Chaque gestionnaire de plan (assureur, banque, société de gestion) fixe sa propre date limite
             de réception des versements pour qu'ils soient comptabilisés sur l'année en cours,
             souvent plusieurs jours avant la fin du mois de décembre, et les délais d'un virement
-            ou d'un prélèvement s'y ajoutent. La date à retenir est donc celle que communique le
-            gestionnaire de votre plan, à lui demander par écrit si elle n'est pas affichée.
+            ou d'un prélèvement s'y ajoutent. Fiez-vous à la date que donne le gestionnaire de votre plan, et demandez-la-lui par écrit si elle n'est pas affichée.
           </p>
           <p>
             Après le versement, le gestionnaire adresse un justificatif fiscal (l'imprimé n° 2561
@@ -237,11 +227,11 @@ export default function GuidePlafondPerVersement2026() {
             </table>
           </div>
           <p>
-            Trois précisions changent souvent le résultat. D'abord, « nets de frais » signifie
+            Trois précisions changent souvent le résultat. « Nets de frais » signifie
             après l'abattement forfaitaire de{" "}
             {pct(PER_PLAFOND.tauxAbattementFraisProfessionnels)} (lui-même plafonné) ou après
             déduction des frais réels : la base n'est ni le salaire brut, ni le net versé sur le
-            compte. Ensuite, le plafond est individuel : chaque membre du foyer fiscal a le sien.
+            compte. Le plafond est individuel : chaque membre du foyer fiscal a le sien.
             Enfin, ce plafond de l'année est diminué de l'épargne retraite déjà constituée par
             l'entreprise l'année précédente :
           </p>
@@ -282,8 +272,7 @@ export default function GuidePlafondPerVersement2026() {
               cotisations versées en 2026 ».
             </strong>{" "}
             Selon l'administration fiscale, ce montant additionne le plafond calculé sur les
-            revenus de 2025 et les plafonds non utilisés des trois années précédentes. C'est donc
-            lui, et non la formule théorique, qui fait foi.
+            revenus de 2025 et les plafonds non utilisés des trois années précédentes. C'est ce chiffre qui fait foi.
           </p>
           <p>La lecture se fait en cinq étapes, avis en main :</p>
           <ol>
@@ -323,24 +312,22 @@ export default function GuidePlafondPerVersement2026() {
             </p>
           </div>
 
-          <h2 id="exemples">Combien peut-on déduire ? Trois profils illustratifs</h2>
+          <h2 id="exemples">Combien peut-on déduire ? Trois exemples</h2>
           <p>
             <strong>
               À salaire différent, plafond différent : de {euros(plancher2026)} pour un revenu
               d'activité modeste à plusieurs milliers d'euros de plus dès que l'on dépasse le PASS,
               avant prise en compte des reports et de l'épargne retraite d'entreprise.
             </strong>{" "}
-            Les trois profils ci-dessous sont des composites pédagogiques, sans lien avec des
-            personnes réelles. Hypothèses communes : salariés, abattement forfaitaire de{" "}
+            Les trois profils ci-dessous sont fictifs. Hypothèses communes : salariés, abattement forfaitaire de{" "}
             {pct(PER_PLAFOND.tauxAbattementFraisProfessionnels)} pour frais professionnels, salaire
-            net imposable de 2025 pris comme seul revenu d'activité. Ces chiffres sont fournis à
-            titre illustratif et ne remplacent pas la ligne de votre avis d'impôt.
+            net imposable de 2025 pris comme seul revenu d'activité. Pour votre cas, reprenez la ligne de votre avis d'impôt.
           </p>
           <div className="table-scroll">
             <table>
               <thead>
                 <tr>
-                  <th>Profil illustratif</th>
+                  <th>Profil</th>
                   <th>Salaire net imposable 2025</th>
                   <th>Revenu net de frais</th>
                   <th>Plafond de l'année (versements 2026)</th>
@@ -381,14 +368,12 @@ export default function GuidePlafondPerVersement2026() {
             </table>
           </div>
           <p>
-            Le profil A montre l'effet du plancher : avec {euros(netA)} de revenu net de frais, la
+            Pour le profil A, c'est le plancher qui joue : avec {euros(netA)} de revenu net de frais, la
             règle des {pct(PER_PLAFOND.tauxRevenusActivite)} donnerait {euros(dixPourCentA)}, mais
-            le minimum légal de {euros(plancher2026)} s'applique. Le profil C montre l'effet
-            inverse : un salaire élevé ne garantit pas un plafond élevé lorsque l'entreprise
+            le minimum légal de {euros(plancher2026)} s'applique. Le profil C montre qu'un salaire élevé ne garantit pas un plafond élevé lorsque l'entreprise
             cotise déjà à un régime de retraite supplémentaire (
             {euros(profilC.cotisationsRetraiteObligatoiresEntreprise)} de cotisations obligatoires
-            et {euros(profilC.abondementEmployeurPereco)} d'abondement dans cette illustration). Le
-            profil B, lui, dépend entièrement de ses reports, ce qui amène à la question suivante.
+            et {euros(profilC.abondementEmployeurPereco)} d'abondement dans cette illustration). Le profil B, lui, dispose de bien plus que son plafond de l'année grâce à ses reports.
           </p>
 
           <h2 id="reports">Comment fonctionne le report des plafonds PER non utilisés ?</h2>
@@ -438,27 +423,22 @@ export default function GuidePlafondPerVersement2026() {
             </table>
           </div>
           <p>
-            L'ordre d'utilisation est fixé par l'administration et ne se choisit pas : les
-            versements de 2026 s'imputent d'abord sur le plafond de l'année 2026, puis sur les
-            reliquats, du plus ancien au plus récent. Conséquence peu intuitive : tant que les
+            Vous ne choisissez pas l'ordre d'utilisation : les versements de 2026 s'imputent d'abord sur le plafond de l'année 2026, puis sur les
+            reliquats, du plus ancien au plus récent. Ainsi, tant que les
             versements de l'année ne dépassent pas le plafond de l'année, aucun reliquat ancien
             n'est consommé, et le plus ancien s'éteint.
           </p>
           <p>
-            Reprenons le profil B, à titre purement illustratif. Son plafond de l'année est de{" "}
+            Reprenons le profil B. Son plafond de l'année est de{" "}
             {euros(plafondB)} et ses reliquats sont de {euros(profilB.nonUtilise2023)} (2023),{" "}
-            {euros(profilB.nonUtilise2024)} (2024) et {euros(profilB.nonUtilise2025)} (2025). Dans
-            l'hypothèse d'un versement de {euros(profilB.versementIllustratif2026)} en 2026,{" "}
+            {euros(profilB.nonUtilise2024)} (2024) et {euros(profilB.nonUtilise2025)} (2025). S'il fait un versement de {euros(profilB.versementIllustratif2026)} en 2026,{" "}
             {euros(surPlafondAnneeB)} s'imputent sur le plafond de 2026, puis {euros(sur2023B)} sur
             le reliquat de 2023. Les {euros(perdu2023B)} restants du reliquat de 2023 ne sont plus
-            utilisables après le 31 décembre 2026 ; les reliquats de 2024 et de 2025 restent
-            intacts pour 2027 et 2028. Ce calcul décrit une mécanique, pas un montant à verser.
+            utilisables après le 31 décembre 2026 ; les reliquats de 2024 et de 2025 restent intacts pour 2027 et 2028.
           </p>
           <p>
-            Pour un couple marié ou pacsé soumis à imposition commune, une option supplémentaire
-            existe : la mutualisation des plafonds, demandée dans la déclaration de revenus (case
-            6QR). Elle permet, lorsque l'un des deux a épuisé son plafond, d'utiliser la part
-            disponible de l'autre.
+            Un couple marié ou pacsé soumis à imposition commune peut aussi mutualiser ses plafonds, sur demande dans la déclaration de revenus (case
+            6QR). Lorsque l'un des deux a épuisé son plafond, il utilise la part disponible de l'autre.
           </p>
 
           <h2 id="economie">Quelle économie d'impôt pour 1 000 € versés sur un PER ?</h2>
@@ -470,8 +450,7 @@ export default function GuidePlafondPerVersement2026() {
               {euros((versementUnitaire * tmiImposables[tmiImposables.length - 1]) / 100)} selon la
               tranche.
             </strong>{" "}
-            Hypothèse du tableau : la totalité du versement est déduite dans une seule et même
-            tranche du barème. Si la déduction fait passer une partie du revenu dans la tranche
+            Le tableau suppose que tout le versement est déduit dans une même tranche du barème. Si la déduction fait passer une partie du revenu dans la tranche
             inférieure, l'économie réelle est plus faible.
           </p>
           <div className="table-scroll">
@@ -495,11 +474,7 @@ export default function GuidePlafondPerVersement2026() {
             </table>
           </div>
           <p>
-            Cette économie n'est pas un gain définitif. En contrepartie de la déduction à l'entrée,
-            les sommes sont en principe bloquées jusqu'à la retraite et les versements déduits sont
-            imposés à la sortie. L'avantage dépend donc de l'écart entre la tranche d'imposition
-            d'aujourd'hui et celle de la retraite, que personne ne connaît avec certitude. Pour
-            mesurer cette seconde moitié de l'équation,{" "}
+            En contrepartie, les sommes sont en principe bloquées jusqu'à la retraite et les versements déduits sont imposés à la sortie. Vous gagnez donc surtout si votre tranche d'imposition est plus basse à la retraite qu'aujourd'hui. Pour la sortie,{" "}
             <a href="/guide/fiscalite-sortie-per">
               notre guide sur la fiscalité de sortie du PER
             </a>{" "}
@@ -512,8 +487,7 @@ export default function GuidePlafondPerVersement2026() {
           <h2 id="erreurs">Quelles erreurs éviter avant un versement de fin d'année ?</h2>
           <p>
             <strong>
-              Les erreurs les plus fréquentes tiennent à la lecture du plafond et au calendrier,
-              pas au choix du contrat.
+              La plupart viennent d'un plafond mal lu ou d'un versement trop tardif.
             </strong>
           </p>
           <ul>
@@ -545,9 +519,7 @@ export default function GuidePlafondPerVersement2026() {
               , à lire avant d'immobiliser une somme dont vous pourriez avoir besoin.
             </li>
             <li>
-              <strong>Raisonner sur la seule déduction.</strong> Horizon de placement, épargne de
-              précaution, tranche d'imposition attendue à la retraite : ces questions précèdent
-              celle du montant, comme l'explique{" "}
+              <strong>Raisonner sur la seule déduction.</strong> Regardez d'abord votre horizon de placement, votre épargne de précaution et votre tranche d'imposition attendue à la retraite, comme l'explique{" "}
               <a href="/guide/faut-il-ouvrir-un-per">
                 notre guide sur les cas où le PER n'est pas adapté
               </a>
@@ -567,11 +539,7 @@ export default function GuidePlafondPerVersement2026() {
             pas encore sur un avis d'impôt.
           </p>
           <p>
-            La réserve est importante : au {PER_PLAFOND.maj}, le projet de loi de finances pour
-            2027 est encore en discussion au Parlement et n'est pas voté. Les règles applicables
-            aux versements de 2027 ne peuvent donc pas être tenues pour acquises. Les règles
-            décrites dans ce guide pour les versements de 2026 sont celles du texte en vigueur à
-            cette date.
+            Rien n'est acquis pour autant : au {PER_PLAFOND.maj}, le projet de loi de finances pour 2027 est encore en discussion au Parlement et n'est pas voté. Pour les versements de 2026, les règles de ce guide sont celles du texte en vigueur à cette date.
           </p>
 
           <h2 id="faq">Questions fréquentes</h2>
@@ -585,8 +553,7 @@ export default function GuidePlafondPerVersement2026() {
           <h3>Que se passe-t-il si je verse plus que mon plafond ?</h3>
           <p>
             La part qui dépasse le plafond disponible (plafond de l'année, reports et, le cas
-            échéant, plafond mutualisé du conjoint) n'est pas déduite du revenu imposable. Avant un
-            versement important, le plus sûr est de rapprocher le montant envisagé de la ligne
+            échéant, plafond mutualisé du conjoint) n'est pas déduite du revenu imposable. Avant un versement important, comparez le montant envisagé à la ligne
             « Plafond pour les cotisations versées en 2026 » et des versements déjà faits dans
             l'année.
           </p>
@@ -612,9 +579,7 @@ export default function GuidePlafondPerVersement2026() {
           <h3>Suis-je obligé de déduire mes versements ?</h3>
           <p>
             Non. Il est possible de renoncer à la déduction au moment du versement ; la fiscalité à
-            la sortie est alors différente pour la part correspondante. Ce choix se fait versement
-            par versement auprès du gestionnaire et mérite d'être examiné lorsque la tranche
-            d'imposition est basse.
+            la sortie est alors différente pour la part correspondante. Ce choix se fait versement par versement auprès du gestionnaire. Il est surtout intéressant quand votre tranche d'imposition est basse.
           </p>
           <h3>Je suis retraité ou sans activité : ai-je droit à un plafond ?</h3>
           <p>
@@ -627,45 +592,32 @@ export default function GuidePlafondPerVersement2026() {
           <p>
             Oui : un plafond de 2023 se reporte sur les trois années suivantes, soit jusqu'aux
             versements de 2026. Il n'est toutefois consommé que si les versements de 2026 dépassent
-            d'abord le plafond propre à 2026. Laisser s'éteindre un reliquat n'est pas une faute en
-            soi : un droit à déduction n'a de valeur que si le versement a du sens par ailleurs.
+            d'abord le plafond propre à 2026. Laisser expirer un reliquat n'est pas grave si le versement n'avait pas d'intérêt pour vous.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">À retenir avant de verser</h2>
           <p>
-            La réponse tient en trois repères : la date (31 décembre 2026, et plus tôt chez la
-            plupart des gestionnaires), la formule ({pct(PER_PLAFOND.tauxRevenusActivite)} des
-            revenus d'activité de 2025 nets de frais, entre {euros(plancher2026)} et{" "}
-            {euros(plafond2026)}, plus les reports), et le document qui fait foi (la ligne
-            « Plafond pour les cotisations versées en 2026 » de votre avis d'impôt). Avec ces trois
-            éléments, la question « combien puis-je déduire ? » a une réponse exacte.
+            Versez avant le 31 décembre 2026, et plus tôt chez la plupart des gestionnaires. Votre limite est de {pct(PER_PLAFOND.tauxRevenusActivite)} des revenus d'activité de 2025 nets de frais, entre {euros(plancher2026)} et{" "}
+            {euros(plafond2026)}, plus les reports. Le montant exact est sur votre avis d'impôt, à la ligne « Plafond pour les cotisations versées en 2026 ».
           </p>
           <p>
-            Ne pas s'y pencher avant la fin de l'année peut avoir un coût : un éventuel reliquat de
-            2023 s'éteint, et une année de déduction à votre tranche actuelle ne se rattrape pas.
-            À l'inverse, verser dans la précipitation pour « ne pas perdre » un plafond peut bloquer
-            une épargne dont vous aurez besoin avant la retraite. La prochaine étape utile est donc
-            de replacer ce plafond dans l'ensemble :{" "}
-            <a href="/strategies/per">notre page consacrée à la stratégie PER</a> présente la place
-            de cette enveloppe aux côtés de l'assurance-vie et du PEA, et{" "}
+            Si vous laissez passer la date, un éventuel reliquat de 2023 est perdu. Mais ne versez pas dans la précipitation pour « ne pas perdre » un plafond : vous pourriez bloquer une épargne dont vous aurez besoin avant la retraite. Pour décider,{" "}
+            <a href="/strategies/per">notre page consacrée à la stratégie PER</a> compare le PER à l'assurance-vie et au PEA, et{" "}
             <a href="/guide/a-quel-age-commencer-per">notre guide sur l'âge d'ouverture d'un PER</a>{" "}
-            éclaire l'arbitrage entre horizon de placement et déduction.
+            aide à choisir le bon moment.
           </p>
           <p>
             Pour un premier ordre de grandeur de l'épargne à constituer, le{" "}
             <a href="/simulateur-retraite">simulateur de retraite</a> et la page{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> donnent le
-            cadre général ; les salariés trouveront les guides qui les concernent dans l'{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> vous aideront ; les salariés trouveront les guides qui les concernent dans l'{" "}
             <a href="/salaries">espace salariés</a>, et les travailleurs non salariés dans les
             espaces <a href="/independants">indépendants</a> et{" "}
             <a href="/professions-liberales">professions libérales</a>, où le plafond se calcule
             sur les bénéfices.
           </p>
           <p>
-            Si vous souhaitez situer ces chiffres dans votre trajectoire de retraite (pension
-            attendue, épargne existante, fiscalité probable à la sortie), le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à poser ce
-            cadre général avant toute décision de versement.
+            Vous voulez en parler avant de verser (pension attendue, épargne existante, fiscalité probable à la sortie) ? Le{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> est fait pour cela.
           </p>
 
           <h2 id="sources">Sources officielles</h2>
@@ -693,7 +645,7 @@ export default function GuidePlafondPerVersement2026() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Votre plafond est sur votre avis d'impôt. Sa place dans votre retraite se construit." />
+      <CtaBanner title="Vous hésitez à verser avant le 31 décembre ? Parlons-en." />
     </>
   );
 }

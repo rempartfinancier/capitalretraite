@@ -100,11 +100,10 @@ export default function GuideDeclarerRachatAvSortiePer() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · Déclaration de revenus</span>
+          <span className="eyebrow">Déclaration de revenus</span>
           <h1>Déclarer un rachat d'assurance-vie ou une sortie de PER</h1>
           <p className="sub">
-            IFU, prélèvement à la source, option pour le barème, cases de report, pièces à
-            conserver, erreurs fréquentes : la marche à suivre, avec deux exemples calculés. Mis à
+            La marche à suivre, de l'imprimé fiscal à l'avis d'impôt, avec deux exemples calculés. Mis à
             jour en {maj}.
           </p>
         </div>
@@ -116,8 +115,7 @@ export default function GuideDeclarerRachatAvSortiePer() {
               <strong>L'essentiel :</strong> vous n'avez en général pas à calculer vous-même ce que
               vous déclarez : l'assureur ou l'établissement qui gère votre PER transmet les montants à
               l'administration et vous remet un imprimé fiscal unique (IFU) début d'année suivante,
-              dont les chiffres sont préremplis dans votre déclaration. Votre travail est de les
-              vérifier, de choisir entre le taux forfaitaire et le barème, et de conserver les
+              dont les chiffres sont préremplis dans votre déclaration. À vous de les vérifier, de choisir entre le taux forfaitaire et le barème, et de conserver les
               justificatifs. Dans l'exemple de ce guide, un rachat contenant {euros(gainsAv)} de
               gains subit {eur(acompteApres8)} d'acompte, mais l'impôt réel est de {eur(irDu)} :
               l'administration restitue {eur(restitution)}.
@@ -134,27 +132,25 @@ export default function GuideDeclarerRachatAvSortiePer() {
               <li><a href="#cases">Où reporter les montants ? Cases et notice officielle</a></li>
               <li><a href="#per-capital">Comment déclarer une sortie de PER en capital ?</a></li>
               <li><a href="#per-rente">Et une sortie en rente ?</a></li>
-              <li><a href="#etapes">Démarche en étapes, de la demande à l'avis d'impôt</a></li>
+              <li><a href="#etapes">Les étapes, de la demande à l'avis d'impôt</a></li>
               <li><a href="#pieces">Quelles pièces conserver ?</a></li>
               <li><a href="#checklist">Check-list</a></li>
-              <li><a href="#tableau">Option barème : quand ça vaut le coup, quand éviter</a></li>
+              <li><a href="#tableau">Faut-il choisir l'option pour le barème ?</a></li>
               <li><a href="#erreurs">Erreurs fréquentes</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">À retenir</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Prenons un cas composite, sans lien avec une personne réelle : un retraité qui a
-            racheté une partie de son assurance-vie au printemps, puis liquidé une partie de son
+            Prenons un cas fictif : un retraité a racheté une partie de son assurance-vie au printemps, puis liquidé une partie de son
             PER en capital à l'automne. En mars suivant, il découvre un IFU, un acompte déjà
             prélevé, plusieurs cases préremplies et un choix à faire entre deux modes
-            d'imposition. Rien n'est compliqué, mais la première fois, on ne sait pas par où
-            commencer.
+            d'imposition. Rien de compliqué, mais la première fois, on ne sait pas par où commencer.
           </p>
           <p>
-            Ce guide traite la déclaration, pas le calcul de fond. Pour savoir comment se calcule
+            Ce guide porte sur la déclaration. Pour savoir comment se calcule
             la part de gains d'un rachat, reportez-vous à{" "}
             <a href="/guide/rachat-partiel-assurance-vie-imposition">
               notre guide du rachat partiel
@@ -167,8 +163,7 @@ export default function GuideDeclarerRachatAvSortiePer() {
           <p>
             L'assureur ou l'organisme gestionnaire du PER informe l'administration des sommes
             versées ; le contribuable, lui, doit vérifier et valider sa déclaration de revenus.
-            Les montants sont en principe préremplis, mais le préremplissage n'est pas une
-            garantie : en cas d'erreur ou d'omission, c'est vous qui devez corriger.
+            Les montants sont en principe préremplis, mais peuvent être faux ou incomplets : en cas d'erreur ou d'omission, c'est vous qui devez corriger.
           </p>
           <p>
             Deux situations demandent plus d'attention : lorsque vous détenez plusieurs contrats
@@ -216,7 +211,7 @@ export default function GuideDeclarerRachatAvSortiePer() {
           <h2 id="exemple-av">Exemple chiffré : un rachat d'assurance-vie, de l'acompte à la restitution</h2>
           <div className="note">
             <p>
-              Exemple illustratif, sans lien avec un cas réel : un contribuable seul rachète une
+              Exemple fictif : un contribuable seul rachète une
               partie d'un contrat de plus de {duree} ans, dont la part de gains est de{" "}
               {euros(gainsAv)}. Les versements sont postérieurs au {AV_RACHAT.datePivotPrimes},
               aucun prélèvement social n'a déjà été acquitté, il n'y a pas d'autre rachat dans
@@ -279,8 +274,7 @@ export default function GuideDeclarerRachatAvSortiePer() {
           <h2 id="cases">Où reporter les montants ? Cases et notice officielle</h2>
           <p>
             Les numéros de cases de la déclaration de revenus changent d'une année à l'autre et
-            selon le type de revenu : nous ne les listons pas ici pour ne pas vous induire en
-            erreur. La marche à suivre est la suivante :
+            selon le type de revenu : nous ne les listons donc pas ici. Procédez ainsi :
           </p>
           <ul>
             <li>
@@ -316,7 +310,7 @@ export default function GuideDeclarerRachatAvSortiePer() {
           </p>
           <div className="note">
             <p>
-              Exemple illustratif, sans lien avec un cas réel : un capital de {euros(capitalPer)}{" "}
+              Exemple fictif : un capital de {euros(capitalPer)}{" "}
               est retiré en une fois, dont {euros(versementsDeduits)} de versements déduits et{" "}
               {euros(gainsPer)} de gains. Par simplification, on applique une tranche marginale de{" "}
               {tmi} % à l'ensemble des versements déduits (le barème est en réalité progressif).
@@ -359,10 +353,9 @@ export default function GuideDeclarerRachatAvSortiePer() {
           </div>
           <p>
             Cette sortie unique concentre {euros(versementsDeduits)} de revenu imposable sur une
-            seule année, ce qui peut faire monter le taux. Fractionner les retraits sur plusieurs
-            années, lorsque le contrat le permet, est l'un des leviers présentés dans{" "}
+            seule année, ce qui peut faire monter le taux. Si votre contrat le permet, étalez plutôt les retraits sur plusieurs années, comme l'explique{" "}
             <a href="/guide/fiscalite-sortie-per">notre guide de la fiscalité de sortie du PER</a>.
-            Pour la démarche de liquidation auprès de l'organisme, voir{" "}
+            Pour demander la liquidation à l'organisme, voir{" "}
             <a href="/guide/liquider-son-per-a-la-retraite-demarche">
               liquider son PER à la retraite
             </a>
@@ -384,7 +377,7 @@ export default function GuideDeclarerRachatAvSortiePer() {
             document fiscal.
           </p>
 
-          <h2 id="etapes">Démarche en étapes, de la demande à l'avis d'impôt</h2>
+          <h2 id="etapes">Les étapes, de la demande à l'avis d'impôt</h2>
           <ol>
             <li>
               <strong>Simuler avant de demander.</strong> Demandez à l'assureur ou à l'organisme
@@ -423,8 +416,7 @@ export default function GuideDeclarerRachatAvSortiePer() {
             copie de votre déclaration et l'avis d'imposition. Pour un PER, ajoutez l'attestation
             fiscale qui ventile versements déduits, non déduits et gains, ainsi que les
             justificatifs de vos déductions antérieures. L'administration peut demander ces pièces
-            plusieurs années après : gardez-les au moins tant que la reprise est possible, durée que
-            précise l'administration fiscale.
+            plusieurs années après : gardez-les au moins tant qu'un contrôle reste possible, durée que précise l'administration fiscale.
           </p>
 
           <h2 id="checklist">Check-list</h2>
@@ -437,7 +429,7 @@ export default function GuideDeclarerRachatAvSortiePer() {
             <li>Les pièces sont archivées, avec la notice de l'année.</li>
           </ul>
 
-          <h2 id="tableau">Option barème : quand ça vaut le coup, quand éviter</h2>
+          <h2 id="tableau">Faut-il choisir l'option pour le barème ?</h2>
           <div className="table-scroll">
             <table>
               <thead>
@@ -555,26 +547,20 @@ export default function GuideDeclarerRachatAvSortiePer() {
             pourquoi les montants varient d'un contrat à l'autre.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">À retenir</h2>
           <p>
-            Déclarer un rachat ou une sortie de PER est surtout une affaire de vérification : le
-            fisc connaît les montants, vous restez responsable de leur exactitude et de l'option
-            que vous cochez. Dans nos exemples, l'acompte est loin de l'impôt réellement dû ({eur(
+            Le fisc connaît déjà les montants, mais vous restez responsable de leur exactitude et de l'option que vous cochez. Vérifiez donc tout avant de valider. Dans nos exemples, l'acompte est loin de l'impôt réellement dû ({eur(
               acompteApres8
             )} retenus pour {eur(irDu)} dus), et une sortie en capital de PER concentre en une année
             un impôt de {eur(totalPer)}.
           </p>
           <p>
-            Pour préparer ces opérations, simulez avant de demander ; pour les décisions de fond,
-            voir{" "}
+            Avant tout nouveau retrait, demandez une simulation. Pour choisir dans quel placement puiser d'abord, voir{" "}
             <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a> et{" "}
-            <a href="/strategies/decumulation">la stratégie de décumulation</a>. Si vous voulez
-            situer ces retraits dans votre trajectoire,{" "}
-            <a href="/bilan-retraite">le bilan retraite gratuit de 15 minutes</a> permet de poser
-            le cadre avant de signer. Ces retraits s'inscrivent aussi dans un projet plus large de{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>, que le{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> permet d'estimer ; les
-            professions libérales, les indépendants et les salariés ont chacun un espace dédié :{" "}
+            <a href="/strategies/decumulation">la stratégie de décumulation</a>. Une question avant de signer ?{" "}
+            <a href="/bilan-retraite">Le bilan retraite gratuit de 15 minutes</a> est là pour cela. Voyez aussi notre page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> et le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a> ; les professions libérales, les indépendants et les salariés ont chacun un espace dédié :{" "}
             <a href="/professions-liberales">professions libérales</a>,{" "}
             <a href="/independants">indépendants</a>, <a href="/salaries">salariés</a>.
           </p>
@@ -627,7 +613,7 @@ export default function GuideDeclarerRachatAvSortiePer() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Un retrait se déclare en quelques cases. Il se prépare bien avant." />
+      <CtaBanner title="Un retrait à préparer ? Parlons-en avant." />
     </>
   );
 }

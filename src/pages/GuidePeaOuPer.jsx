@@ -12,7 +12,7 @@ export default function GuidePeaOuPer() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Le match central</span>
+          <span className="eyebrow">Guide retraite</span>
           <h1>PEA ou PER pour préparer sa retraite ?</h1>
         </div>
       </section>
@@ -21,78 +21,47 @@ export default function GuidePeaOuPer() {
           <div className="resume-executif">
             <p>
               <strong>L'essentiel :</strong> le PEA et le PER assurantiel ne répondent pas au
-              même besoin. Le PEA est fait pour être consommé du vivant de son titulaire — il
-              ne se transmet pas et se clôture au décès sans aucun abattement. Le PER, lui,
-              devient particulièrement intéressant en cas de décès avant liquidation : la
-              déduction obtenue à l'entrée reste acquise et un abattement s'applique aux
-              bénéficiaires, l'âge du titulaire au décès déterminant celui qui s'applique.
-              Dans la plupart des situations, les deux enveloppes se complètent plutôt qu'elles
-              ne s'opposent.
+              même besoin. Le PEA se dépense de votre vivant : il se clôture au décès, sans aucun abattement. Le PER se transmet mieux : si vous décédez avant la liquidation, la déduction obtenue à l'entrée reste acquise et vos bénéficiaires profitent d'un abattement, qui dépend de votre âge au décès. Dans la plupart des cas, vous avez intérêt à détenir les deux.
             </p>
           </div>
 
           <p>
-            Le PEA (plan d'épargne en actions) et le PER (plan d'épargne retraite) sont
-            régulièrement présentés comme deux candidats au même poste : « la » meilleure
-            enveloppe pour préparer sa retraite. Le duel fait de l'audience sur les réseaux
-            sociaux, mais il repose sur une question mal posée. Ces deux enveloppes n'ont
-            presque rien en commun — ni la fiscalité, ni la disponibilité, ni surtout ce
-            qu'il advient de l'argent au décès. Notre analyse : le bon choix ne se tranche
-            pas en comparant des rendements, mais en répondant d'abord à une question que
-            personne ne pose — voulez-vous consommer ce capital de votre vivant, ou le
-            transmettre ?
+            On présente souvent le PEA (plan d'épargne en actions) et le PER (plan d'épargne retraite) comme deux concurrents. Ils n'ont pourtant presque rien en commun : ni la fiscalité, ni la disponibilité, ni ce que devient l'argent au décès. Avant de comparer les rendements, demandez-vous donc si vous voulez dépenser ce capital de votre vivant ou le transmettre.
           </p>
           <p>
-            Cet article se concentre volontairement sur le duel PEA/PER, à l'exclusion des
-            autres enveloppes retraite. Si votre question porte plus largement sur l'ensemble
-            des solutions disponibles — assurance-vie, compte-titres, immobilier — et que vous
-            hésitez entre plus de deux enveloppes, notre guide{" "}
-            <a href="/guide/meilleure-enveloppe-retraite">quelle est la meilleure enveloppe pour
-            préparer sa retraite ?</a> répond à cette question plus large.
+            Vous hésitez aussi avec l'assurance-vie, le compte-titres ou l'immobilier ? Lisez plutôt notre guide{" "}
+            <a href="/guide/meilleure-enveloppe-retraite">quelle est la meilleure enveloppe pour préparer sa retraite ?</a>
           </p>
           <div className="sommaire">
             <strong>Sommaire</strong>
             <ol>
-              <li><a href="#question">La question que personne ne pose</a></li>
-              <li><a href="#pea">Le PEA : l'enveloppe à vivre</a></li>
-              <li><a href="#per">Le PER : l'enveloppe à transmettre</a></li>
+              <li><a href="#question">Dépenser ou transmettre ?</a></li>
+              <li><a href="#pea">Le PEA, à utiliser de son vivant</a></li>
+              <li><a href="#per">Le PER, plus favorable pour transmettre</a></li>
               <li><a href="#tableau">Le comparatif point par point</a></li>
-              <li><a href="#verdict">Notre verdict, nuancé</a></li>
+              <li><a href="#verdict">Notre avis</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
             </ol>
           </div>
 
-          <h2 id="question">La question que personne ne pose</h2>
+          <h2 id="question">Dépenser ou transmettre ?</h2>
           <p>
-            Un discours répandu oppose le PEA et le PER sur le terrain de la performance ou
-            des frais, comme s'il s'agissait de deux versions concurrentes du même produit.
-            Cet argument est exact sur un point : les deux enveloppes permettent de loger des
-            actions et de viser, sur le très long terme, des rendements du même ordre de
-            grandeur. En revanche, il occulte l'essentiel — le PEA et le PER ne répondent pas
-            au même besoin, et la différence se joue le jour où vous n'êtes plus là pour en
-            profiter.
+            On compare souvent le PEA et le PER sur la performance ou les frais. Or les deux permettent de détenir des actions et de viser, sur le très long terme, des rendements du même ordre de grandeur. La vraie différence apparaît au décès du titulaire.
           </p>
           <p>
-            Notre analyse : il n'existe pas de bonne ou de mauvaise enveloppe dans l'absolu,
-            seulement des enveloppes adaptées ou non à un objectif. Le PEA est construit pour
-            être vidé par son titulaire. Le PER assurantiel (souscrit auprès d'un assureur —
-            c'est le cas de la majorité des PER individuels) est construit pour survivre à son
-            titulaire dans de bonnes conditions fiscales. Poser la question « lequel est le
-            meilleur ? » sans préciser « pour consommer ou pour transmettre ? », c'est confondre
-            deux outils qui n'ont pas la même fonction.
+            Le PEA n'a d'avantage fiscal que si vous le videz vous-même. Le PER assurantiel (souscrit auprès d'un assureur, comme la majorité des PER individuels) se transmet au contraire dans de bonnes conditions fiscales.
           </p>
 
-          <h2 id="pea">Le PEA : l'enveloppe à vivre</h2>
+          <h2 id="pea">Le PEA, à utiliser de son vivant</h2>
           <p>
-            Le PEA est une enveloppe dédiée aux actions européennes et aux fonds éligibles
-            (dont certains ETF — fonds indiciels cotés qui répliquent un indice boursier).
+            Le PEA est réservé aux actions européennes et aux fonds éligibles, dont certains ETF (fonds cotés qui répliquent un indice boursier).
             Les versements y sont libres dans la limite d'un plafond de 150 000 € (plafond
             légal en vigueur en {HYPOTHESES_MAJ}), non reconstituable : un retrait ampute
             définitivement cette capacité, il ne « libère » pas de place pour de nouveaux
             versements.
           </p>
           <p>
-            Sa mécanique de sortie est simple et généreuse. Passé un délai de{" "}
+            La sortie est simple et avantageuse. Passé un délai de{" "}
             {FISCALITE.peaExonerationIRApres} ans, les retraits sont libres et n'entraînent
             plus la clôture du plan ; les plus-values retirées sont exonérées d'impôt sur le
             revenu. Ne restent dus que les prélèvements sociaux (l'ensemble CSG-CRDS appliqué
@@ -103,62 +72,41 @@ export default function GuidePeaOuPer() {
             l'impôt sur le revenu : c'est la grande différence avec le PER.
           </p>
           <p>
-            Mais cette générosité s'arrête net au décès. Le PEA ne se transmet pas : il est
+            L'avantage s'arrête au décès. Le PEA ne se transmet pas : il est
             clôturé automatiquement le jour du décès de son titulaire, quelles que soient les
             conditions de marché à cet instant précis. Les prélèvements sociaux deviennent
-            exigibles sur l'ensemble des plus-values accumulées depuis l'ouverture — pas
-            seulement sur les gains récents — et le capital rejoint la succession sans le
-            moindre abattement propre à l'enveloppe : il est traité comme n'importe quel autre
+            exigibles sur l'ensemble des plus-values accumulées depuis l'ouverture, et le capital rejoint la succession sans le moindre abattement propre au PEA : il est traité comme n'importe quel autre
             actif, aux droits de succession de droit commun.
           </p>
           <div className="note">
             <p>
-              Notre analyse : ce sort au décès n'est pas un détail technique, c'est la clé de
-              lecture de toute la stratégie PEA. Une enveloppe qui n'offre aucun avantage
-              successoral doit, par construction, être pensée pour être consommée du vivant
-              de son titulaire — pas conservée « au cas où » jusqu'à un âge avancé.
+              Prévoyez donc de dépenser votre PEA de votre vivant plutôt que de le garder « au cas où » jusqu'à un âge avancé.
             </p>
           </div>
           <p>
-            Pour approfondir la mécanique complète, notre page{" "}
+            Notre page{" "}
             <a href="/strategies/pea-retraite">le PEA comme outil retraite</a> détaille les
             usages et les pièges du plafond.
           </p>
 
-          <h2 id="per">Le PER : l'enveloppe à transmettre</h2>
+          <h2 id="per">Le PER, plus favorable pour transmettre</h2>
           <p>
-            Le PER assurantiel obéit à une logique inverse. L'épargne y est bloquée jusqu'à la
+            Avec le PER assurantiel, c'est l'inverse. L'épargne y est bloquée jusqu'à la
             retraite, hors cas de déblocage anticipé prévus par la loi (accidents de la vie,
             achat de la résidence principale). Et sa fiscalité de sortie est réelle : les
             versements volontaires déduits à l'entrée sont réintégrés au barème progressif de
             l'impôt sur le revenu, et les gains générés supportent le PFU (prélèvement
-            forfaitaire unique, taxation à taux fixe des revenus du capital) — soit{" "}
+            forfaitaire unique, taxation à taux fixe des revenus du capital), soit{" "}
             {pct(FISCALITE.pfuIR)} d'impôt sur le revenu plus{" "}
             {pct(FISCALITE.prelevementsSociaux.per)} de prélèvements sociaux depuis la LFSS
-            2026 (barème en vigueur en {HYPOTHESES_MAJ}). Sur le papier, le PER est donc
-            nettement moins accueillant que le PEA pour qui veut simplement récupérer son
-            argent à la retraite.
+            2026 (barème en vigueur en {HYPOTHESES_MAJ}). Si vous voulez simplement récupérer votre argent à la retraite, le PEA est donc nettement plus favorable.
           </p>
           <p>
-            Un discours fréquent s'arrête là et présente le PER comme l'enveloppe qui « fait
-            baisser vos impôts ». C'est exact sur un point : la déduction des versements du
-            revenu imposable procure une économie immédiate, proportionnelle à la TMI (tranche
-            marginale d'imposition — le taux qui frappe vos derniers euros de revenu). Mais
-            cette présentation omet l'essentiel : cette déduction est un report d'imposition,
-            jamais un cadeau. Les sommes déduites seront réintégrées au barème le jour de la
-            sortie, et personne ne connaît le barème qui s'appliquera dans quinze ou vingt ans.
-            La déduction à l'entrée ne devrait donc jamais être le seul critère d'ouverture
-            d'un PER.
+            Le PER se vend surtout comme le placement qui « fait baisser vos impôts ». C'est vrai l'année du versement : la déduction vous fait économiser un montant proportionnel à votre TMI (tranche marginale d'imposition, le taux qui frappe vos derniers euros de revenu). Mais l'impôt est seulement reporté. Les sommes déduites seront réintégrées au barème le jour de la sortie, et personne ne connaît le barème qui s'appliquera dans quinze ou vingt ans. N'ouvrez donc jamais un PER pour cette seule raison.
           </p>
           <p>
-            Là où le PER change de nature, c'est précisément sur le terrain où le PEA
-            s'effondre : le décès avant la liquidation du plan. Dans ce cas, la déduction
-            obtenue à l'entrée devient définitivement acquise — elle n'est jamais réintégrée,
-            même après 70 ans. Les capitaux transmis bénéficient d'un abattement de
-            152 500 € par bénéficiaire lorsque le titulaire décède avant 70 ans (règles en
-            vigueur en {HYPOTHESES_MAJ}) — et c'est bien l'âge au moment du décès qui
-            détermine l'abattement applicable, pas la date à laquelle les versements ont été
-            effectués, contrairement à l'assurance-vie (voir l'article{" "}
+            Le PER prend l'avantage en cas de décès avant la liquidation du plan. La déduction obtenue à l'entrée est alors définitivement acquise ; elle n'est jamais réintégrée, même après 70 ans. Les capitaux transmis bénéficient d'un abattement de
+            152 500 € par bénéficiaire lorsque le titulaire décède avant 70 ans (règles en vigueur en {HYPOTHESES_MAJ}). C'est l'âge au moment du décès qui compte, alors qu'en assurance-vie c'est l'âge au moment des versements (voir l'article{" "}
             <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006307325" target="_blank" rel="noopener noreferrer">
               990 I du Code général des impôts
             </a>{" "}
@@ -172,12 +120,10 @@ export default function GuidePeaOuPer() {
           </p>
           <div className="note">
             <p>
-              Précision importante : ces avantages successoraux sont réservés au PER{" "}
+              Ces avantages successoraux sont réservés au PER{" "}
               <strong>assurantiel</strong>. Un PER bancaire, ou la plupart des PER collectifs
               d'entreprise (issus d'anciens PERCO), fonctionnent comme un compte-titres : au
-              décès, tout entre dans la masse successorale, sans abattement propre. Vérifier
-              la nature de son contrat auprès de son assureur ou de sa banque est la première
-              chose à faire avant de bâtir une stratégie de transmission autour du PER.
+              décès, tout entre dans la masse successorale, sans abattement propre. Si vous comptez transmettre votre PER, vérifiez d'abord de quel type il est auprès de votre assureur ou de votre banque.
             </p>
           </div>
           <p>
@@ -246,43 +192,25 @@ export default function GuidePeaOuPer() {
           </div>
           <p>
             Les montants, taux et abattements de ce tableau sont ceux en vigueur en{" "}
-            {HYPOTHESES_MAJ} ; chaque loi de finances peut les faire évoluer, et ils doivent
-            être revérifiés avant toute décision. À titre d'illustration : sur une hypothèse de
+            {HYPOTHESES_MAJ} ; chaque loi de finances peut les faire évoluer. Avec une hypothèse de
             rendement actions long terme de l'ordre de {pct(RENDEMENTS.ucActionsLongTerme.moyen)}{" "}
             par an ({RENDEMENTS.ucActionsLongTerme.periode}, {RENDEMENTS.ucActionsLongTerme.source}),
-            l'écart entre les deux enveloppes ne se joue pas sur la performance brute des
-            supports — comparable dans les deux cas — mais sur ce qui reste net après
-            fiscalité de sortie ou droits de succession. Ces performances passées ne préjugent
+            la performance brute des supports est comparable dans les deux cas. L'écart vient de ce qui reste après l'impôt de sortie ou les droits de succession. Ces performances passées ne préjugent
             en rien des performances futures.
           </p>
 
-          <h2 id="verdict">Notre verdict, nuancé</h2>
+          <h2 id="verdict">Notre avis</h2>
           <p>
-            Opposer le PEA et le PER comme deux concurrents pour le même trophée est, dans
-            notre analyse, une fausse piste. Ce n'est pas l'un ou l'autre : les deux se
-            complètent, précisément parce qu'ils excellent sur deux terrains différents. Le
-            PEA est l'enveloppe à consommer en premier — il ne pardonne rien au décès, autant
-            en profiter de son vivant. Le PER, lui, se garde plus volontiers en réserve, pour
-            un objectif de transmission ou de protection de la famille.
+            Ouvrez les deux si votre TMI justifie la déduction du PER. À la retraite, dépensez le PEA en premier, puisqu'il perd tout avantage au décès. Gardez plutôt le PER en réserve pour transmettre ou protéger votre famille, quitte à ne jamais le liquider.
           </p>
           <p>
-            Un ordre de décaissement indicatif à la retraite consiste ainsi à puiser d'abord
-            dans le PEA, et à garder le PER pour la fin — voire à ne jamais le liquider si
-            l'objectif de transmission prime. Cette hiérarchie n'est toutefois pas une règle
-            universelle : elle dépend de vos besoins de revenus, de votre TMI, de votre état de
-            santé et de la composition de votre famille. Elle s'apprécie toujours au cas par
-            cas, ce que détaille notre page sur{" "}
+            Cet ordre peut changer selon vos besoins de revenus, votre TMI, votre état de santé et votre famille. Nous l'expliquons dans notre page sur{" "}
             <a href="/strategies/decumulation">l'ordre de décaissement à la retraite</a>.
           </p>
           <p>
-            Un dernier point mérite d'être répété, car il est trop souvent passé sous silence :
-            la déduction fiscale du PER ne doit jamais être le seul critère de décision.
-            C'est un report d'imposition, pas un gain acquis — et un euro d'impôt reporté n'a
-            de valeur que si la stratégie globale (objectif, horizon, situation familiale) le
-            justifie. Le guide{" "}
+            Notre guide{" "}
             <a href="/guide/meilleure-enveloppe-retraite">quelle est la meilleure enveloppe pour la retraite ?</a>{" "}
-            replace ce duel PEA/PER dans le paysage complet des enveloppes disponibles. Pour
-            replacer ces choix dans une démarche globale, consultez notre présentation de la{" "}
+            les compare à l'assurance-vie, au compte-titres et à l'immobilier. Vous pouvez aussi lire notre présentation de la{" "}
             <a href="/retraite-par-capitalisation">retraite par capitalisation</a>, testez
             votre situation avec le <a href="/simulateur-retraite">simulateur retraite</a>{" "}
             (estimation indicative) ou demandez un <a href="/bilan-retraite">bilan retraite</a>.
@@ -295,24 +223,19 @@ export default function GuidePeaOuPer() {
           <h2 id="faq">Questions fréquentes</h2>
           <h3>Peut-on ouvrir un PEA et un PER en même temps ?</h3>
           <p>
-            Oui, sans aucune restriction : ce sont deux enveloppes indépendantes, avec leurs
-            propres plafonds et leur propre fiscalité, qui peuvent parfaitement coexister et se
-            compléter dans une même stratégie retraite.
+            Oui, sans aucune restriction. Chacun a ses propres plafonds et sa propre fiscalité.
           </p>
           <h3>Le PER est-il toujours plus intéressant pour la transmission que le PEA ?</h3>
           <p>
             Dans la quasi-totalité des cas, oui, pour le PER assurantiel : c'est le seul des
             deux qui prévoit un abattement dédié et une déduction fiscale définitivement
-            acquise au décès. Le PEA, à l'inverse, ne prévoit aucun avantage successoral et se
-            clôture automatiquement — un point structurel, pas une question d'arbitrage au cas
-            par cas.
+            acquise au décès. Le PEA ne prévoit aucun avantage successoral et se clôture automatiquement au décès.
           </p>
           <h3>Que devient un PER bancaire au décès, par rapport à un PER assurantiel ?</h3>
           <p>
             Un PER bancaire fonctionne comme un compte-titres ordinaire : à la différence du
             PER assurantiel, il ne bénéficie d'aucun abattement propre et entre intégralement
-            dans la masse successorale. Vérifier la nature exacte de son PER est donc un
-            préalable indispensable avant de compter sur un avantage successoral.
+            dans la masse successorale. Vérifiez donc le type de votre PER avant de compter sur un avantage successoral.
           </p>
           <h3>Peut-on retirer l'argent du PER avant la retraite ?</h3>
           <p>
@@ -327,14 +250,11 @@ export default function GuidePeaOuPer() {
             La déduction à l'entrée du PER perd une grande partie de son intérêt si la tranche
             marginale d'imposition est nulle ou faible, puisqu'il n'y a alors que peu ou pas
             d'impôt à économiser immédiatement. Le PEA, dont l'avantage se situe entièrement à
-            la sortie, mérite dans ce cas d'être examiné en priorité — sans que cela dispense
-            d'une étude individuelle de la situation.
+            la sortie, passe alors en premier.
           </p>
           <h3>Le plafond de versement du PEA se reconstitue-t-il avec le temps ?</h3>
           <p>
-            Non : contrairement à d'autres enveloppes, un retrait sur un PEA ampute
-            définitivement la capacité de versement de 150 000 €, sans possibilité de la
-            reconstituer ultérieurement, même des années après le retrait.
+            Non. Un retrait ampute définitivement la capacité de versement de 150 000 €, même des années après.
           </p>
 
           <div className="note">

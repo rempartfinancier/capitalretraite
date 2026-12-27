@@ -55,11 +55,10 @@ export default function GuideTransfererPer() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · PER</span>
+          <span className="eyebrow">Guide PER</span>
           <h1>Transférer son PER : frais, délais et démarche</h1>
           <p className="sub">
-            PER vers PER, ou PERP, Madelin, article 83 et PERCO vers PER : qui fait quoi, ce qui est
-            conservé, ce qui peut être perdu. Mis à jour en {maj}.
+            PER vers PER, ou PERP, Madelin, article 83 et PERCO vers PER : les étapes, ce que vous gardez et ce que vous pouvez perdre. Mis à jour en {maj}.
           </p>
         </div>
       </section>
@@ -73,7 +72,7 @@ export default function GuideTransfererPer() {
               plafonne les frais de transfert à {pct(fraisMaxPct)} des droits acquis et les
               supprime {anneesNuls} ans après le premier versement ; pour un PER individuel, le
               délai est de {delaiMois} mois au plus une fois la demande complète (à confirmer selon votre
-              contrat). Exemple illustratif : sur {euros(encours)}, le transfert coûte au plus{" "}
+              contrat). Par exemple, sur {euros(encours)}, le transfert coûte au plus{" "}
               {euros(fraisTransfert)} et peut se rentabiliser en environ{" "}
               {String(pointMortAnnees).replace(".", ",")} ans si les frais de gestion baissent.
             </p>
@@ -92,41 +91,33 @@ export default function GuideTransfererPer() {
               <li><a href="#impossible">Peut-on transférer son PER vers une assurance-vie ?</a></li>
               <li><a href="#pieges">Quels pièges éviter ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Faut-il transférer ? Notre avis</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Il arrive que l'on réalise, quelques années après l'ouverture, que son PER coûte
-            plus cher qu'on ne le pensait. Un relevé annuel qui détaille enfin les frais, une
-            offre concurrente aperçue au détour d'un article, et la question devient pratique :
-            peut-on partir ailleurs sans tout casser ? La réponse est oui, mais dans un cadre
-            précis, avec une démarche qui n'est pas celle que l'on croit.
+            Votre relevé annuel vous a appris que votre PER coûte plus cher que prévu ? Vous pouvez le déplacer sans perdre vos avantages, à condition de suivre la bonne procédure.
           </p>
           <p>
-            Prenons un profil illustratif, sans lien avec un cas réel : une salariée de 49 ans
+            Prenons un cas fictif : une salariée de 49 ans
             qui détient un PER ouvert en agence il y a trois ans, investi en grande partie sur
             des supports aux frais élevés. Elle voudrait le déplacer vers une offre en ligne, mais
-            craint de perdre l'économie d'impôt déjà obtenue. Ce guide explique comment faire et
-            quand cela vaut la peine ; pour comprendre les coûts d'un PER en général, voyez{" "}
+            craint de perdre l'économie d'impôt déjà obtenue. Elle ne la perdra pas. Pour comprendre les coûts d'un PER en général, voyez{" "}
             <a href="/guide/combien-coute-un-per">notre guide sur le coût d'un PER</a> et{" "}
             <a href="/guide/per-bancaire-frais-gestion-horizon">celui sur les PER bancaires</a>.
           </p>
 
           <h2 id="quand">Quand transférer son PER a-t-il un sens ?</h2>
           <p>
-            Un transfert a du sens lorsque l'économie annuelle de frais, ou l'amélioration des
-            supports, dépasse durablement le coût du transfert. Il a rarement de sens si le PER
+            Quand l'économie de frais, ou de meilleurs supports, dépasse durablement le coût du transfert. Il a rarement de sens si le PER
             est proche de la sortie, si les frais de transfert sont élevés ou si le contrat
             actuel comporte une garantie que l'on ne retrouverait pas ailleurs.
           </p>
 
           <h2 id="etapes">Comment transférer son PER, étape par étape ?</h2>
           <p>
-            La règle essentielle est simple : on ne s'adresse jamais d'abord à son organisme
-            actuel pour « sortir » l'argent, mais à l'organisme d'accueil pour qu'il le
-            réclame.
+            Ne demandez pas à votre organisme actuel de « sortir » l'argent. Adressez-vous à l'organisme d'accueil : c'est lui qui le réclame.
           </p>
           <ol>
             <li>
@@ -164,12 +155,11 @@ export default function GuideTransfererPer() {
 
           <h2 id="anciens">Peut-on transférer un PERP, un Madelin, un article 83 ou un PERCO vers un PER ?</h2>
           <p>
-            Oui : le PER a été conçu pour absorber les anciens produits d'épargne retraite. Un
-            PERP, un contrat Madelin, un contrat « article 83 » ou un PERCO peut être transféré
+            Oui, le PER est prévu pour cela. Un PERP, un contrat Madelin, un contrat « article 83 » ou un PERCO peut être transféré
             vers un PER, individuel ou d'entreprise selon l'origine des sommes. Les modalités
             diffèrent d'un produit à l'autre : pour un PERP ou un Madelin, les frais de transfert
             sont eux aussi plafonnés à {pct(fraisMaxPct)}, mais ne deviennent nuls qu'après dix
-            ans, et le délai peut aller jusqu'à quatre mois. À vérifier au cas par cas.
+            ans, et le délai peut aller jusqu'à quatre mois.
             {/* À VÉRIFIER : plafond de 1 % pour PERP/Madelin depuis le 24/10/2024 (loi Industrie verte du 23/10/2023), nuls après 10 ans à compter du premier versement ; service-public F34982 mentionne encore « 5 % » avant 10 ans — délai de 4 mois pour les anciens contrats (F34982) */}
           </p>
           <div className="table-scroll">
@@ -225,8 +215,7 @@ export default function GuideTransfererPer() {
             mois pour un PER d'entreprise et peut aller jusqu'à quatre mois pour les anciens
             produits. Un PER d'entreprise collectif ne se transfère, tant que l'on reste dans
             l'entreprise, qu'une fois tous les trois ans ; un PER obligatoire, seulement après
-            l'avoir quitté. Ces références générales sont à confirmer sur votre contrat et
-            auprès de l'organisme.
+            l'avoir quitté. Confirmez-les sur votre contrat et auprès de l'organisme.
           </p>
           <ul>
             <li>
@@ -238,9 +227,7 @@ export default function GuideTransfererPer() {
               manquant le repousse.
             </li>
             <li>
-              <strong>Pendant le transfert</strong> : l'épargne peut rester investie ou être
-              désinvestie selon l'organisme, avec un risque de marché dans un cas comme dans
-              l'autre ; renseignez-vous avant de signer.
+              <strong>Pendant le transfert</strong> : selon l'organisme, l'épargne reste investie ou non, avec un risque de marché dans un cas comme dans l'autre ; renseignez-vous avant de signer.
             </li>
           </ul>
 
@@ -290,10 +277,9 @@ export default function GuideTransfererPer() {
           <h2 id="exemple">Un transfert vaut-il le coût ? Un exemple chiffré</h2>
           <div className="note">
             <p>
-              Exemple illustratif, sans lien avec une offre réelle : un PER de {euros(encours)}{" "}
+              Exemple fictif : un PER de {euros(encours)}{" "}
               détenu depuis moins de {anneesNuls} ans, transféré vers une offre moins chère. Les
-              frais de gestion sont pris dans les fourchettes du site, à titre d'ordre de
-              grandeur, et ne tiennent pas compte des frais de supports ni de l'évolution des
+              frais de gestion sont des ordres de grandeur et ne tiennent pas compte des frais de supports ni de l'évolution des
               marchés.
             </p>
           </div>
@@ -341,8 +327,7 @@ export default function GuideTransfererPer() {
             </table>
           </div>
           <p>
-            Ce solde suppose un encours constant et des frais de supports identiques : il ne
-            s'agit ni d'une projection ni d'une promesse. Avec un encours plus faible ou un
+            Ce solde suppose un encours constant et des frais de supports identiques. Avec un encours plus faible ou un
             écart de frais plus mince, le point mort s'éloigne ; avec un PER de plus de{" "}
             {anneesNuls} ans, il disparaît puisque le transfert est alors sans frais.
           </p>
@@ -381,8 +366,7 @@ export default function GuideTransfererPer() {
           <p>
             Non : un PER ne peut être transféré que vers un autre plan d'épargne retraite. Sortir
             les sommes pour les placer sur une assurance-vie suppose une sortie du PER, donc un
-            cas de déblocage anticipé ou la retraite, avec la fiscalité correspondante. C'est
-            la contrepartie de la déduction. Le transfert inverse, d'une assurance-vie vers un
+            cas de déblocage anticipé ou la retraite, avec la fiscalité correspondante. Le transfert inverse, d'une assurance-vie vers un
             PER, n'existe pas non plus comme transfert : il faut racheter, puis verser. Voyez{" "}
             <a href="/guide/per-vs-assurance-vie-retraite">notre comparatif PER et assurance-vie</a>{" "}
             et, pour déplacer une assurance-vie sans perdre son ancienneté,{" "}
@@ -477,27 +461,21 @@ export default function GuideTransfererPer() {
             qui seront imposés à la sortie, quel que soit l'organisme qui détient le plan.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Faut-il transférer ? Notre avis</h2>
           <p>
-            Transférer un PER est un acte de gestion, pas une sortie. Il se juge sur trois
-            lignes : le coût du transfert, l'économie de frais qu'il permet et ce que l'on perd
-            éventuellement dans l'ancien contrat. Dans l'exemple de ce guide, le point mort tombe
+            Oui, si votre PER est cher, si vous avez encore du temps devant vous et si l'ancien contrat ne comporte pas de garantie à conserver. Dans l'exemple de ce guide, le point mort tombe
             à environ {String(pointMortAnnees).replace(".", ",")} ans pour {euros(encours)} ; un
             encours plus faible ou un écart de frais plus mince le repousse, et une ancienneté de
             plus de {anneesNuls} ans le supprime.
           </p>
           <p>
-            Pour approfondir : le{" "}
+            Le{" "}
             <a href="/guide/quel-est-le-meilleur-per">guide sur le choix d'un PER</a> donne les
             critères de comparaison, la{" "}
             <a href="/strategies/per">page stratégie PER</a> la vue d'ensemble, et si vous
             souhaitez ouvrir un nouveau plan,{" "}
-            <a href="/guide/ouvrir-un-per-etapes-documents-delais">le guide d'ouverture</a>{" "}
-            détaille la démarche. Pour replacer ce choix dans l'ensemble de votre épargne, la page{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> en rappelle la
-            logique, le <a href="/simulateur-retraite">simulateur retraite</a> permet de tester
-            plusieurs hypothèses et <a href="/bilan-retraite">le bilan retraite gratuit de 15
-            minutes</a> sert à poser le cadre. Des repères propres à chaque statut figurent dans
+            <a href="/guide/ouvrir-un-per-etapes-documents-delais">le guide d'ouverture</a>{" "} liste les étapes. La page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> présente les autres placements, le <a href="/simulateur-retraite">simulateur retraite</a> permet de tester plusieurs hypothèses et <a href="/bilan-retraite">le bilan retraite gratuit de 15 minutes</a> est là pour vos questions. Des repères propres à chaque statut figurent dans
             les espaces <a href="/salaries">salariés</a>,{" "}
             <a href="/independants">indépendants</a> et{" "}
             <a href="/professions-liberales">professions libérales</a>.
@@ -539,7 +517,7 @@ export default function GuideTransfererPer() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Un transfert se calcule. Le bon moment, lui, dépend de l'ensemble de votre épargne." />
+      <CtaBanner title="Votre PER est trop cher ? Regardons-le ensemble." />
     </>
   );
 }
