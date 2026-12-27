@@ -117,7 +117,7 @@ export default function GuideAssuranceVieScpiLmnp() {
             La question devient pressante quand vous vendez votre cabinet et qu'il faut placer le prix de vente : voir <LienPL slug="transmission-cabinet-patientele-retraite" />. Les choix entre rémunération et dividendes sont traités dans <LienPL slug="societe-exercice-selarl-sasu-retraite" />.
           </p>
           <p>
-            Pour un premier chiffre, utilisez le <Link to="/simulateur-retraite">simulateur retraite</Link> ou le <Link to="/bilan-retraite">bilan retraite</Link>. Le <LienPL slug="offre-bilan-retraite-professions-liberales" /> permet de regarder l'ensemble avant de décider, et la page <Link to="/professions-liberales">Retraite des professions libérales</Link> regroupe les guides par caisse.
+            Pour un premier chiffre, utilisez le <Link to="/simulateur-retraite">simulateur retraite</Link> ou le <Link to="/bilan-retraite">bilan retraite</Link>. Le <LienPL slug="offre-bilan-retraite-professions-liberales">bilan retraite des professions libérales</LienPL> permet de regarder l'ensemble avant de décider, et la page <Link to="/professions-liberales">Retraite des professions libérales</Link> regroupe les guides par caisse.
           </p>
 
           <ARetenir

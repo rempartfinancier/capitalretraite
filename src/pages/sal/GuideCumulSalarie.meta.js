@@ -14,7 +14,7 @@ export default {
   faq: [
     {
       q: "Quelle différence entre cumul emploi-retraite et retraite progressive ?",
-      a: "Le cumul emploi-retraite s'applique après la liquidation de la pension : le salarié a pris sa retraite puis reprend ou poursuit une activité. La retraite progressive permet de percevoir une fraction de sa pension tout en travaillant à temps partiel, sans avoir cessé son activité. Les conditions et les effets sur la pension diffèrent.",
+      a: "Le cumul emploi-retraite s'applique après la liquidation de la pension : le salarié a pris sa retraite puis reprend ou poursuit une activité. La retraite progressive permet de percevoir une fraction de sa pension tout en travaillant à temps partiel, sans avoir cessé son activité.",
     },
     {
       q: "À partir de quel âge peut-on demander la retraite progressive ?",
@@ -38,7 +38,7 @@ export default {
     },
     {
       q: "Faut-il déclarer sa reprise d'activité à la caisse de retraite ?",
-      a: "Oui. La reprise d'une activité après la liquidation de la pension se déclare à la caisse de retraite, qui peut demander des justificatifs de revenus. L'oubli de déclaration expose à des régularisations ou à des suspensions de pension. La démarche détaillée figure dans le guide dédié aux déclarations du cumul emploi-retraite.",
+      a: "Oui. La reprise d'une activité après la liquidation de la pension se déclare à la caisse de retraite, qui peut demander des justificatifs de revenus. L'oubli de déclaration expose à des régularisations ou à des suspensions de pension. Notre guide sur les déclarations du cumul explique quoi envoyer et quand.",
     },
   ],
 };

@@ -26,12 +26,12 @@ export default function GuideCarriereLongueAgeDepart() {
     <>
       <EnTeteSal
         h1={meta.h1 || meta.title}
-        sub="L'âge légal, la durée d'assurance, la décote, la surcote et la carrière longue se combinent pour fixer la date et le montant du départ. Ce guide reprend les règles par génération, avec leurs sources."
+        sub="À quel âge vous pouvez partir, combien de trimestres il vous faut, et ce que vous perdez ou gagnez à partir plus tôt ou plus tard : les règles, génération par génération."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            la date de départ d'un salarié du privé dépend de trois paramètres : l'âge légal de sa génération, sa durée d'assurance au regard de la durée requise, et l'éventuelle retraite anticipée pour carrière longue. La réforme de 2023 est suspendue temporairement jusqu'au 1er janvier 2028 pour certaines générations. Partir avant le taux plein entraîne une décote ; partir après peut ouvrir une surcote ; aucun montant n'est garanti.
+            la date de départ d'un salarié du privé dépend de trois paramètres : l'âge légal de sa génération, sa durée d'assurance au regard de la durée requise, et l'éventuelle retraite anticipée pour carrière longue. La réforme de 2023 est suspendue temporairement jusqu'au 1er janvier 2028 pour certaines générations. Partir avant le taux plein entraîne une décote ; partir après peut ouvrir une surcote. Comparez toujours plusieurs dates avant de choisir.
           </EnBref>
           <Sommaire
             items={[
@@ -59,7 +59,7 @@ export default function GuideCarriereLongueAgeDepart() {
             L'âge légal dépend de la génération. La loi de 2023 prévoyait un relèvement progressif jusqu'à 64 ans, mais cette montée en charge est suspendue temporairement par la loi de financement de la sécurité sociale pour 2026. Pour les assurés concernés, l'âge légal reste figé à 62 ans et 9 mois jusqu'au 1er janvier 2028.
           </Reponse>
           <p>
-            La réforme de référence est la {LOI.reformeReference}. Le texte applicable aux départs de 2026 et 2027 est l'article {LOI.lfss2026Article} de la loi de financement de la sécurité sociale pour 2026 : {LOI.agelegalGele}. Le tableau ci-dessous reproduit le calendrier de la réforme de 2023 tel que publié par Service-public ; il sert de repère et ne tient pas compte de la suspension, qui peut modifier l'âge applicable à une génération donnée. La fiche officielle et le compte personnel Info-retraite fixent l'âge pour une date de naissance précise.
+            La réforme de référence est la {LOI.reformeReference}. Le texte applicable aux départs de 2026 et 2027 est l'article {LOI.lfss2026Article} de la loi de financement de la sécurité sociale pour 2026 : {LOI.agelegalGele}. Le tableau ci-dessous reproduit le calendrier de la réforme de 2023 tel que publié par Service-public. Il ne tient pas compte de la suspension : pour connaître l'âge qui s'applique à votre date de naissance, consultez la fiche officielle ou votre compte Info-retraite.
           </p>
           <Tableau
             colonnes={["Génération", "Âge légal (calendrier de la loi de 2023, fiche F14043)"]}
@@ -67,7 +67,7 @@ export default function GuideCarriereLongueAgeDepart() {
             legende="Calendrier de la loi de 2023, source Service-public.gouv.fr, fiche F14043 (vérifiée le 14 août 2026), consultée en décembre 2026. La suspension décidée par la LFSS 2026 peut modifier l'âge applicable."
           />
           <p>
-            L'âge légal ouvre le droit à la retraite de base. Il ne dit rien du taux plein, ni de la retraite complémentaire. Pour le contexte de l'actualité, voir <LienSal slug="actualites-reformes-retraite-salaries" /> et, pour les repères généraux, le guide <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">âge de départ, trimestres et durée d'assurance</Link>.
+            Attention : atteindre l'âge légal ne suffit pas pour avoir le taux plein. Pour suivre la réforme, voir <LienSal slug="actualites-reformes-retraite-salaries" /> ; pour les règles générales, le guide <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">âge de départ, trimestres et durée d'assurance</Link>.
           </p>
 
           <h2 id="duree">Combien de trimestres faut-il pour le taux plein ?</h2>
@@ -75,7 +75,7 @@ export default function GuideCarriereLongueAgeDepart() {
             La durée d'assurance requise pour le taux plein dépend de la génération : elle va de {CL.baremeParGeneration[0].trimestresCotises} trimestres pour les générations 1964 et du début de 1965 à {CL.baremeParGeneration[CL.baremeParGeneration.length - 1].trimestresCotises} trimestres, soit {CL.baremeParGeneration[CL.baremeParGeneration.length - 1].trimestresCotises / 4} ans, à partir de la génération 1966. Elle est comparée aux trimestres validés tous régimes de base confondus.
           </Reponse>
           <p>
-            Les trimestres incluent les périodes cotisées et certaines périodes assimilées (chômage indemnisé, maladie, maternité), ainsi que les majorations pour enfants. Pour une carrière hachée ou à temps partiel, voir <LienSal slug="carriere-hachee-temps-partiel-retraite-salarie" />. Une durée insuffisante au régime de base peut parfois se compléter : voir <LienSal slug="rachat-trimestres-annees-etudes-salaries" />.
+            Les trimestres incluent les périodes cotisées et certaines périodes assimilées (chômage indemnisé, maladie, maternité), ainsi que les majorations pour enfants. Pour une carrière hachée ou à temps partiel, voir <LienSal slug="carriere-hachee-temps-partiel-retraite-salarie" />. S'il vous manque des trimestres, vous pouvez parfois en racheter : voir <LienSal slug="rachat-trimestres-annees-etudes-salaries" />.
           </p>
           <Tableau
             colonnes={["Génération", "Durée d'assurance du taux plein (trimestres)"]}
@@ -88,18 +88,18 @@ export default function GuideCarriereLongueAgeDepart() {
             Au régime général, la décote s'applique à chaque trimestre manquant par rapport à la durée requise, ou aux trimestres séparant l'âge de départ de l'âge d'annulation si celui-ci est plus favorable. Elle disparaît automatiquement à {RG.ageTauxPleinAutomatique} ans, quelle que soit la durée d'assurance, et ne dépasse jamais {RG.decotePlafondTrimestres} trimestres.
           </Reponse>
           <p>
-            La décote est de {pctFr(RG.decoteParTrimestre)} % par trimestre manquant. Par exemple, avec {C.trimestresExemple} trimestres manquants, la pension de base est réduite de {pctFr(decotePct)} %. Ce calcul est illustratif, sans lien avec un cas réel.
+            La décote est de {pctFr(RG.decoteParTrimestre)} % par trimestre manquant. Par exemple, avec {C.trimestresExemple} trimestres manquants, la pension de base est réduite de {pctFr(decotePct)} %. 
           </p>
           <p>
-            Un exemple purement illustratif : pour une pension de base de {eur(pension)} € par mois avant décote, {C.trimestresExemple} trimestres manquants la ramènent à environ {eur(pensionDecotee)} € par mois. La décote est définitive. Elle se compare à la possibilité de travailler quelques trimestres de plus. Le guide <Link to="/guide/surcote-decote-retraite">surcote et décote</Link> détaille le calcul.
+            Pour une pension de base de {eur(pension)} € par mois avant décote, {C.trimestresExemple} trimestres manquants la ramènent à environ {eur(pensionDecotee)} € par mois. La décote est définitive : elle s'applique tant que vous touchez votre pension. Si vous le pouvez, travailler quelques trimestres de plus pour l'effacer vaut souvent mieux. Le calcul est expliqué dans le guide <Link to="/guide/surcote-decote-retraite">surcote et décote</Link>.
           </p>
 
           <h2 id="surcote">Comment fonctionne la surcote ?</h2>
           <Reponse>
-            La surcote majore la pension de base de {pctFr(RG.surcoteParTrimestre)} % par trimestre cotisé après l'âge légal et au-delà de la durée requise pour le taux plein. Elle ne concerne que ces trimestres supplémentaires. Elle est applicable au régime de base ; la retraite complémentaire obéit à ses propres règles.
+            La surcote majore la pension de base de {pctFr(RG.surcoteParTrimestre)} % par trimestre cotisé après l'âge légal et au-delà de la durée requise pour le taux plein. Les trimestres travaillés avant ne comptent pas. La surcote ne porte que sur la retraite de base ; la complémentaire a ses propres règles.
           </Reponse>
           <p>
-            Dans l'exemple illustratif précédent, {C.trimestresExemple} trimestres de surcote porteraient la pension de base de {eur(pension)} € à environ {eur(pensionSurcotee)} € par mois (majoration de {pctFr(surcotePct)} %). Continuer à travailler repousse aussi la perception de la pension : il s'agit d'un arbitrage, dont l'issue dépend de la durée de retraite. Voir aussi <LienSal slug="cumul-emploi-retraite-salarie" />.
+            Dans le même exemple, {C.trimestresExemple} trimestres de surcote porteraient la pension de base de {eur(pension)} € à environ {eur(pensionSurcotee)} € par mois (majoration de {pctFr(surcotePct)} %). Mais pendant ces trimestres, vous ne touchez pas votre pension. Travaillez plus longtemps si votre emploi vous plaît ou si vous avez besoin du salaire, pas pour la seule surcote. Voir aussi <LienSal slug="cumul-emploi-retraite-salarie" />.
           </p>
 
           <h2 id="carriere-longue">Qui peut partir en retraite anticipée pour carrière longue ?</h2>
@@ -115,7 +115,7 @@ export default function GuideCarriereLongueAgeDepart() {
             legende="Retraite anticipée pour carrière longue, départs à compter du 1er septembre 2026, circulaire Cnav n° 2026-29 du 4 septembre 2026 (annexe 2), consultée en décembre 2026."
           />
           <p>
-            Les trimestres rachetés (études, années incomplètes) ne sont pas tous comptés comme cotisés pour cette condition : le guide <Link to="/guide/retraite-anticipee-carriere-longue-conditions">retraite anticipée pour carrière longue</Link> en précise les conditions.
+            Les trimestres rachetés (études, années incomplètes) ne sont pas tous comptés comme cotisés pour cette condition : voir le guide <Link to="/guide/retraite-anticipee-carriere-longue-conditions">retraite anticipée pour carrière longue</Link>.
           </p>
 
           <h2 id="agirc">Que changent les coefficients de solidarité Agirc-Arrco ?</h2>
@@ -123,12 +123,12 @@ export default function GuideCarriereLongueAgeDepart() {
             Pour un départ dès l'obtention du taux plein, la retraite complémentaire Agirc-Arrco peut être minorée de {C.coefSolidariteTauxPct} % pendant {C.coefSolidariteDureeAnnees} ans au plus. Reporter son départ d'au moins un an évite cette minoration et ouvre une majoration temporaire de {C.coefMajorantsPct[0]} à {C.coefMajorantsPct[2]} % selon la durée du report. Certaines situations en sont exonérées.
           </Reponse>
           <p>
-            La retraite complémentaire est versée sans minoration à {AA.ageSansMinoration} ans. Avant cet âge, un départ sans le taux plein au régime de base entraîne un coefficient d'anticipation : à titre d'exemple, {AA.minorationTrimestresManquants[0].trimestres} trimestres manquants correspondent à un coefficient de {AA.minorationTrimestresManquants[0].coefficient} dans le barème Agirc-Arrco (édition de septembre 2026). La mécanique de la complémentaire est détaillée dans <LienSal slug="regime-general-agirc-arrco-salaries" />. Les règles de solidarité (taux, durée, majorations) résultent d'accords successifs et peuvent évoluer ; la liste des situations exonérées n'est pas reprise ici et se consulte sur agirc-arrco.fr.
+            La retraite complémentaire est versée sans minoration à {AA.ageSansMinoration} ans. Avant cet âge, un départ sans le taux plein au régime de base entraîne un coefficient d'anticipation : à titre d'exemple, {AA.minorationTrimestresManquants[0].trimestres} trimestres manquants correspondent à un coefficient de {AA.minorationTrimestresManquants[0].coefficient} dans le barème Agirc-Arrco (édition de septembre 2026). Pour comprendre le calcul des points, voir <LienSal slug="regime-general-agirc-arrco-salaries" />. Ces règles viennent d'accords entre partenaires sociaux et peuvent changer. La liste des cas exonérés est sur agirc-arrco.fr : regardez-la avant de reporter votre départ d'un an.
           </p>
 
           <h2 id="date">Comment comparer plusieurs dates de départ ?</h2>
           <Reponse>
-            On compare à chaque date le taux du régime de base (décote, taux plein ou surcote), le coefficient de la retraite complémentaire, le nombre d'années de pension perçues et le revenu d'activité abandonné. Aucun scénario n'est garanti : la durée de la retraite et les règles futures sont inconnues.
+            Pour chaque date, notez quatre choses : votre taux au régime de base (décote, taux plein ou surcote), le coefficient de la complémentaire, le nombre d'années de pension et le salaire auquel vous renoncez. Commencez par la date où vous aurez le taux plein : c'est souvent la meilleure référence.
           </Reponse>
           <Tableau
             colonnes={["Critère", "Ce qu'il faut regarder"]}
@@ -138,17 +138,17 @@ export default function GuideCarriereLongueAgeDepart() {
               ["Carrière longue", "Âge de début d'activité, trimestres cotisés, génération."],
               ["Activité", "Maintien en emploi, retraite progressive ou cumul."],
             ]}
-            legende="Critères de comparaison, à adapter à la situation."
+            legende="Ce qu'il faut comparer pour chaque date de départ."
           />
           <p>
-            Pour le calendrier des démarches, voir <LienSal slug="salarie-proche-retraite-que-faire" />. Le <LienSal slug="simulateur-retraite-salarie" /> permet de tester des scénarios, et le <Link to="/simulateur-retraite">simulateur retraite</Link> du site de tester des hypothèses d'épargne complémentaire. Dans tous les cas, l'estimation officielle d'Info-retraite et l'étude du dossier par les caisses font foi.
+            Si votre départ approche, voir <LienSal slug="salarie-proche-retraite-que-faire" />. Testez plusieurs dates avec le <LienSal slug="simulateur-retraite-salarie">simulateur de retraite des salariés</LienSal>, et l'épargne à prévoir avec le <Link to="/simulateur-retraite">simulateur retraite</Link>. Avant de décider, vérifiez avec l'estimation officielle d'Info-retraite : ce sont les caisses qui fixent le montant.
           </p>
 
           <ARetenir
             points={[
-              "L'âge légal dépend de la génération et sa montée en charge est suspendue temporairement jusqu'au 1er janvier 2028 : se reporter à la fiche officielle.",
+              "L'âge légal dépend de la génération et sa montée en charge est suspendue temporairement jusqu'au 1er janvier 2028 : vérifiez le vôtre sur la fiche officielle.",
               "La décote disparaît à 67 ans ; la surcote ne s'applique qu'aux trimestres cotisés au-delà de l'âge légal et de la durée requise.",
-              "Carrière longue et coefficients Agirc-Arrco modifient l'âge et le montant : aucun résultat n'est garanti.",
+              "La carrière longue peut avancer votre départ ; le coefficient Agirc-Arrco peut réduire votre complémentaire pendant un temps.",
             ]}
           />
           <EncadreConformiteSal />

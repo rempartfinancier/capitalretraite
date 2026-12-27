@@ -48,7 +48,7 @@ export default function GuideCessionEntreprise() {
 En partie seulement. Le prix dépend d'un repreneur, de l'activité et du marché, et personne ne peut le garantir. Il est versé une fois, imposé selon des règles propres, et n'ouvre aucun droit à pension. L'argent doit ensuite être placé, avec les risques et les délais de revente de chaque placement.
 </Reponse>
 <p>
-Nous ne donnons pas de fourchette de prix : la valeur d'un fonds ou d'une entreprise varie fortement selon le secteur, l'emplacement, la rentabilité et la conjoncture. Demandez une évaluation à votre expert-comptable ou à un évaluateur. La retraite obligatoire, elle, dépend du statut : voir le guide du <LienInd slug="commercants-retraite-ssi" /> et celui du <LienInd slug="gerant-majoritaire-retraite-tns" />.
+Nous ne donnons pas de fourchette de prix : la valeur d'un fonds ou d'une entreprise varie fortement selon le secteur, l'emplacement, la rentabilité et la conjoncture. Demandez une évaluation à votre expert-comptable ou à un évaluateur. La retraite obligatoire, elle, dépend du statut : voir le guide du <LienInd slug="commercants-retraite-ssi">commerçant</LienInd> et celui du <LienInd slug="gerant-majoritaire-retraite-tns">gérant majoritaire</LienInd>.
           </p>
 
           <h2 id="plus-value">L'impôt sur la plus-value</h2>

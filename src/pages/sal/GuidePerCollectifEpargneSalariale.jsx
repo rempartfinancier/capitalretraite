@@ -62,7 +62,7 @@ export default function GuidePerCollectifEpargneSalariale() {
             legende="Comparaison PEE et PER collectif (code du travail ; economie.gouv.fr, consulté en décembre 2026)"
           />
           <p>
-            C'est l'employeur qui décide de mettre en place ces plans, sauf obligation légale de participation selon l'effectif. Demandez l'accord ou le règlement du plan au service RH : tout y est. Ne confondez pas le PER collectif avec le PER individuel (<LienSal slug="per-individuel-salarie" />) et du PER obligatoire (<LienSal slug="article-83-per-obligatoire-salarie" />) ; voir aussi la <LienSal slug="comparatif-per-individuel-collectif-article-83" />.
+            C'est l'employeur qui décide de mettre en place ces plans, sauf obligation légale de participation selon l'effectif. Demandez l'accord ou le règlement du plan au service RH : tout y est. Ne confondez pas le PER collectif avec le PER individuel (<LienSal slug="per-individuel-salarie" />), ni avec le PER obligatoire (<LienSal slug="article-83-per-obligatoire-salarie" />) ; pour choisir, voir le <LienSal slug="comparatif-per-individuel-collectif-article-83">comparatif des trois PER</LienSal>.
           </p>
 
           <h2 id="alimentation">Comment ces plans sont-ils alimentés ?</h2>

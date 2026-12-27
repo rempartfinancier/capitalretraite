@@ -130,7 +130,7 @@ export default function GuideSalaireDividendes() {
             Cela dépend surtout de ce que vous cotisez. Le président de SASU relève du régime général et de l'Agirc-Arrco ; le gérant majoritaire d'EURL relève du régime des indépendants. Pour les comparer, regardez les droits obtenus pour un même coût total, cotisations comprises, et non pour un même salaire net.
           </Reponse>
           <p>
-            Le <LienInd slug="comparatif-statuts-retraite-independants" /> met côte à côte les droits d'un TNS, d'un assimilé salarié et d'un micro-entrepreneur. Et si vous comptez sur la vente de votre société pour financer votre retraite, lisez d'abord <LienInd slug="cession-entreprise-fonds-de-commerce-retraite" />.
+            Le <LienInd slug="comparatif-statuts-retraite-independants">comparatif des statuts</LienInd> met côte à côte les droits d'un TNS, d'un assimilé salarié et d'un micro-entrepreneur. Et si vous comptez sur la vente de votre société pour financer votre retraite, lisez d'abord <LienInd slug="cession-entreprise-fonds-de-commerce-retraite" />.
           </p>
 
           <ARetenir

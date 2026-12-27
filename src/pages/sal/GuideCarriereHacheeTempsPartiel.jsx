@@ -187,7 +187,7 @@ export default function GuideCarriereHacheeTempsPartiel() {
           <h2 id="releve">Faire corriger son relevé</h2>
           <Reponse>{r7}</Reponse>
           <p>
-            La procédure est décrite dans <Link to="/guide/reconstitution-de-carriere-demande-justificatifs">le guide de reconstitution de carrière</Link>. Une fois le relevé juste, essayez une année de plus ou de moins dans le <LienSal slug="simulateur-retraite-salarie" /> : vous verrez si l'effort en vaut la peine.
+            La procédure est décrite dans <Link to="/guide/reconstitution-de-carriere-demande-justificatifs">le guide de reconstitution de carrière</Link>. Une fois le relevé juste, essayez une année de plus ou de moins dans le <LienSal slug="simulateur-retraite-salarie">simulateur de retraite des salariés</LienSal> : vous verrez si l'effort en vaut la peine.
           </p>
 
           <ARetenir

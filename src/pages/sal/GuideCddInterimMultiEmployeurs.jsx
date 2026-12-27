@@ -21,7 +21,7 @@ export default function GuideCddInterimMultiEmployeurs() {
   const d = somme(C.deuxEmployeursExemple);
   const trimChomage = Math.min(EP.trimestresMaxParAn, Math.floor(C.joursChomageExemple / C.joursChomageParTrimestre));
 
-  const r1 = `Un CDD, une mission d'intérim ou plusieurs emplois simultanés cotisent aux mêmes régimes qu'un CDI : régime général pour la retraite de base, Agirc-Arrco pour la complémentaire. Seule la continuité diffère. Les droits se calculent sur l'ensemble des rémunérations de chaque année civile, et non contrat par contrat.`;
+  const r1 = `Un CDD, une mission d'intérim ou plusieurs emplois simultanés cotisent aux mêmes régimes qu'un CDI : régime général pour la retraite de base, Agirc-Arrco pour la complémentaire. Vos droits se calculent sur le total de vos salaires de l'année civile, sans regarder contrat par contrat. Une année bien remplie en missions vaut donc une année de CDI au même salaire.`;
   const r2 = `Un trimestre est validé pour un salaire soumis à cotisations équivalant à ${EP.heuresSmicParTrimestre} heures de Smic, dans la limite de ${EP.trimestresMaxParAn} trimestres par an. Avec un Smic horaire de ${nf(C.smicHoraire2026, 2)} € en 2026, le seuil est de ${euros(seuilTrimestre)} par trimestre. Les rémunérations de tous les contrats de l'année s'additionnent.`;
   const r3 = `Chaque employeur déclare les cotisations de ses propres salariés, et les rémunérations de l'année s'additionnent pour valider les trimestres de la retraite de base. Les points Agirc-Arrco s'accumulent sur un même compte, quel que soit le nombre d'employeurs. Le relevé de carrière permet de vérifier que chaque employeur y figure.`;
   const r4 = `Le chômage indemnisé valide un trimestre par période de ${C.joursChomageParTrimestre} jours indemnisés, dans la limite de ${EP.trimestresMaxParAn} trimestres par an, et ouvre des droits à la complémentaire. Le chômage non indemnisé n'est pris en compte que dans des limites fixées par les textes. France Travail transmet les périodes indemnisées à l'Assurance retraite.`;
@@ -30,14 +30,12 @@ export default function GuideCddInterimMultiEmployeurs() {
 
   return (
     <>
-      <EnTeteSal
-        h1={meta.h1 || meta.title}
-        sub="Comment les trimestres et les points se construisent quand les contrats se succèdent ou se cumulent, ce que change le chômage et quelle épargne reste accessible."
+      <EnTeteSal h1={meta.h1 || meta.title} sub="Enchaîner les contrats ou en cumuler plusieurs ne fait pas perdre de droits, à condition que tout soit bien déclaré. Ce qu'il faut vérifier, ce que change le chômage, et comment épargner."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            en CDD, en intérim ou avec plusieurs employeurs, les droits à la retraite reposent sur le total des rémunérations soumises à cotisations de chaque année : un trimestre est validé par tranche équivalant à {EP.heuresSmicParTrimestre} heures de Smic, dans la limite de {EP.trimestresMaxParAn} par an. Les périodes de chômage indemnisé comptent dans des limites précises. Le relevé de carrière permet de contrôler l'ensemble.
+            en CDD, en intérim ou avec plusieurs employeurs, les droits à la retraite reposent sur le total des rémunérations soumises à cotisations de chaque année : un trimestre est validé par tranche équivalant à {EP.heuresSmicParTrimestre} heures de Smic, dans la limite de {EP.trimestresMaxParAn} par an. Le chômage indemnisé compte aussi, dans certaines limites. Gardez tous vos bulletins de paie et vérifiez votre relevé de carrière : c'est là que des missions manquent parfois.
           </EnBref>
           <Sommaire
             items={[
@@ -59,13 +57,13 @@ export default function GuideCddInterimMultiEmployeurs() {
           <h2 id="regimes">Quels droits à la retraite en CDD, en intérim ou avec plusieurs employeurs ?</h2>
           <Reponse>{r1}</Reponse>
           <p>
-            Le type de contrat ne crée donc pas un régime à part : il modifie la régularité des cotisations. Les principes communs sont détaillés dans <LienSal slug="regime-general-agirc-arrco-salaries" />, et la situation d'une carrière interrompue ou à temps réduit dans <LienSal slug="carriere-hachee-temps-partiel-retraite-salarie" />. Les indemnités de fin de mission ou de précarité sont des éléments de rémunération ; leur régime de cotisations se vérifie sur les bulletins de paie.
+            Le calcul est expliqué dans <LienSal slug="regime-general-agirc-arrco-salaries" />. Si vous avez aussi connu des interruptions ou du temps partiel, voir <LienSal slug="carriere-hachee-temps-partiel-retraite-salarie" />. Les indemnités de fin de mission ou de précarité font partie de la rémunération ; vos bulletins de paie montrent si elles ont été soumises à cotisations.
           </p>
 
           <h2 id="trimestres">Comment les trimestres sont-ils validés quand les contrats sont courts ?</h2>
           <Reponse>{r2}</Reponse>
           <p>
-            Hypothèses : Smic horaire de {nf(C.smicHoraire2026, 2)} € brut au 1er janvier 2026, soit {euros(seuilAnnuel)} de salaire soumis à cotisations pour valider quatre trimestres. Ce raisonnement est illustratif ; les montants applicables sont ceux publiés chaque année par l'Assurance retraite.
+            Avec un Smic horaire de {nf(C.smicHoraire2026, 2)} € brut au 1er janvier 2026, il faut donc {euros(seuilAnnuel)} de salaire soumis à cotisations pour valider quatre trimestres. Le seuil change chaque année avec le Smic.
           </p>
           <Tableau
             colonnes={["Situation de l'année (exemple)", "Salaires bruts cumulés", "Trimestres validés", "Points Agirc-Arrco"]}
@@ -73,50 +71,50 @@ export default function GuideCddInterimMultiEmployeurs() {
               [`Trois missions (${C.missionsAnneeExemple.map((x) => euros(x)).join(", ")})`, euros(a), String(trimestres(a)), nf(points(a), 1)],
               [`Deux contrats très courts (${C.contratCourtExemple.map((x) => euros(x)).join(", ")})`, euros(b), String(trimestres(b)), nf(points(b), 1)],
             ]}
-            legende={`Exemples illustratifs, sans lien avec un cas réel (${C.maj}). Points calculés au taux de ${nf(AA.tauxCalculPointsT1, 1)} % sur la tranche 1 et à la valeur d'achat de ${nf(AA.valeurAchatPoint2026, 4)} € de 2026. Ce ne sont pas des projections.`}
+            legende={`Exemples fictifs (${C.maj}). Points calculés au taux de ${nf(AA.tauxCalculPointsT1, 1)} % sur la tranche 1 et à la valeur d'achat de ${nf(AA.valeurAchatPoint2026, 4)} € de 2026.`}
           />
           <p>
-            Un trimestre non validé une année donnée peut être rattrapé par d'autres moyens (années suivantes plus rémunérées, rachat). Voir <LienSal slug="rachat-trimestres-annees-etudes-salaries" /> et <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">le décompte de la durée d'assurance</Link>.
+            S'il vous manque un trimestre une année, vous pouvez parfois le racheter. Voir <LienSal slug="rachat-trimestres-annees-etudes-salaries" /> et <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">le décompte de la durée d'assurance</Link>.
           </p>
 
           <h2 id="multi">Que se passe-t-il avec plusieurs employeurs la même année ?</h2>
           <Reponse>{r3}</Reponse>
           <p>
-            Dans l'exemple de deux employeurs ({C.deuxEmployeursExemple.map((x) => euros(x)).join(" et ")}), le total de {euros(d)} valide {trimestres(d)} trimestres, alors qu'aucun des deux salaires pris isolément n'y suffirait. Pour les salariés dont les rémunérations cumulées dépassent le plafond de la sécurité sociale ({euros(AA.pass2026)} en 2026), les règles de plafonnement des cotisations, de régularisation et de calcul des points se vérifient auprès de l'Agirc-Arrco, sans que cette page en donne le détail.
+            Dans l'exemple de deux employeurs ({C.deuxEmployeursExemple.map((x) => euros(x)).join(" et ")}), le total de {euros(d)} valide {trimestres(d)} trimestres, alors qu'aucun des deux salaires pris isolément n'y suffirait. Pour les salariés dont les rémunérations cumulées dépassent le plafond de la sécurité sociale ({euros(AA.pass2026)} en 2026), les cotisations sont plafonnées et régularisées : demandez à l'Agirc-Arrco comment vos points ont été calculés.
           </p>
 
           <h2 id="chomage">Les périodes de chômage entre deux contrats comptent-elles ?</h2>
           <Reponse>{r4}</Reponse>
           <p>
-            Exemple illustratif : {C.joursChomageExemple} jours de chômage indemnisé dans l'année valident {trimChomage} trimestre{trimChomage > 1 ? "s" : ""} ({C.joursChomageExemple} jours ÷ {C.joursChomageParTrimestre} jours, arrondi à l'unité inférieure). Le chômage non indemnisé peut aussi être pris en compte, mais seulement pour certaines périodes et selon la durée et la situation de l'assuré : l'Assurance retraite en précise les conditions, qui ne sont pas chiffrées ici. Ces périodes s'ajoutent aux trimestres cotisés dans la limite de {EP.trimestresMaxParAn} par année civile. Elles se distinguent des trimestres cotisés pour certains dispositifs, comme la carrière longue : voir <LienSal slug="carriere-longue-age-depart-salaries" />.
+            Par exemple, {C.joursChomageExemple} jours de chômage indemnisé dans l'année valident {trimChomage} trimestre{trimChomage > 1 ? "s" : ""} ({C.joursChomageExemple} jours ÷ {C.joursChomageParTrimestre} jours, arrondi à l'unité inférieure). Le chômage non indemnisé peut compter aussi, mais seulement pour certaines périodes : demandez à l'Assurance retraite si c'est votre cas. En tout, vous ne pouvez pas dépasser {EP.trimestresMaxParAn} trimestres par année civile. Et pour une carrière longue, ces trimestres ne valent pas des trimestres cotisés : voir <LienSal slug="carriere-longue-age-depart-salaries" />.
           </p>
 
           <h2 id="releve">Comment vérifier que tous les contrats ont été pris en compte ?</h2>
           <Reponse>{r5}</Reponse>
           <p>
-            Les erreurs les plus fréquentes dans les carrières morcelées sont les employeurs absents ou les périodes d'agence d'intérim non rattachées. Le guide <Link to="/guide/verifier-releve-de-carriere-retraite">vérifier son relevé de carrière</Link> détaille la démarche. Pour situer ensuite le niveau de pension, voir <LienSal slug="pension-moyenne-taux-remplacement-salaries" />.
+            Dans une carrière morcelée, il manque souvent un employeur ou une période en agence d'intérim. Vérifiez chaque année, tant que vous avez les papiers : le guide <Link to="/guide/verifier-releve-de-carriere-retraite">vérifier son relevé de carrière</Link> explique comment faire. Pour estimer ensuite votre pension, voir <LienSal slug="pension-moyenne-taux-remplacement-salaries" />.
           </p>
 
           <h2 id="epargne">Quelle épargne reste possible malgré l'instabilité des contrats ?</h2>
           <Reponse>{r6}</Reponse>
           <ul>
             <li>
-              <strong>PEE et épargne salariale :</strong> l'accès dépend de l'accord de l'entreprise. L'ancienneté exigée ne dépasse pas {C.ancienneteMaxMoisPee} mois et additionne les contrats exécutés sur la période de calcul et les douze mois précédents. En intérim, se renseigner auprès de l'agence. Voir <LienSal slug="per-collectif-epargne-salariale-retraite" />.
+              <strong>PEE et épargne salariale :</strong> l'accès dépend de l'accord de l'entreprise. L'ancienneté exigée ne dépasse pas {C.ancienneteMaxMoisPee} mois et additionne les contrats exécutés sur la période de calcul et les douze mois précédents. En intérim, demandez à votre agence. Voir <LienSal slug="per-collectif-epargne-salariale-retraite" />.
             </li>
             <li>
-              <strong>PER individuel :</strong> versements libres, sans condition de contrat, déductibles dans la limite d'un plafond. Contreparties : blocage jusqu'à la retraite sauf cas prévus par la loi, frais, risque de perte en capital, fiscalité à la sortie. Voir <LienSal slug="per-individuel-salarie" />.
+              <strong>PER individuel :</strong> versements libres, sans condition de contrat, déductibles dans la limite d'un plafond. En échange : blocage jusqu'à la retraite sauf cas prévus par la loi, frais, risque de perte en capital, fiscalité à la sortie. Voir <LienSal slug="per-individuel-salarie" />.
             </li>
           </ul>
           <p>
-            Les revenus étant irréguliers, une épargne de précaution mobilisable à tout moment se constitue en général avant toute épargne bloquée. Pour une carrière plus stable, la comparaison avec la situation d'un salarié en CDI se lit dans <LienSal slug="non-cadres-retraite-salaries-prive" />, et un test chiffré est possible avec le <Link to="/simulateur-retraite">simulateur retraite</Link>.
+            Quand vos revenus sont irréguliers, mettez d'abord de côté une épargne disponible à tout moment, de quoi tenir entre deux contrats. Le PER vient après, avec de petites sommes les bons mois. Pour comparer avec un salarié en CDI, voir <LienSal slug="non-cadres-retraite-salaries-prive" />, et pour faire vos calculs, le <Link to="/simulateur-retraite">simulateur retraite</Link>.
           </p>
 
           <ARetenir
             points={[
               "Le CDD, l'intérim et le multi-employeurs cotisent aux mêmes régimes qu'un CDI ; ce sont les rémunérations de l'année qui valident les trimestres.",
               "Les salaires de plusieurs employeurs s'additionnent pour valider les trimestres ; les points Agirc-Arrco se cumulent sur un seul compte.",
-              "Le chômage indemnisé valide des trimestres dans des limites précises ; le relevé de carrière permet de repérer un employeur ou une période manquante.",
-              "PEE (selon l'accord de l'entreprise) et PER individuel restent possibles, avec leurs blocages, frais et risques.",
+              "Le chômage indemnisé valide des trimestres dans certaines limites. Vérifiez votre relevé chaque année et gardez vos bulletins de paie.",
+              "Constituez d'abord une épargne disponible ; PEE (selon l'accord de l'entreprise) et PER viennent ensuite, avec leurs blocages, frais et risques.",
             ]}
           />
           <EncadreConformiteSal />

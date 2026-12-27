@@ -23,12 +23,12 @@ export default function GuideRegimeGeneralAgircArrco() {
     <>
       <EnTeteSal
         h1={meta.h1 || meta.title}
-        sub="Deux étages se cumulent pour un salarié du privé : une pension de base calculée sur les meilleures années, et des points de retraite complémentaire. Voici la mécanique commune, sans promesse de montant."
+        sub="Un salarié du privé touche deux pensions : la base, calculée sur ses meilleures années, et la complémentaire, en points. Voici comment chacune se calcule, exemples à l'appui."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            la retraite d'un salarié du privé combine la pension de base du régime général (salaire annuel moyen des {C.nombreMeilleuresAnnees} meilleures années, taux maximal de {pct(tauxPlein)}, proratisé selon la durée d'assurance) et la retraite complémentaire Agirc-Arrco, calculée en points. La valeur de service du point est de {nb(A.valeurServicePoint, 4)} € depuis le 1er novembre 2026 ({A.maj}). Le montant dépend de la carrière, pas d'une règle unique.
+            la retraite d'un salarié du privé combine la pension de base du régime général (salaire annuel moyen des {C.nombreMeilleuresAnnees} meilleures années, taux maximal de {pct(tauxPlein)}, proratisé selon la durée d'assurance) et la retraite complémentaire Agirc-Arrco, calculée en points. La valeur de service du point est de {nb(A.valeurServicePoint, 4)} € depuis le 1er novembre 2026 ({A.maj}). Votre relevé de carrière montre où vous en êtes pour les deux.
           </EnBref>
           <Sommaire
             items={[
@@ -53,10 +53,10 @@ export default function GuideRegimeGeneralAgircArrco() {
 
           <h2 id="regimes">Quels régimes versent la retraite d'un salarié du privé ?</h2>
           <Reponse>
-            Deux régimes obligatoires se cumulent : la retraite de base du régime général, versée par l'Assurance retraite, et la retraite complémentaire Agirc-Arrco, qui fonctionne en points. Les deux se demandent en une seule démarche en ligne, mais se calculent selon des règles distinctes décrites ci-dessous (Service-public, Assurance retraite).
+            Deux régimes obligatoires se cumulent : la retraite de base du régime général, versée par l'Assurance retraite, et la retraite complémentaire Agirc-Arrco, qui fonctionne en points. Vous demandez les deux en une seule fois, en ligne, mais chacune a son propre mode de calcul (Service-public, Assurance retraite).
           </Reponse>
           <p>
-            Ce socle est commun à tous les salariés du privé, quelle que soit la situation : cadre, non-cadre, CDI, CDD ou temps partiel. Ce qui change est le poids relatif de chaque étage : pour un cadre, la part de la complémentaire est généralement plus importante, car une partie du salaire dépasse le plafond de la Sécurité sociale. Les situations sont détaillées dans <LienSal slug="cadres-retraite-agirc-arrco-epargne" /> et <LienSal slug="non-cadres-retraite-salaries-prive" />. Les agents titulaires de la fonction publique relèvent d'un régime distinct, présenté dans le guide <Link to="/guide/retraite-fonctionnaires-completer">retraite des fonctionnaires</Link>.
+            Les règles sont les mêmes pour tous les salariés du privé : cadre, non-cadre, CDI, CDD ou temps partiel. Chez un cadre, la complémentaire pèse généralement plus lourd, car une partie du salaire dépasse le plafond de la Sécurité sociale. Pour votre cas, voir <LienSal slug="cadres-retraite-agirc-arrco-epargne" /> ou <LienSal slug="non-cadres-retraite-salaries-prive" />. Les fonctionnaires titulaires ont un autre régime, expliqué dans le guide <Link to="/guide/retraite-fonctionnaires-completer">retraite des fonctionnaires</Link>.
           </p>
 
           <h2 id="base">Comment est calculée la pension de base ?</h2>
@@ -64,10 +64,10 @@ export default function GuideRegimeGeneralAgircArrco() {
             La pension de base est égale au salaire annuel moyen des {C.nombreMeilleuresAnnees} meilleures années, multiplié par le taux (50 % au maximum), puis par le rapport entre les trimestres validés et la durée requise. Les salaires pris en compte sont revalorisés et plafonnés au plafond annuel de la Sécurité sociale (Assurance retraite).
           </Reponse>
           <p>
-            Trois paramètres se combinent : le salaire annuel moyen, le taux (50 % si le taux plein est acquis, minoré sinon) et le coefficient de proratisation (trimestres validés ÷ durée d'assurance requise, soit {C.dureeAssuranceTrimestres} trimestres pour les générations les plus récentes selon les textes en vigueur ; la durée applicable à chaque génération figure sur le relevé ; le calendrier de la réforme de 2023 a été suspendu par la loi de financement de la sécurité sociale pour 2026, ce qui impose de vérifier la durée de sa génération sur Service-public, fiche F14043). Le seuil de validation de {C.heuresSmicParTrimestre} heures de Smic et le plafond de {C.nombreMaxTrimestresParAn} trimestres par an sont ceux publiés par l'Assurance retraite ; ils se reconfirment sur lassuranceretraite.fr. Le taux plein s'obtient avec la durée requise ou, à défaut, à un âge d'annulation de la décote ; le détail de la surcote et de la décote est traité dans le guide <Link to="/guide/surcote-decote-retraite">surcote et décote</Link>.
+            La durée requise est de {C.dureeAssuranceTrimestres} trimestres pour les générations les plus récentes. La loi de financement de la sécurité sociale pour 2026 a suspendu le calendrier de la réforme de 2023 : vérifiez la durée de votre génération sur votre relevé ou sur Service-public (fiche F14043). Si elle n'est pas atteinte, le taux de 50 % est réduit par une décote, sauf si vous attendez l'âge où elle disparaît. Le calcul est dans le guide <Link to="/guide/surcote-decote-retraite">surcote et décote</Link>.
           </p>
           <Tableau
-            legende="Exemple illustratif, hypothèses affichées (salaire constant, inférieur au plafond de la Sécurité sociale, taux plein)"
+            legende="Exemple fictif : salaire constant, inférieur au plafond de la Sécurité sociale, taux plein"
             colonnes={["Situation de l'exemple", "Calcul", "Pension de base annuelle brute"]}
             lignes={[
               [`Carrière complète (${C.dureeAssuranceTrimestres} trimestres)`, `${euros(C.exempleSalaireAnnuelMoyen)} × ${pct(tauxPlein)}`, euros(baseComplete)],
@@ -75,7 +75,7 @@ export default function GuideRegimeGeneralAgircArrco() {
             ]}
           />
           <p>
-            Cet exemple est un composite pédagogique : il ignore la décote éventuelle, les majorations de durée pour enfants et la revalorisation des salaires. Il ne constitue ni une projection ni une estimation de pension. Pour situer un taux de remplacement, voir <LienSal slug="pension-moyenne-taux-remplacement-salaries" />.
+            L'exemple ne tient compte ni de la décote, ni des trimestres pour enfants, ni de la revalorisation des salaires. Pour comparer une pension au dernier salaire, voir <LienSal slug="pension-moyenne-taux-remplacement-salaries" />.
           </p>
 
           <h2 id="trimestres">Comment valider des trimestres ?</h2>
@@ -83,7 +83,7 @@ export default function GuideRegimeGeneralAgircArrco() {
             Un trimestre est validé lorsque la rémunération soumise à cotisation atteint l'équivalent de {C.heuresSmicParTrimestre} heures de Smic, dans la limite de {C.nombreMaxTrimestresParAn} trimestres par année civile. Un temps partiel, un CDD court ou une année incomplète peuvent donc valider moins de quatre trimestres sur l'année (Assurance retraite).
           </Reponse>
           <p>
-            La durée d'assurance regroupe les trimestres cotisés et certains trimestres assimilés (maladie, chômage indemnisé, maternité) ou majorés (enfants). Les trimestres manquants peuvent, sous conditions, être complétés : voir <LienSal slug="rachat-trimestres-annees-etudes-salaries" /> pour le rachat d'années d'études, et <LienSal slug="carriere-longue-age-depart-salaries" /> pour les départs anticipés pour carrière longue. Le coût d'un rachat est présenté dans le guide général <Link to="/guide/combien-coute-rachat-trimestres-retraite">coût du rachat de trimestres</Link>.
+            La durée d'assurance regroupe les trimestres cotisés et certains trimestres assimilés (maladie, chômage indemnisé, maternité) ou majorés (enfants). S'il vous en manque, vous pouvez parfois en racheter : voir <LienSal slug="rachat-trimestres-annees-etudes-salaries" />. Si vous avez commencé jeune, regardez plutôt <LienSal slug="carriere-longue-age-depart-salaries" />. Pour les prix, voir le <Link to="/guide/combien-coute-rachat-trimestres-retraite">coût du rachat de trimestres</Link>.
           </p>
 
           <h2 id="points">Comment fonctionnent les points Agirc-Arrco ?</h2>
@@ -91,10 +91,10 @@ export default function GuideRegimeGeneralAgircArrco() {
             Les cotisations de l'année sont converties en points en les divisant par la valeur d'achat du point, soit {nb(A.valeurAchatPoint2026, 4)} € en 2026. À la retraite, le total de points est multiplié par la valeur de service du point, {nb(A.valeurServicePoint, 4)} € depuis le 1er novembre 2026 (Agirc-Arrco).
           </Reponse>
           <p>
-            Les points acquis dépendent du salaire par tranche : la tranche 1 va jusqu'au plafond annuel de la Sécurité sociale ({euros(A.pass2026)} en 2026) et la tranche 2 de ce plafond à {A.multiplePassTranche2} fois ce plafond. Le taux de calcul des points est de {pct(A.tauxCalculPointsT1)} en tranche 1 et de {pct(A.tauxCalculPointsT2)} en tranche 2 ; les cotisations prélevées sont supérieures (taux d'appel de {A.tauxAppel} %), car une part finance l'équilibre du régime sans créer de points. La valeur de service précédente était de {nb(A.valeurServicePointPrecedente, 4)} € ; la revalorisation de novembre 2026 est de {pct(A.tauxRevalorisationNovembre2026)}. Ces valeurs sont décidées chaque année par les partenaires sociaux et ne préjugent pas des valeurs futures.
+            Les points acquis dépendent du salaire par tranche : la tranche 1 va jusqu'au plafond annuel de la Sécurité sociale ({euros(A.pass2026)} en 2026) et la tranche 2 de ce plafond à {A.multiplePassTranche2} fois ce plafond. Le taux de calcul des points est de {pct(A.tauxCalculPointsT1)} en tranche 1 et de {pct(A.tauxCalculPointsT2)} en tranche 2 ; les cotisations prélevées sont supérieures (taux d'appel de {A.tauxAppel} %), car une part finance l'équilibre du régime sans créer de points. La valeur de service précédente était de {nb(A.valeurServicePointPrecedente, 4)} € ; la revalorisation de novembre 2026 est de {pct(A.tauxRevalorisationNovembre2026)}. Les partenaires sociaux fixent ces valeurs chaque année.
           </p>
           <Tableau
-            legende="Exemple illustratif, hypothèses affichées (salaire constant en euros de 2026, entièrement en tranche 1, paramètres 2026 maintenus)"
+            legende="Exemple fictif : salaire constant en euros de 2026, entièrement en tranche 1, paramètres 2026 maintenus"
             colonnes={["Étape", "Calcul", "Résultat"]}
             lignes={[
               ["Points acquis en une année", `${euros(C.exempleSalaireComplementaire)} × ${pct(A.tauxCalculPointsT1)} ÷ ${nb(A.valeurAchatPoint2026, 4)} €`, `${nb(pointsAn, 1)} points`],
@@ -103,7 +103,7 @@ export default function GuideRegimeGeneralAgircArrco() {
             ]}
           />
           <p>
-            Cet exemple n'est pas une projection : la valeur d'achat et la valeur de service évoluent chaque année, et les salaires aussi. Les majorations pour enfants ({pct(A.majorationTroisEnfants)} pour trois enfants ou plus, selon les règles de la fiche officielle) et les minorations d'anticipation ne sont pas intégrées. L'âge minimal de liquidation de la complémentaire est de {A.ageMinimumAnticipation} ans, avec une minoration définitive ; la pension est versée sans minoration à {A.ageSansMinoration} ans quelle que soit la durée d'assurance.
+            Dans la réalité, la valeur du point et votre salaire changeront. L'exemple laisse aussi de côté les majorations pour enfants ({pct(A.majorationTroisEnfants)} pour trois enfants ou plus, selon les règles de la fiche officielle) et les minorations en cas de départ anticipé. Vous pouvez demander la complémentaire dès {A.ageMinimumAnticipation} ans, avec une minoration définitive ; la pension est versée sans minoration à {A.ageSansMinoration} ans quelle que soit la durée d'assurance.
           </p>
 
           <h2 id="solidarite">Que sont les coefficients de solidarité de l'Agirc-Arrco ?</h2>
@@ -111,7 +111,7 @@ export default function GuideRegimeGeneralAgircArrco() {
             Le coefficient de solidarité est une minoration temporaire de {pct(C.coefficientSolidariteMinoration)} de la retraite complémentaire, appliquée pendant {C.coefficientSolidariteDureeAnnees} ans à ceux qui partent dès le taux plein, sauf exonération. Un coefficient majorant de {C.coefficientMajorant.join(", ")} % existe pour un report d'un, deux ou trois ans (Agirc-Arrco).
           </Reponse>
           <p>
-            Ce dispositif incite à prolonger l'activité d'une année après la date du taux plein, sans s'imposer à tous : certaines situations en sont exonérées, selon la fiche de l'Agirc-Arrco, notamment selon le taux de CSG applicable à la pension. Les taux et durées indiqués ci-dessus sont ceux relevés en décembre 2026 ; les règles, les exonérations et leur éventuelle évolution sont à lire directement sur le site de l'institution avant toute décision de date de départ.
+            Le but est de vous inciter à travailler un an de plus après le taux plein. Certains retraités en sont exonérés, notamment selon le taux de CSG appliqué à leur pension. Ces taux et durées ont été relevés en décembre 2026 : vérifiez sur le site de l'Agirc-Arrco si vous êtes concerné avant de fixer votre date de départ.
           </p>
 
           <h2 id="fusion">Qu'a changé la fusion de l'Agirc et de l'Arrco en {C.fusionAgircArrco} ?</h2>
@@ -119,7 +119,7 @@ export default function GuideRegimeGeneralAgircArrco() {
             Depuis le 1er janvier {C.fusionAgircArrco}, l'Agirc (cadres) et l'Arrco (tous salariés) forment un régime unique, l'Agirc-Arrco, avec deux tranches de salaire et une seule valeur du point. Les points déjà acquis ont été convertis ; les points de tranche C acquis avant {C.anneeTrancheCAvant} conservent des règles propres (Agirc-Arrco).
           </Reponse>
           <p>
-            Pour un cadre, la fusion n'a pas supprimé la distinction de situation, mais a unifié la mécanique : mêmes valeurs du point, mêmes règles de liquidation. Les cotisations par tranche, la contribution d'équilibre général et l'Apec des cadres sont détaillées dans le guide <Link to="/guide/retraite-complementaire-agirc-arrco-cadres-calcul">retraite complémentaire Agirc-Arrco des cadres</Link>.
+            Cadres et non-cadres ont donc la même valeur de point et les mêmes règles de calcul. Il reste des différences de cotisation, comme l'Apec des cadres : voir le guide <Link to="/guide/retraite-complementaire-agirc-arrco-cadres-calcul">retraite complémentaire Agirc-Arrco des cadres</Link>.
           </p>
 
           <h2 id="releve">Pourquoi vérifier son relevé de carrière ?</h2>
@@ -127,15 +127,15 @@ export default function GuideRegimeGeneralAgircArrco() {
             La pension est calculée à partir des salaires et des trimestres inscrits à votre compte : une année manquante ou un salaire mal reporté peut réduire la retraite de base. Le relevé de carrière, consultable sur info-retraite.fr, permet de repérer l'erreur et de la faire corriger avec des justificatifs (Assurance retraite).
           </Reponse>
           <p>
-            Le relevé reprend, année par année, les salaires reportés, les trimestres validés et les points de retraite complémentaire. La méthode pour le contrôler est expliquée dans le guide <Link to="/guide/verifier-releve-de-carriere-retraite">vérifier son relevé de carrière</Link>. Pour tester un scénario, un <Link to="/simulateur-retraite">simulateur retraite</Link> illustratif est disponible sur ce site, et <LienSal slug="simulateur-retraite-salarie" /> présente celui du salarié. Pour une lecture personnalisée de ses contrats et de sa carrière, un <Link to="/bilan-retraite">bilan retraite</Link> peut compléter ces repères ; l'ensemble des contenus dédiés est regroupé sur le <Link to="/salaries">hub salariés</Link>.
+            Comparez-le à vos bulletins de paie, année par année : le guide <Link to="/guide/verifier-releve-de-carriere-retraite">vérifier son relevé de carrière</Link> explique comment faire. Pour tester des scénarios, utilisez le <Link to="/simulateur-retraite">simulateur retraite</Link> ou le <LienSal slug="simulateur-retraite-salarie">simulateur de retraite des salariés</LienSal>. Pour en parler avec un conseiller, prenez rendez-vous pour un <Link to="/bilan-retraite">bilan retraite</Link>. Tous nos guides pour les salariés sont sur la page <Link to="/salaries">retraite des salariés</Link>.
           </p>
 
           <ARetenir
             points={[
               `Deux étages : retraite de base (${C.nombreMeilleuresAnnees} meilleures années, taux jusqu'à ${pct(tauxPlein)}) et complémentaire Agirc-Arrco en points.`,
               `Valeur de service du point : ${nb(A.valeurServicePoint, 4)} € depuis le 1er novembre 2026 ; valeur d'achat : ${nb(A.valeurAchatPoint2026, 4)} € en 2026. Ces valeurs changent chaque année.`,
-              "Les exemples chiffrés sont illustratifs : la pension réelle dépend de la carrière, des salaires et de la date de départ.",
-              "Le relevé de carrière se contrôle avant la demande de retraite, pendant que les justificatifs existent encore.",
+              "Partir dès le taux plein peut réduire votre complémentaire pendant quelques années : vérifiez si vous êtes exonéré.",
+              "Vérifiez votre relevé de carrière tôt, pendant que vous avez encore les justificatifs.",
             ]}
           />
           <EncadreConformiteSal />

@@ -17,19 +17,19 @@ export default function GuideSalarieProcheRetraite() {
     <>
       <EnTeteSal
         h1={meta.h1 || meta.title}
-        sub="À moins de cinq ans du départ, quelques démarches se préparent à l'avance : vérifier le compte retraite, estimer, choisir une date, traiter l'épargne et l'activité après le départ."
+        sub="À moins de cinq ans du départ, voici quoi faire, et dans quel ordre : vérifier sa carrière, choisir sa date, puis décider de son épargne."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            dans les {C.horizonAnnees} dernières années avant le départ, l'essentiel est de fiabiliser le relevé de carrière, d'obtenir une estimation officielle, de comparer plusieurs dates de départ, puis de décider du sort de l'épargne salariale et d'une éventuelle activité après la retraite. Chaque choix a un coût ou une contrepartie, et aucun montant n'est garanti.
+            dans les {C.horizonAnnees} dernières années avant le départ, commencez par corriger votre relevé de carrière : tout le reste en dépend. Demandez ensuite une estimation officielle, comparez plusieurs dates de départ, puis décidez de votre épargne salariale et d'une éventuelle activité après la retraite.
           </EnBref>
           <Sommaire
             items={[
               ["releve", "Que vérifier en premier dans son relevé de carrière ?"],
               ["estimation", "Comment obtenir une estimation de sa retraite ?"],
               ["date", "Comment choisir sa date de départ ?"],
-              ["rachat", "Un rachat de trimestres est-il envisageable ?"],
+              ["rachat", "Faut-il racheter des trimestres ?"],
               ["indemnite", "Que prévoir pour l'indemnité de départ ?"],
               ["epargne", "Que devient l'épargne salariale (PEE, PER collectif) ?"],
               ["activite", "Retraite progressive ou cumul : continuer à travailler ?"],
@@ -45,23 +45,23 @@ export default function GuideSalarieProcheRetraite() {
 
           <h2 id="releve">Que vérifier en premier dans son relevé de carrière ?</h2>
           <Reponse>
-            Le relevé de carrière indique les trimestres validés et les salaires portés au compte pour chaque année. Il faut contrôler qu'aucune période d'emploi, d'études, de chômage ou de maladie ne manque, car une année oubliée peut diminuer la durée d'assurance et la pension. Une anomalie se corrige avec des justificatifs.
+            Les années manquantes. Le relevé indique, pour chaque année, les trimestres validés et les salaires portés au compte. Vérifiez qu'aucune période d'emploi, d'études, de chômage ou de maladie ne manque : une année oubliée peut réduire votre pension. Pour la faire corriger, il faut des justificatifs.
           </Reponse>
           <p>
-            La pension de base s'appuie sur les {EP.nombreMeilleuresAnnees} meilleures années de salaire et sur la durée d'assurance ({EP.dureeReferenceTrimestres} trimestres pour les générations les plus récentes). Un trimestre se valide à partir d'une rémunération équivalente à {EP.heuresSmicParTrimestre} heures de Smic, dans la limite de {EP.trimestresMaxParAn} trimestres par an. Plus la vérification est faite tôt, plus la correction reste simple, notamment pour les débuts de carrière, les contrats courts ou les périodes à l'étranger. La démarche est détaillée dans le guide sur la <Link to="/guide/reconstitution-de-carriere-demande-justificatifs">reconstitution de carrière</Link>.
+            La pension de base s'appuie sur les {EP.nombreMeilleuresAnnees} meilleures années de salaire et sur la durée d'assurance ({EP.dureeReferenceTrimestres} trimestres pour les générations les plus récentes). Un trimestre se valide à partir d'une rémunération équivalente à {EP.heuresSmicParTrimestre} heures de Smic, dans la limite de {EP.trimestresMaxParAn} trimestres par an. Regardez surtout les débuts de carrière, les contrats courts et les périodes à l'étranger. Plus vous vous y prenez tôt, plus la correction est simple : voir le guide sur la <Link to="/guide/reconstitution-de-carriere-demande-justificatifs">reconstitution de carrière</Link>.
           </p>
 
           <h2 id="estimation">Comment obtenir une estimation de sa retraite ?</h2>
           <Reponse>
-            L'espace personnel Info-retraite fournit une estimation indicative globale, qui regroupe la pension de base et les retraites complémentaires de tous les régimes. Elle dépend de l'âge de départ retenu et de la carrière projetée. Elle n'engage pas les caisses : le montant définitif est fixé lors de l'étude du dossier de retraite.
+            L'espace personnel Info-retraite fournit une estimation indicative globale, qui regroupe la pension de base et les retraites complémentaires de tous les régimes. Demandez-la pour plusieurs âges de départ. Elle n'engage pas les caisses : le montant définitif est fixé quand elles étudient votre dossier.
           </Reponse>
           <p>
-            Les montants affichés reposent sur les données du compte à la date de l'estimation et sur des hypothèses de poursuite de carrière : ils varient si la carrière, la date de départ ou les paramètres des régimes changent. Cette estimation sert de point de départ pour comparer des scénarios. Elle se complète par le <LienSal slug="simulateur-retraite-salarie" /> pour tester plusieurs hypothèses, et par la lecture du <LienSal slug="regime-general-agirc-arrco-salaries" /> pour comprendre ce que recouvrent les deux étages de la pension.
+            L'estimation suppose que votre carrière continue comme aujourd'hui : refaites-la si vous changez de salaire ou de temps de travail. Pour tester d'autres scénarios, utilisez le <LienSal slug="simulateur-retraite-salarie">simulateur de retraite des salariés</LienSal>. Pour comprendre d'où viennent les deux pensions, lisez <LienSal slug="regime-general-agirc-arrco-salaries" />.
           </p>
 
           <h2 id="date">Comment choisir sa date de départ ?</h2>
           <Reponse>
-            La date dépend de l'âge légal de sa génération, du nombre de trimestres acquis et de la situation personnelle. Partir sans la durée d'assurance requise entraîne une décote par trimestre manquant, partir plus tard peut donner une surcote. Comparer plusieurs dates chiffrées permet d'arbitrer.
+            Partez de la date où vous aurez le taux plein, puis comparez avec un départ plus tôt ou plus tard. Partir sans la durée d'assurance requise entraîne une décote par trimestre manquant ; partir plus tard peut donner une surcote. Dans tous les cas, il faut avoir atteint l'âge légal de votre génération.
           </Reponse>
           <Tableau
             colonnes={["Génération", "Âge légal (fiche Service-public F14043)"]}
@@ -69,23 +69,23 @@ export default function GuideSalarieProcheRetraite() {
             legende="Âges légaux par génération, source Service-public.gouv.fr, fiche F14043 (vérifiée le 14 août 2026), consultée en décembre 2026."
           />
           <p>
-            Deux repères s'ajoutent : l'âge du taux plein automatique ({RG.ageTauxPleinAutomatique} ans) et la possibilité de départ anticipé pour carrière longue, sous conditions. Voir <LienSal slug="carriere-longue-age-depart-salaries" /> et le guide sur la <Link to="/guide/surcote-decote-retraite">surcote et la décote</Link>.
+            À {RG.ageTauxPleinAutomatique} ans, le taux plein est automatique. Si vous avez commencé à travailler jeune, vous pouvez peut-être partir avant l'âge légal, au titre de la carrière longue. Voir <LienSal slug="carriere-longue-age-depart-salaries" /> et le guide sur la <Link to="/guide/surcote-decote-retraite">surcote et la décote</Link>.
           </p>
 
-          <h2 id="rachat">Un rachat de trimestres est-il envisageable ?</h2>
+          <h2 id="rachat">Faut-il racheter des trimestres ?</h2>
           <Reponse>
-            Oui, sous conditions. Le rachat des années d'études ou incomplètes est possible avant {RT.ageMaxRachat} ans, tant qu'aucune pension n'est demandée, dans la limite de {RG.rachatTrimestresPlafond} trimestres. Son coût est élevé et croît avec l'âge : il se compare à d'autres usages de la même somme, sans résultat garanti.
+            Seulement si cela efface une décote à bon prix. Le rachat des années d'études ou incomplètes est possible avant {RT.ageMaxRachat} ans, tant qu'aucune pension n'est demandée, dans la limite de {RG.rachatTrimestresPlafond} trimestres. Il coûte cher, et de plus en plus avec l'âge : demandez un devis et calculez en combien d'années vous le récupérez.
           </Reponse>
           <p>
-            Le rachat peut améliorer le taux de la pension ou la durée d'assurance, mais ne sert pas toujours à avancer le départ : les trimestres rachetés n'entrent pas dans la carrière longue de la même façon que des trimestres cotisés. L'analyse complète figure dans <LienSal slug="rachat-trimestres-annees-etudes-salaries" />.
+            Ne comptez pas toujours dessus pour partir plus tôt : pour la carrière longue, les trimestres rachetés ne sont pas traités comme des trimestres cotisés. Le calcul complet est dans <LienSal slug="rachat-trimestres-annees-etudes-salaries" />.
           </p>
 
           <h2 id="indemnite">Que prévoir pour l'indemnité de départ ?</h2>
           <Reponse>
-            Un salarié qui part de lui-même à la retraite peut percevoir une indemnité de départ, dont le montant minimal est fixé par le code du travail ou la convention collective. Elle est en principe soumise à l'impôt sur le revenu et aux cotisations sociales. Son usage (épargne, PER, trésorerie) se prépare avant la perception.
+            Un salarié qui part de lui-même à la retraite peut percevoir une indemnité de départ, dont le montant minimal est fixé par le code du travail ou la convention collective. Elle est en principe soumise à l'impôt sur le revenu et aux cotisations sociales. Décidez de son usage avant de la toucher.
           </Reponse>
           <p>
-            Les modalités d'imposition et les usages possibles sont expliqués dans le guide sur l'<Link to="/guide/indemnite-depart-retraite-impot-que-faire">indemnité de départ à la retraite</Link>. Les montants minimaux légaux (code du travail, articles L. 1237-9 et D. 1237-1) dépendent de l'ancienneté, et la convention collective ou le contrat de travail peuvent prévoir davantage : les valeurs en vigueur sont à lire sur service-public.gouv.fr avant de chiffrer un scénario. Un départ à l'initiative de l'employeur (mise à la retraite) suit un régime différent de celui du départ volontaire.
+            Pour l'impôt et les usages possibles (épargne, PER, réserve disponible), voir le guide sur l'<Link to="/guide/indemnite-depart-retraite-impot-que-faire">indemnité de départ à la retraite</Link>. Les montants minimaux légaux (code du travail, articles L. 1237-9 et D. 1237-1) dépendent de l'ancienneté, et la convention collective ou le contrat de travail peuvent prévoir davantage : demandez le montant à votre service RH. Si c'est l'employeur qui vous met à la retraite, les règles sont différentes.
           </p>
 
           <h2 id="epargne">Que devient l'épargne salariale (PEE, PER collectif) ?</h2>
@@ -93,7 +93,7 @@ export default function GuideSalarieProcheRetraite() {
             Le PEE est en principe bloqué {ES.delaiBlocagePeeAnnees} ans, mais la rupture du contrat de travail est un cas de déblocage anticipé. Le PER collectif est conçu pour la retraite et peut sortir en capital ou en rente selon son règlement. Les gains sont soumis aux prélèvements sociaux ({ES.psGainsPct.toLocaleString("fr-FR")} % en droit commun).
           </Reponse>
           <p>
-            La demande de déblocage s'adresse au teneur de compte, avec un justificatif de la rupture du contrat. Le déblocage fait sortir de l'argent d'une enveloppe parfois fiscalement avantageuse : il se décide en tenant compte de la fiscalité, des besoins de revenus et de la durée de placement restante. Détails : <Link to="/guide/debloquer-pee-perco-depart-retraite">débloquer son PEE et son PERCO</Link> et <LienSal slug="per-collectif-epargne-salariale-retraite" />.
+            La demande de déblocage s'adresse au teneur de compte, avec un justificatif de la rupture du contrat. Rien ne vous oblige à tout débloquer : si vous n'avez pas besoin de l'argent et que les frais sont faibles, vous pouvez le laisser placé. Voir <Link to="/guide/debloquer-pee-perco-depart-retraite">débloquer son PEE et son PERCO</Link> et <LienSal slug="per-collectif-epargne-salariale-retraite" />.
           </p>
 
           <h2 id="activite">Retraite progressive ou cumul : continuer à travailler ?</h2>
@@ -101,12 +101,12 @@ export default function GuideSalarieProcheRetraite() {
             La retraite progressive permet de réduire son activité (entre {RP.quotiteMin} % et {RP.quotiteMax} % d'un temps complet) en percevant une fraction de la pension, sous conditions d'âge, de trimestres et d'accord de l'employeur. Le cumul emploi-retraite suppose de liquider toutes ses pensions, avec des règles de plafonnement qui changent pour les pensions prenant effet à partir du 1er janvier 2027.
           </Reponse>
           <p>
-            Les deux dispositifs ont des conditions, des délais de demande (lettre à l'employeur au moins {RP.delaiReponseEmployeurMois} mois à l'avance pour la retraite progressive) et des effets différents sur les droits acquis. Pour les pensions prenant effet à partir de 2027, le cumul est encadré par un seuil annuel de {RP.seuilCumul2027.toLocaleString("fr-FR")} € de revenus d'activité et de remplacement, au-delà duquel la pension est réduite de {RP.tauxReductionAuDela} % du dépassement entre l'âge légal et {RP.ageCumulLibre} ans (règles à reconfirmer sur Service-public avant décision). Voir <LienSal slug="cumul-emploi-retraite-salarie" /> et le guide sur la <Link to="/guide/retraite-progressive-demarche-delais-employeur">retraite progressive : démarche et délais</Link>.
+            Pour une retraite progressive, écrivez à votre employeur au moins {RP.delaiReponseEmployeurMois} mois à l'avance. Pour les pensions prenant effet à partir de 2027, le cumul est encadré par un seuil annuel de {RP.seuilCumul2027.toLocaleString("fr-FR")} € de revenus d'activité et de remplacement, au-delà duquel la pension est réduite de {RP.tauxReductionAuDela} % du dépassement entre l'âge légal et {RP.ageCumulLibre} ans (Service-public). Voir <LienSal slug="cumul-emploi-retraite-salarie" /> et le guide sur la <Link to="/guide/retraite-progressive-demarche-delais-employeur">retraite progressive : démarche et délais</Link>.
           </p>
 
           <h2 id="calendrier">Quel calendrier suivre ?</h2>
           <Reponse>
-            À l'approche du départ, l'ordre habituel est le suivant : relevé de carrière et corrections, estimation officielle, choix de la date, éventuel rachat, information de l'employeur, dépôt de la demande de retraite, puis décisions sur l'épargne et l'indemnité. Le délai de dépôt, compté en mois, figure sur lassuranceretraite.fr.
+            Dans cet ordre : corriger le relevé de carrière, demander l'estimation officielle, choisir la date, racheter éventuellement des trimestres, prévenir l'employeur, déposer la demande de retraite, puis décider de l'épargne et de l'indemnité. Le délai de dépôt, compté en mois, figure sur lassuranceretraite.fr.
           </Reponse>
           <Tableau
             colonnes={["Étape", "Ce qu'il y a à faire"]}
@@ -121,14 +121,14 @@ export default function GuideSalarieProcheRetraite() {
             legende="Étapes indicatives ; les délais exacts figurent dans le guide sur la demande de retraite."
           />
           <p>
-            Le repère « moins de {C.horizonAnnees} ans avant le départ » est un cadrage éditorial, pas une règle : certaines démarches (rachat, correction du relevé) demandent davantage de temps, d'autres se font quelques mois avant. Le calendrier général de préparation est dans <LienSal slug="calendrier-preparation-retraite-salarie" />, et les démarches de dépôt dans le guide sur la <Link to="/guide/demande-de-retraite-demarches-calendrier">demande de retraite</Link>. Selon la situation, un échange avec un professionnel peut aider à relier ces décisions : voir <LienSal slug="offre-preparation-depart-retraite" />.
+            Commencez le relevé et le rachat le plus tôt possible : ce sont les étapes les plus longues. Pour préparer sa retraite dès 45 ou 50 ans, voir <LienSal slug="calendrier-preparation-retraite-salarie" /> ; pour déposer le dossier, le guide sur la <Link to="/guide/demande-de-retraite-demarches-calendrier">demande de retraite</Link>. Et si vous voulez être accompagné pour ces décisions, voir <LienSal slug="offre-preparation-depart-retraite" />.
           </p>
 
           <ARetenir
             points={[
-              "Un relevé de carrière contrôlé tôt permet de corriger une anomalie avant le dépôt du dossier.",
+              "Vérifiez votre relevé de carrière en premier, et assez tôt pour faire corriger une erreur.",
               "L'estimation officielle est indicative : le montant définitif est fixé par les caisses.",
-              "Date de départ, rachat, épargne et activité après la retraite se décident ensemble, en comparant coûts et contreparties.",
+              "Choisissez votre date en partant de celle du taux plein, puis décidez du rachat, de l'épargne et d'une activité éventuelle.",
             ]}
           />
           <EncadreConformiteSal />

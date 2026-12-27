@@ -19,22 +19,22 @@ export default function GuideCumulSalarie() {
     <>
       <EnTeteSal
         h1={meta.h1 || meta.title}
-        sub="Travailler après la retraite, ou réduire son activité avant de partir : deux dispositifs distincts, avec des conditions, un rôle de l'employeur et des effets sur la pension qui ne se confondent pas."
+        sub="Travailler après la retraite, ou lever le pied avant de partir : qui y a droit, ce que l'employeur peut refuser, et combien vous toucherez."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            le cumul emploi-retraite suppose d'avoir fait liquider sa pension ; la retraite progressive se demande dès {RP.ageRetraiteProgressive} ans avec {RP.trimestresRetraiteProgressive} trimestres, en gardant une activité à {RP.quotiteMin} à {RP.quotiteMax} % d'un temps complet. Les règles du cumul changent selon que la pension prend effet avant ou à partir du 1er janvier 2027. Ces informations sont générales et ne remplacent pas un calcul sur dossier.
+            le cumul emploi-retraite suppose d'avoir fait liquider sa pension ; la retraite progressive se demande dès {RP.ageRetraiteProgressive} ans avec {RP.trimestresRetraiteProgressive} trimestres, en gardant une activité à {RP.quotiteMin} à {RP.quotiteMax} % d'un temps complet. Les règles du cumul changent selon que la pension prend effet avant ou à partir du 1er janvier 2027. Si vous voulez lever le pied sans cesser de travailler, regardez d'abord la retraite progressive.
           </EnBref>
           <Sommaire
             items={[
               ["difference", "Cumul emploi-retraite ou retraite progressive : quelle différence ?"],
               ["cumul", "Comment fonctionne le cumul emploi-retraite d'un salarié ?"],
               ["progressive", "Quelles conditions pour la retraite progressive ?"],
-              ["employeur", "Quel rôle joue l'employeur ?"],
+              ["employeur", "L'employeur peut-il refuser ?"],
               ["effet", "Quel effet sur la pension ?"],
-              ["exemples", "Que donnent deux exemples chiffrés ?"],
-              ["choix", "Comment comparer les deux options ?"],
+              ["exemples", "Deux exemples chiffrés"],
+              ["choix", "Laquelle choisir ?"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
@@ -49,10 +49,10 @@ export default function GuideCumulSalarie() {
 
           <h2 id="difference">Cumul emploi-retraite ou retraite progressive : quelle différence ?</h2>
           <Reponse>
-            Le cumul emploi-retraite intervient après le départ : la pension est liquidée, puis une activité est reprise ou poursuivie. La retraite progressive intervient avant le départ complet : le salarié passe à temps partiel et reçoit une fraction de sa pension. Les conditions d'accès, le rôle de l'employeur et les effets diffèrent.
+            Le cumul emploi-retraite intervient après le départ : la pension est liquidée, puis une activité est reprise ou poursuivie. La retraite progressive intervient avant le départ complet : le salarié passe à temps partiel et reçoit une fraction de sa pension. Il lui faut l'accord de l'employeur, alors que le cumul passe par un contrat de travail ordinaire.
           </Reponse>
           <p>
-            Pour une présentation générale des deux dispositifs, voir les guides sur le <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">fonctionnement du cumul emploi-retraite</Link> et sur le choix entre <Link to="/guide/retraite-progressive-ou-cumul-emploi-retraite">retraite progressive et cumul</Link>. Cette page apporte l'angle du salarié du privé : contrat de travail, employeur, bulletin de paie. Les fonctionnaires relèvent de règles propres (<Link to="/guide/retraite-fonctionnaires-completer">retraite des fonctionnaires</Link>).
+            Cette page s'adresse aux salariés du privé. Pour les règles valables dans tous les régimes, voir le <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">fonctionnement du cumul emploi-retraite</Link> et le choix entre <Link to="/guide/retraite-progressive-ou-cumul-emploi-retraite">retraite progressive et cumul</Link>. Les fonctionnaires ont leurs propres règles (<Link to="/guide/retraite-fonctionnaires-completer">retraite des fonctionnaires</Link>).
           </p>
 
           <h2 id="cumul">Comment fonctionne le cumul emploi-retraite d'un salarié ?</h2>
@@ -76,7 +76,7 @@ export default function GuideCumulSalarie() {
             legende={`Règles générales du cumul emploi-retraite du salarié, service-public.gouv.fr, fiche F13243, vérifiée le 12 novembre 2026. ${RP.maj}.`}
           />
           <p>
-            La réduction éventuelle est limitée à {RP.limiteRetenueMensuelle} de l'échéance de pension mensuelle. Pour les pensions prenant effet avant 2027, en cumul intégral, l'activité peut ouvrir droit à une nouvelle pension, plafonnée à {euros((RP.pass2026 * RP.tauxPassSecondePension) / 100)} bruts par an en 2026 et obtenue une seule fois par caisse de base ; en cumul plafonné, elle n'ouvre aucun droit. Pour les pensions prenant effet à partir de 2027, les nouveaux droits ne s'ouvrent qu'à partir de {RP.ageCumulLibre} ans. Le détail de ces règles, les conditions précises du cumul intégral avant 2027 et les exceptions à la règle de reprise chez le dernier employeur se vérifient sur la fiche Service-public F13243 ; cette page n'en donne qu'un cadre général. La reprise d'activité se déclare à la caisse, comme le détaille le guide sur les <Link to="/guide/cumul-emploi-retraite-demarches-declarations">démarches et déclarations du cumul</Link>.
+            La réduction éventuelle est limitée à {RP.limiteRetenueMensuelle} de l'échéance de pension mensuelle. Pour les pensions prenant effet avant 2027, en cumul intégral, l'activité peut ouvrir droit à une nouvelle pension, plafonnée à {euros((RP.pass2026 * RP.tauxPassSecondePension) / 100)} bruts par an en 2026 et obtenue une seule fois par caisse de base ; en cumul plafonné, elle n'ouvre aucun droit. Pour les pensions prenant effet à partir de 2027, les nouveaux droits ne s'ouvrent qu'à partir de {RP.ageCumulLibre} ans. Les conditions complètes du cumul intégral avant 2027 et les exceptions à la règle de reprise chez le dernier employeur sont sur la fiche Service-public F13243. Pensez à déclarer votre reprise d'activité à la caisse : voir le guide sur les <Link to="/guide/cumul-emploi-retraite-demarches-declarations">démarches et déclarations du cumul</Link>.
           </p>
 
           <h2 id="progressive">Quelles conditions pour la retraite progressive ?</h2>
@@ -84,15 +84,15 @@ export default function GuideCumulSalarie() {
             Pour les pensions prenant effet depuis le 1er septembre 2025, il faut avoir au moins {RP.ageRetraiteProgressive} ans et {RP.trimestresRetraiteProgressive} trimestres de durée d'assurance, tous régimes de base confondus. L'activité doit représenter entre {RP.quotiteMin} % et {RP.quotiteMax} % d'un temps complet, avec un accord ou une absence de refus motivé de l'employeur.
           </Reponse>
           <p>
-            Pour un salarié en forfait de {RP.forfaitJoursReference} jours, l'Assurance retraite indique un équivalent de {RP.forfaitJoursMin} à {RP.forfaitJoursMax} jours par an. La demande à la caisse peut être déposée au plus tôt {RP.delaiDemandeCaisseMois} mois avant la date souhaitée. Le détail des étapes figure dans le guide sur la <Link to="/guide/retraite-progressive-demarche-delais-employeur">démarche et les délais avec l'employeur</Link>.
+            Pour un salarié en forfait de {RP.forfaitJoursReference} jours, l'Assurance retraite indique un équivalent de {RP.forfaitJoursMin} à {RP.forfaitJoursMax} jours par an. La demande à la caisse peut être déposée au plus tôt {RP.delaiDemandeCaisseMois} mois avant la date souhaitée. Pour savoir quoi envoyer et quand, voir le guide sur la <Link to="/guide/retraite-progressive-demarche-delais-employeur">demande de retraite progressive et les délais avec l'employeur</Link>.
           </p>
 
-          <h2 id="employeur">Quel rôle joue l'employeur ?</h2>
+          <h2 id="employeur">L'employeur peut-il refuser ?</h2>
           <Reponse>
-            Le salarié informe l'employeur par lettre. L'employeur dispose de {RP.delaiReponseEmployeurMois} mois pour répondre. Son refus doit être écrit et motivé, notamment par l'incompatibilité de la durée de travail demandée avec l'activité de l'entreprise. Sans réponse dans ce délai, l'accord est réputé acquis.
+            Pour une retraite progressive, oui, mais par écrit et avec un motif, par exemple si la durée de travail demandée est incompatible avec l'activité de l'entreprise. Vous faites votre demande par lettre et l'employeur a {RP.delaiReponseEmployeurMois} mois pour répondre. Sans réponse dans ce délai, l'accord est réputé acquis.
           </Reponse>
           <p>
-            Pour le cumul emploi-retraite, l'employeur n'a pas de rôle de validation de la même nature : la reprise d'activité relève d'un contrat de travail ordinaire, qui suppose que l'entreprise propose ou accepte l'emploi. Le passage à temps partiel de la retraite progressive se traduit, lui, par un avenant au contrat de travail. Selon la situation, la convention collective peut prévoir des dispositions complémentaires.
+            Si l'employeur accepte, le passage à temps partiel se fait par un avenant au contrat de travail. Regardez aussi votre convention collective, qui peut prévoir mieux. Pour le cumul emploi-retraite, il faut simplement qu'une entreprise vous embauche ou vous réembauche.
           </p>
 
           <h2 id="effet">Quel effet sur la pension ?</h2>
@@ -100,15 +100,15 @@ export default function GuideCumulSalarie() {
             En retraite progressive, la fraction de pension versée est égale à 100 % moins la quotité de travail : à 60 % d'activité, 40 % de la pension est perçue. En cumul emploi-retraite, la pension est maintenue, sous réserve de la réduction possible à partir de 2027 au-delà du seuil de revenus.
           </Reponse>
           <p>
-            Chaque option a une contrepartie. La retraite progressive réduit à la fois le salaire et la pension perçue pendant la période, ce qui peut affecter le niveau de vie ; les droits acquis pendant cette période sont recalculés à la liquidation définitive. Le cumul suppose d'avoir arrêté l'activité précédente et d'accepter une pension liquidée, dont le taux dépend notamment de la <Link to="/guide/surcote-decote-retraite">surcote ou de la décote</Link>. Pour situer le niveau de pension de départ, voir <LienSal slug="pension-moyenne-taux-remplacement-salaries" /> et <LienSal slug="regime-general-agirc-arrco-salaries" />.
+            En retraite progressive, vous gagnez moins qu'à temps plein, mais vous continuez à cotiser et votre pension est recalculée au départ définitif. En cumul, la pension est fixée dès le départ : si vous partez avec une décote, vous la gardez (voir <Link to="/guide/surcote-decote-retraite">surcote et décote</Link>). Pour estimer votre pension de départ, voir <LienSal slug="pension-moyenne-taux-remplacement-salaries" /> et <LienSal slug="regime-general-agirc-arrco-salaries" />.
           </p>
 
-          <h2 id="exemples">Que donnent deux exemples chiffrés ?</h2>
+          <h2 id="exemples">Deux exemples chiffrés</h2>
           <Reponse>
-            Deux exemples illustratifs montrent l'ordre de grandeur. En retraite progressive à {prog.quotite} % d'un salaire de {euros(prog.salaireTempsPleinMensuel)}, le salaire devient {euros(salairePartiel)} et {fraction} % d'une pension entière de {euros(prog.pensionEntiereMensuelle)} est versée. En cumul 2027, la réduction dépend du dépassement du seuil annuel.
+            Deux exemples fictifs, en brut. En retraite progressive à {prog.quotite} % d'un salaire de {euros(prog.salaireTempsPleinMensuel)}, le salaire devient {euros(salairePartiel)} et {fraction} % d'une pension entière de {euros(prog.pensionEntiereMensuelle)} est versée. En cumul 2027, la réduction dépend du dépassement du seuil annuel.
           </Reponse>
           <Tableau
-            colonnes={["Exemple (brut, illustratif)", "Hypothèses", "Résultat"]}
+            colonnes={["Exemple (montants bruts)", "Hypothèses", "Résultat"]}
             lignes={[
               [
                 "Retraite progressive",
@@ -121,18 +121,18 @@ export default function GuideCumulSalarie() {
                 `Dépassement ${euros(depassement)} ; réduction de ${RP.tauxReductionAuDela} %, soit ${euros(reduction)} par an`,
               ],
             ]}
-            legende="Exemples purement illustratifs, sans lien avec un cas réel ; montants bruts, hors prélèvements, règles décrites sur la base des fiches officielles citées en sources."
+            legende="Exemples fictifs ; montants bruts, hors prélèvements, règles décrites sur la base des fiches officielles citées en sources."
           />
           <p>
-            Ces calculs simplifient la réalité : la définition exacte des revenus pris en compte, les prélèvements et la situation personnelle modifient le résultat. Ils ne constituent pas une prévision de pension.
+            Ces calculs sont simplifiés. Avant de vous engager, demandez à votre caisse quels revenus elle prendra en compte et combien vous toucherez, prélèvements déduits.
           </p>
 
-          <h2 id="choix">Comment comparer les deux options ?</h2>
+          <h2 id="choix">Laquelle choisir ?</h2>
           <Reponse>
-            La comparaison porte sur l'âge, le nombre de trimestres, le projet professionnel et la souplesse de l'employeur. La retraite progressive prépare un départ et suppose un temps partiel ; le cumul s'adresse à celui qui a déjà liquidé sa pension. Le choix dépend de la situation, et un calcul sur dossier reste utile.
+            La retraite progressive, si vous voulez lever le pied dès {RP.ageRetraiteProgressive} ans et que votre employeur l'accepte : vous continuez à cotiser. Le cumul, si vous avez déjà votre taux plein et voulez un revenu en plus. Avant {RP.ageCumulLibre} ans, calculez d'abord la réduction, car elle peut rendre le cumul peu intéressant.
           </Reponse>
           <p>
-            Avant de décider, il est utile de vérifier son âge d'ouverture des droits selon la génération (<LienSal slug="carriere-longue-age-depart-salaries" />), de suivre l'évolution des textes (<LienSal slug="actualites-reformes-retraite-salaries" />) et de placer la décision dans un calendrier (<LienSal slug="calendrier-preparation-retraite-salarie" />). Pour les salariés à moins de cinq ans du départ, voir aussi <LienSal slug="salarie-proche-retraite-que-faire" />. L'épargne constituée à côté (PER, assurance-vie) peut compléter un revenu réduit, avec ses propres risques : perte en capital possible, blocage, fiscalité de sortie et frais.
+            Vérifiez d'abord votre âge de départ (<LienSal slug="carriere-longue-age-depart-salaries" />) et les dernières règles (<LienSal slug="actualites-reformes-retraite-salaries" />). Pour savoir quoi faire et quand, voir <LienSal slug="calendrier-preparation-retraite-salarie" />, puis, à moins de cinq ans du départ, <LienSal slug="salarie-proche-retraite-que-faire" />. Votre épargne (PER, assurance-vie) peut aussi compenser une baisse de salaire, avec ses frais, son impôt de sortie et un risque de perte en capital.
           </p>
 
           <ARetenir
@@ -140,7 +140,7 @@ export default function GuideCumulSalarie() {
               `Retraite progressive : à partir de ${RP.ageRetraiteProgressive} ans, ${RP.trimestresRetraiteProgressive} trimestres, activité à ${RP.quotiteMin} à ${RP.quotiteMax} % d'un temps complet (pensions depuis le 1er septembre 2025).`,
               "Cumul emploi-retraite : les règles dépendent de la date d'effet de la pension, avant ou à partir du 1er janvier 2027.",
               "L'employeur doit répondre par écrit et de façon motivée à une demande de retraite progressive ; le silence vaut accord.",
-              "Aucun des deux dispositifs ne garantit un niveau de revenu : il faut comparer sur dossier.",
+              "Pour lever le pied avant le départ, regardez d'abord la retraite progressive ; avant de cumuler, faites calculer la réduction par votre caisse.",
             ]}
           />
           <EncadreConformiteSal />

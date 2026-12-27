@@ -152,7 +152,7 @@ Téléchargez votre relevé de carrière et l'estimation indicative globale sur 
             ]}
           />
           <p>
-            Le dernier ratio compare une pension brute à un revenu moyen : il n'équivaut pas au taux de remplacement net défini par le COR. Avec des revenus irréguliers ou des trimestres manquants, le résultat change fortement. Pour les trimestres manquants, voir <LienInd slug="regime-ssi-base-complementaire-independants" /> et le guide sur <Link to="/guide/combien-coute-rachat-trimestres-retraite">le coût du rachat</Link>. Le <Link to="/simulateur-retraite">simulateur retraite</Link> et le guide <Link to="/guide/estimer-sa-pension-retraite-taux-de-remplacement">pour estimer sa pension</Link> donnent une méthode complète ; le <LienInd slug="simulateur-retraite-independant" /> calcule l'écart à combler pour un indépendant.
+            Le dernier ratio compare une pension brute à un revenu moyen : il n'équivaut pas au taux de remplacement net défini par le COR. Avec des revenus irréguliers ou des trimestres manquants, le résultat change fortement. Pour les trimestres manquants, voir <LienInd slug="regime-ssi-base-complementaire-independants" /> et le guide sur <Link to="/guide/combien-coute-rachat-trimestres-retraite">le coût du rachat</Link>. Le <Link to="/simulateur-retraite">simulateur retraite</Link> et le guide <Link to="/guide/estimer-sa-pension-retraite-taux-de-remplacement">pour estimer sa pension</Link> donnent une méthode complète ; le <LienInd slug="simulateur-retraite-independant">simulateur de retraite des indépendants</LienInd> calcule l'écart à combler pour un indépendant.
           </p>
 
           <h2 id="ecart">Réduire l'écart entre pension et revenu</h2>

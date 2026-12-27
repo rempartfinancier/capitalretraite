@@ -14,7 +14,7 @@ export default {
   faq: [
     {
       q: "À partir de quand faut-il préparer son départ à la retraite ?",
-      a: "Il n'y a pas de date légale de début, mais plusieurs démarches demandent du temps : corriger le relevé de carrière, éventuellement racheter des trimestres, informer l'employeur. Commencer environ cinq ans avant la date envisagée laisse la marge de corriger une anomalie ou de comparer plusieurs dates de départ.",
+      a: "Environ cinq ans avant la date envisagée. Il faut du temps pour corriger le relevé de carrière, comparer plusieurs dates, racheter éventuellement des trimestres et prévenir l'employeur.",
     },
     {
       q: "Comment vérifier son relevé de carrière avant de partir ?",
@@ -22,11 +22,11 @@ export default {
     },
     {
       q: "Peut-on racheter des trimestres juste avant la retraite ?",
-      a: `Oui, sous conditions : le rachat est possible avant ${RT.ageMaxRachat} ans, tant qu'aucune pension n'est demandée, dans la limite de ${RG.rachatTrimestresPlafond} trimestres pour les années d'études et incomplètes. Le coût est calculé par la caisse selon l'âge et le revenu. Il se compare à d'autres usages de la même somme, sans résultat garanti.`,
+      a: `Oui, sous conditions : le rachat est possible avant ${RT.ageMaxRachat} ans, tant qu'aucune pension n'est demandée, dans la limite de ${RG.rachatTrimestresPlafond} trimestres pour les années d'études et incomplètes. Le coût est calculé par la caisse selon l'âge et le revenu. Demandez un devis et calculez en combien d'années vous le récupérez.`,
     },
     {
       q: "L'indemnité de départ à la retraite est-elle imposable ?",
-      a: "Oui. L'indemnité de départ à la retraite versée par l'employeur est en principe soumise à l'impôt sur le revenu et aux cotisations sociales, selon sa nature et le régime applicable. Son montant minimal dépend de la convention collective ou du code du travail. Un guide dédié détaille l'imposition et les usages possibles.",
+      a: "Oui. L'indemnité de départ à la retraite versée par l'employeur est en principe soumise à l'impôt sur le revenu et aux cotisations sociales, selon sa nature et le régime applicable. Son montant minimal dépend de la convention collective ou du code du travail. Notre guide sur l'indemnité explique l'impôt et les usages possibles.",
     },
     {
       q: "Que devient mon épargne salariale à mon départ à la retraite ?",
@@ -38,7 +38,7 @@ export default {
     },
     {
       q: "Un simulateur donne-t-il le montant exact de ma pension ?",
-      a: "Non. Un simulateur donne une estimation indicative fondée sur les données du compte et sur des hypothèses de carrière. Le montant définitif est fixé par les caisses à l'étude du dossier de retraite. Les estimations officielles de l'Assurance retraite et de l'Agirc-Arrco restent la référence, un simulateur privé servant à comparer des scénarios.",
+      a: "Non. Un simulateur donne une estimation indicative fondée sur les données du compte et sur des hypothèses de carrière. Le montant définitif est fixé par les caisses à l'étude du dossier de retraite. Partez des estimations officielles de l'Assurance retraite et de l'Agirc-Arrco, et servez-vous d'un simulateur privé pour comparer des scénarios.",
     },
   ],
 };

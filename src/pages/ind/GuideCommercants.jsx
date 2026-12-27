@@ -55,7 +55,7 @@ export default function GuideCommercants() {
 L'Urssaf encaisse vos cotisations ; l'Assurance retraite (Cnav, par les Carsat) calcule et verse la base comme la complémentaire. Artisans et commerçants relèvent en effet du régime général depuis le 1er janvier 2020. Si une page vous renvoie encore à la Sécurité sociale des indépendants pour la retraite, elle est périmée.
 </Reponse>
           <p>
-            Source : DREES, « Les retraités et les retraites », édition 2026, et circulaires de l'Assurance retraite. Nous parlons ici du commerçant en nom propre. Si vous êtes micro-entrepreneur ou si vous exploitez votre commerce en société, d'autres règles s'appliquent : voir le <LienInd slug="comparatif-statuts-retraite-independants" /> et le <LienInd slug="regime-ssi-base-complementaire-independants" /> pour le détail commun à tous les indépendants.
+            Source : DREES, « Les retraités et les retraites », édition 2026, et circulaires de l'Assurance retraite. Nous parlons ici du commerçant en nom propre. Si vous êtes micro-entrepreneur ou si vous exploitez votre commerce en société, d'autres règles s'appliquent : voir le <LienInd slug="comparatif-statuts-retraite-independants">comparatif des statuts</LienInd> et le guide du <LienInd slug="regime-ssi-base-complementaire-independants">régime de retraite des indépendants</LienInd>.
           </p>
 
           <h2 id="cotisations">Les cotisations retraite d'un commerçant en 2026</h2>
@@ -85,7 +85,7 @@ Les taux sont révisés régulièrement et d'anciens chiffres (17,75 %, par exem
 C'est le montant de votre cotisation de base qui valide les trimestres. En 2026, il faut 322 € pour un trimestre, 644 € pour deux, 967 € pour trois et 1 289 € pour quatre (circulaire Cnav 2025-33). Une année de travaux ou de faible activité peut donc vous coûter un trimestre.
 </Reponse>
 <p>
-La cotisation minimale de base ({euros(C.cotisationBaseMinimale)}) vous assure trois trimestres, même avec un revenu très faible. Pour le quatrième, il faut dépasser ce minimum. Ces montants correspondent au seuil de revenu de {euros(IND_S01.revenuTrimestre)} par trimestre cotisé (150 heures de Smic) présenté dans le <LienInd slug="comparatif-statuts-retraite-independants" />.
+La cotisation minimale de base ({euros(C.cotisationBaseMinimale)}) vous assure trois trimestres, même avec un revenu très faible. Pour le quatrième, il faut dépasser ce minimum. Ces montants correspondent au seuil de revenu de {euros(IND_S01.revenuTrimestre)} par trimestre cotisé (150 heures de Smic) présenté dans le <LienInd slug="comparatif-statuts-retraite-independants">comparatif des statuts</LienInd>.
 </p>
           <Tableau
             colonnes={["Trimestres validés", "Cotisation de base annuelle minimale (2026)"]}

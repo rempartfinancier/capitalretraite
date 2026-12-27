@@ -7,7 +7,7 @@ export default {
   h1: "Retraite d'un salarié du privé : régime général et Agirc-Arrco",
   label: "Régime général et Agirc-Arrco",
   resume:
-    "La mécanique commune à tous les salariés du privé : pension de base, points Agirc-Arrco, coefficients de solidarité et relevé de carrière.",
+    "Comment se calculent les deux pensions d'un salarié du privé : pension de base, points Agirc-Arrco, coefficients de solidarité et relevé de carrière.",
   datePublished: "2026-12-06",
   faq: [
     {
@@ -28,7 +28,7 @@ export default {
     },
     {
       q: "Qu'est-ce que le coefficient de solidarité Agirc-Arrco ?",
-      a: "C'est une minoration temporaire de la retraite complémentaire, appliquée pendant une durée limitée à ceux qui partent dès l'obtention du taux plein, sauf exonération. Un coefficient majorant existe pour ceux qui décalent leur départ. Les conditions et les cas d'exonération sont détaillés par l'Agirc-Arrco.",
+      a: "C'est une minoration temporaire de la retraite complémentaire, appliquée pendant une durée limitée à ceux qui partent dès l'obtention du taux plein, sauf exonération. Un coefficient majorant existe pour ceux qui décalent leur départ. Vérifiez sur le site de l'Agirc-Arrco si vous en êtes exonéré.",
     },
     {
       q: "Que reste-t-il de l'Agirc et de l'Arrco depuis 2019 ?",

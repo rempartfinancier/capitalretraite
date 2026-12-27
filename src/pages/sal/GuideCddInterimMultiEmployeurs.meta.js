@@ -10,7 +10,7 @@ export default {
   h1: "Retraite en CDD, intérim ou multi-employeurs : vos droits",
   label: "Retraite CDD, intérim, multi-employeurs",
   resume:
-    "Comment sont validés les trimestres et les points Agirc-Arrco en CDD, en intérim ou avec plusieurs employeurs, ce que change le chômage et quelle épargne reste possible malgré l'instabilité.",
+    "Comment sont validés les trimestres et les points Agirc-Arrco en CDD, en intérim ou avec plusieurs employeurs, ce que change le chômage et comment épargner avec des revenus irréguliers.",
   datePublished: "2026-12-06",
   faq: [
     {
@@ -35,15 +35,15 @@ export default {
     },
     {
       q: "Peut-on avoir un PEE en CDD ou en intérim ?",
-      a: `Oui, sous conditions. Lorsque le plan est ouvert à tous les salariés, l'entreprise ne peut pas exiger plus de ${C.ancienneteMaxMoisPee} mois d'ancienneté, et l'ancienneté additionne les contrats exécutés sur la période de calcul et les douze mois précédents. L'accès dépend de l'accord de l'entreprise ; pour l'intérim, se renseigner auprès de l'agence.`,
+      a: `Oui, sous conditions. Lorsque le plan est ouvert à tous les salariés, l'entreprise ne peut pas exiger plus de ${C.ancienneteMaxMoisPee} mois d'ancienneté, et l'ancienneté additionne les contrats exécutés sur la période de calcul et les douze mois précédents. L'accès dépend de l'accord de l'entreprise ; en intérim, demandez à votre agence.`,
     },
     {
       q: "Le PER individuel convient-il à une carrière instable ?",
-      a: "Le PER individuel n'exige aucun contrat particulier : les versements sont libres, en montant et en date. Il comporte néanmoins un blocage jusqu'à la retraite, sauf cas de déblocage prévus par la loi, des frais et un risque de perte en capital. L'épargne de précaution se constitue en priorité.",
+      a: "Oui, mais seulement après avoir mis de côté une épargne disponible. Vous versez ce que vous voulez, quand vous voulez, quel que soit votre contrat. En revanche, l'argent est bloqué jusqu'à la retraite, sauf cas de déblocage prévus par la loi, avec des frais et un risque de perte en capital.",
     },
     {
       q: "Comment vérifier que tous mes contrats ont été pris en compte ?",
-      a: "Le relevé de carrière, disponible sur info-retraite.fr, liste les années et les trimestres validés. Conserver les bulletins de paie et les contrats de chaque mission permet de demander une correction à l'Assurance retraite ou à l'Agirc-Arrco si une période ou un employeur est absent.",
+      a: "Le relevé de carrière, disponible sur info-retraite.fr, liste les années et les trimestres validés. Gardez les bulletins de paie et les contrats de chaque mission : ils vous serviront à demander une correction à l'Assurance retraite ou à l'Agirc-Arrco si une période ou un employeur manque.",
     },
   ],
 };

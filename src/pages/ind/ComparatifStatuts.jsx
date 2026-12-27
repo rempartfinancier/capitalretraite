@@ -206,7 +206,7 @@ export default function ComparatifStatuts() {
             Non, ce serait prendre le problème à l'envers. L'activité, le besoin de protection, la fiscalité, le coût des cotisations et le projet de l'entreprise passent d'abord. Pour la retraite, ce sont les cotisations versées et la durée de carrière qui comptent, et tous les statuts permettent d'acquérir des droits.
           </Reponse>
           <p>
-            À rémunération égale, le revenu net disponible n'est pas le même d'un statut à l'autre, et cette page ne le mesure pas. La décision se prend avec un expert-comptable ou un avocat. Pour savoir où vous en êtes, partez de votre relevé de carrière, puis voyez <LienInd slug="pension-moyenne-taux-remplacement-independants" />, le <Link to="/simulateur-retraite">simulateur de retraite</Link> ou le <LienInd slug="offre-bilan-retraite-independants" />.
+            À rémunération égale, le revenu net disponible n'est pas le même d'un statut à l'autre, et cette page ne le mesure pas. La décision se prend avec un expert-comptable ou un avocat. Pour savoir où vous en êtes, partez de votre relevé de carrière, puis voyez <LienInd slug="pension-moyenne-taux-remplacement-independants" />, le <Link to="/simulateur-retraite">simulateur de retraite</Link> ou le <LienInd slug="offre-bilan-retraite-independants">bilan retraite des indépendants</LienInd>.
           </p>
 
           <EncadreConformiteInd />

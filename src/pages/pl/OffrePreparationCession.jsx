@@ -129,7 +129,7 @@ export default function OffrePreparationCession() {
             Nous n'estimons pas la valeur du cabinet ou de la patientèle et ne promettons aucun prix. Le conseil juridique et le conseil fiscal personnalisé ne sont pas compris non plus. Aucun rendement ni résultat n'est garanti. Le périmètre exact, y compris l'existence éventuelle d'une gestion sous mandat, est confirmé par écrit avant tout engagement.
           </Reponse>
           <p>
-            Le guide sur la <LienPL slug="transmission-cabinet-patientele-retraite" /> explique comment la plus-value de cession est imposée en général ; pour votre cas, adressez-vous à un expert-comptable ou à un avocat fiscaliste. Le premier échange de 15 minutes ne vaut pas engagement : les conditions de l'accompagnement sont communiquées par écrit avant toute décision.
+            Le guide sur la <LienPL slug="transmission-cabinet-patientele-retraite">transmission d'un cabinet ou d'une patientèle</LienPL> explique comment la plus-value de cession est imposée en général ; pour votre cas, adressez-vous à un expert-comptable ou à un avocat fiscaliste. Le premier échange de 15 minutes ne vaut pas engagement : les conditions de l'accompagnement sont communiquées par écrit avant toute décision.
           </p>
           <Tableau
             colonnes={["Inclus", "Non inclus"]}

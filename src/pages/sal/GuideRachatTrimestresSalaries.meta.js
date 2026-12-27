@@ -9,16 +9,16 @@ export default {
   h1: "Rachat de trimestres et d'années d'études : le point pour un salarié",
   label: "Rachat de trimestres et d'années d'études",
   resume:
-    "Conditions, barème selon l'âge, choix entre taux seul et taux et durée, déduction fiscale du versement et situations où le rachat a un intérêt pour un salarié du privé.",
+    "Conditions, barème selon l'âge, choix entre taux seul et taux et durée, déduction fiscale et cas où le rachat vaut la peine pour un salarié du privé.",
   datePublished: "2026-12-06",
   faq: [
     {
       q: "Quelles années peut-on racheter quand on est salarié ?",
-      a: `Deux catégories : les années d'études supérieures ayant donné lieu à un diplôme, et les années incomplètes, c'est-à-dire celles où moins de quatre trimestres ont été validés. Le total est plafonné à ${RG.rachatTrimestresPlafond} trimestres, et à ${R.trimestresMaxParAnneeCivile} trimestres par année civile. Les conditions précises se vérifient sur la fiche officielle F32743 de Service-public.`,
+      a: `Deux catégories : les années d'études supérieures ayant donné lieu à un diplôme, et les années incomplètes, c'est-à-dire celles où moins de quatre trimestres ont été validés. Le total est plafonné à ${RG.rachatTrimestresPlafond} trimestres, et à ${R.trimestresMaxParAnneeCivile} trimestres par année civile (Service-public, fiche F32743).`,
     },
     {
       q: "À quel âge peut-on demander un rachat ?",
-      a: `La demande se fait à partir de ${R.ageMinEtudesEtIncompletes} ans et avant ${R.ageMaxRachat} ans, tant qu'aucune pension n'a été demandée, selon Service-public (fiche F32743). Le prix dépend de l'âge à la date de la demande : il tend à augmenter avec l'âge, ce qui peut inciter à comparer plusieurs dates avant de se décider.`,
+      a: `La demande se fait à partir de ${R.ageMinEtudesEtIncompletes} ans et avant ${R.ageMaxRachat} ans, tant qu'aucune pension n'a été demandée, selon Service-public (fiche F32743). Le prix dépend de l'âge à la date de la demande : il tend à augmenter avec l'âge. Si vous êtes sûr d'en avoir besoin, n'attendez pas.`,
     },
     {
       q: "Quelle est la différence entre l'option taux seul et l'option taux et durée ?",
@@ -26,7 +26,7 @@ export default {
     },
     {
       q: "Combien coûte un rachat de trimestres ?",
-      a: "Le prix n'est pas fixe : il dépend de l'âge à la date de la demande, des revenus des dernières années, de l'option choisie et d'un barème publié par arrêté. Seul le simulateur de l'Assurance retraite donne un montant réel pour une situation donnée. Un devis est établi sur demande, sans engagement.",
+      a: "Le prix n'est pas fixe : il dépend de l'âge à la date de la demande, des revenus des dernières années, de l'option choisie et d'un barème publié par arrêté. Le simulateur de l'Assurance retraite estime le vôtre, et la caisse établit un devis sur demande, sans engagement.",
     },
     {
       q: "Le rachat de trimestres est-il déductible des impôts ?",
@@ -42,7 +42,7 @@ export default {
     },
     {
       q: "Le rachat est-il toujours rentable ?",
-      a: "Non. L'intérêt dépend de l'âge, de la décote évitée ou non, de la durée de perception de la pension, de la tranche d'imposition et du prix réel. Pour un salarié déjà au taux plein, le rachat n'augmente pas toujours la pension. Un devis et une simulation personnalisée permettent de comparer avant tout versement.",
+      a: "Non. Il est surtout intéressant quand il efface une décote. Si vous avez déjà le taux plein, il n'augmente pas toujours la pension. Demandez un devis, divisez le prix net d'impôt par le gain annuel de pension : vous saurez en combien d'années vous récupérez votre argent.",
     },
   ],
 };

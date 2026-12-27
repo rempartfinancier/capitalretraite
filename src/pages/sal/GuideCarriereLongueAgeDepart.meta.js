@@ -15,11 +15,11 @@ export default {
   faq: [
     {
       q: "La réforme des retraites de 2023 s'applique-t-elle encore ?",
-      a: "Sa montée en charge est suspendue temporairement par la loi de financement de la sécurité sociale pour 2026 (art. 105). Pour les assurés qui atteignent l'âge d'ouverture des droits entre le 1er septembre 2026 et le 1er janvier 2028, l'âge légal est figé à 62 ans et 9 mois. Les textes publiés évoluent : la fiche Service-public fait foi.",
+      a: "Sa montée en charge est suspendue temporairement par la loi de financement de la sécurité sociale pour 2026 (art. 105). Pour les assurés qui atteignent l'âge d'ouverture des droits entre le 1er septembre 2026 et le 1er janvier 2028, l'âge légal est figé à 62 ans et 9 mois. Pour la version à jour, consultez la fiche Service-public.",
     },
     {
       q: "Quel est l'âge légal de départ à la retraite d'un salarié du privé ?",
-      a: "Il dépend de la génération. Il est de 62 ans et 9 mois pour la génération 1964 et, selon le calendrier de la loi de 2023, il augmente ensuite par paliers jusqu'à 64 ans pour la génération 1969. La suspension de la réforme fige l'âge de certaines générations jusqu'au 1er janvier 2028. Se reporter à la fiche officielle pour sa date de naissance.",
+      a: "Il dépend de la génération. Il est de 62 ans et 9 mois pour la génération 1964 et, selon le calendrier de la loi de 2023, il augmente ensuite par paliers jusqu'à 64 ans pour la génération 1969. La suspension de la réforme fige l'âge de certaines générations jusqu'au 1er janvier 2028. Vérifiez l'âge correspondant à votre date de naissance sur la fiche officielle.",
     },
     {
       q: "À quel âge la décote disparaît-elle pour un salarié ?",
@@ -27,7 +27,7 @@ export default {
     },
     {
       q: "Comment fonctionne la surcote ?",
-      a: `La surcote majore la pension de base de ${RG.surcoteParTrimestre} % par trimestre cotisé au-delà de l'âge légal et de la durée d'assurance requise pour le taux plein. Elle ne concerne que les trimestres acquis après ces deux conditions. Les trimestres de surcote ne sont pas plafonnés, mais leur effet sur la pension totale dépend de la carrière et de la retraite complémentaire.`,
+      a: `La surcote majore la pension de base de ${RG.surcoteParTrimestre} % par trimestre cotisé au-delà de l'âge légal et de la durée d'assurance requise pour le taux plein. Elle ne concerne que les trimestres acquis après ces deux conditions. Le nombre de trimestres de surcote n'est pas plafonné. La complémentaire a ses propres règles.`,
     },
     {
       q: "Qui peut partir en retraite anticipée pour carrière longue ?",
@@ -39,7 +39,7 @@ export default {
     },
     {
       q: "Peut-on connaître l'âge exact de son départ avec un simulateur ?",
-      a: "Un simulateur donne une estimation fondée sur le compte de carrière et sur les règles en vigueur au moment de la simulation. Comme les règles de l'âge légal peuvent évoluer, seul le dossier instruit par les caisses fixe la date et le montant. L'estimation indicative globale d'Info-retraite reste la référence officielle.",
+      a: "Un simulateur donne une estimation fondée sur le compte de carrière et sur les règles en vigueur au moment de la simulation. Partez plutôt de l'estimation indicative globale d'Info-retraite, qui est officielle. La date et le montant définitifs sont fixés par les caisses quand elles traitent votre dossier.",
     },
   ],
 };

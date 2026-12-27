@@ -11,7 +11,7 @@ export default {
   h1: "Pension d'un salarié : montant moyen et taux de remplacement",
   label: "Pension moyenne et taux de remplacement",
   resume:
-    "Les pensions moyennes (DREES) et les taux de remplacement (COR) du salarié du privé, cadre et non-cadre, hommes et femmes, avec la définition de chaque chiffre et les limites des moyennes.",
+    "Les pensions moyennes (DREES) et les taux de remplacement (COR) du salarié du privé, cadre et non-cadre, hommes et femmes, ce que mesure chaque chiffre et comment connaître le vôtre.",
   datePublished: "2026-12-06",
   faq: [
     {
@@ -40,7 +40,7 @@ export default {
     },
     {
       q: "Peut-on comparer sa pension à la pension moyenne ?",
-      a: "La comparaison a peu de valeur individuelle : les moyennes mélangent des carrières, des générations et des régimes différents. Votre estimation personnelle se lit sur le relevé de carrière et l'estimation indicative globale d'info-retraite.fr, qui tiennent compte de votre parcours réel.",
+      a: "Oui, mais cela ne vous apprendra pas grand-chose : les moyennes mélangent des carrières, des générations et des régimes différents. Regardez plutôt votre relevé de carrière et l'estimation indicative globale d'info-retraite.fr, qui partent de votre vrai parcours.",
     },
     {
       q: "Les pensions moyennes sont-elles brutes ou nettes ?",

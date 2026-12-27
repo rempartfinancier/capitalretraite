@@ -68,7 +68,7 @@ export default function GuideActualitesReformes() {
             legende={`Retraites prenant effet à compter du 1er septembre 2026. Sources : Service-public.gouv.fr (A18825, 27 février 2026) ; Assurance retraite (mise à jour du 23 septembre 2026).`}
           />
           <p>
-            Rien ne vous oblige à partir à l'âge légal. S'il vous manque des trimestres à cette date, la décote réduit la pension (voir <LienPL slug="rachat-trimestres-points-liberaux" />), et votre caisse applique en plus ses propres règles à la complémentaire. Le <LienPL slug="calendrier-preparation-retraite-liberal" /> indique quoi vérifier, et quand.
+            Rien ne vous oblige à partir à l'âge légal. S'il vous manque des trimestres à cette date, la décote réduit la pension (voir <LienPL slug="rachat-trimestres-points-liberaux" />), et votre caisse applique en plus ses propres règles à la complémentaire. Le <LienPL slug="calendrier-preparation-retraite-liberal">calendrier de préparation de la retraite d'un libéral</LienPL> indique quoi vérifier, et quand.
           </p>
 
           <h2 id="cumul">Le nouveau cumul emploi-retraite de 2027</h2>
