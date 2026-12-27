@@ -32,7 +32,7 @@ export default {
     },
     {
       q: "Que couvre le régime invalidité-décès de la CARPV ?",
-      a: "Il verse un capital décès, une rente de survie, des rentes d'éducation et une rente d'invalidité pour une invalidité d'au moins 66 % reconnue depuis plus d'un an. Il couvre un socle minimal : la CARPV précise qu'il ne couvre ni la maladie longue durée ni les invalidités inférieures à 66 %. Une prévoyance complémentaire est une piste à étudier.",
+      a: "Il verse un capital décès, une rente de survie, des rentes d'éducation et une rente d'invalidité pour une invalidité d'au moins 66 % reconnue depuis plus d'un an. Il couvre un socle minimal : la CARPV précise qu'il ne couvre ni la maladie longue durée ni les invalidités inférieures à 66 %. Une prévoyance complémentaire peut combler ce manque.",
     },
     {
       q: "Peut-on racheter des trimestres ou des points quand on est vétérinaire ?",

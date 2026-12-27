@@ -36,7 +36,7 @@ export default {
     },
     {
       q: "La cession de l'officine finance-t-elle la retraite ?",
-      a: "Le produit de la cession peut compléter la pension, mais il dépend du prix obtenu, de la fiscalité de la plus-value et du calendrier. La CAVP signale que la date de départ à la retraite fait courir un délai de 24 mois pour certaines exonérations de plus-value ; l'expert-comptable valide la situation de chacun.",
+      a: "Le produit de la cession peut compléter la pension, mais il dépend du prix obtenu, de la fiscalité de la plus-value et du calendrier. La CAVP signale que la date de départ à la retraite fait courir un délai de 24 mois pour certaines exonérations de plus-value ; faites valider votre cas par votre expert-comptable.",
     },
     {
       q: "Les cotisations CAVP sont-elles déductibles des impôts ?",

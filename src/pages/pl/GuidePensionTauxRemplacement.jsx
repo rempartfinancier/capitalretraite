@@ -28,12 +28,12 @@ export default function GuidePensionTauxRemplacement() {
     <>
       <EnTetePL
         h1={meta.h1}
-        sub="Ce que touchent en moyenne les libéraux, ce que signifie un taux de remplacement, comment estimer sa propre pension et mesurer l'écart avec son revenu d'activité."
+        sub="Ce que touchent en moyenne les libéraux, et comment estimer votre propre pension puis ce qu'il vous manquera."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            Fin {d.annee}, la pension brute moyenne de droit direct des retraités dont le régime principal est celui des professions libérales était d'environ {euros(d.liberaux)} par mois, contre {euros(d.ensemble)} pour l'ensemble des retraités (DREES). Ces moyennes masquent de fortes différences entre caisses et carrières, et ne disent rien du taux de remplacement, qui rapporte la pension au revenu d'activité.
+            Fin {d.annee}, la pension brute moyenne de droit direct des retraités dont le régime principal est celui des professions libérales était d'environ {euros(d.liberaux)} par mois, contre {euros(d.ensemble)} pour l'ensemble des retraités (DREES). Ces moyennes cachent de fortes différences entre caisses et entre carrières. Surtout, une pension élevée en euros peut représenter une grosse perte de revenu : c'est le taux de remplacement qui le mesure.
           </EnBref>
           <Sommaire
             items={[
@@ -42,7 +42,7 @@ export default function GuidePensionTauxRemplacement() {
               ["cas-type", "Quel taux de remplacement pour un libéral ?"],
               ["estimer", "Comment estimer sa pension de libéral ?"],
               ["ecart", "Comment mesurer l'écart à combler ?"],
-              ["pistes", "Quelles pistes pour réduire l'écart ?"],
+              ["pistes", "Comment réduire l'écart ?"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
@@ -54,10 +54,10 @@ export default function GuidePensionTauxRemplacement() {
 
           <h2 id="montant">Quel est le montant moyen d'une pension de libéral ?</h2>
           <Reponse>
-            Selon la DREES, la pension brute mensuelle moyenne de droit direct des retraités dont le régime principal relève des professions libérales atteignait environ {euros(d.liberaux)} fin {d.annee}, et {euros(c.liberaux)} fin {c.annee} selon le COR. C'est une moyenne tous profils confondus, calculée avant prélèvements sociaux, qui ne préjuge pas de la pension d'un assuré en particulier.
+            Selon la DREES, la pension brute mensuelle moyenne de droit direct des retraités dont le régime principal relève des professions libérales atteignait environ {euros(d.liberaux)} fin {d.annee}, et {euros(c.liberaux)} fin {c.annee} selon le COR. C'est une moyenne tous profils confondus, avant prélèvements sociaux : la vôtre peut en être très éloignée.
           </Reponse>
           <p>
-            Ces montants sont plus élevés que pour les autres grands régimes. Le COR l'explique par des revenus d'activité plus élevés, une proportion plus forte de personnes très qualifiées, ainsi que par des différences d'effort de cotisation et de règles de calcul. Le tableau ci-dessous reprend les ordres de grandeur publiés.
+            Ces montants sont plus élevés que pour les autres grands régimes. Le COR l'explique par des revenus d'activité plus élevés, une proportion plus forte de personnes très qualifiées, ainsi que par des différences d'effort de cotisation et de règles de calcul. Voici les montants publiés.
           </p>
           <Tableau
             colonnes={[`Régime principal d'affiliation`, `Fin ${d.annee} (DREES)`, `Fin ${c.annee} (COR)`]}
@@ -71,18 +71,18 @@ export default function GuidePensionTauxRemplacement() {
             legende={`Pension brute mensuelle moyenne de droit direct, y compris majoration pour trois enfants ou plus, avant prélèvements sociaux et impôts. Les montants DREES sont arrondis à la dizaine d'euros. Sources : DREES, Les retraités et les retraites, édition 2025, fiche 05, tableau 4 ; COR, rapport annuel de juin 2026, tableau 3.2.`}
           />
           <p>
-            Deux limites. D'abord, la catégorie « professions libérales » regroupe des caisses très différentes (médecins, avocats, auxiliaires médicaux, architectes, consultants…), et le COR relève que les pensions moyennes des assurés de la CARPIMKO et de la CIPAV sont inférieures à celles des autres caisses, du fait de revenus moyens plus faibles ou de durées d'affiliation plus courtes. Ensuite, l'écart entre femmes et hommes est important : {euros(c.liberauxFemmes)} contre {euros(c.liberauxHommes)} par mois fin {c.annee}. À titre d'exemple, la CARMF publie une retraite moyenne annuelle versée de {euros(carmf.total)} avant prélèvements sociaux et impôts (régime de base, complémentaire et ASV réunis, base janvier 2026), à ne pas extrapoler à d'autres professions : ce chiffre est un ordre de grandeur tiré du mémento de la caisse, non une estimation de votre pension. Pour les autres caisses (CIPAV, CARPIMKO, CNBF, CAVEC, CAVP, CARCDSF…), nous ne publions pas de montant moyen faute de source officielle comparable consultée : leurs rapports annuels et statistiques, sur leurs sites officiels, donnent les montants à jour.
+            Attention à la catégorie « professions libérales » : elle regroupe des caisses très différentes (médecins, avocats, auxiliaires médicaux, architectes, consultants…), et le COR relève que les pensions moyennes des assurés de la CARPIMKO et de la CIPAV sont inférieures à celles des autres caisses, du fait de revenus moyens plus faibles ou de durées d'affiliation plus courtes. L'écart entre femmes et hommes est important lui aussi : {euros(c.liberauxFemmes)} contre {euros(c.liberauxHommes)} par mois fin {c.annee}. À titre d'exemple, la CARMF publie une retraite moyenne annuelle versée de {euros(carmf.total)} avant prélèvements sociaux et impôts (régime de base, complémentaire et ASV réunis, base janvier 2026), un chiffre tiré du mémento de la caisse, qui ne vaut que pour les médecins. Pour les autres caisses (CIPAV, CARPIMKO, CNBF, CAVEC, CAVP, CARCDSF…), nous n'avons pas trouvé de source officielle comparable ; cherchez le montant à jour dans leurs rapports annuels.
           </p>
 
           <h2 id="taux">Qu'est-ce que le taux de remplacement ?</h2>
           <Reponse>
-            Le taux de remplacement compare la première pension au dernier revenu d'activité. Un libéral peut percevoir une pension élevée en euros et avoir pourtant perdu une part importante de son revenu : tout dépend du rapport entre les deux. Il se calcule en net, sur la base de cas types ou d'une estimation individuelle, et varie selon l'âge de départ.
+            Le taux de remplacement compare la première pension au dernier revenu d'activité. Un libéral peut toucher une pension élevée en euros et avoir pourtant perdu une bonne part de son revenu. Le taux se calcule en net, à partir de cas types ou de votre propre estimation, et il change avec l'âge de départ : partir plus tard l'améliore.
           </Reponse>
           <p>
-            Il est en règle générale d'autant plus élevé que les revenus d'activité sont faibles, et il augmente quand on reporte son départ après l'âge d'ouverture des droits (COR, juin 2026). Les cotisations des libéraux sont plafonnées dans le régime de base : la tranche 1 (jusqu'à un plafond de la Sécurité sociale) est cotisée à {pc(n.tranche1Taux)} et la tranche 2 (jusqu'à 5 plafonds) à {pc(n.tranche2Taux)} en 2026, avec au maximum {n.pointsTranche1} points en tranche 1 et {n.pointsTranche2} en tranche 2 par an (CNAVPL ; les fiches du COR citent des paramètres un peu plus anciens). Les points étant plafonnés par tranche, la part du revenu couverte par le régime de base diminue quand le revenu augmente : les compléments de la caisse prennent le relais, selon des règles propres à chacune.
+            En règle générale, plus vos revenus sont élevés, plus votre taux de remplacement est bas. Il augmente si vous reportez votre départ après l'âge d'ouverture des droits (COR, juin 2026). Les cotisations des libéraux sont plafonnées dans le régime de base : la tranche 1 (jusqu'à un plafond de la Sécurité sociale) est cotisée à {pc(n.tranche1Taux)} et la tranche 2 (jusqu'à 5 plafonds) à {pc(n.tranche2Taux)} en 2026, avec au maximum {n.pointsTranche1} points en tranche 1 et {n.pointsTranche2} en tranche 2 par an (CNAVPL ; les fiches du COR citent des paramètres un peu plus anciens). Comme les points sont plafonnés, le régime de base couvre une part de plus en plus faible du revenu quand celui-ci augmente. Le complémentaire prend le relais, avec des règles propres à chaque caisse.
           </p>
           <p>
-            Pour le détail du fonctionnement des cotisations, voir <LienPL slug="cotisations-retraite-liberaux-regimes" />.
+            Pour comprendre à quoi sert chaque cotisation, voir <LienPL slug="cotisations-retraite-liberaux-regimes" />.
           </p>
 
           <h2 id="cas-type">Quel taux de remplacement pour un libéral ?</h2>
@@ -100,12 +100,12 @@ export default function GuidePensionTauxRemplacement() {
             legende="Pensions de base et complémentaires, scénario de référence du COR (juin 2026), hors situation individuelle. Source : COR, rapport annuel de juin 2026, tableau 3.3."
           />
           <p>
-            Deux enseignements prudents. Le taux du médecin progresse fortement quand le départ est repoussé, parce que la pension est alors calculée sur une carrière complète sans décote. Et le taux de remplacement n'est pas une valeur unique : il varie avec l'âge de départ, le niveau de revenu et la caisse. Le COR ne publie pas, dans les documents consultés, de taux pour les libéraux autres que le médecin ; aucun taux n'est donc avancé ici pour d'autres professions. Ce cas type ne vaut que pour une carrière complète, des hypothèses de revenus et des règles de cotisation données : un avocat, un infirmier, un architecte ou un consultant relèvent de caisses aux règles différentes. Pour ces profils, voir le <LienPL slug="comparatif-caisses-retraite-liberaux">comparatif des caisses de retraite des libéraux</LienPL>.
+            La leçon est claire : repousser son départ rapporte beaucoup au médecin de cet exemple, parce que sa pension est alors calculée sur une carrière complète, sans décote. Dans les documents que nous avons consultés, le COR ne publie pas de taux pour les autres libéraux. N'appliquez donc pas ces chiffres à un avocat, un infirmier, un architecte ou un consultant, dont les caisses ont d'autres règles : voir le <LienPL slug="comparatif-caisses-retraite-liberaux">comparatif des caisses de retraite des libéraux</LienPL>.
           </p>
 
           <h2 id="estimer">Comment estimer sa pension de libéral ?</h2>
           <Reponse>
-            La pension d'un libéral s'obtient en multipliant les points acquis dans chaque régime par la valeur du point de ce régime, avec d'éventuels coefficients de minoration ou de majoration. Il faut donc relever les points de la base (CNAVPL), de la complémentaire de la caisse et, selon les cas, de l'ASV, puis les projeter à l'âge de départ envisagé.
+            Multipliez vos points dans chaque régime par la valeur du point de ce régime, puis appliquez la décote ou la surcote s'il y en a une. Il vous faut donc vos points de la base (CNAVPL), du complémentaire de votre caisse et, selon les cas, de l'ASV, ainsi qu'une idée de ceux que vous gagnerez d'ici votre départ.
           </Reponse>
           <ol>
             <li>
@@ -118,7 +118,7 @@ export default function GuidePensionTauxRemplacement() {
               <strong>Appliquer la valeur du point.</strong> Elle est fixée chaque année par chaque régime et peut évoluer ; une estimation faite aujourd'hui repose sur la valeur actuelle.
             </li>
             <li>
-              <strong>Tenir compte de l'âge et de la durée.</strong> Un départ avant la durée d'assurance requise peut entraîner une minoration, un départ plus tardif une majoration. Voir <LienPL slug="rachat-trimestres-points-liberaux" /> pour les leviers de rachat.
+              <strong>Tenir compte de l'âge et de la durée.</strong> Partir avant la durée d'assurance requise peut entraîner une minoration, partir plus tard une majoration. S'il vous manque des trimestres, voir <LienPL slug="rachat-trimestres-points-liberaux" />.
             </li>
             <li>
               <strong>Passer du brut au net.</strong> Les prélèvements sociaux sur la pension, puis l'impôt sur le revenu, réduisent le montant disponible.
@@ -126,16 +126,15 @@ export default function GuidePensionTauxRemplacement() {
           </ol>
           <p>
             Les caisses proposent des simulateurs et des estimations indicatives, et le site de l'Assurance retraite permet de consulter ses droits tous régimes. Notre{" "}
-            <Link to="/guide/estimer-sa-pension-retraite-taux-de-remplacement">guide pour estimer sa pension</Link> détaille la méthode générale, et le{" "}
-            <Link to="/simulateur-retraite">simulateur retraite</Link> donne un ordre de grandeur pédagogique.
+            <Link to="/guide/estimer-sa-pension-retraite-taux-de-remplacement">guide pour estimer sa pension</Link> explique la méthode générale, et le{" "} <Link to="/simulateur-retraite">simulateur retraite</Link> donne un ordre de grandeur en quelques minutes.
           </p>
 
           <h2 id="ecart">Comment mesurer l'écart à combler ?</h2>
           <Reponse>
-            L'écart à combler est la différence entre le revenu net mensuel que l'on souhaite avoir à la retraite et la pension nette estimée. Il se calcule en trois temps : fixer son objectif de maintien du niveau de vie, estimer sa pension nette, puis soustraire. L'objectif est un choix personnel et non une norme réglementaire.
+            Décidez du revenu net mensuel que vous voulez à la retraite, estimez votre pension nette, puis faites la soustraction. Aucune règle ne fixe le bon objectif : partez de vos dépenses, en retirant celles qui disparaîtront, comme un crédit terminé, et en ajoutant celles qui viendront avec l'âge ou le temps libre.
           </Reponse>
           <p>
-            Exemple purement illustratif (hypothèses de la rédaction, décembre 2026), fondé sur des hypothèses pédagogiques et non sur une projection : un revenu d'activité net de {euros(x.revenuNetMensuel)} par mois en fin de carrière, un objectif de maintien de {x.objectifMaintienPct} % de ce revenu, et deux taux de remplacement pris comme points de comparaison, {pc(x.trBasPct)} et {pc(x.trHautPct)}, qui sont des ordres de grandeur proches du cas type de médecin du COR, sans en être une transposition.
+            Exemple fictif (nos hypothèses, décembre 2026), qui n'est pas une projection : un revenu d'activité net de {euros(x.revenuNetMensuel)} par mois en fin de carrière, un objectif de maintien de {x.objectifMaintienPct} % de ce revenu, et deux taux de remplacement pris comme points de comparaison, {pc(x.trBasPct)} et {pc(x.trHautPct)}, proches de ceux du médecin type du COR.
           </p>
           <Tableau
             colonnes={["Hypothèse", `Taux de remplacement ${pc(x.trBasPct)}`, `Taux de remplacement ${pc(x.trHautPct)}`]}
@@ -148,31 +147,31 @@ export default function GuidePensionTauxRemplacement() {
             legende="Calcul arithmétique simple, hors impôt, inflation, revalorisation des pensions et rendement d'une éventuelle épargne. Il ne constitue ni une projection ni une recommandation."
           />
           <p>
-            Ce qui compte ici est la méthode, pas les chiffres : l'écart varie fortement selon le taux de remplacement réel, l'objectif retenu et la durée de la retraite. Il n'intègre ni l'inflation, ni la fiscalité, ni le rendement d'un éventuel placement, qui peut être négatif.
+            Retenez la méthode et refaites le calcul avec vos chiffres : l'écart change beaucoup selon votre taux de remplacement réel, votre objectif et la durée de votre retraite. Le tableau ne tient compte ni de l'inflation, ni de l'impôt, ni du rendement d'un éventuel placement, qui peut être négatif.
           </p>
 
-          <h2 id="pistes">Quelles pistes pour réduire l'écart ?</h2>
+          <h2 id="pistes">Comment réduire l'écart ?</h2>
           <Reponse>
-            Plusieurs leviers existent, chacun avec ses contreparties : retarder son départ, qui augmente la pension mais réduit la durée de perception ; racheter des trimestres ou des points ; cumuler emploi et retraite ; constituer une épargne dédiée, qui comporte des risques, des frais et une fiscalité de sortie. Le choix dépend de la situation de chacun.
+            Vous pouvez partir plus tard, ce qui augmente la pension mais réduit le temps d'en profiter ; racheter des trimestres ou des points ; continuer à travailler en touchant votre retraite ; ou épargner à côté, avec des risques, des frais et un impôt à la sortie. Loin du départ, l'épargne régulière vous laisse le plus de choix.
           </Reponse>
           <ul>
             <li>
               <strong>Poursuivre une activité</strong> : voir <LienPL slug="cumul-emploi-retraite-liberal" />, dont les règles varient selon les caisses.
             </li>
             <li>
-              <strong>Épargne retraite et enveloppes</strong> : le <LienPL slug="per-madelin-liberaux" /> et le <LienPL slug="comparatif-per-assurance-vie-scpi-liberaux">comparatif PER, assurance-vie, SCPI et LMNP</LienPL> présentent les mécanismes, leurs avantages fiscaux éventuels, leurs contraintes de blocage et leurs risques. Tout placement peut entraîner une perte en capital.
+              <strong>Épargner</strong> : commencez par <LienPL slug="per-madelin-liberaux" /> et par notre <LienPL slug="comparatif-per-assurance-vie-scpi-liberaux">comparatif PER, assurance-vie, SCPI et LMNP</LienPL>, qui expliquent avantages fiscaux, blocage et risques. Tout placement peut entraîner une perte en capital.
             </li>
             <li>
-              <strong>Faire le point</strong> : un échange de cadrage permet de situer sa pension estimée, son horizon et ses contraintes, voir <LienPL slug="offre-bilan-retraite-professions-liberales" />.
+              <strong>Faire le point</strong> avec quelqu'un sur votre pension estimée, vos délais et vos contraintes : voir <LienPL slug="offre-bilan-retraite-professions-liberales" />.
             </li>
           </ul>
 
           <ARetenir
             points={[
-              `La pension brute moyenne des retraités libéraux était d'environ ${euros(d.liberaux)} par mois fin ${d.annee} (DREES) et de ${euros(c.liberaux)} fin ${c.annee} (COR) : une moyenne, pas une référence individuelle.`,
+              `La pension brute moyenne des retraités libéraux était d'environ ${euros(d.liberaux)} par mois fin ${d.annee} (DREES) et de ${euros(c.liberaux)} fin ${c.annee} (COR) : une moyenne dont votre pension peut s'écarter fortement.`,
               `Le taux de remplacement compare la pension au revenu d'activité : le cas type de médecin du COR passe de ${pc(m.trOuverture)} à ${age(m.ageOuverture)} à ${pc(m.trTauxPlein)} à ${age(m.ageTauxPlein)}.`,
               "Pour estimer sa pension, il faut les points de chaque régime, la valeur du point, l'âge de départ et le passage au net.",
-              "L'écart à combler est un calcul personnel : objectif choisi moins pension nette estimée, avec ses limites.",
+              "L'écart à combler, c'est le revenu que vous voulez moins la pension nette estimée. Calculez-le le plus tôt possible.",
             ]}
           />
           <EncadreConformitePL />

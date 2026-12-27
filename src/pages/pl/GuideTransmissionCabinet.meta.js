@@ -12,7 +12,7 @@ export default {
   faq: [
     {
       q: "La vente de ma patientèle peut-elle remplacer ma retraite ?",
-      a: "Rarement à elle seule. La valeur d'une patientèle dépend d'un repreneur, du marché local et de la profession, et peut être faible, voire nulle. Elle est versée une fois, alors que la retraite est un revenu sur plusieurs décennies. Le produit de cession est un complément possible à la retraite des caisses, pas une garantie de revenu de remplacement.",
+      a: "Rarement à elle seule. La valeur d'une patientèle dépend d'un repreneur, du marché local et de la profession, et peut être faible, voire nulle. Elle est versée une fois, alors que la retraite est un revenu sur plusieurs décennies. Comptez dessus comme un complément, et épargnez à côté.",
     },
     {
       q: "La plus-value de cession d'un cabinet libéral est-elle imposable ?",
@@ -28,7 +28,7 @@ export default {
     },
     {
       q: "Les prélèvements sociaux s'appliquent-ils malgré l'exonération pour départ à la retraite ?",
-      a: "Selon le BOFiP, l'exonération de l'article 151 septies A porte sur l'impôt sur le revenu : les prélèvements sociaux restent dus sur la plus-value à long terme exonérée. Le montant exact dépend des taux en vigueur et de la nature des plus-values ; un expert-comptable peut le chiffrer sur la situation réelle.",
+      a: "Selon le BOFiP, l'exonération de l'article 151 septies A porte sur l'impôt sur le revenu : les prélèvements sociaux restent dus sur la plus-value à long terme exonérée. Le montant exact dépend des taux en vigueur et de la nature des plus-values ; faites-le chiffrer par votre expert-comptable.",
     },
     {
       q: "Quand faut-il préparer la cession de son cabinet ?",
@@ -36,7 +36,7 @@ export default {
     },
     {
       q: "Que faire du produit de la cession d'un cabinet ?",
-      a: "Selon la situation, il peut être placé sur des enveloppes de liquidité ou de long terme, comme l'assurance-vie, ou alimenter l'épargne retraite. Chaque support a des frais, une fiscalité de sortie et des risques, dont la perte en capital. Le choix dépend de l'horizon, des besoins de revenus et de la tolérance au risque.",
+      a: "Gardez d'abord de quoi payer l'impôt et vivre quelques mois, sur un placement disponible. Le reste peut aller vers l'assurance-vie ou l'épargne retraite, selon la date à laquelle vous en aurez besoin. Chaque support a des frais, une fiscalité de sortie et des risques, dont la perte en capital.",
     },
     {
       q: "Peut-on continuer à travailler après la cession ?",

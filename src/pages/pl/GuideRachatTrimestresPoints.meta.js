@@ -7,7 +7,7 @@ export default {
   h1: "Racheter des trimestres ou des points quand on est libéral",
   label: "Rachat de trimestres et de points pour un libéral",
   resume:
-    "Conditions, coût, déductibilité et limites du rachat de trimestres ou de points dans les caisses libérales, comparés pédagogiquement au PER.",
+    "Conditions, coût, déductibilité et limites du rachat de trimestres ou de points dans les caisses libérales, avec une comparaison au PER.",
   datePublished: "2026-12-05",
   faq: [
     {
@@ -16,7 +16,7 @@ export default {
     },
     {
       q: "Peut-on racheter des trimestres après avoir demandé sa retraite ?",
-      a: "Non. Pour les années d'études et les années incomplètes, la demande doit être faite avant la liquidation de la pension de base, et avant 67 ans, selon service-public.gouv.fr et la Cipav. Une fois la retraite liquidée, ce rachat n'est plus ouvert : il se prépare donc en amont du départ.",
+      a: "Non. Pour les années d'études et les années incomplètes, la demande doit être faite avant la liquidation de la pension de base, et avant 67 ans, selon service-public.gouv.fr et la Cipav. Une fois la retraite liquidée, il est trop tard : posez-vous la question plusieurs années avant le départ.",
     },
     {
       q: "Quelle est la différence entre rachat de trimestres seuls et rachat avec points ?",
@@ -36,7 +36,7 @@ export default {
     },
     {
       q: "Un rachat de trimestres remplace-t-il un PER ?",
-      a: "Non, ce sont deux outils distincts. Le rachat améliore un droit à pension existant, sans exposition aux marchés et sans capital transmissible. Le PER constitue une épargne dont la valeur varie, avec un risque de perte en capital et une fiscalité de sortie. Le choix dépend de chaque situation.",
+      a: "Non. Le rachat augmente votre pension à vie, sans dépendre des marchés, mais ne laisse aucun capital à vos héritiers. Le PER constitue une épargne dont la valeur varie, avec un risque de perte en capital et une fiscalité de sortie. Le rachat n'a de sens que s'il vous manque des trimestres.",
     },
     {
       q: "Le rachat compte-t-il pour partir en retraite anticipée ?",

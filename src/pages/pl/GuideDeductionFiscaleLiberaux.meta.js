@@ -28,7 +28,7 @@ export default {
     },
     {
       q: "Une déduction fiscale est-elle un gain garanti ?",
-      a: "Non. La déduction reporte l'impôt : le capital issu des versements déduits est imposé à la sortie au barème de l'impôt sur le revenu, sans abattement de 10 %, et les gains subissent le prélèvement forfaitaire. L'intérêt dépend donc de la tranche d'imposition à l'entrée et à la sortie, qui ne sont pas connues d'avance.",
+      a: "Non. La déduction reporte l'impôt : le capital issu des versements déduits est imposé à la sortie au barème de l'impôt sur le revenu, sans abattement de 10 %, et les gains subissent le prélèvement forfaitaire. Vous y gagnez si votre tranche d'imposition est plus basse à la sortie qu'à l'entrée, ce qui n'est pas connu d'avance.",
     },
     {
       q: "Où déclare-t-on les versements PER aux impôts ?",
@@ -36,11 +36,11 @@ export default {
     },
     {
       q: "Un libéral exerçant en société déduit-il de la même façon ?",
-      a: "Pas nécessairement. La déduction dépend du statut du dirigeant et de la nature de ses revenus : l'exercice en nom propre, la rémunération d'un gérant et les dividendes ne suivent pas les mêmes règles. Cette page décrit l'exercice en nom propre ; la situation en société relève d'un examen distinct.",
+      a: "Pas nécessairement. La déduction dépend du statut du dirigeant et de la nature de ses revenus : l'exercice en nom propre, la rémunération d'un gérant et les dividendes ne suivent pas les mêmes règles. Cette page décrit l'exercice en nom propre ; pour la société, voir notre guide sur la rémunération et les dividendes.",
     },
     {
       q: "La déduction d'un PER est-elle un conseil personnalisé ?",
-      a: "Non. Cette page décrit des règles générales et des exemples illustratifs. Le plafond réel, la tranche marginale d'imposition et l'intérêt d'un versement dépendent de la situation de chacun et de la législation en vigueur, qui peut évoluer. Un échange avec un conseiller permet de situer son cas.",
+      a: "Non. Cette page décrit des règles générales et des exemples illustratifs. Le plafond réel, la tranche marginale d'imposition et l'intérêt d'un versement dépendent de la situation de chacun et de la législation en vigueur, qui peut évoluer. Pour votre cas, parlez-en avec un conseiller.",
     },
   ],
 };

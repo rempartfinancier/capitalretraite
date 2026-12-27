@@ -20,7 +20,7 @@ export default function GuideVeterinaires() {
     <>
       <EnTetePL
         h1={meta.h1}
-        sub="Régime de base, régime complémentaire par classes, invalidité-décès : comment la CARPV construit la retraite d'un vétérinaire libéral, ce qu'elle coûte en 2026 et où se situent les marges de manœuvre."
+        sub="Ce que vous cotisez à la CARPV en 2026, ce que cela rapporte, et les choix qui vous reviennent : classe de cotisation, rachat de points, cumul, épargne."
       />
       <section className="section">
         <div className="container prose">
@@ -37,7 +37,7 @@ export default function GuideVeterinaires() {
               ["prevoyance", "Que couvre l'invalidité-décès ?"],
               ["cumul", "Peut-on cumuler retraite et activité ?"],
               ["societe", "Que change l'exercice en société (SEL) ?"],
-              ["epargne", "Quelles pistes d'épargne pour compléter ?"],
+              ["epargne", "Où épargner pour compléter ?"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
@@ -61,7 +61,7 @@ export default function GuideVeterinaires() {
             legende="Les trois régimes de la CARPV en 2026 (CARPV, livret cotisations et prestations 2026)."
           />
           <p>
-            La CARPV est l'une des caisses de la CNAVPL. Pour situer son architecture par rapport aux autres caisses de libéraux, voir le <LienPL slug="comparatif-caisses-retraite-liberaux">comparatif des caisses de retraite des libéraux</LienPL>. Les cotisations sont appelées sur les revenus non salariés déclarés à l'administration fiscale : des acomptes provisoires de mars à juillet, puis un appel détaillé en juillet, avec régularisation de l'année précédente.
+            La CARPV est l'une des caisses de la CNAVPL. Pour la comparer aux autres, voir le <LienPL slug="comparatif-caisses-retraite-liberaux">comparatif des caisses de retraite des libéraux</LienPL>. Les cotisations sont appelées sur les revenus non salariés déclarés à l'administration fiscale : des acomptes provisoires de mars à juillet, puis un appel détaillé en juillet, avec régularisation de l'année précédente.
           </p>
 
           <h2 id="base">Comment cotise-t-on au régime de base de la CARPV ?</h2>
@@ -69,10 +69,10 @@ export default function GuideVeterinaires() {
             Pour 2026, la cotisation au régime de base est de {pc(b.tauxT1)} des revenus jusqu'à un plafond annuel de la sécurité sociale ({euros(PER_PLAFOND.pass2026)}), puis de {pc(b.tauxT2)} jusqu'à {b.plafondT2Pass} fois ce plafond. Selon la CARPV, la cotisation minimale est de {euros(b.cotisationMin)} et la cotisation maximale de {euros(b.cotisationMax)}, pour {b.pointsMax} points par an.
           </Reponse>
           <p>
-            L'assiette est le revenu professionnel brut (chiffre d'affaires diminué des charges), auquel s'applique un abattement forfaitaire de {b.abattementAssiettePct} % depuis la réforme de l'assiette sociale de la loi de financement de la sécurité sociale pour 2024, tel que le décrit le livret CARPV 2026. Son application à une situation donnée (statut, forme d'exercice, revenus annexes) se confirme auprès de la caisse ou d'un expert-comptable. Un revenu de {euros(b.seuilTrimestre)} suffit à valider un trimestre d'assurance (150 heures de Smic).
+            L'assiette est le revenu professionnel brut (chiffre d'affaires diminué des charges), auquel s'applique un abattement forfaitaire de {b.abattementAssiettePct} % depuis la réforme de l'assiette sociale de la loi de financement de la sécurité sociale pour 2024, tel que le décrit le livret CARPV 2026. Si vous exercez en société ou avez des revenus annexes, demandez à la caisse ou à votre expert-comptable comment il s'applique. Un revenu de {euros(b.seuilTrimestre)} suffit à valider un trimestre d'assurance (150 heures de Smic).
           </p>
           <p>
-            Les deux premières années d'exercice, la cotisation est provisionnelle et forfaitaire : {euros(b.cotisationDebut)} en 2026 (assiette de {euros(b.assietteDebut)}), puis régularisée quand le revenu réel est connu. Sur demande, la cotisation peut être calculée sur une estimation du revenu de l'année en cours, sans pénalité en cas de sous-estimation en 2026. La déductibilité de ces cotisations obligatoires et des versements volontaires est détaillée dans <LienPL slug="deduction-fiscale-retraite-liberaux" />.
+            Les deux premières années d'exercice, la cotisation est provisionnelle et forfaitaire : {euros(b.cotisationDebut)} en 2026 (assiette de {euros(b.assietteDebut)}), puis régularisée quand le revenu réel est connu. Sur demande, la cotisation peut être calculée sur une estimation du revenu de l'année en cours, sans pénalité en cas de sous-estimation en 2026. Pour savoir ce que vous pouvez déduire, voir <LienPL slug="deduction-fiscale-retraite-liberaux" />.
           </p>
 
           <h2 id="complementaire">Comment fonctionne le régime complémentaire de la CARPV ?</h2>
@@ -85,11 +85,11 @@ export default function GuideVeterinaires() {
             legende="Classes de cotisation du régime complémentaire en 2026 (CARPV, livret 2026)."
           />
           <p>
-            Trois mécanismes permettent d'ajuster la cotisation, avec des contreparties sur la pension future :
+            Vous pouvez ajuster votre cotisation de trois façons, et votre pension suivra :
           </p>
           <ul>
             <li>
-              <strong>Allègement :</strong> possible si l'assiette est inférieure à {euros(rc.allegementSeuil)}. La cotisation descend alors de {euros(rc.allegements[4].cotisation)} (classe A, {rc.allegements[4].points} points) à {euros(rc.allegements[0].cotisation)} ({rc.allegements[0].points} points). La demande vaut trois ans ; moins de points signifie une retraite complémentaire plus faible.
+              <strong>Allègement :</strong> possible si l'assiette est inférieure à {euros(rc.allegementSeuil)}. La cotisation descend alors de {euros(rc.allegements[4].cotisation)} (classe A, {rc.allegements[4].points} points) à {euros(rc.allegements[0].cotisation)} ({rc.allegements[0].points} points). La demande vaut trois ans. C'est utile une mauvaise année, mais vous aurez moins de points, donc une retraite complémentaire plus faible.
             </li>
             <li>
               <strong>Option de classe supérieure :</strong> cotiser volontairement dans une classe plus haute, pour acquérir plus de points. L'option est prise pour au moins {rc.optionDureeMini} ans et n'est plus admise après {rc.optionAgeMax} ans. La CARPV indique que ces cotisations sont déductibles fiscalement ; elles réduisent aussi la trésorerie disponible.
@@ -104,13 +104,13 @@ export default function GuideVeterinaires() {
 
           <h2 id="pension">Quelle pension peut-on espérer de la CARPV ?</h2>
           <Reponse>
-            La pension se calcule en multipliant les points acquis par la valeur du point : {eur(b.valeurPoint, 4)} pour le régime de base et {eur(rc.valeurPoint)} pour le régime complémentaire en 2026, selon la CARPV. Ces valeurs sont révisées chaque année. Seul le relevé de carrière d'un vétérinaire permet une estimation individuelle ; aucune moyenne ne la remplace.
+            La pension se calcule en multipliant les points acquis par la valeur du point : {eur(b.valeurPoint, 4)} pour le régime de base et {eur(rc.valeurPoint)} pour le régime complémentaire en 2026, selon la CARPV. Ces valeurs sont révisées chaque année. Pour estimer la vôtre, partez de votre relevé de carrière plutôt que d'une moyenne.
           </Reponse>
           <p>
-            La CARPV ne publie pas, dans les documents consultés, de montant de pension moyen : une moyenne serait peu parlante, la pension dépendant de la classe et du nombre d'années. Pour illustrer le mécanisme, et sans aucune projection : une année de cotisation en classe B donne {classeB.points} points, soit {euros(pensionRcAn)} de retraite complémentaire annuelle brute à {rc.ageTauxPlein} ans au barème 2026. Avec les hypothèses simplificatrices de {ex.annees} années en {ex.classe.toLowerCase()}, une valeur du point inchangée et un départ à {rc.ageTauxPlein} ans, cela représenterait {euros(pensionRcCarriere)} brut par an pour cet étage seulement. La valeur du point, le barème et les règles évolueront. Les régimes de base et complémentaire sont à considérer ensemble.
+            Nous n'avons pas trouvé de pension moyenne dans les documents de la CARPV, mais le calcul est simple. Une année de cotisation en classe B donne {classeB.points} points, soit {euros(pensionRcAn)} de retraite complémentaire annuelle brute à {rc.ageTauxPlein} ans au barème 2026. Après {ex.annees} années en {ex.classe.toLowerCase()}, à valeur du point inchangée et avec un départ à {rc.ageTauxPlein} ans, cela ferait {euros(pensionRcCarriere)} brut par an, auxquels s'ajoute la pension de base. C'est un exemple, pas une projection : la valeur du point et les barèmes changeront d'ici là.
           </p>
           <p>
-            Selon le rapport d'activité 2025 de la CARPV, le régime complémentaire compte {nb(d.cotisantsRC)} cotisants et {nb(d.allocatairesDroitDirect)} allocataires de droit direct, et l'âge moyen de départ en retraite complémentaire est de {d.ageMoyenDepartRC}. Pour situer l'écart entre pension et revenu d'activité, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />. Le <Link to="/simulateur-retraite">simulateur retraite</Link> permet de poser ses propres hypothèses ; l'espace adhérent de la CARPV et le portail info-retraite offrent des estimations officielles.
+            Selon le rapport d'activité 2025 de la CARPV, le régime complémentaire compte {nb(d.cotisantsRC)} cotisants et {nb(d.allocatairesDroitDirect)} allocataires de droit direct, et l'âge moyen de départ en retraite complémentaire est de {d.ageMoyenDepartRC}. Pour comparer pension et revenu d'activité, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />. Vous pouvez faire vos propres hypothèses avec le <Link to="/simulateur-retraite">simulateur retraite</Link>, puis les vérifier dans votre espace adhérent CARPV ou sur le portail info-retraite.
           </p>
 
           <h2 id="age">À quel âge un vétérinaire libéral peut-il partir à la retraite ?</h2>
@@ -118,7 +118,7 @@ export default function GuideVeterinaires() {
             Pour le régime de base, l'âge légal dépend de la génération : 62 ans pour les générations 1958 à 1960, jusqu'à 64 ans à partir de 1969. Le taux plein est automatique à {b.ageTauxPlein} ans. Le régime complémentaire s'ouvre dès {rc.ageMini} ans, avec un taux plein à {rc.ageTauxPlein} ans et une décote de {pc(rc.decotePct)} par trimestre manquant.
           </Reponse>
           <p>
-            Pour le régime de base, la décote est de {pc(b.decotePct)} par trimestre manquant, tandis que la surcote est de {pc(b.surcotePct)} par trimestre cotisé au-delà de la durée requise, à condition qu'il soit cotisé à partir de l'âge légal. Une majoration de {b.majoration3EnfantsPct} % s'applique à la pension de base, comme à la pension complémentaire, à partir de trois enfants. Le régime complémentaire ne prévoit aucune surcote au-delà de {rc.ageTauxPlein} ans. Des départs anticipés existent pour carrière longue, inaptitude et handicap. Le livret 2026 de la CARPV décale l'application de la réforme à partir du 1er septembre 2026 et la présente par génération ; les repères ci-dessus sont donc indicatifs, certaines pages du site de la caisse affichant des chiffres plus anciens (âge légal ou surcote). En cas de doute, le livret le plus récent et l'espace adhérent font foi, et le calendrier peut encore être modifié par la loi. Pour le calcul des trimestres requis, voir <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">l'âge de départ et la durée d'assurance</Link>.
+            Pour le régime de base, la décote est de {pc(b.decotePct)} par trimestre manquant, tandis que la surcote est de {pc(b.surcotePct)} par trimestre cotisé au-delà de la durée requise, à condition qu'il soit cotisé à partir de l'âge légal. Une majoration de {b.majoration3EnfantsPct} % s'applique à la pension de base, comme à la pension complémentaire, à partir de trois enfants. Le régime complémentaire ne prévoit aucune surcote au-delà de {rc.ageTauxPlein} ans. Des départs anticipés existent pour carrière longue, inaptitude et handicap. Le livret 2026 de la CARPV décale l'application de la réforme à partir du 1er septembre 2026 et la présente par génération ; certaines pages de son site affichent encore des chiffres plus anciens (âge légal ou surcote). En cas de doute, fiez-vous au livret le plus récent et à votre espace adhérent. Une loi peut encore modifier le calendrier. Pour le calcul des trimestres requis, voir <Link to="/guide/age-de-depart-retraite-trimestres-duree-assurance">l'âge de départ et la durée d'assurance</Link>.
           </p>
           <p>
             Le rachat de trimestres du régime de base est possible dans la limite de {b.rachatTrimestresMax} trimestres (années d'études ou années incomplètes), à un barème fixé annuellement par arrêté, avec un tarif préférentiel pour les jeunes actifs dans une limite de quatre trimestres. Pour le coût et l'intérêt d'un rachat, voir <Link to="/guide/combien-coute-rachat-trimestres-retraite">le coût d'un rachat de trimestres</Link>.
@@ -138,7 +138,7 @@ export default function GuideVeterinaires() {
             legende="Cotisations (tarif normal) et prestations annuelles du RID en 2026 (CARPV, livret 2026)."
           />
           <p>
-            À l'affiliation, le vétérinaire est inscrit en classe maximum, sauf demande de classe inférieure dans le mois suivant la réception du questionnaire. Un tarif spécial s'applique aux vétérinaires de moins de 35 ans à l'installation, pendant les trois premières années. En cas d'invalidité reconnue depuis plus d'un an, la cotisation au régime complémentaire est dispensée avec acquisition de points. Depuis le {rid.ijDepuis}, des indemnités journalières existent pour les {rid.ijJours} premiers jours d'incapacité de travail, après un délai de carence de trois jours. Ces prestations restent un socle : une prévoyance complémentaire peut être étudiée selon la situation.
+            À l'affiliation, le vétérinaire est inscrit en classe maximum, sauf demande de classe inférieure dans le mois suivant la réception du questionnaire. Un tarif spécial s'applique aux vétérinaires de moins de 35 ans à l'installation, pendant les trois premières années. En cas d'invalidité reconnue depuis plus d'un an, la cotisation au régime complémentaire est dispensée avec acquisition de points. Depuis le {rid.ijDepuis}, des indemnités journalières existent pour les {rid.ijJours} premiers jours d'incapacité de travail, après un délai de carence de trois jours. C'est un minimum. Si vos proches dépendent de vos revenus, regardez ce qu'ajouterait une prévoyance complémentaire.
           </p>
 
           <h2 id="cumul">Un vétérinaire peut-il cumuler sa retraite et une activité libérale ?</h2>
@@ -146,7 +146,7 @@ export default function GuideVeterinaires() {
             Oui, selon la CARPV. Le cumul est intégral, sans limite de revenus, si le vétérinaire a atteint l'âge du taux plein ou justifie de la durée requise, et a liquidé toutes ses retraites. À défaut, le cumul est plafonné et les cotisations versées n'ouvrent aucun droit supplémentaire à la retraite de base ni à la complémentaire.
           </Reponse>
           <p>
-            En cumul intégral, les cotisations continuent d'être dues. Elles peuvent ouvrir droit à une seconde pension du régime de base, plafonnée à {cumul.secondePensionPassPct} % du PASS, soit {euros(cumul.secondePensionMax)} par an en 2026, sans majoration. La retraite progressive est une autre option : à partir de 60 ans pour le régime de base, avec un revenu d'activité minimal, et jusqu'à {rc.progressivePartMaxPct} % des points complémentaires liquidables. Le détail des règles par caisse est traité dans <LienPL slug="cumul-emploi-retraite-liberal" />.
+            En cumul intégral, les cotisations continuent d'être dues. Elles peuvent ouvrir droit à une seconde pension du régime de base, plafonnée à {cumul.secondePensionPassPct} % du PASS, soit {euros(cumul.secondePensionMax)} par an en 2026, sans majoration. La retraite progressive est une autre option : à partir de 60 ans pour le régime de base, avec un revenu d'activité minimal, et jusqu'à {rc.progressivePartMaxPct} % des points complémentaires liquidables. Pour les règles caisse par caisse, voir <LienPL slug="cumul-emploi-retraite-liberal" />.
           </p>
 
           <h2 id="societe">Que change l'exercice en société (SEL) pour la retraite d'un vétérinaire ?</h2>
@@ -154,16 +154,16 @@ export default function GuideVeterinaires() {
             L'affiliation à la CARPV est obligatoire pour les dirigeants de sociétés d'exercice libéral et de sociétés par actions simplifiées d'exercice. Pour le régime de base, la CARPV précise que les dividendes perçus en SEL au-delà de 10 % du capital social entrent dans l'assiette. La rémunération, elle, détermine les cotisations et donc les points acquis.
           </Reponse>
           <p>
-            Choisir entre rémunération et dividendes modifie à la fois la fiscalité, les cotisations et les droits à la retraite : plus de cotisations signifie plus de points, mais une trésorerie personnelle moindre. Les effets selon la forme juridique (SELARL, SELAS, EURL, SASU) sont détaillés dans <LienPL slug="societe-exercice-selarl-sasu-retraite" />. La cession de la clinique ou des parts de la société peut aussi constituer une source de capital à la retraite, avec une fiscalité et des conditions propres : voir <LienPL slug="transmission-cabinet-patientele-retraite" />.
+            Choisir entre rémunération et dividendes modifie à la fois la fiscalité, les cotisations et les droits à la retraite : plus de cotisations signifie plus de points, mais une trésorerie personnelle moindre. Pour comparer les formes juridiques (SELARL, SELAS, EURL, SASU), lisez <LienPL slug="societe-exercice-selarl-sasu-retraite" />. La vente de la clinique ou de vos parts peut aussi apporter un capital à la retraite, avec sa propre fiscalité : voir <LienPL slug="transmission-cabinet-patientele-retraite" />.
           </p>
 
-          <h2 id="epargne">Quelles pistes d'épargne pour compléter la retraite d'un vétérinaire ?</h2>
+          <h2 id="epargne">Où épargner pour compléter la retraite d'un vétérinaire ?</h2>
           <Reponse>
-            Au-delà des régimes obligatoires, un vétérinaire peut mobiliser un plan d'épargne retraite, une assurance-vie, de l'immobilier ou le produit d'une cession. Chaque solution a ses contreparties : fiscalité des versements et de la sortie, blocage, frais, risque de perte en capital ou illiquidité. Le choix dépend de la situation, des revenus et de l'horizon.
+            Vous pouvez d'abord cotiser plus à la CARPV, puis épargner sur un PER, une assurance-vie ou dans l'immobilier, et compter sur le prix de vente de la clinique. Le PER convient aux années de forte imposition, l'assurance-vie à l'argent qui doit rester disponible. Tous ces placements ont des frais et un risque de perte en capital.
           </Reponse>
           <ul>
             <li>
-              <strong>Options de la CARPV :</strong> option de classe supérieure ou rachat de points, qui restent dans le cadre du régime complémentaire. Les points achetés dépendent des règles et de la valeur du point fixées par la caisse, pas d'un rendement de marché.
+              <strong>Options de la CARPV :</strong> option de classe supérieure ou rachat de points. Vous achetez des droits à pension : leur montant dépend de la valeur du point fixée par la caisse, et non des marchés.
             </li>
             <li>
               <strong>PER :</strong> versements déductibles dans des limites légales, capital bloqué jusqu'à la retraite sauf cas de déblocage anticipé, sortie imposée, supports exposés au risque de perte en capital. Le Madelin n'est plus souscriptible depuis le 1er octobre 2020 ; le PER est le cadre actuel. Voir <LienPL slug="per-madelin-liberaux" />.
@@ -176,15 +176,15 @@ export default function GuideVeterinaires() {
             </li>
           </ul>
           <p>
-            Pour estimer l'ordre de grandeur de l'écart à combler, le site propose aussi un <Link to="/bilan-retraite">bilan retraite</Link>. Il s'agit d'un cadrage général, qui n'est pas un conseil personnalisé.
+            Pour estimer ce qu'il vous manquera, vous pouvez demander un <Link to="/bilan-retraite">bilan retraite</Link>. C'est un premier point général, qui n'est pas un conseil personnalisé.
           </p>
 
           <ARetenir
             points={[
               "Un vétérinaire libéral relève de la CARPV, avec un régime de base, un régime complémentaire par classes et un régime invalidité-décès.",
               "Le régime complémentaire fonctionne par classes : la cotisation dépend du revenu, les points acquis aussi, avec des options d'allègement ou de classe supérieure.",
-              "La valeur du point, le barème et l'âge de départ évoluent : le relevé de carrière reste la base de toute estimation.",
-              "Toute épargne complémentaire comporte des contreparties : fiscalité, blocage, frais, risque.",
+              "La valeur du point, le barème et l'âge de départ changent : estimez votre pension à partir de votre relevé de carrière.",
+"Avant de placer ailleurs, comparez avec l'option de classe supérieure et le rachat de points de la CARPV.",
             ]}
           />
           <EncadreConformitePL />

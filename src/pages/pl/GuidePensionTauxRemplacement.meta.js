@@ -7,7 +7,7 @@ export default {
   h1: "Pension de retraite d'un libéral : montant et taux de remplacement",
   label: "Pension et taux de remplacement d'un libéral",
   resume:
-    "Ordres de grandeur sourcés (DREES, COR, CARMF), lecture du relevé de points et méthode pour estimer l'écart entre pension et revenu d'activité.",
+    "Les pensions moyennes des libéraux (DREES, COR, CARMF), la lecture du relevé de points et une méthode pour estimer ce qu'il vous manquera.",
   datePublished: "2026-12-05",
   faq: [
     {
@@ -20,7 +20,7 @@ export default {
     },
     {
       q: "Qu'est-ce que le taux de remplacement ?",
-      a: "C'est le rapport entre la première pension de retraite et le revenu d'activité des dernières années. Le COR calcule des taux de remplacement nets pour des cas types, avec des hypothèses précises de carrière et de départ. Il ne s'applique pas tel quel à une situation individuelle.",
+      a: "C'est le rapport entre la première pension de retraite et le revenu d'activité des dernières années. Le COR calcule des taux de remplacement nets pour des cas types, avec des hypothèses précises de carrière et de départ. Ne les appliquez pas tels quels à votre situation.",
     },
     {
       q: "Quel est le taux de remplacement d'un médecin libéral ?",
@@ -36,7 +36,7 @@ export default {
     },
     {
       q: "Comment mesurer l'écart entre sa future pension et son revenu actuel ?",
-      a: "On compare le revenu mensuel net dont on souhaite disposer à la retraite, après impôts, avec la pension nette estimée. La différence est l'écart à combler par d'autres sources : cumul emploi-retraite, épargne, patrimoine. L'objectif de maintien du niveau de vie est un choix personnel, pas une norme.",
+      a: "On compare le revenu mensuel net dont on souhaite disposer à la retraite, après impôts, avec la pension nette estimée. La différence est l'écart à combler par d'autres sources : cumul emploi-retraite, épargne, patrimoine. À vous de fixer l'objectif, en partant de vos dépenses.",
     },
   ],
 };

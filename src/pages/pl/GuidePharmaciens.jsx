@@ -15,12 +15,12 @@ export default function GuidePharmaciens() {
     <>
       <EnTetePL
         h1={meta.h1}
-        sub="Base, complémentaire par répartition et par capitalisation : comment la CAVP construit la retraite d'un pharmacien titulaire, ce qu'elle coûte en 2026 et ce qui reste à organiser autour."
+        sub="Base, complémentaire par répartition et par capitalisation : ce que vous cotisez à la CAVP en 2026, ce que vous toucherez et ce qu'il reste à préparer de votre côté."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            La retraite d'un pharmacien libéral repose sur la CAVP : un régime de base en points, un régime complémentaire mêlant répartition et capitalisation, et un régime invalidité-décès. En 2026, la CAVP compte {af.actifs.toLocaleString("fr-FR")} pharmaciens actifs pour {af.retraitesDroitsDirects.toLocaleString("fr-FR")} retraités de droits directs ({af.date}). Le niveau de pension dépend de la carrière et des cotisations versées ; il ne remplace pas à lui seul le revenu d'activité.
+            La retraite d'un pharmacien libéral repose sur la CAVP : un régime de base en points, un régime complémentaire mêlant répartition et capitalisation, et un régime invalidité-décès. En 2026, la CAVP compte {af.actifs.toLocaleString("fr-FR")} pharmaciens actifs pour {af.retraitesDroitsDirects.toLocaleString("fr-FR")} retraités de droits directs ({af.date}). La pension dépend de votre carrière et de vos cotisations ; elle ne remplace pas à elle seule votre revenu d'activité.
           </EnBref>
           <Sommaire
             items={[
@@ -30,7 +30,7 @@ export default function GuidePharmaciens() {
               ["age", "À quel âge partir à la retraite ?"],
               ["cumul", "Peut-on cumuler retraite et activité ?"],
               ["officine", "La cession de l'officine peut-elle financer la retraite ?"],
-              ["epargne", "Quelles pistes d'épargne pour compléter la CAVP ?"],
+              ["epargne", "Où épargner pour compléter la CAVP ?"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
@@ -45,7 +45,7 @@ export default function GuidePharmaciens() {
             Un pharmacien titulaire cotise à la CAVP à trois étages : un régime de base calculé en points, un régime complémentaire composé d'une part par répartition et d'une part par capitalisation, et un régime invalidité-décès forfaitaire. Les biologistes conventionnés relèvent en plus d'un régime de prestations complémentaires de vieillesse.
           </Reponse>
           <p>
-            Le régime PCV des biologistes, propre à leur exercice, n'est pas détaillé ici. Ces régimes sont obligatoires et alimentés par les cotisations sur le revenu d'activité non salarié, transmis à la CAVP par l'administration fiscale. Pour un pharmacien exerçant en société d'exercice libéral (SEL), la rémunération liée à l'activité libérale doit être déclarée dans les rubriques fiscales de bénéfices non commerciaux. Pour comparer ce schéma aux autres caisses, voir <LienPL slug="comparatif-caisses-retraite-liberaux" />.
+            Tous ces régimes sont obligatoires. Les cotisations sont calculées sur votre revenu d'activité non salarié, que l'administration fiscale transmet à la CAVP. Si vous exercez en société d'exercice libéral (SEL), déclarez la rémunération de votre activité libérale dans les rubriques fiscales de bénéfices non commerciaux. Le régime PCV des biologistes n'est pas traité ici. Pour comparer la CAVP aux autres caisses, voir notre <LienPL slug="comparatif-caisses-retraite-liberaux">comparatif des caisses de retraite des libéraux</LienPL>.
           </p>
 
           <h2 id="cotisations">Combien cotise un pharmacien libéral en 2026 ?</h2>
@@ -64,7 +64,7 @@ export default function GuidePharmaciens() {
             ]}
           />
           <p>
-            Le revenu d'assiette est celui de l'avant-dernière année (2024 pour 2026). La CAVP permet de faire établir la cotisation provisionnelle sur une estimation du revenu de l'année, sur demande avant le 30 juin 2026, avec régularisation ensuite. Les cotisations obligatoires sont déductibles du bénéfice imposable (article 154 bis du CGI) ; en cas de dérogation de classe, la part supérieure à la classe d'affectation s'inscrit dans le plafond Madelin. Voir aussi <LienPL slug="cotisations-retraite-liberaux-regimes" /> pour la logique commune aux caisses.
+            Le revenu d'assiette est celui de l'avant-dernière année (2024 pour 2026). La CAVP permet de faire établir la cotisation provisionnelle sur une estimation du revenu de l'année, sur demande avant le 30 juin 2026, avec régularisation ensuite. Les cotisations obligatoires sont déductibles du bénéfice imposable (article 154 bis du CGI) ; en cas de dérogation de classe, la part supérieure à la classe d'affectation s'inscrit dans le plafond Madelin. Les règles communes à toutes les caisses sont dans <LienPL slug="cotisations-retraite-liberaux-regimes" />.
           </p>
 
           <h2 id="calcul">Comment la CAVP calcule-t-elle la pension ?</h2>
@@ -72,10 +72,10 @@ export default function GuidePharmaciens() {
             La retraite de base est un nombre de points multiplié par la valeur du point, 0,6599 euro en 2026. Le complémentaire par répartition vaut le nombre d'annuités multiplié par 328,80 euros. Le complémentaire par capitalisation convertit le capital constitué en rente viagère selon l'âge, la mortalité et la réversion éventuelle.
           </Reponse>
           <p>
-            Pour une carrière entière de {rc.annuitesCarriereEntiere.toString().replace(".", ",")} annuités et une retraite à taux plein à 67 ans, la CAVP indique une allocation de {euros(rc.pensionCarriereEntiere)} par an pour la part complémentaire par répartition, majorée de {pc(rc.majoration3Enfants)} pour trois enfants élevés. Ce chiffre ne couvre ni la base, ni la capitalisation, dont le montant varie avec les cotisations versées. La CAVP publie un simulateur sur son site pour estimer ses droits.
+            Pour une carrière entière de {rc.annuitesCarriereEntiere.toString().replace(".", ",")} annuités et une retraite à taux plein à 67 ans, la CAVP indique une allocation de {euros(rc.pensionCarriereEntiere)} par an pour la part complémentaire par répartition, majorée de {pc(rc.majoration3Enfants)} pour trois enfants élevés. Il faut y ajouter la base et la capitalisation, qui varient avec vos cotisations.
           </p>
           <p>
-            La CAVP ne fournit pas ici de montant de pension moyen : le niveau réel dépend du nombre d'années cotisées, de la classe de cotisation et du revenu, et se vérifie sur le relevé de compte de la caisse ou son simulateur (la caisse publie aussi des chiffres clés actualisés). Pour situer cette pension par rapport au dernier revenu, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />. Pour la réversion, le choix pour la capitalisation est définitif et se fait à la liquidation, à un taux de 50 à 100 % ; au-delà de 50 %, un versement complémentaire est demandé.
+            Pour connaître votre montant, consultez votre relevé de compte ou le simulateur de la CAVP : tout dépend de vos années cotisées, de votre classe et de votre revenu. Pour comparer cette pension à votre dernier revenu, voir <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />. Réfléchissez aussi à la réversion de la part en capitalisation : vous la choisissez à la liquidation, entre 50 et 100 %, et ce choix est définitif. Au-delà de 50 %, un versement complémentaire est demandé.
           </p>
 
           <h2 id="age">À quel âge partir à la retraite ?</h2>
@@ -91,24 +91,23 @@ export default function GuidePharmaciens() {
             Oui. Le cumul intégral suppose d'avoir liquidé toutes ses retraites obligatoires au taux plein et ouvre droit à une seconde pension. Sinon, le cumul est plafonné : les pensions CAVP sont réduites si le revenu libéral dépasse 48 060 euros nets par an. Les règles changent pour les retraites liquidées dès 2027.
           </Reponse>
           <p>
-            En cumul intégral en 2026, la seconde pension de base est plafonnée à {euros(cumul.secondePensionBaseMax)} et celle du complémentaire par répartition est minorée de {cumul.coefSecondeComplementairePct} %. La CAVP recommande d'attendre la cessation de toutes les activités avant de liquider les secondes pensions. Pour les pensions liquidées à compter du 1er janvier 2027, la caisse a publié une notice distincte (« CER – Pensions liquidées à compter du 1er janvier 2027 ») : ses règles, que cette page ne détaille pas, se consultent directement sur cavp.fr avant toute demande de liquidation. Pour les règles générales, voir <LienPL slug="cumul-emploi-retraite-liberal" /> et notre <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">guide du cumul emploi-retraite</Link>.
+            En cumul intégral en 2026, la seconde pension de base est plafonnée à {euros(cumul.secondePensionBaseMax)} et celle du complémentaire par répartition est minorée de {cumul.coefSecondeComplementairePct} %. La CAVP recommande d'attendre la cessation de toutes les activités avant de liquider les secondes pensions. Pour les pensions liquidées à compter du 1er janvier 2027, les règles sont dans une notice distincte (« CER – Pensions liquidées à compter du 1er janvier 2027 ») : lisez-la sur cavp.fr avant de demander votre retraite. Pour les règles générales, voir <LienPL slug="cumul-emploi-retraite-liberal" /> et notre <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">guide du cumul emploi-retraite</Link>.
           </p>
 
           <h2 id="officine">La cession de l'officine peut-elle financer la retraite ?</h2>
           <Reponse>
-            Elle peut en constituer une part importante, mais rien ne l'assure : le prix dépend de l'officine et du marché, la plus-value est imposable sauf exonération, et le calendrier compte. La CAVP rappelle que la date de départ à la retraite fait courir un délai de 24 mois pour certaines exonérations.
+            Elle peut en financer une bonne part, mais ne comptez pas sur elle seule : le prix dépend de l'officine et du marché, et la plus-value est imposable sauf exonération. Surveillez aussi le calendrier : la CAVP rappelle que la date de départ à la retraite fait courir un délai de 24 mois pour certaines exonérations.
           </Reponse>
           <p>
-            Pour un titulaire, la cession combine un produit à placer, une fiscalité de plus-value à étudier avec l'expert-comptable et, en SEL, un schéma rémunération-dividendes qui influe sur les droits à retraite : voir <LienPL slug="transmission-cabinet-patientele-retraite" /> et <LienPL slug="societe-exercice-selarl-sasu-retraite" />. Le CGI prévoit des régimes d'exonération ou d'allègement de plus-value professionnelle, notamment liés au départ à la retraite ou à la transmission de l'activité ; leurs conditions (durée d'activité, calendrier, taille de l'entreprise, nature des biens cédés) sont précises et ne sont pas détaillées ici. Elles se vérifient avec un expert-comptable ou un fiscaliste avant toute décision, jamais par hypothèse, et aucun montant d'exonération ne doit être présumé.
+            Vendre son officine, c'est à la fois une plus-value à faire chiffrer par l'expert-comptable et une somme importante à placer. En SEL, le partage entre rémunération et dividendes des années précédentes a aussi joué sur vos droits à la retraite. Voir <LienPL slug="transmission-cabinet-patientele-retraite" /> et <LienPL slug="societe-exercice-selarl-sasu-retraite" />. Le CGI prévoit des exonérations ou des allègements de plus-value, notamment en cas de départ à la retraite, mais sous des conditions précises : durée d'activité, calendrier, taille de l'entreprise, nature des biens cédés. Ne les tenez jamais pour acquis avant l'avis d'un expert-comptable ou d'un fiscaliste.
           </p>
 
-          <h2 id="epargne">Quelles pistes d'épargne pour compléter la CAVP ?</h2>
+          <h2 id="epargne">Où épargner pour compléter la CAVP ?</h2>
           <Reponse>
-            Selon la situation, un pharmacien peut compléter la CAVP par un plan d'épargne retraite, une assurance-vie, un compte-titres ou de l'immobilier locatif. Chaque solution a ses contreparties : blocage ou fiscalité de sortie, frais, risque de perte en capital. Le choix dépend de l'horizon, de la tranche d'imposition et du patrimoine existant.
+            Un plan d'épargne retraite, une assurance-vie, un compte-titres ou de l'immobilier locatif peuvent compléter la CAVP. Si votre tranche d'imposition est élevée, regardez d'abord le PER ; si vous devez pouvoir retirer l'argent avant la retraite, l'assurance-vie. Tous ont des frais, une fiscalité et, hors fonds en euros, un risque de perte en capital.
           </Reponse>
           <Tableau
-            legende="Pistes d'épargne complémentaire (présentation générale, non personnalisée)"
-            colonnes={["Piste", "Atout", "Contrepartie"]}
+            legende="Les placements possibles (présentation générale, non personnalisée)" colonnes={["Placement", "Atout", "Inconvénient"]}
             lignes={[
               ["PER individuel", "Versements déductibles dans les limites de la déduction (voir le guide)", "Capital bloqué jusqu'à la retraite sauf cas de déblocage ; fiscalité à la sortie"],
               ["Assurance-vie", "Disponibilité, fiscalité allégée après 8 ans, transmission", "Frais, risque de perte en capital sur les supports en unités de compte"],
@@ -117,7 +116,7 @@ export default function GuidePharmaciens() {
             ]}
           />
           <p>
-            Le Madelin n'est plus souscriptible depuis le 1er octobre 2020 ; les contrats existants se poursuivent. Pour choisir entre enveloppes, voir <LienPL slug="per-madelin-liberaux" /> et <LienPL slug="assurance-vie-scpi-lmnp-liberaux" />. Les performances passées ne préjugent pas des performances futures.
+            Le Madelin n'est plus souscriptible depuis le 1er octobre 2020 ; les contrats existants se poursuivent. Pour choisir, voir <LienPL slug="per-madelin-liberaux" /> et <LienPL slug="assurance-vie-scpi-lmnp-liberaux" />. Les performances passées ne préjugent pas des performances futures.
           </p>
 
           <ARetenir
@@ -125,7 +124,7 @@ export default function GuidePharmaciens() {
               "La CAVP combine un régime de base en points, un complémentaire (répartition et capitalisation) et l'invalidité-décès.",
               "Le taux plein du complémentaire est atteint à 67 ans ; la minoration est de 1,25 % par trimestre manquant dans la base.",
               "Le cumul emploi-retraite change pour les pensions liquidées à compter de 2027 : à vérifier auprès de la caisse avant de liquider.",
-              "Cession d'officine, SEL et épargne complémentaire se préparent ensemble, avec l'expert-comptable.",
+              "Préparez ensemble la vente de l'officine, la rémunération en SEL et votre épargne, avec votre expert-comptable.",
             ]}
           />
           <EncadreConformitePL />

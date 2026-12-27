@@ -7,7 +7,7 @@ export default {
   h1: "PER ou Madelin pour un libéral : lequel choisir en 2026 ?",
   label: "PER ou Madelin pour un libéral",
   resume:
-    "Le Madelin n'est plus proposé depuis le 1er octobre 2020 : pour un libéral, la question devient conserver ou transférer son contrat existant, et comment utiliser le PER.",
+    "Le Madelin n'est plus proposé depuis le 1er octobre 2020 : faut-il garder ou transférer un contrat existant, et comment un libéral peut-il utiliser le PER ?",
   datePublished: "2026-12-05",
   faq: [
     {
@@ -20,7 +20,7 @@ export default {
     },
     {
       q: "Faut-il transférer son Madelin vers un PER ?",
-      a: "Pas automatiquement. Le transfert peut ouvrir de nouvelles options de sortie et d'investissement, mais il peut entraîner des frais, et il faut comparer les frais de gestion, les garanties et l'ancienneté de l'ancien contrat. Il n'existe pas de réponse unique : cela dépend du contrat détenu et de la situation.",
+      a: "Pas automatiquement. Le transfert se défend si votre contrat est cher ou s'il n'offre que la rente. Si vous avez un taux garanti ou une rente avantageuse, vous risquez de les perdre. Comparez les frais de gestion, les garanties et les frais de transfert avant de signer.",
     },
     {
       q: "Combien coûte le transfert d'un Madelin vers un PER ?",
@@ -36,11 +36,11 @@ export default {
     },
     {
       q: "Peut-on récupérer son PER avant la retraite ?",
-      a: "Seulement dans des cas listés par la loi : achat de la résidence principale, invalidité, décès du conjoint, surendettement, fin des droits au chômage ou cessation d'activité non salariée après liquidation judiciaire, par exemple. Hors de ces cas, l'épargne reste bloquée jusqu'au départ à la retraite. C'est la principale contrepartie du dispositif.",
+      a: "Seulement dans des cas listés par la loi : achat de la résidence principale, invalidité, décès du conjoint, surendettement, fin des droits au chômage ou cessation d'activité non salariée après liquidation judiciaire, par exemple. Hors de ces cas, l'épargne reste bloquée jusqu'au départ à la retraite.",
     },
     {
       q: "Le PER remplace-t-il la retraite obligatoire de ma caisse ?",
-      a: "Non. Le PER est une épargne individuelle facultative qui s'ajoute au régime de base, au régime complémentaire et, selon les professions, à l'ASV de la caisse. Il ne remplace pas ces cotisations obligatoires. Son intérêt dépend du niveau de revenu, de la fiscalité et de l'horizon de détention.",
+      a: "Non. Le PER est une épargne individuelle facultative qui s'ajoute au régime de base, au régime complémentaire et, selon les professions, à l'ASV de la caisse. Vous continuez à payer vos cotisations obligatoires. Il est surtout intéressant si votre tranche d'imposition est élevée aujourd'hui et doit baisser à la retraite.",
     },
   ],
 };

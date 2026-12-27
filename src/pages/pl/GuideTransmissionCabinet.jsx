@@ -13,12 +13,12 @@ export default function GuideTransmissionCabinet() {
     <>
       <EnTetePL
         h1={meta.h1}
-        sub="Valeur d'une patientèle, plus-value, exonérations liées au départ à la retraite, calendrier et placement du produit : ce que la cession peut apporter à la retraite d'un libéral, et ce qu'elle ne garantit pas."
+        sub="Combien vaut votre cabinet, combien l'impôt vous laissera, quand vous y prendre et que faire de l'argent."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            La cession d'un cabinet ou d'une patientèle peut apporter un capital au moment du départ, mais sa valeur n'est pas acquise : elle dépend d'un repreneur. La plus-value est en principe imposable ; selon impots.gouv.fr (fiches modifiées en octobre 2026), plusieurs exonérations existent sous conditions, dont une pour départ à la retraite, à condition d'avoir exercé au moins {ans} ans.
+            Vendre son cabinet ou sa patientèle peut apporter un capital au moment du départ, à condition de trouver un repreneur : ne bâtissez pas votre retraite sur cette seule vente. La plus-value est en principe imposable ; selon impots.gouv.fr (fiches modifiées en octobre 2026), plusieurs exonérations existent sous conditions, dont une pour départ à la retraite, à condition d'avoir exercé au moins {ans} ans.
           </EnBref>
           <Sommaire
             items={[
@@ -26,7 +26,7 @@ export default function GuideTransmissionCabinet() {
               ["plus-value", "Comment la plus-value de cession est-elle imposée ?"],
               ["retraite", "Quelle exonération pour un départ à la retraite ?"],
               ["calendrier", "Quand préparer la cession ?"],
-              ["produit", "Que faire du produit de la cession ?"],
+              ["produit", "Que faire de l'argent de la vente ?"],
               ["limites", "La cession peut-elle remplacer la retraite ?"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
@@ -39,13 +39,13 @@ export default function GuideTransmissionCabinet() {
 
           <h2 id="valeur">Que vaut un cabinet ou une patientèle ?</h2>
           <Reponse>
-            La valeur d'un cabinet n'est pas un chiffre connu d'avance : elle résulte d'une évaluation puis d'une négociation avec un repreneur. Selon l'activité, elle repose sur les recettes, la rentabilité, la localisation, le matériel et la fidélité de la clientèle. Sans repreneur, elle peut être très faible, voire nulle.
+            Ce qu'un repreneur accepte de payer. Une évaluation donne un point de départ, à partir des recettes, de la rentabilité, de l'emplacement, du matériel et de la fidélité de la clientèle ; la négociation fait le reste. Sans repreneur, la valeur peut être très faible, voire nulle : c'est ce qu'il faut vérifier en premier.
           </Reponse>
           <p>
-            Les méthodes d'évaluation varient selon la profession : référence à un pourcentage des recettes ou des honoraires, ou à un multiple du bénéfice. Aucun barème unique ne s'applique, aucune source officielle ne fournit de fourchette par profession, et ce guide ne donne volontairement aucune valeur type : seul un professionnel de l'évaluation peut en proposer une pour une situation donnée. Le fonds est aussi plus facile à transmettre lorsque l'activité ne repose pas sur la seule personne du cédant, ce qui se prépare des années avant.
+            Les méthodes d'évaluation varient selon la profession : référence à un pourcentage des recettes ou des honoraires, ou à un multiple du bénéfice. Il n'existe pas de barème unique, ni de fourchette officielle par profession : méfiez-vous des chiffres tout faits et demandez une évaluation à un professionnel. Un cabinet se vend mieux quand il ne repose pas sur vos seules épaules. Cela se prépare des années à l'avance, par exemple avec un associé ou un collaborateur.
           </p>
           <p>
-            Pour les professions réglementées, le contrat doit respecter la déontologie de la profession et, selon le cas, l'Ordre ou l'organisme de tutelle peut en connaître. Les situations d'un pharmacien (<LienPL slug="pharmaciens-retraite-cavp" />) ou d'un vétérinaire (<LienPL slug="veterinaires-retraite-carpv" />) comportent des particularités propres.
+            Pour les professions réglementées, le contrat doit respecter la déontologie de la profession et, selon le cas, l'Ordre ou l'organisme de tutelle peut en connaître. Si vous êtes <LienPL slug="pharmaciens-retraite-cavp">pharmacien</LienPL> ou <LienPL slug="veterinaires-retraite-carpv">vétérinaire</LienPL>, lisez aussi le guide de votre profession.
           </p>
 
           <h2 id="plus-value">Comment la plus-value de cession est-elle imposée ?</h2>
@@ -62,10 +62,10 @@ export default function GuideTransmissionCabinet() {
             legende="Principaux dispositifs d'exonération des plus-values professionnelles d'un libéral (impots.gouv.fr, fiches modifiées en octobre 2026 ; BOFiP ; Légifrance)."
           />
           <p>
-            Selon l'administration fiscale, ces dispositifs peuvent se cumuler lorsque le cédant remplit les conditions de chacun, avec des exceptions : l'article 238 quindecies serait exclusif de l'article 151 septies. Cette articulation se reconfirme dans le BOFiP en vigueur ou auprès d'un expert-comptable avant toute décision. Les plus-values portant sur l'immobilier sont exclues de plusieurs de ces régimes. Les prélèvements sociaux ne suivent pas toujours l'exonération d'impôt sur le revenu. Le guide ne chiffre volontairement ni le taux d'imposition des plus-values à long terme, ni celui des prélèvements sociaux, ni les cotisations sociales éventuelles sur la plus-value, ni la durée séparant plus-value à court et à long terme : ces paramètres se lisent sur impots.gouv.fr à la date de la cession. Les règles précises, les taux applicables et le calcul sur une situation réelle relèvent d'un expert-comptable ou de l'administration fiscale ; elles peuvent changer à chaque loi de finances.
+            Selon l'administration fiscale, ces dispositifs peuvent se cumuler lorsque le cédant remplit les conditions de chacun, avec des exceptions : l'article 238 quindecies serait exclusif de l'article 151 septies. Vérifiez ce point avec votre expert-comptable avant de signer. Attention aussi à l'immobilier, exclu de plusieurs de ces régimes, et aux prélèvements sociaux, qui restent parfois dus même quand l'impôt sur le revenu est exonéré. Pour le reste (taux d'imposition des plus-values à long terme, prélèvements sociaux, cotisations éventuelles, durée qui sépare court et long terme), demandez un chiffrage complet à la date de la vente : ces règles peuvent changer à chaque loi de finances.
           </p>
           <p>
-            Si l'activité est exercée en société à l'impôt sur les sociétés, la logique est différente : la cession des titres relève d'autres règles. Voir <LienPL slug="societe-exercice-selarl-sasu-retraite" />.
+            Si vous exercez dans une société à l'impôt sur les sociétés, vous vendez des titres et d'autres règles s'appliquent. Voir <LienPL slug="societe-exercice-selarl-sasu-retraite" />.
           </p>
 
           <h2 id="retraite">Quelle exonération pour un départ à la retraite ?</h2>
@@ -87,45 +87,45 @@ export default function GuideTransmissionCabinet() {
             </li>
           </ul>
           <p>
-            Le départ à la retraite doit être une réalité : sa date dépend des conditions de la caisse (âge, trimestres) décrites dans <LienPL slug="cotisations-retraite-liberaux-regimes" />. Reprendre ensuite une activité n'est pas interdit dans tous les cas, mais doit être vérifié avec <LienPL slug="cumul-emploi-retraite-liberal" /> et avec l'administration fiscale avant de signer.
+            Vous devez réellement prendre votre retraite, à une date qui dépend des conditions de votre caisse (âge, trimestres) : voir <LienPL slug="cotisations-retraite-liberaux-regimes" />. Si vous comptez reprendre une activité ensuite, lisez <LienPL slug="cumul-emploi-retraite-liberal" /> et interrogez l'administration fiscale avant de signer.
           </p>
 
           <h2 id="calendrier">Quand préparer la cession de son cabinet ?</h2>
           <Reponse>
-            Il est prudent de commencer plusieurs années avant le départ envisagé. Ce délai permet de faire évaluer l'activité, de préparer la structure, de chercher et d'accompagner un repreneur, puis de caler la date de cession avec celle du départ en retraite, puisque l'exonération impose un délai de {r.delaiMois} mois entre les deux.
+            Plusieurs années avant votre départ. Il faut le temps de faire évaluer l'activité, de préparer la structure, de trouver un repreneur et de l'accompagner. Il faut ensuite caler la date de la vente sur celle de votre retraite, puisque l'exonération impose un délai de {r.delaiMois} mois entre les deux.
           </Reponse>
           <ul>
             <li><strong>Plusieurs années avant :</strong> faire un point sur ses droits à la retraite, l'évaluation de l'activité et les conditions d'exonération applicables.</li>
             <li><strong>Un à deux ans avant :</strong> chercher un repreneur ou un associé, organiser la présentation de la clientèle et la période de transition.</li>
             <li><strong>Autour de la cession :</strong> contrat, déclarations, date de liquidation de la retraite, dans la fenêtre de {r.delaiMois} mois.</li>
-            <li><strong>Après :</strong> placement du produit, gestion du revenu de transition, éventuel cumul.</li>
+            <li><strong>Après :</strong> placer l'argent, organiser ses revenus en attendant la pension, cumuler si on le souhaite.</li>
           </ul>
 
-          <h2 id="produit">Que faire du produit de la cession ?</h2>
+          <h2 id="produit">Que faire de l'argent de la vente ?</h2>
           <Reponse>
-            Le produit de la cession arrive en une fois et doit financer des revenus sur plusieurs décennies. Selon la situation, il peut alimenter une épargne de précaution, des enveloppes comme l'assurance-vie ou l'épargne retraite. Chaque support a des frais, une fiscalité de sortie, des risques dont la perte en capital, et une liquidité différente.
+            La somme arrive en une fois et doit durer plusieurs décennies. Gardez d'abord une réserve disponible, impôt de la vente compris, puis répartissez le reste, par exemple entre assurance-vie et épargne retraite. Ne placez pas tout le même jour sur les mêmes supports : chacun a ses frais, sa fiscalité et ses risques, dont la perte en capital.
           </Reponse>
           <p>
-            Le rôle de chaque enveloppe est détaillé dans <LienPL slug="assurance-vie-scpi-lmnp-liberaux" />. L'<Link to="/strategies/assurance-vie-retraite">assurance-vie pour la retraite</Link>, ses <Link to="/guide/risques-assurance-vie">risques</Link> et la <Link to="/strategies/decumulation">décumulation</Link> sont décrits sur le site. Dans tous les cas, l'horizon, le besoin de revenus et la tolérance au risque se définissent avant le choix des supports, pas après la vente.
+            Pour comparer les placements, voir <LienPL slug="assurance-vie-scpi-lmnp-liberaux" />. Lisez aussi nos pages sur l'<Link to="/strategies/assurance-vie-retraite">assurance-vie pour la retraite</Link>, ses <Link to="/guide/risques-assurance-vie">risques</Link>, et la <Link to="/strategies/decumulation">décumulation</Link>, c'est-à-dire la façon de puiser dans son épargne sans l'épuiser trop vite. Demandez-vous avant la vente de quels revenus vous aurez besoin et quel risque vous acceptez.
           </p>
           <p>
-            Pour préparer la cession avec une vision d'ensemble des droits à la retraite et de l'épargne, un <LienPL slug="offre-preparation-cession-cabinet">accompagnement à la préparation de la cession</LienPL> est décrit dans une page dédiée.
+            Si vous voulez préparer la vente et la retraite en même temps, voyez notre <LienPL slug="offre-preparation-cession-cabinet">accompagnement à la préparation de la cession</LienPL>.
           </p>
 
           <h2 id="limites">La cession d'un cabinet peut-elle remplacer la retraite ?</h2>
           <Reponse>
-            Rarement à elle seule. Le prix est incertain, versé en une fois, et la fiscalité peut en réduire le montant disponible, alors qu'une retraite est un revenu régulier sur de longues années. Selon la situation, le produit de la cession complète la pension des caisses ; il ne garantit pas un revenu de remplacement.
+            Rarement à elle seule. Le prix est incertain, versé en une fois, et la fiscalité peut en réduire le montant disponible, alors qu'une retraite est un revenu régulier sur de longues années. Voyez cet argent comme un complément à la pension de votre caisse, et une bonne surprise si le prix est élevé.
           </Reponse>
           <p>
-            Pour retrouver l'ensemble des repères de l'espace, consultez le <Link to="/professions-liberales">hub des professions libérales</Link> ; pour situer l'écart entre pension et revenu d'activité, voir <Link to="/simulateur-retraite">le simulateur retraite</Link> et les repères de <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />. Il reste utile de construire une épargne retraite pendant l'activité, plutôt que de compter sur une vente future.
+            Continuez donc à épargner pendant votre activité, sans compter sur une vente future. Pour savoir combien il vous manquera, utilisez <Link to="/simulateur-retraite">le simulateur retraite</Link> et lisez <LienPL slug="pension-moyenne-taux-remplacement-liberaux" />. Tous nos guides pour les libéraux sont sur la page <Link to="/professions-liberales">professions libérales</Link>.
           </p>
 
           <ARetenir
             points={[
-              "La valeur d'un cabinet dépend d'un repreneur : elle n'est ni acquise ni garantie.",
+              "Un cabinet vaut ce qu'un repreneur accepte de payer, et parfois rien.",
               `Les exonérations de plus-value exigent chacune des conditions précises, dont ${ans} ans d'activité ; celle du départ à la retraite impose un délai de ${r.delaiMois} mois entre cession et retraite.`,
               "Les prélèvements sociaux peuvent rester dus malgré l'exonération d'impôt ; faire chiffrer sa situation par un expert-comptable.",
-              "Le produit de cession complète la retraite, il ne la remplace pas.",
+              "L'argent de la vente complète la retraite : épargnez aussi à côté.",
             ]}
           />
           <EncadreConformitePL />

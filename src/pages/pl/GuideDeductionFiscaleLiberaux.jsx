@@ -18,16 +18,14 @@ export default function GuideDeductionFiscaleLiberaux() {
     <>
       <EnTetePL
         h1={meta.h1 || meta.title}
-        sub="Un versement sur un PER peut réduire l'impôt de l'année. Reste à savoir dans quelle limite, avec quel report possible, et ce que coûte la sortie."
+        sub="Combien vous pouvez déduire en versant sur un PER, ce que devient le plafond non utilisé, et ce que vous paierez à la sortie."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
             Pour les versements de 2026, la règle générale du PER retient {pct(PER_PLAFOND.tauxRevenusActivite)} des revenus d'activité
             de 2025, limités à {PER_PLAFOND.multiplePassMaximum} PASS, avec un plafond compris entre {euros(plancher)} et {euros(maximum)}.
-            Les plafonds non utilisés sont reportables. La déduction diffère l'impôt sans l'effacer : il est dû à la sortie. Sources
-            officielles consultées en décembre 2026 ; les indépendants ont des règles particulières. Information générale, non personnalisée :
-            retrouvez l'ensemble de l'espace <a href="/professions-liberales">professions libérales</a>.
+            Les plafonds non utilisés sont reportables. L'impôt économisé n'est que reporté : il est dû à la sortie. Les indépendants ont des règles particulières, expliquées plus bas. Sources officielles consultées en décembre 2026. Information générale, non personnalisée ; tous nos guides sont sur la page <a href="/professions-liberales">professions libérales</a>.
           </EnBref>
           <Sommaire
             items={[
@@ -53,15 +51,12 @@ export default function GuideDeductionFiscaleLiberaux() {
 
           <h2 id="cotisations">Quelles cotisations retraite un libéral peut-il déduire ?</h2>
           <Reponse>
-            Deux familles existent. Les cotisations aux régimes obligatoires de sa caisse (base, complémentaire, selon la profession) viennent
-            réduire son bénéfice imposable : ce sont des charges sociales obligatoires, dont le traitement exact dépend du régime d'imposition (à confirmer avec son comptable). L'épargne retraite facultative, comme le PER, relève d'un
-            plafond distinct, calculé à partir du bénéfice de l'année précédente.
+            D'une part, les cotisations obligatoires de sa caisse (base, complémentaire, selon la profession), qui réduisent son bénéfice imposable ; leur traitement exact dépend du régime d'imposition, à confirmer avec son comptable. D'autre part, l'épargne retraite facultative, comme le PER, dans la limite d'un plafond distinct, calculé à partir du bénéfice de l'année précédente.
           </Reponse>
           <p>
-            Les montants et la nature des cotisations obligatoires varient d'une caisse à l'autre : ils sont présentés dans{" "}
-            <LienPL slug="cotisations-retraite-liberaux-regimes" />, et pour une profession donnée dans{" "}
-            <LienPL slug="medecins-retraite-carmf" /> par exemple. Le contrat Madelin n'est plus commercialisé depuis le 1er octobre 2020 ;
-            la comparaison avec le PER figure dans <LienPL slug="per-madelin-liberaux" />. Les cotisations d'épargne retraite déduites
+            Les cotisations obligatoires varient d'une caisse à l'autre : voir{" "}
+            <LienPL slug="cotisations-retraite-liberaux-regimes" />, ou le guide de votre profession, par exemple{" "}
+<LienPL slug="medecins-retraite-carmf" />. Le contrat Madelin n'est plus commercialisé depuis le 1er octobre 2020 ; nous le comparons au PER dans <LienPL slug="per-madelin-liberaux" />. Les cotisations d'épargne retraite déduites
             du bénéfice entrent dans le calcul du plafond disponible de l'année suivante, selon le BOFiP.
           </p>
 
@@ -72,7 +67,7 @@ export default function GuideDeductionFiscaleLiberaux() {
             ont des règles particulières sur le bénéfice retenu.
           </Reponse>
           <Tableau
-            legende={`Plafond de déduction, versements de 2026 — règle générale, PASS 2025 (${euros(PER_PLAFOND.pass2025)})`}
+            legende={`Plafond de déduction, versements de 2026 : règle générale, PASS 2025 (${euros(PER_PLAFOND.pass2025)})`}
             colonnes={["Élément", "Règle", "Montant"]}
             lignes={[
               ["Plancher", `${PER_PLAFOND.tauxPlancherPass} % du PASS de l'année précédente`, euros(plancher)],
@@ -85,12 +80,9 @@ export default function GuideDeductionFiscaleLiberaux() {
             bénéfice imposable de l'année précédente, après déduction des cotisations visées à l'article 154 bis du CGI, et que les
             cotisations d'épargne retraite déjà déduites du bénéfice viennent en diminution du plafond disponible. Le CGI prévoit en outre,
             pour les indépendants, une composante supplémentaire de plafond sur la fraction du bénéfice comprise entre 1 et 8 PASS
-            (article 154 bis, BOFiP 1098-PGP) : son taux et son assiette ne sont pas reproduits ici et se lisent dans la notice annuelle
-            de l'administration. Une option permet aussi de déduire certains versements du bénéfice professionnel plutôt que du revenu global. Ces règles sont techniques : le plafond
-            personnalisé figure sur l'avis d'impôt, et un calcul sur le cas réel reste nécessaire. Le versement de fin d'année est détaillé
-            dans <a href="/guide/plafond-per-versement-avant-31-decembre-2026">le guide sur le plafond PER 2026</a>. Côté déclaration, le montant
+            (article 154 bis, BOFiP 1098-PGP) : son taux et son assiette sont dans la notice annuelle de l'administration. Une option permet aussi de déduire certains versements du bénéfice professionnel plutôt que du revenu global. Tout cela est technique : partez du plafond indiqué sur votre avis d'impôt et faites vérifier le calcul par votre comptable. Si vous versez en fin d'année, lisez <a href="/guide/plafond-per-versement-avant-31-decembre-2026">le guide sur le plafond PER 2026</a>. Côté déclaration, le montant
             déduit se reporte dans les cases dédiées de la déclaration de revenus (la numérotation change d'une année sur l'autre, voir la
-            notice) et, pour l'option « bénéfice professionnel », dans la déclaration de résultats ; la démarche pas à pas est décrite dans
+            notice) et, pour l'option « bénéfice professionnel », dans la déclaration de résultats ; suivez pas à pas
             <a href="/guide/declarer-versements-per-impots-case-6ns"> notre guide sur la case 6NS</a>.
           </p>
 
@@ -101,19 +93,16 @@ export default function GuideDeductionFiscaleLiberaux() {
             récent, selon service-public.gouv.fr.
           </Reponse>
           <p>
-            Ce mécanisme intéresse les libéraux dont les revenus varient d'une année à l'autre : une année de revenus modestes laisse
-            parfois du plafond disponible pour une année plus favorable. Le report ne crée aucun droit à rendement et n'oblige à aucun
-            versement. Les couples mariés ou pacsés peuvent, sur demande, mutualiser leur plafond (BOFiP BOI-IR-BASE-20-50-30, que nous citons d'après le BOFiP 1124 et que nous vous invitons à lire dans sa version en vigueur).
+            C'est précieux quand vos revenus varient d'une année à l'autre : ne versez rien une année faible, et utilisez le plafond resté libre l'année où votre tranche d'imposition grimpe. Les couples mariés ou pacsés peuvent, sur demande, mutualiser leur plafond (BOFiP BOI-IR-BASE-20-50-30, cité d'après le BOFiP 1124 ; lisez la version en vigueur).
           </p>
 
           <h2 id="tmi">Quelle économie d'impôt apporte un versement, selon la TMI ?</h2>
           <Reponse>
             Un versement déductible réduit l'impôt à hauteur de son montant multiplié par la tranche marginale d'imposition. À 30 %, 8 000 euros
-            déduits économisent environ 2 400 euros d'impôt. Cette économie est un report : le capital sera imposé à la sortie, à une
-            tranche qu'on ne connaît pas d'avance.
+            déduits économisent environ 2 400 euros d'impôt. Mais le capital sera imposé à la sortie, à une tranche qu'on ne connaît pas d'avance : vous êtes gagnant si elle est plus basse qu'aujourd'hui.
           </Reponse>
           <Tableau
-            legende="Illustration pédagogique (hypothèses de décembre 2026), pas une projection : hypothèses de profil, hors prélèvements sociaux et gains"
+            legende="Exemple fictif (décembre 2026), pas une projection ; hors prélèvements sociaux et gains"
             colonnes={["Hypothèse", "Valeur"]}
             lignes={[
               ["Revenu d'activité retenu (année précédente)", euros(C.exempleRevenuRetenu)],
@@ -124,9 +113,7 @@ export default function GuideDeductionFiscaleLiberaux() {
             ]}
           />
           <p>
-            L'exemple suppose une TMI plus basse à la retraite ; si elle est identique ou plus haute, l'écart disparaît. La déduction
-            ne dit rien de la performance du contrat, qui peut perdre du capital selon les supports, ni de ses frais. Pour comparer les
-            enveloppes, voir <LienPL slug="comparatif-per-assurance-vie-scpi-liberaux" />. Les tranches du barème possibles sont{" "}
+            L'exemple suppose une TMI plus basse à la retraite ; si elle est identique ou plus haute, l'écart disparaît. Regardez aussi le contrat lui-même : des frais élevés ou de mauvais supports, qui peuvent perdre du capital, effacent vite l'avantage fiscal. Pour comparer avec d'autres placements, voir <LienPL slug="comparatif-per-assurance-vie-scpi-liberaux" />. Les tranches du barème sont{" "}
             {FISCALITE.tmiOptions.map((t) => `${t} %`).join(", ")}.
           </p>
 
@@ -137,7 +124,7 @@ export default function GuideDeductionFiscaleLiberaux() {
             non déduits ressortent sans impôt, seuls les gains étant taxés.
           </Reponse>
           <Tableau
-            legende="Fiscalité de sortie du PER — source : service-public.gouv.fr, fiche F34982 (vérifiée le 12 octobre 2026)"
+            legende="Fiscalité de sortie du PER (source : service-public.gouv.fr, fiche F34982, vérifiée le 12 octobre 2026)"
             colonnes={["Mode de sortie", "Versements déduits", "Versements non déduits"]}
             lignes={[
               ["Capital", "Versements : barème de l'IR sans abattement de 10 %. Gains : prélèvement forfaitaire", "Versements : exonérés. Gains : prélèvement forfaitaire"],
@@ -159,16 +146,14 @@ export default function GuideDeductionFiscaleLiberaux() {
             rémunération et les dividendes ne suivent pas les mêmes règles.
           </Reponse>
           <p>
-            Le choix entre rémunération et dividendes modifie l'assiette retenue, les cotisations et les droits à retraite : ce sujet est
-            traité dans <LienPL slug="societe-exercice-selarl-sasu-retraite" />. Comme la législation fiscale évolue, les plafonds et règles
-            doivent être revérifiés chaque année sur les sources officielles.
+            En société, vous payer en dividendes plutôt qu'en rémunération réduit ce que vous pouvez déduire, vos cotisations et vos droits à la retraite : voir <LienPL slug="societe-exercice-selarl-sasu-retraite" />. Les plafonds changent tous les ans : revérifiez-les avant chaque versement de fin d'année.
           </p>
 
           <ARetenir
             points={[
               `Plafond de déduction des versements de 2026 (règle générale) : de ${euros(plancher)} à ${euros(maximum)}, calculé sur les revenus de 2025.`,
               "Les plafonds non utilisés se reportent sur 3 ans (2024 et 2025) puis 5 ans (à partir de 2026).",
-              "La déduction diffère l'impôt : le capital issu de versements déduits est imposé à la sortie, et aucun rendement n'est garanti.",
+              "L'impôt est reporté : le capital issu de versements déduits est imposé à la sortie, et aucun rendement n'est garanti.",
             ]}
           />
           <EncadreConformitePL />
