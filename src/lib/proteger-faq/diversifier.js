@@ -21,23 +21,23 @@ export const CALC = { D, PD, PA, SCENARIOS };
 export const FAQ = [
   {
     q: "Combien de contrats d'assurance-vie peut-on avoir ?",
-    a: "Autant qu'on le souhaite, à notre connaissance : aucune règle générale n'en fixe le nombre. Ce qui freine, ce sont les frais propres à chaque contrat, les démarches et les clauses bénéficiaires à tenir à jour une par une. Côté garantie, un contrat de plus n'apporte un plafond supplémentaire que s'il est ouvert chez un autre assureur.",
+    a: "Autant qu'on le souhaite, à notre connaissance : aucune règle générale n'en fixe le nombre. Mais chaque contrat a ses frais, ses démarches et sa clause bénéficiaire à tenir à jour. Côté garantie, un contrat de plus n'apporte un plafond supplémentaire que s'il est ouvert chez un autre assureur.",
   },
   {
     q: "Plusieurs contrats chez le même assureur multiplient-ils la garantie ?",
-    a: `Non. Selon le site du FGAP consulté en décembre 2026, le plafond de ${euros(PA)} s'apprécie par personne et par assureur défaillant, tous contrats confondus. Deux contrats chez le même assureur partagent donc un seul plafond. Seuls des contrats chez des assureurs distincts augmentent le montant couvert, avec les coûts et la complexité que cela suppose.`,
+    a: `Non. Selon le site du FGAP consulté en décembre 2026, le plafond de ${euros(PA)} s'apprécie par personne et par assureur défaillant, tous contrats confondus. Deux contrats chez le même assureur partagent donc un seul plafond. Pour augmenter le montant couvert, il faut des contrats chez des assureurs distincts, avec les frais et le suivi en plus.`,
   },
   {
     q: "Faut-il ouvrir plusieurs comptes bancaires pour dépasser 100 000 € ?",
-    a: `Selon le FGDR, la garantie des dépôts est de ${euros(PD)} par client et par établissement. Répartir des dépôts supérieurs à ce montant entre plusieurs établissements en augmente donc la part couverte. Ce n'est pas une obligation : cela dépend de votre situation, du risque que vous acceptez et de la gestion que vous souhaitez assumer.`,
+    a: `Selon le FGDR, la garantie des dépôts est de ${euros(PD)} par client et par établissement. Répartir des dépôts supérieurs à ce montant entre plusieurs établissements en augmente donc la part couverte. Rien ne vous y oblige : tout dépend du montant qui dépasse, du risque que vous acceptez et du nombre de comptes que vous voulez suivre.`,
   },
   {
     q: "Que veut dire diversifier son épargne ?",
-    a: "C'est éviter qu'un seul événement touche toute son épargne, en jouant sur quatre leviers : le choix des établissements, celui des enveloppes (assurance-vie, PEA, PER, livrets), la combinaison de classes d'actifs (liquidités, fonds en euros, actions, immobilier) et la variété des marchés. Le risque de perte en capital ne disparaît pas pour autant.",
+    a: "C'est éviter qu'un seul événement touche toute son épargne. On peut répartir entre plusieurs établissements, plusieurs contrats (assurance-vie, PEA, PER, livrets), plusieurs classes d'actifs (liquidités, fonds en euros, actions, immobilier) et plusieurs marchés. Le risque de perte en capital ne disparaît pas pour autant.",
   },
   {
     q: "Quelle répartition entre fonds en euros et unités de compte ?",
-    a: `Il n'existe pas de répartition valable pour tous. Notre page présente trois cas d'école, à exposition faible, intermédiaire et élevée aux marchés, uniquement pour illustrer l'écart de risque. Par exemple, ${pct(V7_PROTEGER.exempleRepartitions[0].fondsEuros)} en fonds en euros dans le cas à exposition faible. Ce n'est ni une allocation recommandée ni un profil d'investisseur : la répartition dépend de l'horizon, des besoins et de la tolérance à la baisse.`,
+    a: `Elle dépend de la date à laquelle vous aurez besoin de l'argent et de la baisse que vous pouvez supporter. Notre page compare trois exemples, à exposition faible, intermédiaire et élevée aux marchés. Le premier compte ${pct(V7_PROTEGER.exempleRepartitions[0].fondsEuros)} de fonds en euros. Aucun n'est une allocation recommandée ni un profil d'investisseur.`,
   },
   {
     q: "Deux banques du même groupe comptent-elles pour deux plafonds ?",
@@ -45,6 +45,6 @@ export const FAQ = [
   },
   {
     q: "Diversifier suffit-il à protéger son épargne ?",
-    a: "Non. La diversification répartit les risques sans les éliminer : une baisse générale des marchés peut toucher plusieurs supports à la fois, et l'inflation touche tous les placements prudents. Les plafonds de garantie ne couvrent pas les pertes de marché. Elle se combine avec la connaissance des plafonds, des frais, des délais de disponibilité et des règles fiscales.",
+    a: "Non. La diversification répartit les risques sans les éliminer : une baisse générale des marchés peut toucher plusieurs supports à la fois, et l'inflation touche tous les placements prudents. Les plafonds de garantie ne couvrent pas les pertes de marché. Regardez donc aussi les frais, les délais pour récupérer l'argent et les règles fiscales.",
   },
 ];

@@ -55,7 +55,7 @@ export default function GuideAvGarantieRepartir() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · Assurance-vie et sécurité</span>
+          <span className="eyebrow">Assurance-vie</span>
           <h1>Assurance-vie : garantie et répartition entre contrats</h1>
           <p className="sub">
             Le plafond de la garantie en cas de défaillance de l'assureur, ce qu'il couvre (et ne
@@ -68,13 +68,15 @@ export default function GuideAvGarantieRepartir() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> si un assureur vie fait défaut, le fonds de garantie
-              des assurances de personnes (FGAP) intervient jusqu'à {euros(plafond)} par assuré et
-              par assureur, tous contrats confondus. Ce plafond est différent des {euros(depots)}{" "}
-              de la garantie des dépôts bancaires, et ne protège pas contre la baisse des marchés
-              sur les unités de compte. Répartir une somme importante entre plusieurs assureurs
-              peut réduire la part exposée à ce risque, mais multiplie les contrats, les frais et
-              les formalités. Le montant exact du plafond est à vérifier sur le site du FGAP.
+              <strong>L'essentiel :</strong> si un assureur vie fait défaut, le fonds de
+              garantie des assurances de personnes (FGAP) intervient
+              jusqu'à {euros(plafond)} par assuré et par assureur, tous contrats confondus. Ce
+              n'est pas la garantie des dépôts bancaires, dont le plafond est
+              de {euros(depots)}, et la baisse des marchés sur les unités de compte n'est pas
+              couverte. Au-delà de {euros(plafond)}, ouvrir un contrat chez un deuxième
+              assureur réduit la part exposée. En échange, vous avez plus de contrats, de
+              frais et de formalités à suivre. Le plafond exact est à vérifier sur le site du
+              FGAP.
             </p>
           </div>
 
@@ -82,54 +84,55 @@ export default function GuideAvGarantieRepartir() {
             <strong>Sommaire</strong>
             <ol>
               <li><a href="#fgap">Que garantit exactement le FGAP en assurance-vie ?</a></li>
-              <li><a href="#depots">Garantie des assurances ou garantie des dépôts : ne pas confondre</a></li>
+              <li><a href="#depots">Garantie des assurances et garantie des dépôts</a></li>
               <li><a href="#risques">Fonds euros, unités de compte : quels risques sont couverts ?</a></li>
               <li><a href="#exemple">Exemple : {euros(somme)} à placer en assurance-vie</a></li>
               <li><a href="#etapes">Comment répartir ses contrats ? Étapes</a></li>
-              <li><a href="#frais">Nombre de contrats et frais : le vrai coût de la répartition</a></li>
+              <li><a href="#frais">Ce que coûte la répartition</a></li>
               <li><a href="#transmission">Et la transmission ? L'abattement de {euros(abatt990)} par bénéficiaire</a></li>
-              <li><a href="#tableau">Répartir ou concentrer : quand ça vaut le coup</a></li>
+              <li><a href="#tableau">Répartir ou concentrer : dans quels cas</a></li>
               <li><a href="#pieges">Quels pièges éviter ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Par quoi commencer</a></li>
               <li><a href="#lire-aussi">Pour aller plus loin</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Prenons Hélène, 64 ans, qui vient de toucher le prix de la vente d'un bien et dispose
-            de {euros(somme)} à placer. Elle entend parler de « garantie à {euros(plafond)} » et de
-            « garantie à {euros(depots)} » sans savoir lesquelles s'appliquent à l'assurance-vie.
-            Faut-il ouvrir plusieurs contrats chez des assureurs différents ? Profil composite,
-            sans lien avec une personne réelle : sa question est classique, et ce guide y répond
-            en séparant ce qui est protégé de ce qui ne l'est pas.
+            Prenons un cas fictif. Hélène, 64 ans, vient de vendre un bien et dispose
+            de {euros(somme)} à placer. Elle entend parler de « garantie à {euros(plafond)} »
+            et de « garantie à {euros(depots)} » sans savoir laquelle s'applique à
+            l'assurance-vie. Doit-elle ouvrir plusieurs contrats chez des assureurs
+            différents ?
           </p>
           <p>
-            Il s'agit d'informations générales et non d'un conseil personnalisé : la répartition
-            adaptée dépend de votre situation. Pour la vue d'ensemble des risques d'un contrat,
-            voyez aussi{" "}
-            <a href="/guide/risques-assurance-vie">notre guide sur les risques de l'assurance-vie</a>.
+            La réponse dépend surtout de la somme placée sur le fonds en euros d'un même
+            assureur. Pour les autres risques d'un contrat,
+            voyez <a href="/guide/risques-assurance-vie">notre guide sur les risques de
+            l'assurance-vie</a>.
           </p>
 
           <h2 id="fgap">Que garantit exactement le FGAP en assurance-vie ?</h2>
           <p>
-            Le FGAP est un fonds de garantie qui indemnise les souscripteurs si leur assureur de
-            personnes devient défaillant. Il couvre jusqu'à {euros(plafond)} par assuré et par
-            assureur, tous contrats confondus : posséder trois contrats chez le même assureur
-            n'ouvre pas trois plafonds. {/* À VÉRIFIER : plafond distinct de 90 000 € pour certaines rentes (prévoyance décès, incapacité, invalidité) selon des sources secondaires ; périmètre exact à confirmer sur fgap.fr / Code des assurances R423-7 avant de le chiffrer */}Des règles distinctes peuvent s'appliquer à certains
-            produits (rentes, par exemple) ; ces points sont à vérifier sur le site du FGAP
-            (Code des assurances, art. L423-1 et suivants).
+            Le FGAP indemnise les souscripteurs si leur assureur de personnes devient
+            défaillant. Il couvre jusqu'à {euros(plafond)} par assuré et par assureur, tous
+            contrats confondus : posséder trois contrats chez le même assureur n'ouvre pas
+            trois plafonds.
+          </p>
+            {/* À VÉRIFIER : plafond distinct de 90 000 € pour certaines rentes (prévoyance décès, incapacité, invalidité) selon des sources secondaires ; périmètre exact à confirmer sur fgap.fr / Code des assurances R423-7 avant de le chiffrer */}
+          <p>
+            Des règles distinctes peuvent s'appliquer à certains produits, comme les rentes.
+            Vérifiez-les sur le site du FGAP (Code des assurances, art. L423-1 et suivants).
           </p>
           <p>
-            Ce mécanisme joue en cas de défaillance de l'assureur, événement exceptionnel que
-            les autorités de contrôle cherchent d'abord à traiter autrement (reprise du
-            portefeuille, par exemple). Il faut donc le voir comme un filet de sécurité, pas
-            comme le critère principal de choix d'un contrat. Un contrat ne vaut pas mieux
-            parce qu'il a un plafond ; la solidité de l'assureur reste le premier garde-fou.
+            La défaillance d'un assureur est un événement exceptionnel, que les autorités de
+            contrôle cherchent d'abord à traiter autrement, par exemple en faisant reprendre
+            ses contrats par un autre. Pour choisir un contrat, regardez donc d'abord la
+            solidité de l'assureur : le plafond de garantie est le même partout.
           </p>
 
-          <h2 id="depots">Garantie des assurances ou garantie des dépôts : ne pas confondre</h2>
+          <h2 id="depots">Garantie des assurances et garantie des dépôts</h2>
           <div className="table-scroll">
             <table>
               <thead>
@@ -159,47 +162,45 @@ export default function GuideAvGarantieRepartir() {
             </table>
           </div>
           <p>
-            Un contrat d'assurance-vie souscrit auprès d'une banque est un produit d'assurance :
-            la protection qui s'applique est celle des assurances de personnes, pas celle des
-            dépôts. Les plafonds, leur périmètre et leurs conditions sont fixés par les textes
-            et peuvent évoluer ; vérifiez-les sur les sites du FGAP et du FGDR avant toute
-            décision.
+            Une assurance-vie souscrite à la banque reste un produit d'assurance : c'est la
+            garantie des assurances de personnes qui s'applique. Les plafonds et leurs
+            conditions sont fixés par les textes et peuvent évoluer. Vérifiez-les sur les
+            sites du FGAP et du FGDR avant de décider.
           </p>
 
           <h2 id="risques">Fonds euros, unités de compte : quels risques sont couverts ?</h2>
           <p>
-            Sur un contrat, deux risques sont à distinguer : le risque de défaillance de
-            l'assureur, que le FGAP couvre jusqu'au plafond, et le risque de marché, que personne
-            ne garantit.
+            Un contrat comporte deux risques : la défaillance de l'assureur, que le FGAP
+            couvre jusqu'au plafond, et la baisse des marchés, que personne ne garantit.
           </p>
           <ul>
             <li>
               <strong>Fonds en euros.</strong> Le capital est en principe garanti par
-              l'assureur (hors frais de gestion), mais cette garantie vaut ce que vaut l'assureur.
-              Le FGAP joue en cas de défaillance.
+              l'assureur (hors frais de gestion), et cette garantie vaut ce que vaut
+              l'assureur. S'il fait défaut, le FGAP prend le relais, dans la limite du
+              plafond.
             </li>
             <li>
-              <strong>Unités de compte.</strong> Leur valeur fluctue et peut baisser : le
-              capital n'est pas garanti, la perte en capital est possible, et les performances
-              passées ne préjugent pas des performances futures. Le FGAP ne compense pas une
-              baisse de marché. Voir{" "}
-              <a href="/guide/assurance-vie-fonds-euros-ou-uc-a-55-ans">fonds euros ou unités de compte</a>.
+              <strong>Unités de compte.</strong> Leur valeur fluctue : le capital n'est pas
+              garanti et vous pouvez en perdre une partie. Le FGAP ne compense pas une baisse
+              de marché. Voir <a href="/guide/assurance-vie-fonds-euros-ou-uc-a-55-ans">fonds
+              euros ou unités de compte</a>.
             </li>
           </ul>
           <p>
-            Répartir entre assureurs ne réduit donc que le risque de défaillance de l'un d'eux,
-            pas celui des marchés : pour ce dernier, la diversification se fait au sein des
-            supports, pas entre les contrats.
+            Répartir entre assureurs ne réduit donc que le risque de défaillance de l'un
+            d'eux. Contre la baisse des marchés, c'est la diversification des supports à
+            l'intérieur de chaque contrat qui compte.
           </p>
 
           <h2 id="exemple">Exemple : {euros(somme)} à placer en assurance-vie</h2>
           <p>
-            Exemple illustratif : {euros(somme)} placés sur un contrat unique auprès d'un seul
-            assureur. Le plafond de {euros(plafond)} couvre {euros(couvertUnSeul)} ; le solde de{" "}
-            {euros(auDessusUnSeul)} dépasse le plafond en cas de défaillance. Les mêmes{" "}
-            {euros(somme)} répartis entre {nb} assureurs à parts égales représentent{" "}
-            {euros(partParAssureur)} par assureur, sous le plafond de {euros(plafond)} : soit{" "}
-            {euros(auDessusReparti)} au-dessus du plafond.
+            Si Hélène place {euros(somme)} sur un contrat unique, le plafond
+            de {euros(plafond)} couvre {euros(couvertUnSeul)}.
+            Les {euros(auDessusUnSeul)} restants dépassent le plafond en cas de défaillance.
+            Si elle répartit la même somme entre {nb} assureurs à parts égales, elle
+            a {euros(partParAssureur)} chez chacun, sous le plafond de {euros(plafond)},
+            et {euros(auDessusReparti)} au-dessus.
           </p>
           <div className="table-scroll">
             <table>
@@ -225,10 +226,9 @@ export default function GuideAvGarantieRepartir() {
             </table>
           </div>
           <p>
-            Il faut au minimum {assureursMini} assureurs pour que chaque part reste sous le
-            plafond pour {euros(somme)}. Cet exemple est une illustration arithmétique : il ne
-            dit pas qu'il faut répartir, ni qu'un risque de défaillance existe pour un assureur
-            donné. Il montre seulement ce qu'un plafond signifie en pratique.
+            Avec {euros(somme)}, il faut au minimum {assureursMini} assureurs pour que chaque
+            part reste sous le plafond. Le calcul est purement arithmétique : il ne dit pas
+            qu'un assureur donné risque de faire défaut, ni qu'il faut répartir à tout prix.
           </p>
 
           <h2 id="etapes">Comment répartir ses contrats ? Étapes</h2>
@@ -242,9 +242,9 @@ export default function GuideAvGarantieRepartir() {
               distribués par des banques ou courtiers différents peuvent dépendre du même assureur.
             </li>
             <li>
-              <strong>Définir ce que l'on cherche à protéger</strong> : la part en fonds en euros
-              est celle qui bénéficie de la garantie de l'assureur ; les unités de compte
-              relèvent d'un autre risque.
+              <strong>Définir ce que l'on cherche à protéger</strong> : la garantie de
+              l'assureur porte sur la part en fonds en euros. Les unités de compte relèvent
+              d'un autre risque.
             </li>
             <li>
               <strong>Comparer les frais totaux</strong> de chaque contrat avant de multiplier
@@ -252,7 +252,7 @@ export default function GuideAvGarantieRepartir() {
               ).
             </li>
             <li>
-              <strong>Ouvrir les contrats</strong> selon la démarche décrite dans{" "}
+              <strong>Ouvrir les contrats</strong> en suivant les étapes décrites dans{" "}
               <a href="/guide/comment-ouvrir-une-assurance-vie-etapes">comment ouvrir une assurance-vie</a>.
             </li>
             <li>
@@ -266,37 +266,37 @@ export default function GuideAvGarantieRepartir() {
             </li>
           </ol>
 
-          <h2 id="frais">Nombre de contrats et frais : le vrai coût de la répartition</h2>
+          <h2 id="frais">Ce que coûte la répartition</h2>
           <p>
-            Multiplier les contrats n'augmente pas forcément les frais proportionnels (les
-            pourcentages restent les mêmes), mais ajoute des coûts indirects : plusieurs notices
-            à lire, des clauses à tenir à jour, des déclarations à vérifier, parfois des frais
-            fixes ou des versements minimaux par contrat. Un contrat de plus est aussi un
-            contrat de plus à surveiller et à transmettre : un bénéficiaire qui découvre
-            plusieurs contrats doit les retrouver et les réclamer un à un.
+            Avoir plusieurs contrats n'augmente pas forcément les frais proportionnels,
+            puisque les pourcentages restent les mêmes. Il peut en revanche y avoir des frais
+            fixes ou des versements minimaux par contrat. Vous aurez aussi plusieurs notices à
+            lire, des clauses à tenir à jour et des déclarations à vérifier. À votre décès,
+            vos bénéficiaires devront retrouver chaque contrat et réclamer les capitaux un à
+            un.
           </p>
           <p>
-            Par ailleurs, répartir entre assureurs dilue l'ancienneté : chaque contrat
-            démarre à sa date de souscription, ce qui compte pour le délai d'ancienneté fiscale et l'abattement
-            (voir{" "}
-            <a href="/guide/assurance-vie-apres-8-ans-fiscalite-et-rente">l'assurance-vie après 8 ans</a>
-            ). Il faut donc arbitrer entre la sécurité apportée par la diversification des
-            assureurs et la simplicité de gestion.
+            Autre conséquence, l'ancienneté : chaque contrat démarre à sa date de
+            souscription, qui compte pour le délai fiscal et l'abattement
+            (voir <a href="/guide/assurance-vie-apres-8-ans-fiscalite-et-rente">l'assurance-vie
+            après 8 ans</a>). Un contrat ouvert aujourd'hui pour répartir n'a donc pas
+            l'ancienneté du premier.
           </p>
 
           <h2 id="transmission">Et la transmission ? L'abattement de {euros(abatt990)} par bénéficiaire</h2>
           <p>
-            Pour les primes versées avant 70 ans, un abattement de {euros(abatt990)} s'applique en
-            principe par bénéficiaire sur l'ensemble des capitaux décès qu'il reçoit des contrats
-            du défunt (CGI, art. 990 I, à vérifier). Cet abattement est donc lié au nombre de
-            bénéficiaires, et non au nombre de contrats : ouvrir plusieurs contrats ne multiplie
-            pas l'abattement pour un même bénéficiaire. Pour le détail, voyez{" "}
-            <a href="/guide/clause-beneficiaire-assurance-vie-comment-la-rediger">notre guide sur la clause bénéficiaire</a>{" "}
-            et{" "}
-            <a href="/guide/assurance-vie-apres-70-ans-fiscalite-succession">celui sur l'assurance-vie après 70 ans</a>.
+            Pour les primes versées avant 70 ans, un abattement
+            de {euros(abatt990)} s'applique en principe par bénéficiaire, sur l'ensemble des
+            capitaux décès qu'il reçoit des contrats du défunt (CGI, art. 990 I, à vérifier).
+            Ouvrir plusieurs contrats ne multiplie donc pas l'abattement d'un même
+            bénéficiaire. Pour le détail,
+            voyez <a href="/guide/clause-beneficiaire-assurance-vie-comment-la-rediger">notre
+            guide sur la clause
+            bénéficiaire</a> et <a href="/guide/assurance-vie-apres-70-ans-fiscalite-succession">celui
+            sur l'assurance-vie après 70 ans</a>.
           </p>
 
-          <h2 id="tableau">Répartir ou concentrer : quand ça vaut le coup</h2>
+          <h2 id="tableau">Répartir ou concentrer : dans quels cas</h2>
           <div className="table-scroll">
             <table>
               <thead>
@@ -311,7 +311,7 @@ export default function GuideAvGarantieRepartir() {
                   <td>Votre encours reste sous {euros(plafond)} chez chaque assureur</td>
                 </tr>
                 <tr>
-                  <td>La tranquillité face au risque de défaillance est prioritaire pour vous</td>
+                  <td>Une défaillance de l'assureur vous inquiète plus que des contrats à suivre</td>
                   <td>Vous privilégiez la simplicité et le suivi d'un seul contrat</td>
                 </tr>
                 <tr>
@@ -341,16 +341,16 @@ export default function GuideAvGarantieRepartir() {
               multiplier le plafond.
             </li>
             <li>
-              <strong>Choisir un contrat uniquement pour sa « garantie »</strong>, sans regarder
-              les frais, les supports et la solidité de l'assureur.
+              <strong>Choisir un contrat pour sa « garantie »</strong> sans regarder les
+              frais, les supports et la solidité de l'assureur.
             </li>
             <li>
-              <strong>Éparpiller sans suivi</strong> : des contrats oubliés, des clauses
-              obsolètes.
+              <strong>Éparpiller sans suivi</strong> : on finit avec des contrats oubliés et
+              des clauses obsolètes.
             </li>
             <li>
-              <strong>Ne plus vérifier le plafond</strong> : il peut évoluer, d'où l'intérêt de
-              consulter le site du FGAP.
+              <strong>Se fier à un plafond lu il y a longtemps</strong> : il peut évoluer,
+              consultez le site du FGAP.
             </li>
           </ul>
 
@@ -358,9 +358,9 @@ export default function GuideAvGarantieRepartir() {
 
           <h3>Mon assurance-vie est-elle garantie à {euros(plafond)} ?</h3>
           <p>
-            Elle est couverte par le FGAP jusqu'à {euros(plafond)} par assuré et par assureur en
-            cas de défaillance de l'assureur, selon le plafond en vigueur à vérifier sur le site
-            du fonds. Cette garantie ne couvre pas la baisse de valeur des unités de compte.
+            Oui, par le FGAP, jusqu'à {euros(plafond)} par assuré et par assureur, si
+            l'assureur fait défaut (plafond en vigueur à vérifier sur le site du fonds). Cette
+            garantie ne couvre pas la baisse de valeur des unités de compte.
           </p>
 
           <h3>La garantie de {euros(depots)} s'applique-t-elle à l'assurance-vie ?</h3>
@@ -372,10 +372,11 @@ export default function GuideAvGarantieRepartir() {
 
           <h3>Que faire pour {euros(somme)} à placer en assurance-vie ?</h3>
           <p>
-            Il n'y a pas de réponse unique. Sur cette somme, un seul assureur dépasserait le
-            plafond de {euros(plafond)} d'environ {euros(auDessusUnSeul)} ; répartir sur {nb}{" "}
-            assureurs reste sous ce plafond mais ajoute des contrats à suivre. La décision
-            dépend de l'objectif, de l'horizon, des frais et de votre goût pour la simplicité.
+            Avec un seul assureur, vous dépassez le plafond
+            de {euros(plafond)} d'environ {euros(auDessusUnSeul)}. Avec {nb} assureurs, vous
+            restez en dessous, mais vous avez plus de contrats à suivre. Répartir se justifie
+            surtout si la plus grande partie va sur le fonds en euros et si les contrats ont
+            des frais comparables.
           </p>
 
           <h3>Deux contrats chez le même assureur ouvrent-ils deux plafonds ?</h3>
@@ -386,45 +387,43 @@ export default function GuideAvGarantieRepartir() {
           <h3>Les unités de compte sont-elles protégées ?</h3>
           <p>
             Pas contre les marchés : leur valeur peut baisser et le capital n'est pas garanti.
-            La garantie intervient seulement si l'assureur est défaillant, dans les limites du
-            plafond et des règles du FGAP.
+            Le FGAP intervient seulement si l'assureur est défaillant, dans les limites du
+            plafond et de ses règles.
           </p>
 
           <h3>Faut-il plusieurs contrats pour réduire le risque ?</h3>
           <p>
-            Cela réduit l'exposition à un assureur donné mais pas aux marchés. Le gain de
-            sécurité doit être comparé aux frais et à la charge de gestion supplémentaires.
+            Cela réduit votre exposition à un assureur donné, mais pas aux marchés. Comparez
+            ce gain de sécurité aux frais et au suivi supplémentaires.
           </p>
 
           <h3>Combien de contrats d'assurance-vie peut-on avoir ?</h3>
           <p>
-            Aucune limite légale. Veillez toutefois à garder un suivi clair : clauses à jour,
-            relevés, frais, assureur de chaque contrat.
+            Autant que vous voulez : il n'y a aucune limite légale. Gardez simplement la liste
+            des contrats, avec l'assureur, les frais, les relevés et la clause de chacun.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Par quoi commencer</h2>
           <p>
-            La garantie à {euros(plafond)} répond à un risque précis et rare : la défaillance de
-            l'assureur. Elle ne protège ni des marchés, ni d'un mauvais choix de contrat, et ne
-            doit pas être confondue avec les {euros(depots)} des dépôts bancaires. Pour{" "}
-            {euros(somme)} à placer, l'arithmétique montre que répartir réduit la part au-dessus
-            du plafond, mais ce gain a un prix en simplicité et en suivi. Beaucoup d'épargnants
-            jugent préférable de vérifier d'abord la solidité de l'assureur et les frais,
-            puis de répartir s'ils estiment le jeu en valoir la chandelle.
+            Pour {euros(somme)}, commencez par vérifier la solidité de l'assureur et les frais
+            du contrat. Si la part en fonds en euros dépasse nettement {euros(plafond)} et que
+            ce risque vous préoccupe, ouvrez un contrat chez un deuxième assureur aux frais
+            comparables. En dessous, un seul contrat bien choisi est plus simple à suivre.
           </p>
           <p>
-            Pour poursuivre : la question des frais est traitée dans{" "}
-            <a href="/guide/combien-coute-une-assurance-vie">le prix d'une assurance-vie</a>, celle
-            du transfert dans{" "}
-            <a href="/guide/transferer-assurance-vie-sans-perdre-anteriorite">transférer son assurance-vie</a>
-            , et celle de l'intérêt d'un contrat de droit luxembourgeois dans{" "}
-            <a href="/guide/assurance-vie-luxembourgeoise">notre présentation neutre</a> (site
-            partenaire du réseau :{" "}
-            <a href="https://assurancevie.lu" target="_blank" rel="noopener noreferrer">assurancevie.lu</a>
-            ). Le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet de
-            situer cette question dans votre stratégie globale, et le guide{" "}
-            <a href="/guide/investir-100000-euros-pour-la-retraite">investir 100 000 € pour la retraite</a>{" "}
-            traite l'allocation entre enveloppes.
+            Sur les frais, lisez <a href="/guide/combien-coute-une-assurance-vie">le prix
+            d'une assurance-vie</a>. Si vous voulez déplacer un contrat existant, voyez
+            comment <a href="/guide/transferer-assurance-vie-sans-perdre-anteriorite">transférer
+            son assurance-vie</a>. Le Luxembourg protège les souscripteurs autrement : nous
+            l'expliquons dans <a href="/guide/assurance-vie-luxembourgeoise">notre guide de
+            l'assurance-vie luxembourgeoise</a> (site partenaire du
+            réseau : <a href="https://assurancevie.lu" target="_blank" rel="noopener noreferrer">assurancevie.lu</a>).
+          </p>
+          <p>
+            Pour répartir la somme entre plusieurs types de placements,
+            lisez <a href="/guide/investir-100000-euros-pour-la-retraite">investir 100 000 €
+            pour la retraite</a>, ou parlons-en lors du <a href="/bilan-retraite">bilan
+            retraite gratuit de 15 minutes</a>.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
@@ -452,19 +451,24 @@ export default function GuideAvGarantieRepartir() {
             <p>
               Cette analyse est générale et ne constitue pas un conseil personnalisé. Les
               plafonds de garantie sont cités en l'état des textes en {V3_AVA_GARANTIE.maj} et
-              peuvent évoluer : seuls les sites du FGAP et du FGDR font foi. Le profil d'Hélène et
-              les montants de l'exemple sont des illustrations pédagogiques. Les supports en
-              unités de compte présentent un risque de perte en capital.
+              peuvent évoluer : seuls les sites du FGAP et du FGDR font foi. Les supports en
+              unités de compte présentent un risque de perte en capital, et les performances
+              passées ne préjugent pas des performances futures.
             </p>
           </div>
           <p>
-            Pour prolonger cette lecture : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a>, le <a href="/simulateur-retraite">simulateur de retraite</a> pour chiffrer un ordre de grandeur selon vos propres hypothèses et les espaces dédiés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+            À lire aussi : le <a href="/retraite-par-capitalisation">panorama de la retraite
+            par capitalisation</a>, le <a href="/simulateur-retraite">simulateur de
+            retraite</a> pour tester vos propres hypothèses, et les pages consacrées
+            aux <a href="/salaries">salariés</a>,
+            aux <a href="/independants">indépendants</a> et
+            aux <a href="/professions-liberales">professions libérales</a>.
           </p>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="La garantie protège d'une défaillance, pas d'un mauvais choix de contrat." />
+      <CtaBanner title="Un ou plusieurs contrats ? Regardons vos montants et vos frais." />
     </>
   );
 }

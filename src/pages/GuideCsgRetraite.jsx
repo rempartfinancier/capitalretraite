@@ -57,12 +57,12 @@ export default function GuideCsgRetraite() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · Fiscalité de la retraite</span>
+          <span className="eyebrow">Fiscalité de la retraite</span>
           <h1>CSG sur la retraite : quel taux selon votre revenu fiscal ?</h1>
           <p className="sub">
-            Exonéré, {pc(C.reduit.csg)}, {pc(C.median.csg)} ou {pc(C.normal.csg)} : comment le taux
-            est choisi, comment le lire sur son avis d'imposition et ce qui se passe quand on
-            franchit un seuil. Mis à jour le {C.maj}.
+            Exonéré, {pc(C.reduit.csg)}, {pc(C.median.csg)} ou {pc(C.normal.csg)} : comment votre taux
+            est fixé, où trouver le revenu qui sert de référence et ce qui change quand vous
+            franchissez un seuil. Mis à jour le {C.maj}.
           </p>
         </div>
       </section>
@@ -70,15 +70,15 @@ export default function GuideCsgRetraite() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> le taux de CSG appliqué à votre pension ne dépend pas
-              de son montant mais du revenu fiscal de référence (RFR) de votre foyer d'il y a deux
-              ans (en 2026, le RFR 2024, qui figure sur l'avis d'imposition reçu en 2025). Quatre niveaux existent : taux zéro, taux
-              réduit ({pc(C.reduit.csg)}), taux médian ({pc(C.median.csg)}) et taux normal (
-              {pc(C.normal.csg)}), auxquels s'ajoutent la CRDS ({pc(C.median.crds)}) et, selon le
-              cas, la Casa ({pc(C.median.casa)}). Pour une personne seule, les seuils de la fiche
-              officielle sont de {euros(S.zero)}, {euros(S.reduit)} et {euros(S.median)} (revenu
-              fiscal de référence 2024). Le premier réflexe en cas de doute : comparer le RFR de
-              votre avis d'imposition avec ces seuils, puis le taux de votre relevé de pension.
+              <strong>L'essentiel :</strong> le taux de CSG appliqué à votre pension est fixé d'après
+              le revenu fiscal de référence (RFR) de votre foyer d'il y a deux ans. En 2026, on
+              regarde donc le RFR 2024, qui figure sur l'avis d'imposition reçu en 2025. Il existe
+              quatre niveaux : taux zéro, taux réduit ({pc(C.reduit.csg)}), taux médian (
+              {pc(C.median.csg)}) et taux normal ({pc(C.normal.csg)}). S'y ajoutent la CRDS (
+              {pc(C.median.crds)}) et, selon le cas, la Casa ({pc(C.median.casa)}). Pour une
+              personne seule, les seuils officiels sont de {euros(S.zero)}, {euros(S.reduit)}{" "}
+              et {euros(S.median)}. En cas de doute, comparez-les au RFR de votre avis, puis
+              regardez le taux inscrit sur votre relevé de pension.
             </p>
           </div>
 
@@ -93,34 +93,32 @@ export default function GuideCsgRetraite() {
               <li><a href="#exemple">Exemple chiffré : l'effet d'un changement de taux</a></li>
               <li><a href="#erreur">Que faire si le taux appliqué semble faux ?</a></li>
               <li><a href="#pieges">Quels pièges éviter ?</a></li>
-              <li><a href="#quand">Quand agir, quand attendre ?</a></li>
+              <li><a href="#quand">Faut-il réagir ou attendre ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Avant une vente ou un retrait important</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Gérard et Martine, un couple de retraités (cas composite, sans lien avec une situation
-            réelle), ouvrent leur relevé de pension de décembre. Le prélèvement a augmenté de
-            quelques dizaines d'euros par mois alors que la pension n'a pas bougé. Le courrier de
-            la caisse évoque « un changement de taux de CSG ». Ils se demandent si c'est normal, si
-            ce taux est définitif, et si leur revenu fiscal de référence, qui a monté après la vente
-            d'un bien, y est pour quelque chose.
+            Gérard et Martine, un couple fictif de retraités, ouvrent leur relevé de pension de
+            décembre. Le prélèvement a augmenté de quelques dizaines d'euros par mois alors que la
+            pension n'a pas bougé. Le courrier de la caisse évoque « un changement de taux de
+            CSG ». Or ils ont vendu un bien, et leur revenu fiscal de référence a monté. Est-ce la
+            cause, et ce taux est-il définitif ?
           </p>
           <p>
-            Ce guide répond à cette situation précise : identifier son taux, comprendre pourquoi il
-            change et savoir quoi vérifier. Il ne traite pas de la déclaration de la pension
-            elle-même, vue dans notre guide sur{" "}
-            <a href="/guide/declarer-pension-de-retraite-impots-abattement">la déclaration de la pension de retraite</a>,
-            ni de la CSG sur les revenus du patrimoine, qui suit des règles différentes.
+            Nous expliquons ici comment trouver votre taux, pourquoi il change et quoi vérifier. Pour
+            remplir votre déclaration, lisez plutôt notre guide sur{" "}
+            <a href="/guide/declarer-pension-de-retraite-impots-abattement">la déclaration de la pension de retraite</a>.
+            La CSG sur les revenus du patrimoine suit d'autres règles et n'est pas traitée ici.
           </p>
 
           <h2 id="taux">Quels sont les taux de CSG, CRDS et Casa sur la retraite ?</h2>
           <p>
             Selon service-public.gouv.fr (fiche F2971, vérifiée le 1er décembre 2026), les
             prélèvements s'appliquent à la totalité de la pension, selon quatre niveaux. La CSG
-            comporte une part déductible du revenu imposable, ce qui atténue un peu le coût réel.
+            comporte une part déductible du revenu imposable, ce qui en réduit un peu le coût.
           </p>
           <div className="table-scroll">
             <table>
@@ -213,9 +211,8 @@ export default function GuideCsgRetraite() {
             </table>
           </div>
           <p>
-            Ces seuils sont révisés chaque année : relisez la fiche avant de vous appuyer sur un
-            chiffre. Le taux est apprécié pour le foyer fiscal, sur son RFR, et non pour chaque
-            retraité pris isolément.
+            Ces seuils sont révisés chaque année. Le taux est fixé pour tout le foyer fiscal, à partir
+            de son RFR : deux conjoints ont donc le même.
           </p>
 
           <h2 id="etapes">Comment vérifier son taux, étape par étape ?</h2>
@@ -243,17 +240,16 @@ export default function GuideCsgRetraite() {
 
           <h2 id="avis">Comment lire son avis d'imposition ?</h2>
           <p>
-            Le revenu fiscal de référence est mentionné dans l'encadré récapitulatif de l'avis,
-            avec le nombre de parts. Il ne se confond ni avec le revenu net imposable (après
-            abattement sur les pensions) ni avec l'impôt à payer : il réintègre
-            certains revenus exonérés ou taxés à un taux forfaitaire. Les plus-values, les revenus
-            de placement à taux forfaitaire ou certains rachats peuvent donc le faire monter sans
-            que la pension bouge.
+            Cherchez l'encadré récapitulatif : le revenu fiscal de référence y figure avec le nombre
+            de parts. Ne le confondez pas avec le revenu net imposable, calculé après abattement
+            sur les pensions. Le RFR peut être plus élevé, car il réintègre certains revenus
+            exonérés ou taxés à un taux forfaitaire. Une plus-value, des revenus de placement ou
+            certains rachats peuvent donc le faire monter sans que la pension bouge.
           </p>
           <ul>
             <li>
-              <strong>Un seul RFR pour le foyer :</strong> en couple, les deux revenus sont
-              additionnés ; les deux conjoints partagent le même taux de CSG.
+              <strong>Un seul RFR pour le foyer :</strong> en couple, les revenus des deux conjoints
+              sont additionnés.
             </li>
             <li>
               <strong>Un RFR ancien :</strong> le taux appliqué en 2026 repose sur l'avis de 2025 ;
@@ -271,9 +267,9 @@ export default function GuideCsgRetraite() {
             Selon la fiche F2971, le passage du taux réduit au taux médian ou normal ne s'applique
             que si le revenu fiscal de référence a dépassé le plafond du taux réduit pendant{" "}
             {C.anneesConsecutivesFranchissement} années consécutives. Cette règle de lissage évite
-            qu'un pic de revenus isolé fasse basculer durablement le retraité. Elle ne joue pas
-            à la baisse, et la fiche ne la mentionne pas pour les autres passages (du taux zéro
-            au taux réduit, du taux médian au taux normal) : relisez-la pour votre situation.
+            qu'un seul pic de revenus vous fasse changer de taux. Elle ne joue pas à la baisse, et la
+            fiche ne la mentionne pas pour les autres passages (du taux zéro au taux réduit, du
+            taux médian au taux normal).
           </p>
           <ul>
             <li>
@@ -290,18 +286,16 @@ export default function GuideCsgRetraite() {
             </li>
           </ul>
           <p>
-            Cette mécanique incite à regarder le RFR avant une opération qui le gonflerait, comme
-            une vente immobilière, un rachat d'assurance-vie ou la sortie d'un PER en capital :
-            voir notre guide sur{" "}
-            <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a> pour
-            comparer les enveloppes.
+            Regardez donc votre RFR avant une vente immobilière, un rachat d'assurance-vie ou la
+            sortie d'un PER en capital. Pour savoir sur quel placement prendre l'argent en
+            premier, lisez notre guide sur{" "}
+            <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a>.
           </p>
 
           <h2 id="exemple">Exemple chiffré : l'effet d'un changement de taux</h2>
           <div className="note">
             <p>
-              Les montants ci-dessous sont des hypothèses d'illustration, sans lien avec un cas
-              réel. Ils ne constituent ni une prévision ni un conseil personnalisé.
+              Exemple fictif, calculé avec les taux et les seuils présentés plus haut.
             </p>
           </div>
           <p>
@@ -343,22 +337,21 @@ export default function GuideCsgRetraite() {
             </table>
           </div>
           <p>
-            Lecture : le passage du taux médian au taux normal coûte {eur2(ecartAnnuel)} par an sur
-            cette pension ; le passage du taux réduit au taux médian en coûterait{" "}
-            {eur2(ecartReduitMedianAnnuel)}. Ces montants s'appliquent à la pension brute avant
-            l'impôt sur le revenu, dont la base est réduite de la part déductible de la CSG. Un
-            relèvement du RFR de quelques centaines d'euros au voisinage d'un seuil peut donc
-            coûter davantage que l'impôt supplémentaire correspondant, d'où l'intérêt de lisser
-            une opération importante sur plusieurs années.
+            Sur cette pension, passer du taux médian au taux normal coûte {eur2(ecartAnnuel)} par an.
+            Passer du taux réduit au taux médian en coûterait {eur2(ecartReduitMedianAnnuel)}. Ces
+            montants sont calculés avant l'impôt sur le revenu, dont la base est réduite de la
+            part déductible de la CSG. Près d'un seuil, quelques centaines d'euros de RFR en plus
+            peuvent donc coûter davantage que l'impôt supplémentaire correspondant. C'est une
+            bonne raison d'étaler une opération importante sur plusieurs années.
           </p>
 
           <h2 id="erreur">Que faire si le taux appliqué semble faux ?</h2>
           <p>
-            Les caisses reçoivent le niveau de taux de l'administration fiscale ; une erreur
-            peut venir d'un avis d'imposition mal pris en compte, d'un changement de situation
-            non transmis ou d'un revenu rectifié après coup. Les démarches se font auprès de la
-            caisse (Assurance retraite, Agirc-Arrco), avec l'avis d'imposition en main, et auprès du
-            centre des impôts en cas de rectification du RFR.
+            C'est l'administration fiscale qui transmet le niveau de taux aux caisses. L'erreur peut
+            venir d'un avis d'imposition mal pris en compte, d'un changement de situation non
+            transmis ou d'un revenu rectifié après coup. Adressez-vous à votre caisse (Assurance
+            retraite, Agirc-Arrco) avec votre avis d'imposition, et au centre des impôts si votre
+            RFR a été rectifié.
           </p>
           <ul>
             <li>Joindre l'avis d'imposition et le relevé de pension concerné.</li>
@@ -372,8 +365,8 @@ export default function GuideCsgRetraite() {
           <h2 id="pieges">Quels pièges éviter ?</h2>
           <ul>
             <li>
-              <strong>Confondre revenu imposable et revenu fiscal de référence.</strong> C'est le
-              RFR qui compte, pas la pension seule.
+              <strong>Confondre revenu imposable et revenu fiscal de référence.</strong> Seul le RFR
+              sert à fixer le taux.
             </li>
             <li>
               <strong>Ignorer l'effet d'une opération ponctuelle.</strong> Une plus-value ou un
@@ -389,11 +382,11 @@ export default function GuideCsgRetraite() {
             </li>
             <li>
               <strong>Attendre un effet immédiat.</strong> Le taux suit l'avis d'imposition avec
-              un décalage ; ne vous alarmez pas d'un écart de quelques mois.
+              un décalage : un écart de quelques mois est normal.
             </li>
           </ul>
 
-          <h2 id="quand">Quand agir, quand attendre ?</h2>
+          <h2 id="quand">Faut-il réagir ou attendre ?</h2>
           <div className="table-scroll">
             <table>
               <thead>
@@ -468,26 +461,25 @@ export default function GuideCsgRetraite() {
           <h3>Comment contester un taux de CSG retraite erroné ?</h3>
           <p>
             Contactez votre caisse avec l'avis d'imposition et le relevé de pension, et demandez
-            le niveau de taux transmis par l'administration fiscale. En cas de désaccord persistant,
-            la voie de la réclamation puis du médiateur reste ouverte.
+            le niveau de taux transmis par l'administration fiscale. Si le désaccord persiste, vous
+            pouvez déposer une réclamation, puis saisir le médiateur.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Avant une vente ou un retrait important</h2>
           <p>
-            Le taux de CSG sur une pension est moins une affaire de montant que d'historique de
-            revenus : il suit le RFR avec deux ans de décalage, et il se pilote dans une certaine
-            mesure. Une vente immobilière ou une sortie de PER en capital, mal calibrée, peut
-            coûter bien plus en CSG et en impôt que le gain attendu ; une opération étalée sur
-            plusieurs années est parfois plus neutre. C'est au cas par cas que cela se juge.
+            Vous avez une certaine prise sur ce taux, puisqu'il suit votre RFR avec deux ans de
+            décalage. Une vente immobilière ou une sortie de PER en capital mal calibrée peut
+            coûter bien plus en CSG et en impôt que le gain attendu. Si vous êtes proche d'un
+            seuil, calculez aussi ce que donnerait la même opération étalée sur plusieurs années :
+            elle est parfois moins coûteuse.
           </p>
           <p>
-            Pour mesurer l'effet global de ces prélèvements sur votre niveau de vie, le{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> pose un cadre, et{" "}
+            Le <a href="/simulateur-retraite">simulateur de retraite</a> vous aide à estimer vos
+            revenus, et{" "}
             <a href="/guide/preparer-sa-retraite-guide-complet">notre guide complet pour préparer sa retraite</a>{" "}
-            replace la fiscalité dans l'ensemble. Si vous voulez examiner l'impact d'une sortie
-            d'épargne sur votre RFR, le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet d'en
-            discuter avant d'agir.
+            traite le reste de la fiscalité. Vous prévoyez une sortie d'épargne et vous voulez en
+            mesurer l'effet sur votre RFR ? Parlons-en avant, lors d'un{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
@@ -512,23 +504,20 @@ export default function GuideCsgRetraite() {
 
           <div className="note">
             <p>
-              Cette analyse est générale et ne constitue pas un conseil personnalisé : le taux
-              applicable à votre pension est fixé à partir de votre situation fiscale par
-              l'administration. Les seuils et taux cités sont ceux de la fiche officielle consultée
-              en novembre 2026 ; ils sont révisés chaque année et sont à confirmer avant toute
-              décision. Les cas chiffrés sont des illustrations pédagogiques. Les placements
-              financiers présentent un risque de perte en capital ; les performances passées ne
-              préjugent pas des performances futures.
+              Cette analyse est générale et ne constitue pas un conseil personnalisé : c'est
+              l'administration qui fixe le taux applicable à votre pension. Les seuils et taux cités
+              sont ceux de la fiche officielle consultée en novembre 2026 ; ils sont révisés chaque
+              année, confirmez-les avant toute décision.
             </p>
           </div>
           <p>
-            Pour prolonger cette lecture : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a> et l'<a href="/salaries">espace salariés</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+            À lire aussi : le <a href="/retraite-par-capitalisation">guide de la retraite par capitalisation</a> et l'<a href="/salaries">espace salariés</a>.
           </p>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Le taux de CSG suit votre revenu fiscal : anticipez avant de sortir de l'épargne." />
+      <CtaBanner title="Une vente ou un gros retrait en vue ? Vérifiez d'abord l'effet sur votre CSG." />
     </>
   );
 }

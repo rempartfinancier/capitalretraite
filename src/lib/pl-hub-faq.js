@@ -2,11 +2,11 @@
 export const FAQ_PL_HUB = [
   {
     q: "Quelle caisse de retraite pour quelle profession libérale ?",
-    a: "Les professions libérales relèvent de la Caisse nationale d'assurance vieillesse des professions libérales (CNAVPL) pour le régime de base, via des sections professionnelles. Chaque profession a sa caisse : CARMF pour les médecins, CNBF pour les avocats, CARPIMKO pour les auxiliaires médicaux, CIPAV pour de nombreuses professions dont les architectes et les consultants. Nos guides détaillent chaque cas.",
+    a: "Les professions libérales relèvent de la Caisse nationale d'assurance vieillesse des professions libérales (CNAVPL) pour le régime de base, via des sections professionnelles. Chaque profession a sa caisse : CARMF pour les médecins, CNBF pour les avocats, CARPIMKO pour les auxiliaires médicaux, CIPAV pour de nombreuses professions dont les architectes et les consultants.",
   },
   {
     q: "La pension d'un libéral suffit-elle pour vivre à la retraite ?",
-    a: "Cela dépend de la profession, des revenus et de la durée de carrière : le taux de remplacement varie beaucoup d'une caisse à l'autre. Estimez votre pension à partir du relevé de carrière et des points acquis, puis mesurez l'écart avec le revenu souhaité avant de décider d'un complément par la capitalisation.",
+    a: "Il n'y a pas de réponse commune : la part du revenu remplacée varie beaucoup selon la caisse, les revenus et la durée de carrière. Estimez votre pension à partir de votre relevé de carrière et de vos points, puis comparez-la au revenu souhaité avant de décider d'épargner en plus.",
   },
   {
     q: "Le contrat Madelin existe-t-il encore ?",
@@ -14,14 +14,14 @@ export const FAQ_PL_HUB = [
   },
   {
     q: "Les versements retraite d'un libéral sont-ils déductibles ?",
-    a: "Les versements sur un PER individuel peuvent être déductibles du revenu imposable dans la limite d'un plafond qui dépend des revenus professionnels et du plafond annuel de la sécurité sociale. L'avantage fiscal réduit l'impôt à l'entrée mais impose la fiscalité de la sortie : il se mesure selon votre tranche marginale.",
+    a: "Les versements sur un PER individuel peuvent être déductibles du revenu imposable dans la limite d'un plafond qui dépend des revenus professionnels et du plafond annuel de la sécurité sociale. Vous payez moins d'impôt à l'entrée, mais la sortie est imposée. L'intérêt se mesure donc selon votre tranche marginale, aujourd'hui et à la retraite.",
   },
   {
     q: "Peut-on financer sa retraite avec la vente de son cabinet ?",
-    a: "La cession d'un cabinet ou d'une patientèle peut dégager un capital, mais son montant est incertain, dépend du marché et de la profession, et ne remplace pas une épargne retraite constituée au fil de la carrière. Elle se prépare plusieurs années à l'avance, avec ses effets fiscaux et ses conséquences sur les droits à pension.",
+    a: "En partie, peut-être. Le prix d'un cabinet ou d'une patientèle dépend du marché et de la profession, et personne ne peut le garantir à l'avance. Mieux vaut donc épargner aussi pendant la carrière. La vente se prépare plusieurs années avant le départ, car elle a des effets sur l'impôt et sur les droits à pension.",
   },
   {
     q: "Cet espace délivre-t-il un conseil personnalisé ?",
-    a: "Non. Les contenus sont pédagogiques et généraux, sans promesse de rendement. Un conseil personnalisé suppose l'étude de votre situation complète, dans le cadre d'un accompagnement formalisé par EXP Capital, cabinet immatriculé à l'ORIAS sous le numéro 25005915.",
+    a: "Non. Les contenus sont pédagogiques et généraux, sans promesse de rendement. Un conseil personnalisé suppose l'étude de votre situation complète, dans le cadre d'un accompagnement formalisé par EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915).",
   },
 ];

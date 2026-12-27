@@ -36,127 +36,116 @@ export default function GuideAvRapportePeu() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Article phare</span>
-          <h1>Pourquoi votre assurance-vie rapporte si peu — et comment le vérifier</h1>
+          <span className="eyebrow">Assurance-vie</span>
+          <h1>Pourquoi votre assurance-vie rapporte si peu, et comment le vérifier</h1>
         </div>
       </section>
       <section className="section">
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> une assurance-vie qui rapporte peu n'est presque
-              jamais un défaut de l'enveloppe elle-même, mais la conséquence de trois mécaniques
-              cumulées : un fonds en euros employé comme moteur de long terme alors qu'il est
-              conçu pour la sécurité, des frais empilés sur trois étages (entrée, gestion, supports)
-              qui totalisent couramment {pct(fraisBancaireAnnuel)} par an sur un contrat bancaire,
-              et une gestion pilotée standardisée qui ajoute sa propre couche sans toujours la
-              justifier. Ces trois paramètres se vérifient et se corrigent — c'est l'objet de
-              l'audit en cinq étapes plus bas.
+              <strong>L'essentiel :</strong> quand une assurance-vie rapporte peu, le problème vient
+              presque toujours de ce qu'elle contient et de ce qu'elle coûte. On retrouve trois
+              causes : trop de fonds en euros pour un projet à long terme, des frais prélevés à
+              trois niveaux (entrée, gestion, supports) qui totalisent
+              couramment {pct(fraisBancaireAnnuel)} par an sur un contrat bancaire, et une gestion
+              pilotée standardisée qui ajoute son propre coût. Tout cela se vérifie sur votre
+              relevé, en cinq étapes détaillées plus bas, et se corrige souvent sans fermer le
+              contrat.
             </p>
           </div>
           <p>
-            Votre contrat d'assurance-vie a peut-être dix ans, quinze ans. Vous avez versé avec
-            régularité, sans jamais rien faire d'imprudent — et pourtant, le relevé annuel affiche
-            une progression à peine perceptible. Première chose à savoir : ce n'est ni une
-            fatalité, ni, le plus souvent, une exception. C'est mécanique. Et ce qui est mécanique
-            s'explique, se vérifie et se corrige.
+            Votre contrat a peut-être dix ou quinze ans. Vous avez versé régulièrement, sans rien
+            faire d'imprudent, et pourtant le relevé annuel progresse à peine. C'est une situation
+            courante, et elle s'explique.
           </p>
           <p>
-            Cet article a été conçu pour être lu avant un rendez-vous, sans aucun prérequis : en
-            une vingtaine de minutes, il explique où va votre argent, pourquoi tant de contrats
-            produisent si peu, et comment auditer le vôtre pièce par pièce. Chaque terme technique
-            est défini au passage. Si vous arrivez au bout, vous aurez déjà fait l'essentiel du
-            diagnostic vous-même.
+            Cet article se lit en une vingtaine de minutes, sans connaissances préalables : les termes
+            techniques sont définis au passage. Il montre où va votre argent, pourquoi tant de
+            contrats produisent si peu, et comment examiner le vôtre. Si vous nous rencontrez
+            ensuite, vous aurez déjà fait une bonne partie du diagnostic.
           </p>
           <p>
-            Une précision d'emblée, car elle conditionne toute la suite : quand un contrat déçoit,
-            ce n'est presque jamais l'assurance-vie elle-même qui est en cause — c'est ce qu'on a
-            mis dedans, et ce qu'on prélève dessus. L'enveloppe reste l'une des plus polyvalentes
-            du paysage français ; son contenu, lui, peut être remarquable ou médiocre. Toute la
-            nuance de cet article tient dans cette distinction.
+            L'assurance-vie reste l'un des placements les plus souples en France. Mais deux contrats
+            qui portent ce nom peuvent donner des résultats très différents, selon les fonds qu'on y
+            a mis et les frais qu'on y prélève.
           </p>
           <div className="sommaire">
             <strong>Sommaire</strong>
             <ol>
               <li><a href="#mecanique">Où va votre argent quand vous versez sur une assurance-vie ?</a></li>
-              <li><a href="#fonds-euros">Le fonds en euros : pourquoi la sécurité coûte-t-elle si cher sur vingt ans ?</a></li>
-              <li><a href="#supports">Fonds actions, fonds obligataires : que propose vraiment votre contrat ?</a></li>
-              <li><a href="#frais">Combien d'étages de frais votre contrat empile-t-il ?</a></li>
-              <li><a href="#gestion-pilotee">La gestion pilotée tient-elle sa promesse du « clé en main » ?</a></li>
-              <li><a href="#simulateur">Faites le test vous-même : mêmes versements, frais différents</a></li>
+              <li><a href="#fonds-euros">Le fonds en euros : ce que coûte la sécurité sur vingt ans</a></li>
+              <li><a href="#supports">Fonds actions, fonds obligataires : que propose votre contrat ?</a></li>
+              <li><a href="#frais">Quels frais payez-vous, et combien ?</a></li>
+              <li><a href="#gestion-pilotee">La gestion pilotée : son coût et ses limites</a></li>
+              <li><a href="#simulateur">Simulateur : mêmes versements, frais différents</a></li>
               <li><a href="#audit">Comment auditer votre contrat en 20 minutes ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Que faire de votre contrat ?</a></li>
             </ol>
           </div>
 
           <h2 id="mecanique">Où va votre argent quand vous versez sur une assurance-vie ?</h2>
           <p>
-            L'assurance-vie n'est pas un placement : c'est une enveloppe (un cadre fiscal et
-            juridique qui contient des placements, au même titre qu'un PEA — plan d'épargne en
-            actions — ou un PER — plan d'épargne retraite). Quand vous
-            versez 1 000 €, l'assureur les répartit — selon vos instructions, ou celles du profil
-            qu'on vous a attribué — entre deux grandes familles de supports.
+            L'assurance-vie est un cadre fiscal et juridique dans lequel on loge des placements, comme
+            le PEA (plan d'épargne en actions) ou le PER (plan d'épargne retraite). Quand vous versez
+            1 000 €, l'assureur les répartit entre deux grandes familles de supports, selon vos
+            instructions ou selon le profil qu'on vous a attribué.
           </p>
           <p>
-            Le fonds en euros, d'abord. C'est le support historique des contrats français :
-            l'assureur y investit votre argent principalement en obligations (des prêts consentis
+            La première est le fonds en euros, le support historique des contrats français.
+            L'assureur y investit votre argent principalement en obligations (des prêts consentis
             à des États et à de grandes entreprises, rémunérés par un intérêt) et vous garantit le
-            capital. Cette garantie est réelle, mais elle a ses bornes : elle est portée par
-            l'assureur lui-même, donc valable hors faillite de celui-ci. Les intérêts crédités
-            chaque année sont définitivement acquis — c'est ce qu'on appelle l'« effet cliquet ».
-            En contrepartie de cette sécurité, le rendement est modeste ; nous y revenons en
-            détail juste après.
+            capital. Cette garantie est portée par l'assureur lui-même : elle vaut donc hors
+            faillite de celui-ci. Les intérêts crédités chaque année sont définitivement acquis,
+            c'est l'« effet cliquet ». En contrepartie, le rendement est modeste.
           </p>
           <p>
-            Les unités de compte (UC), ensuite : des supports d'investissement — fonds actions,
-            fonds obligataires, fonds immobiliers, ETF (des fonds cotés en bourse qui se
-            contentent de répliquer un indice, c'est-à-dire un panier représentatif d'un marché,
-            à frais réduits) — dont la valeur fluctue à la
-            hausse comme à la baisse. Ici, le capital n'est pas garanti : c'est la contrepartie
-            d'une espérance de rendement supérieure sur la durée. L'assureur garantit seulement le
-            nombre de parts que vous détenez, jamais leur valeur.
+            La seconde regroupe les unités de compte (UC) : fonds actions, fonds obligataires, fonds
+            immobiliers, ETF (des fonds cotés en bourse qui répliquent un indice, c'est-à-dire un
+            panier représentatif d'un marché, à frais réduits). Leur valeur monte et descend, et le
+            capital n'est pas garanti. C'est la contrepartie d'une espérance de rendement supérieure
+            sur la durée. L'assureur garantit seulement le nombre de parts que vous détenez, jamais
+            leur valeur.
           </p>
           <p>
-            Balayons au passage une idée reçue tenace : l'argent d'une assurance-vie serait
-            « bloqué huit ans ». C'est inexact. Un rachat (un retrait, partiel ou total) reste
-            possible à tout moment, sauf supports illiquides ; le cap des huit ans ne conditionne
-            que la fiscalité applicable aux gains, jamais la disponibilité des fonds. Pour situer
-            cette enveloppe dans une stratégie retraite d'ensemble, notre page{" "}
-            <a href="/strategies/assurance-vie-retraite">l'assurance-vie comme outil retraite</a>{" "}
-            complète utilement cet article.
+            Contrairement à une idée répandue, l'argent d'une assurance-vie n'est pas « bloqué huit
+            ans ». Un rachat (un retrait, partiel ou total) est possible à tout moment, sauf supports
+            illiquides. Les huit ans ne changent que l'impôt sur les gains. Pour voir la place de ce
+            contrat dans une préparation de retraite, lisez notre page{" "}
+            <a href="/strategies/assurance-vie-retraite">l'assurance-vie comme outil retraite</a>.
           </p>
 
-          <h2 id="fonds-euros">Le fonds en euros : pourquoi la sécurité coûte-t-elle si cher sur vingt ans ?</h2>
+          <h2 id="fonds-euros">Le fonds en euros : ce que coûte la sécurité sur vingt ans</h2>
           <p>
             En {RENDEMENTS.fondsEuros.periode}, le rendement moyen des fonds en euros s'est établi
             autour de {pct(RENDEMENTS.fondsEuros.moyen)} net de frais de gestion, avant
             prélèvements sociaux, avec de grands écarts d'un contrat à l'autre (de{" "}
-            {pct(RENDEMENTS.fondsEuros.min)} à {pct(RENDEMENTS.fondsEuros.max)} — moyenne de
-            marché, données France Assureurs / ACPR). C'est un constat passé, qui ne préjuge en
-            rien des taux futurs. Deux repères pour le mettre en perspective : l'objectif
-            d'inflation de la Banque centrale européenne, {pct(RENDEMENTS.inflationLongTerme.moyen)}{" "}
-            par an, et les {pct(RENDEMENTS.ucActionsLongTerme.min)} à{" "}
-            {pct(RENDEMENTS.ucActionsLongTerme.max)} annualisés qu'ont historiquement délivrés les
-            grands indices actions mondiaux (type MSCI World) sur 20 à 30 ans, dividendes
-            réinvestis et avant frais
-            — une moyenne de très long terme, obtenue au prix d'années fortement négatives, et que
-            rien ne garantit pour l'avenir.
+            {pct(RENDEMENTS.fondsEuros.min)} à {pct(RENDEMENTS.fondsEuros.max)} ; moyenne de
+            marché, données France Assureurs / ACPR). Les taux futurs peuvent être différents.
           </p>
           <p>
-            S'ajoute une particularité fiscale méconnue : sur le fonds en euros, les prélèvements
-            sociaux (l'ensemble CSG-CRDS appliqué aux revenus du capital, soit{" "}
-            {pct(FISCALITE.prelevementsSociaux.assuranceVie)} en assurance-vie — un taux propre à
-            cette enveloppe, non concerné par la hausse à 18,6 % introduite par la LFSS 2026 pour
-            d'autres enveloppes) sont ponctionnés chaque année sur les intérêts
-            crédités, même si vous ne retirez rien. Le taux affiché n'est donc pas celui qui
-            capitalise réellement pour vous.
+            Deux repères aident à situer ce chiffre. La Banque centrale européenne vise une
+            inflation de {pct(RENDEMENTS.inflationLongTerme.moyen)} par an. Et les grands indices
+            actions mondiaux (type MSCI World) ont rapporté{" "}
+            {pct(RENDEMENTS.ucActionsLongTerme.min)} à {pct(RENDEMENTS.ucActionsLongTerme.max)} par
+            an en moyenne sur 20 à 30 ans, dividendes réinvestis et avant frais. Cette moyenne de
+            très long terme a été obtenue au prix d'années fortement négatives, et rien ne la
+            garantit pour l'avenir.
           </p>
           <p>
-            Posons le calcul pas à pas, en hypothèses illustratives à taux constants : 10 000 €
-            placés d'un côté au taux moyen des fonds en euros constaté en{" "}
-            {RENDEMENTS.fondsEuros.periode}, de l'autre à {pct(RENDEMENTS.ucActionsLongTerme.min)}{" "}
-            — le bas de la fourchette historique des actions mondiales sur longue période.
+            Il faut aussi compter avec les prélèvements sociaux (la CSG et la CRDS appliquées aux
+            revenus du capital). Sur le fonds en euros, ils sont prélevés chaque année sur les
+            intérêts crédités, même si vous ne retirez rien. Leur taux est
+            de {pct(FISCALITE.prelevementsSociaux.assuranceVie)} en assurance-vie, qui n'est pas
+            concernée par la hausse à 18,6 % introduite par la LFSS 2026 pour d'autres placements. Ce
+            qui se capitalise chaque année est donc inférieur au taux affiché.
+          </p>
+          <p>
+            Prenons 10 000 € et des taux constants, pour l'exemple. D'un côté, le taux moyen des fonds
+            en euros constaté en {RENDEMENTS.fondsEuros.periode} ; de
+            l'autre, {pct(RENDEMENTS.ucActionsLongTerme.min)}, le bas de la fourchette historique des
+            actions mondiales sur longue période.
           </p>
           <table>
             <thead>
@@ -197,19 +186,15 @@ export default function GuideAvRapportePeu() {
                 10000) *
                 100
             )}{" "}
-            % de la somme de départ. Ces projections sont purement théoriques —
-            aucun rendement réel n'est linéaire, le support dynamique peut connaître des années de
-            forte baisse, et les performances passées ne préjugent pas des performances futures.
-            Mais l'ordre de grandeur du coût d'opportunité (ce que l'argent aurait pu produire
-            ailleurs) est posé.
+            % de la somme de départ. Le calcul est théorique : aucun rendement réel n'est linéaire, et
+            le support dynamique peut connaître des années de forte baisse. Il donne tout de même une
+            idée de ce que l'argent laissé sur le fonds en euros aurait pu produire ailleurs.
           </p>
           <p>
-            Dernier point souvent ignoré : le fonds en euros n'est pas non plus une épargne
-            instantanément disponible. Un rachat prend en pratique plusieurs jours à deux
-            semaines, l'assureur disposant d'un délai légal pouvant aller jusqu'à deux mois — rien
-            de comparable à un livret réglementé. Ce délai maximal de versement des sommes dues
-            après une demande de rachat est fixé par le Code des assurances ; le détail des
-            démarches et des recours en cas de dépassement est expliqué sur{" "}
+            Le fonds en euros n'est pas non plus disponible du jour au lendemain, contrairement à un
+            livret réglementé. Un rachat prend en pratique plusieurs jours à deux semaines, et
+            l'assureur dispose d'un délai légal pouvant aller jusqu'à deux mois, fixé par le Code des
+            assurances. Les démarches et les recours en cas de dépassement sont expliqués sur{" "}
             <a
               href="https://www.service-public.fr/particuliers/vosdroits/F32574"
               target="_blank"
@@ -220,58 +205,57 @@ export default function GuideAvRapportePeu() {
             .
           </p>
           <p>
-            Notre analyse : le fonds en euros n'est pas un mauvais produit — il est très souvent
-            mal employé. Comme poche de sécurité pour un besoin certain et daté (des travaux dans
-            deux ans, un apport dans trois), il joue parfaitement son rôle. Comme moteur d'un
-            contrat censé préparer une retraite à quinze ou vingt ans d'horizon, il condamne
-            l'épargne à courir derrière l'inflation. Les profils standardisés dits « prudents » ou
-            « équilibrés », qui laissent l'essentiel d'un contrat en fonds en euros pendant des
-            décennies, relèvent davantage du confort commercial que de la construction
-            patrimoniale. Précision utile : fonds en euros et obligations ne sont pas synonymes —
-            le fonds en euros est la déclinaison la plus sécurisée, et la moins rémunératrice, de
-            l'univers obligataire. De vrais fonds obligataires peuvent viser davantage, au prix
-            d'un capital non garanti ; c'est justement l'objet de la section suivante.
+            Le fonds en euros est donc un bon produit souvent mal employé. Pour un besoin certain et
+            daté (des travaux dans deux ans, un apport dans trois), il est parfaitement adapté. Pour
+            préparer une retraite à quinze ou vingt ans, il condamne l'épargne à courir derrière
+            l'inflation. Les profils standardisés dits « prudents » ou « équilibrés », qui laissent
+            la plus grande partie d'un contrat en fonds en euros pendant des décennies, sont surtout
+            commodes à vendre.
+          </p>
+          <p>
+            Ne confondez pas fonds en euros et fonds obligataires. Le premier est la version la plus
+            sécurisée, et la moins rémunératrice, d'un placement en obligations. Les seconds peuvent
+            viser davantage, au prix d'un capital non garanti.
           </p>
 
-          <h2 id="supports">Fonds actions, fonds obligataires : que propose vraiment votre contrat ?</h2>
+          <h2 id="supports">Fonds actions, fonds obligataires : que propose votre contrat ?</h2>
           <p>
-            Au-delà du fonds en euros, votre contrat héberge des unités de compte, et deux grandes
-            catégories dominent. Les fonds obligataires (des paniers d'obligations gérés
-            collectivement) : sur {RENDEMENTS.fondsObligataires.periode}, les rendements à
-            l'échéance se situaient, en ordre de grandeur, entre {pct(RENDEMENTS.fondsObligataires.min)}{" "}
-            et {pct(RENDEMENTS.fondsObligataires.max)} (fonds obligataires investment grade euro —
-            de qualité dite d'investissement) — sans garantie du capital, la valeur d'un
-            fonds obligataire pouvant baisser quand les taux d'intérêt montent. Les fonds actions
-            (des paniers d'actions d'entreprises) : sur 20 à 30 ans, les indices mondiaux (type
-            MSCI World, dividendes réinvestis) ont
-            délivré des moyennes annualisées de l'ordre de {pct(RENDEMENTS.ucActionsLongTerme.min)}{" "}
-            à {pct(RENDEMENTS.ucActionsLongTerme.max)}, avant frais — une
-            moyenne de long terme qui inclut des chutes de 30 à 50 % certaines années, et que rien
-            ne garantit pour l'avenir.
+            Parmi les unités de compte, deux grandes catégories dominent. Les fonds obligataires sont
+            des paniers d'obligations gérés collectivement.
+            Sur {RENDEMENTS.fondsObligataires.periode}, leurs rendements à l'échéance se situaient
+            à peu près entre {pct(RENDEMENTS.fondsObligataires.min)}{" "}
+            et {pct(RENDEMENTS.fondsObligataires.max)} (fonds investment grade euro, c'est-à-dire de
+            qualité dite d'investissement). Le capital n'est pas garanti : la valeur d'un fonds
+            obligataire peut baisser quand les taux d'intérêt montent.
           </p>
           <p>
-            Mais la vraie question n'est pas la catégorie : c'est la qualité et le coût des fonds
-            précis que votre contrat référence. Un contrat bancaire met généralement en avant des
-            fonds « maison », gérés par la société de gestion du même groupe. Leurs frais annuels
-            — de {pct(FRAIS_TYPES.contratBancaireTraditionnel.fraisSupports.min)} à{" "}
-            {pct(FRAIS_TYPES.contratBancaireTraditionnel.fraisSupports.max)} par an — s'empilent
-            sur les frais du contrat lui-même. Et une partie de ces fonds pratique ce que le
-            jargon nomme le closet indexing (littéralement « gestion indicielle déguisée ») : le
-            fonds facture le tarif d'une gestion active — un gérant censé sélectionner les titres
-            et s'écarter de l'indice — tout en suivant en réalité son indice de référence de très
-            près. Vous payez une expertise, vous recevez une copie. En face, un ETF assume de
-            répliquer l'indice et facture ce travail de {pct(FRAIS_TYPES.contratInternet.fraisSupports.min)}{" "}
+            Les fonds actions sont des paniers d'actions d'entreprises. La moyenne
+            de {pct(RENDEMENTS.ucActionsLongTerme.min)}{" "}
+            à {pct(RENDEMENTS.ucActionsLongTerme.max)} par an citée plus haut pour les indices
+            mondiaux, avant frais, inclut des chutes de 30 à 50 % certaines années.
+          </p>
+          <p>
+            Au-delà de la catégorie, regardez la qualité et le coût des fonds proposés par votre
+            contrat. Un contrat bancaire met généralement en avant des fonds « maison », gérés par la
+            société de gestion du même groupe. Leurs frais annuels,
+            de {pct(FRAIS_TYPES.contratBancaireTraditionnel.fraisSupports.min)} à{" "}
+            {pct(FRAIS_TYPES.contratBancaireTraditionnel.fraisSupports.max)}, s'ajoutent à ceux du
+            contrat.
+          </p>
+          <p>
+            Une partie de ces fonds pratique le closet indexing, ou « gestion indicielle déguisée » :
+            le fonds facture une gestion active, où un gérant est censé choisir les titres et
+            s'écarter de l'indice, mais il suit cet indice de très près. Vous payez une expertise et
+            vous recevez une copie. Un ETF, lui, réplique ouvertement l'indice et facture ce
+            travail de {pct(FRAIS_TYPES.contratInternet.fraisSupports.min)}{" "}
             à {pct(FRAIS_TYPES.contratInternet.fraisSupports.max)} par an.
           </p>
           <p>
-            Faut-il en conclure que tout fonds chargé en frais est à proscrire ? Non — et c'est un
-            point où notre analyse s'écarte d'un discours répandu sur les réseaux. Ce qui compte
-            n'est pas le niveau de frais isolé, mais la performance nette de frais effectivement
-            délivrée : il existe des fonds coûteux qui créent durablement de la valeur après
-            frais. Ils sont simplement minoritaires, et la très grande majorité des fonds maison
-            ont des concurrents qui font mieux pour moins cher. Le bon réflexe n'est donc pas
-            « fuir tous les frais », mais « vérifier ce que chaque euro de frais rapporte en
-            face ».
+            Faut-il fuir tous les fonds chers ? Non, et nous nous écartons là d'un discours répandu sur
+            les réseaux. Certains fonds coûteux créent durablement de la valeur une fois leurs frais
+            déduits. Ils sont simplement minoritaires : la très grande majorité des fonds maison ont
+            des concurrents qui font mieux pour moins cher. Comparez donc la performance nette de
+            frais, et demandez-vous ce que chaque euro de frais vous rapporte.
           </p>
           <div className="table-scroll">
             <table>
@@ -290,50 +274,47 @@ export default function GuideAvRapportePeu() {
                   <td>Oui, par l'assureur (hors faillite de celui-ci)</td>
                   <td>{pct(RENDEMENTS.fondsEuros.moyen)} en moyenne en {RENDEMENTS.fondsEuros.periode}, avant prélèvements sociaux</td>
                   <td>Inclus dans le taux servi (net de frais de gestion)</td>
-                  <td>Poche de sécurité pour un besoin certain à 3-4 ans</td>
+                  <td>Réserve pour un besoin certain à 3-4 ans</td>
                 </tr>
                 <tr>
                   <td>Fonds obligataires</td>
-                  <td>Non — la valeur fluctue</td>
+                  <td>Non, la valeur fluctue</td>
                   <td>{pct(RENDEMENTS.fondsObligataires.min)} à {pct(RENDEMENTS.fondsObligataires.max)} à l'échéance ({RENDEMENTS.fondsObligataires.periode})</td>
-                  <td>Variable selon le fonds — lire le DIC (le document d'informations clés du fonds — détaillé plus bas)</td>
-                  <td>Étage intermédiaire entre sécurité et rendement</td>
+                  <td>Variable selon le fonds : lire le DIC (le document d'informations clés du fonds, détaillé plus bas)</td>
+                  <td>Intermédiaire entre sécurité et rendement</td>
                 </tr>
                 <tr>
                   <td>Fonds actions « maison »</td>
-                  <td>Non — capital non garanti</td>
+                  <td>Non</td>
                   <td>Marché actions : {pct(RENDEMENTS.ucActionsLongTerme.min)} à {pct(RENDEMENTS.ucActionsLongTerme.max)} annualisés sur 20-30 ans, avant frais</td>
                   <td>{pct(FRAIS_TYPES.contratBancaireTraditionnel.fraisSupports.min)} à {pct(FRAIS_TYPES.contratBancaireTraditionnel.fraisSupports.max)}</td>
-                  <td>Moteur de long terme — à condition de vérifier la performance nette</td>
+                  <td>Croissance à long terme, à condition de vérifier la performance nette</td>
                 </tr>
                 <tr>
                   <td>ETF actions</td>
-                  <td>Non — capital non garanti</td>
-                  <td>Même moteur, mêmes indices</td>
+                  <td>Non</td>
+                  <td>Mêmes marchés, mêmes indices</td>
                   <td>{pct(FRAIS_TYPES.contratInternet.fraisSupports.min)} à {pct(FRAIS_TYPES.contratInternet.fraisSupports.max)}</td>
-                  <td>Moteur de long terme à coût réduit (tous les contrats n'en référencent pas)</td>
+                  <td>Croissance à long terme à coût réduit (tous les contrats n'en référencent pas)</td>
                 </tr>
                 <tr>
                   <td>Gestion pilotée (délégation des choix à un gérant)</td>
                   <td>Selon les supports sous-jacents</td>
                   <td>Dépend du profil retenu</td>
                   <td>Surcoût de {pct(FRAIS_TYPES.gestionPiloteeSurcout.min)} à {pct(FRAIS_TYPES.gestionPiloteeSurcout.max)}, en plus des frais des fonds</td>
-                  <td>Délégation « clé en main » — lire la section dédiée ci-dessous</td>
+                  <td>Délégation « clé en main » : lire la section dédiée ci-dessous</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p>
-            Les rendements de ce tableau sont des constats passés datés ou des moyennes
-            historiques, jamais des promesses : les performances passées ne préjugent pas des
-            performances futures.
+            Les rendements de ce tableau sont des constats passés datés ou des moyennes historiques.
           </p>
 
-          <h2 id="frais">Combien d'étages de frais votre contrat empile-t-il ?</h2>
+          <h2 id="frais">Quels frais payez-vous, et combien ?</h2>
           <p>
-            Trois, le plus souvent — comme trois péages successifs sur la même route. Aucun n'est
-            spectaculaire pris isolément ; c'est leur addition, répétée chaque année pendant
-            vingt ans, qui change la destination.
+            Le plus souvent, votre contrat supporte trois sortes de frais. Aucun ne paraît énorme pris
+            isolément. Additionnés chaque année pendant vingt ans, ils changent le résultat.
           </p>
           <ul>
             <li>
@@ -343,7 +324,7 @@ export default function GuideAvRapportePeu() {
               traditionnels, contre {pct(FRAIS_TYPES.contratInternet.entree.min)} sur les contrats
               internet. Verser 10 000 € avec{" "}
               {pct(FRAIS_TYPES.contratBancaireTraditionnel.entree.max)} de frais d'entrée, c'est
-              n'investir que{" "}
+              n'en investir que{" "}
               {euros(10000 * (1 - FRAIS_TYPES.contratBancaireTraditionnel.entree.max / 100))}.
             </li>
             <li>
@@ -356,11 +337,11 @@ export default function GuideAvRapportePeu() {
             </li>
             <li>
               <strong>Les frais des supports</strong> : prélevés chaque année à l'intérieur de
-              chaque fonds, avant même le calcul de sa performance. C'est l'étage invisible : il
-              ne figure pas dans la grille tarifaire de votre contrat, mais dans le DIC de chaque
-              fonds (document d'informations clés, parfois appelé KID : la fiche standardisée
-              européenne de deux ou trois pages que tout fonds doit publier — la ligne à chercher
-              s'appelle « frais courants »). De{" "}
+              chaque fonds, avant même le calcul de sa performance. Ce sont les moins visibles : ils ne
+              figurent pas dans la grille tarifaire de votre contrat, mais dans le DIC de chaque
+              fonds (document d'informations clés, parfois appelé KID). Tout fonds doit publier cette
+              fiche standardisée européenne de deux ou trois pages ; cherchez-y la ligne « frais
+              courants ». De{" "}
               {pct(FRAIS_TYPES.contratBancaireTraditionnel.fraisSupports.min)} à{" "}
               {pct(FRAIS_TYPES.contratBancaireTraditionnel.fraisSupports.max)} pour des fonds
               maison classiques, {pct(FRAIS_TYPES.contratInternet.fraisSupports.min)} à{" "}
@@ -368,105 +349,96 @@ export default function GuideAvRapportePeu() {
             </li>
           </ul>
           <p>
-            S'y ajoutent parfois des frais d'arbitrage — de{" "}
-            {pct(FRAIS_TYPES.contratBancaireTraditionnel.arbitrage.min)} à{" "}
-            {pct(FRAIS_TYPES.contratBancaireTraditionnel.arbitrage.max)} du montant déplacé quand
-            vous changez de support (l'arbitrage), souvent gratuits en ligne.
+            S'y ajoutent parfois des frais d'arbitrage, prélevés quand vous changez de support :
+            de {pct(FRAIS_TYPES.contratBancaireTraditionnel.arbitrage.min)} à{" "}
+            {pct(FRAIS_TYPES.contratBancaireTraditionnel.arbitrage.max)} du montant déplacé. Ils sont
+            souvent gratuits en ligne.
           </p>
           <p>
-            Additionnons, en milieu de fourchette : un contrat bancaire traditionnel investi en
-            fonds maison cumule couramment de l'ordre de {pct(fraisBancaireAnnuel)} de frais
-            annuels (contrat + supports), là où un contrat internet en ETF revient autour de{" "}
-            {pct(fraisInternetAnnuel)}. À hypothèse de rendement brut strictement identique —
-            prenons {pct(RENDEMENTS.ucActionsLongTerme.moyen)}, la moyenne annualisée historique
-            des marchés actions mondiaux, jamais garantie —, 50 000 € sur 15 ans deviendraient
-            environ{" "}
+            Faisons l'addition en milieu de fourchette. Un contrat bancaire traditionnel investi en
+            fonds maison cumule environ {pct(fraisBancaireAnnuel)} de frais annuels (contrat et
+            supports) ; un contrat internet en ETF revient autour
+            de {pct(fraisInternetAnnuel)}. Prenons le même rendement brut dans les deux
+            cas, {pct(RENDEMENTS.ucActionsLongTerme.moyen)}, la moyenne annualisée historique des
+            marchés actions mondiaux, jamais garantie. En 15 ans, 50 000 € deviendraient environ{" "}
             {euros(croissance(50000, RENDEMENTS.ucActionsLongTerme.moyen - fraisBancaireAnnuel, 15))}{" "}
-            dans le premier cas, contre{" "}
+            avec le premier contrat et{" "}
             {euros(croissance(50000, RENDEMENTS.ucActionsLongTerme.moyen - fraisInternetAnnuel, 15))}{" "}
-            dans le second : près de{" "}
+            avec le second. L'écart approche{" "}
             {euros(
               croissance(50000, RENDEMENTS.ucActionsLongTerme.moyen - fraisInternetAnnuel, 15) -
                 croissance(50000, RENDEMENTS.ucActionsLongTerme.moyen - fraisBancaireAnnuel, 15)
-            )}{" "}
-            d'écart, sans un centime de risque supplémentaire. Hypothèse illustrative, à taux
-            constant — le simulateur plus bas vous permet de refaire ce calcul avec vos propres
-            chiffres.
+            )}
+            , sans un centime de risque supplémentaire. Le calcul suppose un taux constant ; vous
+            pouvez le refaire avec vos propres chiffres dans le simulateur plus bas.
           </p>
           <p>
-            Précisons, car la nuance compte : ces frais ne sont pas une escroquerie. Ils financent
-            un modèle — des agences, des équipes, des services — et la gratuité affichée se paie
-            généralement ailleurs : en service absent, ou en coûts déplacés là où on ne les voit
-            pas. Notre analyse : le problème n'est pas de payer, c'est de
-            payer trois étages sans savoir ce qu'on reçoit en échange. Des frais se justifient
-            quand un accompagnement réel — allocation construite, ajustements dans le temps,
-            optimisation fiscale et successorale — rapporte davantage qu'il ne coûte. Ils se
-            justifient beaucoup moins pour un contrat souscrit il y a quinze ans et jamais revu
-            depuis.
+            Ces frais ne sont pas une escroquerie. Ils financent des agences, des équipes, des
+            services, et un contrat présenté comme gratuit se paie généralement ailleurs : moins de
+            service, ou des coûts moins visibles. Payer se justifie quand un accompagnement réel
+            (répartition construite, ajustements dans le temps, optimisation fiscale et successorale)
+            rapporte davantage qu'il ne coûte. C'est beaucoup plus discutable pour un contrat souscrit
+            il y a quinze ans et jamais revu depuis.
           </p>
 
-          <h2 id="gestion-pilotee">La gestion pilotée tient-elle sa promesse du « clé en main » ?</h2>
+          <h2 id="gestion-pilotee">La gestion pilotée : son coût et ses limites</h2>
           <p>
-            La gestion pilotée (on parle aussi de gestion profilée ou sous mandat) consiste à
-            déléguer les choix d'investissement : vous répondez à un questionnaire, on vous classe
-            dans un profil — prudent, équilibré, dynamique — et l'assureur ou une société de
-            gestion répartit et ajuste vos supports à votre place.
+            Avec la gestion pilotée (on parle aussi de gestion profilée ou sous mandat), vous déléguez
+            les choix d'investissement. Vous répondez à un questionnaire, on vous classe dans un
+            profil prudent, équilibré ou dynamique, et l'assureur ou une société de gestion répartit
+            et ajuste vos supports à votre place.
           </p>
           <p>
-            Disons-le clairement : vouloir déléguer est parfaitement légitime. Personne n'a
-            l'obligation de se passionner pour l'allocation d'actifs (la répartition de l'épargne
-            entre les grandes familles de placements), et confier ce travail est,
-            sur le principe, une idée saine. Les réserves de notre analyse ne portent pas sur la
-            délégation — elles portent sur la forme que ce produit standardisé lui donne.
+            Vouloir déléguer est légitime : personne n'est obligé de se passionner pour la répartition
+            de son épargne entre actions, obligations et fonds en euros. Nos réserves portent sur ce
+            produit standardisé, pour deux raisons.
           </p>
           <p>
-            Premier point : le coût. La gestion pilotée ajoute sa propre couche de frais — un
-            surcoût de mandat de l'ordre de {pct(FRAIS_TYPES.gestionPiloteeSurcout.min)} à{" "}
-            {pct(FRAIS_TYPES.gestionPiloteeSurcout.max)} par an — au-dessus des frais du contrat
-            et des frais des fonds qu'elle sélectionne, souvent des fonds maison. C'est
-            typiquement dans cette configuration que le total annuel dépasse les{" "}
-            {pct(fraisBancaireAnnuel)} évoqués plus haut pour atteindre, en milieu de fourchette,
-            de l'ordre de{" "}
+            La première est son coût. Le mandat ajoute de l'ordre
+            de {pct(FRAIS_TYPES.gestionPiloteeSurcout.min)} à{" "}
+            {pct(FRAIS_TYPES.gestionPiloteeSurcout.max)} par an aux frais du contrat et à ceux des
+            fonds sélectionnés, souvent des fonds maison. Le total annuel dépasse alors
+            les {pct(fraisBancaireAnnuel)} évoqués plus haut et atteint, en milieu de fourchette,
+            environ{" "}
             {pct(fraisBancaireAnnuel + moy(FRAIS_TYPES.gestionPiloteeSurcout))} par an.
           </p>
           <p>
-            Second point, plus structurel et rarement expliqué : la rigidité. Un profil piloté
-            fonctionne comme un bloc : chaque retrait est prélevé proportionnellement sur
-            l'ensemble des lignes du profil. Avec un profil composé de 70 % d'actions, chaque
-            rachat liquide mécaniquement 70 % d'actions — que la Bourse soit au plus haut ou en
-            plein repli. Impossible de puiser d'abord dans la poche prudente et de laisser la
-            poche actions se reconstituer. Le piège n'est pas que les gérants « se
-            trompent » : c'est que la construction même du produit peut institutionnaliser la
-            vente au mauvais moment. S'y ajoutent des profils figés, calés une fois pour toutes
-            sur un questionnaire, qui évoluent rarement avec vos projets réels — un défaut
-            particulièrement coûteux à l'approche de la retraite, quand le calendrier des retraits
-            devient précis.
+            La seconde, rarement expliquée, est sa rigidité. Chaque retrait est prélevé
+            proportionnellement sur toutes les lignes du profil. Si celui-ci contient 70 % d'actions,
+            chaque rachat est financé à 70 % par une vente d'actions, que la Bourse soit au plus haut
+            ou en plein repli. Vous ne pouvez pas puiser d'abord dans la partie prudente et laisser
+            aux actions le temps de remonter. Même avec de bons gérants, le produit peut ainsi vous
+            faire vendre au mauvais moment.
           </p>
           <p>
-            En résumé : déléguer, oui. Déléguer à un produit rigide qui empile les couches de
-            frais et cède vos actions au prorata les années de baisse, voilà ce qui mérite au
-            minimum une vérification — la check-list plus bas vous donne la méthode.
+            De plus, ces profils sont calés une fois pour toutes sur un questionnaire et évoluent
+            rarement avec vos projets. Ce défaut coûte particulièrement cher à l'approche de la
+            retraite, quand le calendrier des retraits devient précis.
+          </p>
+          <p>
+            Si vous êtes en gestion pilotée, vérifiez au moins ces deux points, le coût total et la
+            façon dont les retraits sont prélevés. La méthode est détaillée plus bas.
           </p>
 
-          <h2 id="simulateur">Faites le test vous-même : mêmes versements, jouez seulement sur les frais</h2>
+          <h2 id="simulateur">Simulateur : mêmes versements, frais différents</h2>
           <p>
-            Le simulateur ci-dessous reproduit une capitalisation en assurance-vie, fiscalité de
-            sortie après huit ans comprise. Faites une première simulation avec les frais annuels
-            totaux de votre contrat actuel (les étages additionnés lors de l'audit ci-dessous),
-            puis une seconde en ne changeant que ce paramètre, versements et durée identiques.
-            L'écart entre les deux résultats, c'est le coût de la structure de frais — le vôtre.
+            Le simulateur reproduit une capitalisation en assurance-vie, fiscalité de sortie après huit
+            ans comprise. Entrez d'abord les frais annuels totaux de votre contrat actuel (la méthode
+            pour les additionner est juste après), puis recommencez en ne changeant que ce chiffre,
+            à versements et durée identiques. L'écart entre les deux résultats est ce que vous coûtent
+            les frais.
           </p>
           <SimulateurCapitalisation enveloppe="av" />
 
           <h2 id="audit">Comment auditer votre contrat en 20 minutes ?</h2>
           <p>
-            Munissez-vous de votre dernier relevé annuel et des conditions générales du contrat
-            (tout est aussi dans votre espace client en ligne), puis déroulez ces cinq étapes.
+            Prenez votre dernier relevé annuel et les conditions générales du contrat, également
+            disponibles dans votre espace client en ligne, puis suivez ces cinq étapes.
           </p>
           <ol>
             <li>
               <strong>Retrouvez le relevé annuel de situation.</strong> L'assureur l'envoie chaque
-              année ; c'est la pièce centrale : valeur du contrat, répartition par support,
+              année. Vous y trouverez la valeur du contrat, la répartition par support et les
               mouvements de l'année.
             </li>
             <li>
@@ -476,7 +448,7 @@ export default function GuideAvRapportePeu() {
               dessous ?
             </li>
             <li>
-              <strong>Additionnez les trois étages de frais.</strong> Frais sur versement, frais
+              <strong>Additionnez les frais.</strong> Frais sur versement, frais
               de gestion annuels et frais d'arbitrage figurent dans la grille tarifaire ; les
               « frais courants » de chaque fonds, dans son DIC. Le total annuel obtenu est le
               chiffre à entrer dans le simulateur ci-dessus.
@@ -484,29 +456,27 @@ export default function GuideAvRapportePeu() {
             <li>
               <strong>Identifiez ce que vous détenez.</strong> Quelle part en fonds en euros,
               quelle part en unités de compte ? Des fonds maison ou des supports externes ? Une
-              gestion libre ou pilotée ? Cette photographie explique, à elle seule, l'essentiel de
-              la performance passée de votre contrat.
+              gestion libre ou pilotée ? Les réponses expliquent l'essentiel de la performance passée
+              de votre contrat.
             </li>
             <li>
-              <strong>Vérifiez la clause bénéficiaire au passage.</strong> C'est la clause qui
-              désigne qui recevra le capital en cas de décès. Assurez-vous qu'elle correspond à
-              votre situation familiale actuelle, et privilégiez une rédaction en pourcentages
-              plutôt qu'en montants fixes — un montant figé vieillit mal sur un contrat dont la
-              valeur évolue.
+              <strong>Vérifiez la clause bénéficiaire.</strong> Elle désigne qui recevra le capital en
+              cas de décès. Assurez-vous qu'elle correspond à votre situation familiale actuelle, et
+              préférez des pourcentages à des montants fixes : la valeur du contrat évolue, un
+              montant figé non.
             </li>
           </ol>
           <div className="note">
             <p>
-              Un réflexe avant toute décision : si votre contrat a plus de huit ans, ne le
-              clôturez pas sur un coup de tête. L'antériorité fiscale a de la valeur — après huit
-              ans, les gains rachetés bénéficient d'un abattement annuel (une fraction de gains
-              exonérée d'impôt chaque année) de {euros(FISCALITE.avAbattementAnnuelSeul)} pour une
-              personne seule ou {euros(FISCALITE.avAbattementAnnuelCouple)} pour un couple soumis
-              à imposition commune, et d'un taux réduit de {pct(FISCALITE.avTauxReduitApres8Ans)}{" "}
-              sous conditions (barème en vigueur en {HYPOTHESES_MAJ}). Dans bien des cas, on
-              réoriente les versements et les supports au sein du contrat existant — ou l'on
-              ouvre un second contrat à côté — plutôt que de fermer le premier. Comme toujours,
-              cela s'apprécie au cas par cas.
+              Si votre contrat a plus de huit ans, ne le clôturez pas sur un coup de tête. Son ancienneté
+              a de la valeur : les gains rachetés bénéficient d'un abattement annuel (une fraction de
+              gains exonérée d'impôt chaque année)
+              de {euros(FISCALITE.avAbattementAnnuelSeul)} pour une personne seule
+              ou {euros(FISCALITE.avAbattementAnnuelCouple)} pour un couple soumis à imposition
+              commune, et d'un taux réduit de {pct(FISCALITE.avTauxReduitApres8Ans)}{" "}
+              sous conditions (barème en vigueur en {HYPOTHESES_MAJ}). Dans bien des cas, mieux vaut
+              réorienter les versements et les supports au sein du contrat existant, ou ouvrir un
+              second contrat à côté.
             </p>
           </div>
 
@@ -515,30 +485,28 @@ export default function GuideAvRapportePeu() {
           <p>
             Comparez le taux net de votre fonds en euros, indiqué sur votre relevé annuel, à la
             moyenne de marché ({pct(RENDEMENTS.fondsEuros.moyen)} en {RENDEMENTS.fondsEuros.periode}
-            ) puis additionnez les trois étages de frais (entrée, gestion, supports) pour la part
-            investie en unités de compte. Si votre fonds en euros est nettement sous la moyenne, ou
-            si vos frais cumulés dépassent {pct(fraisBancaireAnnuel)} par an sans accompagnement
-            identifiable en contrepartie, le contrat mérite un audit.
+            ). Pour la part investie en unités de compte, additionnez les frais d'entrée, de gestion
+            et des supports. Si votre fonds en euros est nettement sous la moyenne, ou si vos frais
+            cumulés dépassent {pct(fraisBancaireAnnuel)} par an sans accompagnement identifiable en
+            contrepartie, le contrat mérite un audit.
           </p>
           <h3>Est-ce ma faute si mon contrat a peu rapporté ?</h3>
           <p>
-            Non, dans l'immense majorité des cas. Les profils standardisés dits « prudents » ou
-            « équilibrés » proposés par défaut, et le manque d'information sur les frais réels,
-            expliquent l'essentiel du problème — pas une erreur de gestion de votre part.
+            Non, dans l'immense majorité des cas. Le problème vient surtout des profils standardisés
+            dits « prudents » ou « équilibrés » proposés par défaut, et du manque d'information sur
+            les frais réels.
           </p>
           <h3>Dois-je clôturer mon contrat pour en ouvrir un meilleur ?</h3>
           <p>
-            Rarement en clôturant : au-delà de huit ans, l'antériorité fiscale a de la valeur.
-            L'option la plus fréquente consiste à réorienter les futurs versements et, si possible,
-            les supports existants au sein du même contrat, ou à ouvrir un second contrat à côté
-            sans fermer le premier.
+            Rarement. Au-delà de huit ans, l'ancienneté fiscale a de la valeur. Le plus souvent, on
+            réoriente les futurs versements et, si possible, les supports existants au sein du même
+            contrat, ou l'on ouvre un second contrat à côté sans fermer le premier.
           </p>
           <h3>Un contrat à 100 % en unités de compte est-il forcément meilleur qu'un contrat en fonds euros ?</h3>
           <p>
             Non. Le capital n'y est pas garanti et la valeur peut baisser, parfois fortement, au
-            moment où vous avez besoin de l'argent. La bonne répartition entre sécurité et
-            dynamisme dépend de votre horizon et de votre tolérance au risque, pas d'une règle
-            universelle.
+            moment où vous avez besoin de l'argent. La bonne répartition dépend de la date à laquelle
+            vous utiliserez cette épargne et des baisses que vous êtes prêt à supporter.
           </p>
           <h3>Combien coûte un audit de mon contrat auprès d'un professionnel ?</h3>
           <p>
@@ -549,49 +517,39 @@ export default function GuideAvRapportePeu() {
           <h3>La fiscalité après huit ans s'applique-t-elle même si je ne retire rien ?</h3>
           <p>
             Non. L'abattement et le taux réduit après huit ans ne s'appliquent qu'au moment d'un
-            rachat, sur les gains effectivement retirés. Tant que vous ne retirez rien, aucune
-            imposition sur le revenu n'est due — seuls les prélèvements sociaux sur le fonds en
-            euros sont prélevés chaque année, gains non retirés compris.
+            rachat, sur les gains effectivement retirés. Tant que vous ne retirez rien, aucun impôt
+            sur le revenu n'est dû. Seuls les prélèvements sociaux sur le fonds en euros sont prélevés
+            chaque année, même sans retrait.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Que faire de votre contrat ?</h2>
           <p>
-            <strong>Rappel du problème :</strong> si votre assurance-vie a peu rapporté, la cause
-            est rarement mystérieuse : un fonds en euros employé comme moteur de long terme alors
-            qu'il est conçu pour la sécurité de court terme ({pct(RENDEMENTS.fondsEuros.moyen)} en
-            moyenne en {RENDEMENTS.fondsEuros.periode}, avant prélèvements sociaux annuels) ; des
-            fonds maison facturés {pct(FRAIS_TYPES.contratBancaireTraditionnel.fraisSupports.min)}{" "}
-            à {pct(FRAIS_TYPES.contratBancaireTraditionnel.fraisSupports.max)} là où des supports
-            indiciels font un travail comparable pour{" "}
-            {pct(FRAIS_TYPES.contratInternet.fraisSupports.min)} à{" "}
-            {pct(FRAIS_TYPES.contratInternet.fraisSupports.max)} ; trois étages de frais qui
-            totalisent couramment {pct(fraisBancaireAnnuel)} par an ; et, souvent, une gestion
-            pilotée qui ajoute sa couche et fige l'ensemble.
+            Si votre assurance-vie a peu rapporté, vous trouverez probablement l'explication dans
+            cette liste : trop de fonds en euros ({pct(RENDEMENTS.fondsEuros.moyen)} en moyenne
+            en {RENDEMENTS.fondsEuros.periode}, avant prélèvements sociaux) pour un projet lointain,
+            des fonds maison bien plus chers que des ETF comparables, ou une gestion pilotée qui
+            ajoute ses frais.
           </p>
           <p>
-            <strong>Réponse — ce ne sont pas des fatalités :</strong> ce sont des paramètres, et
-            des paramètres se vérifient, se renégocient ou se remplacent. L'enveloppe elle-même
-            reste l'une des plus complètes pour préparer une retraite : fiscalité adoucie après
-            huit ans, rachats libres, atouts successoraux. Encore faut-il décider de ce qu'on y
-            loge et comment on en sortira.
+            Tout cela se corrige : les supports se remplacent, les versements se
+            réorientent, les frais se renégocient parfois. L'assurance-vie garde de vrais atouts pour
+            préparer une retraite, avec une fiscalité adoucie après huit ans, des rachats libres et
+            des avantages successoraux. Commencez par comparer vos frais réels
+            aux {pct(fraisBancaireAnnuel)} par an d'un contrat bancaire courant, puis la part de
+            fonds en euros avec la date à laquelle vous aurez besoin de l'argent.
           </p>
           <p>
-            <strong>Réintroduction du service — l'audit, sans engagement :</strong> ce diagnostic
-            est volontairement général, car il décrit des mécanismes de marché, pas votre contrat.
-            Le vôtre mérite un examen ligne à ligne — taux servi, frais réels, supports détenus,
-            clause bénéficiaire — au regard de votre horizon, de votre fiscalité et de vos projets.
-            C'est précisément l'objet du <a href="/bilan-retraite">bilan retraite gratuit</a> :
-            vous venez avec votre relevé annuel, le diagnostic se pose ensemble, sans qu'aucune
-            clôture de contrat ne soit jamais présumée nécessaire à l'avance.
+            Cet article décrit le marché en général. Votre contrat, lui, s'examine ligne à ligne :
+            taux servi, frais réels, supports détenus, clause bénéficiaire. C'est ce que nous faisons
+            avec vous pendant le <a href="/bilan-retraite">bilan retraite gratuit</a>. Venez avec votre
+            relevé annuel ; nous ne partons pas du principe qu'il faut clôturer.
           </p>
           <p>
-            <strong>Prochaine lecture :</strong> pour situer cette enveloppe dans une stratégie
-            d'ensemble, notre page <a href="/strategies/assurance-vie-retraite">assurance-vie et
-            retraite</a>, le comparatif{" "}
+            Pour élargir le sujet, lisez notre page{" "}
+            <a href="/strategies/assurance-vie-retraite">assurance-vie et retraite</a>, le comparatif{" "}
             <a href="/guide/per-vs-assurance-vie-retraite">PER ou assurance-vie</a> et, pour la
-            phase où le capital doit devenir un revenu, notre guide sur{" "}
-            <a href="/strategies/decumulation">la décumulation</a> prolongent utilement cette
-            analyse.
+            période où le capital doit devenir un revenu, notre guide sur{" "}
+            <a href="/strategies/decumulation">la décumulation</a>.
           </p>
           <div className="note">
             <p>
@@ -601,7 +559,7 @@ export default function GuideAvRapportePeu() {
             </p>
           </div>
           <p>
-            Pour prolonger cette lecture : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a>, le <a href="/simulateur-retraite">simulateur de retraite</a> pour chiffrer un ordre de grandeur selon vos propres hypothèses et les espaces dédiés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+            À voir aussi : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a>, le <a href="/simulateur-retraite">simulateur de retraite</a> pour faire le calcul avec vos propres hypothèses, et les espaces dédiés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>.
           </p>
           <AuthorBox />
           <RiskNotice />

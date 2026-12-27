@@ -3,28 +3,28 @@ export default {
   type: "offre",
   title: "Audit contrat Madelin, PER, assurance-vie de libéral",
   description:
-    "Audit de vos contrats Madelin, PER et assurance-vie de professionnel libéral : check-list, livrables écrits, déroulé et limites de la démarche.",
+    "Un Madelin, un PER ou une assurance-vie de libéral à relire ? Frais, garanties, sortie, transfert : ce que nous examinons et ce que nous vous remettons.",
   h1: "Audit de vos contrats Madelin, PER et assurance-vie de libéral",
   label: "Audit de contrats Madelin, PER et assurance-vie de libéral",
   resume:
-    "Un examen écrit de vos contrats existants (Madelin, PER, assurance-vie) : frais, garanties, fiscalité de sortie, options de conservation ou de transfert.",
+    "Nous relisons vos contrats Madelin, PER et assurance-vie : frais, garanties, fiscalité de sortie, intérêt de les garder ou de les transférer.",
   datePublished: "2026-12-06",
   faq: [
     {
       q: "Qu'est-ce qu'un audit de contrat Madelin ou PER pour un libéral ?",
-      a: "C'est un examen écrit d'un contrat déjà souscrit : frais, supports, garanties, clauses, conditions de sortie et fiscalité. Il ne conclut pas à un « bon » ou « mauvais » contrat dans l'absolu : il met en regard les caractéristiques du contrat et votre situation, avec les contreparties de chaque option.",
+      a: "C'est la relecture écrite d'un contrat que vous avez déjà : frais, supports, garanties, clauses, conditions de sortie et fiscalité. Un contrat n'est pas « bon » ou « mauvais » dans l'absolu. Nous le comparons à votre profession, à votre date de départ et à vos besoins, et nous donnons les contreparties de chaque option.",
     },
     {
       q: "Peut-on encore souscrire un contrat Madelin ?",
-      a: "Non. Le contrat Madelin n'est plus commercialisé aux nouvelles souscriptions depuis le 1er octobre 2020. L'audit porte donc uniquement sur un contrat Madelin déjà détenu, que l'on peut situer par rapport au PER, dont les règles sont détaillées dans nos guides.",
+      a: "Non, plus depuis le 1er octobre 2020. L'audit porte donc sur un Madelin que vous détenez déjà. Nous le comparons au PER, dont nos guides détaillent les règles.",
     },
     {
       q: "Faut-il forcément transférer son Madelin vers un PER ?",
-      a: "Non. Le transfert est une faculté, pas une obligation. Selon les frais, les garanties et l'ancienneté du contrat, conserver peut être cohérent, et transférer aussi. Des frais de transfert peuvent s'appliquer avant dix ans de détention, dans la limite fixée par les textes.",
+      a: "Non, vous en avez la possibilité, sans y être obligé. Garanties, ancienneté, frais : selon le contrat, le garder peut être cohérent, et le transférer aussi. Avant dix ans de détention, des frais de transfert peuvent s'appliquer, dans la limite fixée par les textes.",
     },
     {
       q: "Quels documents faut-il réunir pour l'audit ?",
-      a: "Les conditions générales et particulières, les derniers relevés annuels, le détail des frais et des supports, les avenants éventuels et, pour un Madelin, l'historique des versements. Sans ces pièces, l'examen reste partiel : les limites sont indiquées par écrit dans la restitution.",
+      a: "Les conditions générales et particulières, les derniers relevés annuels, le détail des frais et des supports, les avenants éventuels et, pour un Madelin, l'historique des versements. S'il en manque, l'examen reste partiel et nous l'indiquons par écrit.",
     },
     {
       q: "L'audit est-il gratuit et combien de temps dure-t-il ?",
@@ -32,11 +32,11 @@ export default {
     },
     {
       q: "L'audit remplace-t-il un conseil fiscal ou juridique ?",
-      a: "Non. Le conseil fiscal personnalisé, l'assistance juridique ou notariale et l'établissement de la déclaration d'impôt ne font pas partie du périmètre. Pour ces sujets, il convient de s'adresser à un professionnel du droit ou de la fiscalité.",
+      a: "Non. Il ne comprend ni conseil fiscal personnalisé, ni assistance juridique ou notariale, ni déclaration d'impôt. Adressez-vous pour cela à un professionnel du droit ou de la fiscalité.",
     },
     {
       q: "Suis-je obligé de donner suite avec EXP Capital ?",
-      a: "Non. La synthèse remise par écrit vous appartient : vous êtes libre de conserver vos contrats, de les modifier seul ou avec un autre intervenant. Aucune souscription ni aucun transfert n'est décidé à votre place.",
+      a: "Non. La synthèse vous appartient. Vous pouvez garder vos contrats tels quels, les modifier seul ou passer par quelqu'un d'autre. Nous ne décidons d'aucune souscription ni d'aucun transfert à votre place.",
     },
   ],
 };

@@ -3,15 +3,15 @@ import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 
 const questions = [
   "Ai-je vérifié mon relevé de carrière, et corrigé les éventuelles erreurs ?",
-  "Ai-je une épargne de précaution suffisante pour affronter un imprévu sans toucher à mes placements ?",
+  "Ai-je assez d'épargne de précaution pour faire face à un imprévu sans toucher à mes placements ?",
   "Ai-je des dettes coûteuses qu'il serait plus utile de rembourser en premier ?",
   "Quelle part de mon épargne puis-je laisser immobilisée plusieurs années sans en avoir besoin ?",
   "Comment réagirais-je si mon épargne perdait temporairement de la valeur ?",
-  "Quel revenu complémentaire me manquerait réellement à la retraite, et à partir de quand ?",
-  "Mon horizon est-il assez long pour absorber les fluctuations des marchés ?",
+  "Combien me manquerait-il chaque mois à la retraite, et à partir de quand ?",
+  "Ai-je assez d'années devant moi pour laisser passer une baisse des marchés ?",
   "Mon conjoint et moi avons-nous coordonné nos efforts d'épargne et notre protection ?",
-  "Ai-je comparé l'effet d'un autre levier, comme racheter des trimestres ou travailler plus longtemps ?",
-  "Ai-je compris les frais, les conditions de sortie et la fiscalité de chaque enveloppe envisagée ?",
+  "Ai-je comparé avec d'autres solutions, comme racheter des trimestres ou travailler plus longtemps ?",
+  "Ai-je compris les frais, les conditions de sortie et la fiscalité de chaque contrat envisagé ?",
 ];
 
 export default function PourQuiCapitalisation() {
@@ -19,12 +19,10 @@ export default function PourQuiCapitalisation() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Comprendre — pour qui</span>
+          <span className="eyebrow">Pour qui</span>
           <h1>Pour qui la retraite par capitalisation est-elle adaptée, et pour qui pas ?</h1>
           <p className="sub">
-            Construire une retraite par capitalisation n'est ni une obligation ni une solution
-            universelle. Voici les situations où la démarche a du sens, et celles où d'autres
-            priorités passent avant.
+            Épargner pour sa retraite n'est pas une obligation, et tout le monde n'y a pas intérêt tout de suite. À qui cela convient, et dans quels cas d'autres priorités passent avant.
           </p>
         </div>
       </section>
@@ -32,24 +30,14 @@ export default function PourQuiCapitalisation() {
       <section className="section">
         <div className="container prose">
           <p>
-            La retraite par capitalisation se construit en complément de la retraite par
-            répartition, qui reste le socle de vos revenus. Elle consiste à épargner pendant la
-            vie active pour disposer d'un capital, puis d'un revenu complémentaire. Cette démarche
-            est utile quand elle correspond à votre situation. Elle est inutile, voire risquée,
-            lorsqu'elle est engagée trop tôt dans le désordre. Pour une vue d'ensemble, lisez
-            d'abord la page{" "}
+            La retraite par capitalisation consiste à épargner pendant la vie active pour disposer d'un capital, puis d'un revenu qui s'ajoute à la pension. La pension par répartition reste la base de vos revenus. Si vous avez de quoi épargner régulièrement et plusieurs années devant vous, elle peut être utile. Sans réserve pour les imprévus ou avec un crédit cher à rembourser, elle peut attendre, et s'y lancer trop tôt est même risqué. Pour une vue d'ensemble, lisez d'abord la page{" "}
             <Link to="/retraite-par-capitalisation">retraite par capitalisation</Link>.
           </p>
 
-          <h2>Les profils pour lesquels la démarche est pertinente</h2>
-          <p>
-            Les pistes ci-dessous sont des repères généraux, pas une recommandation personnalisée.
-          </p>
+          <h2>À qui la capitalisation peut convenir</h2>
           <ul>
             <li>
-              <strong>Le cadre du privé.</strong> Plus les revenus d'activité sont élevés, plus la
-              part couverte par les régimes obligatoires tend à diminuer. L'écart à combler peut
-              justifier une épargne dédiée. Voir{" "}
+              <strong>Le cadre du privé.</strong> Plus le salaire est élevé, plus la part couverte par les régimes obligatoires tend à diminuer. L'écart à combler peut justifier une épargne dédiée. Voir{" "}
               <Link to="/guide/retraite-complementaire-agirc-arrco-cadres-calcul">
                 la retraite complémentaire des cadres
               </Link>
@@ -57,24 +45,21 @@ export default function PourQuiCapitalisation() {
             </li>
             <li>
               <strong>Le fonctionnaire.</strong> La pension est calculée sur le traitement
-              indiciaire, hors primes pour l'essentiel. Si les primes pèsent dans la rémunération,
-              l'écart peut être sensible. Voir{" "}
+              indiciaire, en laissant de côté la plus grande partie des primes. Si elles pèsent dans votre rémunération, l'écart peut être sensible. Voir{" "}
               <Link to="/guide/retraite-fonctionnaires-completer">
                 compléter la retraite d'un fonctionnaire
               </Link>
               .
             </li>
             <li>
-              <strong>L'indépendant.</strong> Les régimes obligatoires et les possibilités de
-              déduction diffèrent des salariés. Voir{" "}
+              <strong>L'indépendant.</strong> Ses régimes obligatoires et ses possibilités de déduction ne sont pas ceux d'un salarié. Voir{" "}
               <Link to="/guide/retraite-independants-per-ou-madelin">
                 PER ou Madelin pour les indépendants
               </Link>
               .
             </li>
             <li>
-              <strong>Le couple.</strong> Deux carrières, deux horizons, parfois deux fiscalités :
-              l'épargne peut se répartir de façon cohérente. Voir{" "}
+              <strong>Le couple.</strong> Deux carrières, deux dates de départ, parfois deux tranches d'imposition : mieux vaut décider ensemble qui épargne quoi, et où. Voir{" "}
               <Link to="/guide/epargne-retraite-en-couple-et-transmission">
                 épargne retraite en couple
               </Link>
@@ -82,11 +67,7 @@ export default function PourQuiCapitalisation() {
             </li>
           </ul>
           <p>
-            Dans tous les cas, certains traits rendent la démarche plus cohérente : un horizon de
-            plusieurs années, une capacité d'épargne régulière qui ne met pas votre budget en
-            tension, une tranche marginale d'imposition qui rend certains avantages fiscaux
-            intéressants, et la capacité d'accepter des variations de valeur sans vendre dans la
-            précipitation.
+            Quel que soit votre statut, il vous faut plusieurs années devant vous, de quoi épargner chaque mois sans mettre votre budget en difficulté, et assez de sang-froid pour ne pas tout vendre à la première baisse. Une tranche marginale d'imposition élevée rend en plus certains avantages fiscaux intéressants.
           </p>
 
           <h2>Les situations où ce n'est pas adapté, ou pas prioritaire</h2>
@@ -116,15 +97,13 @@ export default function PourQuiCapitalisation() {
                 <tr>
                   <td>Besoin de liquidité à court terme</td>
                   <td>
-                    Certaines enveloppes sont bloquées ou fiscalement pénalisées en cas de sortie
-                    anticipée.
+                    Certains placements sont bloqués, ou plus imposés si vous sortez trop tôt.
                   </td>
                 </tr>
                 <tr>
                   <td>Aversion à toute fluctuation</td>
                   <td>
-                    Si une baisse temporaire vous est insupportable, les supports exposés aux
-                    marchés ne vous conviennent pas, et le rendement attendu s'en ressent.
+                    Si vous ne supportez pas l'idée d'une baisse, même temporaire, évitez les supports exposés aux marchés. Le rendement attendu sera plus faible.
                   </td>
                 </tr>
                 <tr>
@@ -136,12 +115,11 @@ export default function PourQuiCapitalisation() {
                 <tr>
                   <td>Relevé de carrière non vérifié</td>
                   <td>
-                    Impossible de chiffrer l'écart réel, donc l'objectif d'épargne. Commencez par
-                    cette vérification.
+                    Tant qu'il peut contenir des erreurs, impossible de chiffrer l'écart, donc l'objectif d'épargne. Commencez par là.
                   </td>
                 </tr>
                 <tr>
-                  <td>Levier plus efficace ailleurs</td>
+                  <td>Une autre solution plus efficace</td>
                   <td>
                     Racheter des trimestres, retarder son départ ou cumuler emploi et retraite peut
                     parfois être plus utile.
@@ -155,32 +133,29 @@ export default function PourQuiCapitalisation() {
             <Link to="/guide/rachat-de-trimestres-ou-per-que-choisir">
               rachat de trimestres ou PER : que choisir
             </Link>{" "}
-            compare les logiques. Vous pouvez aussi consulter{" "}
+            compare les deux. Vous pouvez aussi consulter{" "}
             <Link to="/guide/surcote-decote-retraite">surcote et décote</Link> ou{" "}
             <Link to="/guide/cumul-emploi-retraite-comment-ca-marche">le cumul emploi-retraite</Link>
             .
           </p>
 
-          <h2>Les risques à avoir en tête avant de commencer</h2>
+          <h2>Les risques à connaître avant de commencer</h2>
           <ul>
             <li>
               <strong>Perte en capital :</strong> selon les supports, la valeur peut baisser,
               parfois durablement.
             </li>
             <li>
-              <strong>Inflation :</strong> un capital qui ne progresse pas assez perd du pouvoir
-              d'achat.
+              <strong>Inflation :</strong> si votre capital progresse moins vite que les prix, il perd du pouvoir d'achat.
             </li>
             <li>
-              <strong>Longévité :</strong> un capital peut s'épuiser si la retraite dure plus
-              longtemps que prévu.
+              <strong>Longévité :</strong> si la retraite dure plus longtemps que prévu, le capital peut s'épuiser avant vous.
             </li>
             <li>
-              <strong>Illiquidité :</strong> certaines enveloppes sont bloquées ou difficiles à
-              revendre.
+              <strong>Illiquidité :</strong> certains placements sont bloqués, comme le PER, ou longs à revendre, comme l'immobilier.
             </li>
             <li>
-              <strong>Frais :</strong> ils s'accumulent et réduisent le résultat final.
+              <strong>Frais :</strong> prélevés chaque année, ils finissent par peser lourd sur le résultat final.
             </li>
             <li>
               <strong>Changement de règles fiscales :</strong> les avantages d'aujourd'hui peuvent
@@ -188,11 +163,10 @@ export default function PourQuiCapitalisation() {
             </li>
           </ul>
 
-          <h2>Autodiagnostic : dix questions à vous poser</h2>
+          <h2>Dix questions à vous poser</h2>
           <p>
-            Ces questions ne remplacent pas une analyse personnalisée. Si vous hésitez sur
-            plusieurs d'entre elles, il est probablement préférable de clarifier ces points avant
-            d'engager la moindre somme.
+            Si vous hésitez sur plusieurs d'entre elles, réglez ces points avant de verser quoi que
+            ce soit.
           </p>
           <ol>
             {questions.map((q) => (
@@ -202,7 +176,7 @@ export default function PourQuiCapitalisation() {
           {/* À COMPLÉTER : critères éventuels d'accompagnement (montant minimal d'épargne, profils non pris en charge) à communiquer au visiteur */}
           <p>
             Les critères d'accompagnement, le cas échéant, sont précisés par écrit avant tout
-            engagement. Pour en savoir plus sur la démarche, voyez{" "}
+            engagement. Pour en savoir plus, voyez{" "}
             <Link to="/accompagnement-retraite-capitalisation">l'accompagnement</Link> et{" "}
             <Link to="/comment-nous-travaillons">notre façon de travailler</Link>.
           </p>

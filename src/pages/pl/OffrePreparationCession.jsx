@@ -6,89 +6,89 @@ import meta from "./OffrePreparationCession.meta.js";
 
 const etapes = [
   {
-    titre: "État des lieux patrimonial et des droits à retraite",
+    titre: "Ce que vous avez, ce que vos caisses vous doivent",
     texte:
-      "Nous recensons ce que vous détenez (épargne, contrats, immobilier, structure d'exercice) et vos droits acquis auprès des caisses de base et complémentaire. Sans cette base vérifiée, impossible de savoir ce que la cession devra, ou non, compenser.",
+      "Nous recensons votre épargne, vos contrats, votre immobilier, votre structure d'exercice et vos droits dans les caisses de base et complémentaire. C'est ce qui permet de savoir si votre retraite a besoin du prix du cabinet, et pour quelle part.",
   },
   {
-    titre: "Objectif de revenu et calendrier de départ",
+    titre: "Le revenu visé et les dates",
     texte:
-      "Nous chiffrons, avec des hypothèses affichées et modifiables, le revenu visé après l'arrêt de l'activité et l'écart éventuel avec la pension attendue. La date de cession et la date de départ à la retraite ne coïncident pas toujours : le calendrier est examiné à part.",
+      "Nous chiffrons le revenu que vous voulez après l'arrêt et l'écart avec la pension attendue, avec des hypothèses écrites et modifiables. On ne cède pas toujours le jour où l'on part à la retraite : les deux dates sont étudiées séparément.",
   },
   {
-    titre: "Scénarios de cession, du point de vue financier",
+    titre: "Et si la cession se passe autrement ?",
     texte:
-      "Cession à un repreneur, cession tardive, cession à prix inférieur aux attentes ou absence de repreneur : nous testons l'effet de chaque cas sur votre trajectoire financière. Nous ne fixons aucun prix : nous regardons ce que votre plan supporte.",
+      "Une vente comme prévu, une vente tardive, un prix décevant, pas de repreneur du tout : nous regardons ce que devient votre retraite dans chaque cas. Nous ne fixons aucun prix.",
   },
   {
-    titre: "Piste de placement du produit éventuel",
+    titre: "Où placer le produit de la vente",
     texte:
-      "Si un produit de cession est perçu, nous présentons les enveloppes possibles (assurance-vie, PER, SCPI, immobilier), leurs contreparties, leur fiscalité de sortie et leur liquidité, sans classement unique et sans promesse de rendement.",
+      "Si vous percevez un produit de cession, nous comparons les placements possibles (assurance-vie, PER, SCPI, immobilier) : contreparties, impôt à la sortie, délai pour récupérer l'argent. Aucun n'est présenté comme le meilleur, et aucun rendement n'est promis.",
   },
   {
-    titre: "Revenus de remplacement et cumul",
+    titre: "Vivre sans les honoraires",
     texte:
-      "Nous articulons pension, retraits d'épargne et, le cas échéant, cumul emploi-retraite, pour étudier comment passer du revenu d'activité à des revenus de remplacement, et dans quel ordre mobiliser chaque source.",
+      "Pension, retraits sur l'épargne et, le cas échéant, cumul emploi-retraite : nous étudions dans quel ordre utiliser chaque source pour remplacer vos revenus d'activité.",
   },
 ];
 
 const livrables = [
-  "Une synthèse écrite de votre situation patrimoniale et de vos droits, avec les hypothèses retenues.",
-  "Une trajectoire chiffrée de l'objectif de revenu, comparée à plusieurs scénarios de cession, avec leurs limites.",
-  "Une présentation écrite des pistes de placement d'un éventuel produit de cession, avec leurs avantages et leurs contreparties.",
-  "Un plan d'actions ordonné et daté, que vous êtes libre de mettre en œuvre avec nous ou non.",
+  "Une synthèse écrite de votre patrimoine et de vos droits à retraite, avec les hypothèses retenues.",
+  "Votre objectif de revenu chiffré selon plusieurs scénarios de cession, y compris les moins bons, avec leurs limites.",
+  "Une comparaison écrite des placements possibles pour un éventuel produit de cession.",
+  "Un plan d'actions ordonné et daté, que vous mettez en œuvre avec nous ou non.",
 ];
 
 export default function OffrePreparationCession() {
   return (
     <>
       <EnTetePL
-        eyebrow="Professions libérales — offre"
+        eyebrow="Professions libérales"
         h1={meta.h1}
-        sub="Un accompagnement financier pour préparer la cession de votre cabinet et vos revenus de retraite : patrimoine, placement d'un éventuel produit de cession, revenus de remplacement."
+        sub="Que devient votre retraite si le cabinet se vend bien, se vend mal ou ne se vend pas ? Nous préparons avec vous le volet financier : patrimoine, placement du produit de cession, revenus après l'arrêt."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            cet accompagnement aide un professionnel libéral à préparer financièrement la cession de son cabinet et son départ à la retraite : patrimoine, usage d'un éventuel produit de cession, revenus de remplacement. Il n'évalue pas le cabinet, ne promet aucun prix de cession ni rendement, et ne remplace ni un conseil juridique ni un conseil fiscal.
+            nous vous aidons à préparer financièrement la cession de votre cabinet et votre départ : ce que vous possédez, ce que pourrait devenir le produit de la vente, ce qui remplacera vos revenus. Nous n'évaluons pas le cabinet, nous ne promettons ni prix de cession ni rendement, et nous ne remplaçons ni un conseil juridique ni un conseil fiscal.
           </EnBref>
           <Sommaire
             items={[
-              ["pour-qui", "À qui s'adresse cet accompagnement ?"],
-              ["pourquoi", "Pourquoi préparer la cession avec sa retraite ?"],
-              ["etapes", "Quelles sont les étapes ?"],
-              ["livrables", "Que recevez-vous ?"],
-              ["perimetre", "Que ne faisons-nous pas ?"],
+              ["pour-qui", "Quels libéraux accompagnons-nous ?"],
+              ["pourquoi", "Pourquoi ne pas compter seulement sur la vente"],
+              ["etapes", "Les cinq étapes"],
+              ["livrables", "Ce que nous vous remettons"],
+              ["perimetre", "Ce que nous laissons à d'autres professionnels"],
               ["remuneration", "Comment l'accompagnement est-il rémunéré ?"],
-              ["risques", "Quels risques garder en tête ?"],
+              ["risques", "Ce qui peut mal tourner"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
           />
 
           <Definition terme="Préparation financière de la cession d'un cabinet">
-            démarche qui examine l'effet d'une cession de cabinet ou de patientèle sur le patrimoine et les revenus de retraite du professionnel, sans évaluer l'activité cédée ni intervenir sur l'acte de cession.
+            étude de l'effet d'une cession de cabinet ou de patientèle sur le patrimoine et les revenus de retraite du professionnel, sans évaluer l'activité cédée ni intervenir sur l'acte de cession.
           </Definition>
 
-          <h2 id="pour-qui">À qui s'adresse cet accompagnement ?</h2>
+          <h2 id="pour-qui">Quels libéraux accompagnons-nous ?</h2>
           <Reponse>
-            Il s'adresse aux professionnels libéraux qui envisagent de céder leur cabinet, leur patientèle ou leurs parts de société d'exercice dans les années à venir et veulent situer l'effet de cette opération sur leur retraite. Il suppose un horizon de plusieurs années et l'acceptation que le produit de cession et la valeur de l'épargne restent incertains.
+            Ceux qui pensent céder leur cabinet, leur patientèle ou leurs parts de société d'exercice dans les années à venir et veulent savoir ce que cela changera pour leur retraite. Il faut s'y prendre plusieurs années avant et admettre que ni le produit de la cession ni la valeur de l'épargne ne sont connus d'avance.
           </Reponse>
           <p>
-            Avant tout rendez-vous, le guide sur la <LienPL slug="transmission-cabinet-patientele-retraite">transmission du cabinet et la retraite</LienPL> décrit les mécanismes généraux, et celui sur la <LienPL slug="societe-exercice-selarl-sasu-retraite">société d'exercice (SELARL, SASU) et la retraite</LienPL> rappelle ce que la structure change à la sortie.
+            Le guide sur la <LienPL slug="transmission-cabinet-patientele-retraite">transmission du cabinet et la retraite</LienPL> explique comment se passe une cession. Si vous exercez en société, lisez aussi celui sur la <LienPL slug="societe-exercice-selarl-sasu-retraite">société d'exercice (SELARL, SASU) et la retraite</LienPL> : la structure change ce qui se passe à la sortie.
           </p>
 
-          <h2 id="pourquoi">Pourquoi préparer la cession avec sa retraite ?</h2>
+          <h2 id="pourquoi">Pourquoi ne pas compter seulement sur la vente</h2>
           <Reponse>
-            Parce que la cession ne remplace pas la retraite : son produit n'est ni connu ni garanti à l'avance, il dépend de l'existence d'un repreneur, peut être imposé et arrive en une fois, alors que les besoins s'étalent sur des années. Les droits acquis auprès des caisses et l'épargne constituée restent la base à situer.
+            Le prix d'un cabinet n'est ni connu ni garanti à l'avance. Il faut un repreneur, le produit peut être imposé, et il arrive en une fois alors que vous aurez besoin d'un revenu pendant des années. La base de votre retraite, ce sont les droits acquis dans vos caisses et l'épargne déjà constituée.
           </Reponse>
           <p>
-            Pour situer cette base, voyez la page sur la <LienPL slug="pension-moyenne-taux-remplacement-liberaux">pension moyenne et le taux de remplacement des libéraux</LienPL>, et la page <Link to="/professions-liberales">Retraite des professions libérales</Link> pour retrouver le guide de votre caisse. Un horizon de plusieurs années avant le départ laisse le temps de situer ses droits, de réfléchir au placement d'un éventuel produit et d'organiser la transmission ; il ne s'agit pas d'une durée réglementaire, et le bon calendrier varie selon la profession et la situation de chacun. Si une activité réduite est envisagée après la cession, le guide sur le <LienPL slug="cumul-emploi-retraite-liberal">cumul emploi-retraite d'un libéral</LienPL> précise le cadre.
+            Pour évaluer cette base, voyez la <LienPL slug="pension-moyenne-taux-remplacement-liberaux">pension moyenne et le taux de remplacement des libéraux</LienPL>, puis le guide de votre caisse sur la page <Link to="/professions-liberales">Retraite des professions libérales</Link>. S'y prendre plusieurs années avant le départ laisse le temps de vérifier ses droits, de réfléchir au placement du produit et d'organiser la transmission. Aucun texte n'impose de durée : le bon calendrier varie selon votre profession et l'état de votre dossier. Et si vous comptez garder quelques consultations ou missions après la cession, le guide sur le <LienPL slug="cumul-emploi-retraite-liberal">cumul emploi-retraite d'un libéral</LienPL> donne les règles.
           </p>
 
-          <h2 id="etapes">Quelles sont les étapes ?</h2>
+          <h2 id="etapes">Les cinq étapes</h2>
           <Reponse>
-            La démarche suit cinq étapes : l'état des lieux du patrimoine et des droits à retraite, l'objectif de revenu et le calendrier de départ, l'examen de plusieurs scénarios de cession sous l'angle financier, les pistes de placement d'un éventuel produit de cession, puis l'organisation des revenus de remplacement et du cumul.
+            Nous faisons d'abord l'état de votre patrimoine et de vos droits, puis nous fixons le revenu visé et les dates. Nous testons ensuite plusieurs scénarios de cession sous l'angle financier. Restent deux questions : où placer un éventuel produit de cession, et comment remplacer vos honoraires, avec ou sans cumul.
           </Reponse>
         </div>
       </section>
@@ -108,15 +108,15 @@ export default function OffrePreparationCession() {
       <section className="section">
         <div className="container prose">
           <p>
-            À l'étape 4, les <LienPL slug="assurance-vie-scpi-lmnp-liberaux">enveloppes assurance-vie, SCPI et LMNP pour les libéraux</LienPL> en détaillent les contreparties. Si votre projet dépasse la cession, l'offre de <LienPL slug="offre-bilan-retraite-professions-liberales">bilan retraite pour professions libérales</LienPL> couvre l'ensemble de votre situation.
+            Pour préparer l'étape 4, la page <LienPL slug="assurance-vie-scpi-lmnp-liberaux">assurance-vie, SCPI et LMNP pour les libéraux</LienPL> détaille les contreparties de chaque placement. Si la cession est encore lointaine ou incertaine, commencez plutôt par le <LienPL slug="offre-bilan-retraite-professions-liberales">bilan retraite pour professions libérales</LienPL>, qui couvre l'ensemble du sujet.
           </p>
 
-          <h2 id="livrables">Que recevez-vous ?</h2>
+          <h2 id="livrables">Ce que nous vous remettons</h2>
           <Reponse>
-            Vous recevez des documents écrits : une synthèse de votre situation patrimoniale et de vos droits avec les hypothèses retenues, une trajectoire chiffrée comparée à plusieurs scénarios de cession, une présentation des pistes de placement et de leurs contreparties, et un plan d'actions. Le contenu exact et la fréquence du suivi sont précisés par écrit avant tout engagement.
+            Vous repartez avec une synthèse écrite de votre patrimoine et de vos droits, une projection chiffrée pour chaque scénario de cession, une comparaison des placements possibles et un plan d'actions daté. Les hypothèses figurent à côté des chiffres. Le contenu exact et la fréquence du suivi sont précisés par écrit avant tout engagement.
           </Reponse>
           <p>
-            Les chiffres présentés reposent sur des hypothèses affichées et modifiables (revenu visé, date de départ, rendement supposé, fiscalité en vigueur) : ils illustrent des ordres de grandeur, pas une prévision. Pour un premier repère avant tout rendez-vous, le <Link to="/simulateur-retraite">simulateur retraite</Link> et le <Link to="/bilan-retraite">bilan retraite</Link> permettent d'estimer l'écart entre pension attendue et revenu visé.
+            Revenu visé, date de départ, rendement supposé, fiscalité en vigueur : vous pouvez changer chaque hypothèse et voir l'effet sur le résultat. Ces calculs illustrent des ordres de grandeur, ils ne prédisent rien. Avant même de nous parler, le <Link to="/simulateur-retraite">simulateur retraite</Link> et le <Link to="/bilan-retraite">bilan retraite</Link> permettent d'estimer l'écart entre pension attendue et revenu visé.
           </p>
           <ul className="reassurance-list">
             {livrables.map((l) => (
@@ -124,43 +124,42 @@ export default function OffrePreparationCession() {
             ))}
           </ul>
 
-          <h2 id="perimetre">Que ne faisons-nous pas ?</h2>
+          <h2 id="perimetre">Ce que nous laissons à d'autres professionnels</h2>
           <Reponse>
-            L'accompagnement ne comprend ni valorisation du cabinet ou de la patientèle, ni promesse de prix de cession, ni conseil juridique, ni conseil fiscal personnalisé. Il n'offre aucune garantie de rendement ni de résultat. Le périmètre exact, y compris l'existence éventuelle d'une gestion sous mandat, est confirmé par écrit avant tout engagement.
+            Nous n'estimons pas la valeur du cabinet ou de la patientèle et ne promettons aucun prix. Le conseil juridique et le conseil fiscal personnalisé ne sont pas compris non plus. Aucun rendement ni résultat n'est garanti. Le périmètre exact, y compris l'existence éventuelle d'une gestion sous mandat, est confirmé par écrit avant tout engagement.
           </Reponse>
           <p>
-            Pour la fiscalité de la plus-value de cession, le guide sur la <LienPL slug="transmission-cabinet-patientele-retraite" /> expose les mécanismes généraux ; leur application à votre cas relève d'un expert-comptable ou d'un avocat fiscaliste. Le premier échange de 15 minutes ne vaut pas engagement : les conditions de l'accompagnement sont communiquées par écrit avant toute décision.
+            Le guide sur la <LienPL slug="transmission-cabinet-patientele-retraite" /> explique comment la plus-value de cession est imposée en général ; pour votre cas, adressez-vous à un expert-comptable ou à un avocat fiscaliste. Le premier échange de 15 minutes ne vaut pas engagement : les conditions de l'accompagnement sont communiquées par écrit avant toute décision.
           </p>
           <Tableau
             colonnes={["Inclus", "Non inclus"]}
             lignes={[
-              ["État des lieux patrimonial et des droits à retraite", "Évaluation du cabinet, de la patientèle ou des parts, et promesse de prix de cession"],
-              ["Scénarios de cession testés sous l'angle financier", "Recherche d'un repreneur et négociation de la cession"],
-              ["Pistes de placement d'un éventuel produit, avec contreparties", "Rédaction de l'acte, conseil juridique ou notarial"],
-              ["Réflexion sur les revenus de remplacement et le cumul", "Conseil fiscal personnalisé sur la plus-value (à demander à un expert-comptable ou un avocat fiscaliste)"],
-              ["Pédagogie sur les risques et les frais", "Garantie de rendement ou de résultat"],
+              ["État des lieux du patrimoine et des droits à retraite", "Évaluation du cabinet, de la patientèle ou des parts, et promesse de prix de cession"],
+              ["Effet de plusieurs scénarios de cession sur vos finances", "Recherche d'un repreneur et négociation de la cession"],
+              ["Placements possibles pour un éventuel produit, avec contreparties", "Rédaction de l'acte, conseil juridique ou notarial"],
+              ["Revenus après l'arrêt et cumul emploi-retraite", "Conseil fiscal personnalisé sur la plus-value (à demander à un expert-comptable ou un avocat fiscaliste)"],
+              ["Explication des risques et des frais", "Garantie de rendement ou de résultat"],
             ]}
           />
 
           <h2 id="remuneration">Comment l'accompagnement est-il rémunéré ?</h2>
           <Reponse>
-            Les modalités de rémunération sont décrites par écrit avant tout engagement. Ce site est édité par EXP Capital, cabinet de conseil en gestion de patrimoine, dont l'accompagnement peut être rémunéré par des honoraires et/ou des commissions selon la mission : c'est un conflit d'intérêts potentiel que nous signalons.
+            Les modalités de rémunération sont décrites par écrit avant tout engagement. Ce site est édité par EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915), dont l'accompagnement peut être rémunéré par des honoraires et/ou des commissions selon la mission : c'est un conflit d'intérêts potentiel que nous signalons.
           </Reponse>
           <p>
             Pour comprendre les modes de rémunération et leurs risques, voyez <Link to="/comment-nous-travaillons">notre méthode et notre cadre réglementaire</Link> et le guide{" "}
             <Link to="/guide/combien-coute-un-conseiller-en-gestion-de-patrimoine">Combien coûte un conseiller en gestion de patrimoine ?</Link>
           </p>
 
-          <h2 id="risques">Quels risques garder en tête ?</h2>
+          <h2 id="risques">Ce qui peut mal tourner</h2>
           <Reponse>
-            Le produit de cession peut être inférieur aux attentes, différé, voire nul faute de repreneur. Une fois placé, il expose à des risques : perte partielle ou totale du capital selon les supports, inflation, indisponibilité de certaines enveloppes, frais cumulés, changement des règles fiscales. L'accompagnement les expose, il ne les supprime pas.
+            La vente peut rapporter moins que prévu, prendre du retard ou ne pas se faire, faute de repreneur. Si elle aboutit, l'argent placé reste exposé : perte partielle ou totale du capital selon les supports, inflation, sommes bloquées sur certains placements, frais qui s'accumulent, règles fiscales qui changent. Un plan aide à s'y préparer, sans supprimer ces risques.
           </Reponse>
 
           <ARetenir
             points={[
-              "La cession ne remplace pas la retraite : son produit n'est ni connu ni garanti à l'avance.",
-              "L'accompagnement est financier et patrimonial : pas de valorisation du cabinet, pas de conseil juridique ni fiscal.",
-              "Les pistes de placement sont présentées avec leurs contreparties : aucune garantie de rendement ni de résultat.",
+              "Bâtissez votre retraite sur vos droits et votre épargne. Le prix du cabinet vient en plus, s'il vient.",
+              "Nous traitons la partie financière. L'évaluation, l'acte et la fiscalité de la plus-value reviennent à un évaluateur, un avocat, un notaire ou un expert-comptable.",
               "Rémunération, durée et conditions de fin de mission sont précisées par écrit avant tout engagement.",
             ]}
           />
@@ -192,7 +191,7 @@ export default function OffrePreparationCession() {
           <AuthorBox />
         </div>
       </section>
-      <CtaBanner title="Un échange de 15 minutes pour situer votre retraite et la cession de votre cabinet." />
+      <CtaBanner title="Vous pensez à céder votre cabinet ? Parlons de votre retraite pendant 15 minutes." />
     </>
   );
 }

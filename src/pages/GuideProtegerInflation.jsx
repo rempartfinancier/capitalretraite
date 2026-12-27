@@ -56,7 +56,7 @@ export default function GuideProtegerInflation() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide · Protéger son épargne · Inflation</span>
+          <span className="eyebrow">Guide</span>
           <h1>Protéger son épargne de l'inflation : ce qui joue sur le pouvoir d'achat</h1>
           <p className="sub">
             Publié le {V.maj} · mis à jour le {V.maj}
@@ -67,18 +67,17 @@ export default function GuideProtegerInflation() {
       <section className="section">
         <div className="container prose">
           <EnBref>
-            l'inflation réduit ce que l'on peut acheter avec son épargne ; ce qui compte est le rendement réel, soit
-            le rendement moins l'inflation. À {pct(INFLS[1])} d'inflation par an, {euros(CAP)} ne valent plus que{" "}
-            {euros(pouvoirAchat(INFLS[1]))} d'aujourd'hui après {ANS} ans. Aucun placement ne protège à coup sûr :
-            livrets, fonds en euros, actions et immobilier réagissent de façon différente, avec des limites propres.
+            regardez le rendement réel de votre épargne, c'est-à-dire le rendement moins l'inflation. À {pct(INFLS[1])} d'inflation par an, {euros(CAP)} ne valent plus que{" "}
+            {euros(pouvoirAchat(INFLS[1]))} d'aujourd'hui après {ANS} ans. Aucun placement ne protège à coup sûr : livrets et fonds en euros suivent parfois mal la hausse des prix,
+            actions et immobilier peuvent la compenser à long terme, mais leur valeur varie.
             En France, l'inflation sur un an est provisoirement de {pct(INFL.novembre2026Provisoire)} en novembre 2026.
           </EnBref>
 
           <p>
-            Après une année 2025 d'inflation faible, les prix ont accéléré en 2026. Cet épisode rappelle qu'une épargne
-            peut progresser en euros tout en perdant en pouvoir d'achat. Ce guide explique le mécanisme, calcule
-            l'effet sur {ANS} ans et décrit, sans prédire, ce que chaque famille de placements peut ou ne peut pas
-            faire. Il complète la page <a href="/proteger-son-epargne">Protéger son épargne</a> et le guide sur{" "}
+            Après une année 2025 d'inflation faible, les prix ont accéléré en 2026. Votre relevé peut donc afficher un gain en
+            euros alors que votre épargne achète moins de choses qu'avant. Nous calculons ici l'effet sur {ANS} ans, puis nous
+            regardons ce que chaque type de placement peut faire contre la hausse des prix. Pour les autres dangers, voyez la
+            page <a href="/proteger-son-epargne">Protéger son épargne</a> et le guide sur{" "}
             <a href="/guide/risques-retraite-par-capitalisation-inflation-krach-longevite">les risques de la retraite par capitalisation</a>.
           </p>
 
@@ -91,10 +90,10 @@ export default function GuideProtegerInflation() {
               ["livrets", "Les livrets réglementés suivent-ils l'inflation ?"],
               ["fonds-euros", "Les fonds en euros battent-ils l'inflation ?"],
               ["actions-immo", "Actions et immobilier : quelle protection ?"],
-              ["tableau", "Quels placements résistent à l'inflation, avec quelles limites ?"],
+              ["tableau", "Quels placements résistent à l'inflation, et avec quelles limites ?"],
               ["crise", "Où mettre son argent en cas de crise ou de krach ?"],
               ["faq", "Questions fréquentes"],
-              ["synthese", "Notre analyse, en synthèse"],
+              ["synthese", "Notre avis"],
             ]}
           />
 
@@ -113,8 +112,8 @@ export default function GuideProtegerInflation() {
           <Reponse>
             Selon l'INSEE, l'inflation sur un an était de {pct(INFL.octobre2026)} en octobre 2026 et, selon le résultat
             provisoire, de {pct(INFL.novembre2026Provisoire)} en novembre 2026. La moyenne annuelle était de{" "}
-            {pct(INFL[2025])} en 2025 et de {pct(INFL[2024])} en 2024. Ces chiffres passés ne préjugent pas de
-            l'avenir.
+            {pct(INFL[2025])} en 2025 et de {pct(INFL[2024])} en 2024. Personne ne connaît le chiffre des prochaines
+            années.
           </Reponse>
           <Tableau
             legende="Inflation en France (indice des prix à la consommation, INSEE)"
@@ -127,8 +126,8 @@ export default function GuideProtegerInflation() {
             ]}
           />
           <p>
-            Ces valeurs concernent l'indice des prix à la consommation : l'inflation vécue par chaque ménage peut
-            différer selon sa consommation (énergie, logement, alimentation).
+            Il s'agit de l'indice des prix à la consommation. Votre propre inflation peut être différente, selon ce que vous
+            dépensez en énergie, en logement ou en alimentation.
           </p>
 
           <h2 id="rendement-reel">Qu'est-ce que le rendement réel ?</h2>
@@ -138,10 +137,9 @@ export default function GuideProtegerInflation() {
             pouvoir d'achat recule, même quand le capital en euros progresse.
           </Reponse>
           <p>
-            Calcul exact : (1 + rendement) ÷ (1 + inflation) − 1. Avant toute fiscalité et tous frais non déjà déduits,
-            voici le rendement réel du Livret A et des fonds en euros pour trois valeurs d'inflation. Les taux ne sont
-            pas des projections : le Livret A est celui en vigueur du 1er août 2026 au 31 janvier 2027, le fonds en euros
-            est le rendement moyen de 2025.
+            La formule exacte est (1 + rendement) ÷ (1 + inflation) − 1. Le tableau l'applique au Livret A et aux fonds en
+            euros pour trois valeurs d'inflation, avant toute fiscalité et tous frais non déjà déduits. Le taux du Livret A est
+            celui en vigueur du 1er août 2026 au 31 janvier 2027, celui du fonds en euros est le rendement moyen de 2025.
           </p>
           <Tableau
             legende="Rendement réel annuel selon l'inflation retenue (avant impôts et prélèvements sociaux)"
@@ -155,8 +153,8 @@ export default function GuideProtegerInflation() {
             lignes={lignesReelles}
           />
           <p>
-            Rapprocher un taux passé ou en vigueur d'une inflation d'une autre période est un exercice d'illustration :
-            il montre l'ordre de grandeur de l'écart, pas un résultat à attendre.
+            Les taux et l'inflation comparés ici ne portent pas toujours sur la même période. Le tableau sert à voir combien
+            quelques points d'inflation changent le résultat, sans annoncer ce que rapportera votre épargne.
           </p>
 
           <h2 id="exemple">Que devient {euros(CAP)} en {ANS} ans selon l'inflation ?</h2>
@@ -172,9 +170,9 @@ export default function GuideProtegerInflation() {
             lignes={lignesPouvoir}
           />
           <p>
-            Maintenant, avec un rendement : le même capital placé {ANS} ans à un taux nominal constant, exprimé en euros
-            d'aujourd'hui. Les taux de {pct(RDTS[0])} (Livret A actuel) et de {pct(RDTS[1])} (fonds en euros 2025) sont
-            des hypothèses d'école, constantes et avant impôts : aucun taux n'est garanti sur {ANS} ans.
+            Le second tableau place ce même capital pendant {ANS} ans à un taux nominal constant et donne sa valeur en euros
+            d'aujourd'hui. Nous avons retenu {pct(RDTS[0])} (Livret A actuel) et {pct(RDTS[1])} (fonds en euros 2025), avant
+            impôts. C'est une hypothèse de calcul : aucun taux n'est garanti sur {ANS} ans.
           </p>
           <Tableau
             legende={`${euros(CAP)} placés ${ANS} ans à un taux constant : valeur en euros d'aujourd'hui`}
@@ -182,8 +180,7 @@ export default function GuideProtegerInflation() {
             lignes={lignesVingtAns}
           />
           <p>
-            Exemple illustratif, sans lien avec un cas réel. Le résultat dépend entièrement de l'écart entre les deux
-            taux, qui varie chaque année dans la réalité.
+            Tout se joue sur l'écart entre les deux taux. Dans la vraie vie, cet écart varie chaque année.
           </p>
 
           <h2 id="livrets">Les livrets réglementés suivent-ils l'inflation ?</h2>
@@ -193,23 +190,24 @@ export default function GuideProtegerInflation() {
             un plafond de {euros(V.livretAPlafond)}, selon Service-Public.
           </Reponse>
           <p>
-            Le Livret A offre une disponibilité immédiate et un capital garanti par l'État et couvert par la garantie des dépôts. Le taux
-            évolue au rythme des révisions. Le LEP est à {pct(V.lepTaux)} et le CEL à{" "}
-            {pct(V.celTaux)} sur la même période, selon Service-Public. La limite est double : le plafond de dépôt,
-            et un taux qui peut rester sous l'inflation. Ce qui se passe si la banque fait défaut est détaillé dans le guide{" "}
+            Le Livret A est disponible immédiatement, et son capital est garanti par l'État et couvert par la garantie des dépôts.
+            Le LEP est à {pct(V.lepTaux)} et le CEL à{" "}
+            {pct(V.celTaux)} sur la même période, selon Service-Public. Ces livrets conviennent à l'argent dont vous pourriez
+            avoir besoin vite. Pour une épargne longue, leur plafond et un taux parfois inférieur à l'inflation les limitent. Le
+            cas d'une banque en défaut est traité dans le guide{" "}
             <a href="/guide/garantie-des-depots-100000-euros-fgdr-banque-faillite">garantie des dépôts : 100 000 € par banque</a>.
           </p>
           {/* À VÉRIFIER : plafonds LDDS (12 000 €) et LEP (10 000 €) non confirmés en source primaire : non cités. */}
 
           <h2 id="fonds-euros">Les fonds en euros battent-ils l'inflation ?</h2>
           <Reponse>
-            Cela dépend de l'année. Le rendement moyen des fonds en euros a été de {pct(V.fondsEurosRendement2025)} en
-            2025, net de frais de gestion et avant impôts, alors que l'inflation moyenne était de {pct(INFL[2025])}.
-            Rien ne garantit un taux futur, et l'inflation peut le dépasser.
+            En 2025, oui : leur rendement moyen a été de {pct(V.fondsEurosRendement2025)}, net de frais de gestion et avant
+            impôts, pour une inflation moyenne de {pct(INFL[2025])}. Rien ne garantit que ce sera encore le cas. Les taux
+            futurs sont inconnus, et l'inflation peut les dépasser.
           </Reponse>
           <p>
-            Le capital d'un fonds en euros est garanti en euros par l'assureur, pas en pouvoir d'achat. Les taux de
-            chaque année ne sont connus qu'après coup. Pour la nature du risque (assureur, rendement, frais), voir{" "}
+            L'assureur garantit le nombre d'euros, mais rien ne garantit ce qu'ils permettront d'acheter. Le taux de chaque
+            année n'est connu qu'après coup. Les autres risques (assureur, rendement, frais) sont expliqués dans{" "}
             <a href="/guide/fonds-euros-ou-unites-de-compte-ou-est-le-risque">fonds en euros ou unités de compte</a>.
           </p>
 
@@ -220,33 +218,32 @@ export default function GuideProtegerInflation() {
             peut offrir des loyers révisables, avec des risques de vacance, de travaux et de liquidité.
           </Reponse>
           <p>
-            Ces deux classes d'actifs ne protègent pas à court terme : une baisse des marchés ou des prix peut survenir
-            en période d'inflation, et les frais ou la fiscalité réduisent le rendement. Pour l'immobilier détenu via
-            des parts, voir <a href="/guide/scpi-preparer-sa-retraite">SCPI et préparation de la retraite</a>, et{" "}
-            <a href="/guide/lmnp-risques">les risques du LMNP</a>. Pour une approche globale, voir{" "}
+            À court terme, ni l'une ni l'autre ne protège : les marchés ou les prix de l'immobilier peuvent baisser en pleine
+            période d'inflation, et les frais comme l'impôt réduisent le rendement. Côté immobilier, nous avons détaillé{" "}
+            <a href="/guide/scpi-preparer-sa-retraite">SCPI et préparation de la retraite</a> et{" "}
+            <a href="/guide/lmnp-risques">les risques du LMNP</a>. Pour comparer les supports entre eux, lisez{" "}
             <a href="/guide/avis-fonds-euros-etf-monde-scpi-retraite">fonds euros, ETF monde, SCPI</a>.
           </p>
 
           <h2 id="tableau">Quels placements résistent à l'inflation, et avec quelles limites ?</h2>
           <Reponse>
-            Aucune famille de placements ne protège à coup sûr le pouvoir d'achat. Les livrets ont un taux révisé selon
-            une règle liée à l'inflation, sans toujours la compenser, et restent plafonnés ; le fonds en euros garantit
-            des euros, pas des prix ; actions et immobilier peuvent suivre l'inflation à long terme, avec de fortes
-            variations et des risques propres.
+            À long terme, les actions et l'immobilier peuvent suivre les prix, au risque de fortes variations et de pertes. Le
+            taux des livrets tient compte de l'inflation sans toujours la compenser, et ils sont plafonnés. Le fonds en euros protège le montant en euros, sans
+            garantir son pouvoir d'achat. Aucun de ces placements n'offre de protection certaine.
           </Reponse>
           <Tableau
-            legende="Familles de placements face à l'inflation : mécanisme possible et limites (sans prédiction)"
+            legende="Les placements face à l'inflation : mécanisme possible et limites"
             colonnes={["Placement", "Mécanisme possible", "Limites"]}
             lignes={[
               [
                 "Livrets réglementés",
                 `Taux révisé selon une règle qui tient compte de l'inflation ; capital disponible. Livret A : ${pct(V.livretATaux)}, plafond ${euros(V.livretAPlafond)}.`,
-                "Taux possiblement inférieur à l'inflation ; plafond de dépôt ; capital limité par le plafond.",
+                "Taux parfois inférieur à l'inflation ; plafond de dépôt.",
               ],
               [
                 "Fonds en euros",
                 `Capital garanti en euros par l'assureur ; rendement moyen 2025 : ${pct(V.fondsEurosRendement2025)}, résultat passé.`,
-                "Garantie en euros, pas en pouvoir d'achat ; taux variable ; frais du contrat.",
+                "Pouvoir d'achat non garanti ; taux variable ; frais du contrat.",
               ],
               [
                 "Actions (via UC, PEA, compte-titres)",
@@ -263,24 +260,21 @@ export default function GuideProtegerInflation() {
 
           <h2 id="crise">Où mettre son argent en cas de crise ou de krach ?</h2>
           <Reponse>
-            Aucun support n'est sans risque en toutes circonstances. En cas de crise, les liquidités sur livrets restent
-            disponibles, avec la garantie du FGDR ou de l'État dans leurs limites ; le capital des fonds en euros est
-            garanti par l'assureur ; les actions peuvent baisser. Le choix dépend de l'horizon et de la capacité à
-            supporter une perte.
+            L'argent dont vous aurez besoin bientôt a sa place sur un livret, disponible et garanti par le FGDR ou l'État
+            dans certaines limites, ou sur un fonds en euros, garanti par l'assureur. Les actions peuvent baisser fortement :
+            réservez-les à l'argent que vous pouvez laisser placé longtemps.
           </Reponse>
           <p>
-            Une crise peut combiner une baisse des marchés, une inflation plus forte et des tensions sur les taux :
-            chaque risque touche les supports différemment. Ce qui reste utile est de distinguer l'argent dont on aura
-            besoin à court terme, de celui qui peut attendre, et de savoir, pour chaque support, qui garantit quoi et
-            dans quelle limite. Voir{" "}
-            <a href="/guide/mon-epargne-est-elle-protegee-checklist">la check-list de protection de l'épargne</a> et{" "}
+            Une crise peut combiner une baisse des marchés, une inflation plus forte et des tensions sur les taux, et ces
+            chocs ne touchent pas tous les placements de la même façon. Pour savoir qui garantit quoi, et jusqu'à quel
+            montant, servez-vous de{" "}
+            <a href="/guide/mon-epargne-est-elle-protegee-checklist">la check-list de protection de l'épargne</a>. Pour
+            répartir entre plusieurs contrats, voyez{" "}
             <a href="/guide/diversifier-son-epargne-combien-de-contrats-quelle-repartition">la diversification</a>.
           </p>
           <p>
-            Pour le cas particulier d'une baisse des marchés peu avant le départ en retraite, et ce que les règles
-            permettent ou non de faire, lisez{" "}
-            <a href="/guide/krach-avant-la-retraite-que-faire">krach avant la retraite : que faire ?</a>. Cette page
-            reste générale : elle ne remplace pas une analyse de votre situation.
+            Si les marchés baissent peu avant votre départ, un guide explique ce que les règles permettent ou non de faire :{" "}
+            <a href="/guide/krach-avant-la-retraite-que-faire">krach avant la retraite : que faire ?</a>
           </p>
 
           <ARetenir
@@ -288,35 +282,36 @@ export default function GuideProtegerInflation() {
               "Le rendement réel (rendement moins inflation) mesure l'évolution du pouvoir d'achat.",
               `À ${pct(INFLS[1])} d'inflation constante, ${euros(CAP)} ne valent plus que ${euros(pouvoirAchat(INFLS[1]))} d'aujourd'hui après ${ANS} ans, sans rendement.`,
               `Inflation : ${pct(INFL.octobre2026)} sur un an en octobre 2026, ${pct(INFL.novembre2026Provisoire)} en novembre 2026 (provisoire).`,
-              "Livrets, fonds en euros, actions et immobilier ont chacun des mécanismes et des limites ; aucun ne garantit le pouvoir d'achat.",
-              "Les exemples sont des illustrations à taux constants, pas des prévisions.",
+              "Ni les livrets, ni les fonds en euros, ni les actions, ni l'immobilier ne garantissent le pouvoir d'achat.",
             ]}
           />
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Notre avis</h2>
           <p>
-            L'inflation agit lentement mais se cumule : sur {ANS} ans, un écart de quelques points par an change
-            nettement le pouvoir d'achat final. Aucun support ne règle seul la question : les livrets et les fonds en
-            euros offrent un capital garanti en euros, les actions et l'immobilier un potentiel de long terme avec des
-            risques propres. L'enjeu est de connaître, pour chaque somme, son rôle, son horizon et ses limites.
+            Sur {ANS} ans, quelques points d'écart par an changent nettement ce que votre épargne permettra d'acheter.
+            Gardez sur des livrets ou un fonds en euros l'argent des prochaines années. Pour celui dont vous n'aurez pas besoin
+            avant longtemps, tout laisser sur ces supports vous expose à l'inflation : une part en actions ou en immobilier
+            peut se justifier si vous acceptez de voir sa valeur baisser, et parfois d'y perdre.
           </p>
           <p>
-            Pour tester vos hypothèses, utilisez le <a href="/simulateur-retraite">simulateur de retraite</a> ou, si vous
-            le souhaitez, le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>. Pour replacer ces
-            notions dans l'ensemble, voir la page <a href="/retraite-par-capitalisation">retraite par capitalisation</a>{" "}
-            et le <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet</a>. L'effet de
-            l'inflation sur le niveau de vie à la retraite dépend aussi du statut : voir les espaces{" "}
-            <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
-            <a href="/professions-liberales">professions libérales</a>. Les pensions de base sont en principe
-            revalorisées chaque année selon des règles fixées par la loi, sans garantie de suivre exactement l'évolution
-            des prix ; les hypothèses chiffrées du site sont datées de {V.maj} et à réviser régulièrement.
+            Votre pension aussi est concernée. Les pensions de base sont en principe revalorisées chaque année selon des règles
+            fixées par la loi, sans garantie de suivre exactement l'évolution des prix. Le reste dépend de votre statut : voyez
+            les espaces <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            <a href="/professions-liberales">professions libérales</a>.
+          </p>
+          <p>
+            Testez vos hypothèses dans le <a href="/simulateur-retraite">simulateur de retraite</a>, ou parlons-en lors d'un{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>. Si vous découvrez le sujet, commencez par la
+            page <a href="/retraite-par-capitalisation">retraite par capitalisation</a>{" "}
+            ou le <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet</a>. Nos hypothèses chiffrées
+            datent du {V.maj}.
           </p>
 
           <LiensConnexes
             liens={[
-              ["/proteger-son-epargne", "Protéger son épargne : le point d'entrée"],
+              ["/proteger-son-epargne", "Protéger son épargne : tous nos guides"],
               ["/guide/fonds-euros-ou-unites-de-compte-ou-est-le-risque", "Fonds en euros ou unités de compte : où est le risque ?"],
               ["/guide/krach-avant-la-retraite-que-faire", "Krach avant la retraite : que faire ?"],
               ["/guide/risques-retraite-par-capitalisation-inflation-krach-longevite", "Risques de la capitalisation : inflation, krach, longévité"],
@@ -331,8 +326,8 @@ export default function GuideProtegerInflation() {
           <div className="note">
             <p>
               Cette analyse est générale et ne constitue pas un conseil personnalisé : elle ne tient pas compte de votre
-              situation, de vos objectifs ni de votre tolérance au risque. Les exemples chiffrés sont des illustrations
-              pédagogiques à taux constants, sans lien avec un cas réel ; ils ne sont pas des prévisions. Les rendements
+              situation, de vos objectifs ni de votre tolérance au risque. Les exemples chiffrés sont fictifs et calculés à taux
+              constants. Les rendements
               et l'inflation passés ne préjugent pas des valeurs futures, et les placements en actions ou en
               unités de compte comportent un risque de perte en capital. Les règles citées sont celles connues au {V.maj} et
               susceptibles d'évoluer.

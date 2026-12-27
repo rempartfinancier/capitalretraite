@@ -7,15 +7,15 @@ const abs = Math.abs;
 export const FAQ = [
   {
     q: "La retraite par répartition va-t-elle disparaître ?",
-    a: `Aucun scénario du COR (rapport de ${V5_COR.millesime}) ne projette l'arrêt du système. Le COR projette un besoin de financement qui se creuse avec le temps (${n1(abs(V5_COR.soldeProjetePtPib[2070]))} points de PIB en 2070 dans le scénario de référence). Les paramètres (cotisations, âge, indexation, ressources) peuvent être modifiés par le législateur.`,
+    a: `Aucun scénario du COR (rapport de ${V5_COR.millesime}) ne projette l'arrêt du système. En revanche, le besoin de financement se creuse avec le temps : ${n1(abs(V5_COR.soldeProjetePtPib[2070]))} points de PIB en 2070 dans le scénario de référence. Le législateur peut modifier les cotisations, l'âge, l'indexation ou les ressources.`,
   },
   {
     q: "Que dit le COR sur l'avenir des retraites ?",
-    a: `Selon le COR (${V5_COR.millesime}), le solde du système est de ${n1(V5_COR.soldeSysteme2025MdEur)} Md€ en 2025 (${n1(V5_COR.soldeSysteme2025PtPib)} point de PIB). Il est projeté à ${n1(V5_COR.soldeProjetePtPib[2045])} point de PIB en 2045 et ${n1(V5_COR.soldeProjetePtPib[2070])} points en 2070, selon le scénario de référence. Ce sont des projections, pas des prévisions.`,
+    a: `Selon le COR (${V5_COR.millesime}), le solde du système est de ${n1(V5_COR.soldeSysteme2025MdEur)} Md€ en 2025 (${n1(V5_COR.soldeSysteme2025PtPib)} point de PIB). Il est projeté à ${n1(V5_COR.soldeProjetePtPib[2045])} point de PIB en 2045 et ${n1(V5_COR.soldeProjetePtPib[2070])} points en 2070, selon le scénario de référence. Ces projections changent avec les hypothèses retenues.`,
   },
   {
     q: "Quel est le ratio cotisants/retraités ?",
-    a: `Il dépend de la définition. Le COR publie un ratio démographique entre les 20-64 ans et les 65 ans et plus : ${n1(V5_COR.ratio20_64sur65plus[2025])} en 2025, environ ${n2(V5_COR.ratio20_64sur65plus[2070])} en 2070. Le rapport entre cotisants et retraités effectifs est plus bas : ${n1(V5_COR_RATIO_COTISANTS[2025])} en 2025 et ${n1(V5_COR_RATIO_COTISANTS[2070])} en 2070 dans le scénario de référence, selon le COR (rapport annuel 2026, fig. 2.3).`,
+    a: `Il y a deux définitions. Le COR publie un ratio démographique entre les 20-64 ans et les 65 ans et plus : ${n1(V5_COR.ratio20_64sur65plus[2025])} en 2025, environ ${n2(V5_COR.ratio20_64sur65plus[2070])} en 2070. Le rapport entre cotisants et retraités effectifs est plus bas : ${n1(V5_COR_RATIO_COTISANTS[2025])} en 2025 et ${n1(V5_COR_RATIO_COTISANTS[2070])} en 2070 dans le scénario de référence, selon le COR (rapport annuel 2026, fig. 2.3).`,
   },
   {
     q: "Quelle retraite en 2050 ?",
@@ -27,14 +27,14 @@ export const FAQ = [
   },
   {
     q: "Peut-on compter sur sa retraite ?",
-    a: "Les pensions sont versées aujourd'hui et le système est financé par des cotisations et d'autres ressources. Le niveau futur dépendra de choix collectifs et de votre carrière. Il est raisonnable de vérifier son relevé de carrière, d'obtenir une estimation sur info-retraite.fr et d'envisager, si besoin, une épargne complémentaire proportionnée.",
+    a: "Oui, mais sans en connaître le montant à l'avance. Les pensions sont versées aujourd'hui, et leur niveau futur dépendra de choix collectifs et de votre carrière. Vérifiez votre relevé, demandez une estimation sur info-retraite.fr, puis voyez si l'écart avec vos dépenses justifie une épargne complémentaire.",
   },
   {
     q: "Le système de retraite est-il en déficit aujourd'hui ?",
-    a: `Selon le COR (${V5_COR.millesime}), le système présente un solde de ${n1(V5_COR.soldeSysteme2025MdEur)} Md€ en 2025, soit ${n1(V5_COR.soldeSysteme2025PtPib)} point de PIB, pour des dépenses d'environ ${V5_COR.depenses2025MdEur} Md€. Le déficit est donc limité aujourd'hui, et les pensions sont payées. Les projections montrent un besoin de financement plus marqué à long terme.`,
+    a: `Selon le COR (${V5_COR.millesime}), le système présente un solde de ${n1(V5_COR.soldeSysteme2025MdEur)} Md€ en 2025, soit ${n1(V5_COR.soldeSysteme2025PtPib)} point de PIB, pour des dépenses d'environ ${V5_COR.depenses2025MdEur} Md€. Le déficit est donc limité aujourd'hui, et les pensions sont payées. Le besoin de financement projeté est plus marqué à long terme.`,
   },
   {
     q: "Faut-il épargner en complément de sa retraite ?",
-    a: "Ce n'est pas obligatoire, et cela dépend de votre taux de remplacement attendu, de votre âge et de votre capacité d'épargne. Une épargne régulière et modeste, estimée après avoir consulté ses droits, peut réduire l'incertitude. Elle comporte des risques de marché, des frais et une fiscalité à comparer avant de choisir.",
+    a: "Ce n'est pas obligatoire. Regardez d'abord la part de votre revenu que la pension remplacera, votre âge et ce que vous pouvez mettre de côté. Une épargne régulière, même modeste, peut réduire l'incertitude. Elle comporte des risques de marché, des frais et une fiscalité à comparer avant de choisir.",
   },
 ];

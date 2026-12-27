@@ -96,7 +96,7 @@ const partVersements = (age) => {
 const sources = [
   {
     label:
-      "info-retraite.fr — Groupement d'intérêt public Union Retraite : relevé de carrière, estimation indicative globale (EIG) et simulateur M@rel, pour connaître vos pensions futures avant de dimensionner l'épargne complémentaire",
+      "info-retraite.fr, Groupement d'intérêt public Union Retraite : relevé de carrière, estimation indicative globale (EIG) et simulateur M@rel, pour connaître vos pensions futures avant de dimensionner l'épargne complémentaire",
     url: "https://www.info-retraite.fr",
   },
 ];
@@ -106,7 +106,7 @@ export default function GuideEpargneMensuelleSelonAge() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide · Combien épargner pour la retraite</span>
+          <span className="eyebrow">Guide</span>
           <h1>Combien épargner par mois pour la retraite selon son âge ?</h1>
           <p className="sub">
             Un tableau d'épargne mensuelle à {ages[0]}, {ages[1]} et {ages[2]} ans pour viser un
@@ -126,9 +126,9 @@ export default function GuideEpargneMensuelleSelonAge() {
               {euros(arrondi(exCapital))} en euros d'aujourd'hui. Avec un rendement net
               illustratif de {pct(exRend)} par an, cela représente environ{" "}
               {euros(arrondi(e0))} par mois à {ages[0]} ans, {euros(arrondi(e1))} à {ages[1]} ans
-              et {euros(arrondi(e2))} à {ages[2]} ans : chaque décennie perdue multiplie l'effort
-              par {f1(x01)} puis {f1(x12)}. Ces montants sont des hypothèses d'école, pas des
-              promesses de rendement, et supposent que l'épargne suit l'inflation.
+              et {euros(arrondi(e2))} à {ages[2]} ans . Dix ans de retard multiplient l'effort par {f1(x01)}, dix de plus par {f1(x12)}. Le calcul
+              suppose un rendement constant, que personne ne garantit, et des versements qui
+              augmentent avec l'inflation.
             </p>
           </div>
 
@@ -142,43 +142,39 @@ export default function GuideEpargneMensuelleSelonAge() {
               <li><a href="#lecture">Comment lire ce tableau sans se tromper ?</a></li>
               <li><a href="#limites">Ce que le tableau ne dit pas</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Ce que nous retenons</a></li>
               <li><a href="#sources">Sources</a></li>
             </ol>
           </div>
 
           <p>
-            « Combien dois-je mettre de côté chaque mois ? » est la question que l'on pose le plus
-            souvent, et celle à laquelle les réponses toutes faites (« un dixième de vos revenus »)
-            servent le moins. Elles ignorent deux choses qui pèsent plus lourd que le salaire :
-            l'âge auquel on commence et le rendement que l'on suppose. Ce guide prend le problème
-            par l'autre bout : on fixe un complément de revenu visé, on calcule le capital qu'il
-            suppose, puis l'épargne mensuelle qui le construit, selon trois âges de départ et
-            trois rendements.
+            « Mettez de côté un dixième de vos revenus » : la règle est facile à retenir, mais elle
+            ignore l'âge auquel vous commencez et le rendement de votre épargne, qui pèsent
+            tous deux plus lourd que le salaire. Nous partons donc du résultat. On fixe un
+            complément de revenu, on calcule le capital nécessaire, puis l'épargne mensuelle qui
+            permet de le constituer, pour trois âges et trois rendements.
           </p>
           <p>
-            Ce n'est pas la méthode du guide{" "}
+            Pour savoir quel complément viser, lisez aussi{" "}
             <a href="/guide/combien-faut-il-epargner-pour-la-retraite">
               combien faut-il épargner pour la retraite
             </a>
-            , qui part de votre taux de remplacement, c'est-à-dire de l'écart entre votre dernier
-            revenu et votre future pension. Les deux se complètent : le premier dit quel complément
-            viser, celui-ci dit ce que coûte, mois après mois, chaque niveau de complément.
+            . Ce guide-là part de votre taux de remplacement, c'est-à-dire de l'écart entre votre
+            dernier revenu et votre future pension. Celui que vous lisez donne ensuite le prix, mois
+            après mois, de chaque niveau de complément.
           </p>
           <p>
-            Prenons un profil illustratif, sans lien avec un cas réel : un salarié de {ages[1]}{" "}
-            ans, qui sait qu'il lui manquera un complément à la retraite mais n'a jamais mis un
-            ordre de grandeur sur l'effort. Il découvrira dans le tableau qui suit que la question
-            n'est pas seulement « combien », mais « à partir de quand ».
+            Un salarié de {ages[1]} ans qui sait que sa pension ne suffira pas trouvera sur sa ligne
+            l'effort à fournir, et sur celle du dessous ce que lui coûterait une nouvelle décennie
+            d'attente.
           </p>
 
           <h2 id="tableau">Quelle épargne mensuelle selon l'âge et le rendement ?</h2>
           <p>
-            Les montants ci-dessous sont l'épargne mensuelle à verser jusqu'à {ageDepart} ans pour
-            financer, pendant {duree} ans, le complément indiqué. Ils sont exprimés en euros
-            d'aujourd'hui : il s'agit d'un pouvoir d'achat, pas d'un chèque à écrire à
-            l'identique pendant des décennies (voir la convention plus bas). Le rendement est un
-            rendement annuel net de frais, retenu comme hypothèse d'illustration.
+            Chaque case indique l'épargne mensuelle à verser jusqu'à {ageDepart} ans pour financer,
+            pendant {duree} ans, le complément indiqué. Les montants sont en euros d'aujourd'hui :
+            vos versements devront donc augmenter avec les prix (la convention est expliquée plus
+            bas). Le rendement est annuel et net de frais.
           </p>
           {grille.map((g) => (
             <div key={g.complement}>
@@ -218,16 +214,14 @@ export default function GuideEpargneMensuelleSelonAge() {
               {duree} ans, rendement du capital de {pct(rdNet)} par an pendant les retraits,
               inflation de {pct(inflation)} par an, versements réguliers qui suivent l'inflation,
               sans fiscalité ni frais autres que ceux déjà déduits du rendement net, et sans
-              pensions de base ou complémentaires, qui s'ajoutent au complément. Ces rendements
-              ne sont ni prévus ni garantis ; la performance passée ne préjuge pas de la
-              performance future.
+              pensions de base ou complémentaires, qui s'ajoutent au complément. 
             </p>
           </div>
 
           <h2 id="methode">Comment ces montants sont-ils calculés ?</h2>
           <p>
-            Le calcul se fait en deux temps, d'abord à rebours depuis la retraite, puis vers
-            l'avant depuis aujourd'hui. Chaque étape est une annuité, c'est-à-dire la somme
+            On calcule d'abord le capital nécessaire au départ en retraite, puis l'épargne mensuelle
+            qui permet de l'atteindre. Les deux étapes utilisent une annuité, c'est-à-dire la somme
             actualisée d'une série de versements ou de retraits réguliers.
           </p>
           <ol>
@@ -249,32 +243,29 @@ export default function GuideEpargneMensuelleSelonAge() {
             <strong>La convention « euros d'aujourd'hui ».</strong> Un complément de{" "}
             {euros(exC)} par mois dans {ageDepart - exAge} ans n'aura pas le pouvoir d'achat de{" "}
             {euros(exC)} aujourd'hui : avec {pct(inflation)} d'inflation par an, il en aurait bien
-            moins. Pour éviter cette illusion, tous les montants sont raisonnés en pouvoir d'achat
-            constant, ce qui revient à travailler avec des rendements réels :{" "}
+            moins. Tous les montants sont donc exprimés en pouvoir d'achat constant, ce qui revient
+            à travailler avec des rendements réels :{" "}
             rendement réel = (1 + rendement net) ÷ (1 + inflation) − 1. Un rendement net de{" "}
             {pct(rendements[0])} avec {pct(inflation)} d'inflation donne ainsi un rendement réel de{" "}
             {pc2(reel(rendements[0]))}, un rendement net de {pct(rendements[1])} donne{" "}
             {pc2(reel(rendements[1]))}, un rendement net de {pct(rendements[2])} donne{" "}
-            {pc2(reel(rendements[2]))}. On soustrait le rendement de l'inflation de façon
-            exacte (par un quotient), pas par une simple différence.
+            {pc2(reel(rendements[2]))}. Le quotient donne un résultat exact, là où une simple soustraction serait approximative.
           </p>
           <p>
-            Cette convention a une contrepartie qu'il faut dire : l'épargne mensuelle du tableau
-            est elle-même en euros d'aujourd'hui. Pour la tenir dans la durée, il faudrait
-            l'augmenter chaque année du taux d'inflation, ce qui est raisonnable si le salaire
-            suit, mais n'a rien d'automatique. À versement strictement fixe en euros courants,
-            l'effort initial serait plus faible et le résultat final moins élevé en pouvoir
-            d'achat.
+            En contrepartie, l'épargne mensuelle du tableau est elle aussi en euros d'aujourd'hui. Pour
+            la tenir dans la durée, il faudrait l'augmenter chaque année du taux d'inflation. C'est
+            faisable si votre salaire suit les prix, ce qui n'a rien d'automatique. Si vous
+            versez toujours la même somme en euros courants, l'effort diminue avec le temps et le
+            résultat final est moins élevé en pouvoir d'achat.
           </p>
           <p>
-            <strong>Pourquoi un rendement de retraits distinct.</strong> Pendant les retraits, le
+            <strong>Pourquoi le rendement change pendant les retraits.</strong> Pendant les retraits, le
             capital restant est en général investi plus prudemment : l'hypothèse retenue est{" "}
             {pct(rdNet)} net par an, soit {pc2(rdReel)} en réel. Le multiple obtenu (capital divisé
             par complément annuel) est de {f1(multipleReel)}, un peu en dessous du multiple de{" "}
             {f1(multipleRegle)} qu'implique la règle dite des {pct(regle)} (retrait annuel initial
-            égal à {pct(regle)} du capital), qui n'est qu'un ordre de grandeur non garanti. Notre
-            calcul, lui, épuise le capital au bout de {duree} ans : il ne dit rien de ce qui
-            arrive si l'on vit plus longtemps, point repris plus bas.
+            égal à {pct(regle)} du capital), qui n'est qu'un ordre de grandeur. Notre calcul épuise le capital au bout de {duree} ans : si
+            vous vivez plus longtemps, il ne reste rien.
           </p>
 
           <h2 id="exemple">Un exemple pas à pas</h2>
@@ -339,9 +330,8 @@ export default function GuideEpargneMensuelleSelonAge() {
             Sur {ageDepart - exAge} ans, les versements totalisent environ{" "}
             {euros(arrondi(exTotalVerse))} (en euros d'aujourd'hui). Les {euros(arrondi(exGains))}{" "}
             restants du capital viennent du rendement supposé, soit{" "}
-            {pct(Math.round((exGains / exCapital) * 100))} de l'objectif : une part qui dépend
-            entièrement d'une hypothèse que personne ne peut garantir. Si ce rendement n'est pas
-            au rendez-vous, c'est l'épargne qu'il faut augmenter, ou l'objectif qu'il faut revoir.
+            {pct(Math.round((exGains / exCapital) * 100))} de l'objectif. Si le rendement est plus faible que prévu, il faudra épargner davantage ou
+            viser moins haut.
           </p>
 
           <h2 id="temps">Combien coûte dix ans de retard ?</h2>
@@ -354,51 +344,45 @@ export default function GuideEpargneMensuelleSelonAge() {
             l'effort est multiplié par {f1(x02)}.
           </p>
           <p>
-            Pourquoi cet effet s'accélère-t-il ? Parce que chaque année de retard fait perdre deux
-            choses à la fois : un versement de plus à financer et une année de rendement sur tout
-            ce qui précède. À {ages[0]} ans, {pct(Math.round(100 - partVersements(ages[0])))} du
+            L'effort grimpe de plus en plus vite, car chaque année de retard retire à la fois un
+            versement et une année de rendement sur tout ce qui a déjà été versé. À {ages[0]} ans, {pct(Math.round(100 - partVersements(ages[0])))} du
             capital vient du rendement supposé et {pct(Math.round(partVersements(ages[0])))} des
             versements ; à {ages[2]} ans, c'est {pct(Math.round(100 - partVersements(ages[2])))}{" "}
-            contre {pct(Math.round(partVersements(ages[2])))}. Plus on commence tard, moins le
-            temps travaille à votre place.
+            contre {pct(Math.round(partVersements(ages[2])))}.
           </p>
           <p>
-            Cet effet est d'autant plus marqué que le rendement supposé est élevé : à{" "}
-            {ages[0]} ans contre {ages[2]} ans, l'écart est de {f1(rapportBas)} fois avec un
-            rendement net de {pct(rendements[0])} et de {f1(rapportHaut)} fois avec{" "}
-            {pct(rendements[rendements.length - 1])}. Un rendement élevé est donc le contraire d'un
-            filet de sécurité pour qui commence tard : il corrige moins qu'on ne le croit ce que
-            le calendrier a coûté. Le même raisonnement, appliqué à l'enveloppe PER, est détaillé
-            dans notre guide{" "}
+            Plus le rendement supposé est élevé, plus l'écart se creuse. Entre {ages[0]} et {ages[2]} ans,
+            l'effort est multiplié par {f1(rapportBas)} avec un rendement net de{" "}
+            {pct(rendements[0])}, et par {f1(rapportHaut)} avec{" "}
+            {pct(rendements[rendements.length - 1])}. Si vous commencez tard, ne comptez donc pas sur
+            un bon rendement pour rattraper toutes les années perdues. Nous appliquons le même
+            raisonnement au PER dans{" "}
             <a href="/guide/a-quel-age-commencer-per">à quel âge commencer un PER</a>.
           </p>
 
           <h2 id="lecture">Comment lire ce tableau sans se tromper ?</h2>
           <p>
-            Trois lectures évitent la plupart des contresens. D'abord, comparez les lignes entre
-            elles plutôt que de chercher « votre » chiffre : l'enseignement du tableau est la
-            pente selon l'âge, pas le montant exact. Ensuite, regardez l'écart entre colonnes :
-            passer de {pct(rendements[0])} à {pct(rendements[2])} de rendement net réduit
-            nettement l'effort, mais n'est pas un levier que vous contrôlez. Enfin, ces montants
-            s'ajoutent à vos pensions : ils financent un complément, pas un revenu complet.
+            Comparez d'abord les lignes entre elles : la hausse de l'effort avec l'âge est plus
+            instructive que le montant exact d'une case. Regardez ensuite l'écart entre les colonnes.
+            Passer de {pct(rendements[0])} à {pct(rendements[2])} de rendement net réduit nettement
+            l'effort, mais vous ne décidez pas du rendement. Rappelez-vous enfin que ces montants
+            financent un complément, qui s'ajoute à vos pensions.
           </p>
           <p>
-            Pour savoir quel complément viser, la seule base sérieuse est votre relevé de carrière
-            et l'estimation de vos pensions futures, disponibles sur info-retraite.fr. Le{" "}
-            <a href="/simulateur-retraite">simulateur retraite du site</a> permet ensuite
-            d'estimer l'écart entre vos revenus actuels et vos pensions, et de tester un versement
-            mensuel et une durée de votre choix : utilisez-le pour passer de ces ordres de grandeur
-            à votre cas. Il fonctionne avec ses propres hypothèses, modifiables à l'écran, et ses
-            résultats peuvent donc différer de ceux de ce tableau, qui repose sur les conventions
-            décrites ci-dessus.
+            Pour savoir quel complément viser, partez de votre relevé de carrière et de l'estimation de
+            vos pensions futures, disponibles sur info-retraite.fr. Le{" "}
+            <a href="/simulateur-retraite">simulateur retraite du site</a> estime ensuite l'écart
+            entre vos revenus actuels et vos pensions, et vous laisse tester un versement mensuel et
+            une durée. Il a ses propres hypothèses, modifiables à l'écran : ses résultats peuvent
+            différer de ceux du tableau.
           </p>
           <p>
-            Le tableau dit combien épargner, pas où. Le choix de l'enveloppe (PER, assurance-vie,
-            PEA) change la fiscalité et la liquidité de l'argent ; notre guide{" "}
+            Reste à savoir où placer cette épargne. Entre le PER, l'assurance-vie et le PEA, l'impôt et
+            la possibilité de récupérer son argent changent beaucoup. Notre guide{" "}
             <a href="/guide/meilleure-enveloppe-retraite">
               quelle est la meilleure enveloppe pour préparer sa retraite
             </a>{" "}
-            en compare les logiques, et nos pages{" "}
+            les compare, et nos pages{" "}
             <a href="/strategies/per">PER</a>,{" "}
             <a href="/strategies/assurance-vie-retraite">assurance-vie</a> et{" "}
             <a href="/strategies/pea-retraite">PEA</a> détaillent chacune.
@@ -408,13 +392,11 @@ export default function GuideEpargneMensuelleSelonAge() {
           <ul>
             <li>
               <strong>La fiscalité.</strong> Les rendements sont nets de frais, mais pas d'impôt.
-              À la sortie, la fiscalité dépend de l'enveloppe, de la tranche marginale et du mode
-              de retrait.
+              À la sortie, l'impôt dépend du placement, de votre tranche marginale et du mode de retrait.
             </li>
             <li>
               <strong>La durée de vie.</strong> Le capital est calculé pour {duree} ans de
-              retraits. Si vous vivez plus longtemps, il manque des années. C'est tout l'enjeu
-              du choix entre revenus à durée limitée et revenu à vie, traité dans{" "}
+              retraits. Si vous vivez plus longtemps, il manque des années. Le choix entre des revenus à durée limitée et un revenu à vie est traité dans{" "}
               <a href="/guide/rente-viagere-ou-retraits-programmes">
                 rente viagère ou retraits programmés
               </a>
@@ -441,8 +423,7 @@ export default function GuideEpargneMensuelleSelonAge() {
 
           <h3>Combien faut-il épargner par mois pour sa retraite ?</h3>
           <p>
-            Il n'y a pas de montant unique : cela dépend de l'âge de départ, du complément visé et
-            du rendement supposé. Dans les hypothèses de ce guide, un complément de{" "}
+            Tout dépend de l'âge auquel vous commencez, du complément visé et du rendement supposé. Dans les hypothèses de ce guide, un complément de{" "}
             {euros(exC)} par mois à {ageDepart} ans demande entre {euros(arrondi(epargneMensuelle(capitalCible(exC), ages[0], rendements[2])))}{" "}
             par mois (à {ages[0]} ans, avec {pct(rendements[2])}) et{" "}
             {euros(arrondi(epargneMensuelle(capitalCible(exC), ages[2], rendements[0])))} par mois
@@ -451,7 +432,7 @@ export default function GuideEpargneMensuelleSelonAge() {
 
           <h3>Faut-il épargner un pourcentage de son revenu ou un montant fixe ?</h3>
           <p>
-            Les deux approches se valent si elles sont suivies. Un pourcentage s'ajuste seul aux
+            Les deux conviennent, à condition de s'y tenir. Un pourcentage s'ajuste seul aux
             hausses de revenu et à l'inflation ; un montant fixe est plus simple à automatiser mais
             perd du pouvoir d'achat avec le temps. La convention de ce guide (versements qui
             suivent l'inflation) est plus proche du pourcentage.
@@ -460,35 +441,31 @@ export default function GuideEpargneMensuelleSelonAge() {
           <h3>Pourquoi raisonner en euros d'aujourd'hui ?</h3>
           <p>
             Parce que {euros(exC)} dans {ageDepart - exAge} ans n'achèteront pas ce que{" "}
-            {euros(exC)} achètent aujourd'hui. En raisonnant en pouvoir d'achat constant, on
-            compare des quantités qui ont un sens concret. Le coût est une hypothèse d'inflation
+            {euros(exC)} achètent aujourd'hui. Raisonner en pouvoir d'achat constant permet de comparer ces sommes à vos dépenses actuelles.
+            Il faut pour cela supposer une inflation
             ({pct(inflation)} par an ici), qui reste incertaine.
           </p>
 
           <h3>Les rendements du tableau sont-ils réalistes ?</h3>
           <p>
-            Ce sont trois hypothèses d'école, ni des prévisions ni des promesses. Un rendement
+            Ce sont trois hypothèses de calcul. Un rendement
             net de {pct(rendements[0])} évoque un placement très prudent ; {pct(rendements[2])} suppose une
-            part importante de supports risqués, donc une possible perte en capital. La bonne
-            pratique est de lire la ligne du milieu, puis de regarder ce que donnerait la colonne
-            la plus basse.
+            part importante de supports risqués, donc une possible perte en capital. Lisez d'abord la colonne du milieu, puis regardez ce que demanderait le rendement le plus bas.
           </p>
 
           <h3>Que faire si j'ai commencé tard ?</h3>
           <p>
-            Trois leviers existent : augmenter l'effort mensuel, viser un complément plus modeste,
+            Vous pouvez augmenter l'effort mensuel, viser un complément plus modeste,
             ou repousser l'âge de départ, ce qui allonge la durée d'épargne et raccourcit celle des
-            retraits à financer. Les trois peuvent se combiner. Le tableau permet de
-            mesurer chacun : par exemple, passer d'un complément de {euros(complements[2])} à{" "}
+            retraits à financer. Les trois solutions se combinent. Le tableau aide à les chiffrer : passer d'un complément de {euros(complements[2])} à{" "}
             {euros(complements[1])} fait baisser l'effort dans la même proportion que l'objectif.
           </p>
 
           <h3>Est-il trop tard pour commencer à épargner à 50 ans ?</h3>
           <p>
             Non, mais l'effort mensuel est nettement plus élevé qu'à 30 ans (voir le tableau ci-dessus).
-            Les leviers sont l'effort, l'objectif de complément et l'âge de départ. Dans tous les
-            cas, les rendements restent des hypothèses et le capital investi en unités de compte
-            peut baisser.
+            Vous pouvez aussi viser un complément plus modeste ou partir plus tard. Avec un horizon plus
+            court, gardez en tête que le capital investi en unités de compte peut baisser.
           </p>
 
           <h3>Ce calcul tient-il compte de mes pensions de retraite ?</h3>
@@ -502,44 +479,37 @@ export default function GuideEpargneMensuelleSelonAge() {
 
           <h3>Vaut-il mieux un capital ou une rente à la retraite ?</h3>
           <p>
-            Le tableau suppose des retraits programmés sur {duree} ans. Une rente viagère garantit
-            un revenu à vie mais vous fait renoncer au capital. Le comparatif{" "}
+            Le tableau suppose des retraits programmés sur {duree} ans. Une rente viagère garantit un revenu à vie, mais vous renoncez au capital. Le comparatif{" "}
             <a href="/guide/rente-viagere-ou-retraits-programmes">
               rente viagère ou retraits programmés
             </a>{" "}
-            détaille les compromis.
+            détaille les deux options.
           </p>
 
           <h3>Ces montants sont-ils un conseil personnalisé ?</h3>
           <p>
-            Non. Ce sont des illustrations pédagogiques, fondées sur des hypothèses uniformes,
-            qui ne tiennent compte ni de votre situation familiale, ni de votre fiscalité, ni de
-            vos autres actifs. Un échange avec un conseiller peut aider à les adapter.
+            Non. Les hypothèses sont les mêmes pour tous les lecteurs et ne tiennent compte ni de votre situation familiale, ni de votre fiscalité, ni de
+            vos autres actifs. Un échange avec un conseiller peut aider à adapter le calcul.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Ce que nous retenons</h2>
           <p>
-            Deux lectures s'imposent. La première : l'épargne mensuelle nécessaire est très
-            sensible à l'âge auquel on commence à épargner, bien plus qu'au rendement que l'on espère. Dans
-            nos hypothèses, l'écart entre {ages[0]} et {ages[2]} ans va de {f1(rapportBas)} à{" "}
-            {f1(rapportHaut)} fois selon le rendement, quand le complément visé joue seulement
-            proportionnellement. La seconde : un tableau n'est pas un plan. Il chiffre un ordre de
-            grandeur à partir d'hypothèses connues, et son utilité est de faire comprendre à partir
-            de quel moment l'effort devient lourd.
+            L'âge auquel vous commencez compte bien plus que le rendement que vous espérez. Dans nos
+            hypothèses, l'effort est multiplié par {f1(rapportBas)} à {f1(rapportHaut)} entre{" "}
+            {ages[0]} et {ages[2]} ans selon le rendement, alors qu'il augmente seulement en
+            proportion du complément visé.
           </p>
           <p>
-            Ne pas faire ce calcul a un coût : attendre « d'avoir les moyens » de commencer, c'est
-            souvent renoncer à la période où l'effort est le plus léger. Commencer modestement
-            et relever progressivement les versements vaut mieux qu'attendre le bon moment. Si
-            vous voulez replacer ces ordres de grandeur dans votre propre situation (pensions
-            attendues, épargne déjà constituée, âge de départ), le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à poser ce
-            cadre avant toute décision.
+            Attendre « d'avoir les moyens » de commencer, c'est souvent laisser passer la période où
+            l'effort est le plus léger. Mieux vaut commencer avec peu et augmenter les versements au
+            fil du temps. Pour refaire le calcul avec vos pensions attendues, votre épargne actuelle
+            et votre âge de départ, vous pouvez demander un{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
           <ul>
-            <li><a href="/retraite-par-capitalisation">Retraite par capitalisation : principes et enveloppes</a></li>
+            <li><a href="/retraite-par-capitalisation">Retraite par capitalisation : tous nos guides</a></li>
             <li>Espaces dédiés : <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a>, <a href="/professions-liberales">professions libérales</a></li>
             <li><a href="/guide/preparer-sa-retraite-a-40-ans">Préparer sa retraite à 40 ans</a></li>
             <li><a href="/guide/preparer-sa-retraite-a-50-ans">Préparer sa retraite à 50 ans</a></li>
@@ -559,24 +529,21 @@ export default function GuideEpargneMensuelleSelonAge() {
           </ul>
           <p>
             Les paramètres chiffrés (âges, rendements, durée de retraits, inflation) sont des
-            hypothèses d'illustration pédagogique du site, datées de {X.maj} ; ils ne proviennent
-            d'aucune source officielle et restent à réviser régulièrement.
+            hypothèses retenues par le site en {X.maj}. Ils ne proviennent d'aucune source officielle.
           </p>
 
           <div className="note">
             <p>
-              Cette analyse est générale et ne constitue pas un conseil personnalisé. Les
-              rendements utilisés sont des hypothèses illustratives, non des prévisions ni des
-              garanties ; les performances passées ne préjugent pas des performances futures.
-              Tout placement présente un risque de perte en capital, et la fiscalité dépend de
-              votre situation et de l'enveloppe choisie.
+              Cette analyse est générale et ne constitue pas un conseil personnalisé. Les rendements utilisés sont des hypothèses, ni prévues ni garanties, et les performances
+              passées ne préjugent pas des performances futures. Tout placement présente un risque de
+              perte en capital. L'impôt dépend de vos revenus et du placement choisi.
             </p>
           </div>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Un ordre de grandeur se calcule. Votre plan d'épargne se construit." />
+      <CtaBanner title="Parlons de votre épargne retraite" />
     </>
   );
 }

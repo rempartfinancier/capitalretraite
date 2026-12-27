@@ -86,9 +86,9 @@ export default function GuidePeaEnLigne() {
           <span className="eyebrow">Guide pratique</span>
           <h1>PEA en ligne : comment choisir et l'utiliser pour préparer sa retraite</h1>
           <p className="sub">
-            Banque en ligne, courtier, néobanque : l'enveloppe fiscale est la même, l'expérience
-            et la facture ne le sont pas. Voici une grille de choix, les étapes d'ouverture, et la
-            place réaliste du PEA dans une stratégie retraite.
+            Banque en ligne, courtier ou néobanque : la fiscalité est la même, les frais et le service ne le
+            sont pas. Comment choisir, comment ouvrir le plan, et ce qu'on peut en attendre pour la
+            retraite.
           </p>
         </div>
       </section>
@@ -104,18 +104,15 @@ export default function GuidePeaEnLigne() {
               sociaux à {pct(FISCALITE.prelevementsSociaux.pea)} sur les gains, aucune déduction à
               l'entrée. Le choix se joue sur cinq critères : frais de courtage, droits de garde,
               accès aux ETF éligibles, conditions de transfert et solidité de l'acteur. Pour la
-              retraite, le PEA est un outil de capitalisation en actions, à manier avec un horizon
-              long — et sans garantie du capital.
+              retraite, le PEA sert à investir en actions sur une longue durée, sans garantie du capital.
             </p>
           </div>
           <p>
-            Les requêtes « PEA en ligne » et « PEA banque en ligne » reviennent sans cesse, et pour
-            cause : ouvrir son plan depuis un écran est devenu banal. Mais « en ligne » recouvre
-            trois familles d'acteurs très différentes, et la facilité d'ouverture masque une
-            question plus importante : à quoi servira ce PEA dans dix, vingt ou trente ans ? Cet
-            article répond aux deux, sans comparer ligne à ligne les grilles tarifaires — c'est
-            l'objet de notre <a href="/guide/pea-banque-ou-courtier">comparatif banque ou courtier
-            en ligne</a>, à lire en complément.
+            Ouvrir son plan depuis un écran est devenu banal. Mais « en ligne » recouvre trois familles
+            d'acteurs très différentes, et la facilité d'ouverture fait oublier de se demander à quoi
+            servira ce PEA dans dix, vingt ou trente ans. Cet article traite les deux sujets. Pour les
+            grilles tarifaires ligne à ligne, voyez notre <a href="/guide/pea-banque-ou-courtier">comparatif banque ou courtier
+            en ligne</a>.
           </p>
 
           <div className="sommaire">
@@ -137,8 +134,8 @@ export default function GuidePeaEnLigne() {
           <h2 id="familles">Trois familles de PEA en ligne</h2>
           <p>
             <strong>La banque en ligne</strong> propose le PEA comme un produit parmi d'autres,
-            souvent adossé à un compte courant. Avantage : tout est au même endroit, et le service
-            client est généralement joignable. Contrepartie : la gamme de fonds et d'ETF est
+            souvent adossé à un compte courant. Tout est au même endroit, et le service client est
+            généralement joignable. En contrepartie, la gamme de fonds et d'ETF est
             parfois plus restreinte et la grille de frais n'est pas toujours la plus basse.
           </p>
           <p>
@@ -149,11 +146,14 @@ export default function GuidePeaEnLigne() {
           </p>
           <p>
             <strong>La néobanque ou l'application d'investissement</strong> met en avant la
-            simplicité et des tarifs affichés très bas, voire nuls. Un tarif bas est une bonne
-            nouvelle ; un « zéro frais » mérite en revanche d'être décortiqué (écart entre prix
-            d'achat et de vente, services facturés à l'acte, catalogue restreint). Notre analyse :
-            aucune famille n'est « la meilleure » en soi. La bonne est celle dont le coût, le
-            catalogue et le niveau d'autonomie exigé correspondent à votre façon d'épargner.
+            simplicité et des tarifs affichés très bas, voire nuls. Un tarif bas est une bonne nouvelle.
+            Un « zéro frais » mérite qu'on regarde comment l'acteur se paie : écart entre prix d'achat
+            et de vente, services facturés à l'acte, catalogue restreint.
+          </p>
+          <p>
+            Aucune famille n'est la meilleure pour tout le monde. Si vous voulez tout regrouper et
+            pouvoir joindre quelqu'un, la banque en ligne convient bien. Si vous investissez seul et
+            cherchez un large choix d'ETF à bas coût, regardez d'abord du côté des courtiers.
           </p>
 
           <h2 id="criteres">Les cinq critères de choix</h2>
@@ -213,18 +213,17 @@ export default function GuidePeaEnLigne() {
             </table>
           </div>
           <p>
-            Deux précisions. D'abord, un transfert conserve la date d'ouverture du plan, donc
-            l'antériorité fiscale : le choix n'est pas irréversible. Ne clôturez jamais un PEA
-            pour en rouvrir un ailleurs, vous perdriez l'ancienneté. Ensuite, un seul PEA par
+            Vous pourrez changer d'avis : un transfert conserve la date d'ouverture du plan, donc
+            l'antériorité fiscale. Ne clôturez jamais un PEA pour en rouvrir un ailleurs, vous perdriez
+            l'ancienneté. Notez aussi qu'un seul PEA par
             personne est autorisé (un PEA-PME peut s'y ajouter, dans la limite d'un plafond cumulé de{" "}
-            {euros(ENVELOPPES_NOV2026.peaPmePlafondCumule)}) : c'est un choix à faire sérieusement,
-            mais pas à faire peur.
+            {euros(ENVELOPPES_NOV2026.peaPmePlafondCumule)}).
           </p>
 
           <h2 id="exemple">Courtage et droits de garde : l'effet cumulé sur {PEA_LIGNE_NOV2026.dureeAnnees} ans</h2>
           <p>
-            Les frais de plateforme paraissent minuscules ordre par ordre. Cumulés sur des
-            versements réguliers, ils comptent. Hypothèses d'illustration, deux grilles fictives :
+            Les frais de plateforme paraissent minuscules ordre par ordre, mais ils comptent quand on verse
+            tous les mois pendant des années. Nous comparons deux grilles fictives, avec ces hypothèses :
           </p>
           <ul>
             <li>
@@ -235,7 +234,7 @@ export default function GuidePeaEnLigne() {
             <li>
               rendement brut hypothétique de {pct(RENDEMENTS.ucActionsLongTerme.moyen)} par an
               ({RENDEMENTS.ucActionsLongTerme.periode} des grands indices actions mondiaux, avant
-              frais — les performances passées ne préjugent pas des performances futures), ETF à{" "}
+              frais ; les performances passées ne préjugent pas des performances futures), ETF à{" "}
               {pct(EX.fraisEtf)} de frais courants dans les deux cas ;
             </li>
             <li>
@@ -277,11 +276,10 @@ export default function GuidePeaEnLigne() {
           </div>
           <p>
             L'écart final avoisine {euros(EX.ecart)} pour le même effort d'épargne, le même indice
-            et la même enveloppe. On remarque que le poste le plus lourd n'est pas le courtage mais
-            les droits de garde, parce qu'ils s'appliquent chaque année à un capital qui grossit.
-            Ce calcul est une illustration et non une prévision : un PEA est investi en actions, le
-            capital n'est pas garanti et peut être inférieur aux sommes versées. Pour tester vos
-            propres montants, utilisez le simulateur de notre{" "}
+            et le même plan. Les droits de garde coûtent plus cher que le courtage, parce qu'ils
+            s'appliquent chaque année à un capital qui grossit. Ce calcul illustre un mécanisme et ne
+            prévoit rien : un PEA est investi en actions, et sa valeur peut finir en dessous des sommes
+            versées. Pour tester vos propres montants, utilisez le simulateur de notre{" "}
             <a href="/guide/pea-banque-ou-courtier">comparatif des frais</a>.
           </p>
 
@@ -307,8 +305,8 @@ export default function GuidePeaEnLigne() {
             </li>
             <li>
               <strong>Effectuez un premier versement</strong>, même modeste : l'ouverture « prend
-              date » et fait courir le délai de {FISCALITE.peaExonerationIRApres} ans, un avantage
-              précieux si vous n'envisagez d'utiliser le plan que bien plus tard.
+              date » et fait courir le délai de {FISCALITE.peaExonerationIRApres} ans, même si vous ne
+              comptez utiliser le plan que bien plus tard.
             </li>
             <li>
               <strong>Mettez en place un versement programmé</strong> si vous le souhaitez, et
@@ -316,16 +314,16 @@ export default function GuidePeaEnLigne() {
             </li>
           </ol>
           <div className="note">
-            Un PEA ouvert chez un acteur en ligne se gère seul : pas de rendez-vous, mais pas de
-            filet non plus. Avant de verser quoi que ce soit, assurez-vous de comprendre ce que
+            Un PEA ouvert chez un acteur en ligne se gère seul, sans rendez-vous et sans personne pour vous
+            retenir. Avant de verser quoi que ce soit, assurez-vous de comprendre ce que
             vous achetez, et de pouvoir supporter une baisse temporaire de la valeur du plan.
           </div>
 
           <h2 id="retraite">La place du PEA dans la préparation de la retraite</h2>
           <p>
             Le PEA ne remplace ni les pensions de base et complémentaires, ni un PER, ni une
-            assurance-vie : il s'y ajoute. Son intérêt pour la retraite tient à quatre
-            caractéristiques.
+            assurance-vie : il s'y ajoute. Quatre règles déterminent ce qu'il peut vous apporter à la
+            retraite.
           </p>
           <ul>
             <li>
@@ -347,35 +345,33 @@ export default function GuidePeaEnLigne() {
             </li>
             <li>
               <strong>L'absence de déduction à l'entrée :</strong> contrairement au PER, un
-              versement sur un PEA ne réduit pas votre impôt de l'année. L'avantage est donc
-              concentré à la sortie, ce qui en fait un outil de patience.
+              versement sur un PEA ne réduit pas votre impôt de l'année. Tout l'avantage arrive à la
+              sortie.
             </li>
           </ul>
           <p>
-            Notre analyse : le PEA est surtout précieux pour la souplesse qu'il procure à la
-            retraite. Les retraits ne sont pas imposés comme un revenu et ne gonflent donc pas
-            mécaniquement la tranche d'imposition sur les gains, ce qui donne une marge de manœuvre
-            quand on combine plusieurs sources de revenus. Les règles précises de prise en compte des
+            À la retraite, le PEA est surtout apprécié pour sa souplesse. Les retraits ne sont pas imposés
+            comme un revenu et ne gonflent donc pas mécaniquement la tranche d'imposition sur les gains,
+            ce qui aide quand on combine plusieurs sources de revenus. Les règles précises de prise en compte des
             retraits dans le revenu fiscal de référence (qui conditionne certains taux, comme la
-            CSG sur les pensions) sont à vérifier auprès de l'administration fiscale. En
-            contrepartie, le PEA est exposé aux
-            actions du premier au dernier euro, sans compartiment sécurisé : un plan investi en
-            actions peut perdre une part importante de sa valeur sur une période de marché
-            difficile, au pire moment si l'on doit retirer. Les rendements de long terme des
+            CSG sur les pensions) sont à vérifier auprès de l'administration fiscale.
+          </p>
+          <p>
+            En contrepartie, le PEA est exposé aux actions du premier au dernier euro, sans compartiment
+            sécurisé. Il peut perdre une part importante de sa valeur pendant une période de marché
+            difficile, parfois au moment même où vous devez retirer. Les rendements de long terme des
             supports actions, de l'ordre de {pct(RENDEMENTS.ucActionsLongTerme.min)} à{" "}
             {pct(RENDEMENTS.ucActionsLongTerme.max)} par an en moyenne sur{" "}
             {RENDEMENTS.ucActionsLongTerme.periode}, sont un constat passé, avec de fortes
             variations annuelles et des années négatives. Rien ne garantit leur reproduction.
           </p>
           <p>
-            Comment faire vivre cette enveloppe en pratique ? Plus l'échéance de départ approche,
-            plus la question de la sécurisation se pose : réduire progressivement l'exposition
-            actions, ou arbitrer ce qu'on retire en premier, relève d'une stratégie d'ensemble, pas
-            d'une règle unique. Pour le contenu du plan (ETF ou fonds gérés activement), voyez notre
-            guide <a href="/guide/etf-ou-fonds-actifs">ETF ou fonds actifs</a>, et pour le rôle de
-            l'enveloppe dans une logique retraite la page{" "}
-            <a href="/strategies/pea-retraite">PEA et retraite</a>. Les limites de l'enveloppe
-            (plafond, clôture au décès, univers restreint) sont détaillées dans{" "}
+            Plus le départ approche, plus il faut penser à sécuriser. Faut-il réduire progressivement la part
+            en actions, et que retirer en premier ? La réponse dépend de ce que vous avez à côté du PEA :
+            pensions, assurance-vie, PER. Pour le contenu du plan (ETF ou fonds gérés activement), voyez notre
+            guide <a href="/guide/etf-ou-fonds-actifs">ETF ou fonds actifs</a>, et pour l'usage du plan à la
+            retraite la page{" "}
+            <a href="/strategies/pea-retraite">PEA et retraite</a>. Ses limites (plafond, clôture au décès, univers restreint) sont détaillées dans{" "}
             <a href="/guide/inconvenients-du-pea">les inconvénients du PEA</a>.
           </p>
 
@@ -383,39 +379,38 @@ export default function GuidePeaEnLigne() {
           <p>
             Après {FISCALITE.peaExonerationIRApres} ans, deux modes de sortie existent. Le retrait,
             partiel ou total, vous verse du capital : les gains sont exonérés d'impôt sur le
-            revenu, les prélèvements sociaux étant dus sur leur part. Vous gardez la main sur le
-            rythme, le montant et le moment, ce qui est utile pour piloter un budget de retraite.
+            revenu, mais les prélèvements sociaux restent dus sur leur part. Vous choisissez le montant et
+            le moment de chaque retrait, ce qui aide à tenir un budget de retraite.
           </p>
           <p>
-            La seconde voie est la conversion en <strong>rente viagère</strong>, possible après{" "}
+            L'autre possibilité est la conversion en <strong>rente viagère</strong>, possible après{" "}
             {FISCALITE.peaExonerationIRApres} ans : le capital converti sert à financer une rente
             versée à vie (les conditions, notamment le sort du plan, dépendent de l'établissement
             et sont à vérifier). Cette rente est exonérée d'impôt sur le revenu ; une
             fraction de son montant reste soumise aux prélèvements sociaux, selon un barème qui
             dépend de l'âge du bénéficiaire à la première échéance (à confirmer auprès de
             l'établissement). Elle assure un revenu
-            garanti tant que vous vivez, au prix de la disponibilité du capital, de sa
-            transmissibilité, et d'un taux de conversion qui dépend de l'âge et des tables de
-            mortalité de l'assureur. C'est en pratique une option peu utilisée : la rente
-            fige une décision irréversible. Pour la comparer avec des retraits programmés, voyez
+            garanti tant que vous vivez. En échange, vous ne disposez plus du capital et ne pouvez plus le
+            transmettre, et le taux de conversion dépend de l'âge et des tables de mortalité de
+            l'assureur. Cette option est peu utilisée en pratique, car la décision est irréversible. Pour
+            la comparer avec des retraits programmés, voyez
             notre <a href="/strategies/decumulation">page décumulation</a>.
           </p>
           <div className="note">
             Le PEA ne se transmet pas : au décès, le plan est clôturé et les titres rejoignent
-            la succession. Si la transmission compte pour vous, ce point oriente l'ordre dans
-            lequel vous utilisez vos enveloppes.
+            la succession. Si vous tenez à transmettre, mieux vaut dépenser le PEA de votre vivant et garder
+            d'autres contrats pour vos héritiers.
           </div>
 
           <h2 id="comparaison">PEA, PER, assurance-vie : où se situer</h2>
           <p>
-            Le PEA n'est qu'une des enveloppes de la préparation. Pour y voir clair, partez de la
-            question à laquelle chaque enveloppe répond :
+            Chacun de ces trois placements répond à un besoin différent :
           </p>
           <div className="table-scroll">
             <table>
               <thead>
                 <tr>
-                  <th>Enveloppe</th>
+                  <th>Placement</th>
                   <th>Avantage principal</th>
                   <th>Pour aller plus loin</th>
                 </tr>
@@ -440,15 +435,14 @@ export default function GuidePeaEnLigne() {
             </table>
           </div>
           <p>
-            Ces trois enveloppes ne s'excluent pas : leur ordre d'ouverture et d'alimentation
-            dépend de votre tranche d'imposition, de votre horizon et de votre tolérance au risque.
-            Nous ne pouvons pas répondre pour vous dans un article général, mais notre{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit</a> sert précisément à poser ce
-            cadre. Pour replacer ces enveloppes dans une démarche d'ensemble, consultez notre
-            présentation de la <a href="/retraite-par-capitalisation">retraite par
+            Vous pouvez avoir les trois. L'ordre dans lequel les ouvrir et les alimenter dépend de votre
+            tranche d'imposition, de votre horizon et de votre tolérance au risque. Un article général ne
+            peut pas trancher à votre place ; notre{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit</a> sert à en discuter à partir de vos
+            chiffres. Pour une vue d'ensemble, consultez notre présentation de la <a href="/retraite-par-capitalisation">retraite par
             capitalisation</a> et testez vos hypothèses avec le{" "}
-            <a href="/simulateur-retraite">simulateur retraite</a> (estimation indicative). Les
-            arbitrages diffèrent selon que vous êtes <a href="/salaries">salarié</a>,{" "}
+            <a href="/simulateur-retraite">simulateur retraite</a> (estimation indicative). Les choix
+            diffèrent selon que vous êtes <a href="/salaries">salarié</a>,{" "}
             <a href="/independants">indépendant</a> ou{" "}
             <a href="/professions-liberales">profession libérale</a>.
           </p>
@@ -462,10 +456,9 @@ export default function GuidePeaEnLigne() {
           </p>
           <h3>Quel est le meilleur PEA en ligne ?</h3>
           <p>
-            Il n'existe pas de réponse universelle : cela dépend de votre profil, du montant de vos
-            versements, de votre appétence pour la gestion autonome et du catalogue dont vous avez
-            besoin. Comparez sur les cinq critères de cet article, en lisant la grille tarifaire
-            complète.
+            Aucun n'est le meilleur pour tout le monde. Le choix dépend du montant de vos versements, de votre
+            goût pour la gestion autonome et du catalogue dont vous avez besoin. Comparez sur les cinq
+            critères de cet article, en lisant la grille tarifaire complète.
           </p>
           <h3>Faut-il privilégier une banque en ligne ou un courtier ?</h3>
           <p>
@@ -499,19 +492,17 @@ export default function GuidePeaEnLigne() {
           <h3>Peut-on recevoir une rente depuis un PEA ?</h3>
           <p>
             Oui, après {FISCALITE.peaExonerationIRApres} ans, par conversion du capital en rente
-            viagère, exonérée d'impôt sur le revenu. C'est un choix irréversible, qui fait perdre
-            la disponibilité du capital : il demande réflexion.
+            viagère, exonérée d'impôt sur le revenu. Ce choix est irréversible et vous ne disposez plus
+            ensuite du capital.
           </p>
 
           <h2 id="synthese">Ce qu'il faut retenir</h2>
           <p>
-            Un PEA en ligne est un bon moyen d'accéder à une enveloppe efficace pour préparer la
-            retraite, à condition de le choisir pour ce qu'il coûte réellement et pour ce qu'il
-            permet d'y loger, pas pour une offre de bienvenue. Les frais de plateforme, surtout les
-            droits de garde, pèsent davantage dans la durée qu'on ne le croit. L'enveloppe est
-            fiscalement avantageuse à la sortie, mais elle n'offre ni déduction à l'entrée, ni
-            garantie du capital, ni transmission : elle s'inscrit dans un ensemble avec le PER et
-            l'assurance-vie.
+            Un PEA en ligne est un bon moyen de préparer la retraite, à condition de regarder ce qu'il coûte
+            et ce qu'il permet d'acheter avant de regarder l'offre de bienvenue. Surveillez en premier les
+            droits de garde, qui pèsent davantage dans la durée qu'on ne le croit. Et ne comptez pas sur
+            lui pour tout : il n'offre ni déduction à l'entrée, ni garantie du capital, ni transmission.
+            Le PER et l'assurance-vie peuvent compléter ce qui manque.
           </p>
 
           <h2 id="sources">Sources</h2>
@@ -539,7 +530,7 @@ export default function GuidePeaEnLigne() {
         </div>
       </section>
       <CtaBanner
-        title="Quelle place pour le PEA dans votre stratégie retraite ? Faites le point lors d'un bilan gratuit."
+        title="Quelle place donner au PEA pour votre retraite ? Parlons-en lors d'un bilan gratuit."
         button="Prendre rendez-vous"
       />
     </>

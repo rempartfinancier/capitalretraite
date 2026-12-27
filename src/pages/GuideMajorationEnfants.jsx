@@ -78,7 +78,7 @@ export default function GuideMajorationEnfants() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · Retraite et famille</span>
+          <span className="eyebrow">Guide</span>
           <h1>Majoration de pension pour enfants et trimestres maternité : comment les obtenir</h1>
           <p className="sub">
             Trimestres de maternité et d'éducation, congé parental, majoration de {tauxMaj} % à partir
@@ -96,9 +96,9 @@ export default function GuideMajorationEnfants() {
               {trimEdu} d'éducation), et les parents d'au moins {enfantsMin} enfants voient leur
               pension majorée de {tauxMaj} % (service-public.gouv.fr, fiche F16336). La retraite
               complémentaire Agirc-Arrco a ses propres majorations. Une partie est attribuée
-              d'office, mais le partage des trimestres d'éducation entre parents, le congé
-              parental et les enfants du conjoint demandent un justificatif : ces points se
-              contrôlent avant de déposer sa demande de retraite.
+              d'office. Pour le partage des trimestres d'éducation entre parents, le congé parental
+              et les enfants du conjoint, il faut fournir un justificatif : vérifiez ces points avant
+              de déposer votre demande de retraite.
             </p>
           </div>
 
@@ -116,28 +116,28 @@ export default function GuideMajorationEnfants() {
               <li><a href="#pieges">Quels pièges éviter ?</a></li>
               <li><a href="#quand">Que faire de ces droits dans sa décision de départ ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Et maintenant ?</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Imaginons Camille, 61 ans, mère de trois enfants (cas composite, sans lien avec une
-            situation réelle). Elle a réduit son activité pendant plusieurs années et se demande
-            ce que ses enfants « rapportent » à sa retraite : des trimestres en plus, un
-            pourcentage en plus, ou les deux ? Elle craint surtout qu'un justificatif manque le
-            jour où sa pension sera calculée.
+            Prenons Camille, 61 ans, mère de trois enfants (exemple fictif). Elle a réduit son
+            activité pendant plusieurs années. Ses enfants lui donnent droit à des trimestres et à un
+            pourcentage de pension en plus, mais elle craint qu'un justificatif manque le jour où sa
+            pension sera calculée.
           </p>
           <p>
             Ce guide s'adresse aux salariés du privé affiliés au régime général et à
             l'Agirc-Arrco. Les règles de la fonction publique et des régimes spéciaux diffèrent :
             renseignez-vous auprès de votre caisse (voir la{" "}
             <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F37311" target="_blank" rel="noopener noreferrer">fiche F37311 pour les agents publics</a>).
-            Il ne détaille pas le calcul global de la pension, traité dans nos guides sur{" "}
+            Il explique que demander, à qui et avec quelles pièces. Pour le calcul complet de la
+            pension, voyez nos guides sur{" "}
             <a href="/guide/estimer-sa-pension-retraite-taux-de-remplacement">l'estimation de la pension</a>{" "}
-            et sur <a href="/guide/age-de-depart-retraite-trimestres-duree-assurance">l'âge de départ et les trimestres</a>,
-            ni la pension de réversion (<a href="/guide/pension-de-reversion-conditions-demarche">notre guide dédié</a>).
-            Ici, l'angle est pratique : que demander, à qui, avec quelles pièces.
+            et sur <a href="/guide/age-de-depart-retraite-trimestres-duree-assurance">l'âge de départ et les trimestres</a>.
+            La réversion est traitée dans{" "}
+            <a href="/guide/pension-de-reversion-conditions-demarche">un guide à part</a>.
           </p>
 
           <h2 id="trimestres">Combien de trimestres donne un enfant ?</h2>
@@ -152,9 +152,9 @@ export default function GuideMajorationEnfants() {
             Ils comptent dans la durée d'assurance, donc pour atteindre le taux plein et éviter
             la décote (<a href="/guide/surcote-decote-retraite">voir surcote et décote</a>). La fiche
             précise aussi que, pour les assurés nés à partir du 1er avril 1965 qui ont au moins
-            un trimestre de majoration, l'âge de départ est abaissé d'un an selon cette fiche. Ce point dépend de la
-            génération et de la situation : demandez à votre caisse une confirmation écrite avant
-            de bâtir un calendrier de départ.
+            un trimestre de majoration, l'âge de départ est abaissé d'un an. Demandez à votre caisse
+            de vous confirmer par écrit que votre génération et votre situation sont concernées avant
+            de fixer une date de départ.
           </p>
 
           <h2 id="partage">Comment se partagent les trimestres entre les parents ?</h2>
@@ -208,8 +208,8 @@ export default function GuideMajorationEnfants() {
           </div>
           <p>
             L'attribution est définitive, sauf décès d'un parent avant la majorité de l'enfant
-            (fiche F16336). Si un trimestre vous importe pour atteindre le taux plein, le choix
-            se discute donc en couple tant que le délai court.
+            (fiche F16336). Si l'un de vous risque de manquer de trimestres pour le taux plein,
+            parlez-en en couple avant la fin du délai.
           </p>
 
           <h2 id="conge-parental">Que vaut un congé parental pour la retraite ?</h2>
@@ -239,9 +239,8 @@ export default function GuideMajorationEnfants() {
             retraite de base.
           </p>
           <p>
-            Cette majoration est donc individuelle : chaque parent la reçoit sur sa propre
-            pension. Elle s'ajoute à la pension, qui reste imposable comme l'ensemble de la
-            retraite ; l'impact net dépend de votre situation fiscale.
+            Chaque parent reçoit la majoration sur sa propre pension. Elle est imposable comme le
+            reste de la retraite : ce qu'il vous en restera dépend de votre tranche d'imposition.
           </p>
 
           <h2 id="complementaire">Et pour la retraite complémentaire Agirc-Arrco ?</h2>
@@ -256,8 +255,8 @@ export default function GuideMajorationEnfants() {
               antérieurs, il varie selon les anciennes caisses et les périodes (certaines caisses
               Arrco n'en accordaient pas). Un plafond annuel s'applique, revalorisé chaque
               novembre : {euros(AGIRC_ARRCO.plafondMajorationTroisEnfantsNov2025)} au 1er novembre
-              2025 ; pour le 1er novembre 2026, nous n'avons pas de chiffre officiel et l'ordre de
-              grandeur est d'environ {euros(plafondMajNov2026Estime)} (estimation de {M.maj}, plafond
+              2025. Pour le 1er novembre 2026, nous n'avons pas de chiffre officiel ; nous l'estimons
+              à environ {euros(plafondMajNov2026Estime)} (estimation de {M.maj}, plafond
               2025 indexé sur la valeur de service du point : confirmez-le auprès de l'Agirc-Arrco).
             </li>
             <li>
@@ -301,7 +300,7 @@ export default function GuideMajorationEnfants() {
             </li>
             <li>
               <strong>Contrôler les notifications</strong> du régime général puis de l'Agirc-Arrco :
-              la majoration y apparaît-elle, pour le bon taux et le bon périmètre ?
+              la majoration doit y figurer, au bon taux et pour tous les enfants concernés.
             </li>
           </ol>
 
@@ -314,16 +313,15 @@ export default function GuideMajorationEnfants() {
             <li>Justificatifs de l'éducation de l'enfant du conjoint pendant {anneesEleve} ans avant ses {ageEleve} ans.</li>
           </ul>
           <p>
-            Côté délais, le seul chiffre ferme est celui du choix de partage : {delaiChoix} mois après
-            le 4e anniversaire de l'enfant. Les autres pièces se fournissent à la demande de
-            retraite, mais plus on attend, plus il est difficile de retrouver un document ancien.
+            Un seul délai est fixé d'avance, celui du choix de partage : {delaiChoix} mois après le 4e
+            anniversaire de l'enfant. Les autres pièces se fournissent avec la demande de retraite.
+            Rassemblez-les tôt, car un document ancien est difficile à retrouver.
           </p>
 
           <h2 id="exemple">Exemples chiffrés</h2>
           <div className="note">
             <p>
-              Les montants ci-dessous sont des hypothèses d'illustration, sans lien avec un cas
-              réel : ce ne sont ni une prévision ni un conseil personnalisé.
+              Les montants ci-dessous sont fictifs et servent à montrer le calcul.
             </p>
           </div>
           <p>
@@ -378,8 +376,8 @@ export default function GuideMajorationEnfants() {
             d'éducation par enfant au père, la mère reçoit {n} × ({trimMat} + {educationAutoMere} +{" "}
             {M.trimestresEducationAChoisir - M.trimestresPereExemple}) = {trimMereAvecPartage} trimestres et le père{" "}
             {n} × {M.trimestresPereExemple} = {trimPerePartage}. Le total reste de {trimMereAvecPartage + trimPerePartage}{" "}
-            trimestres : seul change celui qui en profite, utile si l'un des deux est plus
-            près du taux plein.
+            trimestres. Le partage est utile quand ces trimestres permettent à l'un des deux
+            d'atteindre le taux plein.
           </p>
           <p>
             <strong>Congé parental ou majoration ?</strong> Un congé parental de {M.congeParentalMoisExemple} mois
@@ -399,8 +397,8 @@ export default function GuideMajorationEnfants() {
               cumulent pas.
             </li>
             <li>
-              <strong>Croire à l'automatisme.</strong> Père ayant élevé seul, enfants du conjoint,
-              congé parental : des pièces sont attendues.
+              <strong>Croire que tout est automatique.</strong> Un père qui a élevé seul ses enfants, des
+              enfants du conjoint ou un congé parental : dans ces cas, la caisse attend des pièces.
             </li>
             <li>
               <strong>Confondre trimestres et pourcentage.</strong> Les trimestres jouent sur le
@@ -417,12 +415,16 @@ export default function GuideMajorationEnfants() {
           </ul>
 
           <h2 id="quand">Que faire de ces droits dans sa décision de départ ?</h2>
+          <p>
+            Ces droits comptent surtout s'il vous manque quelques trimestres ou si vous avez élevé au
+            moins {enfantsMin} enfants.
+          </p>
           <div className="table-scroll">
             <table>
               <thead>
                 <tr>
-                  <th>Ça vaut le coup de s'en occuper quand…</th>
-                  <th>À relativiser quand…</th>
+                  <th>À vérifier en priorité si…</th>
+                  <th>Moins d'effet si…</th>
                 </tr>
               </thead>
               <tbody>
@@ -504,29 +506,25 @@ export default function GuideMajorationEnfants() {
           <h3>La majoration pour enfants est-elle imposable ?</h3>
           <p>
             Oui : elle fait partie de la pension, imposable à l'impôt sur le revenu comme le
-            reste de la retraite. Seule la fiscalité de votre foyer détermine ce qu'il en reste
-            net.
+            reste de la retraite. Ce qu'il en reste après impôt dépend des revenus de
+            votre foyer.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Et maintenant ?</h2>
           <p>
-            Les enfants comptent à deux niveaux : des trimestres, qui facilitent le taux plein, et
-            des majorations de pension. La plupart des droits sont attribués sans démarche, mais
-            les cas particuliers (partage entre parents, congé parental, enfants du conjoint)
-            reposent sur des pièces à produire dans des délais précis. Le bon réflexe est de les
-            contrôler sur le relevé de carrière bien avant la demande.
+            Ouvrez votre relevé de carrière et cherchez-y vos trimestres pour enfants. S'il en manque,
+            ou si vous êtes dans un cas particulier (partage entre parents, congé parental, enfants du
+            conjoint), rassemblez les pièces bien avant la demande de retraite.
           </p>
           <p>
-            Pour situer l'effet de ces droits sur votre pension, le{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> et notre{" "}
+            Le <a href="/simulateur-retraite">simulateur de retraite</a> vous donnera ensuite une idée
+            de votre pension, et notre{" "}
             <a href="/guide/preparer-sa-retraite-guide-complet">guide complet pour préparer sa retraite</a>{" "}
-            replacent le sujet dans l'ensemble de votre stratégie. Les droits familiaux ne couvrent
-            qu'une partie du revenu de remplacement : pour compléter la pension, la{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> et l'
-            <a href="/salaries">espace salariés</a> présentent les solutions possibles, avec leurs
-            risques (capital non garanti, performances passées non prédictives). Si vous voulez croiser ces
-            droits avec votre épargne existante, le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet de poser le cadre.
+            passe en revue les autres points à régler. Si la pension ne suffit pas, voyez la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> et
+            l'<a href="/salaries">espace salariés</a>, qui présentent les placements possibles et leurs
+            risques. Pour regarder ces droits et votre épargne avec nous, réservez un{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
@@ -565,7 +563,7 @@ export default function GuideMajorationEnfants() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Vos enfants comptent pour votre retraite. Votre épargne aussi : faisons le point ensemble." />
+      <CtaBanner title="Vos trimestres pour enfants sont-ils tous comptés ? Faisons le point ensemble." />
     </>
   );
 }

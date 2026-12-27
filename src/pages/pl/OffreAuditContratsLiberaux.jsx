@@ -6,87 +6,87 @@ import { PL_S21 as C } from "../../components/hypotheses-pl.js";
 import meta from "./OffreAuditContratsLiberaux.meta.js";
 
 const checklist = [
-  ["Frais", "Frais d'entrée, de gestion sur le contrat et sur les supports, frais d'arbitrage, frais de transfert éventuels."],
-  ["Supports", "Fonds en euros, unités de compte, gestion pilotée ou libre : composition, risque de perte en capital, évolution dans le temps."],
-  ["Garanties", "Prévoyance ou rente éventuellement attachée, conditions et exclusions, bénéficiaires désignés."],
-  ["Conditions de sortie", "Capital, rente ou mixte, cas de déblocage anticipé, ancienneté, clause de transfert."],
-  ["Fiscalité", "Traitement des versements passés et fiscalité de la sortie, selon les références officielles en vigueur."],
-  ["Cohérence d'ensemble", "Place du contrat dans le patrimoine, doublons entre enveloppes, lien avec les droits auprès de la caisse."],
+  ["Frais", "Ce qui est prélevé à l'entrée, chaque année sur le contrat et sur les supports, à chaque arbitrage, et en cas de transfert."],
+  ["Supports", "Part du fonds en euros et des unités de compte, gestion libre ou pilotée, risque de perte en capital et façon dont il évolue dans le temps."],
+  ["Garanties", "Prévoyance ou rente attachée au contrat, conditions et exclusions, bénéficiaires désignés."],
+  ["Conditions de sortie", "Capital, rente ou mélange des deux, cas de déblocage anticipé, ancienneté, clause de transfert."],
+  ["Fiscalité", "Traitement des versements passés et imposition à la sortie, d'après les textes officiels en vigueur."],
+  ["Place dans l'ensemble", "Doublons entre contrats, poids dans le patrimoine, lien avec ce que votre caisse vous versera."],
 ];
 
 const etapes = [
   {
     titre: "Collecte des pièces",
-    texte: "Vous transmettez conditions générales, relevés annuels et détail des frais. Les pièces manquantes sont listées : un examen partiel est signalé comme tel.",
+    texte: "Vous nous envoyez les conditions générales, les relevés annuels et le détail des frais. S'il manque une pièce, nous la listons et nous indiquons que l'examen est partiel.",
   },
   {
     titre: "Examen selon la check-list",
-    texte: "Chaque contrat est passé en revue point par point, sans note globale artificielle : les caractéristiques sont décrites, avec leurs avantages et leurs contreparties.",
+    texte: "Nous reprenons les six points contrat par contrat. Pas de note globale : elle masquerait par exemple un contrat cher qui porte une garantie que vous ne retrouveriez plus.",
   },
   {
-    titre: "Mise en regard avec votre situation",
-    texte: "Les caractéristiques sont rapprochées de votre horizon, de votre profession, de votre tolérance au risque et de vos besoins de liquidité.",
+    titre: "Rapprochement avec votre exercice",
+    texte: "Nous rapportons ces éléments à votre profession, à la date où vous comptez arrêter, au risque que vous acceptez et à l'argent que vous devez garder disponible.",
   },
   {
     titre: "Restitution écrite",
-    texte: "Vous recevez une synthèse écrite : constats, options possibles (conserver, compléter, transférer) et points de vigilance. La décision reste la vôtre.",
+    texte: "Vous lisez nos constats, les options possibles (conserver, compléter, transférer) et ce à quoi il faut faire attention. Vous décidez.",
   },
 ];
 
 const livrables = [
-  "Une fiche par contrat : caractéristiques, frais relevés, supports, conditions de sortie.",
-  "Une lecture des options possibles, avec leurs contreparties et leurs coûts éventuels.",
-  "La liste des points non vérifiables faute de pièces ou de source officielle.",
-  "Un plan d'actions ordonné, que vous êtes libre de mettre en œuvre avec nous ou non.",
+  "Une fiche par contrat, avec ses caractéristiques, les frais relevés, les supports et les conditions de sortie.",
+  "Les options possibles pour chacun, ce qu'elles coûtent et ce qu'elles font perdre ou gagner.",
+  "La liste de ce que nous n'avons pas pu vérifier, faute de pièce ou de source officielle.",
+  "Un plan d'actions ordonné, que vous mettez en œuvre avec nous ou non.",
 ];
 
 export default function OffreAuditContratsLiberaux() {
   return (
     <>
       <EnTetePL
-        eyebrow="Professions libérales — offre"
+        eyebrow="Professions libérales"
         h1={meta.h1}
-        sub="Un examen écrit de vos contrats existants pour comprendre ce qu'ils contiennent, ce qu'ils coûtent et quelles options s'offrent à vous."
+        sub="Vous avez un Madelin, un PER ou une assurance-vie et vous ne savez plus bien ce qu'il y a dedans ? Nous relisons vos contrats et nous vous remettons nos constats par écrit."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            l'audit de contrats s'adresse aux professionnels libéraux qui détiennent déjà un Madelin, un PER ou une assurance-vie. Il décrit les frais, les garanties et les conditions de sortie, puis présente les options avec leurs contreparties. Il ne garantit aucun rendement et ne remplace pas un conseil fiscal ou juridique.
+            l'audit relit les contrats que vous avez déjà : Madelin, PER, assurance-vie. Vous saurez ce qu'ils coûtent, ce qu'ils garantissent et comment on en sort, puis ce que vous auriez à gagner ou à perdre en les gardant ou en les transférant. Nous ne faisons ni conseil fiscal ni conseil juridique, et aucun rendement n'est garanti.
           </EnBref>
           <Sommaire
             items={[
-              ["pour-qui", "À qui s'adresse cet audit ?"],
-              ["checklist", "Que vérifie la check-list ?"],
-              ["deroule", "Comment se déroule l'audit ?"],
-              ["madelin", "Que faire d'un contrat Madelin existant ?"],
-              ["livrables", "Que recevez-vous à l'issue de l'audit ?"],
-              ["limites", "Que ne faisons-nous pas ?"],
+              ["pour-qui", "Pour quels libéraux ?"],
+              ["checklist", "Les six points examinés"],
+              ["deroule", "Le déroulé et les pièces à réunir"],
+              ["madelin", "Garder ou transférer un Madelin"],
+              ["livrables", "Ce que vous recevez"],
+              ["limites", "Ce que l'audit ne comprend pas"],
               ["remuneration", "Comment l'accompagnement est-il rémunéré ?"],
-              ["risques", "Quels risques garder en tête ?"],
+              ["risques", "Les risques d'un transfert"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
           />
 
           <Definition terme="Audit de contrats">
-            examen écrit de contrats déjà souscrits (Madelin, PER, assurance-vie) qui en décrit les frais, les supports, les garanties et les conditions de sortie, et présente les options possibles avec leurs contreparties.
+            examen écrit de contrats déjà souscrits (Madelin, PER, assurance-vie), qui en relève les frais, les supports, les garanties et les conditions de sortie, puis présente les options possibles avec leurs contreparties.
           </Definition>
 
-          <h2 id="pour-qui">À qui s'adresse cet audit de contrats ?</h2>
+          <h2 id="pour-qui">Pour quels libéraux ?</h2>
           <Reponse>
-            Il s'adresse aux professionnels libéraux qui détiennent déjà un ou plusieurs contrats d'épargne retraite ou d'assurance-vie et qui n'en connaissent plus précisément les frais ou les conditions. Il suppose de pouvoir fournir les documents du contrat et d'accepter que l'audit décrive des options sans promettre de résultat.
+            Pour les libéraux qui ont déjà un ou plusieurs contrats d'épargne retraite ou d'assurance-vie et n'en connaissent plus les frais ni les conditions exactes. Il faut pouvoir retrouver les documents du contrat. Et il faut accepter une réponse nuancée : l'audit décrit des options, sans promettre de résultat.
           </Reponse>
           <p>
-            Pour situer le cadre général avant de venir, voyez le <LienPL slug="per-madelin-liberaux">PER et le Madelin pour les libéraux</LienPL>, la <LienPL slug="deduction-fiscale-retraite-liberaux">déduction fiscale des versements retraite</LienPL> et les <LienPL slug="cotisations-retraite-liberaux-regimes">cotisations et régimes de retraite des libéraux</LienPL>. Si vous partez de zéro, le <LienPL slug="offre-bilan-retraite-professions-liberales">bilan retraite pour professions libérales</LienPL> couvre la vue d'ensemble.
+            Pour arriver avec les bonnes questions, lisez le guide <LienPL slug="per-madelin-liberaux">PER et Madelin pour les libéraux</LienPL>, puis ceux sur la <LienPL slug="deduction-fiscale-retraite-liberaux">déduction fiscale des versements retraite</LienPL> et sur les <LienPL slug="cotisations-retraite-liberaux-regimes">cotisations et régimes de retraite des libéraux</LienPL>. Si vous n'avez encore aucun contrat, c'est le <LienPL slug="offre-bilan-retraite-professions-liberales">bilan retraite pour professions libérales</LienPL> qu'il vous faut.
           </p>
 
-          <h2 id="checklist">Que vérifie la check-list de l'audit ?</h2>
+          <h2 id="checklist">Les six points examinés sur chaque contrat</h2>
           <Reponse>
-            La check-list passe en revue six points pour chaque contrat : les frais, les supports et leur risque, les garanties, les conditions de sortie, la fiscalité et la cohérence avec le reste du patrimoine. Elle décrit chaque point sans classement artificiel, afin que vous puissiez comparer les contreparties en connaissance de cause.
+            Nous regardons les frais, les supports et leur risque, les garanties, les conditions de sortie, la fiscalité et la place du contrat dans votre patrimoine. La même grille sert pour un Madelin, un PER ou une assurance-vie, ce qui permet de les comparer entre eux sans les réduire à une note.
           </Reponse>
           <Tableau colonnes={["Point examiné", "Ce que l'on regarde"]} lignes={checklist} />
           <p>
-            Pour comparer les enveloppes entre elles, le <LienPL slug="comparatif-per-assurance-vie-scpi-liberaux">comparatif PER, assurance-vie et SCPI</LienPL> et la page sur l'<LienPL slug="assurance-vie-scpi-lmnp-liberaux">assurance-vie, les SCPI et le LMNP pour un libéral</LienPL> détaillent les rôles de chacune.
+            Le <LienPL slug="comparatif-per-assurance-vie-scpi-liberaux">comparatif PER, assurance-vie et SCPI</LienPL> et la page <LienPL slug="assurance-vie-scpi-lmnp-liberaux">assurance-vie, SCPI et LMNP pour un libéral</LienPL> expliquent à quoi sert chacun de ces placements.
           </p>
         </div>
       </section>
@@ -105,25 +105,25 @@ export default function OffreAuditContratsLiberaux() {
       </section>
       <section className="section">
         <div className="container prose">
-          <h2 id="deroule">Comment se déroule l'audit ?</h2>
+          <h2 id="deroule">Le déroulé et les pièces à réunir</h2>
           <Reponse>
-            L'audit se déroule en quatre temps : collecte des pièces de chaque contrat, examen selon la check-list, mise en regard avec votre situation, puis restitution écrite. La durée et le calendrier dépendent du nombre de contrats et de la disponibilité des documents ; ils sont précisés par écrit avant tout engagement.
+            L'audit suit quatre étapes : vous réunissez les pièces, nous examinons chaque contrat, nous rapprochons le résultat de votre exercice, puis nous vous remettons nos conclusions écrites. La durée tient au nombre de contrats et au temps qu'il faut pour retrouver les documents ; le calendrier est fixé par écrit avant tout engagement.
           </Reponse>
           <p>
-            Concrètement, prévoyez de réunir les conditions générales et particulières de chaque contrat, les derniers relevés annuels, le détail des frais et des supports, les avenants éventuels et, pour un Madelin, l'historique des versements. Un contrat dont les pièces manquent peut être examiné partiellement : la restitution écrite l'indique alors clairement. Le premier échange de 15 minutes proposé en bas de page sert à cadrer la démarche ; il ne vaut pas engagement, et les conditions financières de l'audit sont communiquées par écrit avant toute décision de votre part.
+            Il nous faut les conditions générales et particulières de chaque contrat, les derniers relevés annuels, le détail des frais et des supports, les avenants éventuels et, pour un Madelin, l'historique des versements. S'il vous manque des pièces, venez quand même : le contrat peut être examiné en partie, et la restitution le dit. Le premier échange de 15 minutes proposé en bas de page sert à préparer l'audit ; il ne vaut pas engagement, et les conditions financières de l'audit sont communiquées par écrit avant toute décision de votre part.
           </p>
 
-          <h2 id="madelin">Que faire d'un contrat Madelin existant ?</h2>
+          <h2 id="madelin">Garder ou transférer un ancien Madelin</h2>
           <Reponse>
-            Le Madelin n'est plus commercialisé depuis le {C.dateFermetureMadelin}, mais un contrat déjà ouvert peut être conservé ou transféré vers un PER. Les frais, les garanties et l'ancienneté orientent la réflexion : conserver et transférer ont chacun des contreparties, et aucun des deux n'est systématiquement préférable.
+            Le Madelin n'est plus commercialisé depuis le {C.dateFermetureMadelin}. Le vôtre continue pourtant de vivre : vous pouvez le garder ou le transférer vers un PER. Trois choses font pencher la balance, les frais, les garanties et l'ancienneté. Aucun des deux choix n'est le bon pour tous les contrats.
           </Reponse>
           <p>
-            Un transfert est encadré : les frais de transfert ne peuvent excéder {C.fraisTransfertMadelinMaxPct} % de l'épargne accumulée pour un contrat détenu depuis moins de {C.anneesFraisTransfertMadelin} ans, et le délai de transfert est de {C.delaiTransfertMadelinMois} mois au maximum. Source : {C.source}. Ces règles peuvent évoluer : le texte officiel en vigueur à la date de l'opération fait foi. Le détail est exposé dans notre guide sur le <LienPL slug="per-madelin-liberaux">PER et le Madelin des libéraux</LienPL> ; une version générale existe aussi pour les indépendants : <Link to="/guide/retraite-independants-per-ou-madelin">PER ou Madelin pour les indépendants</Link>.
+            La loi encadre le transfert : les frais ne peuvent excéder {C.fraisTransfertMadelinMaxPct} % de l'épargne accumulée pour un contrat détenu depuis moins de {C.anneesFraisTransfertMadelin} ans, et l'opération prend {C.delaiTransfertMadelinMois} mois au maximum. Source : {C.source}. Ces règles peuvent évoluer, et c'est le texte en vigueur à la date de l'opération qui fait foi. Tout est détaillé dans notre guide sur le <LienPL slug="per-madelin-liberaux">PER et le Madelin des libéraux</LienPL> ; une version générale existe aussi pour les indépendants : <Link to="/guide/retraite-independants-per-ou-madelin">PER ou Madelin pour les indépendants</Link>.
           </p>
 
-          <h2 id="livrables">Que recevez-vous à l'issue de l'audit ?</h2>
+          <h2 id="livrables">Ce que vous recevez</h2>
           <Reponse>
-            Vous recevez une synthèse écrite : une fiche par contrat avec ses caractéristiques et ses frais, une lecture des options possibles avec leurs contreparties, la liste des points qui n'ont pu être vérifiés et un plan d'actions ordonné. Le contenu exact et le format sont précisés par écrit avant tout engagement.
+            Vous recevez une synthèse écrite. Chaque contrat y a sa fiche, avec ses frais et ses caractéristiques, suivie des options possibles et de leurs contreparties. Nous y ajoutons la liste de ce qui n'a pas pu être vérifié et un plan d'actions. Le contenu exact et le format sont précisés par écrit avant tout engagement.
           </Reponse>
           <ul className="reassurance-list">
             {livrables.map((l) => (
@@ -131,9 +131,9 @@ export default function OffreAuditContratsLiberaux() {
             ))}
           </ul>
 
-          <h2 id="limites">Que ne faisons-nous pas ?</h2>
+          <h2 id="limites">Ce que l'audit ne comprend pas</h2>
           <Reponse>
-            L'audit ne comprend ni conseil fiscal personnalisé, ni assistance juridique ou notariale, ni établissement de votre déclaration d'impôt. Il n'offre aucune garantie de rendement ni de résultat, et ne procède à aucune souscription ou aucun transfert à votre place. Le périmètre exact est confirmé par écrit avant tout engagement.
+            Nous ne donnons pas de conseil fiscal personnalisé, n'assurons pas d'assistance juridique ou notariale et n'établissons pas votre déclaration d'impôt. Nous ne souscrivons ni ne transférons rien à votre place, et nous ne garantissons ni rendement ni résultat. Le périmètre exact est confirmé par écrit avant tout engagement.
           </Reponse>
           <Tableau
             colonnes={["Inclus", "Non inclus"]}
@@ -148,26 +148,25 @@ export default function OffreAuditContratsLiberaux() {
 
           <h2 id="remuneration">Comment l'accompagnement est-il rémunéré ?</h2>
           <Reponse>
-            Les modalités de rémunération sont décrites par écrit avant tout engagement. Ce site est édité par EXP Capital, cabinet de conseil en gestion de patrimoine, dont l'accompagnement peut être rémunéré par des honoraires et/ou des commissions selon la mission : c'est un conflit d'intérêts potentiel que nous signalons.
+            Les modalités de rémunération sont décrites par écrit avant tout engagement. Ce site est édité par EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915), dont l'accompagnement peut être rémunéré par des honoraires et/ou des commissions selon la mission : c'est un conflit d'intérêts potentiel que nous signalons.
           </Reponse>
           <p>
             Si une évolution de contrat était envisagée, des commissions pourraient être perçues sur un produit souscrit : vous en seriez informé par écrit avant toute décision. Voyez <Link to="/comment-nous-travaillons">notre méthode et notre cadre réglementaire</Link> et le guide{" "}
             <Link to="/guide/combien-coute-un-conseiller-en-gestion-de-patrimoine">Combien coûte un conseiller en gestion de patrimoine ?</Link>
           </p>
 
-          <h2 id="risques">Quels risques garder en tête ?</h2>
+          <h2 id="risques">Les risques d'un transfert</h2>
           <Reponse>
-            Modifier ou transférer un contrat comporte des risques : frais de transfert, perte d'ancienneté fiscale ou de garanties anciennes, perte en capital sur les supports en unités de compte, blocage de l'épargne jusqu'à la retraite et évolution des règles fiscales. L'audit les expose pour éclairer la décision, il ne les supprime pas.
+            Changer de contrat peut coûter plus que cela ne rapporte : frais de transfert, ancienneté fiscale ou garanties anciennes perdues, perte en capital possible sur les unités de compte, épargne bloquée jusqu'à la retraite dans un PER, règles fiscales qui évoluent. L'audit les décrit, il ne les fait pas disparaître.
           </Reponse>
           <p>
-            Ces risques ne sont pas théoriques : un transfert exécuté est en pratique difficile à défaire, et des garanties anciennes (taux de rente, clauses particulières) ne se retrouvent pas toujours dans un contrat récent. C'est pourquoi l'audit liste ce qui serait perdu ou gagné avant toute décision, sans présumer qu'un changement est souhaitable. Pour situer ces contrats dans l'ensemble de la retraite d'un libéral, la page <Link to="/professions-liberales">Retraite des professions libérales</Link> donne accès aux guides par caisse et aux comparatifs, et le <Link to="/simulateur-retraite">simulateur retraite</Link> fournit un premier ordre de grandeur pédagogique.
+            Un transfert exécuté est difficile à défaire en pratique, et les garanties anciennes (taux de rente, clauses particulières) ne se retrouvent pas toujours dans un contrat récent. Nous listons donc ce qui serait perdu et ce qui serait gagné avant toute décision, et la conclusion peut être de ne rien toucher. Pour replacer ces contrats dans l'ensemble de votre retraite, la page <Link to="/professions-liberales">Retraite des professions libérales</Link> donne accès aux guides par caisse et aux comparatifs, et le <Link to="/simulateur-retraite">simulateur retraite</Link> fournit une première estimation.
           </p>
 
           <ARetenir
             points={[
-              "L'audit décrit des contrats déjà souscrits : frais, supports, garanties, sortie, fiscalité.",
-              "Le Madelin n'est plus souscriptible ; conserver ou transférer a chacun ses contreparties.",
-              "Il ne remplace ni un conseil fiscal, ni une assistance juridique, et ne garantit aucun résultat.",
+              "Un ancien Madelin peut être gardé ou transféré vers un PER : regardez les frais, les garanties et l'ancienneté avant de choisir.",
+              "Un transfert se défait difficilement. Les garanties perdues ne se retrouvent pas toujours ailleurs.",
               "Rémunération, durée et conditions de fin de mission sont précisées par écrit avant tout engagement.",
             ]}
           />
@@ -199,7 +198,7 @@ export default function OffreAuditContratsLiberaux() {
           <AuthorBox />
         </div>
       </section>
-      <CtaBanner title="Un échange de 15 minutes pour faire le point sur vos contrats de professionnel libéral." />
+      <CtaBanner title="Un Madelin, un PER, une assurance-vie à relire ? Parlons-en 15 minutes." />
     </>
   );
 }

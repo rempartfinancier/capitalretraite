@@ -10,11 +10,11 @@ export default function GuideChoisirContratCapitalisation() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide d'achat</span>
+          <span className="eyebrow">Guide</span>
           <h1>Contrat de capitalisation : comment le choisir, à qui il convient et combien il coûte</h1>
           <p className="sub">
-            Critères de choix, comparaison avec l'assurance-vie, le PER, le PEA et le compte-titres, coût réel,
-            transmission, étapes de souscription. Mis à jour le 22 décembre 2026.
+            Ce qu'il apporte de plus qu'une assurance-vie, à qui il ne sert à rien, et comment comparer les
+            offres. Mis à jour le 22 décembre 2026.
           </p>
         </div>
       </section>
@@ -24,7 +24,7 @@ export default function GuideChoisirContratCapitalisation() {
             <p>
               <strong>L'essentiel :</strong> le contrat de capitalisation se gère et s'impose, de votre vivant,
               comme une assurance-vie : mêmes supports, mêmes rachats, même fiscalité après {AV_RACHAT.dureeTauxReduitAnnees} ans.
-              La différence se joue au décès et à la donation. Il n'a pas de bénéficiaire désigné : il entre
+              Tout change au décès et à la donation. Comme il n'a pas de bénéficiaire désigné, il entre
               dans votre succession, mais il peut être donné de votre vivant ou recueilli par vos héritiers
               sans être dénoué, en conservant sa date d'ouverture. Il convient surtout à ceux qui ont déjà
               utilisé les abattements de l'assurance-vie, qui veulent donner en conservant, si la convention
@@ -35,27 +35,25 @@ export default function GuideChoisirContratCapitalisation() {
 
           <p>
             Votre conseiller ou votre banquier vous a parlé d'un contrat de capitalisation, et vous vous
-            demandez s'il s'agit d'une assurance-vie rebaptisée ou d'un placement à part. Vous avez peut-être
-            70 ans passés, un contrat d'assurance-vie déjà bien garni, le produit d'une vente immobilière à
-            replacer, et l'envie d'aider vos enfants sans vous démunir. Vous craignez de signer un produit
-            que vous comprenez mal, de payer des frais pour rien, ou de découvrir trop tard que vos héritiers
-            paieront plus de droits que prévu. Ces craintes sont fondées : le contrat de capitalisation est
-            un bon outil dans quelques situations précises, et un mauvais choix dans beaucoup d'autres.
+            demandez si c'est une assurance-vie rebaptisée. Vous avez peut-être 70 ans passés, une
+            assurance-vie déjà bien garnie, le produit d'une vente immobilière à replacer, et l'envie d'aider
+            vos enfants sans vous démunir. Prenez le temps de vérifier avant de signer. Ce contrat rend
+            service dans quelques situations précises. Dans beaucoup d'autres, vous paieriez des frais pour
+            rien, ou vos héritiers paieraient plus de droits que prévu.
           </p>
           <p>
             Un contrat de capitalisation est un contrat d'épargne souscrit auprès d'un assureur, régi par le
             Code des assurances, sur lequel vous versez un capital investi en fonds en euros et en unités de
-            compte. À la différence de l'assurance-vie, il ne repose sur la vie de personne : aucun assuré,
-            aucun bénéficiaire en cas de décès. C'est ce détail juridique qui change tout pour la transmission.
-            Ce guide répond aux cinq questions que l'on nous pose avant de souscrire : comment choisir,
-            lequel est le meilleur, quelles différences avec les placements voisins, quelles autres solutions
-            existent, et comment passer à l'acte en connaissant le coût réel.
+            compte. À la différence de l'assurance-vie, il ne repose sur la vie de personne : il n'a ni assuré,
+            ni bénéficiaire en cas de décès. Toutes les différences de transmission viennent de là. Ce guide
+            vous aide à savoir s'il vous est utile, à le comparer aux placements voisins, puis à choisir un
+            contrat en connaissant son coût réel.
           </p>
 
           <div className="sommaire">
             <strong>Sommaire</strong>
             <ol>
-              <li><a href="#definition">Qu'est-ce qu'un contrat de capitalisation, concrètement ?</a></li>
+              <li><a href="#definition">Qu'est-ce qu'un contrat de capitalisation ?</a></li>
               <li><a href="#pour-qui">À qui le contrat de capitalisation rend-il service ?</a></li>
               <li><a href="#choisir">Comment choisir son contrat de capitalisation ?</a></li>
               <li><a href="#meilleur">Quel est le meilleur contrat de capitalisation ?</a></li>
@@ -68,29 +66,28 @@ export default function GuideChoisirContratCapitalisation() {
               <li><a href="#risques">Quels sont les risques d'un contrat de capitalisation ?</a></li>
               <li><a href="#societe">Une société peut-elle souscrire un contrat de capitalisation ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Avant de vous décider</a></li>
             </ol>
           </div>
 
-          <h2 id="definition">Qu'est-ce qu'un contrat de capitalisation, concrètement ?</h2>
+          <h2 id="definition">Qu'est-ce qu'un contrat de capitalisation ?</h2>
           <p>
-            Vu de l'épargnant, le contrat de capitalisation ressemble trait pour trait à une assurance-vie.
-            Vous signez un bulletin de souscription chez un assureur, vous versez une somme en une ou plusieurs
-            fois, vous répartissez cette somme entre un fonds en euros (dont le capital est garanti par
-            l'assureur, net de frais de gestion) et des unités de compte (fonds actions, obligations, ETF,
-            immobilier, dont la valeur varie et peut baisser). Vous pouvez arbitrer entre les supports, opter
-            pour une gestion libre ou pilotée, retirer de l'argent à tout moment par un rachat partiel ou total,
-            ou demander une avance.
+            Au quotidien, il fonctionne comme une assurance-vie. Vous signez un bulletin de souscription chez
+            un assureur et vous versez une somme en une ou plusieurs fois. Vous la répartissez entre un fonds
+            en euros (dont le capital est garanti par l'assureur, net de frais de gestion) et des unités de
+            compte (fonds actions, obligations, ETF, immobilier, dont la valeur varie et peut baisser). Vous
+            pouvez ensuite changer de supports, gérer vous-même ou déléguer, retirer de l'argent à tout moment
+            par un rachat partiel ou total, ou demander une avance.
           </p>
           <p>
-            Trois différences méritent d'être retenues dès maintenant.
+            Trois points le distinguent.
           </p>
           <ul>
             <li>
               <strong>Il n'y a ni assuré ni bénéficiaire.</strong> L'assurance-vie se dénoue au décès de
               l'assuré et le capital est versé aux bénéficiaires désignés, hors succession. Le contrat de
-              capitalisation, lui, ne se dénoue pas au décès : c'est un bien de votre patrimoine, comme un
-              portefeuille de titres. Il figure dans votre succession et revient à vos héritiers selon la
+              capitalisation continue après votre décès. C'est un bien de votre patrimoine, comme un
+              portefeuille de titres : il figure dans votre succession et revient à vos héritiers selon la
               loi ou votre testament.
             </li>
             <li>
@@ -107,19 +104,18 @@ export default function GuideChoisirContratCapitalisation() {
             </li>
           </ul>
           <p>
-            Un mot sur le vocabulaire. Le « bon de capitalisation » désignait autrefois un titre parfois
+            Le « bon de capitalisation » désignait autrefois un titre parfois
             anonyme ; l'anonymat fiscal a été supprimé pour les bons souscrits depuis 2018 et ce format n'a
             plus d'intérêt aujourd'hui. Les contrats proposés de nos jours sont nominatifs. Ne confondez pas non
             plus le contrat de capitalisation avec la{" "}
             <a href="/guide/retraite-par-capitalisation-guide-complet">retraite par capitalisation</a>, qui
-            désigne une façon de financer sa retraite par l'épargne, quelle que soit l'enveloppe utilisée.
+            désigne une façon de financer sa retraite par l'épargne, quel que soit le placement utilisé.
           </p>
 
           <h2 id="pour-qui">À qui le contrat de capitalisation rend-il service ?</h2>
           <p>
-            La question à se poser n'est pas « ce contrat est-il bon ? » mais « qu'est-ce qu'il m'apporte que
-            mon assurance-vie ne m'apporte pas ? ». Si la réponse est « rien », il est inutile d'en ouvrir un.
-            Dans notre pratique, six situations justifient de s'y intéresser.
+            Demandez-vous ce qu'il vous apporterait de plus que votre assurance-vie. Si la réponse est « rien »,
+            il est inutile d'en ouvrir un. Six situations justifient de s'y intéresser.
           </p>
           <ul>
             <li>
@@ -128,9 +124,9 @@ export default function GuideChoisirContratCapitalisation() {
               {euros(TRANSMISSION.abattementSuccessionAvApres70Collectif)}, tous bénéficiaires confondus
               (les gains, eux, restent exonérés de droits). Le contrat de capitalisation n'offre aucun
               avantage au décès, mais il permet de donner de son vivant en utilisant les abattements de
-              donation. Les deux outils se complètent ; notre guide sur{" "}
+              donation. Vous pouvez avoir les deux. Notre guide sur{" "}
               <a href="/guide/assurance-vie-apres-70-ans-fiscalite-succession">l'assurance-vie après 70 ans</a>{" "}
-              détaille le calcul côté assurance-vie.
+              détaille le calcul pour l'assurance-vie.
             </li>
             <li>
               <strong>Vous voulez donner tout en gardant la possibilité de retirer des sommes.</strong> Le
@@ -142,8 +138,8 @@ export default function GuideChoisirContratCapitalisation() {
             <li>
               <strong>Vous avez déjà rempli les abattements de l'assurance-vie.</strong> Au-delà de{" "}
               {euros(TRANSMISSION.abattementSuccessionAvParBeneficiaire)} par bénéficiaire pour les versements
-              effectués avant 70 ans, l'assurance-vie est taxée. Un patrimoine financier important gagne alors à
-              répartir entre plusieurs outils de transmission.
+              effectués avant 70 ans, l'assurance-vie est taxée. Si votre patrimoine financier est important, vous
+              avez alors intérêt à préparer aussi des donations.
             </li>
             <li>
               <strong>Vous devez replacer des fonds démembrés.</strong> Après la vente d'un bien dont vous
@@ -163,65 +159,63 @@ export default function GuideChoisirContratCapitalisation() {
             </li>
           </ul>
           <p>
-            À l'inverse, le contrat de capitalisation est rarement le bon premier choix dans les cas suivants.
-            Vous commencez à épargner pour la retraite et vous n'avez pas encore d'assurance-vie : ouvrez
-            d'abord celle-ci, pour faire courir le délai fiscal et profiter de son régime au décès. Vous
-            souhaitez avantager une personne qui n'est pas votre héritier (un concubin, un neveu, un ami) : la
-            clause bénéficiaire de l'assurance-vie est faite pour cela, alors qu'un legs sur un contrat de
-            capitalisation serait taxé jusqu'à 60 %. Vous êtes fortement imposé et vous avez encore dix ans
-            d'activité devant vous : comparez d'abord avec le PER, dont les versements sont déductibles (voir{" "}
+            Dans d'autres cas, commencez par autre chose. Si vous débutez votre épargne retraite et que vous
+            n'avez pas encore d'assurance-vie, ouvrez d'abord celle-ci, pour faire courir le délai fiscal et
+            profiter de son régime au décès. Si vous voulez avantager une personne qui n'est pas votre
+            héritier (un concubin, un neveu, un ami), la clause bénéficiaire de l'assurance-vie est faite
+            pour cela, alors qu'un legs sur un contrat de capitalisation serait taxé jusqu'à 60 %. Si vous
+            êtes fortement imposé avec encore dix ans d'activité devant vous, comparez d'abord avec le PER,
+            dont les versements sont déductibles (voir{" "}
             <a href="/guide/per-ou-assurance-vie-selon-age-et-tmi">PER ou assurance-vie selon l'âge et la tranche d'imposition</a>).
           </p>
 
           <h2 id="choisir">Comment choisir son contrat de capitalisation ?</h2>
           <p>
-            Les critères ne se valent pas. Nous les classons ici par ordre d'importance, tel que nous les
-            examinons en rendez-vous. Les trois premiers décident de l'utilité du contrat ; les suivants
-            décident de son coût et de son confort.
+            Les critères sont classés par ordre d'importance. Si un contrat échoue sur l'un des trois premiers
+            (l'objectif, les frais, les supports), inutile d'examiner la suite.
           </p>
           <h3>1. L'objectif que vous lui donnez</h3>
           <p>
             Un contrat ouvert « pour diversifier » sans but précis finit souvent en doublon coûteux de
             l'assurance-vie. Écrivez en une phrase ce que le contrat doit faire : financer un complément de
-            revenu par des rachats réguliers, préparer une donation dans cinq ans, loger des fonds démembrés,
-            placer la trésorerie d'une société. Cet objectif détermine la durée, les supports, et même le
-            mode de souscription (seul, en couple, en démembrement).
+            revenu par des rachats réguliers, préparer une donation dans cinq ans, replacer des fonds démembrés
+            ou la trésorerie d'une société. La durée, les supports et même la façon de souscrire (seul, en
+            couple, en démembrement) en découlent.
           </p>
           <h3>2. Les frais, tous additionnés</h3>
           <p>
             Sur quinze ou vingt ans, un point de frais annuels en plus absorbe une part importante du résultat.
-            Quatre lignes sont à demander par écrit : frais sur versement, frais de gestion annuels du
+            Demandez quatre lignes par écrit : frais sur versement, frais de gestion annuels du
             contrat (sur le fonds en euros et sur les unités de compte, qui diffèrent souvent), frais courants
             des supports, frais d'arbitrage et de mandat si vous déléguez la gestion. Notre guide sur{" "}
             <a href="/guide/frais-de-gestion-effet-sur-20-ans-epargne-retraite">l'effet des frais sur vingt ans</a>{" "}
-            montre pourquoi l'addition compte plus que chaque ligne.
+            montre ce que donne l'addition.
           </p>
-          <h3>3. La qualité et la largeur de la gamme de supports</h3>
+          <h3>3. Les supports proposés</h3>
           <p>
             Regardez d'abord le fonds en euros : son rendement des dernières années (qui ne préjuge pas des
             suivantes), les conditions pour y accéder (beaucoup d'assureurs exigent une part minimale en unités
             de compte, parfois 30 % à 50 % du versement) et les éventuels frais sur versement propres à
             ce fonds. Regardez ensuite si le contrat donne accès à des ETF à frais réduits, à des fonds
             obligataires datés, à de l'immobilier (SCPI, SCI, OPCI) et à des titres vifs si vous en voulez.
-            Un contrat qui ne propose que les fonds de la maison limite vos choix pour toute sa durée. Le
-            partage entre sécurité et risque est traité dans notre guide{" "}
+            Un contrat qui ne propose que les fonds de la maison limite vos choix pour toute sa durée. Pour
+            décider de la part à risquer, lisez{" "}
             <a href="/guide/fonds-euros-ou-unites-de-compte-ou-est-le-risque">fonds en euros ou unités de compte</a>.
           </p>
           <h3>4. La solidité de l'assureur</h3>
           <p>
-            Vous confiez un capital pour longtemps. Renseignez-vous sur le groupe auquel appartient l'assureur,
-            son ratio de solvabilité publié chaque année dans son rapport sur la solvabilité et la situation
+            Renseignez-vous sur le groupe auquel appartient l'assureur, son ratio de solvabilité publié chaque année dans son rapport sur la solvabilité et la situation
             financière, et ses réserves (provision pour participation aux bénéfices), qui lui permettent de
             lisser le rendement du fonds en euros. Si vous placez plus que le plafond de la garantie légale,
             répartissez entre deux assureurs.
           </p>
           <h3>5. Les options de souscription et de transmission</h3>
           <p>
-            C'est ici que les contrats de capitalisation diffèrent le plus entre eux. Tous n'acceptent pas la
+            Les contrats de capitalisation diffèrent surtout sur ce point. Tous n'acceptent pas la
             souscription démembrée, la co-souscription, la donation avec maintien du contrat ou le nantissement.
             Si votre objectif est de transmettre, posez la question avant de signer : « acceptez-vous la
-            donation de la nue-propriété de ce contrat, et avec quelle convention de démembrement ? ». Une
-            réponse floue est un motif suffisant pour regarder ailleurs.
+            donation de la nue-propriété de ce contrat, et avec quelle convention de démembrement ? ». Si
+            la réponse est floue, regardez ailleurs.
           </p>
           <h3>6. Les modes de gestion et les options de rachat</h3>
           <p>
@@ -234,8 +228,8 @@ export default function GuideChoisirContratCapitalisation() {
           <h3>7. Le service et l'accompagnement</h3>
           <p>
             Délais de traitement des rachats, qualité de l'espace en ligne, interlocuteur identifié, aide au
-            moment de la donation ou de la succession : ces éléments ne figurent sur aucune grille, et ils
-            comptent le jour où vous avez besoin de votre argent ou de transmettre.
+            moment de la donation ou de la succession : rien de tout cela ne figure sur la grille tarifaire.
+            Posez la question, car vous en aurez besoin le jour où vous retirerez l'argent ou le transmettrez.
           </p>
           <div className="note">
             <p>
@@ -247,15 +241,14 @@ export default function GuideChoisirContratCapitalisation() {
               pour renoncer.
             </p>
           </div>
-          <h3>Les pièges que nous rencontrons le plus souvent</h3>
+          <h3>Les pièges fréquents</h3>
           <ul>
             <li>
               Ouvrir un contrat de capitalisation alors que l'on n'a pas d'assurance-vie, parce que c'est le
               produit que le vendeur avait à proposer ce jour-là.
             </li>
             <li>
-              Croire que le contrat « échappe à la succession ». C'est l'inverse : il y entre pour sa valeur de
-              rachat.
+              Croire que le contrat « échappe à la succession ». Il y entre pour sa valeur de rachat.
             </li>
             <li>
               Accepter des frais sur versement de 3 % ou 4 % sans négocier, sur un versement de plusieurs
@@ -277,11 +270,10 @@ export default function GuideChoisirContratCapitalisation() {
 
           <h2 id="meilleur">Quel est le meilleur contrat de capitalisation ?</h2>
           <p>
-            Il n'existe pas de meilleur contrat dans l'absolu, et nous ne publions pas de palmarès : un
-            classement par rendement passé du fonds en euros serait périmé chaque année et ne dirait rien de
-            ce que vous obtiendrez. Le meilleur contrat est celui dont les caractéristiques correspondent à
-            votre objectif, au coût le plus bas pour ce service. Quatre profils types montrent comment le
-            classement change.
+            Le meilleur est celui qui répond à votre objectif au coût le plus bas pour ce service. Nous ne
+            publions pas de palmarès : un classement par rendement passé du fonds en euros serait périmé chaque
+            année et ne dirait rien de ce que vous obtiendrez. Selon votre profil, il faut regarder des
+            contrats très différents.
           </p>
           <div className="table-scroll">
             <table>
@@ -322,15 +314,14 @@ export default function GuideChoisirContratCapitalisation() {
             </table>
           </div>
           <p>
-            Pour départager deux contrats qui répondent au même besoin, nous utilisons six critères, dans cet
+            Pour départager deux contrats qui répondent au même besoin, comparez six points, dans cet
             ordre : total des frais annuels sur vos supports, conditions d'accès et historique du fonds en
             euros, largeur de la gamme, options de transmission acceptées, solidité de l'assureur, qualité du
-            service. Demandez à chaque distributeur de remplir la même grille pour le même montant : c'est le
-            seul moyen de comparer des offres présentées différemment. La méthode est la même que celle de
-            notre guide sur{" "}
-            <a href="/guide/meilleure-assurance-vie-retraite">la meilleure assurance-vie pour la retraite</a>,
-            car la plupart des assureurs déclinent leur contrat d'assurance-vie en version capitalisation, avec
-            la même grille et les mêmes supports.
+            service. Demandez à chaque distributeur de remplir la même grille pour le même montant, sinon les
+            offres ne sont pas comparables. La plupart des assureurs déclinent leur contrat d'assurance-vie en
+            version capitalisation, avec la même grille et les mêmes supports : la méthode de notre guide sur{" "}
+            <a href="/guide/meilleure-assurance-vie-retraite">la meilleure assurance-vie pour la retraite</a>{" "}
+            s'applique donc aussi.
           </p>
           <p>
             Nous sommes juge et partie : notre cabinet distribue des contrats et il est rémunéré lorsqu'un
@@ -340,8 +331,8 @@ export default function GuideChoisirContratCapitalisation() {
 
           <h2 id="difference">Quelle est la différence entre un contrat de capitalisation et une assurance-vie, un PER, un PEA ou un compte-titres ?</h2>
           <p>
-            Le tableau qui suit compare les cinq enveloppes sur les points qui décident d'un choix. Les règles
-            sont celles connues en décembre 2026 pour un résident fiscal français ; elles peuvent changer.
+            Le contrat de capitalisation se distingue surtout par la donation et par ce qui se passe au décès.
+            Les règles ci-dessous sont celles connues en décembre 2026 pour un résident fiscal français.
           </p>
           <div className="table-scroll">
             <table>
@@ -432,13 +423,10 @@ export default function GuideChoisirContratCapitalisation() {
             </table>
           </div>
           <p>
-            Trois enseignements se dégagent de cette comparaison.
-          </p>
-          <p>
             <strong>Face à l'assurance-vie</strong>, le contrat de capitalisation fait jeu égal de votre vivant
-            et perd au décès, sauf si vous avez dépassé les abattements ou si vous comptez donner avant. Les
-            deux ne s'excluent pas : on ouvre l'assurance-vie pour la clause bénéficiaire, le contrat de
-            capitalisation pour la donation. Les deux partagent l'abattement annuel et le seuil de{" "}
+            et perd au décès, sauf si vous avez dépassé les abattements ou si vous comptez donner avant. Vous
+            pouvez détenir les deux : l'assurance-vie pour la clause bénéficiaire, le contrat de
+            capitalisation pour la donation. Mais ils partagent l'abattement annuel et le seuil de{" "}
             {euros(AV_RACHAT.seuilPrimesTauxReduit)} : ouvrir un contrat de capitalisation ne vous donne pas un
             second abattement.
           </p>
@@ -450,18 +438,18 @@ export default function GuideChoisirContratCapitalisation() {
             titres.
           </p>
           <p>
-            <strong>Face au PER et au PEA</strong>, la comparaison porte sur autre chose : le PER est un outil
-            de déduction fiscale bloqué jusqu'à la retraite, le PEA une enveloppe actions plafonnée. Notre
-            comparatif{" "}
+            <strong>Face au PER et au PEA</strong>, l'usage n'est pas le même. Le PER sert à réduire son impôt,
+            en échange d'une épargne bloquée jusqu'à la retraite. Le PEA sert à investir en actions, dans la
+            limite d'un plafond. Notre comparatif{" "}
             <a href="/guide/per-assurance-vie-pea-scpi-capitaliser-matrice-de-decision">PER, assurance-vie, PEA, SCPI : la matrice de décision</a>{" "}
-            replace chaque enveloppe selon l'âge et l'horizon.
+            indique lequel regarder selon votre âge et la durée du placement.
           </p>
 
           <h2 id="fiscalite">Comment un contrat de capitalisation est-il imposé ?</h2>
           <p>
             Tant que vous ne retirez rien, vous ne payez pas d'impôt sur le revenu. Seuls les intérêts du
-            fonds en euros supportent chaque année les prélèvements sociaux, retenus par l'assureur. En cas de
-            rachat, seule la part de gains comprise dans la somme retirée est imposée, jamais le capital
+            fonds en euros supportent chaque année les prélèvements sociaux, retenus par l'assureur. Quand vous
+            retirez une somme, l'impôt porte sur la part de gains qu'elle contient, jamais sur le capital
             versé. Les règles sont celles de l'assurance-vie (article 125-0 A du Code général des impôts).
           </p>
           <div className="table-scroll">
@@ -505,9 +493,9 @@ export default function GuideChoisirContratCapitalisation() {
             des revenus du capital, en laissant à {pct(PS_CAPI)} % les produits de l'assurance-vie et des bons et
             contrats de capitalisation. Faites confirmer le taux appliqué par votre assureur au moment du rachat.
           </p>
-          <h3>Un exemple de rachat, pour fixer les idées</h3>
+          <h3>Un exemple de rachat</h3>
           <p>
-            Exemple fictif, à but pédagogique. Une personne seule a versé {euros(120000)} sur un contrat
+            Exemple fictif. Une personne seule a versé {euros(120000)} sur un contrat
             ouvert il y a dix ans, qui vaut aujourd'hui {euros(160000)}. Elle retire {euros(16000)}. La part
             de gains comprise dans ce rachat est de {euros(16000)} − {euros(120000)} × ({euros(16000)} ÷{" "}
             {euros(160000)}), soit {euros(4000)}. Ce montant est inférieur à l'abattement annuel de{" "}
@@ -516,21 +504,22 @@ export default function GuideChoisirContratCapitalisation() {
             {euros(300)}, restitué après votre déclaration de revenus, sauf si vous avez demandé à temps à en
             être dispensé. Restent les prélèvements sociaux, soit au plus {euros(688)} si aucun n'a déjà été
             prélevé sur le fonds en euros. Sur {euros(16000)} retirés, le coût fiscal définitif est donc de
-            l'ordre de 4 %. C'est ce mécanisme qui fait du contrat, après {AV_RACHAT.dureeTauxReduitAnnees} ans,
-            un outil adapté aux retraits réguliers ; le calcul complet figure dans notre guide sur{" "}
+            l'ordre de 4 %. Après {AV_RACHAT.dureeTauxReduitAnnees} ans, le contrat se prête donc bien aux
+            retraits réguliers. Le calcul complet figure dans notre guide sur{" "}
             <a href="/guide/rachat-partiel-assurance-vie-imposition">l'imposition du rachat partiel</a>, qui
             vaut aussi pour la capitalisation.
           </p>
-          <h3>Et l'impôt sur la fortune immobilière ?</h3>
+          <h3>L'impôt sur la fortune immobilière</h3>
           <p>
-            Seule la fraction du contrat investie en immobilier (parts de SCPI, de SCI, d'OPCI logées en
+            Seule la fraction du contrat investie en immobilier (parts de SCPI, de SCI, d'OPCI détenues en
             unités de compte) entre dans l'assiette de l'impôt sur la fortune immobilière, comme pour
             l'assurance-vie. Le fonds en euros et les unités de compte financières n'y entrent pas.
           </p>
 
           <h2 id="transmission">Que devient le contrat en cas de donation ou de décès ?</h2>
           <p>
-            C'est la raison d'être du contrat de capitalisation, et aussi la partie la plus mal comprise.
+            Le contrat survit à la donation comme au décès, avec sa date d'ouverture. C'est la principale raison
+            d'en ouvrir un.
           </p>
           <h3>Au décès : le contrat entre dans la succession, mais il continue</h3>
           <p>
@@ -542,7 +531,7 @@ export default function GuideChoisirContratCapitalisation() {
             {euros(TRANSMISSION.abattementSuccessionAvApres70Collectif)} propres à l'assurance-vie.
           </p>
           <p>
-            En contrepartie, le contrat n'est pas dénoué. Vos héritiers peuvent le conserver, se le partager
+            En contrepartie, le contrat continue. Vos héritiers peuvent le conserver, se le partager
             ou le racheter. S'ils le conservent, ils gardent sa date d'ouverture pour le calcul des{" "}
             {AV_RACHAT.dureeTauxReduitAnnees} ans. Depuis une mise à jour de la doctrine fiscale du 20 décembre
             2019 (BOFiP, BOI-RPPM-RCM-20-10-20-50, version en vigueur du 30 juin 2022), les gains imposables
@@ -582,8 +571,8 @@ export default function GuideChoisirContratCapitalisation() {
             succession (article 774 bis du Code général des impôts) : faites chiffrer ce point par le notaire.
             La répartition des pouvoirs entre usufruitier et nus-propriétaires (qui décide des arbitrages, qui
             peut racheter, à qui reviennent les sommes) doit être fixée dans une convention de démembrement
-            rédigée avec le notaire et acceptée par l'assureur. C'est le point technique à ne pas improviser.
-            Pour comprendre le mécanisme, lisez notre guide sur{" "}
+            rédigée avec le notaire et acceptée par l'assureur. N'improvisez pas ce document. Pour comprendre
+            le mécanisme, lisez notre guide sur{" "}
             <a href="/guide/demembrement-nue-propriete-retraite">le démembrement et la nue-propriété</a>, puis{" "}
             <a href="/guide/donation-ou-assurance-vie-transmission">donation ou assurance-vie</a> pour choisir
             entre les deux voies.
@@ -629,8 +618,8 @@ export default function GuideChoisirContratCapitalisation() {
 
           <h2 id="couts">Combien coûte un contrat de capitalisation ?</h2>
           <p>
-            Un contrat de capitalisation coûte le même prix que l'assurance-vie du même distributeur : la
-            grille est en général identique. Quatre couches de frais se superposent, détaillées dans notre
+            En général, le même prix que l'assurance-vie du même distributeur, avec la même grille. Les frais
+            s'additionnent à plusieurs niveaux, détaillés un par un dans notre
             guide <a href="/guide/combien-coute-une-assurance-vie">combien coûte une assurance-vie</a>.
           </p>
           <div className="table-scroll">
@@ -677,18 +666,16 @@ export default function GuideChoisirContratCapitalisation() {
             </table>
           </div>
           <p>
-            Ces fourchettes sont des ordres de grandeur tirés de grilles tarifaires publiques, à vérifier sur
-            chaque proposition. S'y ajoutent, pour une donation, les émoluments du notaire et les éventuels
+            Ces fourchettes sont tirées de grilles tarifaires publiques. S'y ajoutent, pour une donation, les émoluments du notaire et les éventuels
             droits, et parfois les honoraires de conseil du cabinet qui vous accompagne (voir{" "}
             <a href="/guide/combien-coute-un-conseiller-en-gestion-de-patrimoine">combien coûte un conseiller en gestion de patrimoine</a>).
           </p>
           <h3>Un exemple chiffré sur quinze ans</h3>
           <p>
-            Les trois contrats ci-dessous sont fictifs. Leurs frais ont été choisis pour la démonstration et
-            ne correspondent à aucun assureur. Hypothèse : un versement de {euros(150000)} conservé quinze
-            ans, sans rendement, avec un encours supposé constant, pour isoler le seul effet des frais. Par
-            simplification, les frais annuels sont calculés sur la somme versée, sans déduire les frais
-            d'entrée.
+            Les trois contrats ci-dessous sont fictifs et ne correspondent à aucun assureur. Nous supposons un
+            versement de {euros(150000)} conservé quinze ans, sans rendement et avec un encours constant, pour
+            ne voir que l'effet des frais. Par simplification, les frais annuels sont calculés sur la somme
+            versée, sans déduire les frais d'entrée.
           </p>
           <div className="table-scroll">
             <table>
@@ -724,17 +711,16 @@ export default function GuideChoisirContratCapitalisation() {
           </div>
           <p>
             L'écart entre A et B dépasse {euros(41000)} sur quinze ans, soit plus du quart du capital versé.
-            Cet exemple ne dit pas que le contrat B est le bon choix pour tout le monde : il ne comprend ni
-            conseil, ni montage de donation, ni convention de démembrement. Il dit qu'un accompagnement se
-            paie, et qu'il faut savoir combien pour juger s'il vaut son prix dans votre situation. Dans cet
-            exemple, l'accompagnement du contrat C coûte {euros(21750)} de plus que le contrat B sur quinze
-            ans : il ne se justifie que s'il vous évite une erreur ou des droits d'un montant supérieur.
+            Le contrat B convient si vous vous débrouillez seul, car il ne comprend ni conseil, ni montage de
+            donation, ni convention de démembrement. L'accompagnement du contrat C
+            coûte {euros(21750)} de plus sur quinze ans. Il ne se justifie que s'il vous évite une erreur ou
+            des droits d'un montant supérieur.
           </p>
 
           <h2 id="alternatives">Quelles sont les alternatives au contrat de capitalisation ?</h2>
           <p>
-            Avant de souscrire, vérifiez qu'un autre outil ne répond pas mieux à votre objectif. Le tableau
-            suivant part du besoin, non du produit.
+            Partez de ce que vous voulez faire de l'argent : un autre placement répond peut-être mieux à votre
+            besoin.
           </p>
           <div className="table-scroll">
             <table>
@@ -801,7 +787,7 @@ export default function GuideChoisirContratCapitalisation() {
             <li>On vous le propose sans vous avoir interrogé sur votre famille, votre régime matrimonial et vos donations passées.</li>
           </ul>
           <p>
-            Si vous hésitez encore entre les enveloppes, notre{" "}
+            Si vous hésitez encore entre plusieurs placements, notre{" "}
             <a href="/guide/choisir-per-assurance-vie-courtier-pea-scpi-grille-de-notation">grille de notation</a>{" "}
             permet de les comparer avec vos propres critères.
           </p>
@@ -853,9 +839,9 @@ export default function GuideChoisirContratCapitalisation() {
             </table>
           </div>
           <p>
-            La version luxembourgeoise répond à des besoins particuliers ; notre guide sur{" "}
-            <a href="/guide/assurance-vie-luxembourgeoise">l'assurance-vie luxembourgeoise</a> explique à
-            partir de quel patrimoine elle se justifie, et le raisonnement vaut pour la capitalisation.
+            La version luxembourgeoise ne se justifie qu'à partir d'un certain patrimoine. Notre guide sur{" "}
+            <a href="/guide/assurance-vie-luxembourgeoise">l'assurance-vie luxembourgeoise</a> donne les
+            seuils, et le raisonnement vaut pour la capitalisation.
           </p>
           <h3>Les étapes de la souscription</h3>
           <ol>
@@ -871,8 +857,8 @@ export default function GuideChoisirContratCapitalisation() {
               détail des frais.
             </li>
             <li>
-              <strong>La comparaison.</strong> Prenez le temps de demander une seconde proposition sur le même
-              montant et la même répartition.
+              <strong>La comparaison.</strong> Demandez une seconde proposition sur le même montant et la même
+              répartition.
             </li>
             <li>
               <strong>La signature et le versement.</strong> Bulletin de souscription, choix du mode de
@@ -898,19 +884,19 @@ export default function GuideChoisirContratCapitalisation() {
             convention signée par l'usufruitier et les nus-propriétaires. Comptez quelques jours pour un
             contrat en ligne simple, deux à quatre semaines pour un dossier accompagné, et davantage pour un
             contrat démembré ou luxembourgeois. Un rachat est en général réglé en quelques jours à quelques
-            semaines ; la loi laisse à l'assureur un délai maximal de deux mois. Les démarches ressemblent à
-            celles décrites dans{" "}
+            semaines ; la loi laisse à l'assureur un délai maximal de deux mois. Les étapes sont proches de
+            celles que décrit{" "}
             <a href="/guide/comment-ouvrir-une-assurance-vie-etapes">comment ouvrir une assurance-vie</a>.
           </p>
           <h3>Où demander un avis ?</h3>
           <p>
-            Trois interlocuteurs se complètent. Le notaire, pour tout ce qui touche à la donation, au
-            démembrement et au régime matrimonial. L'expert-comptable, si une société souscrit. Un
-            intermédiaire en assurance immatriculé à l'ORIAS, pour le choix du contrat et des supports :
+            Voyez le notaire pour tout ce qui touche à la donation, au démembrement et au régime matrimonial,
+            et l'expert-comptable si une société souscrit. Pour le choix du contrat et des supports,
+            adressez-vous à un intermédiaire en assurance immatriculé à l'ORIAS :
             vérifiez son numéro sur orias.fr avant le premier rendez-vous. Notre cabinet propose un premier
             échange gratuit de quinze minutes, <a href="/bilan-retraite">le bilan retraite</a>, pour situer
             votre besoin et vous dire si un contrat de capitalisation a du sens dans votre cas, ou si un
-            autre outil vous servirait mieux. Notre façon de travailler et notre rémunération sont décrites sur
+            autre placement vous servirait mieux. Notre façon de travailler et notre rémunération sont décrites sur
             la page <a href="/comment-nous-travaillons">comment nous travaillons</a>.
           </p>
 
@@ -942,7 +928,8 @@ export default function GuideChoisirContratCapitalisation() {
               taux de prélèvements sociaux ont déjà changé en 2026 pour d'autres placements.
             </li>
             <li>
-              <strong>Le risque de frais excessifs.</strong> C'est le plus fréquent et le plus évitable.
+              <strong>Le risque de frais excessifs.</strong> C'est le plus fréquent, et le plus facile à éviter
+              en demandant le total par écrit avant de signer.
             </li>
             <li>
               <strong>Le risque civil.</strong> Une donation est irrévocable. Un démembrement mal rédigé crée
@@ -953,7 +940,7 @@ export default function GuideChoisirContratCapitalisation() {
 
           <h2 id="societe">Une société peut-elle souscrire un contrat de capitalisation ?</h2>
           <p>
-            Oui, et c'est l'une des rares enveloppes d'assureur ouvertes aux personnes morales (le droit de
+            Oui, et c'est l'un des rares contrats d'assureur ouverts aux personnes morales (le droit de
             renonciation de trente jours, lui, est réservé aux personnes physiques). Les assureurs
             français réservent toutefois l'accès aux structures patrimoniales (holdings sans activité
             commerciale ou industrielle, sociétés civiles) et, sous conditions, aux organismes sans but
@@ -967,15 +954,14 @@ export default function GuideChoisirContratCapitalisation() {
             retire rien, avec une régularisation sur le gain réel au moment du rachat (article 238 septies E
             du Code général des impôts). Une société civile à l'impôt sur le revenu dont les associés sont des
             particuliers relève en principe du régime des particuliers, chaque associé étant imposé sur sa
-            quote-part. Ces règles ont des conséquences comptables : la décision se prend avec
-            l'expert-comptable de la société, sur la base d'une simulation, et nous ne la traitons ici que
-            pour mémoire.
+            quote-part. Ces règles ont des conséquences comptables : demandez une simulation à
+            l'expert-comptable de la société avant de décider.
           </p>
 
           <h2 id="faq">Questions fréquentes</h2>
           <h3>Peut-on détenir à la fois une assurance-vie et un contrat de capitalisation ?</h3>
           <p>
-            Oui, c'est même la configuration la plus courante. Les deux contrats partagent le même abattement
+            Oui, et c'est même le cas le plus courant. Les deux contrats partagent le même abattement
             annuel sur les gains et le même seuil de {euros(AV_RACHAT.seuilPrimesTauxReduit)}, mais ils
             répondent à deux besoins de transmission différents. Sur le nombre de contrats à détenir, voir{" "}
             <a href="/guide/diversifier-son-epargne-combien-de-contrats-quelle-repartition">combien de contrats et quelle répartition</a>.
@@ -998,7 +984,7 @@ export default function GuideChoisirContratCapitalisation() {
             {AV_RACHAT.dureeTauxReduitAnnees} ans, la part de gains de chaque retrait profite de l'abattement
             annuel. La méthode est décrite dans{" "}
             <a href="/guide/rachats-programmes-assurance-vie-retraite">les rachats programmés à la retraite</a>{" "}
-            et la place de chaque enveloppe dans{" "}
+            ; pour savoir quel placement vider en premier, voyez{" "}
             <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a>.
           </p>
           <h3>Faut-il déclarer son contrat de capitalisation aux impôts ?</h3>
@@ -1024,8 +1010,7 @@ export default function GuideChoisirContratCapitalisation() {
           <h3>Le contrat de capitalisation est-il plus risqué qu'une assurance-vie ?</h3>
           <p>
             Non. Les supports, l'assureur, la garantie légale et le cadre réglementaire sont les mêmes. Le
-            risque dépend de la répartition entre fonds en euros et unités de compte, non de la nature du
-            contrat.
+            risque dépend de la répartition entre fonds en euros et unités de compte.
           </p>
           <h3>Mes enfants peuvent-ils se partager le contrat à mon décès ?</h3>
           <p>
@@ -1034,17 +1019,13 @@ export default function GuideChoisirContratCapitalisation() {
             les fonds. Posez la question à la souscription si ce point compte pour vous.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Avant de vous décider</h2>
           <p>
-            Le contrat de capitalisation est une assurance-vie sans clause bénéficiaire, que l'on peut donner
-            et que les héritiers peuvent conserver. Il se choisit d'abord sur l'objectif de transmission, puis
-            sur le total des frais et sur les options acceptées par l'assureur (donation, démembrement). Il
-            vient en complément de l'assurance-vie, rarement à sa place.
-          </p>
-          <p>
-            Souscrire sans avoir vérifié ces points, c'est risquer de payer pendant quinze ans des frais pour
-            un contrat qui n'apporte rien de plus que celui que vous aviez déjà, ou de laisser à vos enfants
-            des droits de succession qu'une donation préparée aurait réduits.
+            Si vous ne prévoyez aucune donation, que votre assurance-vie n'a pas atteint ses abattements et que
+            vous n'avez ni fonds démembrés ni société à gérer, gardez-la et n'ouvrez rien d'autre. Vous paieriez pendant des années les frais d'un contrat qui
+            n'apporte rien de plus. Si au contraire vous voulez donner de votre vivant, le contrat de
+            capitalisation peut réduire les droits que paieront vos enfants, à condition que l'assureur accepte
+            la donation et le démembrement.
           </p>
           <p>
             Avant tout rendez-vous, notez votre objectif en une phrase et faites le point sur vos abattements

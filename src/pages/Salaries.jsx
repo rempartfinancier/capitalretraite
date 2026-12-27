@@ -20,10 +20,7 @@ export default function Salaries() {
           <span className="eyebrow">Salariés</span>
           <h1>Retraite des salariés : régimes, PER, épargne salariale et capitalisation</h1>
           <p className="sub">
-            Cadres, non-cadres, salariés à temps partiel ou en CDD, cadres dirigeants : la retraite
-            repose sur le régime général et l'Agirc-Arrco, que l'épargne peut compléter. Cet espace
-            rassemble des guides par situation, des guides communs et des comparatifs pour préparer
-            sa retraite en complétant ses pensions par la capitalisation.
+            Cadre ou non-cadre, à temps partiel, en CDD ou cadre dirigeant, vous relevez du régime général et de l'Agirc-Arrco. Nos guides expliquent ce que ces deux pensions vous donneront et comment les compléter.
           </p>
         </div>
       </section>
@@ -33,35 +30,28 @@ export default function Salaries() {
           <EnBref>
             la retraite d'un salarié du privé combine une pension de base du régime général et une
             retraite complémentaire Agirc-Arrco, calculées sur la carrière. Leur montant dépend des
-            salaires, de la durée d'assurance et de l'âge de départ. Épargne salariale, PER,
-            assurance-vie ou immobilier peuvent compléter ces droits, avec des avantages et des
-            contreparties à mesurer avant de choisir.
+            salaires, de la durée d'assurance et de l'âge de départ. L'épargne salariale, un PER, une assurance-vie ou de l'immobilier peuvent compléter ces droits. Chacun a ses défauts : argent bloqué sur le PER, perte possible sur les supports investis en Bourse, revente parfois lente pour l'immobilier.
           </EnBref>
 
-          <h2>Aujourd'hui, notre accompagnement s'étend aux salariés</h2>
+          <h2>Des libéraux aux salariés</h2>
           <p>
-            Notre cœur de métier historique reste l'accompagnement des{" "}
-            <Link to="/professions-liberales">professions libérales</Link>, auquel s'ajoutent les{" "}
-            <Link to="/independants">travailleurs indépendants</Link>. Aujourd'hui, notre
-            accompagnement s'étend aussi aux salariés, dont la retraite repose sur des régimes
-            obligatoires que l'épargne vient compléter. Les fonctionnaires relèvent d'un régime
-            distinct, présenté dans notre guide pour{" "}
+            Les <Link to="/professions-liberales">professions libérales</Link> restent notre cœur de
+            métier historique. Les <Link to="/independants">travailleurs indépendants</Link> sont
+            venus ensuite, et aujourd'hui, notre accompagnement s'étend aussi aux salariés du privé.
+            Les fonctionnaires ont un régime distinct : voyez notre guide pour{" "}
             <Link to="/guide/retraite-fonctionnaires-completer">compléter sa retraite de fonctionnaire</Link>.
           </p>
           <p>
-            Ces contenus sont pédagogiques et généraux. Ils ne promettent aucun rendement et ne
-            constituent pas un conseil personnalisé. Pour une vue d'ensemble de la démarche, voyez
-            la page <Link to="/retraite-par-capitalisation">retraite par capitalisation</Link> ; pour
-            chiffrer votre besoin, utilisez le{" "}
-            <Link to="/simulateur-retraite">simulateur retraite</Link> ; pour revenir à l'ensemble
-            du site, rendez-vous sur l'<Link to="/">accueil</Link>.
+            Pour comprendre comment se construit une épargne retraite, voyez la page{" "}
+            <Link to="/retraite-par-capitalisation">retraite par capitalisation</Link>. Pour chiffrer
+            votre besoin, utilisez le <Link to="/simulateur-retraite">simulateur retraite</Link>. Le
+            reste du site est accessible depuis l'<Link to="/">accueil</Link>.
           </p>
 
           <h2>Situations et sujets couverts</h2>
           <p>
             Cadres, non-cadres, carrières à temps partiel ou hachées, CDD et intérim, cadres
-            dirigeants, salariés proches de la retraite, contrats d'entreprise de type article 83 ;
-            et, pour tous, le régime général et l'Agirc-Arrco, le PER individuel et collectif,
+            dirigeants, salariés proches de la retraite, contrats d'entreprise de type article 83. D'autres guides valent pour tous : le régime général et l'Agirc-Arrco, le PER individuel et collectif,
             l'épargne salariale, la déduction fiscale, le rachat de trimestres, la carrière longue
             et le cumul emploi-retraite.
           </p>
@@ -79,7 +69,7 @@ export default function Salaries() {
                       <span className="featured-badge">{SAL_TYPES[e.type] || "Guide"}</span>
                       <h3>{e.label}</h3>
                       <p>{e.resume}</p>
-                      <span className="card-more">Lire →</span>
+                      <span className="card-more">Lire</span>
                     </Link>
                   ))}
                 </div>
@@ -92,9 +82,8 @@ export default function Salaries() {
             Rassemblez d'abord votre relevé de carrière et votre relevé de points Agirc-Arrco, puis
             vérifiez les contrats d'entreprise dont vous bénéficiez (épargne salariale, PER). Estimez ensuite votre pension (
             <Link to="/guide/estimer-sa-pension-retraite-taux-de-remplacement">méthode d'estimation</Link>
-            ). L'écart avec le revenu souhaité fixe l'effort d'épargne à envisager. Un{" "}
-            <Link to="/bilan-retraite">bilan retraite gratuit de 15 minutes</Link> permet d'en
-            discuter.
+            ). La différence avec le revenu que vous souhaitez vous dira combien épargner. Si vous voulez en
+            parler, le <Link to="/bilan-retraite">bilan retraite de 15 minutes</Link> est gratuit.
           </p>
 
           <FaqSection items={FAQ_SAL_HUB} />
@@ -103,7 +92,7 @@ export default function Salaries() {
         </div>
       </section>
 
-      <CtaBanner title="Un échange de 15 minutes pour situer votre retraite de salarié." />
+      <CtaBanner title="Salarié, où en est votre retraite ? Parlons-en 15 minutes." />
     </>
   );
 }

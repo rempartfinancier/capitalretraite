@@ -7,90 +7,90 @@ import meta from "./OffreBilanRetraiteSalaries.meta.js";
 
 const etapes = [
   {
-    titre: "Collecte des faits",
+    titre: "Reprendre votre carrière",
     texte:
-      "Nous rassemblons les éléments de votre situation : statut (non-cadre, cadre, cadre dirigeant), carrière et employeurs successifs, revenus passés et prévisibles, épargne et contrats déjà détenus, charges et projets. Sans base vérifiée, toute projection reste fragile.",
+      "Employeurs successifs, statut (non-cadre, cadre, cadre dirigeant), salaires passés et à venir, épargne, contrats, charges, projets. Un trimestre manquant ou un employeur oublié sur le relevé fausse tout le calcul, nous commençons donc par là.",
   },
   {
-    titre: "Estimation de la pension",
+    titre: "Estimer les deux pensions",
     texte:
-      "Nous situons la pension attendue du régime général et de l'Agirc-Arrco à partir de vos relevés officiels et d'hypothèses affichées, datées et modifiables. Les ordres de grandeur sont comparés aux sources publiques, avec leurs limites : une moyenne ne vaut pas une situation individuelle.",
+      "Vous toucherez une pension du régime général et une autre de l'Agirc-Arrco. Nous les estimons à partir de vos relevés officiels, avec des hypothèses affichées, datées et modifiables, puis nous les comparons aux chiffres publics. Une moyenne nationale reste une moyenne.",
   },
   {
-    titre: "Mesure de l'écart",
+    titre: "Mesurer la baisse de revenu",
     texte:
-      "Nous traduisons votre besoin en objectif de revenu : quel niveau de vie, à partir de quel âge, pendant combien de temps. L'écart entre cet objectif et la pension estimée est chiffré par scénarios, avec les incertitudes qui l'accompagnent.",
+      "Combien vous faut-il pour vivre, à partir de quel âge, pendant combien de temps ? Nous comparons ce montant à la pension estimée, selon plusieurs scénarios et avec les incertitudes de chacun.",
   },
   {
-    titre: "Pistes pour combler l'écart",
+    titre: "Choisir comment la compenser",
     texte:
-      "Trimestres, âge de départ, PER, contrats d'entreprise, assurance-vie, SCPI, immobilier : chaque piste a un rôle, des contreparties et une fiscalité propres. Elles sont présentées sans classement de produits, avec leurs risques et leurs frais.",
+      "Racheter des trimestres, partir plus tard, utiliser les contrats de l'entreprise, ouvrir un PER ou une assurance-vie, investir en SCPI ou en immobilier. Pour chaque piste, nous donnons les contreparties, l'impôt, les risques et les frais, sans classer de produits.",
   },
   {
-    titre: "Restitution écrite",
+    titre: "Tout mettre par écrit",
     texte:
-      "Les conclusions vous sont remises par écrit : situation, hypothèses, écart, pistes et plan d'actions ordonné. Vous décidez ensuite librement de la suite, avec nous ou non. Les modalités d'un éventuel suivi sont précisées par écrit avant tout engagement.",
+      "Situation, hypothèses, écart, pistes, plan d'actions ordonné : vous repartez avec un document. Vous choisissez ensuite d'agir avec nous, sans nous ou pas du tout. Les modalités d'un éventuel suivi sont précisées par écrit avant tout engagement.",
   },
 ];
 
 const documents = [
-  "Le relevé de carrière de l'Assurance retraite (trimestres et salaires portés au compte), à télécharger sur Info-retraite.",
-  "Le relevé de points Agirc-Arrco, qui récapitule les points acquis selon les employeurs.",
-  "Les derniers bulletins de salaire et le dernier avis d'imposition.",
-  "Les contrats d'entreprise : PER collectif, PER obligatoire (article 83), PEE, avec leurs derniers relevés.",
-  "Les contrats individuels : PER, assurance-vie, éventuels placements immobiliers et leurs conditions.",
+  "Le relevé de carrière de l'Assurance retraite, à télécharger sur Info-retraite. Il indique vos trimestres et les salaires portés au compte.",
+  "Le relevé de points Agirc-Arrco, avec les points acquis chez chaque employeur.",
+  "Vos derniers bulletins de salaire et votre dernier avis d'imposition.",
+  "Les contrats de l'entreprise : PER collectif, PER obligatoire (article 83), PEE, avec leur dernier relevé.",
+  "Vos contrats personnels : PER, assurance-vie, et les conditions de vos éventuels placements immobiliers.",
 ];
 
 const livrables = [
-  "Une synthèse écrite de votre situation par régime, et des hypothèses retenues.",
-  "Une estimation de pension et de l'écart avec votre objectif de revenu, par scénarios, avec leurs limites.",
-  "Une présentation écrite des pistes d'épargne et d'optimisation des droits, avec leurs avantages et leurs contreparties.",
-  "Un plan d'actions ordonné, que vous êtes libre de mettre en œuvre avec nous ou non.",
+  "Une synthèse écrite de vos droits, régime général et Agirc-Arrco, avec les hypothèses retenues.",
+  "L'estimation de votre pension et de la baisse de revenu, scénario par scénario, avec leurs limites.",
+  "Une présentation écrite des pistes, pour épargner comme pour améliorer vos droits, avantages et contreparties compris.",
+  "Un plan d'actions ordonné, à mener avec nous ou non.",
 ];
 
 export default function OffreBilanRetraiteSalaries() {
   return (
     <>
       <EnTeteSal
-        eyebrow="Salariés — offre"
+        eyebrow="Salariés"
         h1={meta.h1}
-        sub="Une démarche structurée, en cinq étapes, pour situer vos droits à retraite de salarié et réfléchir à une épargne complémentaire adaptée à votre situation."
+        sub="Combien toucherez-vous du régime général et de l'Agirc-Arrco, et de combien vos revenus vont-ils baisser ? Nous le calculons à partir de vos relevés, puis nous cherchons avec vous comment compenser."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            ce bilan retraite en cinq étapes s'adresse aux salariés qui veulent situer leurs droits, estimer l'écart avec un objectif de revenu et examiner des pistes avec leurs risques et leurs frais. Il ne garantit ni rendement ni résultat, et ne remplace pas un conseil fiscal ou juridique.
+            à partir de votre relevé de carrière et de vos points Agirc-Arrco, nous estimons votre pension, la baisse de revenu à prévoir et les moyens de la compenser, avec leurs risques et leurs frais. Le bilan ne garantit ni rendement ni résultat, et ne remplace pas un conseil fiscal ou juridique.
           </EnBref>
           <Sommaire
             items={[
-              ["pour-qui", "À qui s'adresse ce bilan retraite ?"],
-              ["documents", "Quels documents réunir avant le bilan ?"],
-              ["etapes", "Quelles sont les cinq étapes ?"],
-              ["livrables", "Que recevez-vous à l'issue du bilan ?"],
-              ["duree", "Combien de temps dure le bilan ?"],
-              ["perimetre", "Que ne faisons-nous pas ?"],
+              ["pour-qui", "Quels salariés sont concernés ?"],
+              ["documents", "Les documents à préparer"],
+              ["etapes", "Comment nous procédons"],
+              ["livrables", "Ce que vous avez en main à la fin"],
+              ["duree", "La durée du bilan"],
+              ["perimetre", "Ce que nous ne faisons pas à votre place"],
               ["remuneration", "Comment l'accompagnement est-il rémunéré ?"],
-              ["risques", "Quels risques garder en tête ?"],
+              ["risques", "Ce que vous risquez en épargnant"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
           />
 
           <Definition terme="Bilan retraite d'un salarié">
-            démarche écrite qui recense les droits à pension acquis auprès du régime général et de l'Agirc-Arrco, estime l'écart avec un objectif de revenu à la retraite et présente les pistes possibles, avec leurs contreparties.
+            étude écrite des droits à pension acquis au régime général et à l'Agirc-Arrco, de l'écart avec le revenu souhaité à la retraite et des pistes possibles pour le réduire, avec leurs contreparties.
           </Definition>
 
-          <h2 id="pour-qui">À qui s'adresse ce bilan retraite ?</h2>
+          <h2 id="pour-qui">Quels salariés sont concernés ?</h2>
           <Reponse>
-            Il s'adresse aux salariés du secteur privé, non-cadres, cadres ou cadres dirigeants, qui souhaitent situer leurs droits et réfléchir à une épargne complémentaire. Il suppose un horizon de plusieurs années, une épargne régulière possible et l'acceptation que la valeur d'une épargne investie fluctue, avec un risque de perte en capital.
+            Les salariés du secteur privé, cadres, non-cadres ou cadres dirigeants, qui veulent savoir où ils en sont et envisagent d'épargner en complément. Le bilan prend son sens s'il vous reste plusieurs années avant le départ et si vous pouvez mettre de côté régulièrement. Une épargne investie fluctue et peut perdre du capital.
           </Reponse>
           <p>
-            Avant de venir, vous pouvez situer les ordres de grandeur avec notre page sur la <LienSal slug="pension-moyenne-taux-remplacement-salaries">pension et le taux de remplacement des salariés</LienSal>, comprendre le <LienSal slug="regime-general-agirc-arrco-salaries">fonctionnement du régime général et de l'Agirc-Arrco</LienSal> et tester une première estimation avec le <LienSal slug="simulateur-retraite-salarie">simulateur de retraite d'un salarié</LienSal>.
+            Vous pouvez déjà dégrossir le sujet seul. Notre page sur la <LienSal slug="pension-moyenne-taux-remplacement-salaries">pension et le taux de remplacement des salariés</LienSal> donne des repères, celle sur le <LienSal slug="regime-general-agirc-arrco-salaries">fonctionnement du régime général et de l'Agirc-Arrco</LienSal> explique d'où viennent vos deux pensions, et le <LienSal slug="simulateur-retraite-salarie">simulateur de retraite d'un salarié</LienSal> calcule une première estimation.
           </p>
 
-          <h2 id="documents">Quels documents réunir avant le bilan ?</h2>
+          <h2 id="documents">Les documents à préparer</h2>
           <Reponse>
-            Réunissez votre relevé de carrière de l'Assurance retraite, votre relevé de points Agirc-Arrco, vos derniers bulletins de salaire et avis d'imposition, ainsi que les contrats déjà détenus : contrats d'entreprise (PER collectif, article 83, PEE) et contrats individuels (PER, assurance-vie). Les deux relevés se téléchargent sur Info-retraite.
+            Deux relevés sont indispensables : votre relevé de carrière et votre relevé de points Agirc-Arrco. Les deux se téléchargent sur Info-retraite. Ajoutez vos derniers bulletins de salaire, votre avis d'imposition et vos contrats, ceux de l'entreprise (PER collectif, article 83, PEE) comme les vôtres (PER, assurance-vie).
           </Reponse>
           <ul className="reassurance-list">
             {documents.map((d) => (
@@ -98,9 +98,9 @@ export default function OffreBilanRetraiteSalaries() {
             ))}
           </ul>
 
-          <h2 id="etapes">Quelles sont les cinq étapes ?</h2>
+          <h2 id="etapes">Comment nous procédons</h2>
           <Reponse>
-            La démarche suit cinq étapes : la collecte des faits sur votre carrière, vos revenus et votre épargne ; l'estimation de la pension avec des hypothèses explicites ; la mesure de l'écart avec un objectif de revenu ; l'examen des pistes pour le combler ; puis la restitution écrite des conclusions et d'un plan d'actions.
+            Le bilan avance en cinq temps. Nous vérifions votre carrière sur les relevés, nous estimons vos deux pensions, nous mesurons la baisse de revenu, nous étudions les façons de la compenser, et nous vous remettons le résultat par écrit avec un plan d'actions. Les hypothèses sont affichées à chaque étape.
           </Reponse>
         </div>
       </section>
@@ -120,12 +120,12 @@ export default function OffreBilanRetraiteSalaries() {
       <section className="section">
         <div className="container prose">
           <p>
-            À l'étape 4, le <LienSal slug="per-individuel-salarie">PER individuel d'un salarié</LienSal> et le <LienSal slug="comparatif-per-assurance-vie-immobilier-salaries">comparatif PER, assurance-vie et immobilier</LienSal> donnent le cadre général. Si vous détenez déjà des contrats, l'offre d'<LienSal slug="offre-audit-contrats-salaries">audit de vos contrats retraite</LienSal> en détaille l'examen.
+            Deux lectures utiles avant l'étape 4 : le <LienSal slug="per-individuel-salarie">PER individuel d'un salarié</LienSal> et le <LienSal slug="comparatif-per-assurance-vie-immobilier-salaries">comparatif PER, assurance-vie et immobilier</LienSal>. Pour faire examiner en détail des contrats que vous avez déjà, il existe une offre séparée, l'<LienSal slug="offre-audit-contrats-salaries">audit de vos contrats retraite</LienSal>.
           </p>
 
-          <h2 id="livrables">Que recevez-vous à l'issue du bilan ?</h2>
+          <h2 id="livrables">Ce que vous avez en main à la fin</h2>
           <Reponse>
-            Vous recevez des documents écrits : une synthèse de votre situation par régime avec les hypothèses retenues, une estimation de la pension et de l'écart avec votre objectif, une présentation des pistes et de leurs contreparties, et un plan d'actions ordonné. Le contenu exact et la fréquence du suivi sont précisés par écrit avant tout engagement.
+            Un dossier écrit : vos droits au régime général et à l'Agirc-Arrco, l'estimation de votre pension, l'écart avec le revenu souhaité, les pistes et leurs contreparties, puis un plan d'actions ordonné. Le contenu exact et la fréquence du suivi sont précisés par écrit avant tout engagement.
           </Reponse>
           <ul className="reassurance-list">
             {livrables.map((l) => (
@@ -133,45 +133,44 @@ export default function OffreBilanRetraiteSalaries() {
             ))}
           </ul>
 
-          <h2 id="duree">Combien de temps dure le bilan ?</h2>
+          <h2 id="duree">La durée du bilan</h2>
           <Reponse>
-            La durée n'est pas la même pour tous : elle dépend de la carrière à reconstituer, du nombre d'employeurs et de régimes concernés, et du nombre de contrats à examiner. Le calendrier est précisé par écrit avant tout engagement. Le premier échange de {SAL_S19.premierEchangeMinutes} minutes sert à situer votre demande, sans engagement de votre part.
+            Elle dépend de votre carrière, du nombre d'employeurs et de régimes à reprendre, et du nombre de contrats à examiner : un seul employeur demande moins de travail qu'une dizaine. Le calendrier est précisé par écrit avant tout engagement. Le premier échange de {SAL_S19.premierEchangeMinutes} minutes ne vous engage à rien.
           </Reponse>
 
-          <h2 id="perimetre">Que ne faisons-nous pas ?</h2>
+          <h2 id="perimetre">Ce que nous ne faisons pas à votre place</h2>
           <Reponse>
-            Le bilan ne comprend ni conseil fiscal personnalisé, ni assistance juridique, ni établissement de votre déclaration d'impôt, ni démarches à votre place auprès des caisses de retraite. Il n'offre aucune garantie de rendement ni de résultat. Le périmètre exact est confirmé par écrit avant tout engagement.
+            Les démarches auprès des caisses de retraite et votre déclaration d'impôt restent à votre charge. Le bilan ne comprend ni conseil fiscal personnalisé, ni assistance juridique. Il n'offre aucune garantie de rendement ni de résultat. Le périmètre exact est confirmé par écrit avant tout engagement.
           </Reponse>
           <Tableau
             colonnes={["Inclus", "Non inclus"]}
             lignes={[
-              ["État des lieux de la situation retraite et patrimoniale", "Conseil fiscal personnalisé (à demander à un professionnel du droit ou de la fiscalité)"],
-              ["Estimation de pension et de l'écart avec un objectif de revenu, hypothèses explicites", "Assistance juridique, négociation avec l'employeur"],
-              ["Pistes d'épargne complémentaire avec leurs contreparties", "Garantie de rendement ou de résultat"],
-              ["Pédagogie sur les risques et les frais", "Établissement de votre déclaration d'impôt"],
-              ["Repérage des contrats d'entreprise et individuels à examiner", "Démarches auprès des caisses à votre place"],
+              ["Point sur vos droits à retraite et votre patrimoine", "Conseil fiscal personnalisé (à demander à un professionnel du droit ou de la fiscalité)"],
+              ["Pension estimée et baisse de revenu, hypothèses affichées", "Assistance juridique, négociation avec l'employeur"],
+              ["Pistes d'épargne complémentaire et contreparties", "Garantie de rendement ou de résultat"],
+              ["Explication des risques et des frais", "Établissement de votre déclaration d'impôt"],
+              ["Repérage des contrats d'entreprise et personnels à examiner", "Démarches auprès des caisses à votre place"],
             ]}
           />
 
           <h2 id="remuneration">Comment l'accompagnement est-il rémunéré ?</h2>
           <Reponse>
-            Les modalités de rémunération sont décrites par écrit avant tout engagement. Ce site est édité par EXP Capital, cabinet de conseil en gestion de patrimoine, dont l'accompagnement peut être rémunéré par des honoraires et/ou des commissions selon la mission : c'est un conflit d'intérêts potentiel que nous signalons.
+            Les modalités de rémunération sont décrites par écrit avant tout engagement. Ce site est édité par EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915), dont l'accompagnement peut être rémunéré par des honoraires et/ou des commissions selon la mission : c'est un conflit d'intérêts potentiel que nous signalons.
           </Reponse>
           <p>
             Pour comprendre les différents modes de rémunération et leurs risques, voyez <Link to="/comment-nous-travaillons">notre méthode et notre cadre réglementaire</Link> et le guide{" "}
             <Link to="/guide/combien-coute-un-conseiller-en-gestion-de-patrimoine">Combien coûte un conseiller en gestion de patrimoine ?</Link>
           </p>
 
-          <h2 id="risques">Quels risques garder en tête ?</h2>
+          <h2 id="risques">Ce que vous risquez en épargnant</h2>
           <Reponse>
-            Toute épargne investie en vue de la retraite comporte des risques : perte partielle ou totale du capital selon les supports, érosion du pouvoir d'achat par l'inflation, longévité supérieure à celle prévue, indisponibilité de certaines enveloppes, frais cumulés et évolution des règles fiscales et sociales. Le bilan les expose, il ne les supprime pas.
+            Selon les supports, vous pouvez perdre une partie ou la totalité du capital. L'inflation grignote le pouvoir d'achat, vous pouvez vivre plus longtemps que prévu, et certains placements bloquent l'argent. Les frais et les changements de règles fiscales ou sociales comptent aussi. Le bilan expose ces risques, il ne les supprime pas.
           </Reponse>
 
           <ARetenir
             points={[
-              "Le bilan est une démarche écrite en cinq étapes, qui part de vos relevés officiels et de votre situation réelle.",
-              "Il présente des pistes avec leurs contreparties : aucune garantie de rendement ni de résultat.",
-              "Il ne remplace ni un conseil fiscal, ni une assistance juridique.",
+              "Commencez par vérifier votre relevé de carrière : une erreur se répercute sur toute l'estimation.",
+              "Votre pension vient de deux régimes, et les contrats de votre entreprise s'y ajoutent.",
               "Rémunération, durée et conditions de fin de mission sont précisées par écrit avant tout engagement.",
             ]}
           />
@@ -206,7 +205,7 @@ export default function OffreBilanRetraiteSalaries() {
           <AuthorBox />
         </div>
       </section>
-      <CtaBanner title="Un échange de 15 minutes pour situer votre retraite de salarié." />
+      <CtaBanner title="Votre relevé de carrière sous la main, 15 minutes suffisent pour commencer." />
     </>
   );
 }

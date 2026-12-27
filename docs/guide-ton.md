@@ -29,6 +29,7 @@ explique. On vouvoie. « Nous » désigne l'équipe, « je » est réservé aux 
 ## Ce qu'on ne touche pas sans l'accord d'Alexandre
 
 - Les statuts, numéros, mentions légales et textes sur la rémunération.
+  Formule validée : « EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915) ».
   EXP Capital n'est pas CIF : ne jamais l'écrire, ni qualifier Alexandre de conseiller « indépendant ».
 - Les avertissements sur les risques : on peut en retirer les répétitions, jamais le dernier.
 - Aucun rendement promis, aucune anecdote ni aucun client inventé.

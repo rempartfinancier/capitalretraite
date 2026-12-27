@@ -63,14 +63,14 @@ const baseRoutesMeta = [
     path: "/bilan-retraite",
     title: "Bilan retraite capitalisation gratuit en 15 minutes",
     description:
-      "Un échange de 15 minutes en visio pour situer votre retraite par capitalisation : écart à financer, enveloppes existantes, pistes. Gratuit, sans engagement.",
+      "Un échange de 15 minutes en visio pour situer votre retraite : revenu manquant, contrats existants, pistes possibles. Gratuit, sans engagement.",
     breadcrumb: [["Accueil", "/"], ["Bilan retraite", "/bilan-retraite"]],
   },
   {
     path: "/guide-audit-assurance-vie",
-    title: "Grille d'audit assurance-vie en 20 points (PDF gratuit) — Capital Retraite",
+    title: "Grille d'audit assurance-vie en 20 points (PDF gratuit) | Capital Retraite",
     description:
-      "Le guide PDF gratuit pour savoir en 20 minutes si votre assurance-vie vous coûte cher : checklist notée en 4 blocs (frais, supports, fiscalité, clause bénéficiaire), barème de référence et score sur 20 points.",
+      "Un PDF gratuit à remplir pour savoir en 20 minutes si votre assurance-vie est chère : frais, supports, fiscalité, clause bénéficiaire, note sur 20.",
     breadcrumb: [["Accueil", "/"], ["Guide gratuit : grille d'audit assurance-vie", "/guide-audit-assurance-vie"]],
   },
   {
@@ -82,30 +82,30 @@ const baseRoutesMeta = [
   },
   {
     path: "/strategies",
-    title: "Les 5 briques d'une retraite par capitalisation",
+    title: "Retraite par capitalisation : les 5 solutions comparées",
     description:
-      "PER, assurance-vie, PEA, immobilier, décumulation : les cinq briques d'une retraite par capitalisation, comparées selon votre âge, votre TMI et votre horizon.",
+      "PER, assurance-vie, PEA, immobilier, décumulation : cinq façons de compléter sa retraite, comparées selon votre âge, votre TMI et votre horizon.",
     breadcrumb: [["Accueil", "/"], ["Stratégies", "/strategies"]],
   },
   {
     path: "/guides",
-    title: "Tous nos guides retraite — PER, assurance-vie, PEA, immobilier",
+    title: "Tous nos guides retraite : PER, assurance-vie, PEA, immobilier",
     description:
-      "La bibliothèque complète de nos guides retraite, classés par enveloppe : PER, assurance-vie, PEA, immobilier, décumulation. Comparatifs, coûts et pièges à éviter.",
+      "Tous nos guides retraite classés par placement : PER, assurance-vie, PEA, immobilier, retraits. Comparatifs, coûts et pièges à éviter.",
     breadcrumb: [["Accueil", "/"], ["Guides", "/guides"]],
   },
   {
     path: "/strategies/per",
-    title: "Le PER : fonctionnement, fiscalité, pièges — Capital Retraite",
+    title: "Le PER : fonctionnement, fiscalité, pièges | Capital Retraite",
     description:
       "Plan Épargne Retraite : avantage fiscal à l'entrée, modes de sortie en capital ou en rente, fiscalité à la sortie, pour qui c'est adapté et les pièges à éviter.",
     breadcrumb: [["Accueil", "/"], ["Stratégies", "/strategies"], ["PER", "/strategies/per"]],
   },
   {
     path: "/strategies/assurance-vie-retraite",
-    title: "L'assurance-vie comme outil retraite — Capital Retraite",
+    title: "L'assurance-vie comme outil retraite | Capital Retraite",
     description:
-      "Rachats programmés, fiscalité après 8 ans, avantages successoraux, rente viagère optionnelle : comment l'assurance-vie s'intègre dans une stratégie retraite.",
+      "Rachats programmés, fiscalité après 8 ans, succession, rente viagère en option : comment utiliser une assurance-vie pour compléter sa retraite.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Stratégies", "/strategies"],
@@ -114,9 +114,9 @@ const baseRoutesMeta = [
   },
   {
     path: "/strategies/pea-retraite",
-    title: "Le PEA dans une optique retraite — Capital Retraite",
+    title: "Le PEA dans une optique retraite | Capital Retraite",
     description:
-      "Capitalisation longue durée, exonération des plus-values après 5 ans, rente viagère défiscalisée : le PEA comme brique retraite, ses atouts et ses limites.",
+      "Épargne en actions, plus-values exonérées d'impôt sur le revenu après 5 ans, rente viagère défiscalisée : le PEA pour la retraite et ses limites.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Stratégies", "/strategies"],
@@ -125,9 +125,9 @@ const baseRoutesMeta = [
   },
   {
     path: "/strategies/decumulation",
-    title: "La décumulation : convertir son capital en revenus — Capital Retraite",
+    title: "La décumulation : convertir son capital en revenus | Capital Retraite",
     description:
-      "Rente viagère, rachats progressifs, ordre de sortie des enveloppes, fiscalité comparative, risque de longévité : la décumulation expliquée simplement.",
+      "Rente viagère, rachats progressifs, ordre des retraits, fiscalité, risque de vivre plus longtemps que son épargne : transformer un capital en revenus.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Stratégies", "/strategies"],
@@ -136,7 +136,7 @@ const baseRoutesMeta = [
   },
   {
     path: "/strategies/immobilier-retraite",
-    title: "L'immobilier dans la stratégie retraite — Capital Retraite",
+    title: "L'immobilier dans la stratégie retraite | Capital Retraite",
     description:
       "SCPI à crédit, LMNP, usufruit temporaire, démembrement : la place de l'immobilier dans une stratégie retraite, et quand il vaut mieux comparer avant de souscrire.",
     breadcrumb: [
@@ -180,9 +180,9 @@ const baseRoutesMeta = [
   },
   {
     path: "/guide/a-quel-age-commencer-per",
-    title: "À quel âge ouvrir un PER ? Une réponse franche",
+    title: "À quel âge ouvrir un PER ?",
     description:
-      "Le plus tôt possible — mais pas pour tout le monde. TMI, horizon, liquidité : à quel âge le PER devient pertinent, et pourquoi il n'est pas trop tard à 50 ans.",
+      "Le plus tôt possible, mais pas pour tout le monde. TMI, horizon, liquidité : à quel âge le PER devient pertinent, et pourquoi il n'est pas trop tard à 50 ans.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],
@@ -202,9 +202,9 @@ const baseRoutesMeta = [
   },
   {
     path: "/guide/pourquoi-votre-assurance-vie-rapporte-peu",
-    title: "Pourquoi votre assurance-vie rapporte si peu — et comment le vérifier",
+    title: "Pourquoi votre assurance-vie rapporte si peu, et comment le vérifier",
     description:
-      "Fonds euros, fonds maison, frais d'entrée et de gestion, gestion pilotée : les mécanismes qui rognent le rendement d'une assurance-vie bancaire — et la méthode pour auditer la vôtre.",
+      "Fonds euros, fonds maison, frais d'entrée et de gestion, gestion pilotée : ce qui rogne le rendement d'une assurance-vie bancaire, et comment le vérifier.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],
@@ -213,9 +213,9 @@ const baseRoutesMeta = [
   },
   {
     path: "/guide/per-bancaire-frais-gestion-horizon",
-    title: "PER bancaire : frais, gestion à horizon, supports maison — ce qu'il faut vérifier",
+    title: "PER bancaire : frais, gestion à horizon, supports maison à vérifier",
     description:
-      "Un PER peut être fiscalement brillant et financièrement décevant : frais sur versements, gestion pilotée à horizon par défaut, fonds maison. La grille de lecture pour auditer votre plan.",
+      "Frais sur versements, gestion pilotée à horizon par défaut, fonds maison : ce qui peut annuler l'avantage fiscal d'un PER bancaire, et comment le vérifier.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],
@@ -237,7 +237,7 @@ const baseRoutesMeta = [
     path: "/guide/meilleure-enveloppe-retraite",
     title: "Quelle est la meilleure enveloppe pour préparer sa retraite ?",
     description:
-      "PER, PEA, assurance-vie : notre classement honnête des enveloppes retraite — et pourquoi le PER n'est pas la solution magique qu'on vous vend. Analyse par profil et par objectif.",
+      "PER, PEA, assurance-vie : notre classement par profil et par objectif, et les cas où le PER n'est pas le bon choix pour préparer sa retraite.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],
@@ -248,7 +248,7 @@ const baseRoutesMeta = [
     path: "/guide/faut-il-ouvrir-un-per",
     title: "Faut-il ouvrir un PER ? Les cas où la réponse est non",
     description:
-      "Le PER n'est pas fait pour tout le monde : TMI basse, besoin de liquidité, mauvais contrat, mauvaise raison. Les situations où ouvrir un PER est une erreur — et celles où il excelle.",
+      "TMI basse, besoin de liquidité, contrat cher : les situations où ouvrir un PER est une erreur, et celles où il est le meilleur choix.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],
@@ -257,9 +257,9 @@ const baseRoutesMeta = [
   },
   {
     path: "/guide/pea-ou-per-pour-la-retraite",
-    title: "PEA ou PER pour préparer sa retraite ? Le vrai match",
+    title: "PEA ou PER pour préparer sa retraite ?",
     description:
-      "Fiscalité, disponibilité, sortie, succession : le comparatif complet PEA vs PER pour la retraite. Deux enveloppes que tout oppose — à commencer par ce qu'il en reste au décès.",
+      "Fiscalité, disponibilité, sortie, succession : PEA et PER comparés point par point pour la retraite, y compris ce qu'il en reste au décès.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],
@@ -270,7 +270,7 @@ const baseRoutesMeta = [
     path: "/guide/pea-ou-assurance-vie",
     title: "PEA ou assurance-vie : lequel choisir pour la retraite ?",
     description:
-      "Plafonds, fiscalité, souplesse, transmission : le comparatif PEA / assurance-vie — et pourquoi les opposer est souvent la mauvaise question. Complémentaires plus que concurrents.",
+      "Plafonds, fiscalité, souplesse, transmission : PEA et assurance-vie comparés pour la retraite, et comment les deux se complètent.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],
@@ -281,7 +281,7 @@ const baseRoutesMeta = [
     path: "/guide/inconvenients-du-pea",
     title: "Les inconvénients du PEA : plafond, rigidité, succession",
     description:
-      "Plafond de 150 000 €, univers restreint aux actions, clôture au décès : les vraies limites du PEA, expliquées sans détour — et pourquoi il reste central dans une stratégie retraite.",
+      "Plafond de 150 000 €, univers restreint aux actions, clôture au décès : les limites du PEA, et pourquoi il reste utile pour préparer sa retraite.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],
@@ -290,9 +290,9 @@ const baseRoutesMeta = [
   },
   {
     path: "/guide/risques-assurance-vie",
-    title: "Les risques réels de l'assurance-vie, expliqués sans tabou",
+    title: "Les risques de l'assurance-vie, et comment s'en protéger",
     description:
-      "Loi Sapin 2, solidité de l'assureur, unités de compte, délais de rachat : les vrais risques de l'assurance-vie, leur probabilité réelle et comment s'en protéger. Sans catastrophisme.",
+      "Loi Sapin 2, solidité de l'assureur, unités de compte, délais de rachat : les risques de l'assurance-vie, leur probabilité et comment s'en protéger.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],
@@ -334,9 +334,9 @@ const baseRoutesMeta = [
   },
   {
     path: "/guide/etf-ou-fonds-actifs",
-    title: "ETF ou fonds de gestion active : le vrai match, sans caricature",
+    title: "ETF ou fonds de gestion active : lequel choisir ?",
     description:
-      "93 % des gérants battus par les indices ? La réalité est plus nuancée. ETF et gestion active comparés honnêtement : frais, performance, biais des études — et ce qui compte vraiment.",
+      "93 % des gérants battus par les indices ? ETF et gestion active comparés sur les frais et la performance, avec les biais des études à connaître.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],
@@ -345,9 +345,9 @@ const baseRoutesMeta = [
   },
   {
     path: "/guide/lmnp-risques",
-    title: "LMNP : les risques que l'on vous cache",
+    title: "LMNP : les risques à connaître avant d'acheter",
     description:
-      "Amortissement, réforme fiscale, dépendance à l'exploitant en résidence gérée : les vrais risques du statut LMNP, au-delà de l'argument de vente.",
+      "Amortissement, réforme fiscale, dépendance à l'exploitant en résidence gérée : les risques du statut LMNP que les argumentaires de vente passent sous silence.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],
@@ -402,7 +402,7 @@ const baseRoutesMeta = [
     path: "/guide/per-ou-immobilier-locatif",
     title: "PER ou immobilier locatif : lequel privilégier pour transmettre ?",
     description:
-      "Abattement successoral du PER assurantiel contre démembrement immobilier : deux façons de protéger sa famille, comparées sans parti pris.",
+      "Abattement successoral du PER assurantiel contre démembrement immobilier : deux façons de protéger sa famille, comparées point par point.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],
@@ -411,7 +411,7 @@ const baseRoutesMeta = [
   },
   {
     path: "/guide/combien-coute-un-per",
-    title: "Combien coûte un PER, vraiment ?",
+    title: "Combien coûte un PER ?",
     description:
       "Frais sur versements, gestion annuelle, supports, gestion pilotée : la grille des frais d'un PER poste par poste, réseau traditionnel contre contrat en ligne.",
     breadcrumb: [
@@ -422,9 +422,9 @@ const baseRoutesMeta = [
   },
   {
     path: "/guide/inconvenients-rente-viagere",
-    title: "Rente viagère : les inconvénients qu'on ne vous dit jamais",
+    title: "Rente viagère : les inconvénients à connaître avant de signer",
     description:
-      "Aliénation définitive du capital, taux de conversion figé, absence de transmission : ce qu'implique vraiment le choix de la rente viagère.",
+      "Aliénation définitive du capital, taux de conversion figé, absence de transmission : ce que l'on perd en choisissant la rente viagère.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],
@@ -446,7 +446,7 @@ const baseRoutesMeta = [
     path: "/guide/ordre-de-decaissement-retraite",
     title: "L'ordre de décaissement : l'erreur qui coûte cher à la retraite",
     description:
-      "Par quelle enveloppe commencer à la retraite : l'ordre dans lequel puiser dans son épargne pèse autant que l'ordre dans lequel on l'a constituée.",
+      "Par quel compte commencer à la retraite ? L'ordre des retraits entre PER, PEA et assurance-vie change l'impôt à payer et la durée de votre épargne.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],
@@ -470,7 +470,7 @@ const baseRoutesMeta = [
     path: "/guide/retraite-independants-per-ou-madelin",
     title: "Retraite des indépendants : PER ou contrat Madelin ?",
     description:
-      "TNS, professions libérales, gérants majoritaires : PER individuel ou contrat Madelin pour préparer sa retraite ? Plafonds de déduction, sortie en rente ou en capital, ce qui a changé depuis la loi PACTE.",
+      "TNS, professions libérales, gérants majoritaires : PER ou contrat Madelin ? Plafonds de déduction, sortie en rente ou en capital, effets de la loi PACTE.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],
@@ -516,7 +516,7 @@ const baseRoutesMeta = [
     path: "/guide/verifier-releve-de-carriere-retraite",
     title: "Relevé de carrière : comment le vérifier et corriger les erreurs",
     description:
-      "Trimestres oubliés, employeurs disparus, périodes à l'étranger : où trouver son relevé de carrière, quelles anomalies y chercher, et comment les faire rectifier sur justificatifs — gratuitement.",
+      "Trimestres oubliés, employeurs disparus, périodes à l'étranger : où trouver son relevé de carrière et comment faire rectifier les erreurs, gratuitement.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],
@@ -536,9 +536,9 @@ const baseRoutesMeta = [
   },
   {
     path: "/guide/conseiller-ou-gerer-seul-sa-retraite",
-    title: "Faut-il un conseiller en gestion de patrimoine, ou peut-on tout gérer seul ?",
+    title: "Conseiller en gestion de patrimoine ou gérer seul : que choisir ?",
     description:
-      "Ouvrir ses enveloppes seul sur un courtier en ligne ou se faire accompagner par un professionnel : ce que l'accompagnement change réellement, et comment trancher selon votre situation.",
+      "Ouvrir ses contrats seul en ligne ou se faire accompagner par un professionnel : ce que l'accompagnement change, ce qu'il coûte et à qui il est utile.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],
@@ -573,7 +573,7 @@ const baseRoutesMeta = [
     path: "/guide/retraite-fonctionnaires-completer",
     title: "Retraite des fonctionnaires : spécificités et comment la compléter",
     description:
-      "Calcul sur les six derniers mois de traitement, RAFP, catégorie active : ce qui distingue la retraite des fonctionnaires du régime général, et les enveloppes pour compléter une pension souvent inférieure aux attentes.",
+      "Calcul sur les six derniers mois de traitement, RAFP, catégorie active : ce qui distingue la retraite des fonctionnaires, et comment la compléter.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],
@@ -683,7 +683,7 @@ const baseRoutesMeta = [
     path: "/guide/a-quel-age-recuperer-son-capital-retraite",
     title: "À quel âge récupérer son capital retraite (PER, AV, PEA) ?",
     description:
-      "PER, assurance-vie, PEA : à quel moment et comment récupérer son capital, avec le calendrier de chaque enveloppe et les démarches.",
+      "PER, assurance-vie, PEA : à quel âge et comment récupérer son capital, avec le calendrier de chaque placement et les démarches.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],
@@ -925,7 +925,7 @@ const baseRoutesMeta = [
     path: "/guide/preparer-sa-retraite-guide-complet",
     title: "Préparer sa retraite : le guide complet",
     description:
-      "Droits, estimation, objectif, enveloppes, épargne, décaissement, transmission : les 7 étapes pour préparer sa retraite, avec tous nos guides.",
+      "Droits, estimation, objectif, placements, épargne, retraits, transmission : les 7 étapes pour préparer sa retraite, avec tous nos guides.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],
@@ -1068,7 +1068,7 @@ const baseRoutesMeta = [
     path: "/guide/investir-100000-euros-pour-la-retraite",
     title: "Investir 100 000 € pour la retraite : démarche selon l'âge",
     description:
-      "Fonds de sécurité, horizon, TMI, répartition PER, assurance-vie, PEA et immobilier : méthode en 7 étapes et 3 profils chiffrés, sans promesse.",
+      "Fonds de sécurité, horizon, TMI, répartition entre PER, assurance-vie, PEA et immobilier : méthode en 7 étapes et 3 profils chiffrés.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],
@@ -1387,15 +1387,15 @@ const baseRoutesMeta = [
     path: "/retraite-par-capitalisation",
     title: "Retraite par capitalisation : étapes, profils et guides",
     description:
-      "Construire une retraite par capitalisation : comprendre, chiffrer, comparer les enveloppes, mettre en place, décaisser. Guides par étape et profil.",
+      "Construire une retraite par capitalisation : comprendre, chiffrer, comparer les placements, se lancer, puis retirer. Guides par étape et par profil.",
     breadcrumb: [["Accueil", "/"], ["Retraite par capitalisation", "/retraite-par-capitalisation"]],
     jsonLd: "hub",
   },
   {
     path: "/accompagnement-retraite-capitalisation",
-    title: "Accompagnement retraite par capitalisation — Capital Retraite",
+    title: "Accompagnement retraite par capitalisation | Capital Retraite",
     description:
-      "Construire sa retraite par capitalisation avec un accompagnement : étapes, livrables, inclus et non inclus, questions fréquentes. Sans promesse de rendement.",
+      "Construire sa retraite par capitalisation avec un accompagnement : étapes, documents remis, ce qui est inclus et ce qui ne l'est pas, questions fréquentes.",
     breadcrumb: [["Accueil", "/"], ["Accompagnement", "/accompagnement-retraite-capitalisation"]],
     jsonLd: "offre",
   },
@@ -1417,7 +1417,7 @@ const baseRoutesMeta = [
     path: "/pour-qui-retraite-capitalisation",
     title: "Retraite par capitalisation : pour qui, pour qui pas ?",
     description:
-      "La retraite par capitalisation est-elle adaptée à votre situation ? Profils concernés, cas où ce n'est pas la priorité, questions à se poser avant de commencer.",
+      "À qui convient la retraite par capitalisation, dans quels cas elle n'est pas la priorité, et les questions à se poser avant de commencer à épargner.",
     breadcrumb: [["Accueil", "/"], ["Pour qui, pour qui pas", "/pour-qui-retraite-capitalisation"]],
   },
   {
@@ -1440,7 +1440,7 @@ const baseRoutesMeta = [
     title: "Capitalisation ou répartition : différences et risques",
     h1: "Capitalisation ou répartition : différences, rendement, risques",
     description:
-      "Répartition ou capitalisation : principes, rendement, risques, transition. Tableau comparatif honnête et sans parti pris, avec les sources officielles.",
+      "Répartition ou capitalisation : principes, rendement, risques, transition d'un système à l'autre. Tableau comparatif et sources officielles.",
     datePublished: "2026-12-01",
     dateModified: "2026-12-01",
     faq: FAQ_REPARTITION_VS,
@@ -1635,7 +1635,7 @@ const baseRoutesMeta = [
     title: "Retraite par capitalisation : que faire à 30, 40, 50, 60 ans",
     h1: "Retraite par capitalisation : par où commencer à 30, 40, 50 ou 60 ans ?",
     description:
-      "Selon l'âge, l'horizon, l'effort mensuel et les enveloppes changent. Repères chiffrés à 30, 40, 50, 55 et 60 ans, sans conseil personnalisé, et plan d'action.",
+      "Horizon, effort mensuel, placements : ce qui change avec l'âge. Repères chiffrés à 30, 40, 50, 55 et 60 ans pour capitaliser, et plan d'action.",
     datePublished: "2026-12-06",
     dateModified: "2026-12-06",
     faq: FAQ_V_AGE,
@@ -1695,7 +1695,7 @@ const baseRoutesMeta = [
     title: "Construire sa retraite par capitalisation : plan pas à pas",
     h1: "Construire sa retraite par capitalisation : plan pas à pas",
     description:
-      "Les étapes pour capitaliser en vue de la retraite : objectif, enveloppes, ETF, SCPI, LMNP, couple, erreurs fréquentes et check-list, sans promesse de rendement.",
+      "Les étapes pour capitaliser en vue de la retraite : objectif, placements, ETF, SCPI, LMNP, couple, erreurs fréquentes et check-list.",
     datePublished: "2026-12-01",
     dateModified: "2026-12-01",
     faq: FAQ_PLAN,
@@ -1830,7 +1830,7 @@ const baseRoutesMeta = [
     path: "/guide/meilleures-facons-de-capitaliser-pour-sa-retraite-selon-son-profil",
     title: "Meilleures façons de capitaliser pour sa retraite selon profil",
     description:
-      "Meilleures façons de capitaliser pour sa retraite : 5 profils chiffrés (cadre, fonctionnaire, indépendant, 58 ans, couple), briques, priorités, limites.",
+      "Meilleures façons de capitaliser pour sa retraite : 5 profils chiffrés (cadre, fonctionnaire, indépendant, 58 ans, couple), priorités et limites.",
     breadcrumb: [
       ["Accueil", "/"],
       ["Guides", "/guides"],
@@ -1996,9 +1996,9 @@ const baseRoutesMeta = [
   },
   {
     path: "/contact",
-    title: "Contact — Parlons de votre retraite | Capital Retraite",
+    title: "Contact : parlons de votre retraite | Capital Retraite",
     description:
-      "Un entretien de 15 minutes pour faire le point sur votre retraite — sans engagement, sans jargon. Prenez rendez-vous ou écrivez-nous.",
+      "Un entretien de 15 minutes pour faire le point sur votre retraite, sans engagement. Prenez rendez-vous en ligne ou écrivez-nous.",
     breadcrumb: [["Accueil", "/"], ["Contact", "/contact"]],
   },
   {
@@ -2050,7 +2050,7 @@ const baseRoutesMeta = [
     path: "/guide/scpi-retraite-rendement-net-apres-impot-cas-chiffres",
     title: "SCPI à la retraite : rendement net après impôt, cas chiffrés",
     description:
-      "Combien rapporte vraiment une SCPI à un retraité ? Rendement brut, impôt, micro-foncier, frais d'entrée et CSG : cas chiffrés selon la TMI.",
+      "Combien rapporte une SCPI à un retraité ? Rendement brut, impôt, micro-foncier, frais d'entrée et CSG : cas chiffrés selon la TMI.",
     faq: FAQ_C_SCPI,
     breadcrumb: [
       ["Accueil", "/"],
@@ -2213,14 +2213,14 @@ const baseRoutesMeta = [
   },
   {
     path: "/mentions-legales",
-    title: "Mentions légales — Capital Retraite",
+    title: "Mentions légales | Capital Retraite",
     description:
       "Mentions légales du site capitalretraite.com, édité par EXP Capital, SASU au capital de 1 000 €, RCS Versailles 987 986 247, ORIAS n° 25005915.",
     breadcrumb: [["Accueil", "/"], ["Mentions légales", "/mentions-legales"]],
   },
   {
     path: "/confidentialite",
-    title: "Politique de confidentialité — Capital Retraite",
+    title: "Politique de confidentialité | Capital Retraite",
     description:
       "Comment capitalretraite.com collecte, utilise et protège vos données personnelles. Vos droits RGPD et nos engagements de confidentialité.",
     breadcrumb: [["Accueil", "/"], ["Confidentialité", "/confidentialite"]],

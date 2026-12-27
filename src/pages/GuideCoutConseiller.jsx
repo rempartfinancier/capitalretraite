@@ -6,7 +6,7 @@ export default function GuideCoutConseiller() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">La question qu'on esquive rarement ici</span>
+          <span className="eyebrow">Guide</span>
           <h1>Combien coûte un conseiller en gestion de patrimoine ?</h1>
         </div>
       </section>
@@ -20,126 +20,112 @@ export default function GuideCoutConseiller() {
               {pct(CONSEIL.retrocessionAnnuelleTypique.max)} par an sur l'encours), par
               honoraires (souvent de {euros(CONSEIL.honorairesBilanPatrimonial.min)} à{" "}
               {euros(CONSEIL.honorairesBilanPatrimonial.max)} pour un bilan patrimonial), ou par
-              un mélange des deux — données {HYPOTHESES_MAJ}, à vérifier auprès de chaque
-              cabinet. Aucun modèle n'est en soi plus vertueux : ce qui doit vous alerter, c'est
-              l'absence de réponse claire à la question « combien touchez-vous exactement ? ».
+              un mélange des deux (données {HYPOTHESES_MAJ}, à vérifier auprès de chaque cabinet). Aucun
+              modèle n'est en soi plus vertueux. Méfiez-vous surtout d'un conseiller qui ne répond pas
+              clairement à la question « combien touchez-vous exactement ? ».
             </p>
           </div>
 
           <p>
-            C'est une question légitime, posée par presque tous nos clients au premier
-            rendez-vous, et à laquelle il est rarement répondu clairement. Non pas qu'elle soit
-            compliquée à traiter : c'est simplement que la rémunération du conseil est le sujet
-            que la profession préfère éviter. Trois modèles coexistent, chacun avec ses propres
-            conflits d'intérêts — y compris celui qui semble le plus vertueux sur le papier. Notre
-            parti pris : les nommer honnêtement, plutôt que d'en cacher un pour mieux vendre les
-            deux autres.
+            La question est légitime, et elle reçoit rarement une réponse claire, parce que la profession
+            préfère éviter le sujet. Trois modèles coexistent. Chacun a ses propres conflits
+            d'intérêts, y compris celui qui semble le plus vertueux sur le papier. Nous les décrivons
+            tous les trois, défauts compris.
           </p>
           <div className="sommaire">
             <strong>Sommaire</strong>
             <ol>
-              <li><a href="#modeles">Les trois modèles de rémunération, expliqués simplement</a></li>
-              <li><a href="#retrocessions">Les rétrocessions : le coût invisible dans les produits</a></li>
-              <li><a href="#honoraires">Les honoraires : plus lisibles, pas plus vertueux</a></li>
-              <li><a href="#mixte">Le modèle mixte : la transparence plutôt que le dogme</a></li>
+              <li><a href="#modeles">Les trois modèles de rémunération</a></li>
+              <li><a href="#retrocessions">Les rétrocessions, comprises dans les frais du produit</a></li>
+              <li><a href="#honoraires">Les honoraires, facturés directement</a></li>
+              <li><a href="#mixte">Le modèle mixte</a></li>
               <li><a href="#comparatif">Le comparatif des trois modèles</a></li>
               <li><a href="#bancaire">Le conseiller bancaire n'est pas un CGP</a></li>
               <li><a href="#valeur">Ce que vaut un bon conseil</a></li>
               <li><a href="#questions">Les 5 questions à poser avant de signer</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Notre avis</a></li>
             </ol>
           </div>
 
-          <h2 id="modeles">Les trois modèles de rémunération, expliqués simplement</h2>
+          <h2 id="modeles">Les trois modèles de rémunération</h2>
           <p>
-            Un conseiller en gestion de patrimoine (CGP) ne travaille jamais gratuitement — la
-            question n'est donc pas « est-ce que je paie ? » mais « comment, et à travers quoi ? ».
-            Trois modèles se rencontrent sur le marché français, parfois combinés au sein d'un
-            même cabinet : les rétrocessions, les honoraires, et un mélange des deux. Aucun n'est
-            en soi vertueux ou condamnable ; chacun déplace simplement l'endroit où se loge le
-            conflit d'intérêts. Le détailler n'est pas un exercice de transparence gratuite : c'est
-            un préalable pour poser les bonnes questions, ce que nous verrons plus bas.
+            Un conseiller en gestion de patrimoine (CGP) ne travaille jamais gratuitement. Reste à savoir
+            comment vous le payez. Trois modèles se rencontrent sur le marché français : les
+            rétrocessions, les honoraires, et un mélange des deux, parfois au sein d'un même cabinet.
+            Aucun n'est en soi vertueux ou condamnable, mais le conflit d'intérêts ne se loge pas au
+            même endroit. Il faut comprendre où il se trouve pour poser les bonnes questions, que nous
+            listons plus bas.
           </p>
 
-          <h2 id="retrocessions">Les rétrocessions : le coût invisible dans les produits</h2>
+          <h2 id="retrocessions">Les rétrocessions, comprises dans les frais du produit</h2>
           <p>
-            Une rétrocession, c'est la part des frais d'un produit financier (assurance-vie, PER,
-            fonds, produit structuré) que son fournisseur — assureur, société de gestion,
-            promoteur — reverse au conseiller qui l'a fait souscrire. Concrètement, le client ne
-            règle aucune facture séparée : les frais sont déjà intégrés dans le contrat, et une
-            partie en repart vers le conseiller. C'est le modèle le plus répandu en France, et il
-            explique une phrase qu'on entend souvent : « mon conseiller ne me coûte rien ». Elle
-            est fausse. Le coût existe ; il est simplement logé dans les frais du produit plutôt
-            que sur une facture à part. Sur une assurance-vie ou un PER, cette rétrocession
+            Une rétrocession, c'est la part des frais d'un produit financier (assurance-vie, PER, fonds,
+            produit structuré) que son fournisseur (assureur, société de gestion, promoteur) reverse
+            au conseiller qui l'a fait souscrire. Le client ne reçoit aucune facture séparée : les
+            frais sont déjà dans le contrat, et une partie repart vers le conseiller. C'est le modèle
+            le plus répandu en France, et il explique une phrase qu'on entend souvent : « mon
+            conseiller ne me coûte rien ». Elle est fausse, puisque le client paie à travers les frais
+            du produit. Sur une assurance-vie ou un PER, cette rétrocession
             annuelle se situe en ordre de grandeur entre{" "}
             {pct(CONSEIL.retrocessionAnnuelleTypique.min)} et{" "}
-            {pct(CONSEIL.retrocessionAnnuelleTypique.max)} de l'encours géré par an — {CONSEIL.source}.
-            Ce taux s'ajoute aux autres frais du contrat déjà détaillés dans notre guide{" "}
+            {pct(CONSEIL.retrocessionAnnuelleTypique.max)} de l'encours géré par an ({CONSEIL.source}).
+            Ce taux s'ajoute aux autres frais du contrat, détaillés dans notre guide{" "}
             <a href="/guide/combien-coute-une-assurance-vie">combien coûte une assurance-vie</a>,
             il ne s'y substitue pas.
           </p>
           <p>
-            Le conflit d'intérêts qui en découle est évident et nous le disons sans détour :
-            un conseiller rémunéré par rétrocessions peut être tenté de privilégier les produits
-            qui le rémunèrent le mieux, plutôt que ceux qui servent le mieux l'intérêt du client.
-            Ce risque ne se neutralise pas en le passant sous silence ; il se gère par la
-            transparence sur ce que le conseiller touche exactement — nous y revenons dans la
-            check-list plus bas — et par l'obligation réglementaire d'information sur les frais
-            (document d'informations clés, ou DIC, remis avant toute souscription), qui doit
-            permettre au client de les identifier.
+            Le conflit d'intérêts est évident : un conseiller rémunéré par rétrocessions peut être tenté
+            de privilégier les produits qui le rémunèrent le mieux, plutôt que ceux qui servent le
+            mieux l'intérêt du client. Deux choses permettent de le surveiller. Le conseiller peut dire
+            ce qu'il touche exactement (la question figure dans la liste plus bas). Et la
+            réglementation impose une information sur les frais, avec le document d'informations clés,
+            ou DIC, remis avant toute souscription, qui doit permettre au client de les identifier.
           </p>
 
-          <h2 id="honoraires">Les honoraires : plus lisibles, pas plus vertueux</h2>
+          <h2 id="honoraires">Les honoraires, facturés directement</h2>
           <p>
             Le second modèle facture le conseil directement, au forfait ou au temps passé,
-            indépendamment des produits souscrits ensuite. C'est un modèle plus lisible : la
-            facture est explicite, elle ne se déduit pas des frais d'un contrat. Un conseiller
+            indépendamment des produits souscrits ensuite. Il est plus lisible, car la facture est
+            explicite et ne se déduit pas des frais d'un contrat. Un conseiller
             rémunéré exclusivement en conseiller en investissements financiers (CIF — statut
             réglementé qui encadre l'activité de conseil sur les produits financiers) au forfait
             d'honoraires n'a, en théorie, aucun intérêt direct à recommander un produit plutôt
             qu'un autre. En ordre de grandeur, un bilan patrimonial facturé à l'acte se situe
             entre {euros(CONSEIL.honorairesBilanPatrimonial.min)} et{" "}
             {euros(CONSEIL.honorairesBilanPatrimonial.max)} selon la complexité du dossier et le
-            cabinet — {CONSEIL.source} ; un suivi annuel, quand il est facturé séparément, obéit
-            à une logique de forfait ou de taux sur encours propre à chaque structure.
+            cabinet ({CONSEIL.source}). Un suivi annuel, quand il est facturé séparément, se paie au
+            forfait ou en pourcentage de l'encours, selon les règles de chaque structure.
           </p>
           <p>
-            Mais soyons clairs sur un point que le discours dominant du « tout honoraires, donc
-            tout indépendant » a tendance à passer sous silence : les honoraires n'éliminent pas
-            les conflits d'intérêts, ils en changent seulement la nature. Un conseiller facturé au
-            temps passé peut être tenté d'allonger le nombre de rendez-vous ou la complexité perçue
-            d'un dossier. Un forfait fixe peut, à l'inverse, inciter à minimiser le temps consacré
-            à un client une fois le forfait encaissé. Payer quelqu'un directement ne garantit pas,
-            à soi seul, un alignement parfait des intérêts — c'est vrai pour un conseiller en
-            gestion de patrimoine comme pour n'importe quelle profession fondée sur le conseil.
-            L'angélisme n'est pas plus de mise ici que pour les rétrocessions.
+            On entend souvent que les honoraires garantissent l'indépendance. Ils n'éliminent pourtant
+            pas les conflits d'intérêts, ils en changent la nature. Un conseiller facturé au temps
+            passé peut être tenté d'allonger le nombre de rendez-vous ou la complexité perçue d'un
+            dossier. Un forfait fixe peut, à l'inverse, inciter à consacrer moins de temps au client
+            une fois le forfait encaissé. C'est vrai pour un conseiller en gestion de patrimoine comme
+            pour n'importe quelle profession fondée sur le conseil.
           </p>
 
-          <h2 id="mixte">Le modèle mixte : la transparence plutôt que le dogme</h2>
+          <h2 id="mixte">Le modèle mixte</h2>
           <p>
-            De nombreux cabinets, dans les faits, combinent les deux : des honoraires sur certaines
-            missions (bilan patrimonial, ingénierie de transmission) et des rétrocessions sur les
-            produits mis en place ensuite. Ce n'est ni une anomalie ni un tour de passe-passe :
-            c'est simplement la manière dont s'organise une partie du marché.
+            De nombreux cabinets combinent les deux : des honoraires sur certaines missions (bilan
+            patrimonial, organisation d'une transmission) et des rétrocessions sur les produits mis en
+            place ensuite. Cette organisation est courante et n'a rien de suspect en elle-même, à condition que vous
+            sachiez ce que vous payez d'un côté et de l'autre.
           </p>
           <p>
-            Notre analyse rejoint ici une conviction que nous assumons pleinement : l'important
-            n'est pas le modèle de rémunération en tant que tel, c'est la transparence qui
-            l'accompagne. Un conseiller — quel que soit son mode de facturation — doit être capable
-            de répondre avec précision à une question simple : combien touchez-vous si je souscris
-            ce contrat ? S'il élude, hésite ou reste vague, le problème n'est pas le modèle qu'il
-            pratique, c'est l'absence de transparence sur ce modèle. La réglementation impose
-            justement cette information : le document d'informations clés de chaque produit détaille
-            les frais prélevés, et le conseiller doit pouvoir préciser, en complément, ce qui lui
-            en revient.
+            Quel que soit son mode de facturation, un conseiller doit pouvoir répondre avec précision à
+            une question simple : combien touchez-vous si je souscris ce contrat ? S'il élude, hésite
+            ou reste vague, c'est ce silence qui pose problème, plus que le modèle qu'il pratique. La
+            réglementation impose cette information : le document d'informations clés de chaque produit
+            détaille les frais prélevés, et le conseiller doit pouvoir préciser, en complément, ce qui
+            lui en revient.
           </p>
 
           <h2 id="comparatif">Le comparatif des trois modèles</h2>
           <p>
-            Une synthèse à garder sous les yeux avant tout premier rendez-vous — aucune colonne
-            n'est « la bonne » dans l'absolu, chacune déplace simplement l'endroit où se loge le
-            conflit d'intérêts.
+            Un tableau à garder sous les yeux avant un premier rendez-vous. Aucune colonne n'est « la
+            bonne » dans l'absolu : regardez surtout la dernière, qui dit quoi demander.
           </p>
           <div className="table-scroll">
             <table>
@@ -187,76 +173,66 @@ export default function GuideCoutConseiller() {
             </table>
           </div>
           <p>
-            Ces ordres de grandeur sont des repères de marché, {CONSEIL.source}, à vérifier
-            auprès de chaque cabinet et à ne jamais présumer sans confirmation écrite.
+            Ces montants sont des repères de marché ({CONSEIL.source}). Demandez toujours une confirmation
+            écrite au cabinet que vous consultez.
           </p>
 
           <h2 id="bancaire">Le conseiller bancaire n'est pas un CGP</h2>
           <p>
-            Une confusion fréquente mérite d'être clarifiée, sans procès d'intention : le
-            conseiller de votre agence bancaire n'est pas un conseiller en gestion de patrimoine
+            Le conseiller de votre agence bancaire n'est pas un conseiller en gestion de patrimoine
             indépendant. C'est un salarié de son établissement, souvent soumis à des objectifs
-            commerciaux définis par sa direction, et qui ne peut distribuer que la gamme de
-            produits — contrats d'assurance-vie, fonds, PER — proposée par sa propre banque ou son
-            propre groupe. Ce n'est pas une critique de la personne ni de la compétence : c'est une
-            description factuelle du cadre dans lequel elle exerce, structurellement plus étroit
-            que celui d'un cabinet ayant accès à plusieurs partenaires.
+            commerciaux définis par sa direction, et il ne peut distribuer que les contrats
+            d'assurance-vie, les fonds et les PER proposés par sa banque ou son groupe. Cela ne dit rien
+            de sa compétence, mais son choix de produits est plus étroit que celui d'un cabinet ayant
+            accès à plusieurs partenaires.
           </p>
           <p>
-            Cette différence de cadre a une conséquence directe sur le conseil : un interlocuteur
-            qui ne peut proposer qu'une gamme fermée ne peut, par construction, comparer cette
-            gamme à ce qui existe ailleurs sur le marché. Cela ne rend pas systématiquement le
-            produit inadapté — mais cela justifie de poser les mêmes questions de rémunération et
-            de périmètre qu'à n'importe quel conseiller, bancaire ou indépendant.
+            Quelqu'un qui ne peut proposer qu'une gamme fermée ne peut pas la comparer à ce qui existe
+            ailleurs. Le produit n'est pas forcément inadapté pour autant. Posez-lui les mêmes
+            questions sur sa rémunération et sur son choix de produits qu'à n'importe quel conseiller,
+            bancaire ou indépendant.
           </p>
 
           <h2 id="valeur">Ce que vaut un bon conseil</h2>
           <p>
-            Il existe un discours inverse, tout aussi réducteur que celui du conseil gratuit :
-            l'idée que tout conseil facturé serait par nature une mauvaise affaire face au
-            bricolage en autonomie. Notre analyse s'y oppose aussi fermement qu'à l'angélisme
-            évoqué plus haut. Les frais d'un accompagnement ne se jugent jamais dans l'absolu ; ils
-            se jugent face à la valeur nette qu'ils permettent d'obtenir.
+            On entend aussi le discours inverse : tout conseil payant serait une mauvaise affaire à côté
+            d'une épargne gérée seul. Nous ne sommes pas d'accord. Les frais d'un accompagnement se
+            jugent face à ce qu'il vous fait gagner, ou éviter de perdre, une fois ces frais déduits. Un
+            conseil bon marché qui ne change rien à votre situation reste une dépense inutile.
           </p>
           <p>
-            Cette valeur se loge à trois endroits. D'abord la gestion du risque : un bon conseil
-            vise autant à limiter les pertes dans les phases difficiles qu'à maximiser les gains
-            dans les phases favorables. Ensuite la tenue émotionnelle dans les baisses de marché :
-            un investisseur seul qui cède à la panique et vend au plus bas peut détruire, en une
-            décision, davantage de valeur que dix années d'honoraires cumulés — c'est précisément
-            ce que le conseil doit prévenir. Enfin l'ingénierie patrimoniale : le choix des
-            enveloppes fiscales, la rédaction d'une clause bénéficiaire d'assurance-vie adaptée à
-            la situation familiale, ou l'anticipation d'une transmission ne s'improvisent pas seul
-            et engagent des conséquences sur plusieurs décennies. Un bon conseiller ne coûte pas ;
-            il rapporte, dans la mesure où ce qu'il apporte dépasse ce qu'il facture — et cette
-            mesure, précisément, dépend de chaque situation, jamais d'une moyenne de marché.
+            Un conseiller peut être utile sur trois points. Le premier est la gestion du risque : limiter
+            les pertes dans les phases difficiles compte autant que profiter des phases favorables. Le
+            deuxième est la tenue dans les baisses de marché. Un investisseur seul qui cède à la panique
+            et vend au plus bas peut détruire, en une décision, davantage de valeur que dix années
+            d'honoraires cumulés. Le troisième est l'organisation du patrimoine : choisir les bons
+            contrats, rédiger une clause bénéficiaire d'assurance-vie adaptée à la famille, anticiper
+            une transmission. Ces décisions s'improvisent mal et engagent plusieurs décennies. Un
+            conseiller vaut son prix quand ce qu'il apporte dépasse ce qu'il facture, et cela se vérifie
+            dossier par dossier.
           </p>
           <div className="note">
             <p>
-              Cette analyse ne signifie pas que tous les frais se valent, ni que le montant payé
-              est indifférent : un cabinet incapable d'expliquer sa rémunération, ou dont le
-              conseil se limite à la vente d'un produit sans stratégie globale derrière, ne mérite
-              pas ces frais. La différence ne tient pas au modèle de rémunération, mais à la
-              qualité et à la transparence du conseil qui l'accompagne.
+              Tous les frais ne se valent pas pour autant. Un cabinet incapable d'expliquer sa
+              rémunération, ou dont le conseil se limite à la vente d'un produit sans stratégie
+              globale derrière, ne mérite pas les siens.
             </p>
           </div>
 
           <h2 id="questions">Les 5 questions à poser avant de signer</h2>
           <p>
-            Ces questions ne sont pas un interrogatoire : elles font partie des obligations
-            réglementaires d'information de tout conseiller, et un professionnel sérieux s'attend
-            à ce qu'on les lui pose.
+            Ces questions font partie des obligations réglementaires d'information de tout conseiller. Un
+            professionnel sérieux s'attend à ce qu'on les lui pose.
           </p>
           <ol>
             <li>
               <strong>Comment êtes-vous rémunéré, exactement ?</strong> Par rétrocessions, par
-              honoraires, ou par un mélange des deux — et dans quelles proportions sur votre
-              dossier précis.
+              honoraires, ou par un mélange des deux, et dans quelles proportions sur votre dossier précis.
             </li>
             <li>
               <strong>Les rétrocessions sont-elles incluses, et sur quels produits ?</strong> Si
-              oui, à combien s'élèvent-elles sur le contrat qui vous est proposé — l'information
-              figure dans le document d'informations clés du produit.
+              oui, à combien s'élèvent-elles sur le contrat qui vous est proposé ? L'information figure dans
+              le document d'informations clés du produit.
             </li>
             <li>
               <strong>Êtes-vous indépendant au sens réglementaire, ou non ?</strong> Le statut de
@@ -266,14 +242,13 @@ export default function GuideCoutConseiller() {
             </li>
             <li>
               <strong>Qu'est-ce qui est précisément compris dans vos honoraires ?</strong> Un
-              bilan patrimonial ponctuel, un suivi annuel, un accompagnement illimité — les
-              périmètres varient fortement d'un cabinet à l'autre et doivent être écrits noir sur
-              blanc.
+              bilan patrimonial ponctuel, un suivi annuel, un accompagnement illimité : le contenu varie
+              fortement d'un cabinet à l'autre et doit être écrit noir sur blanc.
             </li>
             <li>
               <strong>Quel suivi assurez-vous une fois le contrat signé ?</strong> Fréquence des
-              points de situation, réactivité en cas de changement personnel ou de marché
-              défavorable, et ce qui est inclus ou facturé en plus à ce stade.
+              points de situation, réactivité si votre vie change ou si les marchés baissent, et ce qui est
+              inclus ou facturé en plus.
             </li>
           </ol>
 
@@ -282,15 +257,14 @@ export default function GuideCoutConseiller() {
           <p>
             Pas nécessairement : dans le modèle par rétrocessions, le coût est intégré aux frais
             du produit plutôt que facturé à part, ce qui rend la comparaison directe difficile.
-            Le seul moyen de comparer réellement les deux, c'est de demander le montant exact des
-            rétrocessions perçues sur le contrat proposé et de le mettre en face d'un devis
-            d'honoraires équivalent.
+            Pour comparer, demandez le montant exact des rétrocessions perçues sur le contrat proposé et
+            mettez-le en face d'un devis d'honoraires équivalent.
           </p>
           <h3>Le conseil est-il gratuit si mon conseiller ne me facture rien directement ?</h3>
           <p>
             Non. Si aucune facture ne vous est adressée, c'est presque toujours parce que le
             conseiller est rémunéré par rétrocessions, prélevées sur les frais du produit que
-            vous payez indirectement. Le coût existe, il est simplement moins visible.
+            vous payez indirectement. Le coût existe, il est moins visible.
           </p>
           <h3>Peut-on négocier les honoraires d'un bilan patrimonial ?</h3>
           <p>
@@ -314,28 +288,24 @@ export default function GuideCoutConseiller() {
           </p>
           <h3>Faut-il se méfier d'un conseiller qui refuse de détailler sa rémunération ?</h3>
           <p>
-            Oui. La rémunération, quel que soit le modèle, fait partie des informations qu'un
-            professionnel sérieux communique sans détour. Une réponse évasive ou éludée est un
-            signal d'alerte plus fiable que le modèle de rémunération lui-même.
+            Oui. Quel que soit le modèle, un professionnel sérieux explique comment il est payé. Une
+            réponse évasive est un signal d'alerte plus fiable que le modèle de rémunération lui-même.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Notre avis</h2>
           <p>
-            Rétrocessions, honoraires ou modèle mixte : aucun de ces trois modes de rémunération
-            n'est, en soi, un gage de qualité ou un motif d'écarter un conseiller. Ce qui doit
-            réellement vous alerter, c'est l'absence de réponse claire à ces cinq questions — pas
-            le modèle lui-même. Ces mêmes questions, nous vous invitons à nous les poser
+            Ne choisissez pas, et n'écartez pas, un conseiller sur son seul mode de rémunération. Écartez
+            en revanche celui qui ne répond pas clairement à ces cinq questions. Ces mêmes questions, nous vous invitons à nous les poser
             directement : c'est précisément l'objet d'un premier échange, sans engagement, où nous
             détaillons notre mode de fonctionnement avant toute recommandation.
           </p>
           <p>
-            Pour aller plus loin sur des sujets connexes, nos guides détaillent{" "}
+            Sur les frais des contrats eux-mêmes, nos guides détaillent{" "}
             <a href="/guide/combien-coute-une-assurance-vie">combien coûte une assurance-vie</a>{" "}
             poste par poste, expliquent{" "}
             <a href="/guide/pourquoi-votre-assurance-vie-rapporte-peu">pourquoi une assurance-vie
             peut rapporter peu</a>, et vous aident à identifier{" "}
-            <a href="/guide/quel-est-le-meilleur-per">quel est le meilleur PER</a> selon votre
-            situation.
+            <a href="/guide/quel-est-le-meilleur-per">quel est le meilleur PER</a> selon votre profil.
           </p>
           <div className="note">
             <p>
@@ -348,14 +318,14 @@ export default function GuideCoutConseiller() {
             </p>
           </div>
           <p>
-            Pour prolonger cette lecture : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a>, le <a href="/simulateur-retraite">simulateur de retraite</a> pour chiffrer un ordre de grandeur selon vos propres hypothèses et les espaces dédiés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+            À lire aussi : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a>, le <a href="/simulateur-retraite">simulateur de retraite</a> pour faire le calcul avec vos propres hypothèses, et les espaces dédiés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>.
           </p>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
       <CtaBanner
-        title="Cette transparence, vivez-la dès le premier échange."
+        title="Posez-nous ces cinq questions, sans engagement."
         button="Bilan retraite gratuit (15 min)"
         to="/bilan-retraite"
       />

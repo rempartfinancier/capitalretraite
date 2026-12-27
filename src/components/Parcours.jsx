@@ -102,7 +102,7 @@ export function ConfianceBloc() {
     <ul className="confiance-liste">
       <li>
         <strong>L'éditeur.</strong> EXP Capital, SASU au capital de 1 000 €, RCS Versailles
-        987 986 247, immatriculée à l'ORIAS sous le n° 25005915 (vérifiable sur{" "}
+        987 986 247, mandataire d'intermédiaire d'assurance immatriculé à l'ORIAS sous le n° 25005915 (vérifiable sur{" "}
         <a href="https://www.orias.fr" target="_blank" rel="noopener noreferrer">orias.fr</a>).{" "}
         <Link to="/mentions-legales">Mentions légales</Link>.
       </li>

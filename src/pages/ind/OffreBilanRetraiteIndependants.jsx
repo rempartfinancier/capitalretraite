@@ -6,82 +6,82 @@ import meta from "./OffreBilanRetraiteIndependants.meta.js";
 
 const etapes = [
   {
-    titre: "Collecte des faits",
+    titre: "Votre statut et votre parcours",
     texte:
-      "Nous rassemblons les éléments de votre situation : statut (TNS, assimilé salarié, micro-entrepreneur), relevé de carrière, revenus passés et prévisibles, épargne et contrats déjà détenus, charges et projets. Sans base vérifiée, toute projection reste fragile.",
+      "TNS, assimilé salarié ou micro-entrepreneur, parfois l'un après l'autre : nous reprenons votre statut, votre relevé de carrière, vos revenus passés et à venir, vos contrats, votre épargne, vos charges et vos projets. C'est la partie qui conditionne tout le reste.",
   },
   {
-    titre: "Estimation de la pension",
+    titre: "Votre pension, régime par régime",
     texte:
-      "Nous situons la pension attendue de vos régimes à partir des relevés officiels et d'hypothèses affichées, datées et modifiables. Les ordres de grandeur sont comparés aux sources publiques, avec leurs limites : une moyenne ne vaut pas une situation individuelle.",
+      "À partir des relevés officiels, nous estimons ce que vos régimes vous verseront. Les hypothèses sont affichées, datées et modifiables. Nous comparons le résultat aux statistiques publiques, en gardant à l'esprit qu'une moyenne ne dit rien de votre carrière à vous.",
   },
   {
-    titre: "Mesure de l'écart",
+    titre: "Ce qu'il vous manquera",
     texte:
-      "Nous traduisons votre besoin en objectif de revenu : quel niveau de vie, à partir de quel âge, pendant combien de temps. L'écart entre cet objectif et la pension estimée est chiffré par scénarios, avec les incertitudes qui l'accompagnent.",
+      "De combien aurez-vous besoin, à partir de quel âge et pour combien de temps ? Nous mesurons la différence avec la pension estimée selon plusieurs scénarios, et nous disons ce qui reste incertain.",
   },
   {
-    titre: "Pistes pour combler l'écart",
+    titre: "Les façons de combler l'écart",
     texte:
-      "PER, assurance-vie, SCPI, immobilier, mais aussi trimestres, cumul emploi-retraite ou cession de l'activité : chaque piste a un rôle, des contreparties et une fiscalité propres. Elles sont présentées sans classement de produits, avec leurs risques et leurs frais.",
+      "Il y a les placements (PER, assurance-vie, SCPI, immobilier), mais aussi les trimestres, le cumul emploi-retraite ou la cession de l'activité. Nous donnons les contreparties, les frais, les risques et l'impôt de chaque piste, sans classer de produits.",
   },
   {
-    titre: "Restitution écrite",
+    titre: "Le compte rendu",
     texte:
-      "Les conclusions vous sont remises par écrit : situation, hypothèses, écart, pistes et plan d'actions ordonné. Vous décidez ensuite librement de la suite, avec nous ou non. Les modalités d'un éventuel suivi sont précisées par écrit avant tout engagement.",
+      "Vous recevez par écrit la situation, les hypothèses, l'écart, les pistes et un plan d'actions ordonné. La suite vous appartient, avec nous ou non. Les modalités d'un éventuel suivi sont précisées par écrit avant tout engagement.",
   },
 ];
 
 const livrables = [
-  "Une synthèse écrite de votre situation par régime, et des hypothèses retenues.",
-  "Une estimation de pension et de l'écart avec votre objectif de revenu, par scénarios, avec leurs limites.",
-  "Une présentation écrite des pistes d'épargne et d'optimisation des droits, avec leurs avantages et leurs contreparties.",
-  "Un plan d'actions ordonné, que vous êtes libre de mettre en œuvre avec nous ou non.",
+  "Un état écrit de votre situation, régime par régime, et les hypothèses retenues.",
+  "Votre pension estimée et l'écart avec le revenu souhaité, selon plusieurs scénarios, limites comprises.",
+  "Les pistes pour épargner et pour améliorer vos droits, avec le pour et le contre de chacune.",
+  "Un plan d'actions dans l'ordre, à suivre avec nous ou non.",
 ];
 
 export default function OffreBilanRetraiteIndependants() {
   return (
     <>
       <EnTeteInd
-        eyebrow="Indépendants — offre"
+        eyebrow="Indépendants"
         h1={meta.h1}
-        sub="Une démarche structurée, en cinq étapes, pour situer vos droits à retraite d'indépendant et réfléchir à une épargne complémentaire adaptée à votre statut et à votre situation."
+        sub="Vos cotisations dépendent de votre statut, votre retraite aussi. Nous estimons ce que vous toucherez, ce qu'il manquera et les moyens d'y remédier."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            Ce bilan retraite en cinq étapes s'adresse aux indépendants qui veulent situer leurs droits, estimer l'écart avec un objectif de revenu et examiner des pistes avec leurs risques et leurs frais. Il ne garantit ni rendement ni résultat, et ne remplace pas un conseil fiscal, juridique ou comptable.
+            votre future pension dépend de vos statuts successifs et des revenus sur lesquels vous avez cotisé. Le bilan l'estime, mesure l'écart avec le revenu que vous souhaitez et passe en revue les solutions, risques et frais compris. Il ne garantit ni rendement ni résultat, et ne remplace pas un conseil fiscal, juridique ou comptable.
           </EnBref>
           <Sommaire
             items={[
-              ["pour-qui", "À qui s'adresse ce bilan retraite ?"],
-              ["etapes", "Quelles sont les cinq étapes ?"],
-              ["livrables", "Que recevez-vous à l'issue du bilan ?"],
-              ["duree", "Combien de temps dure le bilan ?"],
-              ["perimetre", "Que ne faisons-nous pas ?"],
+              ["pour-qui", "Pour quels indépendants ?"],
+              ["etapes", "Les étapes du bilan"],
+              ["livrables", "Ce que contient le compte rendu"],
+              ["duree", "Combien de temps faut-il ?"],
+              ["perimetre", "Ce qui n'est pas compris"],
               ["remuneration", "Comment l'accompagnement est-il rémunéré ?"],
-              ["risques", "Quels risques garder en tête ?"],
+              ["risques", "Les risques à connaître"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
           />
 
           <Definition terme="Bilan retraite d'un indépendant">
-            démarche écrite qui recense les droits à pension acquis auprès des régimes, estime l'écart avec un objectif de revenu à la retraite et présente les pistes possibles, avec leurs contreparties.
+            estimation écrite des droits à pension acquis dans chaque régime, comparée au revenu souhaité à la retraite, avec les pistes possibles pour combler l'écart et leurs contreparties.
           </Definition>
 
-          <h2 id="pour-qui">À qui s'adresse ce bilan retraite ?</h2>
+          <h2 id="pour-qui">Pour quels indépendants ?</h2>
           <Reponse>
-            Il s'adresse aux indépendants de tous statuts : artisans, commerçants, micro-entrepreneurs, gérants majoritaires de SARL ou d'EURL, présidents de SASU ou de SAS assimilés salariés, conjoints collaborateurs. Il suppose un horizon de plusieurs années, une épargne régulière possible et l'acceptation que la valeur d'une épargne investie fluctue, avec un risque de perte en capital.
+            Artisans, commerçants, micro-entrepreneurs, gérants majoritaires de SARL ou d'EURL, présidents de SASU ou de SAS assimilés salariés, conjoints collaborateurs : le bilan s'adapte à chaque statut. Prévoyez un horizon de plusieurs années et une épargne régulière. Acceptez aussi l'idée qu'une épargne investie fluctue et peut perdre du capital.
           </Reponse>
           <p>
-            Les droits diffèrent selon le statut. Avant de venir, vous pouvez situer les ordres de grandeur avec notre page sur la <LienInd slug="pension-moyenne-taux-remplacement-independants">pension et le taux de remplacement des indépendants</LienInd>, puis comprendre le <LienInd slug="regime-ssi-base-complementaire-independants">régime de base et complémentaire des indépendants</LienInd> et tester une première estimation avec le <LienInd slug="simulateur-retraite-independant">simulateur de l'écart de retraite d'un indépendant</LienInd>. Le hub <Link to="/independants">retraite des indépendants</Link> rassemble l'ensemble des guides par statut. Les professions libérales réglementées disposent de leur propre{" "}
+            À revenu égal, un gérant majoritaire et un président de SASU n'acquièrent pas les mêmes droits. Pour vous situer, regardez la page sur la <LienInd slug="pension-moyenne-taux-remplacement-independants">pension et le taux de remplacement des indépendants</LienInd>, celle qui explique le <LienInd slug="regime-ssi-base-complementaire-independants">régime de base et complémentaire des indépendants</LienInd>, et faites un premier calcul avec le <LienInd slug="simulateur-retraite-independant">simulateur de l'écart de retraite d'un indépendant</LienInd>. L'espace <Link to="/independants">retraite des indépendants</Link> classe tous nos guides par statut. Les professions libérales réglementées ont leur propre{" "}
             <Link to="/professions-liberales">espace dédié</Link>.
           </p>
 
-          <h2 id="etapes">Quelles sont les cinq étapes ?</h2>
+          <h2 id="etapes">Les étapes du bilan</h2>
           <Reponse>
-            La démarche suit cinq étapes : la collecte des faits sur votre statut, vos revenus et votre épargne ; l'estimation de la pension avec des hypothèses explicites ; la mesure de l'écart avec un objectif de revenu ; l'examen des pistes pour le combler ; puis la restitution écrite des conclusions et d'un plan d'actions.
+            Il y en a cinq. Nous reconstituons votre parcours, statut par statut, puis nous estimons la pension. L'écart avec le revenu que vous voulez apparaît alors en euros. Nous examinons ensuite les moyens de le réduire, et vous recevez le tout par écrit, avec un plan d'actions et nos hypothèses.
           </Reponse>
         </div>
       </section>
@@ -101,12 +101,12 @@ export default function OffreBilanRetraiteIndependants() {
       <section className="section">
         <div className="container prose">
           <p>
-            À l'étape 4, le <LienInd slug="per-madelin-tns-independants">PER et le Madelin pour un indépendant</LienInd> et le <LienInd slug="comparatif-per-assurance-vie-scpi-independants">comparatif PER, assurance-vie et SCPI</LienInd> donnent le cadre général. Si vous détenez déjà des contrats, l'offre d'<LienInd slug="offre-audit-contrats-independants">audit de vos contrats Madelin, PER et assurance-vie</LienInd> en détaille l'examen.
+            Avant l'étape 4, lisez le guide <LienInd slug="per-madelin-tns-independants">PER et Madelin pour un indépendant</LienInd> et le <LienInd slug="comparatif-per-assurance-vie-scpi-independants">comparatif PER, assurance-vie et SCPI</LienInd>. Pour des contrats déjà ouverts, nous proposons un <LienInd slug="offre-audit-contrats-independants">audit de vos contrats Madelin, PER et assurance-vie</LienInd>.
           </p>
 
-          <h2 id="livrables">Que recevez-vous à l'issue du bilan ?</h2>
+          <h2 id="livrables">Ce que contient le compte rendu</h2>
           <Reponse>
-            Vous recevez des documents écrits : une synthèse de votre situation par régime avec les hypothèses retenues, une estimation de la pension et de l'écart avec votre objectif, une présentation des pistes et de leurs contreparties, et un plan d'actions ordonné. Le contenu exact et la fréquence du suivi sont précisés par écrit avant tout engagement.
+            Vous y trouvez vos droits dans chaque régime, la pension estimée, l'écart avec votre objectif et les pistes pour le réduire, puis un plan d'actions. Chaque chiffre renvoie à une hypothèse que vous pouvez discuter. Le contenu exact et la fréquence du suivi sont précisés par écrit avant tout engagement.
           </Reponse>
           <ul className="reassurance-list">
             {livrables.map((l) => (
@@ -114,45 +114,44 @@ export default function OffreBilanRetraiteIndependants() {
             ))}
           </ul>
 
-          <h2 id="duree">Combien de temps dure le bilan ?</h2>
+          <h2 id="duree">Combien de temps faut-il ?</h2>
           <Reponse>
-            La durée n'est pas la même pour tous : elle dépend de votre statut, du nombre de régimes et de périodes d'activité à reconstituer, et du nombre de contrats à examiner. Le calendrier est précisé par écrit avant tout engagement. Le premier échange de 15 minutes sert à situer votre demande, sans engagement de votre part.
+            Une carrière passée sous un seul statut se reconstitue plus vite qu'un parcours fait de plusieurs régimes. Le nombre de contrats à examiner compte aussi. Le calendrier est précisé par écrit avant tout engagement. Le premier échange de 15 minutes sert à comprendre votre demande et ne vous engage à rien.
           </Reponse>
 
-          <h2 id="perimetre">Que ne faisons-nous pas ?</h2>
+          <h2 id="perimetre">Ce qui n'est pas compris</h2>
           <Reponse>
-            Le bilan ne comprend ni conseil fiscal personnalisé, ni assistance juridique ou notariale, ni tenue de comptabilité, ni établissement de votre déclaration d'impôt. EXP Capital n'est pas non plus conseil en cession d'entreprise. Il n'offre aucune garantie de rendement ni de résultat. Le périmètre exact est confirmé par écrit avant tout engagement.
+            Votre comptabilité et votre déclaration d'impôt ne sont pas de notre ressort. Nous n'assurons ni conseil fiscal personnalisé, ni assistance juridique ou notariale. EXP Capital n'est pas non plus conseil en cession d'entreprise. Aucun rendement ni résultat n'est garanti. Le périmètre exact est confirmé par écrit avant tout engagement.
           </Reponse>
           <Tableau
             colonnes={["Inclus", "Non inclus"]}
             lignes={[
-              ["État des lieux de la situation retraite et patrimoniale", "Conseil fiscal personnalisé (à demander à un professionnel du droit ou de la fiscalité)"],
-              ["Estimation de pension et de l'écart avec un objectif de revenu, hypothèses explicites", "Assistance juridique ou notariale, tenue de la comptabilité"],
-              ["Pistes d'épargne complémentaire avec leurs contreparties", "Garantie de rendement ou de résultat"],
-              ["Pédagogie sur les risques et les frais", "Établissement de votre déclaration d'impôt"],
-              ["Réflexion sur le plan de sortie", "Souscription d'un nouveau contrat Madelin (fermé depuis le 1er octobre 2020)"],
+              ["État des lieux de votre retraite et de votre patrimoine", "Conseil fiscal personnalisé (à demander à un professionnel du droit ou de la fiscalité)"],
+              ["Pension estimée et écart avec le revenu souhaité, hypothèses affichées", "Assistance juridique ou notariale, tenue de la comptabilité"],
+              ["Pistes d'épargne et leurs contreparties", "Garantie de rendement ou de résultat"],
+              ["Explication des risques et des frais", "Établissement de votre déclaration d'impôt"],
+              ["Réflexion sur la sortie : retraits, cumul, cession", "Souscription d'un nouveau contrat Madelin (fermé depuis le 1er octobre 2020)"],
             ]}
           />
 
           <h2 id="remuneration">Comment l'accompagnement est-il rémunéré ?</h2>
           <Reponse>
-            Les modalités de rémunération sont décrites par écrit avant tout engagement. Ce site est édité par EXP Capital, cabinet de conseil en gestion de patrimoine, dont l'accompagnement peut être rémunéré par des honoraires et/ou des commissions selon la mission : c'est un conflit d'intérêts potentiel que nous signalons.
+            Les modalités de rémunération sont décrites par écrit avant tout engagement. Ce site est édité par EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915), dont l'accompagnement peut être rémunéré par des honoraires et/ou des commissions selon la mission : c'est un conflit d'intérêts potentiel que nous signalons.
           </Reponse>
           <p>
             Aucun tarif n'est publié sur cette page : il est communiqué par écrit avant tout engagement. Pour comprendre les différents modes de rémunération et leurs risques, voyez <Link to="/comment-nous-travaillons">notre méthode et notre cadre réglementaire</Link> et le guide{" "}
             <Link to="/guide/combien-coute-un-conseiller-en-gestion-de-patrimoine">Combien coûte un conseiller en gestion de patrimoine ?</Link>
           </p>
 
-          <h2 id="risques">Quels risques garder en tête ?</h2>
+          <h2 id="risques">Les risques à connaître</h2>
           <Reponse>
-            Toute épargne investie en vue de la retraite comporte des risques : perte partielle ou totale du capital selon les supports, érosion du pouvoir d'achat par l'inflation, longévité supérieure à celle prévue, indisponibilité de certaines enveloppes, frais cumulés et évolution des règles fiscales et sociales. Le bilan les expose, il ne les supprime pas.
+            Une épargne investie peut perdre une partie ou la totalité de sa valeur selon les supports. L'inflation réduit ce qu'elle permet d'acheter, certains placements bloquent l'argent, les frais s'additionnent et les règles fiscales ou sociales changent. Vous pouvez aussi vivre plus longtemps que prévu. Le bilan en tient compte sans rien supprimer.
           </Reponse>
 
           <ARetenir
             points={[
-              "Le bilan est une démarche écrite en cinq étapes, qui part de votre statut et de vos droits réels.",
-              "Il présente des pistes avec leurs contreparties : aucune garantie de rendement ni de résultat.",
-              "Il ne remplace ni un conseil fiscal, ni une assistance juridique ou comptable.",
+              "Votre statut actuel ne suffit pas : ce sont tous vos statuts passés qui font votre pension.",
+              "Les trimestres, le cumul et la cession de l'activité sont étudiés en même temps que les placements.",
               "Rémunération, durée et conditions de fin de mission sont précisées par écrit avant tout engagement.",
             ]}
           />
@@ -185,7 +184,7 @@ export default function OffreBilanRetraiteIndependants() {
           <AuthorBox />
         </div>
       </section>
-      <CtaBanner title="Un échange de 15 minutes pour situer votre retraite d'indépendant." />
+      <CtaBanner title="15 minutes pour parler de votre statut et de votre future retraite." />
     </>
   );
 }

@@ -98,23 +98,23 @@ const mediane = (arr) => arr[1];
 export const FAQ = [
   {
     q: "Immobilier ou bourse : que choisir pour préparer sa retraite ?",
-    a: `Ni l'un ni l'autre n'est meilleur en soi : la bourse (ETF via PEA ou assurance-vie) offre des frais bas, de la liquidité et de la diversification, l'immobilier direct apporte le levier et un revenu, au prix de la concentration et de la gestion. Dans notre exemple de ${euros(cap0)} sur ${an} ans, le scénario médian donne ${euros(mediane(b).net20)} pour la bourse et ${euros(mediane(d).total)} pour le locatif direct, avant toute prévision.`,
+    a: `La bourse (ETF via PEA ou assurance-vie) coûte moins cher, se revend vite et répartit le risque. Le locatif direct donne accès au crédit et à un loyer, mais tout repose sur un bien qu'il faut gérer. Dans notre exemple de ${euros(cap0)} sur ${an} ans, le scénario médian donne ${euros(mediane(b).net20)} pour la bourse et ${euros(mediane(d).total)} pour le locatif, sans valeur de prévision.`,
   },
   {
     q: "Quels sont les frais de l'immobilier locatif par rapport aux ETF ?",
-    a: `Un ETF en ligne cumule de l'ordre de ${pct(fraisBourse)} de frais annuels dans notre hypothèse, alors que le locatif direct supporte des frais d'achat de ${pct(D.fraisNotairePct)}, une gestion déléguée de ${pct(D.gestionDelegueePct)} des loyers et ${pct(D.chargesNonRecuperablesPct)} de charges non récupérables, et une SCPI classique ${pct(S.fraisSouscriptionPct)} à la souscription. Ces ordres de grandeur sont à vérifier produit par produit.`,
+    a: `Dans nos hypothèses, un ETF coûte environ ${pct(fraisBourse)} par an, contrat compris. Un bien locatif supporte ${pct(D.fraisNotairePct)} de frais à l'achat, puis ${pct(D.gestionDelegueePct)} des loyers si la gestion est déléguée et ${pct(D.chargesNonRecuperablesPct)} de charges non récupérables. Une SCPI classique prélève ${pct(S.fraisSouscriptionPct)} à la souscription.`,
   },
   {
     q: "L'immobilier est-il plus sûr que la bourse ?",
-    a: `Pas nécessairement. Il bouge moins visiblement parce qu'il n'est pas coté chaque jour, mais il est concentré sur un seul bien, une ville, un locataire, et peu liquide. Un levier amplifie aussi les pertes : une baisse de ${K.baisseValeurPct} % du prix coûte ${fmt((perteAvecCredit / cap0) * 100)} % de l'apport avec un crédit de ${euros(K.montant)}, contre ${fmt((perteSansCredit / cap0) * 100)} % sans crédit.`,
+    a: `Pas nécessairement. Ses baisses se voient moins, car il n'est pas coté chaque jour, mais tout repose sur un bien, une ville, un locataire, et la revente est lente. Le crédit amplifie aussi les pertes : une baisse de ${K.baisseValeurPct} % du prix coûte ${fmt((perteAvecCredit / cap0) * 100)} % de l'apport avec un crédit de ${euros(K.montant)}, contre ${fmt((perteSansCredit / cap0) * 100)} % sans crédit.`,
   },
   {
     q: "Peut-on investir en SCPI pour sa retraite ?",
-    a: `Oui, c'est une manière d'investir dans l'immobilier sans gérer de bien, avec des revenus potentiels. Mais les frais d'entrée sont élevés (de l'ordre de ${pct(S.fraisSouscriptionPct)}), la sortie dépend de la demande des autres porteurs, les revenus sont imposés comme des revenus fonciers et le prix de la part peut baisser. Les loyers ne sont pas garantis.`,
+    a: `Oui, si vous voulez de l'immobilier sans gérer de bien. Les frais d'entrée sont élevés (de l'ordre de ${pct(S.fraisSouscriptionPct)}), la revente dépend de la demande d'autres épargnants et les revenus sont imposés comme des revenus fonciers. Ni les loyers ni le prix de la part ne sont garantis.`,
   },
   {
     q: "L'immobilier locatif est-il imposé à l'IFI ?",
-    a: `L'impôt sur la fortune immobilière concerne les foyers dont le patrimoine immobilier net taxable dépasse ${euros(F.ifiSeuilAssujettissement)} au 1er janvier, avec un barème qui commence à ${pct(F.ifiTauxPremiereTranche)} au-delà de ${euros(F.ifiSeuilBareme)}. Un bien locatif et les parts de SCPI entrent dans l'assiette, pas les ETF détenus en PEA : à vérifier selon votre situation.`,
+    a: `L'impôt sur la fortune immobilière concerne les foyers dont le patrimoine immobilier net taxable dépasse ${euros(F.ifiSeuilAssujettissement)} au 1er janvier, avec un barème qui commence à ${pct(F.ifiTauxPremiereTranche)} au-delà de ${euros(F.ifiSeuilBareme)}. Un bien locatif et des parts de SCPI comptent dans ce total. Les ETF d'actions détenus en PEA n'y entrent pas.`,
   },
   {
     q: "Quelle fiscalité sur les loyers et la revente d'un bien locatif ?",
@@ -122,7 +122,7 @@ export const FAQ = [
   },
   {
     q: "Peut-on combiner immobilier et bourse pour sa retraite ?",
-    a: `Oui, et c'est souvent la logique d'une répartition : une poche liquide en actions diversifiées, une poche immobilière selon la capacité à immobiliser et à gérer. Chaque poche répond à un risque différent. La proportion dépend de l'âge, du patrimoine existant, de la fiscalité et du besoin de revenu : à examiner cas par cas, sans règle universelle.`,
+    a: `Oui, et c'est souvent une bonne idée. Des actions diversifiées restent disponibles en cas d'imprévu ; l'immobilier apporte un loyer si vous acceptez d'immobiliser l'argent et de gérer. La proportion dépend de votre âge, de ce que vous possédez déjà, de votre impôt et du revenu dont vous aurez besoin.`,
   },
 ];
 
@@ -139,12 +139,12 @@ export default function GuideImmobilierOuBourseCapitalisation() {
       />
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide · Retraite par capitalisation · Comparatif de classes d'actifs</span>
+          <span className="eyebrow">Comparatif</span>
           <h1>Capitaliser pour sa retraite : immobilier ou bourse ?</h1>
           <p className="sub">
-            ETF via PEA ou assurance-vie, locatif en direct, SCPI : frais, levier, liquidité,
-            fiscalité et un exemple chiffré à effort égal sur {an} ans, hypothèses affichées,
-            sans promesse de rendement.
+            Nous avons placé la même somme pendant {an} ans en ETF, dans un logement loué et en SCPI,
+            puis compté ce qu'il reste après frais et impôts. Le calcul et ses hypothèses sont plus
+            bas.
           </p>
           <DatesPage publie={H.publie} modifie={H.modifie} />
         </div>
@@ -152,22 +152,22 @@ export default function GuideImmobilierOuBourseCapitalisation() {
       <section className="section">
         <div className="container prose">
           <EnBref>
-            la bourse (ETF) offre frais bas, liquidité et diversification ; l'immobilier direct,
-            levier et revenus, mais concentration et faible liquidité ; la SCPI délègue la gestion
-            contre des frais d'entrée élevés. À {euros(cap0)} de départ et {an}{" "}
-            ans, le scénario médian donne {euros(mediane(b).net20)} (bourse), {euros(mediane(d).total)}{" "}
-            (locatif direct) et {euros(mediane(s).total)} (SCPI), sans valeur de prévision.
+            la bourse, avec des ETF, coûte peu et se revend vite. Le locatif direct permet
+            d'emprunter et rapporte un loyer, mais tout dépend d'un seul bien, long à vendre. La SCPI
+            vous décharge de la gestion contre des frais d'entrée élevés. Pour {euros(cap0)} placés{" "}
+            {an} ans, notre scénario médian donne {euros(mediane(b).net20)} en bourse,{" "}
+            {euros(mediane(d).total)} en locatif direct et {euros(mediane(s).total)} en SCPI, sans
+            valeur de prévision.
           </EnBref>
 
           <p>
-            Prenons un cas composite, sans lien avec une personne réelle : un cadre de 52 ans
-            dispose de {euros(cap0)} et hésite entre « la pierre, ça ne ment pas » et « les ETF,
-            c'est moins cher et plus simple ». Les deux phrases sont partielles. Ce guide compare
-            des classes d'actifs, pas des produits : mêmes {euros(cap0)} au départ, même durée de{" "}
-            {an} ans, et trois façons de les placer, avec les frais, la fiscalité et les
-            risques qui vont avec. Les principes communs à toutes les enveloppes sont posés dans{" "}
+            Imaginons un cadre de 52 ans qui dispose de {euros(cap0)}. On lui a dit que « la pierre, ça
+            ne ment pas » et que « les ETF, c'est moins cher et plus simple ». Il y a du vrai dans les
+            deux. Pour l'aider à choisir, nous comparons trois façons de placer ses{" "}
+            {euros(cap0)} pendant {an} ans, avec les frais, l'impôt et les risques de chacune. Si
+            vous découvrez le sujet, commencez par{" "}
             <a href="/guide/retraite-par-capitalisation-guide-complet">le guide complet de la retraite par capitalisation</a>{" "}
-            et sur la page <a href="/retraite-par-capitalisation">retraite par capitalisation</a>.
+            ou par la page <a href="/retraite-par-capitalisation">retraite par capitalisation</a>.
           </p>
 
           <Sommaire
@@ -181,16 +181,16 @@ export default function GuideImmobilierOuBourseCapitalisation() {
               ["pourqui", "Pour qui chaque option, et quand l'éviter ?"],
               ["erreurs", "Quelles erreurs éviter, et que ne savons-nous pas ?"],
               ["faq", "Questions fréquentes"],
-              ["synthese", "Que retenir de notre analyse ?"],
+              ["synthese", "Alors, pierre ou bourse ?"],
             ]}
           />
 
           <h2 id="difference">Quelles différences entre bourse, locatif direct et SCPI ?</h2>
           <Reponse>
-            La bourse (ETF) offre diversification, frais bas et liquidité. Le locatif direct
-            concentre l'effort sur un bien, avec levier et gestion. La SCPI mutualise de
-            nombreux biens, délègue la gestion, mais coûte cher à l'entrée et se revend
-            lentement. Les risques, la fiscalité et la charge de travail diffèrent nettement.
+            Avec un ETF, vous détenez des centaines d'entreprises, à faible coût, et vous revendez en
+            quelques jours. Avec un logement loué, vous misez sur un seul bien, souvent à crédit, et
+            vous le gérez. Une SCPI possède de nombreux immeubles et les gère pour vous, mais elle
+            coûte cher à l'entrée et se revend lentement.
           </Reponse>
           <Definition terme="Pierre-papier">
             investissement immobilier indirect, le plus souvent en parts de SCPI (société civile
@@ -253,35 +253,40 @@ export default function GuideImmobilierOuBourseCapitalisation() {
             ]}
           />
           <p>
-            Pour une approche enveloppe par enveloppe, voir{" "}
-            <a href="/guide/pea-ou-assurance-vie">PEA ou assurance-vie</a> et{" "}
-            <a href="/guide/etf-ou-fonds-actifs">ETF ou fonds actifs</a> ; pour la matrice de
-            choix d'ensemble,{" "}
+            Si vous penchez pour la bourse, il reste à choisir le compte (
+            <a href="/guide/pea-ou-assurance-vie">PEA ou assurance-vie</a>) et le type de fonds (
+            <a href="/guide/etf-ou-fonds-actifs">ETF ou fonds actifs</a>). Pour comparer toutes les
+            solutions d'un coup, voir{" "}
             <a href="/guide/per-assurance-vie-pea-scpi-capitaliser-matrice-de-decision">PER, assurance-vie, PEA, SCPI : la matrice de décision</a>.
           </p>
 
           <h2 id="frais">Quels frais, quel levier, quelle liquidité ?</h2>
           <Reponse>
-            Les frais sont les plus bas en bourse, les plus visibles en SCPI (entrée) et les plus
-            dispersés en locatif direct (notaire, vacance, charges, gestion). Le levier existe
-            surtout en immobilier direct. La liquidité va de quelques jours (ETF) à plusieurs
-            mois (bien en direct) : un critère décisif pour une retraite.
+            La bourse coûte le moins cher. En SCPI, les frais les plus visibles se paient à l'entrée ; en
+            locatif, ils se dispersent entre le notaire, la vacance, les charges et la gestion. On
+            emprunte surtout pour un bien en direct. Revendre prend quelques jours pour un ETF,
+            plusieurs mois pour un logement.
           </Reponse>
           <p>
-            Trois points ressortent. D'abord, la <strong>charge de gestion</strong> : un bien se
-            gère (locataires, travaux, impayés), soit par vous, soit par un mandataire à environ{" "}
-            {pct(D.gestionDelegueePct)} des loyers dans notre hypothèse ; un ETF demande peu
-            d'actes. Ensuite, la <strong>concentration</strong> : un seul bien expose à un
-            locataire, un quartier, une copropriété ; un ETF monde en expose à des milliers de
-            sociétés, sans éliminer le risque de marché global. Enfin, la{" "}
-            <strong>liquidité</strong> : à la retraite, vendre vite une partie de son patrimoine
-            pour un imprévu est simple avec un PEA ou une assurance-vie, long avec un bien.
+            Un logement demande du <strong>travail</strong> : locataires, travaux, impayés. Vous vous
+            en chargez, ou vous payez un mandataire environ {pct(D.gestionDelegueePct)} des loyers
+            dans notre hypothèse. Un ETF ne demande presque rien.
+          </p>
+          <p>
+            Le <strong>risque</strong> ne se répartit pas non plus de la même façon. Avec un seul
+            bien, vous dépendez d'un locataire, d'un quartier, d'une copropriété. Un ETF monde
+            regroupe des milliers de sociétés, mais il baisse quand l'ensemble des marchés baisse.
+          </p>
+          <p>
+            Reste la <strong>liquidité</strong>. À la retraite, un imprévu peut vous obliger à
+            récupérer vite une partie de votre argent. C'est simple avec un PEA ou une
+            assurance-vie, long avec un logement, qu'on ne peut pas vendre par morceaux.
           </p>
           <ARetenir
             points={[
-              "Les frais ne se comparent qu'une fois mis sur la même base (annuelle, tout compris, avant et après impôt).",
-              "Le levier rend l'immobilier plus performant en cas de hausse, et plus dangereux en cas de baisse.",
-              "Une retraite exige de la liquidité : un patrimoine trop concentré sur un bien peut être riche sans être disponible.",
+              "Comparez les frais sur la même base : par an, tout compris, avant puis après impôt.",
+              "Le crédit augmente le gain si les prix montent, et la perte s'ils baissent.",
+              "Gardez une part de votre patrimoine disponible : la valeur d'un logement ne paie pas une dépense imprévue.",
             ]}
           />
 
@@ -290,7 +295,7 @@ export default function GuideImmobilierOuBourseCapitalisation() {
             Pour {euros(cap0)} placés au départ, sans nouveau versement, le scénario médian donne
             environ {euros(mediane(b).net20)} (bourse, nets de prélèvements sociaux),{" "}
             {euros(mediane(d).total)} (locatif direct) et {euros(mediane(s).total)} (SCPI) après{" "}
-            {an} ans. Ces chiffres dépendent des hypothèses ci-dessous : ils ne prédisent rien.
+            {an} ans. Ces chiffres dépendent des hypothèses ci-dessous et ne prédisent rien.
           </Reponse>
           <Tableau
             legende="Hypothèses de l'exemple (décembre 2026, ordres de grandeur)"
@@ -325,20 +330,23 @@ export default function GuideImmobilierOuBourseCapitalisation() {
             ])}
           />
           <p>
-            Lecture : dans le scénario défavorable, la bourse ({euros(b[0].net20)}) reste
+            Dans le scénario défavorable, la bourse ({euros(b[0].net20)}) reste
             devant le locatif sans revalorisation ({euros(d[0].total)}) et devant la SCPI dont le
             prix de part baisse ({euros(s[0].total)}). Dans le scénario médian, l'écart entre
             bourse et locatif direct est de {euros(mediane(b).net20 - mediane(d).total)}. Ce
-            classement tient à nos hypothèses : un rendement brut en bourse de {pct(b[0].brut)} et
-            non {pct(b[1].brut)} suffit à changer le résultat. Le locatif direct, après vacance, charges, gestion et impôt, rapporte{" "}
-            {fmt(rendementNetDirect)} % net par an du capital engagé ({euros(loyerNetApresImpot)}{" "}
-            par an) ; la SCPI classique démarre avec {pct(S.fraisSouscriptionPct)} de moins, ce
-            qui pèse sur {an} ans. Trois points expliquent l'essentiel des écarts :
+            classement tient à nos hypothèses : si la bourse rapporte {pct(b[0].brut)} brut au lieu
+            de {pct(b[1].brut)}, le résultat change.
+          </p>
+          <p>
+            Après vacance, charges, gestion et impôt, le locatif direct ne rapporte que{" "}
+            {fmt(rendementNetDirect)} % net par an du capital engagé, soit {euros(loyerNetApresImpot)}{" "}
+            par an. La SCPI classique démarre avec {pct(S.fraisSouscriptionPct)} de moins, un retard
+            qui pèse encore après {an} ans. Les écarts ont trois causes principales :
           </p>
           <ol>
-            <li>Frais : les frais d'entrée de la SCPI et du notaire sont payés tout de suite, ceux de l'ETF s'étalent.</li>
-            <li>Part de la fiscalité : les revenus immobiliers sont imposés chaque année, les gains du PEA seulement à la sortie.</li>
-            <li>Part du risque : un seul bien, ou une société de gestion, contre des milliers de lignes.</li>
+            <li>les frais : ceux de la SCPI et du notaire se paient tout de suite, ceux de l'ETF s'étalent dans le temps ;</li>
+            <li>l'impôt : les revenus immobiliers sont taxés chaque année, les gains du PEA seulement à la sortie ;</li>
+            <li>le risque pris : un seul bien, ou une société de gestion, contre des milliers de lignes.</li>
           </ol>
 
           <h2 id="levier">Que change un crédit ?</h2>
@@ -371,11 +379,11 @@ export default function GuideImmobilierOuBourseCapitalisation() {
             ]}
           />
           <p>
-            L'effet de levier est symétrique : la même variation de prix de {K.baisseValeurPct} %{" "}
-            double presque la perte sur l'apport. À cela s'ajoute l'effort de trésorerie mensuel,
-            qui doit rester soutenable, y compris en cas de vacance ou de travaux. Les intérêts
-            d'emprunt sont en partie déductibles des revenus fonciers, ce qui atténue l'effort :
-            le calcul se fait cas par cas. Pour le détail des coûts, voir{" "}
+            L'effet de levier joue dans les deux sens. Une baisse de prix de {K.baisseValeurPct} %{" "}
+            double presque la perte sur l'apport quand on a emprunté. Il faut aussi pouvoir verser la
+            différence chaque mois, y compris quand le logement est vide ou qu'il y a des travaux.
+            Les intérêts d'emprunt sont en partie déductibles des revenus fonciers, ce qui allège la
+            facture. Tous les coûts sont détaillés dans{" "}
             <a href="/guide/combien-coute-un-investissement-locatif">combien coûte un investissement locatif</a>.
           </p>
 
@@ -414,10 +422,9 @@ export default function GuideImmobilierOuBourseCapitalisation() {
             ]}
           />
           <p>
-            Ces règles changent : les prélèvements sociaux du PEA, par exemple, sont passés à{" "}
-            {pct(psPea)} en 2026 alors que ceux des revenus fonciers restent à {pct(psImmo)}, selon
-            nos paramètres. Le détail de la fiscalité, enveloppe par enveloppe, est
-            dans <a href="/guide/immobilier-locatif-ou-assurance-vie">immobilier locatif ou assurance-vie</a>{" "}
+            Ces règles changent. En 2026, les prélèvements sociaux du PEA sont ainsi passés à{" "}
+            {pct(psPea)}, alors que ceux des revenus fonciers restent à {pct(psImmo)}, selon
+            nos paramètres. Nous détaillons l'impôt de chaque placement dans <a href="/guide/immobilier-locatif-ou-assurance-vie">immobilier locatif ou assurance-vie</a>{" "}
             et <a href="/guide/per-ou-immobilier-locatif">PER ou immobilier locatif</a>.
           </p>
 
@@ -426,23 +433,25 @@ export default function GuideImmobilierOuBourseCapitalisation() {
             Selon l'ASPIM, le taux de distribution moyen des SCPI était de l'ordre de{" "}
             {pct(IMMO.scpiMarche.tauxDistribution2025)} en 2025, mais le prix de part moyen a
             baissé d'environ {pct(Math.abs(IMMO.scpiMarche.variationPrixPart2025))} et des parts
-            restaient en attente de retrait. Revenu élevé ne signifie ni capital garanti ni sortie
-            immédiate.
+            restaient en attente de retrait. Un revenu élevé ne garantit donc ni le capital ni une
+            sortie rapide.
           </Reponse>
           <p>
             Fin 2025, les parts en attente de retrait représentaient environ{" "}
             {pct(IMMO.scpiMarche.partsEnAttente2025Pct)} de la capitalisation, soit de l'ordre de{" "}
             {fmt(IMMO.scpiMarche.partsEnAttente2025Md)} milliards d'euros, selon les communiqués
-            de l'ASPIM (ordres de grandeur, consultés en {maj}). Un taux de
-            distribution est un revenu rapporté à un prix de part, pas une performance garantie. La
-            SCPI reste une option sérieuse pour qui accepte les frais d'entrée, l'illiquidité
-            relative et la variabilité du prix de part ; elle ne se juge pas sur un taux seul.{" "}
-            Voir <a href="/guide/scpi-preparer-sa-retraite">les SCPI pour préparer sa retraite</a>,{" "}
+            de l'ASPIM consultés en {maj}.
+          </p>
+          <p>
+            Le taux de distribution rapporte le revenu versé au prix de la part. Il ne dit rien de
+            l'évolution de ce prix, et rien ne le garantit pour les années suivantes. Une SCPI reste
+            une option sérieuse si vous acceptez les frais d'entrée, une revente parfois lente et un
+            prix de part qui varie. Voir <a href="/guide/scpi-preparer-sa-retraite">les SCPI pour préparer sa retraite</a>,{" "}
             <a href="/guide/scpi-ou-lmnp-pour-completer-sa-retraite">SCPI ou LMNP</a> et{" "}
             <a href="/guide/immobilier-et-retraite-guide-complet">le guide complet immobilier et retraite</a>.
           </p>
           <p>
-            Pour approfondir, deux sites partenaires du réseau traitent l'investissement
+            Deux autres sites traitent l'investissement
             immobilier : <a href="https://scpirentable.fr" target="_blank" rel="noopener noreferrer">scpirentable.fr</a>{" "}
             pour la pierre-papier et{" "}
             <a href="https://immobilierpassif.com" target="_blank" rel="noopener noreferrer">immobilierpassif.com</a>{" "}
@@ -451,10 +460,10 @@ export default function GuideImmobilierOuBourseCapitalisation() {
 
           <h2 id="pourqui">Pour qui chaque option, et quand l'éviter ?</h2>
           <Reponse>
-            La bourse convient à qui veut de la simplicité, de la liquidité et des frais bas. Le
-            locatif direct convient à qui accepte de gérer, de concentrer et d'immobiliser. La
-            SCPI convient à qui veut de l'immobilier sans gestion et tolère frais d'entrée et
-            liquidité réduite. Combiner les poches est fréquent, selon le profil.
+            Choisissez la bourse si vous voulez un placement simple, peu coûteux et disponible. Le
+            locatif direct convient si vous acceptez de gérer un bien et d'y bloquer une grosse
+            somme. La SCPI convient si vous voulez de l'immobilier sans gestion, malgré les frais
+            d'entrée et une revente lente. On peut aussi les combiner.
           </Reponse>
           <PourQui
             titrePour="Quand chaque option a du sens"
@@ -463,7 +472,7 @@ export default function GuideImmobilierOuBourseCapitalisation() {
               "Bourse : horizon long, besoin de liquidité, peu de temps à consacrer, tolérance aux baisses.",
               "Locatif direct : patrimoine déjà diversifié, goût et temps pour la gestion, capacité à absorber vacance et travaux.",
               "SCPI : souhait d'immobilier sans gestion, horizon d'au moins une dizaine d'années, frais d'entrée acceptés.",
-              "Combinaison : une poche liquide pour les imprévus et une poche immobilière pour le revenu.",
+              "Combinaison : des placements disponibles pour les imprévus, de l'immobilier pour le revenu.",
             ]}
             pasPour={[
               "Bourse : incapacité à supporter les baisses, besoin du capital à court terme.",
@@ -478,37 +487,37 @@ export default function GuideImmobilierOuBourseCapitalisation() {
             <li>Comparer un rendement brut immobilier à un rendement net de frais en bourse : les bases diffèrent.</li>
             <li>Oublier la vacance, la taxe foncière, les travaux et l'impôt dans le calcul du locatif.</li>
             <li>Prendre un taux de distribution de SCPI pour une performance garantie.</li>
-            <li>Sous-estimer le levier : il rend l'immobilier plus fragile quand les prix baissent.</li>
-            <li>Concentrer tout son patrimoine sur une seule classe d'actifs.</li>
+            <li>Oublier que le crédit augmente aussi la perte quand les prix baissent.</li>
+            <li>Mettre tout son patrimoine dans un seul type de placement.</li>
           </ul>
           <p>
-            Ce que nous ne savons pas : l'évolution des prix de l'immobilier et des marchés
-            d'actions, des loyers, des taux de crédit et de la fiscalité sur {an} ans. Les
-            scénarios de ce guide sont des sensibilités d'hypothèses, jamais des prévisions, et
-            l'exemple ignore les frais de revente, les gros travaux et les changements de TMI.
-            Pour les risques de la capitalisation en général, voir{" "}
+            Personne ne sait comment évolueront sur {an} ans les prix de l'immobilier, les marchés
+            d'actions, les loyers, les taux de crédit et l'impôt. Nos trois scénarios montrent
+            seulement ce qui se passe quand on change les hypothèses. L'exemple ignore aussi les
+            frais de revente, les gros travaux et les changements de TMI.
+          </p>
+          <p>
+            Deux guides complètent celui-ci :{" "}
             <a href="/guide/inconvenients-retraite-par-capitalisation">les inconvénients de la retraite par capitalisation</a>{" "}
-            et, pour l'effet d'une baisse proche du départ,{" "}
+            et, si vous craignez une baisse juste avant votre départ,{" "}
             <a href="/guide/krach-avant-la-retraite-que-faire">le guide sur le krach avant la retraite</a>.
           </p>
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Que retenir de notre analyse ?</h2>
+          <h2 id="synthese">Alors, pierre ou bourse ?</h2>
           <p>
-            Bourse ou immobilier n'est pas la bonne question : la bonne question est ce qu'on est
-            prêt à gérer, à immobiliser et à risquer. À {euros(cap0)} et {an} ans, notre scénario
-            médian donne {euros(mediane(b).net20)} en ETF via PEA, {euros(mediane(d).total)} en
-            locatif direct et {euros(mediane(s).total)} en SCPI, avec des écarts qui s'inversent
-            selon l'hypothèse. La bourse l'emporte sur les frais, la liquidité et la simplicité ;
-            l'immobilier sur le revenu régulier et, avec crédit, sur le levier, au prix de la
-            concentration et de la gestion. Un patrimoine retraite robuste associe souvent une
-            poche liquide et, si la situation s'y prête, une poche immobilière.
+            Avec nos hypothèses et sans crédit, la bourse prend l'avantage : elle coûte moins cher,
+            se revend vite et vous laisse tranquille. L'immobilier garde deux atouts, un loyer
+            régulier et la possibilité d'emprunter, si vous avez le temps de gérer un bien et les
+            moyens d'encaisser une baisse amplifiée par le crédit. Rien n'oblige à choisir l'un
+            contre l'autre : beaucoup de patrimoines associent des placements disponibles et, quand
+            le budget le permet, un peu d'immobilier.
           </p>
           <p>
-            Pour tester vos propres hypothèses, le <a href="/simulateur-retraite">simulateur de retraite</a>{" "}
-            est un point de départ, et le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>{" "}
-            permet de poser le cadre, sans engagement. Selon votre statut, les enveloppes disponibles et la fiscalité diffèrent : voir les espaces <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et <a href="/professions-liberales">professions libérales</a>. </p>
+            Testez vos propres chiffres avec le <a href="/simulateur-retraite">simulateur de retraite</a>,{" "}
+            ou parlons-en lors d'un <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>,{" "}
+            sans engagement. Les placements accessibles et l'impôt changent aussi avec le métier : voir les pages <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et <a href="/professions-liberales">professions libérales</a>. </p>
 
           <LiensConnexes
             liens={[
@@ -535,14 +544,11 @@ export default function GuideImmobilierOuBourseCapitalisation() {
 
           <div className="note">
             <p>
-              Cette analyse est générale et ne constitue pas un conseil personnalisé : elle se
-              limite à une piste de réflexion à examiner cas par cas. Les règles, taux et
-              abattements cités sont ceux retenus en {maj} et peuvent évoluer. Les exemples sont
-              des composites pédagogiques, sans lien avec un cas réel ; les rendements, frais et
-              revalorisations sont des hypothèses d'école, non des prévisions, et l'exemple
-              simplifie la fiscalité. Cette page compare des catégories, pas des produits à
-              vendre : le site est édité par EXP Capital, cabinet de conseil en gestion de
-              patrimoine, dont l'accompagnement peut être rémunéré, ce qui constitue un
+              Cette analyse est générale et ne constitue pas un conseil personnalisé. Les règles, taux
+              et abattements cités sont ceux retenus en {maj} et peuvent évoluer. L'exemple est
+              fictif et simplifie la fiscalité ; les rendements, frais et revalorisations sont des
+              hypothèses. Cette page compare des catégories, pas des produits à
+              vendre : le site est édité par EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915), dont l'accompagnement peut être rémunéré, ce qui constitue un
               conflit d'intérêts potentiel. Tout investissement comporte un risque de perte en
               capital ; les performances passées ne préjugent pas des performances futures.
             </p>
@@ -551,7 +557,7 @@ export default function GuideImmobilierOuBourseCapitalisation() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Avant de choisir entre pierre et bourse, regardons ensemble votre liquidité et votre horizon." />
+      <CtaBanner title="Vous hésitez entre pierre et bourse ? Voyons quand vous aurez besoin de cet argent." />
     </>
   );
 }

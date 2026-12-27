@@ -54,11 +54,11 @@ export default function GuideModifierClauseBeneficiaire() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · Assurance-vie et transmission</span>
+          <span className="eyebrow">Assurance-vie</span>
           <h1>Modifier la clause bénéficiaire d'une assurance-vie : la démarche</h1>
           <p className="sub">
-            Courrier, avenant ou espace en ligne, bénéficiaire acceptant, divorce, naissance,
-            décès : les étapes, les pièces et les pièges. Mis à jour en {maj}.
+            Courrier, avenant ou espace en ligne : les étapes, les pièces à fournir et ce qui change
+            après un divorce, une naissance ou un décès. Mis à jour en {maj}.
           </p>
         </div>
       </section>
@@ -66,34 +66,30 @@ export default function GuideModifierClauseBeneficiaire() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> tant que le bénéficiaire désigné n'a pas accepté, vous
-              pouvez modifier la clause à tout moment et autant de fois que vous le voulez,
-              sans que l'assureur puisse s'y opposer. La modification se fait par avenant ou par
-              courrier daté et signé auprès de l'assureur (souvent aussi en ligne), ou par
-              testament. Si un bénéficiaire a accepté, son accord devient nécessaire. Dans
-              l'exemple de cette page, passer de {nbAvant} à {nbApres} bénéficiaires à parts égales sur un
-              capital de {euros(capital)} fait passer le prélèvement de l'article 990 I de{" "}
-              {euros(prelevAvant)} à {euros(prelevApres)}, mais réduit aussi la part de chacun.
-              Ce guide ne constitue pas un conseil personnalisé.
+              <strong>L'essentiel :</strong> tant que le bénéficiaire désigné n'a pas accepté,
+              vous pouvez modifier la clause à tout moment, autant de fois que vous le voulez,
+              sans que l'assureur puisse s'y opposer. La modification se fait par avenant ou
+              par courrier daté et signé auprès de l'assureur (souvent aussi en ligne), ou par
+              testament. Si un bénéficiaire a accepté, il vous faut son accord. Dans l'exemple
+              de cette page, passer de {nbAvant} à {nbApres} bénéficiaires à parts égales sur
+              un capital de {euros(capital)} fait passer le prélèvement de l'article 990 I
+              de {euros(prelevAvant)} à {euros(prelevApres)}, mais réduit aussi la part de
+              chacun.
             </p>
           </div>
 
           <p>
-            Prenons Laurent, 66 ans, divorcé il y a quatre ans, père de deux enfants. Il a ouvert son
-            contrat à 45 ans, avec la clause « mon conjoint, à défaut mes enfants ». Depuis, sa
-            situation a changé : il est divorcé, une petite-fille est née, et l'un de ses enfants
-            vit à l'étranger. Il n'a jamais relu sa clause. Ce profil composite, sans lien avec un
-            cas réel, illustre la question de ce guide : comment la modifier concrètement, et dans
-            quel ordre s'y prendre.
+            Prenons un cas fictif. Laurent, 66 ans, a deux enfants et a divorcé il y a quatre
+            ans. Il a ouvert son contrat à 45 ans, avec la clause « mon conjoint, à défaut mes
+            enfants ». Depuis, une petite-fille est née et l'un de ses enfants est parti vivre
+            à l'étranger. Il n'a jamais relu sa clause.
           </p>
           <p>
-            Pour <em>rédiger</em> une clause (standard, nominative, démembrée, ordre des
-            bénéficiaires), voir notre guide{" "}
-            <a href="/guide/clause-beneficiaire-assurance-vie-comment-la-rediger">
-              clause bénéficiaire : comment la rédiger
-            </a>
-            . Ici, on traite la <strong>démarche de modification</strong> : comment, avec quelles
-            pièces, dans quels délais et avec quels risques.
+            Cette page explique comment la modifier : avec quelles pièces, dans quels délais,
+            avec quels risques. Pour <em>rédiger</em> la nouvelle clause (standard,
+            nominative, démembrée, ordre des bénéficiaires),
+            lisez <a href="/guide/clause-beneficiaire-assurance-vie-comment-la-rediger">clause
+            bénéficiaire : comment la rédiger</a>.
           </p>
 
           <div className="sommaire">
@@ -109,7 +105,7 @@ export default function GuideModifierClauseBeneficiaire() {
               <li><a href="#pieges">Quels pièges éviter ?</a></li>
               <li><a href="#tableau">Quand modifier, quand s'abstenir</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Avant de vous lancer</a></li>
               <li><a href="#lire-aussi">Pour aller plus loin</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
@@ -117,16 +113,15 @@ export default function GuideModifierClauseBeneficiaire() {
 
           <h2 id="quand">Quand faut-il modifier sa clause bénéficiaire ?</h2>
           <p>
-            Une clause ne vieillit pas toute seule, mais la famille, elle, change. Les événements
-            qui justifient en général une relecture :
+            Relisez votre clause chaque fois que votre famille ou votre patrimoine change, en
+            particulier dans ces cas :
           </p>
           <ul>
             <li>
-              <strong>Un divorce ou une séparation.</strong> Selon le libellé (« mon conjoint » ou
-              un nom précis), le sort de la clause après un divorce n'est pas le même : un
-              bénéficiaire non nommé est identifié au jour du décès (Code des assurances,
-              art. L132-8), alors qu'un ex-époux désigné par son nom reste bénéficiaire tant que la
-              clause n'est pas modifiée. Ne laissez pas la question à interpréter.
+              <strong>Un divorce ou une séparation.</strong> Tout dépend du libellé. Un
+              bénéficiaire non nommé (« mon conjoint ») est identifié au jour du décès (Code
+              des assurances, art. L132-8), alors qu'un ex-époux désigné par son nom reste
+              bénéficiaire tant que la clause n'est pas modifiée.
             </li>
             <li><strong>Un mariage, un Pacs ou une recomposition familiale.</strong></li>
             <li><strong>Une naissance</strong> (enfant, petit-enfant) ou une adoption.</li>
@@ -172,8 +167,9 @@ export default function GuideModifierClauseBeneficiaire() {
 
           <h2 id="etapes">Comment modifier la clause : les étapes</h2>
           <p>
-            Trois voies existent, selon le contrat. La loi ne fixe pas de formalisme unique tant
-            que la volonté du souscripteur est certaine, mais l'assureur doit pouvoir la prouver.
+            Trois voies existent, selon le contrat. La loi n'impose pas de forme unique tant
+            que la volonté du souscripteur est certaine, mais l'assureur doit pouvoir la
+            prouver.
           </p>
           <ol>
             <li>
@@ -195,31 +191,29 @@ export default function GuideModifierClauseBeneficiaire() {
                   nouveaux bénéficiaires et la répartition du capital.
                 </li>
                 <li>
-                  <em>Le testament</em> : possible, mais l'assureur n'en a connaissance qu'au décès
-                  s'il n'est pas prévenu ; il est donc vivement recommandé de l'informer de son
-                  existence.
+                  <em>Le testament</em> : possible, mais prévenez l'assureur de son existence.
+                  Sinon, il n'en aura connaissance qu'au décès.
                 </li>
               </ul>
             </li>
             <li>
-              <strong>Rédigez la clause complète.</strong> Une nouvelle clause remplace la précédente
-              dans son ensemble : n'écrivez pas « j'ajoute mon petit-fils », mais la clause entière
-              telle qu'elle doit s'appliquer, ordre et parts compris.
+              <strong>Rédigez la clause complète.</strong> Une nouvelle clause remplace la
+              précédente en entier. N'écrivez pas « j'ajoute mon petit-fils » : recopiez toute
+              la clause telle qu'elle doit s'appliquer, ordre et parts compris.
             </li>
             <li>
               <strong>Envoyez, puis exigez une confirmation.</strong> Conservez l'accusé de
-              réception, la copie de l'avenant ou le courriel de l'assureur : c'est la seule
-              preuve que la modification est enregistrée.
+              réception, la copie de l'avenant ou le courriel de l'assureur : ce sont vos
+              seules preuves que la modification est enregistrée.
             </li>
             <li>
-              <strong>Informez les personnes concernées.</strong> Pas pour demander leur
-              accord, mais pour qu'elles sachent que le contrat existe : un bénéficiaire qui
-              ignore sa désignation peut ne jamais réclamer le capital.
+              <strong>Informez les personnes concernées.</strong> Vous n'avez pas à demander
+              leur accord. Mais un bénéficiaire qui ignore que le contrat existe peut ne
+              jamais réclamer le capital.
             </li>
             <li>
-              <strong>Conservez et relisez.</strong> Rangez la nouvelle clause avec vos papiers
-              importants et fixez-vous un rythme de relecture (par exemple à chaque événement
-              familial).
+              <strong>Conservez et relisez.</strong> Rangez la nouvelle clause avec vos
+              papiers importants et relisez-la à chaque événement familial.
             </li>
           </ol>
 
@@ -233,11 +227,11 @@ export default function GuideModifierClauseBeneficiaire() {
             atteinte au contrat, comme un rachat ou une avance.
           </p>
           <p>
-            Pour un contrat « acceptant », la démarche devient : obtenir l'accord écrit du
-            bénéficiaire, puis le notifier à l'assureur par avenant ou courrier. Si ce
-            bénéficiaire refuse ou ne peut plus être joint, la clause reste en l'état. L'acceptation
-            est donc rarement une bonne idée par défaut : elle se réserve aux cas où elle a un
-            objet précis, et se décide avec un notaire.
+            Pour modifier un contrat déjà accepté, il faut obtenir l'accord écrit du
+            bénéficiaire, puis le notifier à l'assureur par avenant ou courrier. S'il refuse
+            ou ne peut plus être joint, la clause reste en l'état. Nous déconseillons donc
+            l'acceptation par défaut : réservez-la aux cas où elle a un objet précis, et
+            décidez-en avec un notaire.
           </p>
 
           <h2 id="documents">Quelles pièces, quels délais, quels coûts ?</h2>
@@ -254,7 +248,7 @@ export default function GuideModifierClauseBeneficiaire() {
                   <td>Pièces à fournir</td>
                   <td>
                     Références du contrat, nouvelle clause datée et signée, pièce d'identité du
-                    souscripteur ; l'assureur peut en demander d'autres (précisez-les auprès de lui).
+                    souscripteur ; l'assureur peut en demander d'autres (demandez-lui la liste).
                   </td>
                 </tr>
                 <tr>
@@ -274,16 +268,16 @@ export default function GuideModifierClauseBeneficiaire() {
                 <tr>
                   <td>Coûts</td>
                   <td>
-                    Souvent aucun frais de la part de l'assureur ; à confirmer dans les conditions
-                    générales. Le courrier recommandé coûte quelques euros. Un notaire est facturé
-                    si vous le consultez ou lui confiez un testament.
+                    Souvent aucun frais de la part de l'assureur, à confirmer dans les
+                    conditions générales. Le courrier recommandé coûte quelques euros. Un
+                    notaire est facturé si vous le consultez ou lui confiez un testament.
                   </td>
                 </tr>
                 <tr>
                   <td>Fiscalité</td>
                   <td>
-                    Aucune imposition au moment de la modification : la fiscalité s'applique au
-                    décès, au moment du versement du capital.
+                    Aucune imposition au moment de la modification. La fiscalité s'applique au
+                    décès, quand le capital est versé.
                   </td>
                 </tr>
               </tbody>
@@ -304,11 +298,12 @@ export default function GuideModifierClauseBeneficiaire() {
           <h2 id="exemple">Exemple chiffré : ajouter un bénéficiaire</h2>
           <div className="note">
             <p>
-              Exemple purement illustratif, sans lien avec un cas réel. Hypothèses : capital décès
-              de {euros(capital)}, primes versées avant 70 ans, bénéficiaires à parts égales, régime
-              de l'article 990 I : abattement de {euros(abatt990)} par bénéficiaire, puis
-              prélèvement de {taux1} % jusqu'à {euros(seuil)} de part taxable et {String(taux2).replace(".", ",")} % au-delà. Les
-              règles sont à vérifier selon votre contrat et la date des versements.
+              Exemple fictif. Hypothèses : capital décès de {euros(capital)}, primes versées
+              avant 70 ans, bénéficiaires à parts égales, régime de l'article 990 I :
+              abattement de {euros(abatt990)} par bénéficiaire, puis prélèvement de {taux1} %
+              jusqu'à {euros(seuil)} de part taxable et {String(taux2).replace(".", ",")} %
+              au-delà. Les règles applicables dépendent de votre contrat et de la date des
+              versements.
             </p>
           </div>
           <div className="table-scroll">
@@ -345,13 +340,14 @@ export default function GuideModifierClauseBeneficiaire() {
             </table>
           </div>
           <p>
-            Le résultat tient à un fait : l'abattement s'applique <em>par bénéficiaire</em>, pas
-            par contrat. Répartir le capital entre plus de personnes peut donc réduire la
-            base taxable. Mais la clause se décide d'abord pour des raisons familiales : ajouter
-            un bénéficiaire diminue la part des autres (ici de {euros(partAvant)} à {euros(partApres)}), et l'économie
-            n'a de sens que si cette répartition correspond à votre volonté. Au-delà, les primes
-            versées après 70 ans suivent un autre régime (art. 757 B), traité dans notre guide{" "}
-            <a href="/guide/assurance-vie-apres-70-ans-fiscalite-succession">assurance-vie après 70 ans</a>.
+            L'abattement s'applique <em>par bénéficiaire</em>, quel que soit le nombre de
+            contrats. Répartir le capital entre plus de personnes peut donc réduire la base
+            taxable. Mais chaque bénéficiaire ajouté diminue la part des autres (ici
+            de {euros(partAvant)} à {euros(partApres)}). Décidez d'abord qui doit recevoir
+            quoi, et ne cherchez pas l'économie d'impôt pour elle-même. Les primes versées
+            après 70 ans suivent un autre régime (art. 757 B), expliqué dans notre
+            guide <a href="/guide/assurance-vie-apres-70-ans-fiscalite-succession">assurance-vie
+            après 70 ans</a>.
           </p>
 
           <h2 id="pieges">Quels pièges éviter ?</h2>
@@ -369,8 +365,8 @@ export default function GuideModifierClauseBeneficiaire() {
               impossible à modifier sans l'accord du bénéficiaire.
             </li>
             <li>
-              <strong>Passer par un testament sans prévenir l'assureur.</strong> Si l'assureur verse
-              de bonne foi le capital au bénéficiaire qu'il connaît, aucun recours n'est possible
+              <strong>Passer par un testament sans prévenir l'assureur.</strong> S'il verse de
+              bonne foi le capital au bénéficiaire qu'il connaît, aucun recours n'est possible
               contre lui.
             </li>
             <li>
@@ -382,8 +378,8 @@ export default function GuideModifierClauseBeneficiaire() {
             </li>
             <li>
               <strong>Modifier sous pression.</strong> Une clause modifiée dans un moment de
-              fragilité peut être contestée ; en cas de doute sur la capacité de décision, parlez-en
-              à un notaire.
+              fragilité peut être contestée. En cas de doute sur la capacité de décision,
+              parlez-en à un notaire.
             </li>
           </ul>
 
@@ -415,7 +411,7 @@ export default function GuideModifierClauseBeneficiaire() {
                 </tr>
                 <tr>
                   <td>La clause actuelle couvre déjà la famille actuelle</td>
-                  <td>Inutile de la modifier ; relisez-la simplement.</td>
+                  <td>Rien à modifier ; relisez-la de temps en temps.</td>
                 </tr>
                 <tr>
                   <td>Situation familiale ou patrimoniale complexe</td>
@@ -440,9 +436,9 @@ export default function GuideModifierClauseBeneficiaire() {
           </p>
           <h3>Faut-il une lettre recommandée pour modifier la clause ?</h3>
           <p>
-            Pas forcément : la forme dépend du contrat (en ligne, formulaire, courrier). La lettre
-            recommandée avec accusé de réception reste un moyen de preuve utile. Vérifiez les
-            conditions générales.
+            Pas forcément. La forme dépend du contrat (en ligne, formulaire, courrier) et
+            figure dans les conditions générales. La lettre recommandée avec accusé de
+            réception vous donne une preuve en cas de litige.
           </p>
           <h3>Y a-t-il une lettre type de modification de clause bénéficiaire ?</h3>
           <p>
@@ -452,30 +448,29 @@ export default function GuideModifierClauseBeneficiaire() {
           </p>
           <h3>Que se passe-t-il pour la clause après un divorce ?</h3>
           <p>
-            Cela dépend de la rédaction. « Mon conjoint » vise la personne mariée avec vous au jour
-            du décès (art. L132-8 du Code des assurances) : une fois le divorce prononcé, l'ex-époux
-            n'est plus visé, mais il l'est encore pendant la procédure. Une clause qui cite l'ex-époux
-            par son nom continue, elle, de s'appliquer tant qu'elle n'est pas modifiée. Dans les deux
-            cas, relisez et modifiez la clause sans attendre.
+            Tout dépend de la rédaction. « Mon conjoint » vise la personne mariée avec vous au
+            jour du décès (art. L132-8 du Code des assurances) : l'ex-époux est encore visé
+            pendant la procédure, il ne l'est plus une fois le divorce prononcé. S'il est cité
+            par son nom, il reste bénéficiaire tant que la clause n'est pas modifiée. Dans les
+            deux cas, relisez-la et modifiez-la sans attendre.
           </p>
           <h3>Peut-on modifier la clause bénéficiaire par testament ?</h3>
           <p>
             Oui, en rappelant les références du contrat et en révoquant expressément la clause
-            antérieure. Il est vivement recommandé d'en informer l'assureur : sinon il peut verser
-            le capital à l'ancien bénéficiaire sans recours possible.
+            antérieure. Informez-en l'assureur : sinon il peut verser le capital à l'ancien
+            bénéficiaire sans recours possible.
           </p>
           <h3>Comment faire si le bénéficiaire a accepté ?</h3>
           <p>
-            La désignation ne peut plus être modifiée sans son accord, et les rachats ou avances
-            le requièrent aussi. Il faut son accord écrit, notifié à l'assureur ; à défaut, la
-            clause ne change pas.
+            Il vous faut son accord écrit, notifié à l'assureur. Sans lui, la clause ne change
+            pas. Les rachats et les avances demandent aussi son accord.
           </p>
           <h3>La clause bénéficiaire modifiée change-t-elle la fiscalité à mon décès ?</h3>
           <p>
             Elle change la répartition, donc le calcul : l'abattement de {euros(abatt990)} de
             l'article 990 I s'applique par bénéficiaire, sur les primes versées avant 70 ans.
-            Le conjoint ou partenaire de Pacs est exonéré de droits de succession. Le résultat
-            exact dépend de votre contrat et de la date des versements.
+            Le conjoint ou partenaire de Pacs est exonéré de droits de succession. La date de
+            vos versements et le nombre de bénéficiaires déterminent le résultat.
           </p>
           <h3>Combien de temps faut-il pour que la modification soit prise en compte ?</h3>
           <p>
@@ -483,21 +478,23 @@ export default function GuideModifierClauseBeneficiaire() {
             Demandez la date d'enregistrement et conservez la confirmation.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Avant de vous lancer</h2>
           <p>
-            Modifier une clause est un geste simple si le bénéficiaire n'a pas accepté : une clause
-            complète, une voie conforme au contrat, une confirmation écrite. Les difficultés
-            viennent presque toujours de ce qu'on n'a pas vérifié : un avenant d'acceptation
-            oublié, un contrat laissé de côté, un testament non signalé. Dans l'exemple, passer à{" "}
-            {nbApres} bénéficiaires réduit le prélèvement de {euros(prelevAvant)} à{" "}
-            {euros(prelevApres)}, mais c'est la répartition voulue qui doit commander la clause,
-            pas l'économie fiscale.
+            Si personne n'a accepté la clause, la modification est simple. Les difficultés
+            viennent plutôt d'un oubli : un avenant d'acceptation signé il y a longtemps, un
+            contrat laissé de côté, un testament non signalé. Faites donc la liste de vos
+            contrats avant d'écrire à l'assureur.
           </p>
           <p>
-            Pour replacer l'assurance-vie dans votre ensemble patrimonial, le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à poser le
-            cadre général ; la <a href="/strategies/assurance-vie-retraite">page stratégie assurance-vie</a> en
-            donne la vue d'ensemble.
+            Dans notre exemple, passer à {nbApres} bénéficiaires réduit le prélèvement
+            de {euros(prelevAvant)} à {euros(prelevApres)}. Cette économie ne vaut que si la
+            nouvelle répartition est celle que vous voulez.
+          </p>
+          <p>
+            Pour voir la place de ce contrat dans votre retraite, lisez notre page
+            sur <a href="/strategies/assurance-vie-retraite">l'assurance-vie pour la
+            retraite</a> ou réservez un <a href="/bilan-retraite">bilan retraite gratuit de 15
+            minutes</a>.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
@@ -512,10 +509,9 @@ export default function GuideModifierClauseBeneficiaire() {
             <li><a href="/simulateur-retraite">Simulateur retraite : estimer son écart de revenu</a></li>
           </ul>
           <p>
-            Selon votre statut, les espaces <a href="/salaries">salariés</a>,{" "}
-            <a href="/independants">indépendants</a> et{" "}
-            <a href="/professions-liberales">professions libérales</a> replacent l'assurance-vie
-            dans votre préparation de retraite.
+            Nos autres guides sont classés par
+            statut : <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et <a href="/professions-liberales">professions
+            libérales</a>.
           </p>
 
           <h2 id="sources">Sources officielles</h2>
@@ -532,19 +528,18 @@ export default function GuideModifierClauseBeneficiaire() {
 
           <div className="note">
             <p>
-              Cette analyse est générale et ne constitue pas un conseil personnalisé : elle se
-              limite à une piste de réflexion à examiner cas par cas, avec votre assureur ou un
-              notaire. Les règles citées sont celles publiées en {maj} et peuvent évoluer. Les
-              exemples chiffrés sont des illustrations composites, sans lien avec un cas réel.
-              Les contrats d'assurance-vie en unités de compte présentent un risque de perte en
-              capital, et les performances passées ne préjugent pas des performances futures.
+              Cette analyse est générale et ne constitue pas un conseil personnalisé : faites
+              examiner votre cas par votre assureur ou un notaire. Les règles citées sont
+              celles publiées en {maj} et peuvent évoluer. Les contrats d'assurance-vie en
+              unités de compte présentent un risque de perte en capital, et les performances
+              passées ne préjugent pas des performances futures.
             </p>
           </div>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Une clause se relit avec l'ensemble de votre patrimoine, pas contrat par contrat." />
+      <CtaBanner title="Votre clause date de quelques années ? Relisons-la avec vous." />
     </>
   );
 }

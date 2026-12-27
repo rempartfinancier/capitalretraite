@@ -4,11 +4,11 @@ import { V7_PROTEGER as V7, euros } from "../../components/hypotheses.js";
 export const FAQ = [
   {
     q: "Quels risques pèsent vraiment sur une assurance-vie ?",
-    a: `Aucun placement n'est exempt de risque. Les fonds en euros reposent sur la solidité de l'assureur, qui est contrôlé par l'ACPR ; en cas de défaillance, le FGAP intervient dans la limite de ${euros(V7.fgapPlafond)} par personne et par assureur, selon le site du FGAP consulté en décembre 2026. Sur les unités de compte, la baisse de valeur n'est pas garantie.`,
+    a: `Sur les unités de compte, le risque est la baisse des marchés, que personne ne garantit. Sur les fonds en euros, tout repose sur la solidité de l'assureur, contrôlé par l'ACPR. S'il fait défaut, le FGAP intervient dans la limite de ${euros(V7.fgapPlafond)} par personne et par assureur, selon son site consulté en décembre 2026.`,
   },
   {
     q: "Que devient mon assurance-vie si l'assureur fait faillite ?",
-    a: "Le contrat ne disparaît pas du jour au lendemain : l'assureur est le débiteur, et une procédure de liquidation ou de transfert est conduite sous le contrôle de l'ACPR. Si l'assureur ne peut plus payer, le FGAP indemnise les assurés dans la limite de son plafond, sur la base de la valeur de rachat. Chaque cas dépend des décisions prises à ce moment-là.",
+    a: "Le contrat ne disparaît pas du jour au lendemain. Une procédure de liquidation, ou de transfert à un autre assureur, est conduite sous le contrôle de l'ACPR. Si l'assureur ne peut plus payer, le FGAP indemnise les assurés sur la base de la valeur de rachat, dans la limite de son plafond.",
   },
   {
     q: "Quel est le plafond de garantie du FGAP pour l'assurance-vie ?",
@@ -16,11 +16,11 @@ export const FAQ = [
   },
   {
     q: "Une assurance-vie à deux souscripteurs est-elle mieux couverte ?",
-    a: `Potentiellement, oui : le FGAP raisonne par personne, et non par contrat. Un contrat souscrit à deux peut ainsi bénéficier de deux plafonds de ${euros(V7.fgapPlafond)}, soit ${euros(2 * V7.fgapPlafond)} au total. Le gain se réduit si l'un des deux détient déjà un autre contrat chez le même assureur, puisque ce contrat consomme une partie de son plafond.`,
+    a: `Potentiellement, oui, car le FGAP raisonne par personne. Un contrat souscrit à deux peut ainsi bénéficier de deux plafonds de ${euros(V7.fgapPlafond)}, soit ${euros(2 * V7.fgapPlafond)} au total. Le gain se réduit si l'un des deux détient déjà un autre contrat chez le même assureur, puisque ce contrat consomme une partie de son plafond.`,
   },
   {
     q: "L'assurance-vie est-elle couverte si la banque fait faillite ?",
-    a: "Si le contrat a été souscrit auprès d'une banque, c'est en général l'assureur qui en est le débiteur, pas la banque. La faillite de la banque ne modifie donc pas le contrat. C'est la situation de l'assureur qui compte : la garantie applicable est celle du FGAP, et non celle des dépôts du FGDR.",
+    a: "La faillite de la banque ne modifie pas le contrat : même souscrit au guichet, il est en général dû par un assureur. C'est la situation de cet assureur qui compte. La garantie applicable est alors celle du FGAP, la garantie des dépôts du FGDR ne jouant pas pour l'assurance-vie.",
   },
   {
     q: "Une assurance-vie luxembourgeoise est-elle couverte par le FGAP ?",
@@ -32,6 +32,6 @@ export const FAQ = [
   },
   {
     q: "Les unités de compte sont-elles garanties en cas de faillite ?",
-    a: "Elles entrent dans l'indemnisation, mais à leur valeur du jour où le contrat prend fin : si les marchés ont baissé avant, c'est cette valeur réduite qui sert de base, dans la limite du plafond. Le FGAP compense l'incapacité de l'assureur à payer, jamais une perte de marché, qui reste un risque de perte en capital.",
+    a: "Elles entrent dans l'indemnisation, mais à leur valeur du jour où le contrat prend fin : si les marchés ont baissé avant, c'est cette valeur réduite qui sert de base, dans la limite du plafond. Le FGAP compense l'incapacité de l'assureur à payer. Une perte due aux marchés reste à votre charge.",
   },
 ];

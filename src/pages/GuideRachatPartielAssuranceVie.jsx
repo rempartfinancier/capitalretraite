@@ -142,11 +142,11 @@ export default function GuideRachatPartielAssuranceVie() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · Assurance-vie et décaissement</span>
+          <span className="eyebrow">Guide pratique · Assurance-vie</span>
           <h1>Rachat partiel d'assurance-vie : comment est-il imposé ?</h1>
           <p className="sub">
-            Part de gains, avant et après {duree} ans, abattement, prélèvements sociaux : la
-            mécanique et trois cas chiffrés. Mis à jour le {AV_RACHAT.maj}.
+            Part de gains, avant et après {duree} ans, abattement, prélèvements sociaux : la règle et
+            trois cas chiffrés. Mis à jour le {AV_RACHAT.maj}.
           </p>
         </div>
       </section>
@@ -154,10 +154,10 @@ export default function GuideRachatPartielAssuranceVie() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> un rachat partiel d'assurance-vie n'est imposé que sur
-              sa part de gains, jamais sur le capital que vous récupérez. Cette part se calcule
-              ainsi : rachat × gains du contrat ÷ valeur du contrat. Exemple illustratif : un
-              rachat de {euros(c1.rachat)} sur un contrat de {euros(c1.valeurContrat)} dont{" "}
+              <strong>L'essentiel :</strong> lors d'un rachat partiel, seule la part de gains est imposée.
+              Le capital que vous récupérez ne l'est jamais. Cette part se calcule ainsi : rachat ×
+              gains du contrat ÷ valeur du contrat. Par exemple, un rachat de {euros(c1.rachat)} sur
+              un contrat de {euros(c1.valeurContrat)} dont{" "}
               {euros(c1.gainsContrat)} de gains contient {euros(c1.gains)} de gains imposables. En
               2026, ces gains supportent {pct(tauxPS)} de prélèvements sociaux, plus l'impôt sur le
               revenu : {pct(tauxIR)} avant {duree} ans, {pct(tauxReduit)} après {duree} ans au-delà
@@ -172,40 +172,38 @@ export default function GuideRachatPartielAssuranceVie() {
               <li><a href="#part-de-gains">Comment calculer la part de gains d'un rachat partiel d'assurance-vie ?</a></li>
               <li><a href="#tableau">Quel impôt sur un rachat d'assurance-vie avant et après {duree} ans ?</a></li>
               <li><a href="#exemples">Combien d'impôt sur un rachat partiel ? Trois cas chiffrés</a></li>
-              <li><a href="#grille">Quel pourcentage du rachat part réellement en impôt ?</a></li>
+              <li><a href="#grille">Quel pourcentage du rachat part en impôt ?</a></li>
               <li><a href="#prelevement">Comment l'impôt est-il prélevé puis régularisé ?</a></li>
               <li><a href="#150000">Que change le seuil de {euros(seuil)} de primes versées ?</a></li>
               <li><a href="#avant-2017">Et pour les versements effectués avant le {AV_RACHAT.datePivotPrimes} ?</a></li>
               <li><a href="#erreurs">Quelles erreurs faussent le calcul d'un rachat partiel ?</a></li>
               <li><a href="#checklist">Que vérifier avant de demander un rachat partiel ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">À retenir avant de retirer</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Le moment où l'on commence à puiser dans son assurance-vie est souvent celui où l'on
-            découvre que l'on n'a jamais vraiment compris sa fiscalité. On a entendu « après huit
-            ans, c'est exonéré », on a lu « 30 % de taxes », et l'on se retrouve devant un
-            formulaire de rachat sans savoir si retirer {euros(c1.rachat)} coûtera{" "}
-            {euros(c1TotalAvant)} ou {euros(de(c1.rachat, tauxGlobalAvant))}. L'écart entre les
-            deux n'est pas un détail : il tient entièrement à une notion que les relevés
-            n'expliquent presque jamais, la part de gains.
+            On découvre souvent la fiscalité de son assurance-vie le jour où l'on veut y puiser. On a
+            entendu « après huit ans, c'est exonéré », on a lu « 30 % de taxes », et l'on se retrouve
+            devant un formulaire de rachat sans savoir si retirer {euros(c1.rachat)} coûtera{" "}
+            {euros(c1TotalAvant)} ou {euros(de(c1.rachat, tauxGlobalAvant))}. Tout l'écart vient d'une
+            notion que les relevés n'expliquent presque jamais, la part de gains.
           </p>
           <p>
-            Prenons un profil illustratif, sans lien avec un cas réel : une cadre de 63 ans qui
-            prépare son départ et veut compléter sa pension par des retraits réguliers sur un
-            contrat ouvert il y a une dizaine d'années. Sa question n'est pas « combien rapporte
-            mon contrat ? » mais « sur ce que je retire, combien me reste-t-il vraiment ? ».
+            Imaginons une cadre de 63 ans (profil illustratif, sans lien avec un cas réel) qui prépare son
+            départ et veut compléter sa pension par des retraits réguliers sur un contrat ouvert il y a
+            une dizaine d'années. Elle veut savoir une chose : sur ce qu'elle retire, combien lui
+            restera-t-il ?
           </p>
           <p>
             Un rachat partiel est un retrait d'une partie de l'épargne d'un contrat
             d'assurance-vie, qui reste ouvert et conserve sa date de souscription. Ce guide décrit
-            la règle en vigueur au {AV_RACHAT.maj} : la formule de la part de gains, le tableau
-            d'imposition avant et après {duree} ans, puis trois cas chiffrés que vous pouvez
-            refaire avec vos propres montants. Il ne dit pas s'il faut racheter, ni combien : cela
-            dépend de votre situation d'ensemble.
+            la règle en vigueur au {AV_RACHAT.maj}, avec le calcul de la part de gains, les taux avant
+            et après {duree} ans et trois cas que vous pouvez refaire avec vos propres montants. Il ne
+            dit pas s'il faut racheter, ni combien : cela dépend de vos autres revenus, de vos besoins
+            et du temps pendant lequel ce capital doit durer.
           </p>
 
           <h2 id="part-de-gains">Comment calculer la part de gains d'un rachat partiel d'assurance-vie ?</h2>
@@ -218,9 +216,8 @@ export default function GuideRachatPartielAssuranceVie() {
           </p>
           <p>
             L'administration fiscale formule la même règle dans l'autre sens (BOFiP,
-            BOI-RPPM-RCM-20-10-20-50, § 80) : le produit imposable est égal au montant du rachat,
-            diminué des primes versées retenues au prorata du rachat sur la valeur totale du
-            contrat. Les deux écritures donnent le même résultat.
+            BOI-RPPM-RCM-20-10-20-50, § 80) : du montant du rachat, on retire les primes versées,
+            au prorata du rachat sur la valeur totale du contrat. Le résultat est identique.
           </p>
           <div className="table-scroll">
             <table>
@@ -266,14 +263,16 @@ export default function GuideRachatPartielAssuranceVie() {
             </table>
           </div>
           <p>
-            Trois précisions évitent la plupart des contresens. D'abord, le calcul se fait au
-            niveau du contrat entier, pas support par support : retirer sur le fonds en euros d'un
-            contrat multisupport ne permet pas de « laisser » les gains des unités de compte de
-            côté. Ensuite, chaque rachat réduit le stock de versements non remboursés : après le
-            rachat de l'exemple, le contrat vaut {euros(c1ValeurApres)} pour{" "}
+            Le calcul se fait au niveau du contrat entier, pas support par support. Retirer sur le fonds
+            en euros d'un contrat multisupport ne permet donc pas de « laisser » de côté les gains des
+            unités de compte.
+          </p>
+          <p>
+            Chaque rachat réduit aussi le stock de versements non remboursés. Après celui de l'exemple,
+            le contrat vaut {euros(c1ValeurApres)} pour{" "}
             {euros(c1PrimesApres)} de versements restants, et c'est sur cette nouvelle base que se
-            calculera le rachat suivant. Enfin, un contrat dont la valeur est inférieure aux
-            versements ne dégage aucun gain : le rachat n'est alors pas imposé.
+            calculera le rachat suivant. Enfin, si le contrat vaut moins que les versements, il n'y a
+            aucun gain et le rachat n'est pas imposé.
           </p>
 
           <h2 id="tableau">Quel impôt sur un rachat d'assurance-vie avant et après {duree} ans ?</h2>
@@ -285,9 +284,9 @@ export default function GuideRachatPartielAssuranceVie() {
             {pct(tauxPS)} de prélèvements sociaux, sans abattement.
           </p>
           <p>
-            L'ancienneté retenue est celle du contrat, comptée depuis sa souscription, et non
-            celle de chaque versement : un versement fait la neuvième année profite immédiatement
-            du régime des contrats de plus de {duree} ans.
+            Seule compte l'ancienneté du contrat, depuis sa souscription, et non celle de chaque
+            versement. Une somme versée la neuvième année profite immédiatement du régime des
+            contrats de plus de {duree} ans.
           </p>
           <div className="table-scroll">
             <table>
@@ -342,12 +341,13 @@ export default function GuideRachatPartielAssuranceVie() {
           </div>
           <p>
             Source : Service-Public.gouv.fr, fiche F22414 (vérifiée le 15 avril 2026), et BOFiP.
-            Le taux de {pct(tauxPS)} mérite une attention particulière en 2026 : depuis le 1er
-            janvier 2026, les prélèvements sociaux sont passés à {pct(tauxPSAutres)} sur la
-            plupart des revenus du capital, mais les produits des contrats d'assurance-vie font
+          </p>
+          <p>
+            Attention au taux des prélèvements sociaux. Depuis le 1er janvier 2026, ils sont passés
+            à {pct(tauxPSAutres)} sur la plupart des revenus du capital, mais l'assurance-vie fait
             partie des exceptions restées à {pct(tauxPS)} (impots.gouv.fr, page « Les revenus
-            mobiliers », mise à jour du 8 avril 2026) ; le code de la sécurité sociale maintient
-            en effet la CSG à 9,2 % sur ces produits (art. L. 136-8, IV, 4°, version en vigueur
+            mobiliers », mise à jour du 8 avril 2026). Le code de la sécurité sociale maintient en
+            effet la CSG à 9,2 % sur ces produits (art. L. 136-8, IV, 4°, version en vigueur
             depuis le 27 juin 2026). Le « prélèvement forfaitaire unique » d'un
             rachat d'assurance-vie de moins de {duree} ans est donc de {pct(tauxGlobalAvant)}, et
             non de {pct(r2(tauxIR + tauxPSAutres))} comme pour des dividendes ou un compte-titres.
@@ -363,29 +363,27 @@ export default function GuideRachatPartielAssuranceVie() {
             </p>
           </div>
           <p>
-            Certains rachats sont exonérés d'impôt sur le revenu sur leur part de gains : selon
-            la fiche F22414 de Service-Public.gouv.fr, lorsqu'ils font suite au licenciement, à
-            la mise à la retraite anticipée, à une invalidité de 2e ou 3e catégorie ou à la
-            liquidation judiciaire de l'activité non salariée du souscripteur ou de son conjoint
-            ou partenaire de Pacs, et interviennent avant la fin de l'année qui suit
-            l'événement.
+            Certains rachats échappent à l'impôt sur le revenu sur leur part de gains, selon la fiche
+            F22414 de Service-Public.gouv.fr. Ce sont ceux qui font suite au licenciement, à la mise à
+            la retraite anticipée, à une invalidité de 2e ou 3e catégorie ou à la liquidation
+            judiciaire de l'activité non salariée du souscripteur ou de son conjoint ou partenaire de
+            Pacs. Ils doivent intervenir avant la fin de l'année qui suit l'événement.
           </p>
 
           <h2 id="exemples">Combien d'impôt sur un rachat partiel ? Trois cas chiffrés</h2>
           <p>
-            Sur les trois cas ci-dessous, la fiscalité totale représente entre{" "}
+            Dans ces trois cas, l'impôt et les prélèvements sociaux représentent entre{" "}
             {pct(r2((c1.ps / c1.rachat) * 100))} et {pct(r2((c2TotalSeul / c2.rachat) * 100))} du
-            montant retiré, très loin des {pct(tauxGlobalAvant)} que l'on applique parfois, à
+            montant retiré. On est loin des {pct(tauxGlobalAvant)} que l'on applique parfois, à
             tort, à l'ensemble du rachat.
           </p>
           <div className="note">
             <p>
-              Les montants, la part de gains et la situation familiale de ces cas sont fournis à
-              titre illustratif. Ils supposent des versements tous postérieurs au{" "}
+              Les montants, la part de gains et la situation familiale sont illustratifs. Nous
+              supposons des versements tous postérieurs au{" "}
               {AV_RACHAT.datePivotPrimes}, l'imposition au taux forfaitaire (sans option pour le
-              barème), un seul rachat dans l'année et aucun prélèvement social déjà acquitté. Ils
-              ne constituent ni une préconisation de montant ni une garantie, et doivent être
-              adaptés à votre situation.
+              barème), un seul rachat dans l'année et aucun prélèvement social déjà acquitté. Ces
+              montants ne sont pas une recommandation de retrait.
             </p>
           </div>
 
@@ -451,8 +449,8 @@ export default function GuideRachatPartielAssuranceVie() {
           <p>
             Après {duree} ans, l'assureur retient tout de même un acompte de {pct(tauxReduit)} sur
             les gains, soit {eur(c1AcompteApres)} ici, car il ne connaît pas vos autres rachats de
-            l'année. Les gains étant inférieurs à l'abattement, cet acompte est restitué par
-            l'administration fiscale après la déclaration de revenus.
+            l'année. Comme les gains sont inférieurs à l'abattement, l'administration fiscale vous
+            restitue cet acompte après la déclaration de revenus.
           </p>
 
           <h3>Cas 2 : {euros(c2.rachat)} rachetés sur un contrat de plus de {duree} ans de {euros(c2.valeurContrat)}</h3>
@@ -510,11 +508,11 @@ export default function GuideRachatPartielAssuranceVie() {
             </table>
           </div>
           <p>
-            L'acompte retenu par l'assureur au moment du rachat est de {eur(c2Acompte)} (
-            {pct(tauxReduit)} de {eur(c2.gains)}) dans les deux situations ; la différence avec
-            l'impôt réellement dû est restituée l'année suivante. On voit aussi que, dans ce cas,
-            les prélèvements sociaux pèsent bien plus lourd que l'impôt sur le revenu : c'est la
-            règle dès que l'abattement absorbe l'essentiel des gains.
+            Dans les deux situations, l'assureur retient au moment du rachat un acompte
+            de {eur(c2Acompte)} ({pct(tauxReduit)} de {eur(c2.gains)}). La différence avec l'impôt dû
+            est restituée l'année suivante. Notez aussi que les prélèvements sociaux pèsent ici bien
+            plus lourd que l'impôt sur le revenu : c'est toujours le cas quand l'abattement absorbe la
+            plus grande partie des gains.
           </p>
 
           <h3>Cas 3 : plus de {euros(seuil)} de versements, {euros(c3.rachat)} rachetés</h3>
@@ -569,12 +567,11 @@ export default function GuideRachatPartielAssuranceVie() {
             que fixe le BOFiP (BOI-RPPM-RCM-20-10-20-50, § 288).
           </p>
 
-          <h2 id="grille">Quel pourcentage du rachat part réellement en impôt ?</h2>
+          <h2 id="grille">Quel pourcentage du rachat part en impôt ?</h2>
           <p>
-            Le poids de la fiscalité sur un rachat est égal à la part de gains du contrat
-            multipliée par le taux applicable : avec {pct(grille[1].part)} de gains, un rachat
-            avant {duree} ans supporte {pct(grille[1].avant)} de fiscalité, pas{" "}
-            {pct(tauxGlobalAvant)}. Plus un contrat est ancien et a progressé, plus chaque euro
+            Multipliez la part de gains du contrat par le taux applicable. Avec {pct(grille[1].part)} de
+            gains, un rachat avant {duree} ans supporte {pct(grille[1].avant)} de fiscalité, et
+            non {pct(tauxGlobalAvant)}. Plus un contrat est ancien et a progressé, plus chaque euro
             retiré contient de gains.
           </p>
           <div className="table-scroll">
@@ -602,12 +599,11 @@ export default function GuideRachatPartielAssuranceVie() {
             </table>
           </div>
           <p>
-            Les deux dernières colonnes se lisent comme un repère mécanique (abattement ÷ part de
-            gains), calculé pour un contrat de plus de {duree} ans et pour l'ensemble des rachats
-            d'une même année civile, tous contrats confondus. Ce n'est pas un montant à retirer :
-            le bon niveau de retrait dépend d'abord de vos besoins, de vos autres revenus et de la
-            durée sur laquelle le capital doit tenir. Sous ce repère, l'impôt sur le revenu est
-            nul, mais les prélèvements sociaux restent dus.
+            Les deux dernières colonnes divisent l'abattement par la part de gains, pour un contrat de
+            plus de {duree} ans et pour l'ensemble des rachats d'une même année civile, tous contrats
+            confondus. Sous ce montant, l'impôt sur le revenu est nul, mais les prélèvements sociaux
+            restent dus. Ne le prenez pas pour un objectif de retrait : partez d'abord de vos besoins,
+            de vos autres revenus et de la durée sur laquelle le capital doit tenir.
           </p>
 
           <h2 id="prelevement">Comment l'impôt est-il prélevé puis régularisé ?</h2>
@@ -642,13 +638,13 @@ export default function GuideRachatPartielAssuranceVie() {
             </li>
           </ol>
           <p>
-            Il est possible d'être dispensé de l'acompte si le revenu fiscal de référence de
+            Vous pouvez être dispensé de l'acompte si le revenu fiscal de référence de
             l'avant-dernière année est inférieur à {euros(AV_RACHAT.rfrDispenseAcompteSeul)} pour
             une personne seule ou à {euros(AV_RACHAT.rfrDispenseAcompteCouple)} pour un couple
             soumis à imposition commune. La demande doit parvenir à l'établissement au plus tard
             le {AV_RACHAT.dateLimiteDemandeDispense} de l'année qui précède le rachat
-            (Service-Public.gouv.fr, fiche F22414). La dispense ne supprime pas l'impôt : elle
-            évite seulement de l'avancer.
+            (Service-Public.gouv.fr, fiche F22414). L'impôt reste dû : vous évitez seulement de
+            l'avancer.
           </p>
 
           <h2 id="150000">Que change le seuil de {euros(seuil)} de primes versées ?</h2>
@@ -730,16 +726,16 @@ export default function GuideRachatPartielAssuranceVie() {
           <p>
             Un contrat alimenté avant et après cette date contient donc deux compartiments, et
             chaque rachat puise dans les deux. L'abattement s'impute d'abord sur les gains des
-            versements les plus anciens, puis sur ceux des versements récents. C'est l'assureur
-            qui tient cette comptabilité : le détail figure sur l'IFU et peut lui être demandé
-            avant le rachat. Les contrats souscrits avant le 26 septembre 1997 obéissent en outre
-            à des règles particulières, décrites dans la fiche F22414.
+            versements les plus anciens, puis sur ceux des versements récents. L'assureur tient cette
+            comptabilité : le détail figure sur l'IFU et vous pouvez le lui demander avant le rachat.
+            Les contrats souscrits avant le 26 septembre 1997 obéissent en outre à des règles
+            particulières, décrites dans la fiche F22414.
           </p>
 
           <h2 id="erreurs">Quelles erreurs faussent le calcul d'un rachat partiel ?</h2>
           <p>
-            Les erreurs les plus fréquentes viennent d'une confusion entre le montant retiré et la
-            part de gains, et entre l'acompte prélevé et l'impôt final.
+            La plupart viennent d'une confusion entre le montant retiré et la part de gains, ou entre
+            l'acompte prélevé et l'impôt final.
           </p>
           <ul>
             <li>
@@ -758,8 +754,8 @@ export default function GuideRachatPartielAssuranceVie() {
             </li>
             <li>
               <strong>Prendre l'acompte pour l'impôt définitif.</strong> Après {duree} ans,
-              l'assureur retient {pct(tauxReduit)} avant abattement ; le trop-versé revient à
-              l'été suivant, ce qui crée un décalage de trésorerie.
+              l'assureur retient {pct(tauxReduit)} avant abattement. Le trop-versé ne vous revient
+              qu'à l'été suivant : prévoyez ce décalage dans votre budget.
             </li>
             <li>
               <strong>Opter pour le barème à cause du seul rachat.</strong> L'option est globale
@@ -779,8 +775,8 @@ export default function GuideRachatPartielAssuranceVie() {
 
           <h2 id="checklist">Que vérifier avant de demander un rachat partiel ?</h2>
           <p>
-            Six informations suffisent pour estimer, avant de signer, ce qu'un rachat laissera
-            réellement sur votre compte.
+            Avec six informations, vous pouvez estimer avant de signer ce qu'un rachat laissera sur votre
+            compte.
           </p>
           <ol>
             <li>La date de souscription du contrat : moins de {duree} ans, ou {duree} ans et plus.</li>
@@ -827,8 +823,8 @@ export default function GuideRachatPartielAssuranceVie() {
 
           <h3>L'abattement de {euros(abattementSeul)} s'applique-t-il au montant retiré ou aux gains ?</h3>
           <p>
-            Aux gains. C'est la raison pour laquelle un rachat bien supérieur à{" "}
-            {euros(abattementSeul)} peut ne supporter aucun impôt sur le revenu : dans le cas 1,
+            Aux gains. Un rachat bien supérieur à{" "}
+            {euros(abattementSeul)} peut donc ne supporter aucun impôt sur le revenu : dans le cas 1,
             un rachat de {euros(c1.rachat)} ne contient que {euros(c1.gains)} de gains.
           </p>
 
@@ -846,17 +842,16 @@ export default function GuideRachatPartielAssuranceVie() {
           <p>
             Oui, pour sa part de gains. L'assureur la communique à l'administration et vous envoie
             un imprimé fiscal unique ; les montants sont en principe préremplis dans la
-            déclaration de l'année suivante. Il vous revient de les vérifier, même lorsque
-            l'abattement annule l'impôt.
+            déclaration de l'année suivante. Vérifiez-les, même lorsque l'abattement annule l'impôt.
           </p>
 
           <h3>Vaut-il mieux le taux forfaitaire ou le barème progressif ?</h3>
           <p>
-            Il n'existe pas de réponse générale. Le barème peut être plus léger pour un foyer non
+            Tout dépend de votre taux marginal. Le barème peut être plus léger pour un foyer non
             imposable ou faiblement imposé, le taux forfaitaire pour un foyer dont le taux
             marginal dépasse {pct(tauxIR)} (ou {pct(tauxReduit)} après {duree} ans). Comme
             l'option pour le barème vaut pour tous les revenus mobiliers et plus-values de
-            l'année, la comparaison se fait sur l'ensemble de la déclaration.
+            l'année, faites la comparaison sur l'ensemble de la déclaration.
           </p>
 
           <h3>Que se passe-t-il si mon contrat est en perte ?</h3>
@@ -874,50 +869,46 @@ export default function GuideRachatPartielAssuranceVie() {
             l'abattement s'apprécie sur le total des gains retirés dans l'année civile.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">À retenir avant de retirer</h2>
           <p>
-            La fiscalité d'un rachat partiel se résume à une multiplication : montant retiré ×
-            part de gains du contrat × taux applicable. Une fois la part de gains connue, la
-            plupart des idées reçues tombent : ni « {pct(tauxGlobalAvant)} de taxes » sur ce que
-            l'on retire, ni exonération totale après {duree} ans, mais un coût qui, dans les trois
-            cas illustratifs de ce guide, reste compris entre{" "}
-            {pct(r2((c1.ps / c1.rachat) * 100))} et {pct(r2((c2TotalSeul / c2.rachat) * 100))} du
-            rachat.
+            L'impôt d'un rachat partiel tient en une multiplication : montant retiré × part de gains du
+            contrat × taux applicable. On n'est ni aux « {pct(tauxGlobalAvant)} de taxes » sur tout ce
+            que l'on retire, ni à l'exonération totale après {duree} ans.
           </p>
           <p>
-            Ne pas faire ce calcul a un coût précis. On peut retarder un retrait utile par crainte
-            d'un impôt largement surestimé, concentrer sur une seule année des gains qu'un
-            abattement non reportable aurait pu absorber sur plusieurs, ou découvrir à l'été
-            suivant un revenu fiscal de référence plus élevé que prévu.
+            Faites ce calcul avant chaque retrait. Sans lui, on retarde parfois un retrait utile par
+            crainte d'un impôt largement surestimé, ou l'on concentre sur une seule année des gains
+            qu'un abattement non reportable aurait pu absorber sur plusieurs. On peut aussi découvrir à
+            l'été suivant un revenu fiscal de référence plus élevé que prévu.
           </p>
           <p>
-            La suite logique dépend de votre question. Si vous détenez aussi un PER ou un PEA,{" "}
+            Si vous détenez aussi un PER ou un PEA,{" "}
             <a href="/guide/ordre-de-decaissement-retraite">
               notre guide sur l'ordre de décaissement
             </a>{" "}
-            explique par quelle enveloppe commencer, ce que le présent calcul ne dit pas. Si vous
-            hésitez entre des retraits et un revenu garanti à vie,{" "}
+            explique par lequel commencer. Si vous hésitez entre des retraits et un revenu garanti à
+            vie, lisez{" "}
             <a href="/guide/rente-viagere-ou-retraits-programmes">
               le comparatif rente viagère ou retraits programmés
-            </a>{" "}
-            met les deux logiques côte à côte. Et pour replacer le contrat dans une stratégie
-            complète (supports, rachats programmés, transmission),{" "}
+            </a>
+            . Et pour tout ce qui touche au contrat lui-même (supports, rachats programmés,
+            transmission), voyez{" "}
             <a href="/strategies/assurance-vie-retraite">
               notre page consacrée à l'assurance-vie pour la retraite
-            </a>{" "}
-            en donne la vue d'ensemble.
+            </a>
+            .
           </p>
           <p>
-            Si vous souhaitez situer ces mécanismes dans votre trajectoire de retraite (pension
-            attendue, épargne existante, rythme de retraits envisagé), le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à poser ce
-            cadre général avant toute décision. Le <a href="/simulateur-retraite">simulateur de retraite</a>{" "}
-            donne un premier ordre de grandeur de pension, et la page{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> replace
-            l'assurance-vie parmi les autres enveloppes. Selon votre statut, les espaces{" "}
+            Vous pouvez aussi nous en parler : le{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet de faire le point
+            sur votre pension attendue, votre épargne et le rythme de retraits envisagé.
+            Le <a href="/simulateur-retraite">simulateur de retraite</a>{" "}
+            donne une première estimation de pension, et la page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> situe
+            l'assurance-vie parmi les autres placements. Selon votre statut, les espaces{" "}
             <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
-            <a href="/professions-liberales">professions libérales</a> détaillent les revenus de
-            remplacement à anticiper avant de racheter.
+            <a href="/professions-liberales">professions libérales</a> détaillent la pension sur
+            laquelle vous pouvez compter avant de racheter.
           </p>
 
           <h2 id="sources">Sources officielles</h2>
@@ -947,7 +938,7 @@ export default function GuideRachatPartielAssuranceVie() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="L'impôt d'un rachat se calcule. Le bon rythme de retraits se construit." />
+      <CtaBanner title="Combien retirer de votre assurance-vie, et à quel rythme ? Parlons-en." />
     </>
   );
 }

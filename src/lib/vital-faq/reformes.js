@@ -9,7 +9,7 @@ const annees = V8_REFORMES.jalons.map((j) => j.annee);
 export const FAQ = [
   {
     q: "Quelles sont les grandes réformes des retraites depuis 1993 ?",
-    a: `Les repères législatifs sont ${annees.slice(0, -1).join(", ")} puis la suspension de ${annees.at(-1)}. Ils ont porté sur la durée d'assurance, le mode de calcul du salaire de référence, l'âge légal (de ${rep.ageLegal.avant2010} à ${rep.ageLegal.apres2010} ans en 2010) et, en 2023, son relèvement progressif vers ${rep.ageLegal.cibleLoi2023} ans.`,
+    a: `Les grandes dates sont ${annees.slice(0, -1).join(", ")}, puis la suspension de ${annees.at(-1)}. Ces textes ont modifié la durée d'assurance, le mode de calcul du salaire de référence, l'âge légal (de ${rep.ageLegal.avant2010} à ${rep.ageLegal.apres2010} ans en 2010) et, en 2023, son relèvement progressif vers ${rep.ageLegal.cibleLoi2023} ans.`,
   },
   {
     q: "La réforme des retraites de 2023 est-elle abrogée ?",
@@ -25,7 +25,7 @@ export const FAQ = [
   },
   {
     q: "Que dit le COR de l'effet des réformes sur l'équilibre du système ?",
-    a: `Dans son rapport de ${V5_COR.millesime}, qui intègre la loi de 2023 et la suspension, le COR projette un déficit de ${dec(Math.abs(V5_COR.soldeProjetePtPib[2030]))} point de PIB en 2030 et de ${dec(Math.abs(V5_COR.soldeProjetePtPib[2070]))} points en 2070 (scénario de référence). Ce sont des projections sous hypothèses, non des prévisions.`,
+    a: `Dans son rapport de ${V5_COR.millesime}, qui intègre la loi de 2023 et la suspension, le COR projette un déficit de ${dec(Math.abs(V5_COR.soldeProjetePtPib[2030]))} point de PIB en 2030 et de ${dec(Math.abs(V5_COR.soldeProjetePtPib[2070]))} points en 2070 (scénario de référence). Ces chiffres reposent sur des hypothèses et sont révisés chaque année.`,
   },
   {
     q: "Combien coûte la suspension de la réforme décidée pour 2026 ?",
@@ -37,6 +37,6 @@ export const FAQ = [
   },
   {
     q: "Faut-il épargner pour la retraite si les règles changent souvent ?",
-    a: `Les changements de règles rendent le niveau futur de la pension incertain, sans dire dans quel sens. Une piste de réflexion est de ne pas dépendre d'une seule source de revenus et de tester plusieurs hypothèses dans un simulateur. Aucune solution ne supprime l'incertitude, y compris l'épargne personnelle.`,
+    a: `Si votre budget le permet, une épargne personnelle évite de dépendre d'une seule source de revenus. Testez plusieurs hypothèses dans un simulateur, dont un départ plus tardif. L'épargne ne supprime pas l'incertitude : elle peut perdre de la valeur, et sa fiscalité peut changer aussi.`,
   },
 ];

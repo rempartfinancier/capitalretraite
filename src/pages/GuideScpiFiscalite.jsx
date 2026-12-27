@@ -107,7 +107,7 @@ export default function GuideScpiFiscalite() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Immobilier · SCPI · fiscalité</span>
+          <span className="eyebrow">SCPI</span>
           <h1>Fiscalité des SCPI : revenus fonciers, revenus étrangers, plus-values et IFI</h1>
           <p className="sub">
             Ce qui se déclare, à quel taux et à quel moment quand on détient des parts de SCPI en
@@ -127,36 +127,33 @@ export default function GuideScpiFiscalite() {
               la revente, la plus-value suit le régime des plus-values immobilières :{" "}
               {pct(F.pvIR)} d'impôt, moins des abattements qui conduisent à l'exonération d'impôt
               après {F.pvExonerationIRAnnees} ans et de prélèvements sociaux après{" "}
-              {F.pvExonerationPSAnnees} ans. Enfin, les parts entrent dans l'IFI au-delà d'un
-              seuil de patrimoine immobilier net de {euros(F.ifiSeuilAssujettissement)}.
+              {F.pvExonerationPSAnnees} ans. Les parts comptent aussi dans l'IFI si votre patrimoine
+              immobilier net dépasse {euros(F.ifiSeuilAssujettissement)}.
             </p>
           </div>
 
           <p>
-            Beaucoup de souscripteurs découvrent la fiscalité de leurs SCPI au moment de remplir
-            leur première déclaration : un relevé de plusieurs pages, des lignes « France » et «
-            étranger », des cases à reporter. Rien d'insurmontable, mais mieux vaut en connaître la
-            logique avant de souscrire, car c'est elle qui sépare le revenu brut annoncé du revenu
-            réellement disponible.
+            La fiscalité des SCPI se découvre souvent au moment de la première déclaration : un relevé de
+            plusieurs pages, des lignes « France » et « étranger », des cases à reporter. Mieux vaut
+            la comprendre avant de souscrire, parce qu'elle fait la différence entre le revenu
+            annoncé et celui qui vous reste.
           </p>
           <p>
-            Prenons une situation illustrative et composite, sans lien avec un cas réel : Marc et
-            Hélène, 58 ans, imposés dans la tranche à {E.tmi} %, détiennent des parts de SCPI en
-            direct, achetées il y a plusieurs années. Leur société de gestion leur envoie chaque
-            printemps un relevé fiscal. Que doivent-ils en faire ? Quelle part du revenu reste après
-            impôt ? Et si un jour ils revendent ?
+            Prenons un exemple fictif. Marc et Hélène, 58 ans, imposés dans la tranche à {E.tmi} %,
+            détiennent des parts de SCPI en direct, achetées il y a plusieurs années. Chaque
+            printemps, leur société de gestion leur envoie un relevé fiscal. Ils veulent savoir quoi
+            en faire, ce qu'il leur reste après impôt et ce qu'ils paieraient s'ils revendaient.
           </p>
           <p>
-            Cet article répond uniquement à la question fiscale. Le fonctionnement des SCPI, leurs
-            frais et leurs risques sont traités dans notre guide{" "}
-            <a href="/guide/scpi-preparer-sa-retraite">SCPI pour préparer sa retraite</a> ; le choix
-            entre détention directe, assurance-vie et PER dans{" "}
+            Nous ne parlons ici que d'impôt. Pour le fonctionnement des SCPI, leurs frais et leurs
+            risques, lisez notre guide{" "}
+            <a href="/guide/scpi-preparer-sa-retraite">SCPI pour préparer sa retraite</a>. Pour
+            choisir entre détention directe, assurance-vie et PER, voyez{" "}
             <a href="/guide/scpi-assurance-vie-ou-per">SCPI en direct, en assurance-vie ou en PER</a>.
-            Les règles décrites sont celles publiées au {IMMO.maj} ; la fiscalité personnelle varie
-            d'un foyer à l'autre. Pour situer la SCPI parmi les autres briques d'une{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>, voir aussi nos
-            espaces dédiés aux <a href="/professions-liberales">professions libérales</a>, aux{" "}
-            <a href="/independants">indépendants</a> et aux <a href="/salaries">salariés</a>.
+            Nous avons aussi un guide de la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> et des espaces
+            pour les <a href="/professions-liberales">professions libérales</a>, les{" "}
+            <a href="/independants">indépendants</a> et les <a href="/salaries">salariés</a>.
           </p>
 
           <div className="sommaire">
@@ -173,44 +170,41 @@ export default function GuideScpiFiscalite() {
               <li><a href="#declaration">Que déclarer, quand et sur quels formulaires ?</a></li>
               <li><a href="#synthese-tableau">Tableau de synthèse : type de revenu, régime, taux</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Ce qu'il faut en retenir avant de souscrire</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <h2 id="revenus-fonciers">Comment sont imposés les revenus fonciers d'une SCPI ?</h2>
           <p>
-            Une SCPI (société civile de placement immobilier) est une société transparente : ce
-            sont les associés, c'est-à-dire vous, qui sont imposés sur la quote-part de revenus
-            correspondant à leurs parts, qu'elle soit ou non distribuée en totalité. La partie
-            issue des loyers français est un revenu foncier. Elle s'ajoute à vos autres revenus
-            et suit le barème progressif de l'impôt sur le revenu ; s'y ajoutent les prélèvements
-            sociaux, au taux de {pct(PS_FONCIER)} d'après la fiche F2329 de Service-Public.
+            Une SCPI (société civile de placement immobilier) est fiscalement transparente. L'impôt est
+            à la charge des associés, donc à la vôtre, sur la quote-part de revenus correspondant à
+            vos parts, qu'elle soit ou non distribuée en totalité. La partie issue des loyers
+            français est un revenu foncier. Elle s'ajoute à vos autres revenus et suit le barème
+            progressif de l'impôt sur le revenu, plus les prélèvements sociaux, au taux de {pct(PS_FONCIER)} d'après la fiche F2329 de Service-Public.
           </p>
           <p>
-            Côté régime, le micro-foncier (abattement forfaitaire de {pct(F.microFoncierAbattement)}{" "}
+            Le micro-foncier (abattement forfaitaire de {pct(F.microFoncierAbattement)}{" "}
             pour des recettes brutes inférieures à {euros(F.microFoncierPlafond)}) n'est pas
             ouvert à tous : il est exclu notamment si le foyer détient des parts de SCPI ouvrant
             droit à la déduction d'amortissement de l'article 31 bis du CGI (SCPI « Robien » ou
             « Borloo »), et le simulateur officiel l'écarte lorsque les seuls revenus fonciers
-            proviennent de sociétés immobilières. Beaucoup de souscripteurs relèvent donc du
-            régime réel : le revenu net est calculé par la société de gestion et reporté sur la
-            déclaration 2044. Si vous louez aussi un bien en direct, la situation est mixte : à
-            faire confirmer par l'administration.
+            proviennent de sociétés immobilières. Beaucoup de souscripteurs sont donc au régime réel :
+            le revenu net est calculé par la société de gestion et reporté sur la
+            déclaration 2044. Si vous louez aussi un bien en direct, demandez à l'administration quel
+            régime s'applique à l'ensemble.
             {/* À VÉRIFIER : applicabilité du micro-foncier aux revenus de parts de SCPI seules (BOI-RFPI-DECLA-10 et DECLA-20) ; sources divergentes. */}
           </p>
           <p>
-            Deux points valent d'être connus. D'abord, la CSG sur les revenus du patrimoine a été
-            relevée en 2026 pour la plupart des produits de placement, mais la loi de financement de
-            la sécurité sociale pour 2026 en exclut les revenus fonciers : le taux global reste
-            {" "}{pct(PS_FONCIER)}. Ensuite, une fraction de cette CSG est déductible du revenu de
+            La CSG a été relevée en 2026 pour la plupart des produits de placement, mais la loi de
+            financement de la sécurité sociale pour 2026 en exclut les revenus fonciers : le taux
+            global reste {pct(PS_FONCIER)}. Une fraction de cette CSG est déductible du revenu de
             l'année suivante ({pct(F.csgDeductibleFoncier)} selon les sources consultées), ce qui
-            allège un peu la charge réelle.
+            allège un peu la note.
           </p>
           <p>
-            Enfin, ces revenus entrent dans le revenu fiscal de référence, qui sert à de nombreux
-            seuils : CSG sur pension de retraite, exonérations diverses. Leurs conséquences sur
-            un avis d'impôt se lisent sur ce document, pas dans une règle générale. Notre guide{" "}
+            Ces revenus augmentent aussi votre revenu fiscal de référence. Or c'est lui qui détermine,
+            entre autres, le taux de CSG sur votre pension et certaines exonérations. Notre guide{" "}
             <a href="/guide/immobilier-a-la-retraite-revenus-transmission">
               immobilier à la retraite : revenus et transmission
             </a>{" "}
@@ -219,7 +213,7 @@ export default function GuideScpiFiscalite() {
 
           <h2 id="deficit">Peut-on créer un déficit foncier avec des parts de SCPI ?</h2>
           <p>
-            En règle générale, un déficit foncier apparaît lorsque les charges déductibles
+            Un déficit foncier apparaît lorsque les charges déductibles
             (travaux, intérêts d'emprunt, taxes) dépassent les loyers. Il est imputable sur le
             revenu global dans la limite de {euros(F.deficitFoncierPlafondRevenuGlobal)} par an
             pour les charges hors intérêts d'emprunt. Les intérêts d'emprunt ne s'imputent jamais
@@ -227,57 +221,54 @@ export default function GuideScpiFiscalite() {
             années suivantes.
           </p>
           <p>
-            Avec une SCPI, ce mécanisme est limité : c'est la société qui engage les travaux, et
-            ce que vous déclarez est votre quote-part du résultat. Il arrive qu'un relevé fasse
-            apparaître un déficit selon la politique de travaux de la SCPI, mais ce n'est pas une
-            stratégie que l'on peut programmer. Le cas particulier du crédit est étudié dans{" "}
+            Avec une SCPI, vous n'avez pas la main : la société décide des travaux, et vous déclarez
+            votre quote-part du résultat. Un relevé peut faire apparaître un déficit certaines
+            années, selon la politique de travaux, mais vous ne pouvez pas le programmer. Le cas du
+            crédit est étudié dans{" "}
             <a href="/guide/scpi-a-credit-ou-comptant">SCPI à crédit ou comptant</a>.
           </p>
 
           <h2 id="etranger">Et les revenus de source étrangère ?</h2>
           <p>
-            Certaines SCPI détiennent des immeubles hors de France. La part de revenu
-            correspondante est de source étrangère et se déclare sur le formulaire 2047, puis se
-            reporte sur la déclaration de revenus. Le traitement dépend de la convention fiscale
-            conclue entre la France et le pays concerné. Selon les sources consultées, deux
-            mécanismes principaux existent :
+            Certaines SCPI détiennent des immeubles hors de France. La part de revenu correspondante se
+            déclare sur le formulaire 2047, puis se reporte sur la déclaration de revenus. Son
+            imposition dépend de la convention fiscale signée avec le pays concerné. Selon les
+            sources consultées, il existe deux mécanismes principaux :
           </p>
           <ul>
             <li>
               <strong>Imposition en France avec crédit d'impôt</strong> : le revenu est imposé en
-              France, mais un crédit d'impôt égal à l'impôt français correspondant évite la
-              double imposition ; l'impôt supporté sur place est alors en principe l'impôt
-              définitif.
+              France, mais un crédit d'impôt égal à l'impôt français correspondant évite la double
+              imposition. Vous ne supportez alors, en principe, que l'impôt payé sur place.
             </li>
             <li>
               <strong>Exonération avec taux effectif</strong> : le revenu n'est pas imposé en
-              France mais il est pris en compte pour déterminer le taux appliqué à vos autres
-              revenus, ce qui peut relever le taux d'imposition de l'ensemble.
+              France, mais il compte dans le calcul du taux appliqué à vos autres revenus, et peut donc
+              le faire monter.
             </li>
           </ul>
           <p>
             Les prélèvements sociaux sont en principe dus sur ces revenus, à un taux à confirmer
             auprès de l'administration. Le détail par pays figure sur le relevé fiscal annuel de la
-            société de gestion, et se confirme auprès du centre des impôts. Notre exemple chiffré
-            plus bas illustre uniquement le mécanisme du crédit d'impôt, pas un cas réel : chaque
-            pays, chaque convention et chaque type de revenu peut conduire à un résultat différent.
+            société de gestion ; en cas de doute, interrogez votre centre des impôts. Notre exemple
+            chiffré plus bas montre seulement le mécanisme du crédit d'impôt : le résultat peut
+            changer selon le pays, la convention et le type de revenu.
           </p>
 
           <h2 id="tresorerie">Que deviennent les produits financiers de la trésorerie ?</h2>
           <p>
-            Une SCPI place parfois sa trésorerie disponible. Les intérêts qui en résultent ne sont
-            pas des loyers : ce sont des revenus de capitaux mobiliers, en principe taxés au
+            Une SCPI place parfois sa trésorerie disponible. Les intérêts qu'elle en tire sont des
+            revenus de capitaux mobiliers, en principe taxés au
             prélèvement forfaitaire unique, soit {pct(FISCALITE.pfuIR)} d'impôt et{" "}
             {pct(F.psProduitsPlacement)} de prélèvements sociaux, {pct(F.pfuTotal)} au total
             (règle générale, à confirmer pour les SCPI sur votre relevé). Ces montants sont
-            généralement faibles, mais ils apparaissent sur une ligne distincte du relevé fiscal :
-            c'est l'une des raisons pour lesquelles il ne faut pas tout reporter en revenus
-            fonciers.
+            généralement faibles, mais ils ont leur propre ligne sur le relevé fiscal. Ne reportez donc
+            pas tout en revenus fonciers.
           </p>
 
           <h2 id="exemple-revenus">Combien reste-t-il d'un revenu foncier de {euros(E.revenuFoncierFrance)} ?</h2>
           <p>
-            Hypothèses illustratives (composites, sans lien avec un cas réel) : revenu foncier net
+            Hypothèses de l'exemple : revenu foncier net
             imposable en France de {euros(E.revenuFoncierFrance)}, tranche marginale d'imposition de{" "}
             {E.tmi} %, prélèvements sociaux à {pct(PS_FONCIER)}.
           </p>
@@ -332,26 +323,24 @@ export default function GuideScpiFiscalite() {
             </table>
           </div>
           <p>
-            La CSG déductible n'est pas retranchée ici : elle réduit le revenu imposable de l'année
-            suivante et, au taux marginal de l'exemple, l'économie correspondante est modeste (de
-            l'ordre de {euros(economieCsg)} sur cette base). Ce calcul suppose que les {euros(E.revenuFoncierFrance)}
-            soient imposés en totalité à la tranche indiquée, ce qui dépend du reste du foyer.
+            La CSG déductible n'est pas retranchée ici. Elle réduit le revenu imposable de l'année
+            suivante, pour une économie modeste (de l'ordre de {euros(economieCsg)} dans l'exemple).
+            Le calcul suppose aussi que les {euros(E.revenuFoncierFrance)}{" "}
+            soient imposés en totalité à la tranche indiquée, ce qui dépend des autres revenus du
+            foyer.
           </p>
           <p>
-            Pour les revenus étrangers de l'exemple ({euros(E.revenuFoncierEtranger)}), le seul
-            enseignement du mécanisme du crédit d'impôt est le suivant : au même taux marginal,
+            Ajoutons {euros(E.revenuFoncierEtranger)} de revenus étrangers. Au même taux marginal,
             l'impôt français correspondant serait de {euros(impotTheoriqueEtranger)}, mais un crédit
-            d'impôt équivalent le neutralise lorsque la convention le prévoit. Dans le cas de
-            l'exonération avec taux effectif, aucun impôt n'est dû sur ce revenu, mais il peut
-            majorer le taux appliqué aux autres. Les prélèvements sociaux, eux, se calculent
-            séparément, au taux à confirmer.
+            d'impôt équivalent l'annule lorsque la convention le prévoit. Avec l'exonération à taux
+            effectif, aucun impôt n'est dû sur ce revenu, mais il peut majorer le taux appliqué aux
+            autres. Les prélèvements sociaux se calculent séparément.
           </p>
           <div className="note">
             <p>
-              Ce calcul est simplifié : il ignore les autres revenus, le quotient familial, les
-              charges déductibles et la décote éventuelle. Un revenu brut annoncé et un revenu net
-              d'impôt ne s'additionnent pas de la même façon dans tous les foyers. Pour comparer
-              la SCPI à d'autres placements sur une base nette, voir{" "}
+              Ce calcul simplifié ignore les autres revenus, le quotient familial, les charges
+              déductibles et la décote éventuelle. Pour comparer l'immobilier à un autre placement
+              une fois l'impôt payé, voir{" "}
               <a href="/guide/immobilier-locatif-ou-assurance-vie">
                 immobilier locatif ou assurance-vie
               </a>
@@ -391,16 +380,15 @@ export default function GuideScpiFiscalite() {
             l'IFI : voir la fiche F10864 de Service-Public.
           </p>
           <p>
-            Pour une SCPI, le calcul est en pratique réalisé par la société de gestion ou le notaire,
-            à confirmer auprès d'eux ; la durée de détention se compte depuis la souscription. Il
-            faut aussi garder à l'esprit que la revente n'est pas toujours possible au prix
-            espéré : voir{" "}
+            En pratique, la société de gestion ou le notaire fait le calcul ; demandez-leur confirmation.
+            La durée de détention se compte depuis la souscription. Vous ne pourrez pas toujours
+            revendre au prix espéré : voir{" "}
             <a href="/guide/scpi-preparer-sa-retraite">les risques de liquidité des SCPI</a>.
           </p>
 
           <h2 id="exemple-pv">Quel impôt sur une plus-value après {pv.anneesDetention} ans ?</h2>
           <p>
-            Hypothèses illustratives : parts achetées {euros(pv.prixAcquisition)}, revendues{" "}
+            Hypothèses de l'exemple : parts achetées {euros(pv.prixAcquisition)}, revendues{" "}
             {euros(pv.prixCession)} après {pv.anneesDetention} ans, soit {anneesAbattement} années
             d'abattement ({pv.anneesDetention} − {F.pvAnneesSansAbattement}).
           </p>
@@ -453,19 +441,17 @@ export default function GuideScpiFiscalite() {
             </table>
           </div>
           <p>
-            Total à payer : {eurosPrecis(totalPV)}. Plus-value nette : {eurosPrecis(netPV)} sur{" "}
-            {euros(gainBrut)} de plus-value brute. La plus-value imposable à l'impôt sur le revenu
+            Il y a donc {eurosPrecis(totalPV)} à payer. Sur {euros(gainBrut)} de plus-value brute, il
+            reste {eurosPrecis(netPV)}. La plus-value imposable à l'impôt sur le revenu
             ({euros(baseIR)}) {sousSeuilSurtaxe ? "reste" : "ne reste pas"} en dessous du seuil de
             surtaxe de {euros(F.pvSurtaxeSeuil)} : aucune surtaxe n'entre donc dans ce calcul.
           </p>
           <div className="note">
             <p>
-              Calcul simplifié, hors frais d'acquisition et forfaits : il ignore le forfait de
-              frais d'acquisition, les éventuels forfaits de travaux et les règles propres à chaque
-              cession. Le résultat réel dépend de ces éléments et des conditions de la revente (prix
-              obtenu, délai, frais). Une plus-value n'est de toute façon qu'une hypothèse : le prix
-              d'une part peut aussi baisser, auquel cas il n'y a ni gain ni impôt, mais une perte en
-              capital.
+              Ce calcul simplifié ignore le forfait de frais d'acquisition, les éventuels forfaits de
+              travaux et les règles propres à chaque cession. Le résultat réel dépend aussi des
+              conditions de la revente (prix obtenu, délai, frais). Et le prix d'une part peut
+              baisser : vous subissez alors une perte en capital, sans gain à imposer.
             </p>
           </div>
 
@@ -480,10 +466,11 @@ export default function GuideScpiFiscalite() {
             l'administration. Les dettes liées à l'acquisition sont, sous conditions, déductibles.
           </p>
           <p>
-            Pour la plupart des épargnants, l'IFI ne se pose pas : il faut déjà un patrimoine
-            immobilier élevé. Mais le calcul inclut la résidence principale (avec abattement), les
-            biens locatifs et les parts de sociétés immobilières, ce qui peut surprendre. Si
-            vous approchez du seuil, un professionnel du patrimoine saura valoriser chaque ligne.
+            La plupart des épargnants ne sont pas concernés, car il faut déjà un patrimoine immobilier
+            élevé. Mais le calcul inclut la résidence principale (avec abattement), les
+            biens locatifs et les parts de sociétés immobilières : le total monte parfois plus vite
+            qu'on ne le croit. Si vous approchez du seuil, faites évaluer chaque bien par un
+            professionnel du patrimoine.
           </p>
 
           <h2 id="declaration">Que déclarer, quand et sur quels formulaires ?</h2>
@@ -491,8 +478,8 @@ export default function GuideScpiFiscalite() {
             La société de gestion envoie chaque année un relevé fiscal ou un document équivalent,
             généralement au printemps, avant l'échéance de la déclaration de revenus. Il distingue
             les revenus fonciers français, les revenus de source étrangère, les produits
-            financiers et, le cas échéant, la valeur des parts pour l'IFI. Vérifiez le
-            rapprochement avec vos relevés bancaires, et conservez-le avec vos justificatifs.
+            financiers et, le cas échéant, la valeur des parts pour l'IFI. Comparez-le à vos relevés
+            bancaires et gardez-le avec vos justificatifs.
           </p>
           <ul>
             <li>
@@ -506,20 +493,21 @@ export default function GuideScpiFiscalite() {
             <li>
               <strong>Déclaration principale (2042)</strong> : report des totaux issus des
               annexes, et des produits financiers de la trésorerie le cas échéant. Les numéros
-              de cases changent d'une année à l'autre et le service en ligne guide le report : se
-              référer à la notice de l'année.
+              de cases changent d'une année à l'autre : suivez le service en ligne et la notice de
+              l'année.
             </li>
             <li>
               <strong>IFI</strong> : pour les foyers concernés, annexe spécifique jointe à la
-              déclaration de revenus ; se référer à la notice de l'année.
+              déclaration de revenus.
             </li>
           </ul>
           <p>
-            Pour la logique d'ensemble de l'épargne, voir la{" "}
-            <a href="/guide/ordre-de-decaissement-retraite">règle d'ordre de décaissement</a>.
-            L'écart entre revenu brut annoncé et net d'impôt entre aussi dans l'analyse des coûts :
-            notre guide <a href="/guide/combien-coute-un-investissement-locatif">
-              combien coûte un investissement locatif</a> le détaille pour l'immobilier en direct.
+            Pour l'immobilier en direct, notre guide{" "}
+            <a href="/guide/combien-coute-un-investissement-locatif">
+              combien coûte un investissement locatif</a>{" "}
+            montre aussi l'écart entre le revenu annoncé et le net d'impôt. Une fois à la retraite,
+            la fiscalité de chaque placement compte dans{" "}
+            <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a>.
           </p>
 
           <h2 id="synthese-tableau">Tableau de synthèse : type de revenu, régime, taux</h2>
@@ -571,9 +559,8 @@ export default function GuideScpiFiscalite() {
             </table>
           </div>
           <p>
-            Ce tableau fixe les ordres de grandeur ; ni les situations particulières ni les
-            décisions de l'administration n'y figurent. Pour confronter ce régime à celui d'une
-            assurance-vie ou d'un PER, voir{" "}
+            Le tableau donne la règle générale, sans les cas particuliers. Pour comparer avec une
+            assurance-vie ou un PER, voir{" "}
             <a href="/guide/scpi-assurance-vie-ou-per">SCPI en direct, en assurance-vie ou en PER</a>{" "}
             et <a href="/guide/fiscalite-sortie-per">la fiscalité de sortie du PER</a>.
           </p>
@@ -583,23 +570,23 @@ export default function GuideScpiFiscalite() {
           <p>
             Pas toujours. Le micro-foncier est exclu si le foyer détient des parts de SCPI avec
             déduction d'amortissement (article 31 bis du CGI), et le simulateur officiel l'écarte
-            lorsque les seuls revenus fonciers viennent de sociétés immobilières : beaucoup de
-            souscripteurs relèvent donc du régime réel (déclaration 2044). Cas mixte (SCPI et bien en direct) : à confirmer auprès de
-            l'administration.
+            lorsque les seuls revenus fonciers viennent de sociétés immobilières. Beaucoup de
+            souscripteurs sont donc au régime réel (déclaration 2044). Si vous avez à la fois des
+            SCPI et un bien en direct, faites confirmer votre régime par l'administration.
           </p>
           <h3>Les prélèvements sociaux des SCPI ont-ils augmenté en 2026 ?</h3>
           <p>
-            Pour les revenus fonciers, le taux global reste {pct(PS_FONCIER)} selon la fiche F2329 : la
+            Non pour les revenus fonciers : le taux global reste {pct(PS_FONCIER)} selon la fiche F2329. La
             hausse de CSG de la loi de financement de la sécurité sociale pour 2026 vise d'autres
             revenus du capital et exclut les revenus fonciers, les plus-values immobilières et
             l'assurance-vie.
           </p>
           <h3>Dois-je déclarer les revenus de SCPI étrangères moi-même ?</h3>
           <p>
-            Oui, si une partie de vos revenus est de source étrangère : le relevé de la société de
-            gestion indique les montants, le formulaire 2047 sert à les déclarer. Le traitement
-            (crédit d'impôt ou taux effectif) dépend de la convention fiscale et se confirme auprès du
-            centre des impôts.
+            Oui, si une partie de vos revenus est de source étrangère. Vous reprenez les montants
+            indiqués sur le relevé de la société de gestion et vous les déclarez sur le formulaire
+            2047. La convention fiscale détermine s'il y a crédit d'impôt ou taux effectif ; en cas
+            de doute, demandez à votre centre des impôts.
           </p>
           <h3>Après combien d'années la plus-value sur parts est-elle exonérée ?</h3>
           <p>
@@ -609,34 +596,32 @@ export default function GuideScpiFiscalite() {
           <h3>Une moins-value est-elle déductible ?</h3>
           <p>
             En règle générale, non : une moins-value immobilière des particuliers ne s'impute pas
-            sur le revenu global ni sur d'autres plus-values immobilières, elle n'ouvre donc
-            normalement pas d'économie d'impôt. Les cas particuliers se confirment sur la fiche
-            F10864 de Service-Public ou auprès d'un conseiller.
+            sur le revenu global ni sur d'autres plus-values immobilières. Elle ne fait donc
+            normalement pas baisser votre impôt. Pour les cas particuliers, consultez la fiche F10864
+            de Service-Public ou un conseiller.
           </p>
           <h3>La SCPI en assurance-vie ou en PER change-t-elle ces règles ?</h3>
           <p>
-            Oui, largement : à l'intérieur du contrat, la fiscalité est celle de l'enveloppe et les
-            revenus ne sont pas déclarés chaque année. C'est l'objet de notre guide{" "}
+            Oui, largement. Les revenus ne sont pas déclarés chaque année, et c'est la fiscalité de
+            l'assurance-vie ou du PER qui s'applique. Les différences sont détaillées dans{" "}
             <a href="/guide/scpi-assurance-vie-ou-per">SCPI en direct, en assurance-vie ou en PER</a>.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Ce qu'il faut en retenir avant de souscrire</h2>
           <p>
-            Détenir des SCPI en direct, c'est accepter une fiscalité à plusieurs étages : le barème
-            et les prélèvements sociaux sur les revenus, une déclaration annuelle sur des
-            formulaires spécifiques selon l'origine des revenus, une plus-value taxée à la
-            revente, et un éventuel IFI pour les patrimoines élevés. Rien n'est caché, mais rien
-            n'est automatique : le revenu net que l'on perçoit réellement dépend de la tranche
-            d'imposition du foyer, de l'origine géographique des loyers et de la durée de
-            détention.
+            En direct, les SCPI sont lourdement taxées dès que votre tranche est élevée : le barème et
+            les prélèvements sociaux s'appliquent chaque année aux revenus, puis la plus-value est
+            imposée à la revente, et les patrimoines élevés paient l'IFI. Ce qui vous reste dépend de
+            votre tranche d'imposition, du pays d'où viennent les loyers et de la durée pendant
+            laquelle vous gardez les parts.
           </p>
           <p>
-            Sur l'exemple de cet article, un revenu foncier de {euros(E.revenuFoncierFrance)} en
+            Dans notre exemple, un revenu foncier de {euros(E.revenuFoncierFrance)} en
             laisse {euros(E.revenuFoncierFrance - totalFoncier)} après impôt et prélèvements
             sociaux ; une plus-value de {euros(gainBrut)} après {pv.anneesDetention} ans en laisse{" "}
-            {euros(netPV)}. Ce sont des illustrations simplifiées, pas des prévisions. Le choix
-            d'une SCPI relève d'abord de sa qualité et de son risque de liquidité ; la fiscalité
-            n'en est qu'un élément. La stratégie d'ensemble est traitée dans notre page{" "}
+            {euros(netPV)}. Regardez tout de même d'abord la qualité de la SCPI et la facilité à
+            revendre ses parts ; l'impôt vient après. Pour comparer avec d'autres façons d'investir
+            dans la pierre, voir notre page{" "}
             <a href="/strategies/immobilier-retraite">immobilier et retraite</a>.
           </p>
           <p>
@@ -648,16 +633,15 @@ export default function GuideScpiFiscalite() {
             <a href="https://immobilierpassif.com" target="_blank" rel="noopener noreferrer">
               immobilierpassif.com
             </a>
-            . Un investissement en SCPI comporte des risques : le capital n'est pas garanti, les
-            revenus ne sont pas assurés, la liquidité peut être réduite, et les performances
-            passées ne préjugent pas des performances futures. Le document d'informations clés (DIC)
-            remis avant toute souscription en détaille les risques.
+            . Le capital et les revenus d'une SCPI ne sont pas garantis, et la revente peut prendre du
+            temps. Lisez le document d'informations clés (DIC) remis avant toute souscription : il
+            détaille ces risques.
           </p>
           <p>
-            Pour replacer cette fiscalité dans votre situation globale, notre{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> donne un premier ordre de
-            grandeur, et le <a href="/bilan-retraite">bilan retraite gratuit</a> permet d'examiner
-            l'ensemble avec votre avis d'impôt en main.
+            Pour estimer votre future pension, utilisez notre{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a>. Et pour en parler avec nous,
+            prenez votre avis d'impôt et réservez un{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit</a>.
           </p>
 
           <h2 id="sources">Sources officielles</h2>
@@ -677,16 +661,15 @@ export default function GuideScpiFiscalite() {
               Cette analyse est générale et ne constitue pas un conseil personnalisé : la
               fiscalité varie selon la situation de chaque foyer, et l'administration fiscale ou un
               professionnel qualifié peut seul confirmer votre cas. Les règles citées sont celles
-              publiées au {IMMO.maj} et peuvent évoluer ; les exemples chiffrés sont des
-              illustrations pédagogiques, composites et sans lien avec un cas réel, établies sur
-              des hypothèses affichées.
+              publiées au {IMMO.maj} et peuvent évoluer ; les exemples chiffrés sont fictifs et reposent
+              sur les hypothèses affichées.
             </p>
           </div>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="La fiscalité des SCPI se mesure sur votre avis d'impôt, pas sur une moyenne." />
+      <CtaBanner title="Que vous restera-t-il après impôt à la retraite ?" />
     </>
   );
 }

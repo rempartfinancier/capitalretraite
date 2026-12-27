@@ -75,11 +75,11 @@ export default function GuidePensionReversion() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · Retraite et couple</span>
+          <span className="eyebrow">Retraite et couple</span>
           <h1>Pension de réversion : conditions, plafond et démarche</h1>
           <p className="sub">
-            Qui y a droit, quel taux, quel plafond de ressources, quels documents, et comment
-            préparer l'épargne du conjoint qui restera. Mis à jour le {R.maj}.
+            Qui y a droit, combien elle représente, à partir de quels revenus elle diminue, et comment
+            épargner pour le conjoint qui restera. Mis à jour le {R.maj}.
           </p>
         </div>
       </section>
@@ -87,13 +87,13 @@ export default function GuidePensionReversion() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> la pension de réversion verse au conjoint survivant
-              une partie de la retraite du défunt. Au régime général, elle est de {pct(tauxBase)} de
-              la retraite de base, sous conditions d'âge ({ageMin} ans) et de ressources. À
-              l'Agirc-Arrco, elle est de {pct(tauxCompl)} de la retraite complémentaire, sans
-              condition de ressources, mais elle prend fin en cas de remariage. Seuls les conjoints mariés et,
-              selon les cas, les ex-conjoints sont concernés : le partenaire de Pacs et le
-              concubin ne le sont pas. La demande n'est pas automatique.
+              <strong>L'essentiel :</strong> la réversion verse au conjoint survivant une partie de la
+              retraite du défunt. Au régime général, c'est {pct(tauxBase)} de la retraite de base,
+              sous conditions d'âge ({ageMin} ans) et de ressources. À l'Agirc-Arrco, c'est{" "}
+              {pct(tauxCompl)} de la retraite complémentaire, sans condition de ressources, mais le
+              droit s'arrête en cas de remariage. Il faut avoir été marié : le partenaire de Pacs et
+              le concubin n'y ont pas droit, alors qu'un ex-conjoint peut y prétendre selon les
+              cas. La pension n'est pas versée automatiquement, il faut la demander.
             </p>
           </div>
 
@@ -107,37 +107,34 @@ export default function GuidePensionReversion() {
               <li><a href="#ex-conjoint">Que se passe-t-il pour un ex-conjoint ?</a></li>
               <li><a href="#demarche">Comment faire sa demande, étape par étape ?</a></li>
               <li><a href="#exemple">Exemple chiffré : ce que représente une réversion</a></li>
-              <li><a href="#epargne">Quel impact pour l'épargne du couple ?</a></li>
+              <li><a href="#epargne">Quelle épargne pour protéger le survivant ?</a></li>
               <li><a href="#pieges">Quels pièges éviter ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Ce qu'un couple peut prévoir</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Prenons Odile, 63 ans (cas composite, sans lien avec une situation réelle). Son mari,
-            retraité, vient de décéder. Elle perçoit sa propre pension, mais le foyer vivait aussi
-            sur celle de son mari, et elle se demande quelle part lui reviendra, à quelles conditions
-            et si elle doit en faire la demande.
+            Odile, personnage fictif, a 63 ans. Son mari, retraité, vient de décéder. Elle touche sa
+            propre pension, mais le foyer vivait aussi sur celle de son mari. Quelle part lui
+            reviendra, à quelles conditions, et doit-elle en faire la demande ?
           </p>
           <p>
-            Ce guide s'adresse à ceux qui veulent comprendre la réversion avant d'avoir à la demander,
-            ou qui y sont confrontés. Il distingue le régime général (retraite de base des salariés
-            du privé) et l'Agirc-Arrco (retraite complémentaire), car leurs règles diffèrent. Le
-            plafond de ressources du régime général cité est celui publié pour 2026 ; il est
-            revalorisé chaque année et se vérifie sur{" "}
+            Les règles ne sont pas les mêmes au régime général (retraite de base des salariés du
+            privé) et à l'Agirc-Arrco (retraite complémentaire) : nous les présentons séparément.
+            Les fonctionnaires, les indépendants et les autres régimes ont les leurs, que nous ne
+            traitons pas ici. Le plafond de ressources cité est celui de 2026. Il est revalorisé
+            chaque année et se vérifie sur{" "}
             <a href="https://www.lassuranceretraite.fr" target="_blank" rel="noopener noreferrer">lassuranceretraite.fr</a>.
-            Les fonctionnaires, indépendants et autres régimes ont leurs propres règles, non
-            traitées ici.
           </p>
 
           <h2 id="qui">Qui a droit à une pension de réversion ?</h2>
           <p>
-            La pension de réversion est réservée aux personnes qui étaient mariées avec le défunt. Le
-            partenaire de Pacs et le concubin n'y ont pas droit, quelle que soit la durée de la
-            vie commune. Cette différence a des conséquences concrètes pour les couples non mariés :
-            elle doit se compenser par d'autres outils.
+            Seulement les personnes qui ont été mariées avec le défunt. Le partenaire de Pacs et le
+            concubin n'y ont pas droit, quelle que soit la durée de la vie commune. Un couple non marié
+            doit donc prévoir autre chose, par exemple une assurance-vie dont l'un désigne l'autre
+            comme bénéficiaire.
           </p>
           <div className="table-scroll">
             <table>
@@ -170,9 +167,8 @@ export default function GuidePensionReversion() {
 
           <h2 id="regime-general">Quelles conditions au régime général ?</h2>
           <p>
-            Au régime général, la pension de réversion représente {pct(tauxBase)} de la retraite de
-            base du défunt, sous réserve de remplir une condition d'âge et de ne pas dépasser un
-            plafond de ressources (lassuranceretraite.fr, à vérifier au moment de la demande).
+            Vous recevez {pct(tauxBase)} de la retraite de base du défunt si vous avez l'âge requis et
+            si vos ressources ne dépassent pas un plafond (lassuranceretraite.fr).
           </p>
           <ul>
             <li>
@@ -183,25 +179,22 @@ export default function GuidePensionReversion() {
               (et, le cas échéant, de son nouveau couple) doivent rester inférieures à{" "}
               {eur(plafondSeul)} pour une personne seule et {eur(plafondCouple)} pour un couple
               (service-public.gouv.fr, fiche F13104, vérifiée le 1er janvier 2026). Les revenus
-              d'activité ne sont retenus qu'à 70 %. Le montant est revalorisé chaque année :
-              vérifiez-le au moment de la demande.
+              d'activité ne sont retenus qu'à 70 %.
             </li>
             <li>
-              <strong>Calcul :</strong> {pct(tauxBase)} de la retraite de base du défunt. Si les
-              ressources dépassent le plafond, la pension est réduite d'un montant égal au
+              <strong>Au-dessus du plafond :</strong> la pension est réduite d'un montant égal au
               dépassement, et peut être supprimée.
             </li>
           </ul>
           <p>
-            Ces règles sont celles que nous avons relevées en novembre 2026. Elles ont évolué par
-            le passé : confirmez-les sur le site officiel avant de décider.
+            Nous avons relevé ces règles en novembre 2026. Elles ont déjà changé par le passé :
+            vérifiez-les sur le site officiel au moment de la demande.
           </p>
 
           <h2 id="agirc-arrco">Et à l'Agirc-Arrco ?</h2>
           <p>
-            La retraite complémentaire du secteur privé fonctionne différemment : la pension de
-            réversion de l'Agirc-Arrco représente {pct(tauxCompl)} des points du défunt, et elle
-            est attribuée sans condition de ressources. Elle est versée à partir de {ageMin} ans,
+            La réversion de l'Agirc-Arrco représente {pct(tauxCompl)} des points du défunt, quelles
+            que soient vos ressources. Elle est versée à partir de {ageMin} ans,
             sans condition d'âge si le survivant a au moins deux enfants à charge au moment du
             décès ou s'il est invalide. Le remariage y met fin définitivement ; le Pacs et le
             concubinage n'y ouvrent pas droit (réglementation Agirc-Arrco, fiche « Réversion des
@@ -249,35 +242,32 @@ export default function GuidePensionReversion() {
 
           <h2 id="cumul">Peut-on cumuler réversion et pension personnelle ?</h2>
           <p>
-            Oui : la pension de réversion s'ajoute à votre propre retraite. C'est même la situation
-            la plus courante. La seule limite concerne le régime général : la condition de
-            ressources prend en compte vos revenus personnels, dont votre retraite, ce qui peut
-            réduire ou supprimer la réversion de base.
+            Oui, la réversion s'ajoute à votre propre retraite, et c'est la situation la plus
+            courante. Attention seulement au régime général : votre retraite compte dans les
+            ressources, ce qui peut réduire ou supprimer la réversion de base.
           </p>
           <p>
-            La pension de réversion est imposable comme une pension de retraite. Si le décès change
-            votre situation fiscale (veuvage, nombre de parts), l'effet sur l'impôt dépend de votre
-            situation et mérite un examen : voir{" "}
-            <a href="/guide/estimer-sa-pension-retraite-taux-de-remplacement">notre guide sur l'estimation de la pension</a>{" "}
-            pour les ordres de grandeur.
+            Elle est imposable comme une pension de retraite. Le décès peut aussi changer votre nombre
+            de parts, et donc votre impôt : refaites le calcul avec vos nouveaux revenus. Pour
+            estimer votre propre pension, voyez{" "}
+            <a href="/guide/estimer-sa-pension-retraite-taux-de-remplacement">notre guide sur l'estimation de la pension</a>.
           </p>
 
           <h2 id="ex-conjoint">Que se passe-t-il pour un ex-conjoint ?</h2>
           <p>
-            Les ex-conjoints divorcés peuvent y avoir droit. Au régime général, l'ex-conjoint divorcé peut
-            demander la réversion dans les mêmes conditions d'âge et de ressources que le conjoint
-            survivant, y compris s'il s'est remarié ; à l'Agirc-Arrco, seul l'ex-conjoint non
-            remarié peut y prétendre. Le montant est alors proratisé selon la durée du mariage. Quand le défunt a connu plusieurs mariages,
-            la pension est partagée entre les conjoints successifs, au prorata de la durée de
-            chaque mariage. Si vous êtes dans ce cas, demandez à chaque caisse la règle qui s'applique à
-            votre situation et conservez les actes d'état civil.
+            Il peut y avoir droit, avec des règles différentes selon le régime. Au régime général,
+            l'ex-conjoint divorcé peut demander la réversion dans les mêmes conditions d'âge et de
+            ressources que le conjoint survivant, même s'il s'est remarié. À l'Agirc-Arrco, seul
+            l'ex-conjoint non remarié peut y prétendre. Le montant est alors proratisé selon la
+            durée du mariage. Si le défunt a été marié plusieurs fois, la pension est partagée entre
+            les conjoints successifs, au prorata de la durée de chaque mariage. Demandez à chaque
+            caisse le calcul qui vous concerne, et conservez les actes d'état civil.
           </p>
 
           <h2 id="demarche">Comment faire sa demande, étape par étape ?</h2>
           <p>
-            La demande de réversion n'est pas automatique : elle se dépose à l'initiative du
-            survivant, en principe à partir du portail Info Retraite, qui la transmet aux régimes
-            concernés.
+            C'est au survivant de faire la demande. Elle se dépose en principe sur le portail Info
+            Retraite, qui la transmet aux régimes concernés.
           </p>
           <ol>
             <li>
@@ -319,9 +309,8 @@ export default function GuidePensionReversion() {
           <h2 id="exemple">Exemple chiffré : ce que représente une réversion</h2>
           <div className="note">
             <p>
-              Les montants sont des hypothèses d'illustration, sans lien avec un cas réel. Ils
-              s'appliquent avant toute application du plafond de ressources du régime général ; la
-              pension de base effectivement versée peut donc être plus faible.
+              Exemple fictif, calculé avant le plafond de ressources du régime général. La réversion de
+              base réellement versée peut donc être plus faible.
             </p>
           </div>
           <p>
@@ -368,24 +357,21 @@ export default function GuidePensionReversion() {
             </table>
           </div>
           <p>
-            Le foyer perdait donc, avant ses autres ajustements, environ{" "}
-            {eur(perteMensuelleEntreDeux)} par mois par rapport aux pensions du défunt, soit la
-            part non reversée. Cette perte est le montant qu'une épargne privée, ou une
-            organisation différente des dépenses, doit couvrir. Pour un revenu élevé du survivant,
-            la réversion de base peut être réduite par le plafond de ressources ; l'écart
-            s'élargit alors.
+            Il manque donc à Odile environ {eur(perteMensuelleEntreDeux)} par mois par rapport à ce que
+            touchait son mari. Elle devra puiser dans son épargne ou réduire ses dépenses d'autant.
+            Si ses propres revenus sont élevés, le plafond de ressources peut réduire la réversion
+            de base, et l'écart sera plus grand.
           </p>
 
-          <h2 id="epargne">Quel impact pour l'épargne du couple ?</h2>
+          <h2 id="epargne">Quelle épargne pour protéger le survivant ?</h2>
           <p>
-            La réversion ne couvre jamais l'intégralité de la pension du défunt, et elle n'existe pas
-            pour les couples non mariés. Dans un couple, l'épargne privée sert donc aussi de filet
-            de sécurité pour le survivant : répartition des versements entre conjoints, clause
-            bénéficiaire des contrats d'assurance-vie, protection d'un PER. Notre guide sur{" "}
-            <a href="/guide/epargne-retraite-en-couple-et-transmission">l'épargne retraite en couple et la transmission</a>{" "}
-            détaille ces arbitrages, et celui sur{" "}
-            <a href="/guide/donation-ou-assurance-vie-transmission">donation ou assurance-vie</a>{" "}
-            les outils de transmission.
+            La réversion ne remplace jamais toute la pension du défunt, et les couples non mariés n'y
+            ont pas droit. Regardez donc qui épargne dans le couple et sur quel compte, qui est
+            désigné dans la clause bénéficiaire de chaque assurance-vie, et ce que devient un PER au
+            décès. Ces points sont détaillés dans notre guide sur{" "}
+            <a href="/guide/epargne-retraite-en-couple-et-transmission">l'épargne retraite en couple et la transmission</a>.
+            Pour choisir comment transmettre, voyez{" "}
+            <a href="/guide/donation-ou-assurance-vie-transmission">donation ou assurance-vie</a>.
           </p>
 
           <h2 id="pieges">Quels pièges éviter ?</h2>
@@ -408,11 +394,11 @@ export default function GuidePensionReversion() {
               n'existe pas.
             </li>
             <li>
-              <strong>Confondre capital décès et réversion</strong> : ce sont deux démarches
-              distinctes.
+              <strong>Confondre capital décès et réversion</strong> : il faut faire deux demandes.
             </li>
             <li>
-              <strong>Ne pas anticiper la baisse de revenu</strong> du foyer après le décès.
+              <strong>Découvrir la baisse de revenu</strong> du foyer après le décès, sans épargne pour
+              la compenser.
             </li>
           </ul>
 
@@ -456,8 +442,8 @@ export default function GuidePensionReversion() {
 
           <h3>La pension de réversion est-elle imposable ?</h3>
           <p>
-            Oui, elle est imposable comme une pension de retraite. L'effet sur votre impôt dépend de
-            votre situation après le décès.
+            Oui, comme une pension de retraite. L'effet sur votre impôt dépend de vos autres revenus et
+            de votre nombre de parts après le décès.
           </p>
 
           <h3>Un ex-conjoint peut-il percevoir une pension de réversion ?</h3>
@@ -480,31 +466,29 @@ export default function GuidePensionReversion() {
             sont prises en compte dans le plafond. Vérifiez votre cas auprès de chaque caisse.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Ce qu'un couple peut prévoir</h2>
           <p>
-            La pension de réversion est un filet partiel : elle ne remplace qu'une part de la
-            pension du défunt, ne concerne que les couples mariés et, au régime général, dépend
-            des ressources du survivant. Elle est cumulable avec la pension personnelle, mais la
-            condition de ressources peut en réduire l'effet.
+            Faites le calcul à deux, pendant que vous l'êtes encore : si l'un de vous décède, quel
+            revenu reste-t-il à l'autre ? Additionnez sa pension et la réversion estimée, puis
+            comparez avec les dépenses du foyer. L'écart vous dit combien l'épargne devra fournir.
+            Notre guide{" "}
+            <a href="/guide/epargne-retraite-en-couple-et-transmission">épargne retraite en couple</a>{" "}
+            explique comment la répartir.
           </p>
           <p>
-            Pour un couple, la question utile en amont est donc moins « quelle réversion ? » que «
-            quel revenu restera au survivant ? ». Réponse qui se construit avec l'épargne privée et
-            la transmission, comme l'explique notre guide{" "}
-            <a href="/guide/epargne-retraite-en-couple-et-transmission">épargne retraite en couple</a>.
-            Pour une vue d'ensemble, voir <a href="/guide/preparer-sa-retraite-guide-complet">notre guide complet pour préparer sa retraite</a>.
-            L'épargne constituée en complément relève de la{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> ; le{" "}
-            <a href="/simulateur-retraite">simulateur retraite</a> donne une estimation indicative
-            du revenu à compléter. Les <a href="/salaries">salariés</a>,{" "}
-            <a href="/independants">indépendants</a> et{" "}
+            Le <a href="/simulateur-retraite">simulateur retraite</a> donne une estimation
+            indicative du revenu à compléter. Pour choisir comment épargner, lisez{" "}
+            <a href="/guide/preparer-sa-retraite-guide-complet">notre guide complet pour préparer sa retraite</a>{" "}
+            et la page sur la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>. Les{" "}
+            <a href="/salaries">salariés</a>, les <a href="/independants">indépendants</a> et les{" "}
             <a href="/professions-liberales">professions libérales</a> relèvent de régimes
-            différents : leurs règles de réversion se vérifient auprès de leur propre caisse.
+            différents : vérifiez les règles de réversion auprès de votre caisse.
           </p>
           <p>
-            Si vous souhaitez mesurer ce que vos pensions et votre épargne laisseraient à un
-            conjoint survivant, le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>{" "}
-            permet d'en discuter, sans engagement.
+            Vous voulez savoir ce que vos pensions et votre épargne laisseraient à votre conjoint ?
+            Un <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet d'en
+            discuter, sans engagement.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
@@ -532,16 +516,14 @@ export default function GuidePensionReversion() {
               Cette analyse est générale et ne constitue pas un conseil personnalisé : seuls les
               régimes de retraite peuvent confirmer vos droits. Les taux, âges et conditions cités
               sont ceux relevés en novembre 2026 et peuvent évoluer ; le plafond de ressources cité
-              est celui de 2026 et sera revalorisé. Le cas chiffré est une illustration pédagogique. Les
-              placements en unités de compte présentent un risque de perte en capital ; les
-              performances passées ne préjugent pas des performances futures.
+              est celui de 2026 et sera revalorisé.
             </p>
           </div>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="La réversion couvre une partie du revenu. Le reste se prépare à deux." />
+      <CtaBanner title="Que resterait-il à votre conjoint ? Faisons le calcul ensemble." />
     </>
   );
 }

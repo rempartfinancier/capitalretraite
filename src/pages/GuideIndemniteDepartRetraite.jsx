@@ -70,11 +70,11 @@ export default function GuideIndemniteDepartRetraite() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · Départ à la retraite</span>
+          <span className="eyebrow">Départ à la retraite</span>
           <h1>Indemnité de départ à la retraite : quel impôt, que faire de la somme ?</h1>
           <p className="sub">
-            Départ volontaire ou mise à la retraite, indemnité légale ou conventionnelle : la
-            fiscalité, la déclaration et les usages possibles de la somme (dont le PER). Mis à
+            Ce que vous paierez selon que vous partez de vous-même ou que l'employeur décide, comment
+            déclarer la somme, et s'il faut en verser une partie sur un PER. Mis à
             jour le {I.maj}.
           </p>
         </div>
@@ -83,21 +83,19 @@ export default function GuideIndemniteDepartRetraite() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> la fiscalité de l'indemnité dépend de qui prend
-              l'initiative du départ. Lors d'un départ volontaire, elle est imposable en totalité,
-              comme un salaire, au titre de l'année de versement. Lors d'une mise à la retraite
-              décidée par l'employeur, elle est exonérée dans la limite du plus élevé de trois
-              montants, au-delà seule la fraction excédentaire est imposée (impots.gouv.fr). Dans
-              les deux cas, la part imposable s'ajoute à vos autres revenus de l'année du départ : elle peut
-              donc faire monter la tranche marginale, d'où l'intérêt de décider de son usage avant
-              de la recevoir.
+              <strong>L'essentiel :</strong> tout dépend de qui décide du départ. Si vous partez de
+              vous-même, l'indemnité est imposable en totalité, comme un salaire, l'année où elle
+              est versée. Si l'employeur vous met à la retraite, elle est exonérée dans la limite du
+              plus élevé de trois montants, et seul le surplus est imposé (impots.gouv.fr). La part
+              imposable s'ajoute à vos autres revenus de l'année et peut vous faire changer de
+              tranche. Décidez donc de son usage avant de la recevoir.
             </p>
           </div>
 
           <div className="sommaire">
             <strong>Sommaire</strong>
             <ol>
-              <li><a href="#types">Indemnité légale, conventionnelle, volontaire ou mise à la retraite : quelle différence ?</a></li>
+              <li><a href="#types">Départ volontaire ou mise à la retraite, indemnité légale ou conventionnelle</a></li>
               <li><a href="#fiscalite">Quelle fiscalité selon le type de départ ?</a></li>
               <li><a href="#etapes">Que faire de l'indemnité, étape par étape ?</a></li>
               <li><a href="#declaration">Comment la déclarer ?</a></li>
@@ -107,33 +105,31 @@ export default function GuideIndemniteDepartRetraite() {
               <li><a href="#pieges">Quels pièges éviter ?</a></li>
               <li><a href="#quand">Quand placer la somme, quand la garder disponible ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Notre avis</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Prenons Bernard, 63 ans, cadre dans l'industrie (cas composite, sans lien avec une
-            situation réelle). Il partira au 1er janvier et son employeur lui annonce une indemnité
-            de {euros(indemnite)}. Bernard se demande si cette somme sera imposée en entier, si le
-            montant est brut ou net, et s'il vaut mieux la placer ou la garder pour la période de
-            transition avant la première pension.
+            Bernard, personnage fictif, a 63 ans et travaille comme cadre dans l'industrie. Il partira
+            au 1er janvier et son employeur lui annonce une indemnité de {euros(indemnite)}. Est-ce
+            brut ou net ? Sera-t-elle imposée en entier ? Et vaut-il mieux la placer ou la garder
+            pour vivre en attendant la première pension ?
           </p>
           <p>
-            Ce guide traite l'indemnité elle-même : son régime fiscal, sa déclaration et ses usages.
-            Il ne traite pas des démarches de demande de pension, qui font l'objet de notre guide sur{" "}
-            <a href="/guide/demande-de-retraite-demarches-calendrier">le calendrier de la demande de retraite</a>,
-            ni de la déclaration de la pension, vue dans notre guide sur{" "}
+            Nous répondons à ces questions dans l'ordre. Pour demander votre pension, puis pour la
+            déclarer, deux autres guides prennent le relais :{" "}
+            <a href="/guide/demande-de-retraite-demarches-calendrier">le calendrier de la demande de retraite</a>{" "}
+            et{" "}
             <a href="/guide/declarer-pension-de-retraite-impots-abattement">la déclaration de pension de retraite</a>.
           </p>
 
-          <h2 id="types">Indemnité légale, conventionnelle, volontaire ou mise à la retraite : quelle différence ?</h2>
+          <h2 id="types">Départ volontaire ou mise à la retraite, indemnité légale ou conventionnelle</h2>
           <p>
-            Le Code du travail prévoit une indemnité de départ ou de mise à la retraite dont le
-            montant minimal dépend de l'ancienneté ; la convention collective ou le contrat peuvent
-            prévoir plus. On parle d'indemnité légale lorsque c'est le minimum du Code du travail
-            qui s'applique, conventionnelle lorsque la convention (ou un accord d'entreprise)
-            prévoit un barème plus favorable.
+            Le Code du travail fixe un montant minimal, qui dépend de l'ancienneté : c'est l'indemnité
+            légale. Le contrat ou la convention collective peuvent prévoir davantage. Quand le
+            barème plus favorable vient de la convention ou d'un accord d'entreprise, on parle
+            d'indemnité conventionnelle.
           </p>
           <div className="table-scroll">
             <table>
@@ -164,21 +160,18 @@ export default function GuideIndemniteDepartRetraite() {
             </table>
           </div>
           <p>
-            À titre de repère, le minimum légal d'une indemnité de départ volontaire à la retraite
-            suit un barème progressif selon l'ancienneté (de l'ordre d'un demi-mois de salaire à
-            partir de 10 ans, un mois à partir de 15 ans, un mois et demi à partir de 20 ans et deux
-            mois à partir de 30 ans, d'après le Code du travail, art. D. 1237-1). En cas de mise à la
-            retraite, le minimum correspond à l'indemnité légale de licenciement. Ce sont des
-            planchers : de nombreuses conventions collectives prévoient davantage, et c'est le
-            texte le plus favorable qui s'applique. Vérifiez ces barèmes sur Légifrance avant tout
-            calcul, car ils peuvent évoluer.
+            Pour un départ volontaire, le minimum légal augmente avec l'ancienneté : de l'ordre d'un
+            demi-mois de salaire à partir de 10 ans, un mois à partir de 15 ans, un mois et demi à
+            partir de 20 ans et deux mois à partir de 30 ans (Code du travail, art. D. 1237-1). En
+            cas de mise à la retraite, le minimum correspond à l'indemnité légale de licenciement.
+            De nombreuses conventions collectives prévoient davantage, et c'est le texte le plus
+            favorable qui s'applique. Les barèmes à jour sont sur Légifrance.
           </p>
           <p>
-            Le montant, le caractère brut ou net et les conditions dépendent de votre contrat et de
-            votre convention collective : demandez le calcul détaillé à l'employeur par écrit. Les
-            indemnités versées lors d'un départ volontaire sont en principe soumises aux cotisations
-            sociales, à la CSG et à la CRDS ; la somme qui vous est versée est donc nette de ces
-            prélèvements, mais pas de l'impôt sur le revenu.
+            Demandez à l'employeur le calcul détaillé par écrit, en précisant si le montant est brut
+            ou net. Lors d'un départ volontaire, l'indemnité est en principe soumise aux cotisations
+            sociales, à la CSG et à la CRDS. La somme que vous recevez est donc nette de ces
+            prélèvements, mais il reste l'impôt sur le revenu à payer dessus.
           </p>
 
           <h2 id="fiscalite">Quelle fiscalité selon le type de départ ?</h2>
@@ -214,8 +207,8 @@ export default function GuideIndemniteDepartRetraite() {
           <p>
             Les plafonds en euros sont revalorisés chaque année avec le plafond de la sécurité
             sociale : {I.multiplePassPlafondExoneration} fois le plafond 2026 de{" "}
-            {euros(PER_PLAFOND.pass2026)} représente {euros(plafondExo)}, à confirmer sur la page
-            officielle, qui cite encore les montants de l'année précédente.
+            {euros(PER_PLAFOND.pass2026)} représente {euros(plafondExo)}. La page officielle cite
+            encore les montants de l'année précédente.
           </p>
 
           <h2 id="etapes">Que faire de l'indemnité, étape par étape ?</h2>
@@ -225,8 +218,8 @@ export default function GuideIndemniteDepartRetraite() {
               net, date de versement. Demandez-le par écrit.
             </li>
             <li>
-              <strong>Identifier le type de départ</strong> (volontaire ou mise à la retraite) :
-              c'est lui qui fixe le régime fiscal.
+              <strong>Identifier le type de départ</strong> (volontaire ou mise à la retraite), dont
+              dépend l'impôt.
             </li>
             <li>
               <strong>Estimer l'impôt</strong> de l'année du versement : salaires de l'année,
@@ -261,18 +254,18 @@ export default function GuideIndemniteDepartRetraite() {
             Conservez le bulletin de paie et le calcul de l'indemnité pour justifier la correction.
           </p>
           <p>
-            Dans la même déclaration, vos pensions de retraite apparaissent en parallèle : voir
-            notre guide sur{" "}
+            Vos premières pensions figurent dans la même déclaration. Pour les vérifier, lisez notre
+            guide sur{" "}
             <a href="/guide/declarer-pension-de-retraite-impots-abattement">la déclaration de pension et l'abattement de 10 %</a>.
           </p>
 
           <h2 id="quotient">Étalement et quotient : peut-on lisser l'impôt ?</h2>
           <p>
-            L'administration décrit un système dit « du quotient » : une fois la fraction imposable
-            de l'indemnité identifiée, elle peut être déclarée dans une case distincte des salaires,
-            et l'impôt supplémentaire est calculé en n'ajoutant qu'un quart de la somme au revenu
-            habituel, puis en multipliant par quatre le supplément d'impôt obtenu. Cet étalement est
-            optionnel et limite l'effet de progressivité.
+            Oui, avec le système dit « du quotient ». Vous déclarez la part imposable de l'indemnité
+            dans une case distincte des salaires. L'administration n'ajoute alors qu'un quart de
+            cette somme à votre revenu habituel, calcule le supplément d'impôt et le multiplie par
+            quatre. Une plus petite part de l'indemnité risque ainsi d'atteindre une tranche
+            supérieure. Ce calcul est optionnel : c'est à vous de le demander.
           </p>
           <ul>
             <li>
@@ -293,14 +286,13 @@ export default function GuideIndemniteDepartRetraite() {
 
           <h2 id="per">Verser l'indemnité sur un PER : la déduction</h2>
           <p>
-            Une partie de la somme peut être versée sur un plan d'épargne retraite et déduite du
-            revenu imposable, dans la limite du plafond individuel : voir notre guide sur{" "}
-            <a href="/guide/plafond-per-versement-avant-31-decembre-2026">le plafond de déduction PER</a>.
-            Le plafond de l'année se calcule en principe à partir des revenus d'activité de l'année
-            précédente, ce qui est un point favorable l'année du départ : l'année précédente est
-            encore une année de salaire complet. À l'inverse, le plafond de l'année suivante
-            reposera sur une année d'activité incomplète : il sera souvent plus bas, sans
-            descendre sous le plancher de {nb(PER_PLAFOND.tauxPlancherPass)} % du plafond de la
+            Vous pouvez en verser une partie sur un plan d'épargne retraite et la déduire de votre
+            revenu imposable, dans la limite de{" "}
+            <a href="/guide/plafond-per-versement-avant-31-decembre-2026">votre plafond de déduction PER</a>.
+            Ce plafond se calcule en principe sur les revenus d'activité de l'année précédente.
+            L'année du départ est donc favorable, puisque la précédente est encore une année de
+            salaire complet. L'année d'après, le calcul portera sur une année d'activité
+            incomplète : le plafond sera souvent plus bas, sans descendre sous le plancher de {nb(PER_PLAFOND.tauxPlancherPass)} % du plafond de la
             sécurité sociale.
           </p>
           <ul>
@@ -315,9 +307,9 @@ export default function GuideIndemniteDepartRetraite() {
               compte comportent un risque de perte en capital.
             </li>
             <li>
-              <strong>Opportunité :</strong> la tranche marginale diminue souvent après le départ ;
-              l'arbitrage consiste à déduire quand la tranche est haute, puis à sortir quand elle
-              est basse, sans garantie : cela se vérifie au cas par cas.
+              <strong>Quand c'est intéressant :</strong> si votre tranche baisse après le départ, ce qui
+              est fréquent. Vous déduisez alors à un taux élevé et vous êtes imposé à la sortie à un
+              taux plus bas. Rien ne garantit cette baisse : vérifiez-la avec vos revenus futurs.
             </li>
           </ul>
           <p>
@@ -329,13 +321,12 @@ export default function GuideIndemniteDepartRetraite() {
           <h2 id="exemple">Exemples chiffrés : départ volontaire, mise à la retraite, PER</h2>
           <div className="note">
             <p>
-              Les montants ci-dessous sont des hypothèses d'illustration, sans lien avec un cas
-              réel. L'impôt réel dépend du barème et de l'ensemble des revenus ; l'estimation
-              ci-dessous applique simplement la tranche marginale indiquée, sans tenir compte de
-              la déduction forfaitaire de {nb(PER_PLAFOND.tauxAbattementFraisProfessionnels)} %
-              pour frais professionnels (plafonnée) dont l'indemnité, déclarée avec les salaires,
-              peut bénéficier. Ils ne constituent ni
-              une prévision ni un conseil personnalisé.
+              Exemple fictif et simplifié : nous appliquons la tranche marginale indiquée, alors que
+              l'impôt réel dépend du barème et de l'ensemble des revenus. Nous laissons aussi de
+              côté la déduction forfaitaire
+              de {nb(PER_PLAFOND.tauxAbattementFraisProfessionnels)} % pour frais professionnels
+              (plafonnée), dont l'indemnité peut bénéficier quand elle est déclarée avec les
+              salaires.
             </p>
           </div>
           <p>
@@ -383,19 +374,18 @@ export default function GuideIndemniteDepartRetraite() {
             </table>
           </div>
           <p>
-            Lecture : dans le cas 2, l'indemnité (selon les hypothèses : deux fois le salaire brut de
-            l'année précédente) est entièrement couverte par l'exonération ; la mécanique est
-            favorable pour les indemnités de montant modéré. Dans le cas 3, la déduction réduit
-            l'impôt de l'année, mais les {euros(deductible)} resteront bloqués et seront imposés à
-            la sortie ; l'économie n'est donc pas un gain net garanti. Le plafond de déduction
-            conditionne le montant versé utile : au-delà, le versement n'est plus déductible.
+            Dans le cas 2, le seuil le plus élevé est ici de deux fois le salaire brut de l'année
+            précédente. Il couvre toute l'indemnité, comme souvent quand elle reste modérée. Dans le
+            cas 3, la déduction réduit l'impôt de l'année, mais les {euros(deductible)} resteront
+            bloqués et seront imposés à la sortie : une partie de l'économie sera donc reprise plus
+            tard. Au-delà du plafond, le versement n'est plus déductible.
           </p>
 
           <h2 id="pieges">Quels pièges éviter ?</h2>
           <ul>
             <li>
-              <strong>Confondre départ volontaire et mise à la retraite.</strong> Le régime fiscal
-              change du tout au tout ; faites qualifier le départ dans les documents.
+              <strong>Confondre départ volontaire et mise à la retraite.</strong> L'impôt n'est pas du
+              tout le même ; faites écrire le type de départ dans les documents.
             </li>
             <li>
               <strong>Laisser la totalité pré-remplie</strong> alors qu'une fraction est exonérée.
@@ -409,8 +399,8 @@ export default function GuideIndemniteDepartRetraite() {
               quoi couvrir la transition avant la première pension.
             </li>
             <li>
-              <strong>Compter sur le quotient sans mesurer son effet.</strong> Son gain est faible,
-              voire nul, si votre tranche est déjà basse.
+              <strong>Compter sur le quotient sans faire le calcul.</strong> Testez les deux options
+              avant de valider la déclaration.
             </li>
             <li>
               <strong>Oublier le plafond PER</strong> : un versement supérieur n'est pas déductible.
@@ -422,7 +412,7 @@ export default function GuideIndemniteDepartRetraite() {
             <table>
               <thead>
                 <tr>
-                  <th>Piste de réflexion : verser sur un PER si…</th>
+                  <th>Verser sur un PER peut se justifier si…</th>
                   <th>À éviter ou à différer si…</th>
                 </tr>
               </thead>
@@ -469,8 +459,8 @@ export default function GuideIndemniteDepartRetraite() {
           <h3>Quelle différence entre départ volontaire et mise à la retraite ?</h3>
           <p>
             Dans le premier cas, c'est le salarié qui décide ; dans le second, l'employeur, sous
-            conditions d'âge. Le régime fiscal diffère nettement : imposition totale pour le départ
-            volontaire, exonération partielle pour la mise à la retraite.
+            conditions d'âge. L'indemnité de départ volontaire est imposée en totalité, celle de
+            mise à la retraite est en partie exonérée.
           </p>
 
           <h3>Indemnité légale ou conventionnelle : laquelle s'applique ?</h3>
@@ -483,7 +473,7 @@ export default function GuideIndemniteDepartRetraite() {
           <p>
             Oui, par le système du quotient, optionnel : selon impots.gouv.fr, il vaut pour la
             fraction imposable de l'indemnité, sans condition de montant, à déclarer en case 0XX.
-            Son intérêt dépend de votre tranche d'imposition.
+            Il apporte peu, voire rien, si votre tranche est déjà basse.
           </p>
 
           <h3>Peut-on verser son indemnité de départ sur un PER ?</h3>
@@ -494,35 +484,35 @@ export default function GuideIndemniteDepartRetraite() {
 
           <h3>Que faire de sa prime de départ à la retraite ?</h3>
           <p>
-            Il n'y a pas de réponse unique : réserve de précaution, PER, assurance-vie, remboursement
-            d'un crédit, projet personnel. Un ordre de réflexion courant consiste à sécuriser
-            d'abord la période de transition avant la première pension, puis à examiner la
-            déduction PER si la tranche marginale est élevée, puis le reste de l'épargne. Cet ordre
-            dépend de votre tranche d'imposition et de vos besoins ; il ne constitue pas un conseil
-            personnalisé : voir notre guide sur{" "}
-            <a href="/guide/investir-100000-euros-pour-la-retraite">les arbitrages d'une somme importante</a>.
+            Gardez d'abord de quoi vivre jusqu'à la première pension. Regardez ensuite le PER si votre
+            tranche marginale est élevée. Le reste peut aller vers une assurance-vie, le
+            remboursement d'un crédit ou un projet personnel. L'ordre change si vous avez un besoin
+            d'argent proche. Notre guide sur{" "}
+            <a href="/guide/investir-100000-euros-pour-la-retraite">le placement d'une somme importante</a>{" "}
+            compare les possibilités.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Notre avis</h2>
           <p>
-            L'indemnité de départ est un revenu ponctuel qui tombe l'année où le salaire est encore
-            plein et où le niveau de vie bascule. Trois questions la structurent : de quel type de
-            départ s'agit-il, quelle part est imposable, et quel usage lui donner avant qu'elle soit
-            versée. Le PER offre un levier de déduction, mais c'est un arbitrage entre une économie
-            d'impôt immédiate et un blocage assorti d'une imposition différée.
+            Mettez de côté l'impôt et de quoi vivre jusqu'à la première pension avant de placer
+            quoi que ce soit. Le PER vient après, et surtout si votre tranche est élevée l'année du
+            départ et doit baisser ensuite. Avec une tranche faible ou un projet proche, mieux vaut
+            garder l'argent disponible.
           </p>
           <p>
-            Pour replacer cette somme dans votre trajectoire,{" "}
+            Pour aller plus loin, le <a href="/simulateur-retraite">simulateur de retraite</a> vous
+            permet de tester plusieurs scénarios,{" "}
             <a href="/guide/preparer-sa-retraite-guide-complet">notre guide complet pour préparer sa retraite</a>{" "}
-            offre le cadre d'ensemble, la page sur la{" "}
+            reprend les étapes une à une, et la page sur la{" "}
             <a href="/retraite-par-capitalisation">retraite par capitalisation</a> présente les
-            enveloppes mobilisables, et le <a href="/simulateur-retraite">simulateur de retraite</a>{" "}
-            permet de tester plusieurs scénarios. Pour examiner l'usage de l'indemnité avec un
-            regard extérieur avant la signature, le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> est fait pour cela.
-            Selon votre statut, nos espaces <a href="/salaries">salariés</a>,{" "}
-            <a href="/independants">indépendants</a> et{" "}
-            <a href="/professions-liberales">professions libérales</a> complètent ce guide.
+            placements possibles. Nous avons aussi des pages pour les{" "}
+            <a href="/salaries">salariés</a>, les <a href="/independants">indépendants</a> et les{" "}
+            <a href="/professions-liberales">professions libérales</a>.
+          </p>
+          <p>
+            Vous hésitez sur l'usage de la somme ? Un{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> avant la signature
+            permet d'en discuter.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
@@ -552,16 +542,14 @@ export default function GuideIndemniteDepartRetraite() {
               votre indemnité dépend de votre contrat, de votre convention collective et de votre
               situation fiscale. Les règles citées sont celles en vigueur en novembre 2026 ; les
               plafonds d'exonération en euros et les modalités du système du quotient sont à confirmer sur
-              la page officielle et sur la notice de la déclaration. Les cas chiffrés sont des
-              illustrations pédagogiques. Les placements en unités de compte présentent un risque de
-              perte en capital ; les performances passées ne préjugent pas des performances futures.
+              la page officielle et sur la notice de la déclaration.
             </p>
           </div>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Une indemnité de départ se décide avant d'être versée : faisons le point ensemble." />
+      <CtaBanner title="Une indemnité à recevoir ? Voyons ensemble quoi en faire avant son versement." />
     </>
   );
 }

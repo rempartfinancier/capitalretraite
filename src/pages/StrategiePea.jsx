@@ -9,11 +9,11 @@ export default function StrategiePea() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Stratégie 03</span>
-          <h1>Le PEA dans une optique retraite : le levier sous-estimé</h1>
+          <span className="eyebrow">Plan d'épargne en actions</span>
+          <h1>Le PEA pour préparer sa retraite : atouts et limites</h1>
           <p className="sub">
-            On présente rarement le PEA comme un outil retraite. C'est pourtant l'une des
-            enveloppes les plus efficaces fiscalement pour capitaliser sur longue durée.
+            On pense rarement au PEA pour la retraite. C'est pourtant l'un des placements les moins
+            imposés pour qui investit en actions sur longue durée.
           </p>
         </div>
       </section>
@@ -21,148 +21,140 @@ export default function StrategiePea() {
 
       <section className="section">
         <div className="container prose">
-          <h2>La capitalisation longue durée</h2>
+          <h2>Pourquoi le PEA convient au long terme</h2>
           <p>
-            Le PEA permet d'investir en actions européennes (en direct ou via des fonds et ETF —
-            fonds indiciels cotés en bourse — éligibles) dans une enveloppe où les gains se capitalisent sans frottement fiscal tant
-            qu'aucun retrait n'est effectué. Sur un horizon de 10 à 20 ans — précisément l'horizon
-            d'une préparation retraite entamée à 45-50 ans — cette capitalisation sans imposition
-            intermédiaire est un moteur puissant.
+            Le PEA permet d'investir en actions européennes, en direct ou via des fonds et des
+            ETF éligibles (fonds indiciels cotés en bourse). Tant que vous ne retirez rien,
+            les gains se capitalisent sans impôt. Quand on commence à préparer sa retraite à
+            45-50 ans, on a 10 à 20 ans devant soi, et c'est sur cette durée que l'absence
+            d'imposition intermédiaire se fait le plus sentir.
           </p>
 
           <h2>L'exonération après 5 ans</h2>
           <p>
-            Passé le cinquième anniversaire du plan, les retraits sont exonérés d'impôt sur le
-            revenu sur les plus-values ; seuls les prélèvements sociaux restent dus. Autrement dit,
-            un PEA ouvert à 47 ans est fiscalement mûr bien avant la retraite — et chaque année qui
-            passe renforce l'intérêt de l'avoir ouvert tôt, ne serait-ce que pour « prendre date »
-            (ouvrir le plan au plus tôt, même avec un versement modeste, pour faire courir le
-            délai fiscal de cinq ans).
+            Passé le cinquième anniversaire du plan, les plus-values retirées sont exonérées
+            d'impôt sur le revenu. Seuls les prélèvements sociaux restent dus. Un PEA ouvert à
+            47 ans atteint donc ce cap bien avant la retraite. Si vous hésitez encore à
+            investir, vous pouvez déjà « prendre date » : ouvrir le plan au plus tôt, même
+            avec un versement modeste, pour faire courir le délai fiscal de cinq ans.
           </p>
 
-          <h2>Comment investir à l'intérieur d'un PEA : deux grandes voies</h2>
+          <h2>Comment investir à l'intérieur d'un PEA</h2>
           <p>
-            Ouvrir un PEA n'est que la moitié du chemin : l'enveloppe ne produit rien par
-            elle-même, tout dépend de ce que l'on y loge. Pour un particulier qui prépare sa
-            retraite, deux grandes voies existent — acheter des actions une à une, ou passer par
-            des ETF. Elles ne s'excluent pas : beaucoup de portefeuilles bien construits combinent
-            les deux, dans des proportions qui dépendent du temps disponible et de l'expérience de
+            Le résultat d'un PEA vient de ce que vous y mettez. Un particulier qui prépare sa
+            retraite a deux possibilités principales : acheter des actions une à une, ou
+            passer par des ETF. Beaucoup de portefeuilles bien construits combinent les deux,
+            dans des proportions qui dépendent du temps disponible et de l'expérience de
             chacun.
           </p>
 
-          <h3>Voie n° 1 : les actions en direct</h3>
+          <h3>Première possibilité : les actions en direct</h3>
           <p>
-            Le principe : acheter soi-même des titres d'entreprises européennes éligibles au plan
-            — une action représente une fraction du capital d'une entreprise —, en choisissant
-            chaque société une par une. Les dividendes (la part du bénéfice qu'une entreprise
-            décide de verser à ses actionnaires) sont encaissés à l'intérieur du plan et peuvent y
-            être réinvestis sans aucun frottement fiscal : tant que l'argent reste dans le PEA, ni
-            impôt sur le revenu ni prélèvements sociaux ne viennent amputer la capitalisation. Un
-            point de vigilance méconnu tempère ce tableau : certaines grandes valeurs cotées à
-            Paris ont leur siège social à l'étranger, et leurs dividendes subissent alors une
-            retenue à la source étrangère — souvent entre 15 et 35 % (ordre de grandeur, variable
-            selon les conventions fiscales entre États) — définitivement perdue dans un PEA.
+            Vous achetez vous-même des titres d'entreprises européennes éligibles au plan, en
+            choisissant chaque société (une action représente une fraction du capital d'une
+            entreprise). Les dividendes, c'est-à-dire la part du bénéfice qu'une entreprise
+            décide de verser à ses actionnaires, sont encaissés à l'intérieur du plan et
+            peuvent y être réinvestis : tant que l'argent reste dans le PEA, ni impôt sur le
+            revenu ni prélèvements sociaux ne sont retenus.
           </p>
           <p>
-            Cette voie exige trois choses : du temps, régulier et non négociable (suivre les
-            résultats des sociétés, leurs valorisations, leur actualité) ; une méthode d'analyse
-            et de décision, définie avant d'acheter et non après ; et une diversification
-            suffisante. En dessous d'une dizaine de positions, le portefeuille reste dominé par le
-            risque spécifique (le risque propre à une entreprise donnée : une déconvenue sur un
-            seul titre suffit à peser lourdement sur l'ensemble). Un ordre de grandeur couramment
-            admis : dix à vingt lignes au minimum, réparties sur plusieurs secteurs d'activité.
+            Il y a une exception peu connue. Certaines grandes valeurs cotées à Paris ont leur
+            siège social à l'étranger. Leurs dividendes subissent alors une retenue à la
+            source étrangère, souvent entre 15 et 35 % selon les conventions fiscales entre
+            États, et cette retenue est définitivement perdue dans un PEA.
           </p>
           <p>
-            <strong>Notre analyse.</strong> Un discours répandu sur les réseaux affirme que la
-            sélection de titres serait une pratique dépassée, condamnée d'avance face aux indices.
-            Cet argument est exact sur un point : sans temps, sans méthode et sans diversification,
-            acheter des actions une à une s'apparente moins à de l'investissement qu'à un passage
-            au casino. En revanche, en conclure que la sélection de titres est « morte » est un
-            raccourci : elle reste praticable, mais elle se mérite. Pour la plupart des épargnants
-            qui préparent leur retraite, les titres en direct ont vocation à rester un satellite —
-            une poche secondaire, de taille maîtrisée — et non le cœur du portefeuille. Dernière
-            mise au point : les « actions de bon père de famille » n'existent pas au sens garanti
-            du terme. Aussi ancienne et solide qu'une société paraisse, son cours peut baisser
-            durablement, et un capital investi en actions n'est jamais garanti.
+            Choisir ses actions demande du temps, régulièrement, pour suivre les résultats des
+            sociétés, leurs valorisations et leur actualité. Il faut aussi une méthode
+            d'analyse et de décision, définie avant d'acheter, et une diversification
+            suffisante. En dessous d'une dizaine de positions, le portefeuille reste dominé
+            par le risque spécifique : une déconvenue sur une seule entreprise suffit à peser
+            lourdement sur l'ensemble. On admet couramment qu'il faut dix à vingt lignes au
+            minimum, réparties sur plusieurs secteurs d'activité.
           </p>
           <p>
-            Côté espérance de gain, le repère disponible est celui des marchés dans leur ensemble :
-            les indices actions mondiaux ont historiquement dégagé entre{" "}
-            {pct(RENDEMENTS.ucActionsLongTerme.min)} et {pct(RENDEMENTS.ucActionsLongTerme.max)} par
+            On lit souvent sur les réseaux que choisir ses titres soi-même est une pratique
+            dépassée, condamnée d'avance face aux indices. Sans temps, sans méthode et sans
+            diversification, c'est en effet plus proche du casino que de l'investissement.
+            Avec les trois, la sélection de titres reste praticable. Pour la plupart des
+            épargnants qui préparent leur retraite, nous la limiterions toutefois à une part
+            secondaire du portefeuille, de taille maîtrisée.
+          </p>
+          <p>
+            Méfiez-vous enfin des « actions de bon père de famille ». Aussi ancienne et solide
+            qu'une société paraisse, son cours peut baisser durablement, et un capital investi
+            en actions n'est jamais garanti.
+          </p>
+          <p>
+            Quant au rendement, le seul repère disponible est celui des marchés dans leur
+            ensemble : les indices actions mondiaux ont historiquement dégagé
+            entre {pct(RENDEMENTS.ucActionsLongTerme.min)} et {pct(RENDEMENTS.ucActionsLongTerme.max)} par
             an ({RENDEMENTS.ucActionsLongTerme.periode}, dividendes réinvestis, avant frais et
-            fiscalité — constat passé, non une projection). Mais ce repère vaut pour un marché
-            entier : un portefeuille concentré de quelques titres peut s'en écarter très fortement,
-            à la hausse comme à la baisse. Le niveau de risque est élevé, et les performances
-            passées ne préjugent pas des performances futures.
+            fiscalité). Un portefeuille concentré sur quelques titres peut s'en écarter très
+            fortement, à la hausse comme à la baisse.
           </p>
 
-          <h3>Voie n° 2 : les ETF actions</h3>
+          <h3>Seconde possibilité : les ETF actions</h3>
           <p>
-            Un ETF est un fonds coté en bourse qui se contente de répliquer un indice —
-            c'est-à-dire un panier d'actions représentatif d'un marché entier, à l'image du CAC 40
-            pour les grandes valeurs françaises — au lieu de rémunérer une équipe de gérants pour
-            sélectionner des titres. Deux conséquences directes : une diversification immédiate
-            (des centaines d'entreprises en un seul achat) et des frais réduits, de l'ordre de{" "}
-            {pct(FRAIS_TYPES.etf.fraisCourants.min)} à{" "}
-            {pct(FRAIS_TYPES.etf.fraisCourants.max)} par an pour les ETF les plus
-            courants, contre {pct(FRAIS_TYPES.fondsActionsClassiques.fraisCourants.min)} à{" "}
-            {pct(FRAIS_TYPES.fondsActionsClassiques.fraisCourants.max)} par an pour les fonds
-            d'actions classiques en gestion active (ordres de grandeur constatés à la date de
-            révision de nos hypothèses, {HYPOTHESES_MAJ} — à comparer support par support). Des
-            frais faibles sont un avantage structurel mesurable ; ils ne garantissent pas pour
-            autant, à eux seuls, une meilleure performance nette.
+            Un ETF est un fonds coté en bourse qui réplique un indice, c'est-à-dire un panier
+            d'actions représentatif d'un marché entier, comme le CAC 40 pour les grandes
+            valeurs françaises. Il n'a pas à rémunérer une équipe de gérants pour sélectionner
+            des titres. Vous détenez des centaines d'entreprises en un seul achat, et les
+            frais sont réduits : de l'ordre
+            de {pct(FRAIS_TYPES.etf.fraisCourants.min)} à {pct(FRAIS_TYPES.etf.fraisCourants.max)} par
+            an pour les ETF les plus courants,
+            contre {pct(FRAIS_TYPES.fondsActionsClassiques.fraisCourants.min)} à {pct(FRAIS_TYPES.fondsActionsClassiques.fraisCourants.max)} par
+            an pour les fonds d'actions classiques en gestion active (constats à la date de
+            révision de nos hypothèses, {HYPOTHESES_MAJ}, à comparer support par support). Des
+            frais faibles sont un avantage mesurable. Ils ne garantissent pas, à eux seuls,
+            une meilleure performance nette.
           </p>
           <p>
-            <strong>Notre analyse.</strong> Le point de départ est un accord franc : pour la
-            plupart des épargnants qui préparent leur retraite, un ETF largement diversifié
-            constitue un cœur de portefeuille pertinent — simple, peu coûteux, efficace sur longue
-            durée. En revanche, « passif » ne veut pas dire « sans réflexion ». Choisir un ETF,
-            c'est d'abord choisir un indice, et ce choix est une décision d'investissement à part
-            entière. Le MSCI World, malgré son nom, ne couvre que les pays développés et est
-            aujourd'hui composé d'environ 70 % d'actions américaines (composition constatée à la
-            révision de {HYPOTHESES_MAJ} des hypothèses du site), avec une forte concentration sur
-            quelques géants technologiques ; le S&P 500 est, lui, exclusivement américain. Empiler
-            plusieurs de ces ETF en croyant se diversifier revient souvent à acheter plusieurs fois
-            les mêmes actions.
+            Pour la plupart des épargnants qui préparent leur retraite, un ETF largement
+            diversifié fait une bonne base de portefeuille : simple, peu coûteuse, efficace
+            sur longue durée. Il reste à choisir l'indice, et c'est une vraie décision
+            d'investissement. Le MSCI World, malgré son nom, ne couvre que les pays développés
+            et est aujourd'hui composé d'environ 70 % d'actions américaines (composition
+            constatée à la révision de {HYPOTHESES_MAJ} des hypothèses du site), avec une
+            forte concentration sur quelques géants technologiques. Le S&P 500 est
+            exclusivement américain. En empilant plusieurs de ces ETF pour se diversifier, on
+            achète souvent plusieurs fois les mêmes actions.
           </p>
           <p>
-            Second point de réflexion, propre au PEA : la réplication synthétique. La
-            réglementation impose au plan un quota de 75 % de titres d'entreprises européennes.
-            Les ETF « monde » ou américains éligibles au PEA respectent cette règle en détenant
-            réellement un panier d'actions européennes, dont ils échangent la performance contre
-            celle de l'indice visé grâce à un contrat conclu avec une banque (c'est la
-            « réplication synthétique »). Le mécanisme est éprouvé et encadré, mais il appelle deux
-            remarques, sans alarmisme : il introduit un risque de contrepartie (la défaillance de
-            la banque partenaire du contrat — risque réel quoique limité et réglementé), et il
-            repose sur une tolérance réglementaire qui pourrait, en théorie, évoluer. Une piste de
-            réflexion prudente : ne pas bâtir la totalité de son PEA sur des indices non européens
-            via ce mécanisme, et conserver une part investie sur un indice européen large —
-            d'autant que la cote européenne compte ses propres leaders mondiaux. Pour approfondir
-            l'arbitrage entre ETF et gestion active au-delà du seul cadre du PEA, notre guide{" "}
-            <Link to="/guide/etf-ou-fonds-actifs">ETF ou fonds de gestion active</Link> détaille le
-            débat sans caricature.
+            Le PEA ajoute une particularité : la réplication synthétique. La réglementation
+            impose au plan un quota de 75 % de titres d'entreprises européennes. Les ETF
+            « monde » ou américains éligibles au PEA respectent cette règle en détenant
+            réellement un panier d'actions européennes, dont ils échangent la performance
+            contre celle de l'indice visé grâce à un contrat conclu avec une banque. Le
+            mécanisme est éprouvé et encadré. Il introduit cependant un risque de contrepartie
+            (la défaillance de la banque partenaire du contrat, un risque réel quoique limité
+            et réglementé), et il repose sur une tolérance réglementaire qui pourrait, en
+            théorie, évoluer.
           </p>
           <p>
-            Côté rendement, le repère est le même que pour les actions en direct : entre{" "}
-            {pct(RENDEMENTS.ucActionsLongTerme.min)} et {pct(RENDEMENTS.ucActionsLongTerme.max)} par
-            an pour les indices actions mondiaux ({RENDEMENTS.ucActionsLongTerme.periode},
-            dividendes réinvestis, avant frais et fiscalité). Cette moyenne lisse des années très
-            contrastées, y compris des années fortement négatives : le capital n'est jamais
-            garanti, il fluctue à la hausse comme à la baisse, et les performances passées ne
-            préjugent pas des performances futures.
+            Par prudence, mieux vaut donc ne pas bâtir la totalité de son PEA sur des indices
+            non européens par ce biais, et en garder une part sur un indice européen large, où
+            l'on trouve aussi des leaders mondiaux. Pour comparer ETF et gestion active
+            au-delà du PEA, lisez notre guide <Link to="/guide/etf-ou-fonds-actifs">ETF ou
+            fonds de gestion active</Link>.
+          </p>
+          <p>
+            Le repère de rendement est le même que pour les actions en direct :
+            entre {pct(RENDEMENTS.ucActionsLongTerme.min)} et {pct(RENDEMENTS.ucActionsLongTerme.max)} par
+            an pour les indices actions mondiaux, avant frais et fiscalité. Cette moyenne
+            lisse des années très contrastées, dont certaines fortement négatives : là non
+            plus, le capital n'est jamais garanti.
           </p>
 
-          <h3>Mesurer l'effet de la capitalisation : le simulateur</h3>
+          <h3>Simulateur : l'effet de la durée et des frais</h3>
           <p>
-            La force du PEA se joue sur la durée : des versements réguliers, des gains qui se
-            recapitalisent sans imposition intermédiaire, puis une sortie après 5 ans où les
-            plus-values sont exonérées d'impôt sur le revenu — seuls les prélèvements sociaux
-            ({pct(FISCALITE.prelevementsSociaux.pea)} sur les gains, taux applicable au PEA depuis
-            la LFSS 2026, en vigueur en {HYPOTHESES_MAJ}) restent dus. Le simulateur ci-dessous
-            permet de visualiser cette
-            mécanique : modifiez le versement, la durée, l'hypothèse de rendement et surtout les
-            frais annuels — c'est un bon moyen de mesurer ce que des supports chargés en frais
-            coûtent réellement sur vingt ans.
+            Le simulateur ci-dessous reproduit la vie d'un PEA : des versements réguliers, des
+            gains qui se recapitalisent sans imposition intermédiaire, puis une sortie après 5
+            ans où seuls les prélèvements sociaux restent dus
+            ({pct(FISCALITE.prelevementsSociaux.pea)} sur les gains, taux applicable au PEA
+            depuis la LFSS 2026, en vigueur en {HYPOTHESES_MAJ}). Modifiez le versement, la
+            durée, l'hypothèse de rendement et surtout les frais annuels : vous verrez ce que
+            des supports chargés en frais coûtent sur vingt ans.
           </p>
           <SimulateurCapitalisation enveloppe="pea" />
 
@@ -183,7 +175,7 @@ export default function StrategiePea() {
               </tr>
               <tr>
                 <td>Diversification</td>
-                <td>À construire soi-même — dix à vingt lignes au minimum</td>
+                <td>À construire soi-même : dix à vingt lignes au minimum</td>
                 <td>Immédiate : des centaines de valeurs en un seul achat</td>
               </tr>
               <tr>
@@ -210,119 +202,110 @@ export default function StrategiePea() {
             </tbody>
           </table>
           <p>
-            Dans les deux cas, le capital investi n'est pas garanti. Et les deux voies se
-            combinent : un cœur d'ETF diversifiés complété d'une poche de titres choisis est une
-            architecture fréquente chez les épargnants qui veulent rester acteurs de leur plan.
+            Dans les deux cas, vous pouvez perdre une partie de votre capital. Les actions en
+            direct ne s'adressent qu'à ceux qui ont le temps de les suivre ; les autres
+            peuvent s'en tenir aux ETF. Et les deux se combinent bien. Une base d'ETF
+            diversifiés, complétée par quelques titres choisis, est une construction fréquente
+            chez les épargnants qui veulent garder la main sur leur plan.
           </p>
 
           <div className="note">
-            Le contenant compte autant que le contenu : à supports identiques, le même PEA peut
-            coûter plusieurs fois plus cher selon l'établissement où il est ouvert. Notre guide
-            détaillé <Link to="/guide/pea-banque-ou-courtier">PEA : banque ou courtier ?</Link> passe
-            ces écarts en revue, poste par poste.
+            À supports identiques, le même PEA peut coûter plusieurs fois plus cher selon
+            l'établissement où il est ouvert. Notre guide{" "}
+            <Link to="/guide/pea-banque-ou-courtier">PEA : banque ou courtier ?</Link> compare ces
+            écarts poste par poste.
           </div>
 
-          <h2>La rente viagère défiscalisée : l'option méconnue</h2>
+          <h2>La sortie en rente viagère, exonérée d'impôt sur le revenu</h2>
           <p>
-            C'est le point que presque personne ne connaît : après 5 ans, un PEA peut être converti
-            en rente viagère (un revenu versé jusqu'au décès, en contrepartie de l'abandon
-            définitif du capital), <strong>exonérée d'impôt sur le revenu</strong> (les
-            prélèvements sociaux s'appliquent sur une fraction de la rente, dégressive avec
-            l'âge). Pour qui recherche un revenu à vie, c'est une sortie fiscalement très
-            favorable sur le papier — à mettre en regard de la perte du capital transmissible. Ce
-            choix, irréversible, se pèse au cas par cas.
+            Peu d'épargnants le savent : après 5 ans, un PEA peut être converti en rente
+            viagère (un revenu versé jusqu'au décès, en contrepartie de l'abandon définitif du
+            capital), <strong>exonérée d'impôt sur le revenu</strong>. Les prélèvements
+            sociaux s'appliquent sur une fraction de la rente, dégressive avec l'âge. Pour qui
+            recherche un revenu à vie, c'est une sortie fiscalement très favorable. Mais le
+            choix est irréversible et vos héritiers ne recevront rien de ce capital : si vous
+            tenez à transmettre, elle n'est pas faite pour vous.
           </p>
 
-          <h2>Le PEA et la succession : le point que presque personne ne regarde</h2>
+          <h2>Le PEA et la succession</h2>
           <p>
-            Au décès de son titulaire, le PEA est automatiquement clôturé — c'est la règle, sans
-            option ni exception. Les titres ne sont pas vendus d'office : ils sont transférés sur
-            un compte-titres ordinaire (un compte d'investissement classique, sans avantage
-            fiscal) au profit des héritiers. Mais l'enveloppe fiscale, elle, s'éteint
-            définitivement, avec deux conséquences concrètes. D'une part, les prélèvements
-            sociaux ({pct(FISCALITE.prelevementsSociaux.pea)}, taux applicable au PEA, en vigueur
-            en {HYPOTHESES_MAJ}) deviennent exigibles sur les gains accumulés depuis l'ouverture
-            du plan. D'autre part,
-            le capital entre dans la masse successorale et supporte les droits de succession dans
-            les conditions de droit commun — sans abattement spécifique comparable à celui de
-            l'assurance-vie (152 500 € par bénéficiaire pour les versements effectués avant
-            70 ans, barème en vigueur en {HYPOTHESES_MAJ}).
+            Au décès de son titulaire, le PEA est automatiquement clôturé, sans option ni
+            exception. Les titres ne sont pas vendus d'office : ils sont transférés sur un
+            compte-titres ordinaire (un compte d'investissement classique, sans avantage
+            fiscal) au profit des héritiers. L'avantage fiscal, lui, disparaît, avec deux
+            conséquences. Les prélèvements sociaux ({pct(FISCALITE.prelevementsSociaux.pea)},
+            taux applicable au PEA, en vigueur en {HYPOTHESES_MAJ}) deviennent exigibles sur
+            les gains accumulés depuis l'ouverture du plan. Et le capital entre dans la
+            succession, où il supporte les droits dans les conditions de droit commun, sans
+            abattement spécifique comparable à celui de l'assurance-vie (152 500 € par
+            bénéficiaire pour les versements effectués avant 70 ans, barème en vigueur
+            en {HYPOTHESES_MAJ}).
           </p>
           <p>
-            <strong>Notre analyse.</strong> L'exonération après 5 ans est réelle, la rente
-            défiscalisée aussi — sur ce point, rien à retrancher. Mais ces atouts ont un
-            périmètre précis : ils ne bénéficient qu'au titulaire, de son vivant. Pour transmettre
-            un capital, le PEA est nettement moins bien traité fiscalement que d'autres
-            enveloppes, et le retenir dans cet objectif serait un contresens. La conclusion n'est
-            pas de s'en détourner, au contraire : elle clarifie son rôle. Le PEA est une enveloppe
-            à consommer de son vivant — capitaliser pendant la vie active, puis puiser dedans pour
-            générer des revenus de retraite, le terrain où son régime fiscal est le plus efficace.
-            Une piste de réflexion fréquente consiste d'ailleurs à puiser d'abord dans le PEA une
-            fois à la retraite, et à préserver plus longtemps les enveloppes mieux traitées à la
-            transmission, comme l'<Link to="/strategies/assurance-vie-retraite">assurance-vie</Link> ;
-            l'ordre pertinent dépend toutefois de chaque situation patrimoniale et se détermine au
-            cas par cas. Notre guide{" "}
-            <Link to="/guide/pea-ou-assurance-vie">PEA ou assurance-vie</Link> détaille ce duel
-            consommer/transmettre, et{" "}
-            <Link to="/guide/pea-ou-per-pour-la-retraite">PEA ou PER</Link> le prolonge côté
-            transmission pure face à l'abattement successoral du PER.
+            L'exonération après 5 ans et la rente ne profitent donc qu'au titulaire, de son
+            vivant. Pour transmettre un capital, le PEA est un mauvais choix : d'autres
+            placements sont nettement mieux traités. Il est fait pour être dépensé,
+            c'est-à-dire alimenté pendant la vie active, puis utilisé pour produire des
+            revenus de retraite.
+          </p>
+          <p>
+            Une fois à la retraite, on peut par exemple puiser d'abord dans le PEA et
+            préserver plus longtemps les placements mieux traités à la transmission, comme
+            l'<Link to="/strategies/assurance-vie-retraite">assurance-vie</Link>. Cet ordre
+            peut changer selon vos autres avoirs, votre impôt et ce que vous voulez laisser à
+            vos proches. Nos guides <Link to="/guide/pea-ou-assurance-vie">PEA ou
+            assurance-vie</Link> et <Link to="/guide/pea-ou-per-pour-la-retraite">PEA ou
+            PER</Link> comparent ces placements deux à deux, y compris face à l'abattement
+            successoral du PER.
           </p>
 
           <h2>Le plafond</h2>
           <p>
-            Les versements sur un PEA sont plafonnés à 150 000 € par personne (300 000 € pour un
-            couple avec deux plans, et davantage via le PEA-PME — plan jumeau réservé aux titres
-            de petites et moyennes entreprises, avec son propre plafond). Le capital, lui, peut croître
-            au-delà sans limite : le plafond porte sur les versements, pas sur la valeur du plan.
+            Les versements sur un PEA sont plafonnés à 150 000 € par personne, soit 300 000 €
+            pour un couple avec deux plans. On peut aller au-delà avec le PEA-PME, un plan
+            jumeau réservé aux titres de petites et moyennes entreprises, qui a son propre
+            plafond. La limite porte sur les versements : la valeur du plan, elle, peut
+            croître au-delà sans limite.
           </p>
 
-          <h2>Pour qui est-ce pertinent ?</h2>
+          <h2>À qui le PEA convient-il ?</h2>
           <ul>
-            <li>Épargnants à horizon long (8 ans et plus), capables de tolérer les fluctuations ;</li>
-            <li>Profils déjà dotés d'une épargne de précaution et d'une base sécurisée ;</li>
+            <li>Aux épargnants à horizon long (8 ans et plus), capables de tolérer les fluctuations ;</li>
+            <li>À ceux qui ont déjà une épargne de précaution et une base sécurisée ;</li>
             <li>
-              Contribuables dont la TMI (tranche marginale d'imposition — le taux d'impôt qui
-              s'applique à la dernière tranche de vos revenus) rend la déduction PER peu
-              intéressante, et qui cherchent
-              une alternative fiscalement efficace.
+              Aux contribuables dont la TMI (tranche marginale d'imposition, c'est-à-dire le taux
+              d'impôt qui s'applique à la dernière tranche de leurs revenus) rend la déduction du PER
+              peu intéressante, et qui cherchent un autre placement fiscalement efficace.
             </li>
           </ul>
 
-          <h2>Les limites — et elles sont réelles</h2>
-          <p>
-            Notre guide <Link to="/guide/inconvenients-du-pea">les inconvénients du PEA</Link> reprend
-            chacun des points ci-dessous en détail, sans les minimiser.
-          </p>
+          <h2>Les limites du PEA</h2>
           <ul>
             <li>
-              <strong>Aucune garantie du capital</strong> : un PEA est investi en actions ; sa
-              valeur fluctue, parfois fortement, et peut être en baisse au moment où vous auriez
-              besoin des fonds ;
+              <strong>Aucune garantie du capital</strong> : un PEA est investi en actions. Sa valeur
+              fluctue, parfois fortement, et peut être en baisse au moment où vous auriez besoin des
+              fonds ;
             </li>
             <li>
-              <strong>La volatilité impose une discipline de sortie</strong> : sécuriser
-              progressivement à l'approche de la retraite, plutôt que vendre en urgence au pire moment ;
+              <strong>Une sortie à préparer</strong> : à cause de cette volatilité, il faut sécuriser
+              progressivement à l'approche de la retraite, pour ne pas avoir à vendre en urgence au
+              pire moment ;
             </li>
             <li>L'univers d'investissement est restreint aux titres européens éligibles ;</li>
             <li>Un retrait avant 5 ans entraîne en principe la clôture du plan ;</li>
-            <li>
-              La clôture automatique au décès en fait un outil mal adapté à la transmission (voir
-              la section consacrée à la succession, plus haut).
-            </li>
+            <li>La clôture automatique au décès en fait un outil mal adapté à la transmission.</li>
           </ul>
-
-          <div className="note">
-            Piste de réflexion : le PEA se pense rarement seul. Sa place dépend de ce que vos
-            autres enveloppes couvrent déjà — c'est une question d'architecture globale, pas de
-            produit isolé.
-          </div>
+          <p>
+            Notre guide <Link to="/guide/inconvenients-du-pea">les inconvénients du PEA</Link> reprend
+            chacun de ces points en détail.
+          </p>
 
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
 
-      <CtaBanner title="Le PEA a-t-il sa place dans votre architecture retraite ?" button="Prendre rendez-vous" />
+            <CtaBanner title="Le PEA a-t-il sa place dans votre épargne retraite ?" button="Prendre rendez-vous" />
     </>
   );
 }

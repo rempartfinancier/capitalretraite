@@ -73,7 +73,7 @@ export default function GuideVitalIncertitude() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide · La retraite par capitalisation est devenue vitale · Incertitude</span>
+          <span className="eyebrow">Droits à la retraite</span>
           <h1>Vos droits à la retraite futurs sont-ils certains ? Ce qui est connu, ce qui ne l'est pas</h1>
           <p className="sub">
             Publié le {MAJ} · mis à jour le {MAJ}
@@ -84,27 +84,21 @@ export default function GuideVitalIncertitude() {
       <section className="section">
         <div className="container prose">
           <EnBref>
-            les droits déjà constitués (trimestres, points) sont enregistrés, mais le montant de votre pension
-            dépend de règles appliquées au moment du départ, et elles peuvent encore changer. Le Conseil
+            vos trimestres et vos points sont enregistrés, mais le montant de votre pension sera calculé avec les règles en vigueur à votre départ, et elles peuvent encore changer. Le Conseil
             d'orientation des retraites (COR, rapport de juin 2026) projette un solde du système de{" "}
             {dec(V5_COR.soldeProjetePtPib[2070])} points de PIB en 2070 dans son scénario de référence
             (productivité de {pct(PROD_REF)} par an), et de {dec(VAR.productivite10)} à {dec(VAR.productivite04)} points
             selon la croissance retenue. Selon le même rapport, la pension moyenne passerait de{" "}
             {pct(V5_COR.pensionRelativeRevenuActivitePct[2025])} à {pct(V5_COR.pensionRelativeRevenuActivitePct[2070])} du
             revenu d'activité moyen entre 2025 et 2070. Un écart de {pct(cas10.e)} sur une pension moyenne de{" "}
-            {euros(PENSION)} par mois représente {euros(cas10.manque)} mensuels à combler : ni un drame ni un détail.
+            {euros(PENSION)} par mois représente {euros(cas10.manque)} mensuels à combler.
           </EnBref>
 
           <p>
-            Une salariée de 48 ans reçoit son relevé de carrière. Le chiffre affiché lui paraît rassurant. Elle se
-            demande pourtant s'il sera encore valable dans quinze ans : l'âge de départ sera-t-il le même, la pension
-            sera-t-elle revalorisée comme l'inflation, les règles fiscales resteront-elles identiques ? Ces questions
-            sont légitimes, et personne ne peut y répondre avec certitude. Cette page distingue ce qui est acquis, ce qui
-            est modifiable et ce que l'on peut vérifier dès aujourd'hui. Elle fait partie de la série{" "}
-            <a href="/guide/pourquoi-la-retraite-par-capitalisation-est-devenue-vitale">
-              pourquoi la retraite par capitalisation est devenue vitale
-            </a>{" "}
-            et ne cherche pas à prédire l'avenir du système par répartition : elle aide à préparer plusieurs avenirs possibles.
+            Vous avez 48 ans, vous venez de recevoir votre estimation de pension et le montant vous paraît correct. Sera-t-il encore valable dans quinze ans ? Personne ne peut le garantir : l'âge de départ, la revalorisation ou l'impôt peuvent changer d'ici là. Vous pouvez en revanche savoir ce qui est déjà acquis, le vérifier dès aujourd'hui et mesurer ce que vous coûterait une pension un peu plus faible. Pour le contexte général, lisez{" "}
+<a href="/guide/pourquoi-la-retraite-par-capitalisation-est-devenue-vitale">
+pourquoi la retraite par capitalisation est devenue vitale
+</a>.
           </p>
           <ConventionCalcul />
 
@@ -115,22 +109,20 @@ export default function GuideVitalIncertitude() {
               ["precedents", "Les règles ont-elles déjà changé pour des personnes proches du départ ?"],
               ["cor", "Que disent les scénarios du COR sur l'incertitude ?"],
               ["indexation", "Et si les pensions sont moins revalorisées que l'inflation ?"],
-              ["exemple", "Combien coûterait de combler un écart de pension ?"],
+              ["exemple", "Combien coûterait un écart de pension à combler ?"],
               ["verifier", "Comment vérifier mes droits, étape par étape ?"],
-              ["preparer", "Comment se préparer à une incertitude que l'on ne peut pas lever ?"],
+              ["preparer", "Comment se préparer sans connaître les règles futures ?"],
               ["pour-qui", "Pour qui cette page est-elle utile ?"],
               ["erreurs", "Quelles erreurs éviter ?"],
               ["inconnues", "Ce que nous ne savons pas"],
               ["faq", "Questions fréquentes"],
-              ["synthese", "Notre analyse, en synthèse"],
+              ["synthese", "Notre avis"],
             ]}
           />
 
           <h2 id="acquis">Qu'est-ce qui est acquis dans mes droits à la retraite ?</h2>
           <Reponse>
-            Ce qui est acquis, ce sont les périodes et les cotisations enregistrées : trimestres dans le régime de base,
-            points dans les régimes complémentaires, éléments de carrière. Votre relevé de carrière les recense. Le montant
-            final de la pension, lui, résulte de règles de calcul appliquées au moment de votre départ.
+            Les périodes et les cotisations déjà enregistrées sont acquises : trimestres dans le régime de base, points dans les régimes complémentaires, éléments de carrière. Vous les trouverez sur votre relevé de carrière. Le montant de la pension, lui, sera calculé avec les règles en vigueur au moment de votre départ.
           </Reponse>
           <Definition terme="Droits constitués">
             périodes d'activité, de cotisation ou assimilées déjà inscrites à votre compte auprès des régimes de retraite.
@@ -142,30 +134,27 @@ export default function GuideVitalIncertitude() {
             <a href="https://www.info-retraite.fr" target="_blank" rel="noopener noreferrer">info-retraite.fr</a>.
           </Definition>
           <p>
-            La distinction compte. Vos droits constitués sont des données de fait : tant que votre carrière est
-            correctement reportée, elles ne s'effacent pas. Mais ils ne sont pas, à eux seuls, une pension en euros. Pour en
-            faire une pension, il faut appliquer des règles : âge à partir duquel le départ est possible, durée d'assurance
+            Tant que votre carrière est correctement reportée, vos droits constitués ne s'effacent pas. Mais des trimestres et des points ne sont pas encore des euros. Pour les convertir en pension, on applique des règles : âge à partir duquel le départ est possible, durée d'assurance
             exigée pour éviter une décote, mode de calcul du salaire de référence, valeur du point, revalorisation chaque
             année, prélèvements sociaux et impôt. Ces règles sont fixées par la loi ou par les partenaires sociaux et peuvent
             être modifiées pour l'avenir. La pension moyenne de droit direct en France est ainsi de {euros(PENSION)} bruts par
             mois pour {dec(V5_FRANCE.retraitesDroitDirectMillions2024)} millions de retraités de droit direct, selon la DREES
-            (édition 2026, données 2024) : une moyenne, qui ne dit rien de votre cas.
+            (édition 2026, données 2024). Votre pension peut être très éloignée de cette moyenne.
           </p>
           <p>
-            Selon votre statut, les droits et les points ne se lisent pas de la même façon. Voir l'
-            <a href="/salaries">espace salariés</a>, l'<a href="/independants">espace indépendants</a> ou l'
-            <a href="/professions-liberales">espace professions libérales</a> pour les régimes qui vous concernent.
+            Les régimes changent avec le statut : retrouvez le vôtre dans l'
+<a href="/salaries">espace salariés</a>, l'<a href="/independants">espace indépendants</a> ou l'
+<a href="/professions-liberales">espace professions libérales</a>.
           </p>
 
           <h2 id="modifiable">Qu'est-ce qui peut encore changer dans ma retraite future ?</h2>
           <Reponse>
             Quatre grands paramètres peuvent évoluer : l'âge de départ, la durée d'assurance requise, l'indexation des
-            pensions et la fiscalité ou les prélèvements. Chacun a déjà changé dans le passé, sans que l'on puisse dire
-            s'il changera de nouveau. Le plus prudent est de raisonner par scénarios plutôt que sur un chiffre unique.
+            pensions et la fiscalité ou les prélèvements. Chacun a déjà changé dans le passé, sans que l'on puisse dire s'il changera de nouveau. Faites donc vos calculs avec plusieurs montants de pension, dont un plus bas que l'estimation.
           </Reponse>
           <Tableau
-            legende="Paramètres modifiables de la retraite et précédents connus (sans prédiction)"
-            colonnes={["Paramètre", "Ce qui est fixé aujourd'hui", "Précédent connu", "Où se vérifier"]}
+            legende="Ce qui peut changer dans le calcul de la retraite, et ce qui a déjà changé"
+colonnes={["Paramètre", "Ce qui est fixé aujourd'hui", "Précédent connu", "Où le contrôler"]}
             lignes={[
               [
                 "Âge de départ",
@@ -194,16 +183,13 @@ export default function GuideVitalIncertitude() {
             ]}
           />
           <p>
-            Ce tableau ne dit pas que ces paramètres vont changer : il dit qu'ils sont réglables, et que le système peut
-            évoluer par plusieurs leviers (cotisations, âge de départ, indexation, ressources). Nous ne tranchons pas entre
-            eux. Notre rôle est de vous aider à mesurer ce qui se passerait pour vous si l'un de ces leviers était actionné.
+            Rien ne dit que ces paramètres vont changer, ni lesquels. Pour équilibrer le système, on peut jouer sur les cotisations, l'âge de départ, l'indexation ou les ressources, et nous ne tranchons pas entre ces options. Mesurez plutôt ce que chacune changerait pour vous : partir un an plus tard, ou toucher une pension qui augmente moins vite que les prix.
           </p>
 
           <h2 id="precedents">Les règles ont-elles déjà changé pour des personnes proches du départ ?</h2>
           <Reponse>
             Oui. Plusieurs lois ont modifié l'âge ou la durée en cours de carrière, y compris pour des assurés déjà proches
-            de la retraite. La dernière en date, la loi de financement de la sécurité sociale pour 2026, a même suspendu
-            temporairement une partie de la réforme de 2023. L'histoire montre que les règles ne sont pas figées.
+            de la retraite. La dernière en date, la loi de financement de la sécurité sociale pour 2026, a même suspendu temporairement une partie de la réforme de 2023. Les règles peuvent donc bouger dans les deux sens.
           </Reponse>
           <Tableau
             legende={`Chronologie des repères législatifs (source : ${V8_REFORMES.source.split(";")[0]} et autres, mise à jour du ${MAJ})`}
@@ -211,19 +197,16 @@ export default function GuideVitalIncertitude() {
             lignes={V8_REFORMES.jalons.map((j) => [String(j.annee), j.nom, j.contenu])}
           />
           <p>
-            Cette liste est volontairement factuelle. Pour le détail, la lecture par génération et les effets de chaque
-            texte, voir notre page{" "}
-            <a href="/guide/reformes-des-retraites-depuis-1993-ce-qui-a-change">réformes des retraites depuis 1993</a>. Pour
-            les règles de départ en détail, voir{" "}
+            Les effets de chaque texte, génération par génération, sont expliqués dans notre guide sur les{" "}
+<a href="/guide/reformes-des-retraites-depuis-1993-ce-qui-a-change">réformes des retraites depuis 1993</a>. Pour les règles de départ, voyez{" "}
             <a href="/guide/age-de-depart-retraite-trimestres-duree-assurance">l'âge de départ, les trimestres et la durée d'assurance</a>.
-            Selon L'Assurance retraite (page mise à jour le 1er juin 2026), le départ anticipé pour carrière longue a aussi
-            été décalé pour certaines générations : ce type de détail se vérifie sur le site de l'organisme, pas dans un guide.
+            Selon L'Assurance retraite (page mise à jour le 1er juin 2026), le départ anticipé pour carrière longue a aussi été décalé pour certaines générations. Si vous êtes concerné, contrôlez votre cas directement sur son site.
           </p>
 
           <h2 id="cor">Que disent les scénarios du COR sur l'incertitude ?</h2>
           <Reponse>
-            Le COR ne prévoit pas : il projette selon des hypothèses. Dans son rapport de juin 2026, il retient trois
-            hypothèses de croissance de la productivité ({pct(PROD_BAS)}, {pct(PROD_REF)} et {pct(PROD_HAUT)} par an). Dans les
+            Le COR calcule ce qui se passerait selon plusieurs hypothèses. Dans son rapport de juin 2026, il en retient trois pour la
+            croissance de la productivité ({pct(PROD_BAS)}, {pct(PROD_REF)} et {pct(PROD_HAUT)} par an). Dans les
             trois cas, le système reste en besoin de financement en 2070 ; l'ampleur varie de {dec(VAR.productivite10)} à{" "}
             {dec(VAR.productivite04)} points de PIB.
           </Reponse>
@@ -241,60 +224,50 @@ export default function GuideVitalIncertitude() {
             ]}
           />
           <p>
-            Deux points méritent d'être lus avec prudence. Le premier : ces projections changent d'un rapport à l'autre. Le
-            solde projeté pour 2070 est passé de {dec(V5_COR.coR2025Solde2070PtPib)} point de PIB (rapport de juin 2025) à{" "}
+            Ces projections changent d'un rapport à l'autre. Le solde projeté pour 2070 est passé de {dec(V5_COR.coR2025Solde2070PtPib)} point de PIB (rapport de juin 2025) à{" "}
             {dec(V5_COR.soldeProjetePtPib[2070])} points (rapport de juin 2026), notamment à cause de nouvelles
             hypothèses démographiques (fécondité de {dec(V8_RATIO_HYPOTHESES.fecondite, 2)} enfant par femme au lieu de 1,8) ; selon le COR,
             la revalorisation Agirc-Arrco et l'intégration de la suspension de 2026 y contribuent aussi.
-            Le second : un déficit projeté n'est pas une pension réduite. Il indique un besoin de financement que la
-            collectivité peut combler de plusieurs façons. Selon le COR, la pension moyenne représenterait{" "}
+            Ne confondez pas non plus déficit projeté et pension réduite : la collectivité peut combler un besoin de financement de plusieurs façons. Selon le COR, la pension moyenne représenterait{" "}
             {pct(V5_COR.pensionRelativeRevenuActivitePct[2070])} du revenu d'activité moyen en 2070, contre{" "}
-            {pct(V5_COR.pensionRelativeRevenuActivitePct[2025])} en 2025 : cela traduit une pension qui progresse moins vite
-            que les revenus, pas nécessairement une pension qui baisse en euros.
+            {pct(V5_COR.pensionRelativeRevenuActivitePct[2025])} en 2025. La pension progresserait donc moins vite que les revenus, sans forcément baisser en euros.
           </p>
           <p>
             Le COR indique aussi un âge conjoncturel moyen de départ de {dec(V5_COR.ageDepartMoyen[2025])} ans en 2025, qui
-            monterait à {dec(V5_COR.ageDepartMoyen.apres2040)} ans à partir des années 2040. Pour en savoir plus sur le contexte
-            du déficit, voir{" "}
+            monterait à {dec(V5_COR.ageDepartMoyen.apres2040)} ans à partir des années 2040. Le déficit est expliqué dans{" "}
             <a href="/guide/retraite-par-repartition-est-elle-en-danger-ce-que-dit-le-cor">ce que dit le COR sur la répartition</a>,
-            et pour l'évolution démographique,{" "}
-            <a href="/guide/ratio-cotisants-retraites-vieillissement-ce-que-cela-change">le ratio cotisants et retraités</a>.
+            et la démographie dans{" "}
+<a href="/guide/ratio-cotisants-retraites-vieillissement-ce-que-cela-change">le ratio cotisants et retraités</a>.
           </p>
           <ARetenir
             points={[
               "Les droits constitués (trimestres, points) sont enregistrés ; leur conversion en pension dépend de règles modifiables.",
-              `Le COR (juin 2026) projette un solde de ${dec(VAR.productivite10)} à ${dec(VAR.productivite04)} points de PIB en 2070 selon la productivité : c'est une fourchette, pas une certitude.`,
-              `Le solde 2070 projeté a changé de ${dec(V5_COR.coR2025Solde2070PtPib)} à ${dec(V5_COR.soldeProjetePtPib[2070])} points de PIB entre deux rapports : les projections elles-mêmes sont incertaines.`,
-              "Vérifier sa carrière sur info-retraite.fr est la seule démarche entièrement sous votre contrôle.",
+              `Le COR (juin 2026) projette un solde de ${dec(VAR.productivite10)} à ${dec(VAR.productivite04)} points de PIB en 2070 selon la productivité.`,
+              `Le solde 2070 projeté a changé de ${dec(V5_COR.coR2025Solde2070PtPib)} à ${dec(V5_COR.soldeProjetePtPib[2070])} points de PIB entre deux rapports.`,
+"Vous n'avez pas la main sur les règles, mais vous pouvez contrôler votre carrière sur info-retraite.fr dès aujourd'hui.",
             ]}
           />
 
           <h2 id="indexation">Et si les pensions sont moins revalorisées que l'inflation ?</h2>
           <Reponse>
-            Le pouvoir d'achat de la pension diminue progressivement. Si une pension de {euros(1000)} est revalorisée
+            Vous perdez du pouvoir d'achat, un peu chaque année. Si une pension de {euros(1000)} est revalorisée
             chaque année {SOUS} point sous l'inflation, elle ne vaut plus que {euros(VALEUR_SOUS_INDEXATION)} d'aujourd'hui
-            après {ANNEES_SOUS} ans : une perte d'environ {dec(perteSousIndex, 0)} %. Cette hypothèse est illustrative, sans
-            prédiction.
+            après {ANNEES_SOUS} ans : une perte d'environ {dec(perteSousIndex, 0)} %. Nous avons choisi cette hypothèse pour montrer l'effet du temps.
           </Reponse>
           <p>
-            L'indexation est l'un des leviers les plus discrets. Un écart d'un point par an paraît faible, mais il se cumule.
-            Nous ne disons pas que ce scénario se produira ; nous montrons simplement qu'un petit écart répété pèse autant
-            qu'un changement ponctuel plus visible. La revalorisation de la pension est décidée chaque année selon les règles
-            en vigueur, et ces règles peuvent évoluer. Pour une vue d'ensemble de l'érosion du pouvoir d'achat, voir{" "}
+            Une moindre indexation se remarque moins qu'un report de l'âge de départ. Un écart d'un point par an paraît faible, mais il se cumule. La revalorisation est décidée chaque année selon les règles en vigueur, qui peuvent évoluer. Pour voir ce que l'inflation fait à une pension et à un capital, lisez{" "}
             <a href="/guide/inflation-et-retraite-pension-capital-pouvoir-d-achat">inflation et retraite : pension, capital et pouvoir d'achat</a>.
           </p>
           <p>
-            Le même raisonnement s'applique à votre propre épargne : si vous constituez un capital, son pouvoir d'achat
-            dépend aussi de l'inflation et des frais. Nous y revenons dans le guide{" "}
+            Votre épargne n'y échappe pas : le pouvoir d'achat d'un capital dépend lui aussi de l'inflation et des frais. Voyez{" "}
             <a href="/guide/proteger-son-epargne-de-l-inflation">protéger son épargne de l'inflation</a>.
           </p>
 
-          <h2 id="exemple">Combien coûterait de combler un écart de pension ?</h2>
+          <h2 id="exemple">Combien coûterait un écart de pension à combler ?</h2>
           <Reponse>
             Combler un écart de {pct(cas10.e)} sur une pension moyenne de {euros(PENSION)} revient à compenser{" "}
             {euros(cas10.manque)} par mois pendant {DUREE} ans. À rendement réel de {pct(M.rendementReelPct)}, il faut
-            environ {euros(cas10.capM)} au départ, soit {euros(cas10.effort)} d'épargne mensuelle pendant {HORIZON} ans.
-            Illustration, sans promesse.
+            environ {euros(cas10.capM)} au départ, soit {euros(cas10.effort)} d'épargne mensuelle pendant {HORIZON} ans. Ce rendement n'est pas garanti.
           </Reponse>
           <p>
             <strong>Exemple illustratif, sans lien avec un cas réel.</strong> Nous partons de la pension moyenne de droit
@@ -317,49 +290,41 @@ export default function GuideVitalIncertitude() {
             lignes={cas.map((c) => [pct(c.e), euros(c.manque), euros(c.capD), euros(c.capM), euros(c.capF), euros(c.effort)])}
           />
           <p>
-            Lecture : pour un écart de {pct(cas10.e)}, le manque mensuel est de {euros(cas10.manque)} ({euros(PENSION)} ×{" "}
+            Pour un écart de {pct(cas10.e)}, le manque mensuel est de {euros(cas10.manque)} ({euros(PENSION)} ×{" "}
             {cas10.e} %). Sur {DUREE} ans à {pct(M.rendementReelPct)} réel, le capital requis est de {euros(cas10.capM)} ; il
-            serait de {euros(cas10.capD)} sans rendement réel et de {euros(cas10.capF)} à {pct(F.rendementReelPct)}. Le scénario
-            défavorable n'est pas un plancher : un rendement réel négatif reste possible. L'effort mensuel de{" "}
-            {euros(cas10.effort)} sur {HORIZON} ans se calcule dans le même scénario médian, sans garantie ; il se refait avec
-            vos propres hypothèses dans le <a href="/simulateur-retraite">simulateur de retraite</a>.
+            serait de {euros(cas10.capD)} sans rendement réel et de {euros(cas10.capF)} à {pct(F.rendementReelPct)}. Un rendement réel négatif reste possible, et il faudrait alors davantage. L'effort mensuel de{" "}
+{euros(cas10.effort)} sur {HORIZON} ans correspond au scénario médian. Refaites le calcul avec vos propres hypothèses dans le <a href="/simulateur-retraite">simulateur de retraite</a>.
           </p>
           <p>
-            Cet exemple ne dit pas qu'il faut épargner cette somme. Il montre l'ordre de grandeur d'un écart hypothétique et ce
-            qu'implique une compensation par l'épargne. Pour des efforts d'épargne par âge, voir{" "}
+            Vous n'avez pas forcément besoin d'épargner autant : si votre pension dépasse vos dépenses, une baisse de cette taille peut s'absorber sans capital. Pour des montants par âge, voyez{" "}
             <a href="/guide/retraite-par-capitalisation-que-faire-selon-son-age">que faire selon son âge</a> et{" "}
             <a href="/guide/combien-capitaliser-pour-sa-retraite-selon-age-et-revenu">combien capitaliser selon l'âge et le revenu</a>.
           </p>
 
           <h2 id="verifier">Comment vérifier mes droits, étape par étape ?</h2>
           <Reponse>
-            Quelques vérifications permettent de lever la part d'incertitude qui dépend de vous : consulter votre relevé de
-            carrière sur info-retraite.fr, le comparer à vos bulletins de salaire, signaler les oublis aux caisses concernées,
-            puis faire une estimation indicative avec le simulateur officiel. À refaire régulièrement.
+            Consultez votre relevé de carrière sur info-retraite.fr et comparez-le à vos bulletins de salaire. Signalez les oublis aux caisses concernées, puis faites une estimation avec le simulateur officiel. Recommencez régulièrement : plus une erreur est ancienne, plus il est difficile de retrouver les justificatifs qui permettent de la corriger.
           </Reponse>
           <ol>
             <li>
-              <strong>Ouvrir son relevé de carrière</strong> sur{" "}
-              <a href="https://www.info-retraite.fr" target="_blank" rel="noopener noreferrer">info-retraite.fr</a>. Identifier
-              tous les régimes concernés (salarié, indépendant, fonction publique, régimes complémentaires).
+              <strong>Ouvrez votre relevé de carrière</strong> sur{" "}
+<a href="https://www.info-retraite.fr" target="_blank" rel="noopener noreferrer">info-retraite.fr</a>. Identifiez tous les régimes concernés (salarié, indépendant, fonction publique, régimes complémentaires).
             </li>
             <li>
-              <strong>Comparer avec ses justificatifs</strong> : bulletins de salaire, contrats, attestations Pôle emploi ou
-              France Travail, indemnités journalières. Chercher les années manquantes, les employeurs oubliés, les périodes
+              <strong>Comparez avec vos justificatifs</strong> : bulletins de salaire, contrats, attestations Pôle emploi ou
+              France Travail, indemnités journalières. Cherchez les années manquantes, les employeurs oubliés, les périodes
               d'activité à l'étranger.
             </li>
             <li>
-              <strong>Signaler les oublis</strong> au régime concerné avec les pièces justificatives. Une régularisation
-              prend du temps : mieux vaut s'y prendre bien avant le départ.
+              <strong>Signalez les oublis</strong> au régime concerné avec les pièces justificatives. Une régularisation prend du temps, alors n'attendez pas l'année du départ.
             </li>
             <li>
-              <strong>Utiliser une estimation indicative</strong> : celle des régimes, disponible sur le portail, puis
+              <strong>Faites une estimation</strong> : celle des régimes, disponible sur le portail, puis
               celle de notre <a href="/simulateur-retraite">simulateur de retraite</a> pour tester plusieurs hypothèses. Une
               estimation officielle suppose les règles actuelles : elle n'anticipe pas leurs changements éventuels.
             </li>
             <li>
-              <strong>Garder une trace</strong> : sauvegarder les relevés avec leur date, pour mesurer les écarts d'une année
-              sur l'autre.
+              <strong>Gardez une trace</strong> : sauvegardez les relevés avec leur date, pour voir ce qui change d'une année sur l'autre.
             </li>
           </ol>
           <Tableau
@@ -370,34 +335,26 @@ export default function GuideVitalIncertitude() {
               ["Points de retraite complémentaire", "Espace de votre caisse complémentaire", "Chaque année"],
               ["Règles d'âge et de durée en vigueur", "Service-Public.gouv.fr, L'Assurance retraite", "À chaque loi ou annonce notable"],
               ["Estimation de la pension", "Simulateur officiel, puis notre simulateur", "Tous les deux à trois ans"],
-              ["Épargne personnelle et enveloppes", "Contrats, relevés annuels", "Chaque année"],
+              ["Épargne personnelle", "Contrats, relevés annuels", "Chaque année"],
             ]}
           />
 
-          <h2 id="preparer">Comment se préparer à une incertitude que l'on ne peut pas lever ?</h2>
-          <Reponse>
-            On ne supprime pas l'incertitude, on la répartit. Cela passe par la connaissance de ses droits, plusieurs sources
-            de revenu à la retraite (pension, épargne, éventuellement immobilier ou activité) et un budget testé sur
-            plusieurs scénarios. Aucune combinaison ne protège de tout : chaque source a ses propres risques.
+          <h2 id="preparer">Comment se préparer sans connaître les règles futures ?</h2>
+<Reponse>
+Évitez de dépendre d'un seul revenu. À la retraite, vous pouvez en avoir plusieurs : la pension, l'épargne, éventuellement l'immobilier ou une activité. Testez aussi votre budget avec une pension plus faible que l'estimation. Chaque source de revenu a ses propres risques, et aucune combinaison ne protège de tout.
           </Reponse>
           <p>
-            La répartition et la capitalisation ne sont pas des adversaires : elles portent des risques différents. La
-            première dépend de la démographie, de l'économie et des règles de la collectivité. La seconde dépend des marchés,
-            de l'inflation, des frais et de la durée de vie. Posséder les deux revient à ne pas faire reposer tout son revenu
-            sur un seul type de risque. Notre page{" "}
-            <a href="/guide/repartition-et-capitalisation-complementaires-quelle-part">répartition et capitalisation : quelle part ?</a>{" "}
-            détaille cette complémentarité, et le{" "}
-            <a href="/guide/capitalisation-ou-repartition-differences-risques">comparatif capitalisation ou répartition</a>{" "}
-            en expose les différences. Pour une vue d'ensemble, voir{" "}
-            <a href="/retraite-par-capitalisation">le hub retraite par capitalisation</a> et le{" "}
+            Votre pension dépend de la démographie, de l'économie et des règles de la collectivité. Votre épargne dépend des marchés, de l'inflation, des frais et de la durée de votre vie. En ayant les deux, vous ne faites pas reposer tout votre revenu sur un seul type de risque. Pour savoir comment les doser, lisez{" "}
+<a href="/guide/repartition-et-capitalisation-complementaires-quelle-part">répartition et capitalisation : quelle part ?</a>{" "}
+Le{" "}
+<a href="/guide/capitalisation-ou-repartition-differences-risques">comparatif capitalisation ou répartition</a>{" "}
+présente leurs différences. Tous nos guides sont réunis sur la page{" "}
+<a href="/retraite-par-capitalisation">retraite par capitalisation</a>, à commencer par le{" "}
             <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet de la retraite par capitalisation</a>.
           </p>
           <p>
-            Épargner pour sa retraite a aussi un coût : frais, fiscalité, blocage de l'argent, risque de perte en capital. Un
-            capital n'est jamais une garantie. Si vous souhaitez regarder ce qu'une telle démarche impliquerait dans votre
-            cas, le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> est un point de départ, sans pression.
-            Pour comprendre l'effet de la durée de vie sur ces choix, voir{" "}
-            <a href="/guide/esperance-de-vie-retraite-longue-comment-la-financer">retraite longue : comment la financer</a>.
+            Épargner a aussi un coût : des frais, de l'impôt, de l'argent parfois bloqué et un risque de perte en capital. Il faut enfin que ce capital dure aussi longtemps que vous, ce que nous chiffrons dans{" "}
+<a href="/guide/esperance-de-vie-retraite-longue-comment-la-financer">retraite longue : comment la financer</a>. Pour regarder ce que cela donnerait dans votre cas, vous pouvez réserver un <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>.
           </p>
 
           <h2 id="pour-qui">Pour qui cette page est-elle utile ?</h2>
@@ -405,12 +362,12 @@ export default function GuideVitalIncertitude() {
             pour={[
               "Un salarié, un indépendant ou un professionnel libéral qui veut comprendre ce qui est acquis et ce qui ne l'est pas.",
               "Une personne qui a reçu un relevé de carrière ou une estimation et se demande si elle peut s'y fier.",
-              "Quelqu'un qui hésite à épargner par peur d'un changement de règles, ou à ne rien faire par confiance totale : les deux méritent d'être questionnés.",
+              "Quelqu'un qui n'ose pas épargner par peur d'un changement de règles, ou qui ne fait rien parce qu'il compte entièrement sur sa pension.",
             ]}
             pasPour={[
               "Une personne qui cherche une prévision du montant exact de sa future pension : aucune source fiable ne peut la fournir.",
-              "Quelqu'un qui souhaite un avis politique sur le système : nous restons factuels.",
-              "Une personne qui attend un conseil personnalisé : cette page est pédagogique, elle ne remplace pas un entretien individuel.",
+              "Quelqu'un qui souhaite un avis politique sur le système : nous n'en donnons pas.",
+"Une personne à quelques mois du départ : adressez-vous directement à vos caisses pour connaître vos droits.",
             ]}
           />
 
@@ -418,10 +375,10 @@ export default function GuideVitalIncertitude() {
           <ul>
             <li>Croire qu'une estimation officielle est une garantie : elle est calculée avec les règles du jour.</li>
             <li>Ne jamais vérifier son relevé de carrière, puis découvrir des années manquantes au moment du départ.</li>
-            <li>Confondre déficit projeté et baisse automatique de la pension : ce sont deux choses différentes.</li>
-            <li>Conclure d'une projection à un fait : le COR présente des hypothèses, pas un futur écrit.</li>
+            <li>Croire qu'un déficit projeté entraîne automatiquement une baisse de la pension.</li>
+<li>Prendre une projection du COR pour un fait : elle dépend des hypothèses retenues.</li>
             <li>Réagir à l'incertitude en plaçant tout sur un seul support ou un seul produit, ce qui crée un nouveau risque.</li>
-            <li>Attendre que l'incertitude soit levée pour agir : elle ne le sera jamais complètement.</li>
+            <li>Attendre de connaître les règles définitives pour agir : elles peuvent changer jusqu'à votre départ.</li>
           </ul>
 
           <h2 id="inconnues">Ce que nous ne savons pas</h2>
@@ -430,25 +387,17 @@ export default function GuideVitalIncertitude() {
             <li>Laquelle des hypothèses du COR (croissance, démographie, emploi) se rapprochera de la réalité.</li>
             <li>L'évolution de la fiscalité des pensions et de l'épargne retraite sur les prochaines décennies.</li>
             <li>Votre carrière future : revenus, interruptions, changements de statut, que nous ne pouvons pas projeter.</li>
-            <li>Les rendements, l'inflation et les frais réels que vous rencontrerez si vous épargnez : nos exemples sont des illustrations.</li>
+            <li>Les rendements, l'inflation et les frais réels que vous rencontrerez si vous épargnez.</li>
           </ul>
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
-          <p>
-            Vos droits futurs reposent sur deux couches : des périodes et des points déjà inscrits, que vous pouvez vérifier
-            et corriger, et des règles de calcul qui s'appliqueront à votre départ, que vous ne contrôlez pas. L'histoire
-            des réformes et les variantes du COR montrent que la seconde couche reste mobile. Cela ne signifie ni que la
-            pension s'effondrera ni qu'elle restera identique : cela signifie que l'incertitude est une donnée à intégrer.
-          </p>
-          <p>
-            Ce que l'on peut faire : vérifier sa carrière, tester son budget avec des pensions plus faibles que prévu, et
-            décider, selon sa situation, s'il est utile de se constituer une autre source de revenu. Pour passer de l'analyse
-            à une première estimation, utilisez le <a href="/simulateur-retraite">simulateur de retraite</a> ou prenez rendez-vous
-            pour un <a href="/bilan-retraite">bilan retraite</a>. Selon votre statut, voir l'
-            <a href="/salaries">espace salariés</a>, l'<a href="/independants">espace indépendants</a> ou l'
-            <a href="/professions-liberales">espace professions libérales</a>.
+          <h2 id="synthese">Notre avis</h2>
+<p>
+Contrôlez votre relevé de carrière cette année, même si votre départ est loin : les justificatifs sont plus faciles à retrouver maintenant. Refaites ensuite votre budget de retraite avec une pension inférieure de {pct(cas10.e)} à l'estimation.
+</p>
+<p>
+Si ce budget tient, vous avez de la marge. S'il ne tient pas, il vous faut une autre source de revenu, un départ plus tardif ou des dépenses plus basses. Le <a href="/simulateur-retraite">simulateur de retraite</a> permet de comparer ces options, et nous pouvons les regarder avec vous lors d'un <a href="/bilan-retraite">bilan retraite</a>.
           </p>
 
           <LiensConnexes
@@ -476,7 +425,7 @@ export default function GuideVitalIncertitude() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Vérifier ce qui est acquis et préparer ce qui ne l'est pas : un point de départ pour votre bilan retraite." />
+      <CtaBanner title="Faire le point sur vos droits et sur ce qu'il vous manquerait" />
     </>
   );
 }

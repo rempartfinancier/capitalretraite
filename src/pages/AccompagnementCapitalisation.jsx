@@ -6,7 +6,7 @@ const etapes = [
   {
     titre: "Cadrage et état des lieux",
     texte:
-      "Nous commençons par rassembler les faits : relevé de carrière, épargne déjà constituée, enveloppes ouvertes, charges et projets. Sans base vérifiée, toute projection reste fragile.",
+      "Nous rassemblons les faits : relevé de carrière, épargne déjà constituée, contrats et comptes ouverts, charges, projets. Une projection bâtie sur un relevé erroné ne vaut rien, d'où cette vérification en premier.",
     liens: [
       { to: "/guide/verifier-releve-de-carriere-retraite", label: "Vérifier son relevé de carrière" },
     ],
@@ -14,13 +14,13 @@ const etapes = [
   {
     titre: "Objectif de revenu complémentaire et horizon",
     texte:
-      "Nous traduisons votre besoin en objectif : quel revenu complémentaire, à partir de quand, pendant combien de temps. Cet objectif est chiffré avec le simulateur, à partir d'hypothèses prudentes, datées et modifiables.",
+      "De quel revenu en plus de la pension aurez-vous besoin, à partir de quand et pendant combien de temps ? Nous le chiffrons avec le simulateur, à partir d'hypothèses prudentes et datées que vous pouvez modifier.",
     liens: [{ to: "/simulateur-retraite", label: "Le simulateur retraite" }],
   },
   {
-    titre: "Choix et articulation des briques",
+    titre: "Choix des placements",
     texte:
-      "PER, assurance-vie, PEA, immobilier : chaque enveloppe a un rôle, des contreparties et une fiscalité propres. Le sujet n'est pas de choisir « la meilleure », mais de les articuler selon votre horizon, votre fiscalité et votre besoin de liquidité.",
+      "PER, assurance-vie, PEA, immobilier : chacun a sa fiscalité et ses défauts. Nous regardons lesquels retenir, et dans quelles proportions, selon le nombre d'années devant vous, votre tranche d'imposition et l'argent que vous devez pouvoir récupérer vite.",
     liens: [
       { to: "/strategies", label: "Les stratégies" },
       { to: "/retraite-par-capitalisation", label: "La retraite par capitalisation" },
@@ -29,21 +29,21 @@ const etapes = [
   {
     titre: "Mise en place et suivi",
     texte:
-      "Une fois les pistes arrêtées, les ouvertures, transferts et versements se mettent en place. Un suivi régulier permet de vérifier que la trajectoire reste cohérente avec l'objectif, et de l'ajuster si votre situation ou les règles évoluent.",
+      "Vous avez décidé : place aux ouvertures, aux transferts et aux versements. Nous vérifions ensuite régulièrement que l'épargne avance comme prévu, et nous corrigeons si vos revenus, vos projets ou les règles changent.",
     liens: [],
   },
   {
     titre: "Plan de décaissement",
     texte:
-      "Constituer un capital ne suffit pas : encore faut-il savoir comment le transformer en revenu. Ordre des retraits, rente ou sorties programmées, fiscalité : cette étape se prépare bien avant le départ.",
+      "Quel compte vider en premier, rente ou retraits programmés, combien d'impôt à la sortie : ces choix se préparent bien avant le départ.",
     liens: [{ to: "/strategies/decumulation", label: "La décumulation" }],
   },
 ];
 
 const livrables = [
   "Un document de synthèse écrit de votre situation et des hypothèses retenues.",
-  "Une trajectoire chiffrée de l'objectif de revenu complémentaire, avec ses scénarios et ses limites.",
-  "Une présentation écrite des pistes d'articulation entre enveloppes, avec leurs avantages et leurs contreparties.",
+  "Un calcul du revenu complémentaire visé, avec plusieurs scénarios et leurs limites.",
+  "Une comparaison écrite des placements envisagés et de leur répartition, avec leurs avantages et leurs contreparties.",
   "Un plan d'actions ordonné, que vous êtes libre de mettre en œuvre avec nous ou non.",
   "Un point de suivi périodique, dont les modalités sont précisées par écrit.",
 ];
@@ -54,12 +54,10 @@ export default function AccompagnementCapitalisation() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Agir — accompagnement</span>
+          <span className="eyebrow">Accompagnement</span>
           <h1>Un accompagnement pour construire votre retraite par capitalisation</h1>
           <p className="sub">
-            Une démarche structurée, en cinq étapes, pour compléter vos pensions de retraite par
-            répartition avec une épargne adaptée à votre situation, à votre horizon et à votre
-            tolérance au risque.
+            Cinq étapes pour compléter vos pensions avec une épargne qui tient compte de votre âge, de votre budget et des baisses que vous pouvez supporter.
           </p>
         </div>
       </section>
@@ -68,21 +66,17 @@ export default function AccompagnementCapitalisation() {
         <div className="container prose">
           <h2>À qui s'adresse cet accompagnement</h2>
           <p>
-            Il s'adresse d'abord aux cadres, aux fonctionnaires et aux indépendants qui
-            s'interrogent sur l'écart entre leurs revenus actuels et les pensions qu'ils peuvent
-            attendre. Il convient aussi aux couples qui veulent coordonner leurs efforts d'épargne.
+            D'abord aux cadres, aux fonctionnaires et aux indépendants qui se demandent quel écart séparera leurs revenus actuels de leurs futures pensions. Il convient aussi aux couples qui veulent épargner à deux de façon coordonnée.
           </p>
           <p>
-            Il suppose une capacité d'épargne régulière, un horizon de plusieurs années et
-            l'acceptation que la valeur d'une épargne investie fluctue. Si ces conditions ne sont
-            pas réunies, d'autres leviers peuvent passer avant. Une page dédiée détaille{" "}
+            Il faut pouvoir épargner régulièrement, avoir plusieurs années devant soi et accepter que la valeur d'une épargne investie monte et baisse. Sinon, d'autres priorités peuvent passer avant, comme rembourser un crédit cher ou mettre de côté une réserve. Nous expliquons{" "}
             <Link to="/pour-qui-retraite-capitalisation">pour qui, et pour qui pas</Link>.
           </p>
           <p>
-            Cette démarche prolonge le contenu du site : vous pouvez d'abord{" "}
+            Rien ne presse : vous pouvez d'abord{" "}
             <Link to="/retraite-par-capitalisation">comprendre la retraite par capitalisation</Link>,
-            puis comparer les enveloppes dans les{" "}
-            <Link to="/strategies">stratégies</Link>, avant de passer à l'action.
+            puis comparer les placements dans nos pages{" "}
+            <Link to="/strategies">stratégies</Link>, et nous écrire ensuite.
           </p>
         </div>
       </section>
@@ -98,7 +92,7 @@ export default function AccompagnementCapitalisation() {
                 <p>{e.texte}</p>
                 {e.liens.map((l) => (
                   <p key={l.to}>
-                    <Link to={l.to}>{l.label} →</Link>
+                    <Link to={l.to}>{l.label}</Link>
                   </p>
                 ))}
               </div>
@@ -123,8 +117,7 @@ export default function AccompagnementCapitalisation() {
 
           <h2>Inclus et non inclus</h2>
           <p>
-            Pour éviter tout malentendu, voici le périmètre de la démarche. Il est confirmé par
-            écrit avant tout engagement.
+            Ce périmètre est confirmé par écrit avant tout engagement.
           </p>
           <div className="table-scroll">
             <table>
@@ -144,7 +137,7 @@ export default function AccompagnementCapitalisation() {
                   <td>Assistance juridique ou notariale</td>
                 </tr>
                 <tr>
-                  <td>Pistes d'articulation entre enveloppes, avec leurs contreparties</td>
+                  <td>Comparaison des placements et de leur répartition, avec leurs contreparties</td>
                   <td>Gestion sous mandat</td>
                 </tr>
                 <tr>
@@ -163,13 +156,9 @@ export default function AccompagnementCapitalisation() {
             </table>
           </div>
 
-          <h2>Les risques à garder en tête</h2>
+          <h2>Les risques</h2>
           <p>
-            Toute épargne investie en vue de la retraite comporte des risques : perte partielle ou
-            totale du capital selon les supports, érosion du pouvoir d'achat par l'inflation,
-            longévité supérieure à celle prévue, indisponibilité de certaines enveloppes, frais
-            cumulés et évolution des règles fiscales. L'accompagnement les expose, il ne les
-            supprime pas. Pour comparer les enveloppes sous cet angle, consultez le guide{" "}
+            Selon les supports, vous pouvez perdre une partie ou la totalité du capital. L'inflation, elle, réduit ce que votre épargne permet d'acheter. Vous pouvez aussi vivre plus longtemps que prévu, avoir besoin d'une somme bloquée, payer des frais année après année ou voir les règles fiscales changer. Être accompagné ne supprime aucun de ces risques. Pour comparer les placements sous cet angle, consultez le guide{" "}
             <Link to="/guide/meilleure-enveloppe-retraite">meilleure enveloppe retraite</Link>.
           </p>
 

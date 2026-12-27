@@ -71,11 +71,11 @@ export default function GuideScpiDemembrementTemporaire() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide de décision · Immobilier</span>
+          <span className="eyebrow">SCPI</span>
           <h1>SCPI en démembrement temporaire : nue-propriété avant la retraite</h1>
           <p className="sub">
-            Décote, pas de revenus pendant la durée, reconstitution de la pleine propriété,
-            risques et profils concernés. Mis à jour en {maj}.
+            Vous payez vos parts moins cher et vous ne touchez aucun loyer pendant plusieurs années.
+            Nous calculons ce que cela rapporte, et ce qui peut mal tourner. Mis à jour en {maj}.
           </p>
         </div>
       </section>
@@ -85,30 +85,30 @@ export default function GuideScpiDemembrementTemporaire() {
             <p>
               <strong>L'essentiel :</strong> acheter des parts de SCPI en nue-propriété pour une
               durée de {N.dureeMinAnnees} à {N.dureeMaxAnnees} ans (durées usuelles, variables selon l'offre)
-              permet de payer moins cher qu'en pleine propriété, sans toucher de revenus ni être
-              imposé dessus pendant le démembrement. La pleine propriété se reconstitue à l'échéance.
-              Dans l'exemple de cette page, une décote supposée de {N.decotePct} % revient à{" "}
+              permet de payer moins cher qu'en pleine propriété. Vous ne touchez aucun revenu pendant
+              ce temps, et n'êtes donc pas imposé dessus. À l'échéance, vous retrouvez la pleine
+              propriété. Dans notre exemple, une décote supposée de {N.decotePct} % revient à{" "}
               {pctFr(decoteImplicite)} par an sur {N.dureeAnnees} ans, à condition que le prix des
-              parts ne baisse pas. La décote n'est pas un rendement garanti : elle rémunère le
-              blocage du capital, l'absence de revenus et un risque de perte en capital. Ce guide
-              ne constitue pas un conseil personnalisé.
+              parts ne baisse pas. Rien ne le garantit : votre capital est bloqué et vous pouvez en
+              perdre une partie. Ce guide ne constitue pas un conseil personnalisé.
             </p>
           </div>
 
           <p>
-            Prenons Sylvie, {N.ageExemple} ans, cadre, imposée à une tranche marginale élevée, qui a besoin
-            de ses revenus actuels et souhaite se constituer un capital immobilier à partir de{" "}
-            {N.ageExemple + N.dureeAnnees} ans, sans augmenter son imposition d'ici là. Ce profil composite, sans lien avec un cas réel,
-            est celui à qui l'on présente le plus souvent le démembrement temporaire. Ce guide décrit ce
-            qu'il apporte, ce qu'il coûte et ce qu'il laisse comme risques.
+            Imaginons Sylvie, une cadre fictive de {N.ageExemple} ans, dans une tranche d'imposition
+            élevée. Son salaire lui suffit, et elle voudrait disposer d'un capital immobilier à{" "}
+            {N.ageExemple + N.dureeAnnees} ans sans payer plus d'impôt d'ici là. C'est à ce type
+            d'épargnant que l'on présente le plus souvent le démembrement temporaire.
           </p>
           <p>
-            Pour le principe général de l'usufruit et de la nue-propriété, voir{" "}
-            <a href="/guide/demembrement-nue-propriete-retraite">démembrement et nue-propriété à la retraite</a>.
-            Pour le fonctionnement d'une SCPI, voir{" "}
-            <a href="/guide/scpi-preparer-sa-retraite">SCPI et retraite</a>, et pour la sélection,{" "}
-            <a href="/guide/comment-choisir-une-scpi-checklist">comment choisir une SCPI</a>. Ici : la
-            <strong> décision d'acheter en nue-propriété</strong>.
+            Nous nous concentrons ici sur la
+            <strong> décision d'acheter en nue-propriété</strong>. Si vous débutez, lisez d'abord
+            le principe du{" "}
+            <a href="/guide/demembrement-nue-propriete-retraite">démembrement et de la nue-propriété à la retraite</a>,
+            puis le fonctionnement d'une SCPI dans{" "}
+            <a href="/guide/scpi-preparer-sa-retraite">SCPI et retraite</a>. Pour sélectionner des
+            parts, voir{" "}
+            <a href="/guide/comment-choisir-une-scpi-checklist">comment choisir une SCPI</a>.
           </p>
 
           <div className="sommaire">
@@ -119,13 +119,13 @@ export default function GuideScpiDemembrementTemporaire() {
               <li><a href="#fiscalite">Quelle fiscalité pendant et après ?</a></li>
               <li><a href="#etapes">Comment acheter : les étapes</a></li>
               <li><a href="#exemple">Exemple chiffré : nue-propriété et pleine propriété</a></li>
-              <li><a href="#risques">Quels risques en clair ?</a></li>
+              <li><a href="#risques">Quels sont les risques ?</a></li>
               <li><a href="#profil">À qui cela s'adresse-t-il ?</a></li>
               <li><a href="#checklist">Check-list avant de souscrire</a></li>
               <li><a href="#pieges">Quels pièges éviter ?</a></li>
-              <li><a href="#tableau">Quand ça vaut le coup, quand éviter</a></li>
+              <li><a href="#tableau">Nue-propriété, pleine propriété, PER : que choisir ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Notre avis</a></li>
               <li><a href="#lire-aussi">Pour aller plus loin</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
@@ -141,27 +141,24 @@ export default function GuideScpiDemembrementTemporaire() {
             propriété des parts. Il perçoit alors les revenus comme n'importe quel porteur de parts.
           </p>
           <p>
-            En pratique, vous n'avez rien à faire pendant la durée : pas de revenus à déclarer, pas
-            de décision de gestion. Mais vous ne pouvez pas non plus disposer librement des parts
-            pendant cette période.
+            Entre-temps, vous n'avez ni revenus à déclarer ni décision de gestion à prendre, mais vous
+            ne pouvez pas disposer librement de vos parts.
           </p>
 
           <h2 id="decote">D'où vient la décote, et que vaut-elle ?</h2>
           <p>
-            La décote d'entrée reflète la valeur des revenus auxquels vous renoncez pendant la
-            durée du démembrement : plus la durée est longue, plus la décote est élevée. Son
-            niveau dépend de l'offre, de la durée et des conditions de marché ; dans l'exemple
-            ci-dessous, nous retenons {N.decotePct} % pour {N.dureeAnnees} ans, comme hypothèse
-            d'école.
+            Vous payez moins cher parce que vous renoncez aux loyers. Plus le démembrement dure, plus
+            la décote est élevée. Son niveau dépend aussi de l'offre et des conditions de marché. Dans
+            l'exemple ci-dessous, nous supposons {N.decotePct} % pour {N.dureeAnnees} ans.
           </p>
           <p>
-            Attention à ne pas la lire comme un rendement. Elle ne devient un gain que si, à
-            l'échéance, les parts valent au moins autant qu'à l'entrée : si le prix baisse, la décote
-            peut être entièrement absorbée. Et les frais de souscription (de {M.fraisSouscriptionAmfMin} %
+            Ne la lisez pas comme un rendement. Elle n'est acquise en totalité que si, à
+            l'échéance, les parts valent au moins autant qu'à l'entrée ; une forte baisse du prix
+            peut l'absorber entièrement. Les frais de souscription (de {M.fraisSouscriptionAmfMin} %
             à {M.fraisSouscriptionAmfMax} % du prix selon l'AMF, variables d'une SCPI à l'autre) viennent
-            réduire l'avantage : lisez dans la note d'information comment ils s'articulent avec la
-            décote affichée. La valeur fiscale d'un usufruit temporaire (barème de l'article 669 du CGI)
-            n'est pas le prix de marché : ne confondez pas les deux.
+            réduire l'avantage : la note d'information doit vous dire s'ils sont compris dans la
+            décote affichée. Quant au barème de l'article 669 du CGI, il donne la valeur fiscale d'un
+            usufruit temporaire, et non son prix de marché.
           </p>
 
           <h2 id="fiscalite">Quelle fiscalité pendant et après ?</h2>
@@ -171,8 +168,8 @@ export default function GuideScpiDemembrementTemporaire() {
               <strong>Pendant le démembrement</strong> : le nu-propriétaire ne perçoit aucun revenu
               et n'a donc rien à déclarer à ce titre ; il n'y a pas non plus d'augmentation de son
               revenu fiscal de référence due aux parts. En contrepartie, les parts ne produisent aucun
-              revenu sur lequel imputer des charges, comme les intérêts d'un éventuel crédit : leur
-              traitement fiscal se fait confirmer avant d'emprunter.
+              revenu sur lequel imputer des charges, comme les intérêts d'un éventuel crédit. Faites
+              confirmer leur traitement fiscal avant d'emprunter.
             </li>
             <li>
               <strong>IFI (impôt sur la fortune immobilière)</strong> : il ne concerne que les
@@ -198,7 +195,7 @@ export default function GuideScpiDemembrementTemporaire() {
               société de gestion.
             </li>
             <li>
-              <strong>Aucune déduction du revenu global</strong> : contrairement à un PER, le
+              <strong>À l'achat</strong> : aucune déduction du revenu global. Contrairement à un PER, le
               versement n'ouvre pas de réduction d'impôt.
             </li>
           </ul>
@@ -206,9 +203,9 @@ export default function GuideScpiDemembrementTemporaire() {
           <h2 id="etapes">Comment acheter : les étapes</h2>
           <ol>
             <li>
-              <strong>Définissez l'horizon.</strong> Quelle date voulez-vous pour retrouver la
-              pleine propriété ? Elle doit tomber à un moment où vous aurez besoin ou envie de revenus
-              (en général autour de la retraite), pas avant.
+              <strong>Choisissez l'échéance.</strong> Vous retrouverez la pleine propriété, et les
+              revenus imposables qui vont avec, à cette date. Faites-la tomber au moment où vous en
+              aurez besoin, en général autour de la retraite.
             </li>
             <li>
               <strong>Vérifiez que vous n'aurez pas besoin de ce capital</strong> pendant la durée :
@@ -233,21 +230,20 @@ export default function GuideScpiDemembrementTemporaire() {
               exacte de réunion de la pleine propriété.
             </li>
             <li>
-              <strong>Programmez l'échéance</strong> : au terme, prévoyez de redéfinir le rôle de ces
-              parts dans votre budget de retraite.
+              <strong>Préparez le terme</strong> : décidez à l'avance si ces parts serviront à compléter
+              votre pension ou si vous voudrez les revendre.
             </li>
           </ol>
           <p>
             Pour souscrire avec accompagnement, vous pouvez consulter{" "}
             <a href="https://scpirentable.fr" target="_blank" rel="noopener noreferrer">scpirentable.fr</a>{" "}
-            (lien vers un site partenaire du réseau). Ce n'est pas une recommandation d'achat :
-            l'adéquation d'un produit à votre situation relève d'un conseil personnalisé.
+            (lien vers un site partenaire du réseau). Ce n'est pas une recommandation d'achat.
           </p>
 
           <h2 id="exemple">Exemple chiffré : nue-propriété et pleine propriété</h2>
           <div className="note">
             <p>
-              Exemple purement illustratif, sans lien avec une offre réelle. On investit{" "}
+              Cet exemple ne correspond à aucune offre réelle. On investit{" "}
               {euros(decaisse)} dans les deux cas, pendant {N.dureeAnnees} ans. Pleine propriété :
               taux de distribution brut de {pctFr(tauxDistrib)} supposé constant, revenus imposés à la
               tranche marginale indiquée plus {pctFr(ps)} de prélèvements sociaux (calcul simplifié,
@@ -255,7 +251,7 @@ export default function GuideScpiDemembrementTemporaire() {
               {N.decotePct} %, donc {euros(decaisse)} permettent de viser {euros(valeurReconstituee)} de valeur
               en pleine propriété à l'échéance ({euros(decaisse)} ÷ (1 − {N.decotePct} %)), frais de souscription
               réputés inclus dans cette décote. Scénarios : prix de part inchangé, ou baisse de{" "}
-              {N.baissePrixPartPct} %. Rien de cela n'est une prévision.
+              {N.baissePrixPartPct} %.
             </p>
           </div>
           <div className="table-scroll">
@@ -312,8 +308,8 @@ export default function GuideScpiDemembrementTemporaire() {
             </table>
           </div>
           <p>
-            L'effet de la tranche d'imposition : plus elle est élevée, plus les revenus nets de la
-            pleine propriété sont faibles, donc plus la nue-propriété est comparativement avantageuse.
+            Votre tranche d'imposition change beaucoup le résultat. Plus elle est élevée, moins il vous
+            reste des loyers en pleine propriété, et plus la nue-propriété devient intéressante.
           </p>
           <div className="table-scroll">
             <table>
@@ -338,17 +334,19 @@ export default function GuideScpiDemembrementTemporaire() {
             </table>
           </div>
           <p>
-            Lecture prudente : l'avantage apparent de la nue-propriété ({euros(npStable - ppStable)} à
-            la tranche de {tmiCentrale} %, prix inchangé) vient de l'hypothèse de décote, de la
-            stabilité du prix des parts et de la comparaison à un revenu supposé constant. Il s'accompagne d'un
-            capital bloqué pendant {N.dureeAnnees} ans et d'aucun revenu pour financer le quotidien. Si
-            la décote réelle est plus faible ou si le prix des parts baisse davantage, l'écart se réduit
-            ou s'inverse. Rappel : le prix moyen des parts de SCPI a varié de {pctFr(M.variationPrixPart2025)} en
+            Dans cet exemple, la nue-propriété rapporte {euros(npStable - ppStable)} de plus à
+            la tranche de {tmiCentrale} %, si le prix des parts ne bouge pas. Cet avantage repose sur
+            la décote que nous avons supposée et sur un revenu constant en pleine propriété. En
+            échange, le capital est bloqué pendant {N.dureeAnnees} ans et ne vous verse rien.
+          </p>
+          <p>
+            Avec une décote plus faible ou une baisse plus forte du prix des parts, l'écart se réduit
+            ou s'inverse. Les prix ont déjà reculé récemment : le prix moyen des parts de SCPI a varié de {pctFr(M.variationPrixPart2025)} en
             2025 et de {pctFr(M.variationPrixPartS12026)} au premier semestre 2026 (ASPIM), avec de
             fortes différences entre SCPI.
           </p>
 
-          <h2 id="risques">Quels risques en clair ?</h2>
+          <h2 id="risques">Quels sont les risques ?</h2>
           <ul>
             <li>
               <strong>Perte en capital.</strong> Le prix des parts n'est pas garanti ; la décote ne
@@ -365,7 +363,8 @@ export default function GuideScpiDemembrementTemporaire() {
               rien du niveau des loyers distribués ensuite.
             </li>
             <li>
-              <strong>Frais</strong> de souscription et de gestion : à lire dans la documentation.
+              <strong>Frais.</strong> Les frais de souscription et de gestion figurent dans la
+              documentation de l'offre.
             </li>
             <li>
               <strong>Risque lié à la SCPI et à la société de gestion</strong> : patrimoine, endettement,
@@ -380,19 +379,22 @@ export default function GuideScpiDemembrementTemporaire() {
 
           <h2 id="profil">À qui cela s'adresse-t-il ?</h2>
           <p>
-            En général à un épargnant qui cumule ces caractéristiques : une tranche marginale
-            d'imposition élevée, des revenus actuels suffisants, un horizon de {N.dureeMinAnnees} à{" "}
-            {N.dureeMaxAnnees} ans avant d'avoir besoin de revenus, une épargne de précaution déjà
-            constituée et une part de patrimoine qu'il peut bloquer. À l'inverse, il ne convient pas
-            à qui a besoin d'un complément de revenu immédiat, d'un capital disponible, ou
-            d'une imposition modérée (la tranche de {N.tmiComparees[0]} % réduit l'avantage dans l'exemple).
+            À un épargnant fortement imposé, qui vit bien de ses revenus actuels et n'aura pas besoin
+            de cet argent avant {N.dureeMinAnnees} à {N.dureeMaxAnnees} ans. Il a déjà une épargne de
+            précaution et peut bloquer une partie de son patrimoine.
           </p>
           <p>
-            Pour comparer avec d'autres supports (assurance-vie, PER), voir{" "}
-            <a href="/guide/scpi-assurance-vie-ou-per">SCPI : assurance-vie ou PER</a> et{" "}
+            Évitez ce placement si vous cherchez un complément de revenu immédiat ou un capital
+            disponible. L'intérêt diminue aussi quand vous êtes peu imposé : à la tranche
+            de {N.tmiComparees[0]} %, l'avantage est plus mince dans notre exemple.
+          </p>
+          <p>
+            Des SCPI peuvent aussi se loger dans un contrat, voir{" "}
+            <a href="/guide/scpi-assurance-vie-ou-per">SCPI : assurance-vie ou PER</a>, ou
+            s'acheter en empruntant, voir{" "}
+            <a href="/guide/scpi-a-credit-ou-comptant">SCPI à crédit ou au comptant</a>. Si vous
+            hésitez encore entre la pierre et un placement financier, lisez{" "}
             <a href="/guide/immobilier-locatif-ou-assurance-vie">immobilier locatif ou assurance-vie</a>.
-            Pour comprendre l'effet du crédit, voir{" "}
-            <a href="/guide/scpi-a-credit-ou-comptant">SCPI à crédit ou au comptant</a>.
           </p>
 
           <h2 id="checklist">Check-list avant de souscrire</h2>
@@ -420,8 +422,8 @@ export default function GuideScpiDemembrementTemporaire() {
               l'échéance.
             </li>
             <li>
-              <strong>Penser à l'économie d'impôt seule</strong> : un produit se choisit d'abord pour
-              son rôle dans votre patrimoine.
+              <strong>N'acheter que pour l'impôt</strong> : demandez-vous d'abord à quoi ces parts vous
+              serviront à l'échéance.
             </li>
             <li>
               <strong>Trop concentrer</strong> sur une SCPI, une société de gestion ou une
@@ -433,12 +435,12 @@ export default function GuideScpiDemembrementTemporaire() {
             </li>
           </ul>
 
-          <h2 id="tableau">Quand ça vaut le coup, quand éviter</h2>
+          <h2 id="tableau">Nue-propriété, pleine propriété, PER : que choisir ?</h2>
           <div className="table-scroll">
             <table>
               <thead>
                 <tr>
-                  <th>Piste de réflexion</th>
+                  <th>Solution</th>
                   <th>Peut avoir du sens si…</th>
                   <th>À éviter si…</th>
                 </tr>
@@ -462,7 +464,7 @@ export default function GuideScpiDemembrementTemporaire() {
                 </tr>
                 <tr>
                   <td>PER ou assurance-vie</td>
-                  <td>Vous cherchez une enveloppe souple, déductible (PER) ou liquide (assurance-vie).</td>
+                  <td>Vous cherchez des versements déductibles (PER) ou une épargne disponible (assurance-vie).</td>
                   <td>Vous voulez spécifiquement de l'immobilier non coté.</td>
                 </tr>
               </tbody>
@@ -484,9 +486,9 @@ export default function GuideScpiDemembrementTemporaire() {
           </p>
           <h3>Démembrement de SCPI ou pleine propriété : que choisir ?</h3>
           <p>
-            La pleine propriété donne des revenus tout de suite, la nue-propriété une décote et pas de
-            revenus avant l'échéance. Le choix dépend de votre tranche d'imposition, de votre besoin de
-            revenus et de votre horizon, voir l'exemple chiffré.
+            Choisissez la pleine propriété si vous voulez des revenus tout de suite. La nue-propriété
+            se défend si vous êtes fortement imposé et pouvez attendre l'échéance sans toucher à ce
+            capital.
           </p>
           <h3>Qu'est-ce que la décote d'une SCPI en démembrement ?</h3>
           <p>
@@ -512,37 +514,34 @@ export default function GuideScpiDemembrementTemporaire() {
           </p>
           <h3>Le démembrement de SCPI convient-il pour préparer sa retraite ?</h3>
           <p>
-            Il peut servir à reconstituer un patrimoine générateur de revenus à une date choisie,
-            mais il bloque le capital et ne verse aucun revenu avant l'échéance. Il se place en
-            complément d'une épargne plus liquide : voir la page{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>. Aucun résultat
-            n'est garanti.
+            Il peut vous procurer des revenus à partir d'une date choisie, mais il bloque le capital et
+            ne verse rien d'ici là. Gardez à côté une épargne plus disponible : voir la page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>. Ni les revenus
+            futurs ni le capital ne sont garantis.
           </p>
           <h3>Où trouver des SCPI en démembrement ?</h3>
           <p>
-            Auprès des sociétés de gestion et d'intermédiaires. Pour comparer les véhicules, vous pouvez
+            Auprès des sociétés de gestion et d'intermédiaires. Pour comparer les SCPI, vous pouvez
             consulter{" "}
             <a href="https://scpirentable.fr" target="_blank" rel="noopener noreferrer">scpirentable.fr</a>{" "}
             (lien vers un site partenaire du réseau). Voir aussi la{" "}
             <a href="/strategies/immobilier-retraite">stratégie immobilier</a>.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Notre avis</h2>
           <p>
-            Le démembrement temporaire échange un revenu aujourd'hui contre une pleine propriété
-            demain, avec une décote à l'entrée. Dans l'exemple, la décote de {N.decotePct} %
-            équivaut à {pctFr(decoteImplicite)} par an sur {N.dureeAnnees} ans si le prix des parts
-            reste stable ; cet avantage disparaît en partie ou en totalité si le prix baisse. Il
-            s'adresse à un profil étroit : fortement imposé, sans besoin de revenus ni de liquidité d'ici
-            l'échéance. Dans tous les cas, la décote se lit comme la contrepartie d'un blocage, pas
-            comme un gain acquis.
+            La nue-propriété de SCPI convient à peu de gens. Si vous êtes fortement imposé, que votre
+            épargne de précaution est faite et que vous partez à la retraite à peu près au moment de
+            l'échéance, elle mérite d'être étudiée. Dans les autres cas, le blocage du capital pèse
+            plus lourd que l'économie d'impôt. N'achetez pas pour la décote seule, car une baisse du
+            prix des parts peut la réduire ou l'effacer.
           </p>
           <p>
-            Notre <a href="/simulateur-retraite">simulateur de retraite</a> donne un premier ordre de
-            grandeur de pension ; le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à situer ce type
-            de placement dans l'ensemble de votre patrimoine. Selon votre statut, voir aussi les
-            espaces <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            Avant de bloquer une somme, estimez votre pension avec notre{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a>. Le{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet ensuite d'en
+            parler avec nous. Voir aussi les pages consacrées aux <a href="/salaries">salariés</a>,
+            aux <a href="/independants">indépendants</a> et aux{" "}
             <a href="/professions-liberales">professions libérales</a>.
           </p>
 
@@ -570,12 +569,10 @@ export default function GuideScpiDemembrementTemporaire() {
 
           <div className="note">
             <p>
-              Cette analyse est générale et ne constitue pas un conseil personnalisé : elle se
-              limite à une piste de réflexion à examiner cas par cas. Les règles citées sont celles
-              publiées en {maj} et peuvent évoluer. Les exemples chiffrés sont des illustrations
-              composites sur hypothèses affichées (décote, distribution, prix de part), sans lien avec une
-              offre réelle ; ils ne préjugent ni des résultats futurs ni des décotes que vous
-              trouverez. Les SCPI présentent un risque de perte en capital et de liquidité ; les
+              Cette analyse est générale et ne constitue pas un conseil personnalisé. Les règles citées
+              sont celles publiées en {maj} et peuvent évoluer. Les exemples chiffrés reposent sur les
+              hypothèses affichées (décote, distribution, prix de part) et ne préjugent ni des
+              résultats futurs ni des décotes que vous trouverez. Les SCPI présentent un risque de perte en capital et de liquidité ; les
               performances passées ne préjugent pas des performances futures.
             </p>
           </div>
@@ -583,7 +580,7 @@ export default function GuideScpiDemembrementTemporaire() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Bloquer du capital se décide avec un horizon de retraite chiffré." />
+      <CtaBanner title="Avant de bloquer une somme, estimons ce qu'il vous faudra à la retraite." />
     </>
   );
 }

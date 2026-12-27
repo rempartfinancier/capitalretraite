@@ -14,11 +14,11 @@ export const FAQ = [
   },
   {
     q: "Combien d'actifs pour un retraité en 2070 selon le COR ?",
-    a: `Dans le scénario de référence du COR (rapport de juin 2026), le ratio cotisants/retraités de droit direct serait d'environ ${dec(C[2070])} en 2070, et le rapport entre les 20-64 ans et les 65 ans et plus d'environ ${dec(R[2070], 2)}. Ce sont des projections sous hypothèses, pas des prévisions certaines.`,
+    a: `Dans le scénario de référence du COR (rapport de juin 2026), le ratio cotisants/retraités de droit direct serait d'environ ${dec(C[2070])} en 2070, et le rapport entre les 20-64 ans et les 65 ans et plus d'environ ${dec(R[2070], 2)}. Le résultat changerait avec d'autres hypothèses de fécondité, d'emploi ou de migrations.`,
   },
   {
     q: "Pourquoi le ratio cotisants/retraités baisse-t-il ?",
-    a: `Deux mouvements se combinent : l'arrivée à la retraite de générations nombreuses et l'allongement de la vie, qui accroissent le nombre de retraités, tandis que la fécondité retenue par le COR (${dec(V8_RATIO_HYPOTHESES.fecondite, 2)} enfant par femme dès ${V8_RATIO_HYPOTHESES.anneeFecondite}) ne renouvelle pas les générations à l'identique.`,
+    a: `Des générations nombreuses arrivent à la retraite et l'on vit plus longtemps, ce qui augmente le nombre de retraités. En face, la fécondité retenue par le COR (${dec(V8_RATIO_HYPOTHESES.fecondite, 2)} enfant par femme dès ${V8_RATIO_HYPOTHESES.anneeFecondite}) ne renouvelle pas les générations à l'identique.`,
   },
   {
     q: "Le ratio cotisants/retraités suffit-il à juger la santé du système ?",
@@ -30,14 +30,14 @@ export const FAQ = [
   },
   {
     q: "Que peut-on faire si le ratio baisse ?",
-    a: "Le système peut s'ajuster par plusieurs leviers : les cotisations, l'âge ou la durée de départ, le niveau ou l'indexation des pensions, les ressources affectées. Ce choix relève du débat collectif. À l'échelle individuelle, on peut compléter sa pension par une épargne, en connaissant ses risques.",
+    a: "Pour le système, on peut agir sur les cotisations, l'âge ou la durée de départ, le niveau ou l'indexation des pensions, les ressources affectées. Ce choix relève du débat collectif. De votre côté, vous pouvez compléter votre pension par une épargne, en sachant qu'elle peut perdre de la valeur.",
   },
   {
     q: "La baisse du ratio veut-elle dire que ma pension disparaîtra ?",
-    a: `Non. Le COR projette une pension moyenne qui représente ${dec(P[2070])} % du revenu d'activité moyen en 2070, contre ${dec(P[2025])} % en 2025 : un niveau relatif plus bas, pas une disparition. Ces résultats dépendent d'hypothèses et de règles qui peuvent évoluer.`,
+    a: `Non. Le COR projette une pension moyenne qui représente ${dec(P[2070])} % du revenu d'activité moyen en 2070, contre ${dec(P[2025])} % en 2025. Elle serait donc plus faible par rapport aux salaires, mais toujours versée. Ces résultats dépendent d'hypothèses et de règles qui peuvent évoluer.`,
   },
   {
     q: "Pourquoi épargner en plus si le ratio se dégrade ?",
-    a: "Une épargne personnelle ajoute une source de revenu qui ne dépend pas du ratio démographique, mais qui expose à d'autres risques : marché, inflation, frais, longévité. Elle ne remplace pas la pension. Le bon montant dépend de votre situation ; un bilan permet de le chiffrer.",
+    a: "Pour ne pas dépendre d'un seul revenu. Votre épargne n'est pas liée au nombre de cotisants, mais elle a d'autres risques : marché, inflation, frais, longévité. Elle ne remplace pas la pension. Pour fixer le montant, partez de l'écart entre votre pension estimée et vos dépenses prévues.",
   },
 ];

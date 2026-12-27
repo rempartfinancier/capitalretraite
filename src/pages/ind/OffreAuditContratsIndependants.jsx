@@ -7,87 +7,87 @@ import { IND_S20 as C } from "../../components/hypotheses-ind.js";
 import meta from "./OffreAuditContratsIndependants.meta.js";
 
 const checklist = [
-  ["Frais", "Frais d'entrée, de gestion sur le contrat et sur les supports, frais d'arbitrage, frais de transfert éventuels."],
-  ["Supports", "Fonds en euros, unités de compte, gestion pilotée ou libre : composition, risque de perte en capital, évolution dans le temps."],
-  ["Garanties", "Prévoyance, rente ou garanties de type invalidité-décès éventuellement attachées, conditions et exclusions, bénéficiaires désignés."],
-  ["Conditions de sortie", "Capital, rente ou mixte, cas de déblocage anticipé, ancienneté, clause de transfert."],
-  ["Fiscalité", "Traitement des versements passés et fiscalité de la sortie, selon les références officielles en vigueur."],
-  ["Cohérence d'ensemble", "Place du contrat dans le patrimoine, doublons entre enveloppes, lien avec les droits acquis auprès du régime obligatoire."],
+  ["Frais", "À l'entrée, sur le contrat, sur les supports, lors d'un arbitrage ou d'un transfert : nous additionnons ce que vous payez à chaque niveau."],
+  ["Supports", "Fonds en euros, unités de compte, gestion pilotée ou libre : ce qu'il y a dedans, le risque de perte en capital, l'évolution dans le temps."],
+  ["Garanties", "Prévoyance, rente, garanties de type invalidité-décès si le contrat en comporte, avec leurs conditions, leurs exclusions et les bénéficiaires désignés."],
+  ["Conditions de sortie", "Sortie en capital, en rente ou mixte, déblocage anticipé, ancienneté, clause de transfert."],
+  ["Fiscalité", "Ce qui a été déduit des versements passés et ce qui sera imposé à la sortie, selon les références officielles en vigueur."],
+  ["Place dans l'ensemble", "Contrats qui font double emploi, poids dans votre patrimoine, lien avec les droits acquis dans votre régime obligatoire."],
 ];
 
 const etapes = [
   {
-    titre: "Collecte des pièces",
-    texte: "Vous transmettez conditions générales, relevés annuels et détail des frais, et nous relevons votre statut (TNS, assimilé salarié, micro-entrepreneur). Les pièces manquantes sont listées : un examen partiel est signalé comme tel.",
+    titre: "Vos pièces et votre statut",
+    texte: "Conditions générales, relevés annuels, détail des frais : vous nous transmettez ce que vous avez. Nous notons aussi votre statut (TNS, assimilé salarié, micro-entrepreneur). S'il manque des documents, nous dressons la liste et nous signalons un examen partiel.",
   },
   {
     titre: "Examen selon la check-list",
-    texte: "Chaque contrat est passé en revue point par point, sans note globale artificielle : les caractéristiques sont décrites, avec leurs avantages et leurs contreparties.",
+    texte: "Chaque contrat passe par les mêmes six points. Nous écrivons ce qui joue en votre faveur et ce qui vous coûte, sans attribuer de note globale.",
   },
   {
-    titre: "Mise en regard avec votre situation",
-    texte: "Les caractéristiques sont rapprochées de votre horizon, de la variabilité de vos revenus, de votre tolérance au risque et de vos besoins de liquidité.",
+    titre: "Rapprochement avec votre activité",
+    texte: "Un versement fixe ne convient pas à tout le monde quand les revenus varient d'une année à l'autre. Nous tenons compte de cette variabilité, de votre horizon, du risque que vous acceptez et de l'argent à garder sous la main.",
   },
   {
     titre: "Restitution écrite",
-    texte: "Vous recevez une synthèse écrite : constats, options possibles (conserver, compléter, transférer) et points de vigilance. La décision reste la vôtre.",
+    texte: "Le document réunit nos constats, les options possibles (conserver, compléter, transférer) et les points à surveiller. Le choix vous revient.",
   },
 ];
 
 const livrables = [
-  "Une fiche par contrat : caractéristiques, frais relevés, supports, conditions de sortie.",
-  "Une lecture des options possibles, avec leurs contreparties et leurs coûts éventuels.",
-  "La liste des points non vérifiables faute de pièces ou de source officielle.",
-  "Un plan d'actions ordonné, que vous êtes libre de mettre en œuvre avec nous ou non.",
+  "Pour chaque contrat, une fiche : caractéristiques, frais relevés, supports, conditions de sortie.",
+  "Les options qui s'offrent à vous, avec leur coût éventuel et leurs contreparties.",
+  "Les points restés sans réponse, faute de pièce ou de source officielle.",
+  "Un plan d'actions dans l'ordre, à suivre avec nous ou non.",
 ];
 
 export default function OffreAuditContratsIndependants() {
   return (
     <>
       <EnTeteInd
-        eyebrow="Indépendants — offre"
+        eyebrow="Indépendants"
         h1={meta.h1}
-        sub="Un examen écrit de vos contrats existants pour comprendre ce qu'ils contiennent, ce qu'ils coûtent et quelles options s'offrent à vous."
+        sub="Artisan, commerçant, gérant ou micro-entrepreneur : nous examinons vos contrats d'épargne et nous vous disons par écrit ce qu'ils coûtent, ce qu'ils couvrent et ce que vous pouvez en faire."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            L'audit de contrats s'adresse aux indépendants qui détiennent déjà un Madelin, un PER ou une assurance-vie. Il décrit les frais, les garanties et les conditions de sortie, puis présente les options avec leurs contreparties. Il ne garantit aucun rendement et ne remplace pas un conseil fiscal ou juridique.
+            vous avez un Madelin, un PER ou une assurance-vie ? Nous relevons les frais, les garanties et les conditions de sortie de chaque contrat, en tenant compte de votre statut et de revenus qui varient. Vous recevez les options possibles par écrit. L'audit ne garantit aucun rendement et ne remplace pas un conseil fiscal ou juridique.
           </EnBref>
           <Sommaire
             items={[
-              ["pour-qui", "À qui s'adresse cet audit ?"],
-              ["checklist", "Que vérifie la check-list ?"],
-              ["deroule", "Comment se déroule l'audit ?"],
+              ["pour-qui", "Quels statuts sont concernés ?"],
+              ["checklist", "Ce que nous vérifions"],
+              ["deroule", "Comment se passe l'audit ?"],
               ["madelin", "Que faire d'un contrat Madelin existant ?"],
-              ["livrables", "Que recevez-vous à l'issue de l'audit ?"],
-              ["limites", "Que ne faisons-nous pas ?"],
+              ["livrables", "Le compte rendu écrit"],
+              ["limites", "Ce que nous ne faisons pas"],
               ["remuneration", "Comment l'accompagnement est-il rémunéré ?"],
-              ["risques", "Quels risques garder en tête ?"],
+              ["risques", "Avant de changer de contrat"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
           />
 
           <Definition terme="Audit de contrats">
-            examen écrit de contrats déjà souscrits (Madelin, PER, assurance-vie) qui en décrit les frais, les supports, les garanties et les conditions de sortie, et présente les options possibles avec leurs contreparties.
+            relecture écrite de contrats déjà souscrits (Madelin, PER, assurance-vie) : frais, supports, garanties, conditions de sortie, puis options possibles et contreparties de chacune.
           </Definition>
 
-          <h2 id="pour-qui">À qui s'adresse cet audit de contrats ?</h2>
+          <h2 id="pour-qui">Quels statuts sont concernés ?</h2>
           <Reponse>
-            Il s'adresse aux indépendants (artisans, commerçants, gérants majoritaires, micro-entrepreneurs) qui détiennent déjà un ou plusieurs contrats d'épargne retraite ou d'assurance-vie et n'en connaissent plus précisément les frais ou les conditions. Il suppose de fournir les documents du contrat et d'accepter que l'audit décrive des options sans promettre de résultat.
+            Tous : artisans, commerçants, gérants majoritaires, micro-entrepreneurs, dès lors qu'un contrat d'épargne retraite ou d'assurance-vie est déjà ouvert et que ses frais ou ses conditions vous échappent. Il faut nous fournir les documents du contrat. Nous vous présenterons des options, sans vous promettre de résultat.
           </Reponse>
           <p>
-            Pour situer le cadre général avant de venir, voyez <LienInd slug="per-madelin-tns-independants">le PER et le Madelin pour un indépendant</LienInd>, <LienInd slug="deduction-fiscale-retraite-independants">la déduction fiscale des versements retraite</LienInd> et <LienInd slug="regime-ssi-base-complementaire-independants">le régime de base et complémentaire des indépendants</LienInd>. Si vous partez de zéro, le <LienInd slug="offre-bilan-retraite-independants">bilan retraite pour indépendants</LienInd> couvre la vue d'ensemble ; le hub <Link to="/independants">retraite des indépendants</Link> rassemble les guides par statut.
+            Trois guides aident à préparer l'audit : <LienInd slug="per-madelin-tns-independants">le PER et le Madelin pour un indépendant</LienInd>, <LienInd slug="deduction-fiscale-retraite-independants">la déduction fiscale des versements retraite</LienInd> et <LienInd slug="regime-ssi-base-complementaire-independants">le régime de base et complémentaire des indépendants</LienInd>. Sans contrat ouvert, tournez-vous plutôt vers le <LienInd slug="offre-bilan-retraite-independants">bilan retraite pour indépendants</LienInd>. Les autres guides, classés par statut, sont dans l'espace <Link to="/independants">retraite des indépendants</Link>.
           </p>
 
-          <h2 id="checklist">Que vérifie la check-list de l'audit ?</h2>
+          <h2 id="checklist">Ce que nous vérifions dans chaque contrat</h2>
           <Reponse>
-            La check-list passe en revue six points pour chaque contrat : les frais, les supports et leur risque, les garanties, les conditions de sortie, la fiscalité et la cohérence avec le reste du patrimoine. Elle décrit chaque point sans classement artificiel, afin que vous puissiez comparer les contreparties en connaissance de cause.
+            Six points, toujours les mêmes : frais, supports et risque associé, garanties, conditions de sortie, fiscalité, cohérence avec le reste de votre patrimoine. Vous pouvez ensuite comparer vos contrats ligne à ligne et juger vous-même de ce que chacun apporte et de ce qu'il coûte.
           </Reponse>
           <Tableau colonnes={["Point examiné", "Ce que l'on regarde"]} lignes={checklist} />
           <p>
-            Pour comparer les enveloppes entre elles, le <LienInd slug="comparatif-per-assurance-vie-scpi-independants">comparatif PER, assurance-vie et SCPI</LienInd> et la page sur <LienInd slug="assurance-vie-scpi-lmnp-independants">l'assurance-vie, les SCPI et le LMNP pour un indépendant</LienInd> détaillent le rôle de chacune.
+            Vous hésitez entre plusieurs placements ? Le <LienInd slug="comparatif-per-assurance-vie-scpi-independants">comparatif PER, assurance-vie et SCPI</LienInd> les met côte à côte, et la page sur <LienInd slug="assurance-vie-scpi-lmnp-independants">l'assurance-vie, les SCPI et le LMNP pour un indépendant</LienInd> détaille le rôle de chacun.
           </p>
         </div>
       </section>
@@ -106,22 +106,22 @@ export default function OffreAuditContratsIndependants() {
       </section>
       <section className="section">
         <div className="container prose">
-          <h2 id="deroule">Comment se déroule l'audit ?</h2>
+          <h2 id="deroule">Comment se passe l'audit ?</h2>
           <Reponse>
-            L'audit se déroule en quatre temps : collecte des pièces de chaque contrat, examen selon la check-list, mise en regard avec votre situation, puis restitution écrite. La durée et le calendrier dépendent du nombre de contrats et de la disponibilité des documents ; ils sont précisés par écrit avant tout engagement.
+            Vous rassemblez les pièces, nous les examinons point par point, nous rapportons le résultat à votre activité, et vous recevez un document écrit. Il faut plus ou moins de temps selon le nombre de contrats et la disponibilité des documents : la durée et le calendrier sont précisés par écrit avant tout engagement.
           </Reponse>
 
           <h2 id="madelin">Que faire d'un contrat Madelin existant ?</h2>
           <Reponse>
-            Le Madelin n'est plus commercialisé depuis le {PL_S11.dateFermetureMadelin}, mais un contrat déjà ouvert peut être conservé ou transféré vers un PER. Les frais, les garanties et l'ancienneté orientent la réflexion : conserver et transférer ont chacun des contreparties, et aucun des deux n'est systématiquement préférable.
+            Vous ne pouvez plus ouvrir de Madelin depuis le {PL_S11.dateFermetureMadelin}, mais celui que vous avez reste valable. Il peut être conservé ou transféré vers un PER. Comparez d'abord les frais, puis les garanties, puis l'ancienneté : selon le contrat, la réponse n'est pas la même.
           </Reponse>
           <p>
-            Un transfert est encadré : les frais de transfert ne peuvent excéder {PL_S11.fraisTransfertMadelinMaxPct} % de l'épargne accumulée pour un contrat détenu depuis moins de {PL_S11.anneesFraisTransfertMadelin} ans, et le délai de transfert est de {PL_S11.delaiTransfertMadelinMois} mois au maximum. Source : {PL_S11.source}. Ces conditions sont celles de la fiche officielle citée ; le texte légal et le contrat lui-même font foi, et la situation de chaque contrat se vérifie avant toute décision. Le détail est exposé dans notre guide sur <LienInd slug="per-madelin-tns-independants">le PER et le Madelin des indépendants</LienInd> ; une version générale existe aussi : <Link to="/guide/retraite-independants-per-ou-madelin">PER ou Madelin pour les indépendants</Link>.
+            Si le contrat est détenu depuis moins de {PL_S11.anneesFraisTransfertMadelin} ans, les frais de transfert ne peuvent excéder {PL_S11.fraisTransfertMadelinMaxPct} % de l'épargne accumulée. Le délai de transfert est de {PL_S11.delaiTransfertMadelinMois} mois au maximum. Source : {PL_S11.source}. Ces conditions viennent de la fiche officielle citée ; le texte légal et votre contrat font foi, et chaque contrat se vérifie avant toute décision. Pour les détails, voyez notre guide sur <LienInd slug="per-madelin-tns-independants">le PER et le Madelin des indépendants</LienInd> et sa version générale, <Link to="/guide/retraite-independants-per-ou-madelin">PER ou Madelin pour les indépendants</Link>.
           </p>
 
-          <h2 id="livrables">Que recevez-vous à l'issue de l'audit ?</h2>
+          <h2 id="livrables">Le compte rendu écrit</h2>
           <Reponse>
-            Vous recevez une synthèse écrite : une fiche par contrat avec ses caractéristiques et ses frais, une lecture des options possibles avec leurs contreparties, la liste des points qui n'ont pu être vérifiés et un plan d'actions ordonné. Le contenu exact et le format sont précisés par écrit avant tout engagement.
+            Le compte rendu contient une fiche par contrat, les frais que nous avons relevés, les options possibles et leurs contreparties. Il liste aussi les points que nous n'avons pas pu vérifier et se termine par un plan d'actions. Le contenu exact et le format sont précisés par écrit avant tout engagement.
           </Reponse>
           <ul className="reassurance-list">
             {livrables.map((l) => (
@@ -129,40 +129,39 @@ export default function OffreAuditContratsIndependants() {
             ))}
           </ul>
 
-          <h2 id="limites">Que ne faisons-nous pas ?</h2>
+          <h2 id="limites">Ce que nous ne faisons pas</h2>
           <Reponse>
-            L'audit ne comprend ni conseil fiscal personnalisé, ni assistance juridique ou notariale, ni établissement de votre déclaration d'impôt. Il n'offre aucune garantie de rendement ni de résultat, et ne procède à aucune souscription ou aucun transfert à votre place. Le périmètre exact est confirmé par écrit avant tout engagement.
+            L'audit s'arrête aux contrats. Il n'inclut ni conseil fiscal personnalisé, ni assistance juridique ou notariale, ni établissement de votre déclaration d'impôt. Aucune souscription et aucun transfert n'est fait à votre place. Aucun rendement ni résultat n'est garanti. Le périmètre exact est confirmé par écrit avant tout engagement.
           </Reponse>
           <Tableau
             colonnes={["Inclus", "Non inclus"]}
             lignes={[
-              ["Examen écrit de vos contrats existants", "Conseil fiscal personnalisé (à demander à un professionnel du droit ou de la fiscalité)"],
-              ["Description des frais, supports et conditions de sortie", "Assistance juridique ou notariale"],
-              ["Options possibles avec leurs contreparties", "Garantie de rendement ou de résultat"],
-              ["Liste des points non vérifiables", "Établissement de votre déclaration d'impôt"],
+              ["Examen écrit des contrats que vous détenez", "Conseil fiscal personnalisé (à demander à un professionnel du droit ou de la fiscalité)"],
+              ["Relevé des frais, des supports et des conditions de sortie", "Assistance juridique ou notariale"],
+              ["Options possibles et leurs contreparties", "Garantie de rendement ou de résultat"],
+              ["Liste de ce qui n'a pas pu être vérifié", "Établissement de votre déclaration d'impôt"],
               ["Plan d'actions que vous restez libre de suivre ou non", `Souscription d'un nouveau contrat Madelin (fermé depuis le ${PL_S11.dateFermetureMadelin})`],
             ]}
           />
 
           <h2 id="remuneration">Comment l'accompagnement est-il rémunéré ?</h2>
           <Reponse>
-            Les modalités de rémunération sont décrites par écrit avant tout engagement. Ce site est édité par EXP Capital, cabinet de conseil en gestion de patrimoine, dont l'accompagnement peut être rémunéré par des honoraires et/ou des commissions selon la mission : c'est un conflit d'intérêts potentiel que nous signalons.
+            Les modalités de rémunération sont décrites par écrit avant tout engagement. Ce site est édité par EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915), dont l'accompagnement peut être rémunéré par des honoraires et/ou des commissions selon la mission : c'est un conflit d'intérêts potentiel que nous signalons.
           </Reponse>
           <p>
             Si une évolution de contrat était envisagée, des commissions pourraient être perçues sur un produit souscrit : vous en seriez informé par écrit avant toute décision. Voyez <Link to="/comment-nous-travaillons">notre méthode et notre cadre réglementaire</Link> et le guide{" "}
             <Link to="/guide/combien-coute-un-conseiller-en-gestion-de-patrimoine">Combien coûte un conseiller en gestion de patrimoine ?</Link>
           </p>
 
-          <h2 id="risques">Quels risques garder en tête ?</h2>
+          <h2 id="risques">Avant de changer de contrat</h2>
           <Reponse>
-            Modifier ou transférer un contrat comporte des risques : frais de transfert, perte d'ancienneté fiscale ou de garanties anciennes, perte en capital sur les supports en unités de compte, blocage de l'épargne jusqu'à la retraite et évolution des règles fiscales. L'audit les expose pour éclairer la décision, il ne les supprime pas.
+            Pesez ce que vous quittez. Un transfert peut entraîner des frais, vous faire perdre une ancienneté fiscale ou des garanties anciennes, et bloquer l'épargne jusqu'à la retraite. Les unités de compte peuvent perdre de la valeur, et les règles fiscales évoluent. L'audit vous montre ces risques avant la décision, il ne les supprime pas.
           </Reponse>
 
           <ARetenir
             points={[
-              "L'audit décrit des contrats déjà souscrits : frais, supports, garanties, sortie, fiscalité.",
-              "Le Madelin n'est plus souscriptible ; conserver ou transférer a chacun ses contreparties.",
-              "Il ne remplace ni un conseil fiscal, ni une assistance juridique, et ne garantit aucun résultat.",
+              "Le statut est relevé dès le départ : il change la lecture des règles applicables à vos contrats.",
+              "Votre Madelin n'est pas à transférer par principe. Frais, garanties et ancienneté se comparent d'abord.",
               "Rémunération, durée et conditions de fin de mission sont précisées par écrit avant tout engagement.",
             ]}
           />
@@ -194,7 +193,7 @@ export default function OffreAuditContratsIndependants() {
           <AuthorBox />
         </div>
       </section>
-      <CtaBanner title="Un échange de 15 minutes pour faire le point sur vos contrats d'indépendant." />
+      <CtaBanner title="Faire relire vos contrats d'indépendant : un premier échange de 15 minutes." />
     </>
   );
 }

@@ -1,5 +1,5 @@
 import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
-import { IMMO, IMMO_EXEMPLES, FISCALITE, TRANSMISSION, euros, pct } from "../components/hypotheses.js";
+import { IMMO, IMMO_EXEMPLES, FISCALITE, TRANSMISSION, euros } from "../components/hypotheses.js";
 
 // ---- Paramètres : tout vient de hypotheses.js ----
 const D = IMMO.demembrement;
@@ -104,11 +104,11 @@ export default function GuideImmobilierALaRetraite() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Immobilier · retraite</span>
+          <span className="eyebrow">Immobilier</span>
           <h1>Immobilier à la retraite : revenus complémentaires, vente et transmission</h1>
           <p className="sub">
-            Loyers, fiscalité des pensions, vente d'un bien locatif, transmission : les questions
-            qui se posent une fois la retraite engagée. Mis à jour le {IMMO.maj}.
+            Vous êtes retraité et vous louez un logement : ce que les loyers vous laissent, ce que
+            coûte une vente, comment transmettre. Mis à jour le {IMMO.maj}.
           </p>
         </div>
       </section>
@@ -116,43 +116,40 @@ export default function GuideImmobilierALaRetraite() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> à la retraite, des loyers fonciers s'ajoutent à la
-              pension mais ont des effets souvent oubliés : ils entrent dans le revenu fiscal de
-              référence, qui commande le taux de CSG sur les pensions, et supportent {pct1(PS_FONCIER)}{" "}
+              <strong>L'essentiel :</strong> à la retraite, les loyers s'ajoutent à la
+              pension, mais ils entrent dans le revenu fiscal de référence, qui commande le taux de
+              CSG sur les pensions, et supportent {pct1(PS_FONCIER)}{" "}
               de prélèvements sociaux. Dans l'exemple de cette page, {euros(R.loyersFonciersAnnuels)}{" "}
               de loyers font passer le revenu fiscal de référence de {euros(R.rfrHorsLoyers)} à{" "}
               {euros(rfrAvecLoyers)} et la CSG sur une pension de {euros(R.pensionAnnuelleBrute)} de{" "}
-              {euros(csgSans)} à {euros(csgAvec)}. Plus tard viennent les arbitrages entre garder,
-              déléguer, vendre et transmettre.
+              {euros(csgSans)} à {euros(csgAvec)}. Si le bien vous est utile pour vivre, gardez-le ou
+              déléguez la gestion ; sinon, vérifiez la durée de détention avant de vendre.
             </p>
           </div>
 
           <p>
-            Beaucoup de lecteurs de 60 ans et plus possèdent un ou deux biens locatifs, achetés
-            pendant la vie active pour compléter la retraite. Une fois à la retraite, la question n'est
-            plus « faut-il investir ? » mais « que faire de ce bien ? ». Les loyers rapportent-ils
-            vraiment ce qu'on croit, une fois la fiscalité passée ? Faudra-t-il encore gérer à 75 ans ?
-            Vendre déclenche-t-il un impôt ? Comment transmettre sans se priver ?
+            Vous avez acheté un ou deux logements pendant votre vie active pour compléter votre
+            retraite. Maintenant que vous y êtes, qu'en faire ? Les loyers rapportent souvent moins
+            qu'on ne le croit une fois l'impôt payé, vous n'aurez peut-être plus envie de gérer des
+            locataires à 75 ans, et une vente peut déclencher un impôt.
           </p>
           <p>
-            Prenons une situation illustrative et composite, qui ne correspond à aucun cas réel :
-            Françoise, retraitée, perçoit {euros(R.pensionAnnuelleBrute)} de pensions par an et
+            Prenons un exemple fictif. Françoise, retraitée, perçoit{" "}
+            {euros(R.pensionAnnuelleBrute)} de pensions par an et
             encaisse {euros(R.loyersFonciersAnnuels)} de loyers nets imposables d'un petit
-            appartement. Elle découvre qu'une partie de ses loyers sert en réalité à payer des
-            prélèvements qu'elle n'avait pas anticipés. Cet article parcourt les cinq temps de
-            sa réflexion : le budget, la fiscalité des pensions, la gestion, la vente, la
-            transmission.
+            appartement. Elle découvre qu'une partie de ses loyers sert à payer des
+            prélèvements qu'elle n'avait pas prévus. Nous regardons avec elle son budget, la CSG sur
+            sa pension, la gestion du logement, sa vente et sa transmission.
           </p>
           <p>
-            Il ne reprend pas l'analyse de l'investissement locatif lui-même (voir{" "}
+            Vous n'avez pas encore acheté ? Lisez plutôt{" "}
             <a href="/guide/combien-coute-un-investissement-locatif">
               combien coûte un investissement locatif
             </a>{" "}
-            et <a href="/strategies/immobilier-retraite">immobilier et retraite</a>). Le dispositif
+            et <a href="/strategies/immobilier-retraite">immobilier et retraite</a>. Le dispositif
             Jeanbrun, créé par la loi de finances pour 2026, vise l'achat d'un logement à louer
-            nu, pas la gestion d'un patrimoine déjà constitué ; il n'est pas traité ici. Pour situer
-            l'immobilier parmi les autres supports d'une retraite financée par l'épargne (PER,
-            assurance-vie, PEA, SCPI), voir la présentation de la{" "}
+            nu : nous n'en parlons pas ici. Pour comparer l'immobilier au PER, à
+            l'assurance-vie, au PEA et aux SCPI, voir la présentation de la{" "}
             <a href="/retraite-par-capitalisation">retraite par capitalisation</a>.
           </p>
 
@@ -170,31 +167,31 @@ export default function GuideImmobilierALaRetraite() {
               <li><a href="#arbre">Garder, déléguer, vendre ou transmettre : quatre questions</a></li>
               <li><a href="#erreurs">Quelles erreurs éviter ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Par où commencer</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <h2 id="budget">Que valent vraiment les loyers dans un budget de retraité ?</h2>
           <p>
-            Il faut distinguer trois montants : le loyer <em>brut</em> encaissé, le loyer{" "}
+            Ne confondez pas trois montants : le loyer <em>brut</em> encaissé, le loyer{" "}
             <em>net de charges</em> (taxe foncière, copropriété, entretien, assurance, vacance,
             gestion), et ce qui reste <em>après impôt et prélèvements sociaux</em>. Seul ce dernier
             entre dans votre budget. Pour un bien acheté à crédit, il faut encore retrancher les
             mensualités tant qu'elles courent.
           </p>
           <p>
-            Dans votre budget de retraite, un loyer est un revenu <strong>non garanti</strong> :
-            vacance entre deux locataires, impayés, travaux. Il peut s'interrompre ou baisser sans
-            préavis, à la différence d'une pension. Notre guide{" "}
+            À la différence d'une pension, un loyer est un revenu <strong>non garanti</strong> : il
+            peut s'interrompre ou baisser sans préavis, à cause d'une vacance entre deux locataires,
+            d'un impayé ou de travaux. Tous les coûts sont listés dans notre guide{" "}
             <a href="/guide/combien-coute-un-investissement-locatif">
               combien coûte un investissement locatif
-            </a>{" "}
-            détaille les postes de coûts ; l'article{" "}
+            </a>
+            , et les pièges de la rentabilité affichée dans{" "}
             <a href="/guide/cinq-erreurs-investissement-locatif-retraite">
               cinq erreurs de l'investissement locatif pour la retraite
-            </a>{" "}
-            revient sur les pièges de la rentabilité affichée.
+            </a>
+            .
           </p>
 
           <h2 id="csg">Les loyers font-ils augmenter la CSG sur ma pension ?</h2>
@@ -203,13 +200,11 @@ export default function GuideImmobilierALaRetraite() {
             référence</strong> (RFR) du foyer : exonération, taux réduit, taux médian ou taux normal
             selon des seuils publiés chaque année (fiche F2971 de Service-Public). Or les revenus
             fonciers entrent, en principe, dans le RFR : des loyers peuvent donc faire franchir un
-            seuil et relever la CSG sur la pension elle-même. C'est une conséquence logique des règles
-            publiées, qu'il faut confirmer sur son propre avis d'impôt.
+            seuil et relever la CSG sur la pension elle-même.
           </p>
           <div className="note">
             <p>
-              Exemple purement illustratif, composite, sans lien avec un cas réel. Hypothèses : une
-              part fiscale ; pension annuelle brute de {euros(R.pensionAnnuelleBrute)} ; RFR avant
+              Hypothèses de l'exemple : une part fiscale ; pension annuelle brute de {euros(R.pensionAnnuelleBrute)} ; RFR avant
               loyers de {euros(R.rfrHorsLoyers)} ; loyers fonciers nets imposables de{" "}
               {euros(R.loyersFonciersAnnuels)} par an, ajoutés au RFR ; seuils de RFR pour une part
               publiés dans la fiche F2971 pour 2026 : {euros(S.zero)} (exonération), {euros(S.reduit)}{" "}
@@ -258,13 +253,13 @@ export default function GuideImmobilierALaRetraite() {
           </div>
           <p>
             Dans cet exemple, le franchissement du seuil coûte <strong>{euros(ecartCsg)}</strong> de
-            CSG supplémentaire par an, en plus des prélèvements sur les loyers eux-mêmes. Il s'agit
-            d'un effet de seuil : un euro de loyer de plus ou de moins autour de la limite peut
-            changer le taux appliqué à toute la pension.
+            CSG supplémentaire par an, en plus des prélèvements sur les loyers eux-mêmes. Autour de
+            la limite, un euro de loyer de plus ou de moins peut changer le taux appliqué à toute la
+            pension.
           </p>
           <div className="note">
             <p>
-              Nuances importantes. Selon la fiche F2971 de Service-Public, le passage à un taux
+              Selon la fiche F2971 de Service-Public, le passage à un taux
               supérieur n'intervient en principe que si le plafond est dépassé{" "}
               <strong>deux années consécutives</strong> ; un dépassement isolé n'a donc pas
               nécessairement d'effet immédiat. Les seuils varient chaque année, se rapportent à une
@@ -287,7 +282,7 @@ export default function GuideImmobilierALaRetraite() {
             Sur {euros(R.loyersFonciersAnnuels)} de loyers nets imposables, les prélèvements sociaux
             représentent {euros(psLoyers)} par an, auxquels s'ajoute l'impôt sur le revenu selon votre
             tranche. À la différence de l'impôt, ils sont dus même si le foyer est non imposable à l'impôt
-            sur le revenu. Au titre de la CSG déductible, la fraction déductible de l'année suivante
+            sur le revenu. La CSG déductible du revenu de l'année suivante
             représente environ {euros(csgDeductibleLoyers)} dans cet exemple.
           </p>
 
@@ -303,24 +298,23 @@ export default function GuideImmobilierALaRetraite() {
             conditions exactes sur la page du ministère de l'Économie.
           </p>
           <p>
-            Dans ce cas, demander une comparaison d'assurance est possible (délégation, changement
-            en cours de contrat), mais l'accord de l'assureur dépend de votre état de santé. Les
-            mensualités restent à rembourser quel que soit le loyer encaissé : un loyer qui baisse
-            ne baisse pas la dette.
+            Vous pouvez alors mettre les assurances en concurrence (délégation, changement
+            en cours de contrat), mais l'accord de l'assureur dépendra de votre état de santé. Et les
+            mensualités restent dues, même si le loyer baisse.
           </p>
 
           <h2 id="gestion">Gérer à 75 ans : déléguer ou vendre ?</h2>
           <p>
-            Gérer soi-même un bien locatif suppose du temps, de la disponibilité et une certaine
-            énergie : locataires, états des lieux, travaux, contentieux. À 75 ans, certains
-            propriétaires y trouvent encore leur compte ; d'autres le vivent comme une charge. Deux voies
-            existent, qui ne s'excluent pas dans le temps.
+            Locataires, états des lieux, travaux, contentieux : gérer soi-même demande du temps et de
+            l'énergie. À 75 ans, certains propriétaires y trouvent encore leur compte, d'autres le
+            vivent comme une charge. Vous pouvez déléguer, vendre, ou déléguer d'abord et vendre
+            plus tard.
           </p>
           <ul>
             <li>
               <strong>Déléguer à un professionnel</strong> (agence ou administrateur de biens). Les
-              honoraires de gestion réduisent le loyer net : à intégrer au calcul. Cela soulage
-              l'organisation sans supprimer les risques de vacance, d'impayés et de travaux.
+              honoraires de gestion réduisent le loyer net. Vous n'avez plus à vous en occuper, mais
+              les risques de vacance, d'impayés et de travaux restent les vôtres.
             </li>
             <li>
               <strong>Vendre</strong> convertit un bien en capital, que vous pouvez replacer ou
@@ -332,11 +326,11 @@ export default function GuideImmobilierALaRetraite() {
             </li>
           </ul>
           <p>
-            Une troisième voie, intermédiaire : remplacer un bien en direct par des parts de société
-            immobilière (voir <a href="/guide/scpi-preparer-sa-retraite">SCPI pour préparer sa retraite</a>),
-            qui supprime la gestion mais pas le risque de capital ni d'illiquidité. Le LMNP en résidence
-            gérée est un autre exemple, avec ses propres risques (
-            <a href="/guide/lmnp-risques">risques du LMNP</a>).
+            Il est aussi possible de vendre pour acheter des parts de société immobilière (voir{" "}
+            <a href="/guide/scpi-preparer-sa-retraite">SCPI pour préparer sa retraite</a>). Vous
+            n'avez plus rien à gérer, mais le capital n'est pas garanti et les parts peuvent être
+            longues à revendre. Le LMNP en résidence gérée évite aussi la gestion, avec ses propres
+            risques (<a href="/guide/lmnp-risques">risques du LMNP</a>).
           </p>
 
           <h2 id="vente">Vendre un bien locatif : quelle plus-value, quel impôt ?</h2>
@@ -368,7 +362,7 @@ export default function GuideImmobilierALaRetraite() {
             </table>
           </div>
           <p>
-            En clair : aucune réduction pendant les {F.pvAnneesSansAbattement} premières années ; ensuite {pct1(F.pvAbattementIRParAn)}{" "}
+            Il n'y a aucune réduction pendant les {F.pvAnneesSansAbattement} premières années ; ensuite {pct1(F.pvAbattementIRParAn)}{" "}
             par an pour l'impôt (jusqu'à l'exonération complète à {F.pvExonerationIRAnnees} ans) et{" "}
             {pct1(F.pvAbattementPSParAn)} par an pour les prélèvements sociaux (exonération complète à{" "}
             {F.pvExonerationPSAnnees} ans). Une cession dont le prix est inférieur ou égal à{" "}
@@ -385,30 +379,30 @@ export default function GuideImmobilierALaRetraite() {
               s'élève à {euros(D.plusValueRetraiteRfr1Part)} pour une part et croît de {euros(D.plusValueRetraiteRfrDemiPart)} par demi-part
               supplémentaire selon nos sources, montants à confirmer sur la fiche F10864) et de
               non-assujettissement à l'IFI. D'autres conditions peuvent s'ajouter. Cette exonération ne profite donc
-              qu'à une minorité de ménages ; ne comptez pas dessus sans vérification
-              auprès de l'administration fiscale ou d'un notaire.
+              qu'à une minorité de ménages : n'y comptez pas avant d'avoir la réponse de
+              l'administration fiscale ou d'un notaire.
             </p>
           </div>
           <p>
             Le notaire calcule la plus-value et prélève l'impôt à la signature. Avant de vendre,
-            demandez-lui une simulation : l'écart entre prix de vente et impôt net est ce qui
-            compte pour votre budget.
+            demandez-lui une simulation : ce qui compte pour votre budget, c'est la somme qui restera
+            une fois l'impôt payé.
           </p>
 
           <h2 id="viager">Le viager est-il une option ?</h2>
           <p>
             Dans une vente en viager, le vendeur reçoit généralement un capital initial (le « bouquet
             ») et une rente versée à vie. Le prix dépend de l'âge du vendeur et de sa
-            situation ; la fiche F2762 de Service-Public en décrit le principe. Le viager transforme un
-            bien en revenu viager, mais le vendeur renonce au bien (sauf viager occupé : il garde le
-            droit d'y habiter) et à toute hausse de sa valeur ; la rente a une fiscalité spécifique.
-            Nous ne chiffrons pas ce mécanisme, qui mérite l'avis d'un notaire.
+            situation ; la fiche F2762 de Service-Public en décrit le principe. Vous touchez un revenu
+            jusqu'à votre décès, mais vous renoncez au bien (sauf viager occupé : le vendeur garde le
+            droit d'y habiter) et à toute hausse de sa valeur. La rente a une fiscalité particulière.
+            Faites chiffrer l'opération par un notaire avant de vous décider.
           </p>
 
           <h2 id="transmission">Comment transmettre un bien locatif ?</h2>
           <p>
-            Quatre outils reviennent, à combiner selon vos objectifs. Chacun est détaillé dans un
-            autre guide ; voici ce qu'il faut en retenir.
+            Vous pouvez donner le bien, n'en donner que la nue-propriété, ou le vendre et passer par
+            l'assurance-vie. Vérifiez aussi si l'IFI vous concerne.
           </p>
           <ul>
             <li>
@@ -448,14 +442,14 @@ export default function GuideImmobilierALaRetraite() {
             </li>
           </ul>
           <p>
-            Pour mesurer l'effet de ces choix sur votre retraite d'ensemble, voir aussi{" "}
+            Si vous hésitez encore à placer votre épargne dans un autre logement, voir{" "}
             <a href="/guide/per-ou-immobilier-locatif">PER ou immobilier locatif</a>.
           </p>
 
           <h2 id="arbre">Garder, déléguer, vendre ou transmettre : quatre questions</h2>
           <p>
-            Ces questions orientent la réflexion ; elles ne désignent pas une solution, qui dépend de
-            votre situation globale.
+            Prenez-les dans l'ordre : la réponse à la première élimine souvent une partie des
+            possibilités.
           </p>
           <ol>
             <li>
@@ -477,7 +471,7 @@ export default function GuideImmobilierALaRetraite() {
               relevez des exonérations (retraité de condition modeste, cession de faible montant).
               Une durée proche d'un seuil d'exonération ({F.pvExonerationIRAnnees} ou{" "}
               {F.pvExonerationPSAnnees} ans) peut justifier d'attendre. Si l'impôt est
-              élevé, la transmission en nature devient une piste.
+              élevé, regardez plutôt du côté de la donation du bien lui-même.
             </li>
             <li>
               <strong>Voulez-vous le transmettre de votre vivant ?</strong>
@@ -529,8 +523,9 @@ export default function GuideImmobilierALaRetraite() {
           </p>
           <h3>Un loyer peut-il me faire changer de tranche de CSG sur ma pension ?</h3>
           <p>
-            Oui, par le revenu fiscal de référence, dans les conditions décrites plus haut, avec la
-            nuance des deux années consécutives. Votre avis d'impôt indique votre situation.
+            Oui, s'il fait passer votre revenu fiscal de référence au-dessus d'un seuil, en principe
+            pendant deux années consécutives. Votre revenu fiscal de référence figure sur votre avis
+            d'impôt.
           </p>
           <h3>Vendre mon bien locatif à la retraite est-il exonéré d'impôt ?</h3>
           <p>
@@ -541,8 +536,8 @@ export default function GuideImmobilierALaRetraite() {
           </p>
           <h3>Le viager convient-il à un retraité propriétaire ?</h3>
           <p>
-            Il peut apporter un revenu viager, au prix de l'abandon du bien. Les conditions
-            varient fortement ; renseignez-vous auprès d'un notaire.
+            Il peut convenir à qui cherche un revenu à vie et accepte de ne pas transmettre le bien.
+            Les conditions varient fortement ; renseignez-vous auprès d'un notaire.
           </p>
           <h3>Peut-on donner un bien locatif à ses enfants et garder les loyers ?</h3>
           <p>
@@ -554,21 +549,18 @@ export default function GuideImmobilierALaRetraite() {
             au 1er janvier, avec un barème qui démarre au-delà de {euros(F.ifiSeuilBareme)}.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Par où commencer</h2>
           <p>
-            À la retraite, l'immobilier locatif cesse d'être un projet pour devenir un arbitrage. Les
-            loyers rapportent moins que leur montant brut, parce que les prélèvements sociaux, l'impôt et
-            parfois la CSG sur la pension grignotent le revenu ; la gestion pèse avec l'âge ; la vente a
-            un coût fiscal qui diminue avec la durée de détention ; la transmission peut se préparer de
-            plusieurs façons.
+            Calculez d'abord ce que le bien vous rapporte après charges, impôt, prélèvements sociaux
+            et éventuelle hausse de CSG sur la pension. Prenez ensuite votre avis d'impôt et regardez
+            si votre revenu fiscal de référence est proche d'un seuil. Notez enfin depuis combien
+            d'années vous détenez le logement, puisque l'impôt sur la plus-value baisse avec le temps.
+            Avec ces trois éléments, vous pouvez aller voir un notaire et comparer utilement.
           </p>
           <p>
-            Il n'y a pas de bonne réponse unique. La démarche utile consiste à calculer ce que le bien
-            rapporte réellement après impôt, à lire son avis d'impôt pour repérer les effets de seuil, puis
-            à comparer garder, déléguer, vendre et transmettre avec un notaire. Notre{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> aide à mesurer le revenu
-            nécessaire ; le <a href="/bilan-retraite">bilan retraite gratuit</a> permet de replacer
-            l'immobilier parmi les autres leviers.
+            Pour savoir de quel revenu vous aurez besoin, utilisez notre{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a>. Et si vous voulez en parler,
+            le <a href="/bilan-retraite">bilan retraite gratuit</a> est fait pour cela.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
@@ -593,15 +585,15 @@ export default function GuideImmobilierALaRetraite() {
               Cette analyse est générale et ne constitue pas un conseil personnalisé. Les règles
               citées sont celles publiées au {IMMO.maj} et peuvent évoluer ; les montants et seuils sont
               ceux des sources officielles consultées, à confirmer sur votre avis d'impôt, auprès de
-              votre caisse de retraite ou d'un notaire. Les exemples chiffrés sont des illustrations
-              pédagogiques, composites, sans lien avec un cas réel. Les loyers ne sont pas garantis.
+              votre caisse de retraite ou d'un notaire. Les exemples chiffrés sont fictifs. Ni les
+              loyers ni la valeur du bien ne sont garantis.
             </p>
           </div>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Garder, vendre ou transmettre un bien à la retraite se décide avec une vue d'ensemble." />
+      <CtaBanner title="Garder, vendre ou transmettre votre bien ? Parlons-en" />
     </>
   );
 }

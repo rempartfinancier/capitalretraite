@@ -67,7 +67,7 @@ export default function GuideVitalLongevite() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide · Pourquoi la capitalisation est devenue vitale · Longévité</span>
+          <span className="eyebrow">Longévité</span>
           <h1>Espérance de vie et retraite : comment financer 25 à 30 ans sans pension complète ?</h1>
           <p className="sub">
             Publié le {V8_REFORMES.maj} · mis à jour le {V8_REFORMES.maj}
@@ -84,20 +84,19 @@ export default function GuideVitalLongevite() {
             {Math.round(dureeApprocheeFemmes)} ans de retraite, et une part des retraités vit plus longtemps. Financer {euros(RENTE)} par
             mois en euros constants pendant {DUREES[1]} ans exige environ {euros(capital(DUREES[1], M.rendementReelPct))} dans notre
             scénario médian ({pct(M.rendementReelPct)} de rendement réel), et {euros(capital(DUREES[2], M.rendementReelPct))} pour{" "}
-            {DUREES[2]} ans. Ces montants sont des illustrations, sans promesse de rendement ni de durée de vie.
+            {DUREES[2]} ans.
           </EnBref>
 
           <p>
-            Une salariée de 62 ans prépare son départ. Sa grand-mère a vécu jusqu'à 94 ans, son père est décédé à 71 ans. Elle ne
-            sait pas combien de temps sa retraite durera, et elle se demande si sa pension, puis son épargne, tiendront aussi
-            longtemps que sa vie. Ce guide traite cette seule question : la durée. Il s'inscrit dans la série{" "}
-            <a href="/guide/pourquoi-la-retraite-par-capitalisation-est-devenue-vitale">pourquoi la retraite par capitalisation est devenue vitale</a>,
-            qui rassemble les raisons de compléter sa pension. La longévité est une bonne nouvelle, qui a un coût : plus d'années à
-            financer. Pour une vue d'ensemble des risques de l'épargne retraite, voir{" "}
+            Imaginons une salariée de 62 ans qui prépare son départ. Sa grand-mère a vécu jusqu'à 94 ans, son père est décédé à
+            71 ans. Combien de temps durera sa retraite ? Elle n'en sait rien, et se demande si son épargne tiendra aussi longtemps
+            qu'elle. Nous traitons ici cette seule question de la durée. Les autres raisons de compléter sa pension sont dans{" "}
+            <a href="/guide/pourquoi-la-retraite-par-capitalisation-est-devenue-vitale">pourquoi la retraite par capitalisation est devenue vitale</a>.
+            Pour l'ensemble des risques de l'épargne retraite, voir{" "}
             <a href="/guide/risques-retraite-par-capitalisation-inflation-krach-longevite">les risques de la retraite par capitalisation</a>.
           </p>
           <p>
-            Selon votre statut, voir l'espace <a href="/professions-liberales">professions libérales</a>, l'espace{" "}
+            Des pages sont aussi consacrées à chaque statut : l'espace <a href="/professions-liberales">professions libérales</a>, l'espace{" "}
             <a href="/independants">indépendants</a> ou l'espace <a href="/salaries">salariés</a>.
           </p>
           <ConventionCalcul />
@@ -108,14 +107,14 @@ export default function GuideVitalLongevite() {
               ["risque", "Qu'est-ce que le risque de longévité ?"],
               ["capital", "Quel capital faut-il pour financer 20, 25, 30 ou 35 ans de retraite ?"],
               ["surcout", "Que coûtent cinq années de plus ?"],
-              ["age", "Partir plus tard change-t-il l'équation ?"],
+              ["age", "Partir plus tard réduit-il le capital nécessaire ?"],
               ["rente", "Une rente viagère couvre-t-elle le risque de longévité ?"],
-              ["choix", "Rente, retraits ou combinaison : comment raisonner ?"],
-              ["pour-qui", "Pour qui la longévité est-elle un enjeu majeur ?"],
-              ["erreurs", "Quelles erreurs éviter, et quelle démarche suivre ?"],
+              ["choix", "Rente, retraits ou les deux ?"],
+              ["pour-qui", "Qui est le plus exposé ?"],
+              ["erreurs", "Les erreurs à éviter et les étapes à suivre"],
               ["incertitudes", "Ce que nous ne savons pas"],
               ["faq", "Questions fréquentes"],
-              ["synthese", "Notre analyse, en synthèse"],
+              ["synthese", "Notre avis"],
             ]}
           />
 
@@ -127,11 +126,11 @@ export default function GuideVitalLongevite() {
           </Reponse>
           <Definition terme="Espérance de vie à 60 ans">
             nombre moyen d'années qu'une personne de 60 ans peut espérer vivre si les conditions de mortalité observées une année
-            donnée se maintenaient. C'est une moyenne statistique du moment, non une prévision de sa propre durée de vie.
+            donnée se maintenaient. Cette moyenne statistique ne prédit pas la durée de vie d'une personne en particulier.
           </Definition>
           <p>
-            Le tableau ci-dessous situe les repères publics. L'espérance de vie à la naissance, plus connue, ne dit rien de la durée
-            de retraite : elle inclut les décès précoces. À 60 ans, l'horizon se précise.
+            On cite surtout l'espérance de vie à la naissance. Elle inclut les décès précoces et renseigne donc mal sur la durée
+            d'une retraite. Mieux vaut partir de l'espérance de vie à 60 ans.
           </p>
           <Tableau
             legende="Repères de durée : INSEE (bilan démographique 2025, provisoire) et COR (rapport de juin 2026)"
@@ -143,33 +142,33 @@ export default function GuideVitalLongevite() {
             ]}
           />
           <p>
-            La dernière ligne est un ordre de grandeur que nous calculons nous-mêmes : espérance de vie à 60 ans moins l'écart entre
-            60 ans et l'âge moyen de départ de {dec(ageDepartMoyen)} ans. Elle sous-estime légèrement la durée, car l'espérance de vie
-            d'une personne encore en vie à 63 ans est un peu plus élevée que celle mesurée à 60 ans. Elle ne vaut que pour une moyenne.
-            Selon la DREES (édition 2026), l'âge conjoncturel de départ effectif était de {V5_LOI.ageEffectifFin2024} fin 2024 : ces
-            ordres de grandeur sont voisins.
+            Nous calculons nous-mêmes la dernière ligne : espérance de vie à 60 ans moins l'écart entre
+            60 ans et l'âge moyen de départ de {dec(ageDepartMoyen)} ans. Le résultat est légèrement sous-estimé, car une personne
+            encore en vie à 63 ans a une espérance de vie un peu plus élevée que celle mesurée à 60 ans. L'âge de départ retenu est
+            proche de celui de la DREES (édition 2026), qui donne un âge conjoncturel de départ effectif
+            de {V5_LOI.ageEffectifFin2024} fin 2024.
           </p>
 
           <h2 id="risque">Qu'est-ce que le risque de longévité ?</h2>
           <Reponse>
             Le risque de longévité est celui de vivre plus longtemps que la durée financée, et de manquer de ressources en fin de vie.
-            Comme l'espérance de vie est une moyenne, une partie des retraités la dépasse. Dans un régime par répartition, il est
-            mutualisé ; sur une épargne personnelle, il pèse sur l'épargnant.
+            Comme l'espérance de vie est une moyenne, une partie des retraités la dépasse. Un régime par répartition mutualise ce
+            risque. Avec une épargne personnelle, c'est l'épargnant qui le porte.
           </Reponse>
           <p>
-            La pension de base et la retraite complémentaire obligatoires sont versées tant que l'on vit : elles couvrent donc le
-            risque de longévité, quel que soit l'âge atteint. Le sujet de ce guide est ce qui ne l'est pas. Selon le COR (rapport de
+            La pension de base et la retraite complémentaire obligatoires sont versées tant que l'on vit. De ce côté, vous êtes
+            couvert quel que soit l'âge atteint. Le problème vient du reste de vos dépenses. Selon le COR (rapport de
             juin 2026), la pension moyenne représentait {pct(V5_COR.pensionRelativeRevenuActivitePct[2025])} du revenu d'activité moyen
             en 2025 et, dans le scénario de référence, {pct(V5_COR.pensionRelativeRevenuActivitePct[2070])} en 2070. Le taux de
             remplacement est détaillé dans{" "}
-            <a href="/guide/taux-de-remplacement-retraite-en-baisse-quel-revenu">la page sur le taux de remplacement</a>. Ce qui manque
-            entre la pension et le niveau de vie souhaité doit être couvert par un revenu complémentaire, et ce revenu doit lui aussi
-            durer.
+            <a href="/guide/taux-de-remplacement-retraite-en-baisse-quel-revenu">la page sur le taux de remplacement</a>. Si votre
+            pension ne suffit pas au niveau de vie que vous souhaitez, il faudra un revenu complémentaire, et ce revenu devra lui
+            aussi durer.
           </p>
           <p>
-            Pour l'épargne, trois paramètres jouent : la durée à financer, le rendement réel obtenu (après frais et inflation) et le
-            rythme des retraits. Allonger la durée de cinq ans ne coûte pas autant quand le rendement est élevé que quand il est nul,
-            mais personne ne connaît à l'avance le rendement. D'où l'usage de scénarios plutôt que de prévisions.
+            Le capital nécessaire varie avec la durée à financer, le rendement réel obtenu (après frais et inflation) et le
+            rythme des retraits. Cinq ans de plus coûtent moins cher quand le rendement est élevé que quand il est nul. Comme
+            personne ne connaît ce rendement à l'avance, nous calculons avec trois scénarios.
           </p>
 
           <h2 id="capital">Quel capital faut-il pour financer 20, 25, 30 ou 35 ans de retraite ?</h2>
@@ -180,7 +179,7 @@ export default function GuideVitalLongevite() {
             davantage quand le rendement est faible.
           </Reponse>
           <p>
-            <strong>Exemple illustratif, sans lien avec un cas réel.</strong> Hypothèses : un capital disponible à {AGE} ans, des
+            <strong>Nos hypothèses.</strong> Un capital disponible à {AGE} ans, des
             retraits mensuels de {euros(RENTE)} en euros constants (pouvoir d'achat d'aujourd'hui), un capital restant investi au même
             rendement réel, épuisé à la dernière échéance, sans impôt ni frais d'entrée. Les rendements sont ceux de nos trois scénarios
             de référence : {pct(D.rendementReelPct)} (défavorable), {pct(M.rendementReelPct)} (médian) et {pct(F.rendementReelPct)}{" "}
@@ -192,9 +191,9 @@ export default function GuideVitalLongevite() {
             lignes={lignesCapital}
           />
           <p>
-            Lecture : avec un rendement réel nul, le capital est simplement {euros(RENTE)} × 12 mois × {DUREES[1]} ans, soit{" "}
+            Avec un rendement réel nul, le capital est simplement {euros(RENTE)} × 12 mois × {DUREES[1]} ans, soit{" "}
             {euros(capital(DUREES[1], D.rendementReelPct))}. Avec un rendement positif, le capital restant investi produit une partie du
-            revenu, ce qui réduit le montant nécessaire. Pour vous situer, la page{" "}
+            revenu, et il en faut donc moins au départ. La page{" "}
             <a href="/guide/combien-capitaliser-pour-sa-retraite-selon-age-et-revenu">combien capitaliser pour sa retraite</a> traduit
             ces capitaux en effort d'épargne mensuel selon l'âge.
           </p>
@@ -212,40 +211,39 @@ export default function GuideVitalLongevite() {
             lignes={lignesSurcout}
           />
           <p>
-            Deux enseignements. Le coût de chaque tranche de cinq années décroît avec la durée dans les scénarios à rendement positif,
-            car les années lointaines pèsent moins dans le calcul d'un capital placé. Il reste constant ({euros(RENTE * 12 * 5)})
-            lorsque le rendement réel est nul. La longévité est donc un risque dont le prix dépend d'une variable que l'on ne
-            maîtrise pas : le rendement réel.
+            Si le rendement est positif, chaque tranche de cinq années coûte moins cher que la précédente, car l'argent destiné aux
+            années lointaines a plus de temps pour fructifier. Si le rendement réel est nul, chaque tranche coûte la même chose
+            ({euros(RENTE * 12 * 5)}). Le prix d'une vie longue dépend donc beaucoup d'un rendement que vous ne maîtrisez pas.
           </p>
           <ARetenir
             points={[
-              `L'espérance de vie à 60 ans est de ${dec(EVH)} ans (hommes) et ${dec(EVF)} ans (femmes) selon l'INSEE (2025, provisoire) : une moyenne, pas une limite.`,
+              `L'espérance de vie à 60 ans est de ${dec(EVH)} ans (hommes) et ${dec(EVF)} ans (femmes) selon l'INSEE (2025, provisoire). C'est une moyenne, qu'une partie des retraités dépasse.`,
               `Pour ${euros(RENTE)} par mois en euros constants, le capital va de ${euros(capital(DUREES[1], F.rendementReelPct))} à ${euros(capital(DUREES[1], D.rendementReelPct))} pour ${DUREES[1]} ans selon le scénario.`,
               `Cinq années de plus coûtent ${euros(capital(DUREES[2], M.rendementReelPct) - capital(DUREES[1], M.rendementReelPct))} de capital dans le scénario médian, et ${euros(RENTE * 12 * 5)} si le rendement réel est nul.`,
-              "Aucun de ces montants n'est une prévision : ils servent à mesurer l'ampleur du risque.",
+              "Ces montants mesurent l'ampleur du risque et ne prévoient rien.",
             ]}
           />
 
-          <h2 id="age">Partir plus tard change-t-il l'équation ?</h2>
+          <h2 id="age">Partir plus tard réduit-il le capital nécessaire ?</h2>
           <Reponse>
             Oui, en partie. Travailler plus longtemps raccourcit la durée à financer, laisse davantage de temps pour épargner et
             augmente en général la pension. Selon le COR (rapport de juin 2026), l'âge moyen de départ est de{" "}
             {dec(V5_COR.ageDepartMoyen[2025])} ans en 2025 et de {dec(V5_COR.ageDepartMoyen.apres2040)} ans à partir des années 2040.
           </Reponse>
           <p>
-            L'âge de départ est un levier individuel et collectif. Côté collectif, les règles ont évolué à plusieurs reprises : l'âge
+            L'âge de départ dépend d'abord de la loi, qui a changé à plusieurs reprises. L'âge
             légal est passé de 60 à 62 ans en 2010, puis la loi du 14 avril 2023 a prévu son relèvement progressif à 64 ans, avant que
             la loi de financement de la sécurité sociale pour 2026 (article {V5_LOI.lfss2026Article}) n'en suspende temporairement la
             montée en charge. Les détails sont dans la page{" "}
-            <a href="/guide/reformes-des-retraites-depuis-1993-ce-qui-a-change">les réformes des retraites depuis 1993</a>. Côté
-            individuel, le choix dépend de la santé, de l'emploi, de la durée d'assurance et de la situation familiale ; la page{" "}
+            <a href="/guide/reformes-des-retraites-depuis-1993-ce-qui-a-change">les réformes des retraites depuis 1993</a>. Dans
+            ce cadre, votre choix dépend de votre santé, de votre emploi, de votre durée d'assurance et de votre famille ; la page{" "}
             <a href="/guide/age-de-depart-retraite-trimestres-duree-assurance">âge de départ et durée d'assurance</a> en détaille les
             règles.
           </p>
           <p>
-            Attention à deux limites. Partir plus tard n'est pas toujours possible : santé, licenciement ou pénibilité du travail
-            peuvent l'empêcher. Et gagner quelques années d'activité ne supprime pas le sujet, il le déplace : un départ plus tardif
-            diminue la durée à financer mais ne dit rien de la durée de vie réelle.
+            Partir plus tard n'est pas toujours possible : la santé, un licenciement ou la pénibilité du travail
+            peuvent l'empêcher. Et même en travaillant quelques années de plus, vous aurez moins d'années à financer sans savoir
+            combien exactement.
           </p>
 
           <h2 id="rente">Une rente viagère couvre-t-elle le risque de longévité ?</h2>
@@ -259,7 +257,7 @@ export default function GuideVitalLongevite() {
             l'âge, des tables de mortalité, des taux, des frais et des options (réversion, indexation, durée minimale garantie).
           </Definition>
           <p>
-            À titre d'ordre de grandeur, un taux de conversion de {pct(TAUX_CONV)} par an à {AGE} ans, sans réversion (la fourchette
+            Un taux de conversion de {pct(TAUX_CONV)} par an à {AGE} ans, sans réversion (la fourchette
             de nos hypothèses va de {pct(DECUMULATION.tauxConversionRente65.min)} à {pct(DECUMULATION.tauxConversionRente65.max)}),
             donnerait {euros(RENTE)} par mois pour un capital d'environ {euros(capitalRenteViagere)}. Ce taux varie selon l'assureur,
             l'âge et les options, et ne se retrouve pas à l'identique dans un contrat réel. La page{" "}
@@ -267,8 +265,8 @@ export default function GuideVitalLongevite() {
             mécanisme.
           </p>
           <p>
-            <strong>Exemple illustratif, sans lien avec un cas réel.</strong> Une rente fixe de {euros(RENTE)} par mois, avec une
-            inflation de {pct(INFL)} par an, perd de son pouvoir d'achat avec le temps.
+            Une rente fixe perd aussi du pouvoir d'achat avec le temps. Le tableau montre ce que deviennent {euros(RENTE)} par mois
+            avec une inflation de {pct(INFL)} par an.
           </p>
           <Tableau
             legende={`Pouvoir d'achat d'une rente fixe de ${euros(RENTE)} par mois, avec ${pct(INFL)} d'inflation par an`}
@@ -276,21 +274,21 @@ export default function GuideVitalLongevite() {
             lignes={lignesErosion}
           />
           <p>
-            L'érosion n'est pas une raison d'écarter la rente : elle est la contrepartie d'une couverture à vie. Elle justifie de
-            regarder les options d'indexation, qui abaissent le montant de départ, et de ne convertir qu'une partie du capital. Pour
-            l'effet de l'inflation sur l'ensemble des revenus, voir{" "}
+            Cette perte ne suffit pas à écarter la rente, qui reste versée à vie. Elle justifie en revanche de
+            regarder les options d'indexation, même si elles abaissent le montant de départ, et de ne convertir qu'une partie du
+            capital. Pour l'effet de l'inflation sur l'ensemble des revenus, voir{" "}
             <a href="/guide/inflation-et-retraite-pension-capital-pouvoir-d-achat">inflation et retraite</a>, et pour les limites
             propres à la rente, <a href="/guide/inconvenients-rente-viagere">les inconvénients de la rente viagère</a>.
           </p>
 
-          <h2 id="choix">Rente, retraits ou combinaison : comment raisonner ?</h2>
+          <h2 id="choix">Rente, retraits ou les deux ?</h2>
           <Reponse>
-            Chaque formule répond à un risque différent. La rente couvre la durée de vie mais fige le capital ; les retraits gardent la
-            liberté, la transmission et l'exposition aux marchés, au prix d'un capital qui peut s'épuiser. Une combinaison partielle est
-            une piste de réflexion, à examiner selon votre situation.
+            La rente couvre toute la durée de vie, mais fige le capital. Avec des retraits, vous gardez la liberté de changer d'avis
+            et de transmettre, en restant exposé aux marchés et au risque d'épuiser votre épargne. On peut combiner les deux, par
+            exemple avec une rente qui paie les dépenses courantes que la pension ne couvre pas.
           </Reponse>
           <Tableau
-            legende="Rente viagère et retraits programmés : ce que chaque formule couvre et ce qu'elle laisse ouvert"
+            legende="Rente viagère et retraits programmés, critère par critère"
             colonnes={["Critère", "Rente viagère", "Retraits programmés"]}
             lignes={[
               ["Risque de longévité", "Couvert à vie, quelle que soit la durée de vie", "Non couvert : le capital peut être épuisé avant la fin de la vie"],
@@ -298,94 +296,92 @@ export default function GuideVitalLongevite() {
               ["Marchés", "Risque porté par l'assureur, selon les engagements du contrat", "Risque porté par l'épargnant (krach, ordre des rendements)"],
               ["Souplesse", "Faible : conversion en principe irrévocable", "Forte : montants et calendrier modifiables"],
               ["Transmission", "Limitée, sauf options coûteuses", "Le capital restant reste dans le patrimoine"],
-              ["Fiscalité", "Régime propre à la rente viagère à titre onéreux", "Selon l'enveloppe (PER, assurance-vie, PEA)"],
+              ["Fiscalité", "Régime propre à la rente viagère à titre onéreux", "Selon le placement (PER, assurance-vie, PEA)"],
             ]}
           />
           <p>
-            Pour illustrer l'écart d'ordre de grandeur : à {pct(M.rendementReelPct)} de rendement réel, financer {euros(RENTE)} par mois
+            À {pct(M.rendementReelPct)} de rendement réel, financer {euros(RENTE)} par mois
             sur {DUREES[1]} ans demande {euros(capitalRente25)}, tandis que la rente viagère illustrée plus haut demande{" "}
-            {euros(capitalRenteViagere)} pour la même mensualité, soit {euros(ecartRenteRetraits)} de plus. La comparaison est
-            trompeuse si on la lit seule : la rente se poursuit au-delà de {DUREES[1]} ans, tant que l'on vit, alors que les retraits
-            s'arrêtent quand le capital est épuisé. Le choix se discute donc en termes de risques, pas de montants. Voir{" "}
+            {euros(capitalRenteViagere)} pour la même mensualité, soit {euros(ecartRenteRetraits)} de plus. La rente
+            paraît plus chère, mais elle se poursuit au-delà de {DUREES[1]} ans, tant que l'on vit, alors que les retraits
+            s'arrêtent quand le capital est épuisé. Demandez-vous donc quel risque vous préférez garder. Voir{" "}
             <a href="/guide/rente-viagere-ou-retraits-programmes">rente viagère ou retraits programmés</a> et{" "}
             <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a>.
           </p>
           <p>
-            Beaucoup de retraités combinent plusieurs sources : pension de répartition, une part de capital en retraits flexibles et,
-            parfois, une rente couvrant un socle de dépenses. Cette articulation fait l'objet de la page{" "}
+            On peut aussi réunir plusieurs revenus : la pension de répartition, des retraits que l'on ajuste et,
+            parfois, une rente pour les dépenses de base. Le partage entre les deux systèmes est traité dans{" "}
             <a href="/guide/repartition-et-capitalisation-complementaires-quelle-part">répartition et capitalisation : quelle part</a>.
-            Pour situer votre propre effort, voir <a href="/retraite-par-capitalisation">la retraite par capitalisation</a> et le{" "}
+            Pour savoir combien épargner, voir <a href="/retraite-par-capitalisation">la retraite par capitalisation</a> et le{" "}
             <a href="/simulateur-retraite">simulateur de retraite</a>.
           </p>
 
-          <h2 id="pour-qui">Pour qui la longévité est-elle un enjeu majeur ?</h2>
+          <h2 id="pour-qui">Qui est le plus exposé ?</h2>
           <p>
-            Chacun est concerné, mais l'enjeu est plus fort pour ceux dont la pension couvre peu de leurs dépenses, et pour ceux dont
-            les revenus complémentaires reposent sur un capital unique. Les femmes, dont l'espérance de vie est plus élevée dans les
+            Vous l'êtes davantage si votre pension couvre une faible part de vos dépenses, ou si vos
+            revenus complémentaires reposent sur un capital unique. Les femmes, dont l'espérance de vie est plus élevée dans les
             statistiques, et les personnes ayant des carrières courtes sont souvent plus exposées.
           </p>
           <PourQui
             pour={[
-              "Une personne dont la pension couvre moins de ses dépenses habituelles, et qui devra financer le reste par un capital.",
-              "Quelqu'un dont les parents ou grands-parents ont atteint un âge avancé, sans que cela préjuge de sa propre durée de vie.",
-              "Un couple à un seul revenu ou dont l'un des membres a eu une carrière interrompue, qui doit aussi penser à la réversion.",
+              "Votre pension ne couvrira pas toutes vos dépenses habituelles et un capital devra financer le reste.",
+              "Vos parents ou grands-parents ont atteint un âge avancé, même si cela ne préjuge pas de votre propre durée de vie.",
+              "Vous êtes un couple à un seul revenu, ou l'un de vous a eu une carrière interrompue : pensez aussi à la réversion.",
             ]}
             pasPour={[
-              "Une personne dont les dépenses sont intégralement couvertes par une pension et des revenus à vie, pour qui le capital est un complément facultatif.",
-              "Quelqu'un qui cherche un nombre d'années « exact » : aucun calcul ne remplace l'incertitude sur la durée de vie.",
-              "Une personne qui se fonde sur ce guide pour décider seule d'une conversion en rente irréversible : cette décision mérite un examen de sa situation.",
+              "Votre pension et vos autres revenus à vie couvrent toutes vos dépenses : le capital est alors un complément facultatif.",
+              "Vous cherchez un nombre d'années « exact » : aucun calcul ne peut le donner.",
+              "Vous voulez décider seul, sur la base de ce guide, d'une conversion en rente : elle est irréversible et mérite un examen de votre situation.",
             ]}
           />
 
-          <h2 id="erreurs">Quelles erreurs éviter, et quelle démarche suivre ?</h2>
+          <h2 id="erreurs">Les erreurs à éviter et les étapes à suivre</h2>
           <h3>Erreurs fréquentes</h3>
           <ul>
-            <li>Confondre espérance de vie et durée certaine de vie : une part importante des retraités la dépasse.</li>
+            <li>Prendre l'espérance de vie pour une durée certaine : une part importante des retraités la dépasse.</li>
             <li>Planifier avec l'espérance de vie à la naissance, qui sous-estime la durée d'une retraite.</li>
-            <li>Dimensionner son capital sur la durée moyenne seule, sans marge pour les années tardives.</li>
+            <li>Calculer son capital sur la durée moyenne, sans marge pour les années tardives.</li>
             <li>Oublier que les dépenses de santé ou de dépendance peuvent augmenter en fin de vie.</li>
             <li>Convertir tout le capital en rente fixe sans mesurer l'érosion par l'inflation et la perte de disponibilité.</li>
             <li>À l'inverse, retirer un montant fixe élevé sans ajuster après une mauvaise année de marché.</li>
           </ul>
-          <h3>Démarche en cinq étapes</h3>
+          <h3>Cinq étapes</h3>
           <ol>
             <li>Estimer sa pension à partir de son relevé de carrière sur info-retraite.fr, pour mesurer l'écart avec les dépenses visées.</li>
-            <li>Choisir une durée de planification prudente, par exemple {DUREES[1]} à {DUREES[2]} ans, plutôt que la durée moyenne.</li>
+            <li>Choisir une durée prudente, par exemple {DUREES[1]} à {DUREES[2]} ans, plutôt que la durée moyenne.</li>
             <li>Chiffrer le capital pour trois scénarios de rendement réel, comme dans le tableau ci-dessus.</li>
-            <li>Réfléchir à un socle de dépenses à couvrir à vie (pension, éventuellement rente) et à une part flexible (retraits).</li>
+            <li>Séparer les dépenses à couvrir à vie (pension, éventuellement rente) de celles que l'on peut ajuster (retraits).</li>
             <li>Réexaminer ses hypothèses tous les ans ou après un événement de vie, notamment dans le{" "}
               <a href="/simulateur-retraite">simulateur de retraite</a>, et faire le point dans un{" "}
               <a href="/bilan-retraite">bilan retraite</a>.</li>
           </ol>
           <p>
-            Les différentes tranches d'âge ne se heurtent pas aux mêmes contraintes : la page{" "}
-            <a href="/guide/retraite-par-capitalisation-que-faire-selon-son-age">que faire selon son âge</a> propose des repères
-            adaptés à chaque horizon.
+            À 35 ans ou à 60 ans, les priorités changent : la page{" "}
+            <a href="/guide/retraite-par-capitalisation-que-faire-selon-son-age">que faire selon son âge</a> donne des repères
+            pour chaque période.
           </p>
 
           <h2 id="incertitudes">Ce que nous ne savons pas</h2>
           <ul>
             <li>La durée de vie de chaque lecteur, et l'évolution future de l'espérance de vie : les chiffres INSEE de 2025 sont provisoires.</li>
-            <li>Les rendements réels des prochaines décennies : les trois scénarios ne sont pas des prévisions.</li>
+            <li>Les rendements réels des prochaines décennies.</li>
             <li>Les taux de conversion en rente que proposeront les assureurs à votre départ.</li>
             <li>L'évolution des règles de la retraite obligatoire et de la fiscalité de l'épargne et des rentes.</li>
             <li>Les dépenses de santé et de dépendance de chacun en fin de vie.</li>
-            <li>Les montants de ce guide sont des illustrations sur hypothèses affichées, sans impôt, sans frais d'entrée et sans lien avec un cas réel.</li>
           </ul>
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Notre avis</h2>
           <p>
-            La longévité est la raison la moins controversée de compléter sa pension : elle ne dépend d'aucune hypothèse sur les règles
-            futures, seulement du fait que l'on vit plus longtemps. Elle transforme une retraite de vingt ans en une retraite qui peut en durer
-            trente ou plus, et le coût d'une année supplémentaire se paie en capital. Les pensions de répartition couvrent ce risque
-            pour la part qu'elles assurent ; le reste de la dépense doit être financé par une épargne dont la durée est incertaine.
+            Quelles que soient les règles futures, le fait de vivre plus longtemps justifie à lui seul de préparer un complément.
+            Une retraite que l'on imagine de vingt ans peut en durer trente ou plus, et chaque année supplémentaire demande du capital.
+            Ne calculez donc pas sur la durée moyenne : prévoyez {DUREES[1]} à {DUREES[2]} ans.
           </p>
           <p>
-            Il n'existe pas de solution unique : la rente couvre la durée mais fige le capital, les retraits laissent la liberté mais
-            exposent au risque d'épuisement. Le plus utile est de raisonner en socle et en flexible, de prévoir une marge, et de revoir
-            ses hypothèses régulièrement. Pour mesurer ce qu'il faudrait dans votre situation, vous pouvez utiliser notre{" "}
+            Commencez par compter les dépenses que vous ne pourrez pas réduire, et vérifiez que votre pension les couvre. Si ce n'est
+            pas le cas, une rente sur une partie du capital mérite d'être étudiée. Gardez le reste en retraits que vous pourrez
+            ajuster, et refaites vos calculs régulièrement. Pour les commencer, vous pouvez utiliser notre{" "}
             <a href="/simulateur-retraite">simulateur de retraite</a> puis, si vous le souhaitez, demander un{" "}
             <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>. Pour l'incertitude sur vos droits futurs, voir{" "}
             <a href="/guide/droits-a-la-retraite-futurs-incertitude-que-verifier">droits à la retraite futurs : que vérifier</a>.
@@ -407,8 +403,8 @@ export default function GuideVitalLongevite() {
           <div className="note">
             <p>
               Cette analyse est générale et ne constitue pas un conseil personnalisé : elle ne tient pas compte de votre
-              situation, de vos objectifs ni de votre tolérance au risque. Les exemples chiffrés sont des illustrations
-              pédagogiques sur hypothèses affichées, sans lien avec un cas réel ; ils ne préjugent pas des résultats futurs.
+              situation, de vos objectifs ni de votre tolérance au risque. Les exemples chiffrés sont fictifs, calculés sans
+              impôt ni frais d'entrée, et ne préjugent pas des résultats futurs.
               Les rendements passés ne préjugent pas des rendements futurs, et tout placement comporte un risque de perte
               en capital, d'inflation, de longévité, d'illiquidité, de frais et de changement de règles fiscales. Les règles
               citées sont celles connues au {V8_REFORMES.maj} et peuvent évoluer.
@@ -418,7 +414,7 @@ export default function GuideVitalLongevite() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Financer une retraite longue : un point de départ pour votre bilan retraite." />
+      <CtaBanner title="Calculer ce que demanderait une retraite longue" />
     </>
   );
 }

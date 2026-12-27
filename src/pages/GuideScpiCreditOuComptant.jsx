@@ -133,11 +133,11 @@ export default function GuideScpiCreditOuComptant() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Immobilier · financement</span>
+          <span className="eyebrow">SCPI</span>
           <h1>SCPI à crédit ou au comptant : que change l'emprunt à l'approche de la retraite ?</h1>
           <p className="sub">
-            Le levier amplifie le revenu espéré, mais aussi l'effort mensuel et la perte possible.
-            Calcul pas à pas. Mis à jour le {IMMO.maj}.
+            Emprunter permet d'acheter plus de parts, au prix d'un effort chaque mois et d'une perte
+            possible plus lourde. Le calcul, étape par étape. Mis à jour le {IMMO.maj}.
           </p>
         </div>
       </section>
@@ -145,87 +145,78 @@ export default function GuideScpiCreditOuComptant() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> acheter des parts de SCPI à crédit revient à
-              emprunter pour toucher des revenus qui ne sont pas garantis, alors que l'emprunt, lui,
-              reste dû quoi que fasse le prix de la part. Dans l'exemple chiffré de cette page,
+              <strong>L'essentiel :</strong> les revenus d'une SCPI ne sont pas garantis, alors que
+              l'emprunt reste dû quoi que fasse le prix de la part. Dans l'exemple chiffré de cette page,
               un emprunt de {euros(E.montant)} sur {E.dureeAnnees} ans à {pct1(E.tauxCredit)} coûte{" "}
               {euros(mensualite)} par mois, quand les parts distribuent, par hypothèse,{" "}
-              {euros(revenusBrutsAnnuels / 12)} bruts par mois : l'épargne mensuelle à apporter
-              est d'environ {euros(effortAn1 / 12)} la première année. À l'approche de la retraite,
-              la durée du crédit, l'assurance et la baisse possible des revenus pèsent davantage.
-              Ce guide n'est pas un conseil personnalisé.
+              {euros(revenusBrutsAnnuels / 12)} bruts par mois. Après impôt, il faut ajouter environ {euros(effortAn1 / 12)} de sa poche
+              chaque mois la première année. À l'approche de la retraite, regardez de près la durée
+              du crédit, le prix de l'assurance et la baisse de vos revenus.
             </p>
           </div>
 
           <p>
-            À l'approche de la retraite, le raisonnement est tentant : « J'emprunte maintenant, les loyers de la
+            Le raisonnement est tentant : « J'emprunte maintenant, les loyers de la
             SCPI paieront une partie du crédit, et à la retraite je détiens des parts
-            remboursées. » Il tient parfois sur le papier. Il suppose pourtant que trois choses
-            se passent comme prévu pendant la durée du crédit : le revenu des parts, leur prix, et
-            votre propre capacité à rembourser.
+            remboursées. » Il ne tient que si le revenu des parts, leur prix et votre propre capacité à
+            rembourser évoluent comme prévu pendant toute la durée du crédit.
           </p>
           <p>
-            Prenons une situation illustrative et composite, sans lien avec un cas réel : Marc,
-            salarié, envisage de souscrire des parts de SCPI pour {euros(E.montant)} en finançant
-            la totalité par un crédit, plutôt que de mobiliser son épargne. Que gagne-t-il, que
-            risque-t-il, et que changerait un achat au comptant ? Pour le fonctionnement général
-            d'une SCPI, voir d'abord{" "}
-            <a href="/guide/scpi-preparer-sa-retraite">SCPI et retraite</a> ; ici, on se concentre
-            sur l'effet de l'emprunt.
+            Prenons un exemple fictif. Marc, salarié, envisage de souscrire des parts de SCPI pour{" "}
+            {euros(E.montant)} en finançant la totalité par un crédit, sans toucher à son épargne.
+            Nous comparons son opération à un achat au comptant du même montant. Si vous découvrez
+            les SCPI, lisez d'abord{" "}
+            <a href="/guide/scpi-preparer-sa-retraite">SCPI et retraite</a> : ici, nous parlons
+            seulement de l'effet de l'emprunt.
           </p>
 
           <div className="sommaire">
             <strong>Sommaire</strong>
             <ol>
-              <li><a href="#levier">Comment fonctionne le levier du crédit ?</a></li>
-              <li><a href="#calcul">Combien coûte vraiment l'emprunt, année après année ?</a></li>
+              <li><a href="#levier">Comment fonctionne l'effet de levier du crédit ?</a></li>
+              <li><a href="#calcul">Combien coûte l'emprunt, année après année ?</a></li>
               <li><a href="#comptant">Et si le même montant était payé comptant ?</a></li>
               <li><a href="#defavorable">Que se passe-t-il si le prix de la part baisse ?</a></li>
               <li><a href="#risques">Quels risques propres au crédit ?</a></li>
               <li><a href="#assurance">Assurance emprunteur : que change l'âge ?</a></li>
-              <li><a href="#arbre">Comment s'orienter ? Trois questions à se poser</a></li>
+              <li><a href="#arbre">Trois questions à se poser avant d'emprunter</a></li>
               <li><a href="#erreurs">Quelles erreurs éviter ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Notre avis</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
-          <h2 id="levier">Comment fonctionne le levier du crédit ?</h2>
+          <h2 id="levier">Comment fonctionne l'effet de levier du crédit ?</h2>
           <p>
-            Le levier consiste à investir plus que son apport, en espérant que ce que rapporte
-            le placement dépasse ce que coûte l'emprunt. Avec une SCPI, deux sources de gain sont
-            possibles : les revenus distribués et, à la revente, une éventuelle hausse du prix de la
-            part. Le coût, lui, est certain : les intérêts du crédit, plus l'assurance
-            emprunteur.
+            L'effet de levier consiste à investir plus que son apport, en espérant que le placement
+            rapporte plus que l'emprunt ne coûte. Avec une SCPI, vous pouvez gagner de deux façons :
+            par les revenus distribués et, à la revente, par une éventuelle hausse du prix de la
+            part. Aucune des deux n'est acquise. Les intérêts du crédit et l'assurance emprunteur,
+            eux, sont à payer dans tous les cas.
           </p>
           <p>
             Tant que la SCPI distribue plus que les intérêts, le crédit paraît « s'autofinancer »
-            en partie. Mais le capital emprunté doit aussi être remboursé : la mensualité
-            comprend des intérêts et du capital, et le capital remboursé ne vient pas des
-            loyers. C'est l'écart entre la mensualité et les revenus perçus qui constitue
-            l'effort d'épargne réel.
+            en partie. Mais la mensualité comprend aussi du capital, que les loyers ne suffisent pas à
+            rembourser. L'écart entre la mensualité et les revenus perçus sort de votre poche : c'est
+            votre effort d'épargne réel.
           </p>
           <p>
-            Rappel important : le crédit reste dû quelle que soit l'évolution du prix de la
-            part. Une baisse du prix des parts ne diminue pas la dette. Les chiffres du marché
-            montrent que cette baisse n'a rien d'hypothétique : le prix de part moyen a varié de{" "}
+            Une baisse du prix des parts ne diminue pas la dette, et elle s'est produite récemment : le prix de part moyen a varié de{" "}
             {pct1(M.variationPrixPart2025)} en 2025 et de {pct1(M.variationPrixPartS12026)} au
             premier semestre 2026.
           </p>
 
-          <h2 id="calcul">Combien coûte vraiment l'emprunt, année après année ?</h2>
+          <h2 id="calcul">Combien coûte l'emprunt, année après année ?</h2>
           <div className="note">
             <p>
-              Exemple purement illustratif, qui ne correspond à aucun cas réel. Hypothèses :
-              souscription de {euros(E.montant)} financée à 100 % par emprunt (frais de souscription
+              Hypothèses de cet exemple fictif : souscription de {euros(E.montant)} financée à 100 % par emprunt (frais de souscription
               inclus dans ce prix) ; crédit à mensualités constantes sur {E.dureeAnnees} ans à{" "}
               {pct1(E.tauxCredit)} par an, hors assurance emprunteur, qui s'ajouterait et dont le
               coût n'est pas pris en compte ici ; taux de distribution brut supposé constant à{" "}
               {pct1(E.tauxDistribution)} ; tranche marginale d'imposition de {pct(E.tmi)} ;
               revenus fonciers imposés au régime réel avec déduction des intérêts, plus{" "}
-              {pct1(FISCALITE.prelevementsSociaux.immobilier)} de prélèvements sociaux. Rien de
-              cela n'est une prévision.
+              {pct1(FISCALITE.prelevementsSociaux.immobilier)} de prélèvements sociaux.
             </p>
           </div>
           <p>Le calcul, étape par étape :</p>
@@ -262,11 +253,11 @@ export default function GuideScpiCreditOuComptant() {
             </li>
           </ol>
           <p>
-            Les intérêts ne s'imputent pas sur le revenu global : ils viennent seulement en
-            déduction des revenus fonciers, et l'excédent éventuel se reporte sur les revenus
-            fonciers des {F.deficitFoncierReportAnnees} années suivantes. Ici, la base reste
-            positive : il n'y a pas de déficit à reporter. Avec le temps, les intérêts diminuent, la
-            base imposable augmente, donc l'impôt aussi :
+            Les intérêts ne s'imputent pas sur le revenu global. Ils se déduisent seulement des revenus
+            fonciers, et l'excédent éventuel se reporte sur les revenus
+            fonciers des {F.deficitFoncierReportAnnees} années suivantes. Ici, la base reste positive et
+            il n'y a pas de déficit à reporter. Avec le temps, les intérêts diminuent, donc la base
+            imposable et l'impôt augmentent :
           </p>
           <div className="table-scroll">
             <table>
@@ -300,20 +291,19 @@ export default function GuideScpiCreditOuComptant() {
             Sur {E.dureeAnnees} ans, l'effort d'épargne cumulé s'élève à{" "}
             <strong>{euros(effortTotal)}</strong>, dans l'hypothèse où le taux de distribution
             reste constant. Pour que les revenus couvrent à eux seuls les mensualités, avant tout
-            impôt, il faudrait un taux de distribution de {pct1(tauxCouvertureMensualites)} : bien
-            au-dessus de la moyenne du marché de {pct1(M.tauxDistribution2025)} en 2025, et de la
+            impôt, il faudrait un taux de distribution de {pct1(tauxCouvertureMensualites)}, bien au-dessus de la moyenne du marché de {pct1(M.tauxDistribution2025)} en 2025, et de la
             fourchette de {pct1(M.tauxDistributionStrategieMin)} à{" "}
-            {pct1(M.tauxDistributionStrategieMax)} selon les stratégies. Autrement dit : à ces
-            conditions, un crédit sur {E.dureeAnnees} ans ne s'autofinance pas.
+            {pct1(M.tauxDistributionStrategieMax)} selon les stratégies. À ces conditions, un crédit sur {E.dureeAnnees} ans ne
+            s'autofinance pas.
           </p>
 
           <h2 id="comptant">Et si le même montant était payé comptant ?</h2>
           <p>
             Avec la même hypothèse de taux de distribution, un achat comptant de {euros(E.montant)}{" "}
-            donne {euros(revenusBrutsAnnuels)} bruts par an. Sans intérêts à déduire, la base
-            imposable est le revenu entier : impôt et prélèvements sociaux de{" "}
-            {euros(impotComptant)}, soit un revenu net de {euros(revenuNetComptantAnnuel)} par an.
-            Aucun effort mensuel, mais {euros(E.montant)} d'épargne immobilisée.
+            donne {euros(revenusBrutsAnnuels)} bruts par an. Sans intérêts à déduire, tout est
+            imposable : l'impôt et les prélèvements sociaux prennent {euros(impotComptant)}, et il
+            reste {euros(revenuNetComptantAnnuel)} nets par an. Vous n'avez rien à verser chaque
+            mois, mais {euros(E.montant)} d'épargne sont immobilisés.
           </p>
           <div className="table-scroll">
             <table>
@@ -359,22 +349,21 @@ export default function GuideScpiCreditOuComptant() {
             </table>
           </div>
           <p>
-            Ce tableau ne donne pas de vainqueur. À crédit, vous ne sortez pas {euros(E.montant)} au
-            départ, mais vous supportez un effort mensuel pendant {E.dureeAnnees} ans ; au comptant,
-            vous touchez un revenu net mais vous immobilisez l'épargne, qui ne peut plus servir
-            ailleurs. Pour comparer vraiment, il faudrait chiffrer ce que cette épargne aurait
-            rapporté si elle était restée disponible, et ce chiffre dépend de ce que vous en
-            auriez fait. Si la disponibilité de l'épargne compte pour vous, voir aussi{" "}
-            <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a> une fois à
-            la retraite.
+            À crédit, vous ne sortez pas {euros(E.montant)} au départ, mais vous supportez un effort
+            mensuel pendant {E.dureeAnnees} ans. Au comptant, vous touchez un revenu net, mais
+            l'épargne placée ne peut plus servir ailleurs. Le tableau ne suffit donc pas à désigner
+            un gagnant : il faudrait savoir ce que cette épargne aurait rapporté si vous l'aviez
+            gardée disponible, et donc ce que vous en auriez fait. Si vous tenez à cette
+            disponibilité, voyez aussi{" "}
+            <a href="/guide/ordre-de-decaissement-retraite">dans quel ordre puiser dans ses comptes</a>{" "}
+            une fois à la retraite.
           </p>
 
           <h2 id="defavorable">Que se passe-t-il si le prix de la part baisse ?</h2>
           <p>
-            Le scénario défavorable ci-dessous n'est ni le pire ni le plus probable : c'est un
-            exercice de lecture. Deux effets s'enchaînent. Le premier est mécanique : les frais de
-            souscription, supposés ici à {pct(E.fraisSouscriptionPct)} du prix, ne se traduisent pas
-            par des parts. Le second est un recul du prix de la part, supposé à{" "}
+            Prenons un scénario défavorable, qui n'est ni le pire ni le plus probable. Vous perdez
+            d'abord les frais de souscription, supposés ici à {pct(E.fraisSouscriptionPct)} du prix,
+            car ils ne se traduisent pas par des parts. Le prix de la part recule ensuite de{" "}
             {pct(E.baissePrixPart)}.
           </p>
           <ul>
@@ -399,16 +388,14 @@ export default function GuideScpiCreditOuComptant() {
             {ecartMi >= 0 ? "un excédent" : "un manque"} de {euros(Math.abs(ecartMi))}
             {ecartMi >= 0 ? "" : " à financer sur d'autres ressources"}. Dans cet exemple, il faut
             attendre environ {moisCroisement} mensualités pour que le capital restant dû repasse
-            sous cette valeur : pendant les premières années, une revente forcée laisserait une
-            dette à solder. Le raisonnement ne tient pas compte des revenus
-            reçus, ni de l'impôt, ni d'éventuels frais de sortie, ni des délais pour trouver un
-            acheteur ; c'est une lecture volontairement simple.
+            sous cette valeur. Avant cela, une revente forcée laisserait une dette à solder. Pour
+            rester simple, le calcul laisse de côté les revenus reçus, l'impôt, d'éventuels frais de
+            sortie et les délais pour trouver un acheteur.
           </p>
           <div className="note">
             <p>
-              Ce scénario est une illustration pédagogique, pas une prévision : une SCPI peut
-              baisser davantage, moins, ou monter. Le point à retenir est l'asymétrie : le prix de la
-              part varie, la dette reste fixée.
+              Une SCPI peut baisser davantage, moins, ou monter. Dans tous les cas, le prix de la part
+              varie et la dette reste fixée.
             </p>
           </div>
 
@@ -433,9 +420,8 @@ export default function GuideScpiCreditOuComptant() {
               et peut être refusée ou surprimée en cas de risque de santé aggravé.
             </li>
             <li>
-              <strong>L'âge et la durée.</strong> Plus on emprunte tard, plus le remboursement
-              chevauche la retraite, c'est-à-dire la période où les revenus sont les plus faibles et
-              où l'on dispose de moins de temps pour absorber un choc.
+              <strong>L'âge et la durée.</strong> Plus on emprunte tard, plus on rembourse pendant la
+              retraite, avec des revenus plus faibles et moins de temps pour se remettre d'une perte.
             </li>
             <li>
               <strong>Une distribution inférieure aux prévisions.</strong> Les loyers peuvent
@@ -446,25 +432,24 @@ export default function GuideScpiCreditOuComptant() {
               <strong>La revente forcée.</strong> Si l'effort devient intenable, vendre les parts
               suppose un acheteur, ce qui peut prendre du temps, notamment lorsque des parts sont en
               attente de retrait ({pct1(M.partsEnAttenteS12026Pct)} de la capitalisation au 30 juin
-              2026). La vente peut se faire à un moment défavorable.
+              2026). Vous pourriez avoir à vendre au mauvais moment.
             </li>
           </ul>
           <p>
-            Le cadre général des risques de l'immobilier à la retraite est dans{" "}
+            D'autres risques de l'immobilier à la retraite sont décrits dans{" "}
             <a href="/guide/cinq-erreurs-investissement-locatif-retraite">
               les cinq erreurs de l'investissement locatif
             </a>{" "}
-            et, pour les autres véhicules, dans{" "}
+            et, pour la location meublée, dans{" "}
             <a href="/guide/lmnp-risques">les risques du LMNP</a>.
           </p>
 
           <h2 id="assurance">Assurance emprunteur : que change l'âge ?</h2>
           <p>
             Les banques exigent presque toujours une assurance emprunteur pour un crédit
-            immobilier : elle rembourse tout ou partie du capital restant dû en cas de décès ou
+            immobilier. Elle rembourse tout ou partie du capital restant dû en cas de décès ou
             d'invalidité, selon les garanties choisies. Son coût dépend de l'âge, de l'état de santé
-            et des garanties retenues. Il n'est pas inclus dans les calculs de cette page : il
-            s'ajouterait à la mensualité.
+            et de ces garanties. Nos calculs ne l'incluent pas : ajoutez-le à la mensualité.
           </p>
           <p>
             La loi Lemoine (article L. 113-2-1 du code des assurances) a supprimé le questionnaire
@@ -472,25 +457,20 @@ export default function GuideScpiCreditOuComptant() {
             dépasse pas {euros(D.lemoineMontantMax)} par assuré et que le remboursement s'achève
             avant le {D.lemoineAgeFinRemboursement}e anniversaire de l'emprunteur. Pour un
             emprunteur qui approche ou dépasse la soixantaine, un crédit de {E.dureeAnnees} ans se
-            termine très probablement après cet âge : la condition n'est alors pas remplie, et le
-            questionnaire de santé s'applique. La loi autorise aussi à changer d'assurance en cours
-            de contrat, ce qui permet de comparer ; les conditions exactes sont à confirmer sur
-            economie.gouv.fr.
+            termine très probablement après cet âge. La condition n'est alors pas remplie et le questionnaire de santé s'applique. La loi autorise aussi à changer d'assurance en cours
+            de contrat, ce qui permet de comparer. Les conditions exactes figurent sur economie.gouv.fr.
           </p>
 
-          <h2 id="arbre">Comment s'orienter ? Trois questions à se poser</h2>
-          <p>
-            Ces trois questions n'indiquent pas une solution : elles ordonnent ce qu'il faut
-            vérifier avant de s'engager.
-          </p>
+          <h2 id="arbre">Trois questions à se poser avant d'emprunter</h2>
+          <p>Si l'une des réponses vous inquiète, réduisez le montant ou renoncez au crédit.</p>
           <ol>
             <li>
               <strong>Pouvez-vous payer la mensualité même si la SCPI ne distribue plus rien
               pendant un an ?</strong>
               <br />
               Si la réponse est non, le crédit repose sur un revenu que personne ne garantit.
-              Calculez la mensualité entière, assurance comprise, avec vos revenus de retraite
-              prévisibles, pas seulement vos revenus actuels.
+              Comparez la mensualité entière, assurance comprise, à vos revenus actuels et à vos
+              futurs revenus de retraite.
             </li>
             <li>
               <strong>Le crédit se termine-t-il avant ou après votre départ à la retraite ?</strong>
@@ -502,8 +482,8 @@ export default function GuideScpiCreditOuComptant() {
             <li>
               <strong>Pouvez-vous supporter une valeur de retrait inférieure au capital restant dû ?</strong>
               <br />
-              Si une vente forcée à perte rendait la situation intenable, le comptant, ou une somme
-              plus modeste, est une piste de réflexion plus cohérente avec votre tolérance au risque.
+              Si une vente forcée à perte vous mettait en difficulté, achetez plutôt au comptant, ou
+              pour une somme plus modeste.
             </li>
           </ol>
 
@@ -511,7 +491,7 @@ export default function GuideScpiCreditOuComptant() {
           <ul>
             <li>
               <strong>Compter sur les revenus de la SCPI pour rembourser.</strong> Ils ne sont pas
-              garantis ; la mensualité, elle, l'est.
+              garantis, alors que la mensualité est certaine.
             </li>
             <li>
               <strong>Oublier l'assurance emprunteur.</strong> Elle augmente le coût et peut
@@ -523,15 +503,15 @@ export default function GuideScpiCreditOuComptant() {
             </li>
             <li>
               <strong>Emprunter sur une durée qui dépasse la vie active.</strong> La mensualité
-              pèsera alors sur une pension, pas sur un salaire.
+              pèsera alors sur une pension, plus faible que votre salaire.
             </li>
             <li>
               <strong>Ignorer les frais de souscription.</strong> Ils réduisent la valeur de retrait
               dès le premier jour, et le crédit finance aussi cette partie.
             </li>
             <li>
-              <strong>Négliger la liquidité.</strong> Une SCPI ne se revend pas à volonté, alors que
-              les échéances du crédit tombent chaque mois.
+              <strong>Croire que l'on pourra revendre vite.</strong> Une SCPI ne se revend pas à volonté,
+              alors que les échéances du crédit tombent chaque mois.
             </li>
             <li>
               <strong>Oublier d'autres usages possibles de l'argent.</strong> Comparez toujours avec
@@ -559,15 +539,15 @@ export default function GuideScpiCreditOuComptant() {
           <p>
             Dans l'exemple de cette page, non : il faudrait un taux de distribution de{" "}
             {pct1(tauxCouvertureMensualites)} pour couvrir les mensualités avant impôt, contre{" "}
-            {pct1(M.tauxDistribution2025)} en moyenne en 2025. Cela dépend de la durée du crédit et
-            du taux : sur une durée plus longue ou un taux plus bas, l'écart se réduirait.
+            {pct1(M.tauxDistribution2025)} en moyenne en 2025. Avec une durée plus longue ou un taux de
+            crédit plus bas, l'écart se réduirait.
           </p>
           <h3>Peut-on emprunter pour une SCPI à plus de 60 ans ?</h3>
           <p>
-            Il n'existe pas d'âge limite légal, mais chaque banque apprécie les revenus (dont la
-            baisse attendue à la retraite), le patrimoine, l'assurance emprunteur et la durée du
-            prêt. L'âge pèse surtout via le coût de l'assurance et le risque de rembourser sur une
-            pension : l'accord n'est jamais acquis.
+            Il n'existe pas d'âge limite légal. Chaque banque regarde vos revenus (dont la baisse
+            attendue à la retraite), votre patrimoine, l'assurance emprunteur et la durée du prêt.
+            L'âge joue surtout sur le coût de l'assurance et sur le risque de rembourser avec une
+            pension. L'accord n'est donc jamais acquis.
           </p>
           <h3>Qu'est-ce que la loi Lemoine change pour un emprunteur proche de la retraite ?</h3>
           <p>
@@ -577,21 +557,21 @@ export default function GuideScpiCreditOuComptant() {
           </p>
           <h3>Vaut-il mieux emprunter ou payer comptant ?</h3>
           <p>
-            Il n'y a pas de réponse générale. Le comptant évite l'effort mensuel et le risque de
-            revente forcée, mais mobilise l'épargne. Le crédit conserve l'épargne, mais engage
-            pendant {E.dureeAnnees} ans sur un revenu qui n'est pas garanti.
+            Le comptant évite l'effort mensuel et le risque de revente forcée, mais il mobilise votre
+            épargne. Le crédit la préserve, mais il vous engage, dans notre exemple, pendant{" "}
+            {E.dureeAnnees} ans sur un revenu qui n'est pas garanti. Si le remboursement doit se
+            poursuivre après votre départ à la retraite, le crédit devient nettement plus risqué.
           </p>
           <h3>Cette stratégie peut-elle compléter une retraite par capitalisation ?</h3>
           <p>
-            Elle ajoute un risque de levier à une épargne qui en comporte déjà. La retraite par
-            capitalisation se construit plutôt sur plusieurs enveloppes, sans dette : voir{" "}
-            <a href="/retraite-par-capitalisation">la page dédiée</a>. Selon votre statut, les
-            espaces <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
+            Elle ajoute le risque du crédit à celui du placement. Une{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> se prépare plutôt
+            sans dette, avec plusieurs placements. Selon votre statut, les espaces <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
             <a href="/professions-liberales">professions libérales</a> détaillent les options.
           </p>
           <h3>Où comparer les SCPI avant de souscrire ?</h3>
           <p>
-            Pour comparer les véhicules entre eux, consultez{" "}
+            Pour comparer les SCPI entre elles, consultez{" "}
             <a href="https://immobilierpassif.com" target="_blank" rel="noopener noreferrer">
               immobilierpassif.com
             </a>
@@ -603,28 +583,26 @@ export default function GuideScpiCreditOuComptant() {
             <a href="/strategies/immobilier-retraite">stratégie immobilier</a>.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Notre avis</h2>
           <p>
-            L'emprunt n'améliore pas le placement : il en amplifie les résultats, dans les deux
-            sens. Il permet d'investir sans mobiliser d'épargne, mais il transforme un revenu
-            incertain en dette certaine. Dans l'exemple, l'effort d'épargne réel est d'environ{" "}
+            Emprunter amplifie les gains comme les pertes. Vous investissez sans toucher à votre épargne,
+            mais vous prenez une dette certaine en face d'un revenu qui ne l'est pas. Dans l'exemple,
+            l'effort d'épargne réel est d'environ{" "}
             {euros(effortAn1 / 12)} par mois au départ, et, pendant les premières années, les frais
             de souscription ajoutés à un recul du prix de part suffisent à rendre la valeur de
             retrait inférieure au capital restant dû.
           </p>
           <p>
-            À l'approche de la retraite, trois critères pèsent plus lourd : la durée du crédit au
-            regard de la date de départ, le coût et l'accessibilité de l'assurance, et la
-            capacité à payer les échéances si les revenus de la SCPI baissent. Ces critères se
-            jugent sur votre situation, pas sur un exemple.
+            Ce montage s'adresse à des actifs qui auront fini de rembourser avant leur départ et qui
+            peuvent payer la mensualité même si la SCPI réduit ses revenus. Si vous êtes proche de la
+            retraite, le crédit débordera sur vos années de pension et l'assurance vous coûtera plus
+            cher : le comptant, pour un montant raisonnable, est alors plus prudent.
           </p>
           <p>
-            Pour tester la cohérence avec vos futurs revenus, notre{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> donne un premier ordre de
-            grandeur de pension. Si vous souhaitez ensuite replacer cette décision dans votre
-            budget et votre patrimoine, le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à poser le
-            cadre général.
+            Pour comparer la mensualité à vos futurs revenus, notre{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a> donne une première estimation de
+            votre pension. Et si vous voulez passer votre budget en revue avec quelqu'un, il y a le{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>.
           </p>
 
           <h2 id="sources">Sources officielles</h2>
@@ -644,9 +622,9 @@ export default function GuideScpiCreditOuComptant() {
               Cette analyse est générale et ne constitue pas un conseil personnalisé : elle ne
               tient pas compte de votre situation, de vos objectifs ni de votre capacité de
               remboursement. Les règles citées sont celles publiées au {IMMO.maj} et peuvent
-              évoluer. Les exemples chiffrés sont des illustrations pédagogiques sur hypothèses
-              affichées (hors assurance emprunteur), sans lien avec un cas réel, qui ne préjugent
-              ni des résultats futurs ni des conditions de financement que vous obtiendrez.
+              évoluer. Les exemples chiffrés sont fictifs, reposent sur les hypothèses affichées (hors
+              assurance emprunteur) et ne préjugent ni des résultats futurs ni des conditions de
+              financement que vous obtiendrez.
               Emprunter pour investir comporte un risque de perte supérieur au capital investi.
             </p>
           </div>
@@ -654,7 +632,7 @@ export default function GuideScpiCreditOuComptant() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Emprunter pour investir se décide mensualité en main, retraite comprise." />
+      <CtaBanner title="Un crédit en cours à la retraite ? Parlons de votre budget." />
     </>
   );
 }

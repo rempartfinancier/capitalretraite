@@ -31,9 +31,9 @@ export const PL_TYPES = {
 };
 
 export const PL_FAMILLES = [
-  { id: "profession", titre: "Votre profession, votre caisse", intro: "Un guide par profession ou famille de professions : caisse de retraite, cotisations, pension, leviers d'épargne complémentaire." },
+  { id: "profession", titre: "Votre profession, votre caisse", intro: "Un guide par profession ou famille de professions : caisse de retraite, cotisations, pension, épargne complémentaire." },
   { id: "transverse", titre: "Les sujets communs à toutes les professions libérales", intro: "Madelin et PER, déduction fiscale, cumul emploi-retraite, société d'exercice, rachat de droits, transmission du cabinet." },
-  { id: "comparatif", titre: "Comparer", intro: "Des tableaux pour comparer les caisses et les enveloppes d'épargne, avec leurs limites." },
+  { id: "comparatif", titre: "Comparer", intro: "Des tableaux pour comparer les caisses et les placements, avec leurs limites." },
   { id: "offre", titre: "Se faire accompagner", intro: "Les accompagnements proposés par EXP Capital aux professionnels libéraux." },
 ];
 

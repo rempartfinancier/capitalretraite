@@ -97,11 +97,11 @@ export default function GuideSortirPeaRetraite() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide action · PEA et décaissement</span>
+          <span className="eyebrow">PEA</span>
           <h1>Sortir du PEA à la retraite : retraits, rente et fiscalité</h1>
           <p className="sub">
-            Retrait partiel sans clôturer, rente viagère, retrait avant {delai} ans : la
-            procédure, la fiscalité et deux cas chiffrés. Mis à jour en novembre 2026.
+            Comment retirer sans fermer le plan, ce que donne une rente viagère, et ce que coûte un
+            retrait avant {delai} ans, avec deux cas chiffrés. Mis à jour en novembre 2026.
           </p>
         </div>
       </section>
@@ -110,13 +110,13 @@ export default function GuideSortirPeaRetraite() {
           <div className="resume-executif">
             <p>
               <strong>L'essentiel :</strong> après {delai} ans, vous pouvez retirer de l'argent de
-              votre PEA par petits montants sans le clôturer, ou le convertir en rente viagère.
-              Dans les deux cas, plus d'impôt sur le revenu sur les gains ; seuls restent les
-              prélèvements sociaux ({pct(tauxPS)} retenu ici, à confirmer selon la date
-              d'acquisition des gains). Avant {delai} ans, tout retrait clôture le plan et les gains
-              sont imposés à {pct(tauxIR)}. Exemple illustratif : un retrait de {euros(A.retraitAnnuel)}{" "}
-              sur un plan de {euros(A.valeur)} ne contient que {eur(aGainsRetrait)} de gains et
-              supporte {eur(aPS)} de prélèvements sociaux.
+              votre PEA petit à petit sans le clôturer, ou le convertir en rente viagère. Les gains
+              échappent alors à l'impôt sur le revenu, mais pas aux prélèvements sociaux (
+              {pct(tauxPS)} retenu ici, à confirmer selon la date d'acquisition des gains).
+              Avant {delai} ans, un retrait clôture en principe le plan et les gains sont imposés
+              à {pct(tauxIR)}, prélèvements sociaux en plus. Par exemple, un retrait
+              de {euros(A.retraitAnnuel)} sur un plan de {euros(A.valeur)} contient{" "}
+              {eur(aGainsRetrait)} de gains et supporte {eur(aPS)} de prélèvements sociaux.
             </p>
           </div>
 
@@ -132,31 +132,28 @@ export default function GuideSortirPeaRetraite() {
               <li><a href="#pieges">Quels pièges éviter ?</a></li>
               <li><a href="#checklist">Check-list, documents et délais</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Notre avis</a></li>
               <li><a href="#aller-plus-loin">Pour aller plus loin</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Le PEA est souvent présenté comme une enveloppe de constitution du capital. Quand vient
-            le moment de s'en servir, les questions pratiques surgissent : puis-je retirer sans tout
-            fermer, que devient mon plan si je retire un peu, existe-t-il vraiment une rente ?
+            On explique souvent comment remplir un PEA, plus rarement comment s'en servir une fois à
+            la retraite.
           </p>
           <p>
-            Prenons un profil illustratif, sans lien avec un cas réel : une retraitée de 64 ans,
-            PEA ouvert il y a plus de douze ans, valant {euros(A.valeur)} pour {euros(A.versements)}{" "}
-            versés. Elle cherche à compléter sa pension par un retrait d'environ {euros(A.retraitAnnuel / 12)}{" "}
-            par mois, sans solder son plan. Ce guide décrit ce qui est possible, ce que cela coûte, et les
-            erreurs à éviter. Il ne dit pas combien retirer : cela dépend de vos besoins, de vos
-            autres revenus et de la durée à couvrir.
+            Notre exemple, fictif, est celui d'une retraitée de 64 ans. Son PEA, ouvert il y a plus de
+            douze ans, vaut {euros(A.valeur)} pour {euros(A.versements)} versés. Elle veut compléter
+            sa pension en retirant environ {euros(A.retraitAnnuel / 12)} par mois, sans solder son
+            plan. Nous montrons ce qu'elle peut faire et ce que cela lui coûte. La somme à retirer,
+            elle, dépend de vos besoins, de vos autres revenus et de la durée à couvrir.
           </p>
 
           <h2 id="options">Quelles sont les façons de sortir d'un PEA à la retraite ?</h2>
           <p>
             Trois sorties existent après {delai} ans (retrait partiel, retrait total, rente viagère),
-            et une seule avant. Le choix détermine à la fois l'imposition et ce qu'il reste de
-            l'enveloppe.
+            et une seule avant. Elles diffèrent par l'impôt et par ce que devient le plan.
           </p>
           <div className="table-scroll">
             <table>
@@ -198,9 +195,9 @@ export default function GuideSortirPeaRetraite() {
             </table>
           </div>
           <p>
-            L'âge à retenir est celui du plan, pas le vôtre : le délai de {delai} ans court depuis le
-            premier versement. Un PEA ouvert il y a quatre ans par une personne de 66 ans reste un
-            plan de moins de {delai} ans.
+            Le délai de {delai} ans court depuis le premier versement, et votre âge n'y change rien. Un
+            PEA ouvert il y a quatre ans par une personne de 66 ans reste un plan de moins
+            de {delai} ans.
           </p>
 
           <h2 id="retrait-partiel">Comment faire un retrait partiel après {delai} ans, étape par étape ?</h2>
@@ -211,13 +208,13 @@ export default function GuideSortirPeaRetraite() {
             </li>
             <li>
               <strong>Calculer la part de gains de votre plan.</strong> Gains = valeur du plan −
-              versements cumulés. Dans le cas illustratif, {euros(A.valeur)} − {euros(A.versements)}{" "}
+              versements cumulés. Dans notre exemple, {euros(A.valeur)} − {euros(A.versements)}{" "}
               = {euros(aGainsTotaux)}, soit {pct(aPartGainsPct)} de la valeur.
             </li>
             <li>
               <strong>Prévoir les espèces nécessaires.</strong> Un retrait se paie sur le compte
-              espèces du PEA : si vos liquidités sont insuffisantes, il faut vendre des lignes, ce
-              qui peut cristalliser une baisse. Gardez une réserve d'espèces pour plusieurs retraits.
+              espèces du PEA. S'il est à sec, il faut vendre des titres, parfois au mauvais moment.
+              Gardez de quoi payer plusieurs retraits.
             </li>
             <li>
               <strong>Faire la demande à l'établissement.</strong> En ligne ou par courrier, en
@@ -235,18 +232,17 @@ export default function GuideSortirPeaRetraite() {
             </li>
           </ol>
           <p>
-            Délai habituel : quelques jours ouvrés entre la demande et l'arrivée des fonds, plus
-            si des ventes de titres sont nécessaires. Frais : en principe aucun frais de retrait
-            partiel, mais des frais de courtage si vous vendez des lignes (vérifier votre grille).
+            L'argent arrive en général quelques jours ouvrés après la demande, un peu plus tard s'il
+            faut vendre des titres. Le retrait partiel est en principe gratuit, mais vous paierez
+            des frais de courtage sur les ventes : regardez la grille de votre établissement.
           </p>
 
           <h2 id="exemple">Combien d'impôt sur un retrait partiel ? Un exemple chiffré</h2>
           <div className="note">
             <p>
-              Cas purement illustratif. Il suppose un plan de plus de {delai} ans, un taux de
-              prélèvements sociaux de {pct(tauxPS)} sur toute la part de gains (le taux exact peut
-              dépendre de la date d'acquisition des gains) et un calcul de la part de gains au
-              prorata du retrait. Ce n'est pas une préconisation de montant.
+              Exemple fictif, pour un plan de plus de {delai} ans. Nous appliquons {pct(tauxPS)} de
+              prélèvements sociaux à toute la part de gains (le taux exact peut dépendre de la date
+              d'acquisition des gains) et calculons cette part au prorata du retrait.
             </p>
           </div>
           <div className="table-scroll">
@@ -293,18 +289,16 @@ export default function GuideSortirPeaRetraite() {
             </table>
           </div>
           <p>
-            Comme pour une assurance-vie, c'est la part de gains du plan qui détermine le poids de
-            la fiscalité : plus le plan a progressé, plus chaque euro retiré en contient. Pour
-            situer cet ordre de grandeur, le même retrait sur un contrat d'assurance-vie obéit à une
-            autre mécanique, décrite dans{" "}
+            Plus le plan a progressé, plus chaque euro retiré contient de gains, et plus les
+            prélèvements pèsent. C'est aussi le cas en assurance-vie, mais l'impôt s'y calcule
+            autrement : voyez{" "}
             <a href="/guide/rachat-partiel-assurance-vie-imposition">notre guide sur le rachat partiel</a>.
           </p>
           <p>
-            Sur la durée : à {euros(A.retraitAnnuel)} par an, avec une hypothèse de rendement net
+            À raison de {euros(A.retraitAnnuel)} par an, et en supposant un rendement net
             de {pct(rendement)} par an, ce capital de {euros(A.valeur)} durerait environ{" "}
-            {dureeCapital} ans. L'hypothèse de rendement n'est pas une prévision : un PEA investi en
-            actions peut perdre de la valeur, et une baisse en début de retraits raccourcit
-            nettement cette durée.
+            {dureeCapital} ans. Ce rendement n'est pas acquis : un PEA investi en actions peut perdre
+            de la valeur, et une baisse dès les premiers retraits raccourcit nettement cette durée.
           </p>
 
           <h2 id="avant-5-ans">Que se passe-t-il si l'on retire avant {delai} ans ?</h2>
@@ -314,18 +308,18 @@ export default function GuideSortirPeaRetraite() {
             (fiche F22449). Les prélèvements sociaux s'y ajoutent.
           </p>
           <p>
-            Exemple illustratif : un plan de {euros(B.valeur)} pour {euros(B.versements)} de
-            versements, soit {euros(bGains)} de gains. Impôt de {pct(tauxIR)} :{" "}
-            {eur(bIR)} ; prélèvements sociaux de {pct(tauxPS)} : {eur(bPS)} ; total {eur(bTotal)} ;
-            somme nette {eur(bNet)}, soit {pct(r2((bTotal / B.valeur) * 100))} de la valeur du plan et{" "}
-            {pct(r2((bTotal / bGains) * 100))} des gains. Le plan, lui, n'existe plus.
+            Prenons un plan qui vaut {euros(B.valeur)} pour {euros(B.versements)} versés,
+            soit {euros(bGains)} de gains. L'impôt de {pct(tauxIR)} s'élève à {eur(bIR)} et les
+            prélèvements sociaux de {pct(tauxPS)} à {eur(bPS)}. Au total, {eur(bTotal)} partent en
+            fiscalité, soit {pct(r2((bTotal / B.valeur) * 100))} de la valeur du plan et{" "}
+            {pct(r2((bTotal / bGains) * 100))} des gains. Il reste {eur(bNet)}, et le plan est fermé.
           </p>
           <p>
-            Des exceptions existent : la fiche F22449 cite notamment le décès du titulaire et le
-            financement de la création ou de la reprise d'une entreprise pour l'exonération d'impôt
-            sur le revenu, et le licenciement, l'invalidité (2<sup>e</sup> ou 3<sup>e</sup>
-            catégorie) ou la mise à la retraite pour l'absence de clôture du plan, concernant le
-            titulaire ou son conjoint. Elles s'apprécient au cas par cas, sur justificatif.
+            La fiche F22449 prévoit des exceptions, sur justificatif. Les gains sont notamment exonérés
+            d'impôt sur le revenu en cas de décès du titulaire, ou si l'argent finance la création
+            ou la reprise d'une entreprise. Et le plan n'est pas clôturé en cas de licenciement,
+            d'invalidité (2<sup>e</sup> ou 3<sup>e</sup>{" "}
+            catégorie) ou de mise à la retraite du titulaire ou de son conjoint.
           </p>
 
           <h2 id="rente">Comment fonctionne la rente viagère du PEA ?</h2>
@@ -335,19 +329,18 @@ export default function GuideSortirPeaRetraite() {
             revenu, mais soumise aux prélèvements sociaux (fiche F22449).
           </p>
           <p>
-            En pratique, la rente est un produit d'assurance : elle suppose un contrat avec un
-            assureur, et peu d'établissements la proposent directement. Avant de l'envisager,
-            vérifiez qu'elle est offerte, à quelles conditions, et avec quelle option (réversion,
-            indexation). Les règles précises de prélèvements sociaux sur cette rente sont à
-            vérifier auprès de l'organisme ; ce guide ne les chiffre pas.
+            Encore faut-il la trouver. C'est un produit d'assurance, qui suppose un contrat avec un
+            assureur, et peu d'établissements la proposent directement. Demandez au vôtre s'il
+            l'offre, à quelles conditions et avec quelles options (réversion, indexation).
+            Demandez-lui aussi comment se calculent les prélèvements sociaux sur cette rente : nous
+            ne les chiffrons pas ici.
           </p>
           <p>
-            Ordre de grandeur illustratif : à un taux de conversion de {pct(tauxConversion)} à 65
-            ans, un capital de {euros(A.valeur)} donnerait une rente brute d'environ{" "}
+            Avec un taux de conversion de {pct(tauxConversion)} à 65 ans, un capital de {euros(A.valeur)} donnerait une rente brute d'environ{" "}
             {euros(renteAnnuelle)} par an, soit {eur(renteMensuelle)} par mois. Ce taux varie
             selon l'âge, le sexe, les options et l'assureur ; la rente d'un contrat standard n'est
-            en général pas indexée sur l'inflation. La conversion est définitive et le capital
-            n'est plus disponible : comparez avec{" "}
+            en général pas indexée sur l'inflation. La conversion est définitive et vous ne pouvez
+            plus toucher au capital. Avant de signer, lisez{" "}
             <a href="/guide/rente-viagere-calcul-montant-taux-de-conversion">notre guide sur le calcul d'une rente viagère</a>{" "}
             et <a href="/guide/inconvenients-rente-viagere">ses inconvénients</a>.
           </p>
@@ -392,12 +385,11 @@ export default function GuideSortirPeaRetraite() {
             </table>
           </div>
           <p>
-            Beaucoup de retraités n'ont pas à choisir l'un ou l'autre : une part du capital peut
-            sécuriser le socle des dépenses, le reste rester disponible en retraits. Cette
-            répartition relève d'une analyse d'ensemble, par exemple dans{" "}
-            <a href="/guide/rente-viagere-ou-retraits-programmes">le comparatif rente ou retraits programmés</a>.
-            Quant à la place du PEA dans l'ordre de retrait de vos enveloppes, elle fait l'objet de
-            notre guide sur{" "}
+            Vous pouvez aussi combiner les deux : une rente pour les dépenses fixes, et le reste du
+            capital disponible pour des retraits. Notre{" "}
+            <a href="/guide/rente-viagere-ou-retraits-programmes">comparatif rente ou retraits programmés</a>{" "}
+            aide à fixer la part de chacun. Pour savoir s'il faut puiser dans le PEA avant ou après
+            vos autres placements, voyez{" "}
             <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a>.
           </p>
 
@@ -405,11 +397,11 @@ export default function GuideSortirPeaRetraite() {
           <ul>
             <li>
               <strong>Demander la clôture au lieu d'un retrait partiel.</strong> Vous perdriez
-              l'enveloppe et son régime de faveur pour les gains à venir.
+              le plan et l'exonération d'impôt sur les gains à venir.
             </li>
             <li>
-              <strong>Compter l'âge du plan comme votre âge.</strong> C'est la date du premier
-              versement qui compte, pas votre date de naissance.
+              <strong>Croire que la retraite dispense du délai.</strong> Même retraité, vérifiez que
+              le premier versement date de plus de {delai} ans.
             </li>
             <li>
               <strong>Vendre des actions en baisse pour financer un retrait.</strong> Conserver
@@ -421,12 +413,11 @@ export default function GuideSortirPeaRetraite() {
             </li>
             <li>
               <strong>Oublier l'effet sur le revenu fiscal de référence.</strong> Les gains retirés
-              d'un PEA y entrent en principe, ce qui peut jouer sur certains seuils (vérifier votre
-              situation).
+              d'un PEA y entrent en principe, ce qui peut vous faire franchir certains seuils.
             </li>
             <li>
-              <strong>Convertir en rente sans comparer.</strong> L'opération est irréversible ; un
-              taux de conversion se compare entre assureurs et selon les options.
+              <strong>Convertir en rente sans comparer.</strong> L'opération est irréversible, et le
+              taux de conversion varie selon les assureurs et les options.
             </li>
           </ul>
 
@@ -485,8 +476,8 @@ export default function GuideSortirPeaRetraite() {
           <h3>Peut-on continuer à verser sur un PEA après un retrait ?</h3>
           <p>
             Après {delai} ans et un retrait partiel, c'est en principe possible, dans la limite du
-            plafond de {euros(plafond)} de versements cumulés. Vérifiez la règle applicable à votre
-            situation auprès de l'établissement.
+            plafond de {euros(plafond)} de versements cumulés. Faites-le confirmer par votre
+            établissement avant de verser.
           </p>
 
           <h3>Que devient mon PEA au décès ?</h3>
@@ -497,37 +488,36 @@ export default function GuideSortirPeaRetraite() {
             <a href="/guide/epargne-retraite-en-couple-et-transmission">la retraite en couple et la transmission</a>.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Notre avis</h2>
           <p>
-            À la retraite, un PEA de plus de {delai} ans offre un levier simple : retirer ce dont
-            on a besoin, sans fermer le plan, et ne supporter que les prélèvements sociaux sur la
-            part de gains. Dans le cas illustratif de ce guide, cela représente {pct(aPoidsPct)} du
-            montant retiré. Avant {delai} ans, la mécanique est radicalement différente : clôture et
-            imposition à {pct(tauxIR)}.
+            Si votre PEA a plus de {delai} ans et que vous voulez garder la main sur votre capital,
+            le retrait partiel est la solution la plus simple. Vous prenez ce dont vous avez besoin,
+            le plan reste ouvert, et dans notre exemple les prélèvements ne
+            représentent {pct(aPoidsPct)} du montant retiré. Il faut accepter que le reste, investi
+            en actions, puisse baisser.
           </p>
           <p>
-            Ne pas anticiper ces règles a un coût concret : demander la mauvaise opération, vendre
-            au mauvais moment, ou convertir en rente un capital dont on aurait voulu garder la
-            disponibilité.
+            La rente s'adresse plutôt à ceux qui veulent un revenu garanti à vie et n'ont pas besoin
+            de laisser ce capital à leurs proches. Avant {delai} ans, mieux vaut attendre si vous le
+            pouvez, puisque le retrait ferme le plan sauf exception.
           </p>
           <p>
-            Le PEA n'est qu'une enveloppe parmi d'autres : pour décider laquelle utiliser en premier
-            et dans quelle proportion, voyez{" "}
-            <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a>. Et pour
-            replacer ces retraits dans votre trajectoire globale, le{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> donne un premier ordre de
-            grandeur et le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> est un
-            point de départ. Le PEA s'inscrit dans la{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> ; les règles
-            autour de lui varient selon le statut (espaces{" "}
-            <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> et{" "}
-            <a href="/professions-liberales">professions libérales</a>).
+            Si vous avez aussi une assurance-vie ou un PER, commencez par décider{" "}
+            <a href="/guide/ordre-de-decaissement-retraite">lequel utiliser en premier</a>. Le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a> donne une première idée du
+            revenu à compléter, et vous pouvez en discuter avec nous lors d'un{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>. Pour voir ce que le
+            PEA apporte à côté des autres placements, lisez notre page sur la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>, ou celles
+            consacrées aux <a href="/salaries">salariés</a>, aux{" "}
+            <a href="/independants">indépendants</a> et aux{" "}
+            <a href="/professions-liberales">professions libérales</a>.
           </p>
 
           <h2 id="aller-plus-loin">Pour aller plus loin</h2>
           <ul>
             <li>
-              <a href="/guide/ordre-de-decaissement-retraite">Dans quel ordre retirer ses enveloppes à la retraite</a>
+              <a href="/guide/ordre-de-decaissement-retraite">Dans quel ordre retirer son épargne à la retraite</a>
             </li>
             <li>
               <a href="/guide/inconvenients-du-pea">Les inconvénients du PEA</a>
@@ -564,16 +554,14 @@ export default function GuideSortirPeaRetraite() {
               montants communiqués par votre établissement et votre avis d'impôt font foi. Les règles
               et taux cités sont ceux en vigueur en novembre 2026, et peuvent évoluer avec les lois
               de finances et de financement de la sécurité sociale pour 2027, non adoptées à cette
-              date. Les cas chiffrés sont des illustrations pédagogiques. Un PEA investi en actions
-              présente un risque de perte en capital, et les performances passées ne préjugent pas
-              des performances futures.
+              date. Un PEA investi en actions présente un risque de perte en capital.
             </p>
           </div>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Retirer du PEA se calcule. Le bon rythme de décaissement se construit." />
+      <CtaBanner title="Combien retirer de votre PEA chaque année ? Parlons-en." />
     </>
   );
 }

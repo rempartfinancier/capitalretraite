@@ -60,12 +60,11 @@ export default function GuideRetraiteEtranger() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · Retraite et expatriation</span>
+          <span className="eyebrow">Guide pratique</span>
           <h1>Retraite à l'étranger : pension, impôts et démarches avant de partir</h1>
           <p className="sub">
-            Faire verser sa pension française à l'étranger, prouver son existence chaque année,
-            comprendre ce qui change pour la CSG, l'assurance maladie et la fiscalité, et ce qu'il
-            faut vérifier avant le départ. Mis à jour le {E.maj}.
+            Comment faire verser sa pension française à l'étranger, ce qui change pour la CSG, les
+            soins et l'impôt, et ce qu'il faut vérifier avant de partir. Mis à jour en {E.maj}.
           </p>
         </div>
       </section>
@@ -78,9 +77,9 @@ export default function GuideRetraiteEtranger() {
               et de justifier son existence chaque année. Si le domicile fiscal est hors de France,
               la CSG, la CRDS et la Casa (contribution additionnelle de solidarité pour
               l'autonomie) ne sont pas prélevées sur la pension ; une cotisation
-              d'assurance maladie peut en revanche l'être dans certains cas. La fiscalité des
-              pensions et de l'épargne dépend de la résidence et de la convention fiscale : ce
-              guide donne la méthode, pas un calcul personnalisé.
+              d'assurance maladie peut en revanche l'être dans certains cas. L'impôt sur les
+              pensions et l'épargne dépend de votre pays de résidence et de la convention fiscale
+              signée avec la France.
             </p>
           </div>
 
@@ -90,34 +89,32 @@ export default function GuideRetraiteEtranger() {
               <li><a href="#principe">La retraite française est-elle versée à l'étranger ?</a></li>
               <li><a href="#etapes">Quelles démarches faire avant et après le départ ?</a></li>
               <li><a href="#certificat">Comment fonctionne le certificat d'existence ?</a></li>
-              <li><a href="#residence">Qu'est-ce que la résidence fiscale, et pourquoi décide-t-elle de tout ?</a></li>
+              <li><a href="#residence">Qu'est-ce que la résidence fiscale, et que change-t-elle ?</a></li>
               <li><a href="#csg">CSG, CRDS et cotisation maladie : que devient la retenue sur la pension ?</a></li>
               <li><a href="#sante">Comment être soigné : assurance maladie à l'étranger ?</a></li>
               <li><a href="#epargne">Assurance-vie, PER, PEA : que change l'expatriation ?</a></li>
               <li><a href="#exemple">Exemple chiffré</a></li>
               <li><a href="#pieges">Quels pièges éviter ?</a></li>
-              <li><a href="#quand">Partir à la retraite à l'étranger : quand c'est jouable, quand attendre</a></li>
+              <li><a href="#quand">Partir maintenant ou attendre ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Avant de fixer votre date de départ</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Imaginons Nadia, 64 ans, qui prévoit de passer sa retraite dans un pays chaud où
-            elle a de la famille (cas composite, sans lien avec une situation réelle). Elle a
-            deux questions simples et une inquiétude : sa pension française va-t-elle continuer
-            d'arriver, sera-t-elle encore taxée comme en France, et que deviennent son
-            assurance-vie et son PER ? Elle craint de s'engager sans avoir vérifié l'essentiel.
+            Imaginons Nadia, 64 ans, un personnage fictif qui prévoit de passer sa retraite dans un pays
+            chaud où elle a de la famille. Sa pension française va-t-elle continuer d'arriver, et
+            sera-t-elle taxée comme en France ? Elle se demande aussi ce que deviendront son
+            assurance-vie et son PER.
           </p>
           <p>
-            Ce guide traite des démarches côté retraite française. Il ne remplace ni l'avis de
-            l'administration fiscale, ni celui d'un professionnel compétent sur le pays
-            concerné : les règles varient d'un pays à l'autre et selon votre statut. Si vous avez
-            aussi travaillé hors de France, notre guide sur{" "}
-            <a href="/guide/retraite-frontalier-demande-pensions-plusieurs-pays">la demande de pensions dans plusieurs pays</a>{" "}
-            complète celui-ci. Pour le calendrier de la demande de retraite elle-même, voir{" "}
-            <a href="/guide/demande-de-retraite-demarches-calendrier">nos démarches et calendrier</a>.
+            Nous traitons ici le côté français : votre pension, vos caisses, l'administration fiscale.
+            Les règles du pays d'accueil sont à vérifier avec un professionnel qui le connaît. Si vous
+            avez aussi travaillé hors de France, lisez notre guide sur{" "}
+            <a href="/guide/retraite-frontalier-demande-pensions-plusieurs-pays">la demande de pensions dans plusieurs pays</a>
+            . Si vous n'avez pas encore demandé votre retraite, commencez par{" "}
+            <a href="/guide/demande-de-retraite-demarches-calendrier">les démarches et le calendrier</a>.
           </p>
 
           <h2 id="principe">La retraite française est-elle versée à l'étranger ?</h2>
@@ -125,8 +122,8 @@ export default function GuideRetraiteEtranger() {
             Oui. D'après l'Assurance retraite, la pension peut être versée à l'étranger, sur
             votre compte bancaire français ou sur un compte étranger ; les frais bancaires
             dépendent de votre banque. Certaines prestations, comme l'Aspa et l'ASI, ne sont
-            versées que si vous résidez en France : il faut signaler son départ, car elles
-            cessent, et une nouvelle demande est possible au retour.
+            versées que si vous résidez en France. Signalez votre départ, car elles s'arrêtent. Vous
+            pourrez refaire une demande à votre retour.
           </p>
           <p>
             La pension de base du régime général et la retraite complémentaire Agirc-Arrco sont
@@ -179,24 +176,22 @@ export default function GuideRetraiteEtranger() {
             attendre.
           </p>
 
-          <h2 id="residence">Qu'est-ce que la résidence fiscale, et pourquoi décide-t-elle de tout ?</h2>
+          <h2 id="residence">Qu'est-ce que la résidence fiscale, et que change-t-elle ?</h2>
           <p>
-            La résidence fiscale n'est pas la même chose que l'adresse postale ou la
+            Votre résidence fiscale peut différer de votre adresse postale et ne dépend pas de votre
             nationalité. En droit français, une personne est en général considérée comme
             fiscalement domiciliée en France si son foyer ou son lieu de séjour principal s'y
             trouve, si elle y exerce une activité professionnelle à titre principal, ou si le
-            centre de ses intérêts économiques s'y situe (article 4 B du code général des impôts) :
-            un seul de ces critères suffit. Une même
-            personne peut avoir un lien avec deux pays : c'est la convention fiscale conclue
-            entre la France et l'autre État qui tranche alors.
+            centre de ses intérêts économiques s'y situe (article 4 B du code général des impôts).
+            Un seul de ces critères suffit. Si vous avez des liens avec deux pays, c'est la convention
+            fiscale conclue entre la France et l'autre État qui tranche.
           </p>
           <p>
-            La résidence fiscale conditionne à la fois la CSG sur la pension, le lieu
-            d'imposition des revenus et la fiscalité de l'épargne. Elle se démontre par des
-            faits (logement, séjours, famille, comptes), pas par une simple déclaration.
-            Rappelons que les non-résidents restent en principe imposables en France sur les
-            revenus de source française dans les cas prévus par les conventions : l'administration
-            fiscale publie une page dédiée aux non-résidents.
+            De votre résidence fiscale dépendent la CSG sur la pension, le pays où vos revenus sont
+            imposés et l'impôt sur votre épargne. Il ne suffit pas de la déclarer, elle se prouve par
+            des faits : logement, séjours, famille, comptes. Même non-résident, vous restez en
+            principe imposable en France sur vos revenus de source française, dans les cas prévus par
+            les conventions. L'administration fiscale publie une page dédiée aux non-résidents.
           </p>
 
           <h2 id="csg">CSG, CRDS et cotisation maladie : que devient la retenue sur la pension ?</h2>
@@ -207,13 +202,12 @@ export default function GuideRetraiteEtranger() {
             de {pct(tauxMaladie)} sur la pension de base, si vous relevez d'un régime français
             obligatoire, ou si vous êtes de nationalité étrangère avec au moins {E.anneesAssuranceNationaliteEtrangere} ans d'assurance
             vieillesse en France. Selon le Cleiss, le taux est en règle générale de{" "}
-            {pct(E.tauxCotisationMaladieComplementaireEtranger)} sur la retraite complémentaire. Ces
-            conditions précises sont à confirmer avec votre caisse.
+            {pct(E.tauxCotisationMaladieComplementaireEtranger)} sur la retraite complémentaire.
           </p>
           <p>
-            Ne présumez donc pas que « hors de France » signifie « sans prélèvement » : le
-            prélèvement qui subsiste dépend de votre protection sociale, pas seulement de votre
-            domicile fiscal.
+            Vivre hors de France ne supprime donc pas toujours les prélèvements sur la pension. Celui
+            qui peut rester dépend de votre protection sociale autant que de votre domicile fiscal.
+            Demandez à votre caisse si vous êtes concerné.
           </p>
 
           <h2 id="sante">Comment être soigné : assurance maladie à l'étranger ?</h2>
@@ -223,13 +217,14 @@ export default function GuideRetraiteEtranger() {
             santé ; sans sa transmission à l'organisme de sécurité sociale du pays de résidence,
             vos soins ne sont pas pris en charge (Assurance retraite). La liste des pays
             conventionnés est publiée sur le site de l'Assurance retraite et au Cleiss. Dans un pays
-            sans accord, une assurance privée est souvent nécessaire : elle se compare au cas
-            par cas, avec ses exclusions et ses limites d'âge.
+            sans accord, une assurance privée est souvent nécessaire. Avant d'en choisir une, regardez
+            ses exclusions et ses limites d'âge.
           </p>
 
           <h2 id="epargne">Assurance-vie, PER, PEA : que change l'expatriation ?</h2>
           <p>
-            Il faut rester prudent : aucune règle simple ne vaut pour tous les pays. À retenir :
+            Aucune règle ne vaut pour tous les pays, mais voici les points à vérifier pour chaque
+            placement :
           </p>
           <ul>
             <li>
@@ -251,8 +246,8 @@ export default function GuideRetraiteEtranger() {
               établissement et l'administration fiscale avant le départ.
             </li>
             <li>
-              <strong>Planification :</strong> avant de changer de résidence, listez les retraits à
-              faire et comparez avec un professionnel la fiscalité avant et après : voir{" "}
+              <strong>Date des retraits :</strong> avant de changer de résidence, listez les retraits à
+              faire et comparez avec un professionnel l'impôt avant et après le départ. Voir{" "}
               <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a>.
             </li>
           </ul>
@@ -260,9 +255,8 @@ export default function GuideRetraiteEtranger() {
           <h2 id="exemple">Exemple chiffré</h2>
           <div className="note">
             <p>
-              Hypothèses d'illustration, sans lien avec un cas réel : ni une prévision ni un
-              conseil personnalisé. La cotisation maladie n'est prélevée que dans les conditions
-              évoquées plus haut.
+              Exemple fictif. La cotisation maladie n'est prélevée que dans les conditions évoquées
+              plus haut.
             </p>
           </div>
           <p>
@@ -299,10 +293,9 @@ export default function GuideRetraiteEtranger() {
             </table>
           </div>
           <p>
-            Reste à déterminer l'impôt sur le revenu : en France ou dans le pays de résidence,
-            selon la convention et la nature de la pension. C'est le point où une vérification
-            auprès de l'administration fiscale et d'un professionnel est indispensable : on ne
-            chiffre pas ce poste sans connaître le pays.
+            L'impôt sur le revenu vient ensuite, dû en France ou dans le pays de résidence selon la
+            convention et la nature de la pension. Impossible de le chiffrer sans connaître le pays :
+            interrogez l'administration fiscale et un professionnel avant de partir.
           </p>
 
           <h2 id="pieges">Quels pièges éviter ?</h2>
@@ -316,8 +309,8 @@ export default function GuideRetraiteEtranger() {
               n'arrive pas à temps.
             </li>
             <li>
-              <strong>Confondre résidence et nationalité.</strong> C'est la résidence fiscale qui
-              compte, et la convention fiscale qui tranche.
+              <strong>Confondre résidence et nationalité.</strong> Pour l'impôt, on regarde d'abord la
+              résidence fiscale, puis la convention entre les deux pays.
             </li>
             <li>
               <strong>Supposer l'absence de toute retenue.</strong> Une cotisation maladie peut
@@ -328,18 +321,18 @@ export default function GuideRetraiteEtranger() {
               peuvent ne pas être pris en charge.
             </li>
             <li>
-              <strong>Décider sans simuler les retraits d'épargne.</strong> L'année du changement de
-              résidence mérite un calendrier précis.
+              <strong>Retirer son épargne sans calcul préalable.</strong> Le même rachat peut être imposé
+              différemment selon qu'il a lieu avant ou après le changement de résidence.
             </li>
           </ul>
 
-          <h2 id="quand">Partir à la retraite à l'étranger : quand c'est jouable, quand attendre</h2>
+          <h2 id="quand">Partir maintenant ou attendre ?</h2>
           <div className="table-scroll">
             <table>
               <thead>
                 <tr>
-                  <th>Ça vaut le coup d'avancer quand…</th>
-                  <th>À éviter ou à différer quand…</th>
+                  <th>Vous pouvez avancer si…</th>
+                  <th>Mieux vaut attendre si…</th>
                 </tr>
               </thead>
               <tbody>
@@ -363,8 +356,8 @@ export default function GuideRetraiteEtranger() {
 
           <h3>Comment recevoir sa retraite quand on part à l'étranger ?</h3>
           <p>
-            En prévenant sa caisse de sa nouvelle adresse et de ses coordonnées bancaires, par
-            courrier postal. La pension peut être versée sur un compte français ou étranger.
+            Envoyez à votre caisse, par courrier postal, votre nouvelle adresse et vos coordonnées
+            bancaires. La pension peut être versée sur un compte français ou étranger.
           </p>
 
           <h3>Retraite à l'étranger : quelles conditions ?</h3>
@@ -389,8 +382,8 @@ export default function GuideRetraiteEtranger() {
 
           <h3>Où est imposée la retraite d'un Français à l'étranger ?</h3>
           <p>
-            Cela dépend de la résidence fiscale, de la nature de la pension (privée ou publique)
-            et de la convention fiscale entre la France et le pays. Consultez la page « non-résident »
+            En France ou dans le pays de résidence, selon la résidence fiscale, la nature de la pension
+            (privée ou publique) et la convention fiscale entre les deux pays. Consultez la page « non-résident »
             de l'administration fiscale et faites-vous confirmer votre cas.
           </p>
 
@@ -402,9 +395,9 @@ export default function GuideRetraiteEtranger() {
 
           <h3>Quel pays choisir pour sa retraite à l'étranger ?</h3>
           <p>
-            Nous ne classons pas les pays : le bon choix dépend de la santé, de la fiscalité, de la
-            langue et du budget. Les critères à comparer sont la convention fiscale, la couverture
-            santé et le coût de la vie réel.
+            Nous ne faisons pas de classement. Comparez la convention fiscale, la couverture santé et le
+            coût réel de la vie sur place, sans oublier la langue : un pays peu taxé mais sans accord
+            de santé peut vous revenir cher.
           </p>
 
           <h3>Peut-on garder son assurance-vie française en vivant à l'étranger ?</h3>
@@ -415,32 +408,32 @@ export default function GuideRetraiteEtranger() {
 
           <h3>Que se passe-t-il si je reviens vivre en France ?</h3>
           <p>
-            Il faut prévenir la caisse de son retour et de sa nouvelle adresse. La CSG, la CRDS et
+            Prévenez votre caisse de votre retour et de votre nouvelle adresse. La CSG, la CRDS et
             la Casa redeviennent en principe applicables si le domicile fiscal est de nouveau en
-            France, et les prestations sous condition de résidence peuvent faire l'objet d'une
-            nouvelle demande. Le détail se confirme auprès de chaque caisse.
+            France. Vous pouvez aussi redemander les prestations réservées aux résidents. Chaque caisse
+            vous confirmera le détail.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Avant de fixer votre date de départ</h2>
           <p>
-            Partir à la retraite à l'étranger est surtout une question de préparation
-            administrative et fiscale : prévenir toutes les caisses, tenir le certificat
-            d'existence, organiser la couverture santé, et surtout fixer sa résidence fiscale et
-            la convention applicable avant de retirer de l'épargne. Les chiffres qui comptent (impôt,
-            fiscalité de l'assurance-vie et du PER) ne se donnent pas sans connaître le pays.
+            Réglez deux choses en premier : la couverture santé dans le pays choisi, et la convention
+            fiscale qui s'appliquera à vos pensions et à votre épargne. Tant que vous ne connaissez
+            pas la seconde, ne faites pas de gros retrait sur votre assurance-vie ou votre PER.
           </p>
           <p>
-            Pour situer ce que votre pension et votre épargne peuvent financer, le{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> et notre{" "}
+            Pour savoir ce que votre pension et votre épargne peuvent financer, utilisez le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a>. Notre{" "}
             <a href="/guide/preparer-sa-retraite-guide-complet">guide complet pour préparer sa retraite</a>{" "}
-            posent les bases. Le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>{" "}
-            permet de préparer les questions à poser à l'administration fiscale et à un
-            professionnel du pays visé. Pour comprendre comment un capital constitué peut compléter
-            une pension versée à l'étranger, voir{" "}
-            <a href="/retraite-par-capitalisation">la retraite par capitalisation</a> ; les
-            professions libérales et les indépendants trouveront des repères propres à leur statut
-            dans <a href="/professions-liberales">leur espace</a> et{" "}
+            et la page sur{" "}
+            <a href="/retraite-par-capitalisation">la retraite par capitalisation</a> expliquent
+            comment compléter une pension. Si vous exercez à votre compte, voyez l'espace{" "}
+            <a href="/professions-liberales">professions libérales</a> ou{" "}
             <a href="/independants">celui des indépendants</a>.
+          </p>
+          <p>
+            Le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> peut aussi vous
+            aider à préparer les questions à poser à l'administration fiscale et à un professionnel
+            du pays visé.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
@@ -468,17 +461,15 @@ export default function GuideRetraiteEtranger() {
               Cette analyse est générale et ne constitue pas un conseil personnalisé : seules
               l'administration, vos caisses et un professionnel compétent sur le pays concerné
               peuvent apprécier votre situation. Les règles citées sont celles en vigueur en
-              novembre 2026 et peuvent évoluer ; les taux et conditions sont à confirmer. Le cas
-              chiffré est une illustration pédagogique. Les placements en unités de compte
-              présentent un risque de perte en capital ; les performances passées ne préjugent
-              pas des performances futures.
+              novembre 2026 et peuvent évoluer ; les taux et conditions sont à confirmer. Les
+              placements en unités de compte présentent un risque de perte en capital.
             </p>
           </div>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Préparer sa retraite à l'étranger commence ici. Faisons le point sur votre épargne avant le départ." />
+      <CtaBanner title="Vous partez à l'étranger ? Faisons le point sur votre épargne avant le départ." />
     </>
   );
 }

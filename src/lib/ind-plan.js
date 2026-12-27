@@ -31,9 +31,9 @@ export const IND_TYPES = {
 };
 
 export const IND_FAMILLES = [
-  { id: "statut", titre: "Votre statut, votre régime", intro: "Un guide par statut : artisan, commerçant, micro-entrepreneur, gérant majoritaire, dirigeant assimilé salarié, conjoint collaborateur. Régime de retraite, cotisations, pension, leviers d'épargne complémentaire." },
+  { id: "statut", titre: "Votre statut, votre régime", intro: "Un guide par statut : artisan, commerçant, micro-entrepreneur, gérant majoritaire, dirigeant assimilé salarié, conjoint collaborateur. Régime de retraite, cotisations, pension, épargne complémentaire." },
   { id: "transverse", titre: "Les sujets communs à tous les indépendants", intro: "Régime des indépendants, PER et Madelin, déduction fiscale, rachat de trimestres, cession d'entreprise, cumul emploi-retraite, rémunération du dirigeant, protection du conjoint, calendrier de préparation." },
-  { id: "comparatif", titre: "Comparer", intro: "Des tableaux pour comparer les statuts et les enveloppes d'épargne, avec leurs limites." },
+  { id: "comparatif", titre: "Comparer", intro: "Des tableaux pour comparer les statuts et les placements, avec leurs limites." },
   { id: "offre", titre: "Se faire accompagner", intro: "Les accompagnements proposés par EXP Capital aux travailleurs indépendants et aux dirigeants." },
 ];
 

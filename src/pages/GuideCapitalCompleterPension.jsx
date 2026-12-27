@@ -5,7 +5,6 @@ import {
   RENDEMENTS,
   RETRAIT_CAPITAL,
   euros,
-  pct,
 } from "../components/hypotheses.js";
 
 // ---- Paramètres : tout vient de hypotheses.js ----
@@ -86,11 +85,11 @@ export default function GuideCapitalCompleterPension() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Décumulation · capital à constituer</span>
+          <span className="eyebrow">Guide</span>
           <h1>Retraite à {K.ageDepart} ans : de quel capital a-t-on besoin pour compléter sa pension ?</h1>
           <p className="sub">
-            Trois méthodes de calcul, trois ordres de grandeur : comment passer d'un écart de
-            revenu mensuel à un capital cible. Mis à jour en {K.maj}.
+            Trois méthodes pour passer du revenu qui vous manquera chaque mois au capital à réunir.
+            Mis à jour en {K.maj}.
           </p>
         </div>
       </section>
@@ -99,34 +98,33 @@ export default function GuideCapitalCompleterPension() {
           <div className="resume-executif">
             <p>
               <strong>L'essentiel :</strong> le capital nécessaire dépend d'abord de l'écart
-              entre le revenu visé et la pension. Dans notre exemple, {euros(K.revenuCibleMensuelNet)}{" "}
-              visés pour {euros(K.pensionMensuelleNette)} de pension, soit {euros(e)} à trouver
-              par mois. Selon la méthode, il faut de l'ordre de {euros(capitalAmortissement(K.revenuCibleMensuelNet))}{" "}
+              entre le revenu visé et la pension. Dans notre exemple, on vise{" "}
+              {euros(K.revenuCibleMensuelNet)} avec {euros(K.pensionMensuelleNette)} de pension : il
+              manque {euros(e)} par mois. Selon la méthode, il faut de l'ordre de {euros(capitalAmortissement(K.revenuCibleMensuelNet))}{" "}
               (capital consommé sur {duree} ans) à {euros(capitalRente(K.revenuCibleMensuelNet, taux.min))}{" "}
-              (rente viagère à taux de conversion bas). Ces écarts ne sont pas des erreurs : chaque
-              méthode répond à une question différente.
+              (rente viagère à taux de conversion bas). L'écart est large parce que
+              chaque méthode finance autre chose : un revenu à vie, ou un revenu pendant une durée
+              fixée d'avance.
             </p>
           </div>
 
           <p>
-            « De combien ai-je besoin pour vivre correctement à la retraite ? » La question se pose
-            en général à quelques années du départ, quand le relevé de carrière donne enfin un
-            ordre de grandeur de la pension. Et la réponse n'est jamais un chiffre unique : elle
-            dépend de ce que l'on attend du capital, un revenu à vie, un revenu pendant un nombre
-            d'années donné, ou la préservation d'un patrimoine.
+            La question se pose en général à quelques années du départ, quand le relevé de carrière
+            permet enfin d'estimer la pension. Pour y répondre, il faut d'abord savoir ce que vous
+            attendez de ce capital : un revenu à vie, un revenu pendant un nombre d'années donné, ou
+            un patrimoine à préserver.
           </p>
           <p>
-            Prenons une situation illustrative et composite, qui ne correspond à aucun cas réel :
-            Marc, {K.ageDepart} ans, vise {euros(K.revenuCibleMensuelNet)} nets par mois. Son
-            estimation de pension, tous régimes confondus, s'élève à {euros(K.pensionMensuelleNette)}{" "}
-            nets par mois. L'écart de {euros(e)} par mois doit venir de son épargne. Cet article
-            montre comment le convertir en capital, selon trois approches, et pourquoi les
-            résultats diffèrent.
+            Prenons un exemple fictif. Marc, {K.ageDepart} ans, vise{" "}
+            {euros(K.revenuCibleMensuelNet)} nets par mois. Sa pension, tous régimes confondus, est
+            estimée à {euros(K.pensionMensuelleNette)} nets par mois. Son épargne doit donc fournir
+            les {euros(e)} mensuels qui manquent. Nous convertissons cette somme en capital de trois
+            façons.
           </p>
           <p>
-            Pour approfondir le choix entre revenu garanti à vie et retraits, voir{" "}
-            <a href="/guide/rente-viagere-ou-retraits-programmes">notre comparaison</a> ; pour le
-            détail de la règle des {regle4} % et de ses limites,{" "}
+            Si vous hésitez entre un revenu garanti à vie et des retraits, lisez{" "}
+            <a href="/guide/rente-viagere-ou-retraits-programmes">notre comparaison</a>. Pour le
+            détail de la règle des {regle4} % et de ses limites, voyez{" "}
             <a href="/guide/combien-retirer-par-mois-capital-retraite">
               notre guide sur le montant à retirer chaque mois
             </a>
@@ -140,12 +138,12 @@ export default function GuideCapitalCompleterPension() {
               <li><a href="#methode-rente">De quel capital a-t-on besoin pour une rente viagère ?</a></li>
               <li><a href="#methode-4">Que donne la règle des 4 % appliquée à l'écart ?</a></li>
               <li><a href="#methode-amortissement">Et si l'on consomme le capital sur la durée de la retraite ?</a></li>
-              <li><a href="#comparaison">Que retenir de ces trois méthodes ?</a></li>
+              <li><a href="#comparaison">Les trois méthodes comparées</a></li>
               <li><a href="#grille">Quel capital selon le revenu visé ?</a></li>
               <li><a href="#inflation">Comment l'inflation change-t-elle le calcul ?</a></li>
               <li><a href="#pension">D'où vient le montant de la pension ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Par où commencer</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
@@ -155,38 +153,35 @@ export default function GuideCapitalCompleterPension() {
             Le point de départ est une soustraction : écart mensuel = revenu mensuel visé − pension
             mensuelle estimée. Dans l'exemple : {euros(K.revenuCibleMensuelNet)} −{" "}
             {euros(K.pensionMensuelleNette)} = <strong>{euros(e)}</strong> par mois, soit{" "}
-            <strong>{euros(ea)}</strong> par an. Les deux montants doivent être comparés dans la même
-            unité (ici, des montants nets) et au même horizon.
+            <strong>{euros(ea)}</strong> par an. Comparez toujours deux montants de même nature (ici,
+            des montants nets) et à la même date.
           </p>
           <p>
-            Ce chiffre est le seul qui compte pour la suite : le capital sert à financer l'écart,
-            pas le revenu total. Une pension plus élevée de 100 € par mois réduit mécaniquement le
-            capital à constituer, ce qui explique l'intérêt de vérifier ses droits avant de
-            raisonner épargne.
+            Toute la suite part de ce chiffre, puisque le capital ne finance que l'écart. Une
+            pension plus élevée de 100 € par mois réduit la somme à réunir. Vérifiez donc
+            vos droits avant de calculer votre épargne.
           </p>
           <div className="note">
             <p>
               Hypothèses de l'exemple : revenu visé de {euros(K.revenuCibleMensuelNet)}, pension de{" "}
               {euros(K.pensionMensuelleNette)}, départ à {K.ageDepart} ans, horizon de {duree} ans
-              pour la méthode par amortissement. Ces montants sont illustratifs et ne s'appliquent
-              à aucun cas réel. Les calculs ignorent la fiscalité des retraits, les frais, et la
-              revalorisation de la pension.
+              pour la méthode par amortissement. Les calculs ignorent la fiscalité des retraits,
+              les frais et la revalorisation de la pension.
             </p>
           </div>
 
           <h2 id="methode-rente">De quel capital a-t-on besoin pour une rente viagère ?</h2>
           {/* À VÉRIFIER : fourchette DECUMULATION.tauxConversionRente65 (4 à 5,5 % à 65 ans sans réversion) ; le haut de fourchette paraît élevé pour les barèmes français actuels, à confronter à des barèmes d'assureurs. */}
           <p>
-            Première approche : convertir le capital en rente viagère, c'est-à-dire en revenu
-            versé à vie par un assureur. Le montant de la rente est égal au capital multiplié par un
-            taux de conversion, qui dépend de l'âge, des tables de mortalité, des taux d'intérêt et
+            Avec une rente viagère, vous cédez votre capital à un assureur, qui vous verse un revenu
+            à vie. Le montant de la rente est égal au capital multiplié par un taux de conversion, qui dépend de l'âge, des tables de mortalité, des taux d'intérêt et
             des options choisies (réversion, par exemple). À {K.ageDepart} ans, les barèmes
             observés se situent dans une fourchette indicative de {pct1(taux.min)} à {pct1(taux.max)}{" "}
             du capital par an, sans option de réversion.
           </p>
           <p>
-            On en déduit le capital nécessaire : capital = écart annuel × 100 ÷ taux de
-            conversion. Avec un écart de {euros(ea)} par an :
+            Le capital nécessaire se calcule donc ainsi : écart annuel × 100 ÷ taux de conversion.
+            Avec un écart de {euros(ea)} par an :
           </p>
           <div className="table-scroll">
             <table>
@@ -213,27 +208,26 @@ export default function GuideCapitalCompleterPension() {
             </table>
           </div>
           <p>
-            Cette méthode couvre le risque de longévité : la rente est versée aussi longtemps que
-            l'on vit. Elle a une contrepartie : le capital converti n'est plus disponible, et une
-            rente non indexée perd du pouvoir d'achat. Ces points sont détaillés dans{" "}
+            La rente est versée aussi longtemps que vous vivez : vous êtes protégé si votre retraite
+            dure plus longtemps que prévu. En échange, le capital converti n'est plus disponible, et une rente
+            non indexée perd du pouvoir d'achat. Nous détaillons ces défauts dans{" "}
             <a href="/guide/inconvenients-rente-viagere">les inconvénients de la rente viagère</a>.
-            Les taux ci-dessus sont des ordres de grandeur ; seuls les barèmes des assureurs
-            fournissent des chiffres engageants.
+            Les taux du tableau sont indicatifs ; seul le barème de votre assureur fait foi.
           </p>
 
           <h2 id="methode-4">Que donne la règle des 4 % appliquée à l'écart ?</h2>
           <p>
-            Deuxième approche : garder le capital investi et retirer chaque année un pourcentage
-            donné. Avec la règle des {regle4} %, issue d'études américaines (Bengen, 1994), le
-            capital se calcule ainsi : écart annuel ÷ {pct1(regle4)}. Ici : {euros(ea)} ÷{" "}
+            Vous pouvez aussi garder le capital investi et en retirer chaque année un pourcentage
+            donné. Avec la règle des {regle4} %, issue d'études américaines (Bengen, 1994), on
+            divise l'écart annuel par {pct1(regle4)}. Ici : {euros(ea)} ÷{" "}
             {pct1(regle4)} = <strong>{euros(capitalRegle4(K.revenuCibleMensuelNet))}</strong>.
           </p>
           <p>
-            On retrouve la logique inverse du tableau des taux : un taux de retrait plus bas exige
-            plus de capital. Mais cette règle est un repère, non une garantie : elle suppose une
-            allocation diversifiée, un horizon d'environ {RETRAIT_CAPITAL.horizonRegleAnnees} ans et
-            ne tient compte ni de la fiscalité ni du risque de séquence des rendements. Notre guide
-            sur{" "}
+            Comme pour la rente, un taux plus bas exige plus de capital. La règle ne garantit rien :
+            elle suppose un placement diversifié et un horizon
+            d'environ {RETRAIT_CAPITAL.horizonRegleAnnees} ans, et ne tient compte ni de la fiscalité
+            ni du risque de séquence des rendements (une forte baisse des marchés dans les premières
+            années de retrait). Notre guide sur{" "}
             <a href="/guide/combien-retirer-par-mois-capital-retraite">
               le montant à retirer chaque mois d'un capital
             </a>{" "}
@@ -242,10 +236,9 @@ export default function GuideCapitalCompleterPension() {
 
           <h2 id="methode-amortissement">Et si l'on consomme le capital sur la durée de la retraite ?</h2>
           <p>
-            Troisième approche : accepter de consommer le capital sur un nombre d'années donné.
-            C'est le calcul de l'amortissement d'un emprunt à l'envers : on cherche la somme dont
-            les retraits annuels, augmentés des intérêts de la partie non encore retirée, s'éteignent
-            exactement au bout de {duree} ans. Avec un rendement d'hypothèse de {pct1(rendement)} par
+            Dernière méthode : vous acceptez de consommer tout le capital sur un nombre d'années
+            donné. Le calcul ressemble à celui d'un emprunt, pris à l'envers. On cherche la somme
+            qui, retraits et intérêts compris, tombe à zéro au bout de {duree} ans. Avec un rendement d'hypothèse de {pct1(rendement)} par
             an et des retraits versés en fin d'année :
           </p>
           <p>
@@ -253,11 +246,11 @@ export default function GuideCapitalCompleterPension() {
             n = {duree}, soit ici <strong>{euros(capitalAmortissement(K.revenuCibleMensuelNet))}</strong>.
           </p>
           <p>
-            C'est le montant le plus faible des trois, parce que le capital s'épuise à la fin de
-            l'horizon choisi. Si l'on vit plus longtemps, ou si le rendement réel est inférieur à
-            l'hypothèse, il n'y a plus rien. À {K.ageDepart} ans, l'INSEE indique une espérance de
+            C'est le montant le plus faible des trois, parce qu'il ne reste rien à la fin de la
+            période. Si vous vivez plus longtemps, ou si le rendement réel est inférieur à
+            l'hypothèse, vous n'avez plus que votre pension. À {K.ageDepart} ans, l'INSEE indique une espérance de
             vie d'environ {DECUMULATION.esperanceVie65.hommes} ans pour les hommes et{" "}
-            {DECUMULATION.esperanceVie65.femmes} ans pour les femmes : ce sont des moyennes, et une
+            {DECUMULATION.esperanceVie65.femmes} ans pour les femmes. Ce sont des moyennes : une
             partie des retraités dépasse largement l'horizon de {duree} ans retenu ici.
           </p>
           <div className="note">
@@ -269,10 +262,10 @@ export default function GuideCapitalCompleterPension() {
             </p>
           </div>
 
-          <h2 id="comparaison">Que retenir de ces trois méthodes ?</h2>
+          <h2 id="comparaison">Les trois méthodes comparées</h2>
           <p>
-            Les trois méthodes ne mesurent pas la même chose. Pour le même écart de {euros(e)} par
-            mois :
+            Pour le même écart de {euros(e)} par mois, les trois méthodes ne financent pas la même
+            chose :
           </p>
           <div className="table-scroll">
             <table>
@@ -307,11 +300,11 @@ export default function GuideCapitalCompleterPension() {
             </table>
           </div>
           <p>
-            Le choix revient à arbitrer entre sécurité, transmission et capital mobilisé. Plus le
-            capital préservé est important (règle des {regle4} %), plus il faut en mettre de côté ;
-            plus on accepte de l'entamer, moins il en faut, mais plus on s'expose à l'épuiser. En
-            pratique, beaucoup de situations combinent ces approches, par exemple une rente pour
-            les dépenses courantes et un capital investi pour le reste : voir{" "}
+            Si votre priorité est de ne jamais manquer, regardez la rente. Pour garder un capital à
+            transmettre, il faut en réunir davantage au départ (règle des {regle4} %). Et si vous
+            acceptez de l'entamer, il en faut moins, mais vous risquez de l'épuiser. On peut aussi
+            combiner ces méthodes, par exemple une rente pour les dépenses courantes et un capital
+            investi pour le reste : voir{" "}
             <a href="/strategies/decumulation">notre page sur la décumulation</a>.
           </p>
 
@@ -349,14 +342,14 @@ export default function GuideCapitalCompleterPension() {
             Le capital croît proportionnellement à l'écart : passer d'un écart de {euros(ecartMensuel(K.revenusCiblesGrille[0]))}{" "}
             à {euros(rateMax)} par mois multiplie le capital nécessaire par{" "}
             {(rateMax / ecartMensuel(K.revenusCiblesGrille[0])).toLocaleString("fr-FR", { maximumFractionDigits: 1 })},
-            quelle que soit la méthode. Chaque tranche de revenu supplémentaire a un coût en capital
-            qu'il vaut mieux mesurer avant de fixer l'objectif.
+            quelle que soit la méthode. Regardez ce que coûte chaque tranche de revenu supplémentaire
+            avant de fixer votre objectif.
           </p>
 
           <h2 id="inflation">Comment l'inflation change-t-elle le calcul ?</h2>
           <p>
-            Les calculs précédents supposent un écart constant en euros. Or les prix évoluent. Avec
-            une inflation d'hypothèse de {pct1(inflation)} par an (objectif de la Banque centrale
+            Jusqu'ici, nous avons supposé un écart constant en euros, alors que les prix montent. Avec
+            une inflation supposée de {pct1(inflation)} par an (objectif de la Banque centrale
             européenne), un revenu complémentaire de {euros(e)} par mois a le pouvoir d'achat suivant
             en euros d'aujourd'hui :
           </p>
@@ -381,24 +374,22 @@ export default function GuideCapitalCompleterPension() {
             </table>
           </div>
           <p>
-            Maintenir le pouvoir d'achat suppose d'augmenter l'écart chaque année. En reprenant la
-            méthode par amortissement avec un écart revalorisé de {pct1(inflation)} par an, le
+            Pour garder le même niveau de vie, il faut donc retirer un peu plus chaque année. Avec la
+            méthode par amortissement et un écart revalorisé de {pct1(inflation)} par an, le
             capital nécessaire passe de {euros(capitalAmortissement(K.revenuCibleMensuelNet))} à{" "}
             <strong>{euros(capitalAmortissementIndexe(K.revenuCibleMensuelNet))}</strong>, soit{" "}
             {euros(capitalAmortissementIndexe(K.revenuCibleMensuelNet) - capitalAmortissement(K.revenuCibleMensuelNet))}{" "}
             de plus. La pension de base est en principe revalorisée, ce qui compense en partie la
             hausse des prix ; la règle de revalorisation des pensions complémentaires est fixée
-            par l'Agirc-Arrco, et celle des rentes viagères par le contrat. Ces règles sont à
-            vérifier. Le calcul présenté est un cas simple, qui n'intègre pas non plus la
-            fiscalité.
+            par l'Agirc-Arrco, et celle des rentes viagères par le contrat, à vérifier avant de signer.
+            Ce calcul n'intègre pas non plus la fiscalité.
           </p>
 
           <h2 id="pension">D'où vient le montant de la pension ?</h2>
           <p>
-            Tout ce qui précède repose sur un chiffre que le capital ne peut pas déterminer : la
-            pension. Elle vient des caisses de retraite, régime de base et complémentaire, et se
-            lit sur votre relevé de carrière et vos estimations officielles, pas sur un simulateur
-            d'épargne. Une erreur de 200 € par mois sur la pension déplace le capital cible de
+            Tout le calcul repose sur la pension. Elle est versée par vos caisses de retraite, de base
+            et complémentaire. Pour l'estimer, partez de votre relevé de carrière et des estimations
+            officielles, car un simulateur d'épargne ne connaît pas vos droits. Une erreur de 200 € par mois sur la pension déplace le capital cible de
             plusieurs dizaines de milliers d'euros.
           </p>
           <p>
@@ -410,24 +401,24 @@ export default function GuideCapitalCompleterPension() {
             <a href="/guide/retraite-complementaire-agirc-arrco-cadres-calcul">
               la retraite complémentaire Agirc-Arrco
             </a>
-            . Les montants de l'exemple (pension de {euros(K.pensionMensuelleNette)}) sont fictifs.
+            .
           </p>
           <p>
-            Une fois l'écart connu, le capital peut provenir de plusieurs enveloppes :{" "}
+            Une fois l'écart connu, le capital peut venir de plusieurs placements :{" "}
             <a href="/strategies/per">PER</a>,{" "}
             <a href="/strategies/assurance-vie-retraite">assurance-vie</a> ou{" "}
-            <a href="/strategies/pea-retraite">PEA</a>. L'ordre dans lequel on les mobilise pèse
-            sur le revenu net : voir{" "}
+            <a href="/strategies/pea-retraite">PEA</a>. L'ordre dans lequel vous les videz change
+            l'impôt à payer, donc le revenu qu'il vous reste : voir{" "}
             <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a>.
           </p>
 
           <h2 id="faq">Questions fréquentes</h2>
           <h3>De quel capital ai-je besoin pour avoir 500 € de plus par mois à la retraite ?</h3>
           <p>
-            Pour un complément de 500 € par mois, soit {euros(COMPLEMENT_FAQ * 12)} par an, il faut le diviser par le
-            taux retenu : avec la règle des {regle4} %, {euros((COMPLEMENT_FAQ * 12 * 100) / regle4)} ; avec une
-            rente viagère au taux de {pct1(taux.defaut)}, {euros((COMPLEMENT_FAQ * 12 * 100) / taux.defaut)}. Ces
-            chiffres sont des ordres de grandeur, avant fiscalité.
+            Environ {euros((COMPLEMENT_FAQ * 12 * 100) / regle4)} avec la règle des {regle4} %, ou{" "}
+            {euros((COMPLEMENT_FAQ * 12 * 100) / taux.defaut)} avec une rente viagère au taux
+            de {pct1(taux.defaut)}, avant fiscalité. On divise le complément annuel,{" "}
+            {euros(COMPLEMENT_FAQ * 12)} pour 500 € par mois, par le taux retenu.
           </p>
           <h3>Quel capital pour compléter une pension de 1 800 € à la retraite ?</h3>
           <p>
@@ -439,15 +430,15 @@ export default function GuideCapitalCompleterPension() {
           </p>
           <h3>Quel revenu faut-il pour vivre correctement à la retraite ?</h3>
           <p>
-            Il n'existe pas de montant type : le niveau de vie souhaité, le logement (propriétaire
-            ou locataire), la santé et la situation familiale changent tout. Mieux vaut partir de
-            ses dépenses réelles que d'un pourcentage du dernier salaire.
+            Partez de vos dépenses réelles plutôt que d'un pourcentage du dernier salaire. Le montant
+            varie surtout avec le niveau de vie souhaité, le logement (propriétaire ou locataire), la
+            santé et la situation familiale.
           </p>
           <h3>Vaut-il mieux une rente ou garder son capital ?</h3>
           <p>
-            Cela dépend de ce que l'on cherche à couvrir : la rente protège de la longévité mais
-            immobilise le capital ; garder le capital préserve la souplesse et la transmission mais
-            expose aux marchés. Voir{" "}
+            La rente convient si vous craignez surtout de vivre plus longtemps que votre épargne, mais
+            elle immobilise le capital. Gardez plutôt le capital si vous tenez à en disposer et à le
+            transmettre, en acceptant de rester exposé aux marchés. Voir{" "}
             <a href="/guide/rente-viagere-ou-retraits-programmes">
               la comparaison entre rente et retraits programmés
             </a>
@@ -455,21 +446,21 @@ export default function GuideCapitalCompleterPension() {
           </p>
           <h3>Le capital doit-il durer jusqu'à quel âge ?</h3>
           <p>
-            L'horizon de planification est un choix. Notre exemple retient {duree} ans, soit jusqu'à{" "}
+            C'est à vous de fixer la durée. Notre exemple retient {duree} ans, soit jusqu'à{" "}
             {K.ageDepart + duree} ans. L'espérance de vie moyenne à {K.ageDepart} ans est inférieure,
-            mais une partie des retraités vivra plus longtemps : un horizon trop court est le
-            risque principal de la méthode par amortissement.
+            mais une partie des retraités vivra plus longtemps. Choisir une durée trop courte est
+            le risque principal de la méthode par amortissement.
           </p>
           <h3>Pourquoi les trois méthodes donnent-elles des résultats si différents ?</h3>
           <p>
-            Parce qu'elles répondent à des questions différentes : un revenu à vie sans capital
-            restant, un revenu avec capital largement préservé, ou un revenu pendant un nombre
-            d'années donné avec capital épuisé à la fin.
+            Parce qu'elles ne financent pas la même chose. La rente donne un revenu à vie, sans
+            capital restant. La règle des {regle4} % préserve une grande partie du capital.
+            L'amortissement verse un revenu pendant un nombre d'années donné, puis le capital est épuisé.
           </p>
           <h3>Ces calculs tiennent-ils compte des impôts ?</h3>
           <p>
-            Non. Les montants sont bruts de fiscalité et de frais. L'imposition des retraits dépend
-            de l'enveloppe : voir par exemple{" "}
+            Non. Les montants sont calculés avant impôts et avant frais. L'imposition des retraits
+            change d'un placement à l'autre : voir par exemple{" "}
             <a href="/guide/fiscalite-sortie-per">la fiscalité de sortie du PER</a> et{" "}
             <a href="/guide/rachat-partiel-assurance-vie-imposition">le rachat partiel d'assurance-vie</a>.
           </p>
@@ -480,25 +471,18 @@ export default function GuideCapitalCompleterPension() {
             <a href="/guide/cumul-emploi-retraite-comment-ca-marche">notre guide dédié</a>.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Par où commencer</h2>
           <p>
-            Pour compléter une pension, le capital à constituer découle d'un écart de revenu, pas
-            d'un montant « magique ». Sur le même écart de {euros(e)} par mois, nos trois méthodes
-            donnent des capitaux allant d'environ {euros(capitalAmortissement(K.revenuCibleMensuelNet))} à{" "}
-            {euros(capitalRente(K.revenuCibleMensuelNet, taux.min))} : la différence mesure ce que
-            l'on demande au capital (durée, indexation, capital laissé à la fin).
+            Faites d'abord vérifier votre pension auprès des caisses. Choisissez ensuite combien
+            d'années le capital doit durer et si vous voulez en laisser une partie : ces deux
+            réponses désignent la méthode de calcul. Refaites enfin le calcul avec un rendement
+            prudent et de l'inflation, pour voir si votre projet tient encore.
           </p>
           <p>
-            Trois réflexes éviteront les mauvaises surprises : partir d'une pension vérifiée auprès
-            des caisses, choisir l'horizon et le degré de sécurité avant de choisir la formule, et
-            tester le résultat avec une hypothèse de rendement prudente et de l'inflation.
-          </p>
-          <p>
-            Pour obtenir un premier ordre de grandeur de votre propre pension et de l'écart avec
-            votre revenu visé, utilisez notre <a href="/simulateur-retraite">simulateur de retraite</a>.
-            Pour replacer ce capital dans l'ensemble de votre patrimoine, le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet de poser le
-            cadre, relevé de carrière en main.
+            Notre <a href="/simulateur-retraite">simulateur de retraite</a> donne une première idée de
+            votre pension et de l'écart avec le revenu que vous visez. Si vous préférez en parler,
+            réservez un <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> et
+            préparez votre relevé de carrière.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
@@ -535,13 +519,13 @@ export default function GuideCapitalCompleterPension() {
             </p>
           </div>
           <p>
-            Pour prolonger cette lecture : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a> et l'<a href="/salaries">espace salariés</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+            À lire aussi : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a> et l'<a href="/salaries">espace salariés</a>.
           </p>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Un capital cible se calcule à partir d'une pension vérifiée, pas d'un chiffre au hasard." />
+      <CtaBanner title="Quel capital vous faudra-t-il pour compléter votre pension ?" />
     </>
   );
 }

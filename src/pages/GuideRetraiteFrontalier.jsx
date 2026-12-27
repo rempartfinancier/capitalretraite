@@ -59,12 +59,12 @@ export default function GuideRetraiteFrontalier() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · Carrière en plusieurs pays</span>
+          <span className="eyebrow">Guide</span>
           <h1>Retraite de frontalier : demander ses pensions en France, Suisse, Luxembourg ou Belgique</h1>
           <p className="sub">
-            Où déposer sa demande, comment les périodes se totalisent, qui verse quoi et ce qu'il
-            faut vérifier côté impôts et prélèvements quand la carrière s'est partagée entre
-            plusieurs pays. Mis à jour le {F.maj}.
+            Où déposer votre demande, comment vos périodes s'additionnent, qui vous paiera et ce qu'il
+            faut vérifier sur les impôts quand vous avez travaillé dans plusieurs pays. Mis à jour
+            le {F.maj}.
           </p>
         </div>
       </section>
@@ -73,12 +73,11 @@ export default function GuideRetraiteFrontalier() {
           <div className="resume-executif">
             <p>
               <strong>L'essentiel :</strong> entre pays de l'Union européenne, et en pratique avec la
-              Suisse, les règles européennes de coordination permettent de ne déposer qu'une demande :
-              auprès de l'organisme du pays de résidence ou de celui où l'on a travaillé en dernier
-              lieu. Les périodes sont totalisées pour ouvrir le droit, chaque pays calcule sa part
-              au prorata de la durée accomplie chez lui et verse sa propre pension. Ce guide fixe
-              la méthode et les limites ; les situations frontalières sont variées et chaque cas se
-              confirme auprès de sa caisse.
+              Suisse, les règles européennes de coordination permettent de ne déposer qu'une demande,
+              auprès de l'organisme du pays de résidence ou de celui où vous avez travaillé en
+              dernier lieu. Les périodes sont additionnées pour ouvrir le droit. Chaque pays calcule
+              ensuite sa part au prorata de la durée accomplie chez lui et verse sa propre pension.
+              Faites confirmer votre cas par votre caisse avant de déposer.
             </p>
           </div>
 
@@ -97,40 +96,37 @@ export default function GuideRetraiteFrontalier() {
               <li><a href="#limites">Ce que ce guide ne couvre pas</a></li>
               <li><a href="#quand">Quand attendre, quand déposer</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Et après la demande ?</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Imaginons Julien, 62 ans, qui habite en Alsace et a travaillé quinze ans en Suisse
-            après vingt ans en France (cas composite, sans lien avec une situation réelle). Il se
-            demande à qui s'adresser, s'il doit déposer plusieurs dossiers et si ses années
-            suisses compteront pour atteindre le taux plein en France. Il craint surtout de
-            rater une pension faute d'avoir frappé à la bonne porte.
+            Prenons Julien, 62 ans, qui habite en Alsace et a travaillé quinze ans en Suisse après
+            vingt ans en France (exemple fictif). Il se demande à qui s'adresser, s'il doit déposer
+            plusieurs dossiers et si ses années suisses compteront pour atteindre le taux plein en
+            France.
           </p>
           <p>
-            Ce guide s'adresse aux personnes ayant cotisé en France et dans un pays voisin
-            (Suisse, Luxembourg, Belgique, Allemagne). Il ne traite pas du calcul d'une pension
-            française seule (voir{" "}
-            <a href="/guide/estimer-sa-pension-retraite-taux-de-remplacement">l'estimation de la pension</a>)
-            ni du calendrier général de la demande (voir{" "}
-            <a href="/guide/demande-de-retraite-demarches-calendrier">démarches et calendrier</a>).
-            Si vous quittez la France pour vivre dans un autre pays, notre guide sur{" "}
-            <a href="/guide/retraite-a-l-etranger-pension-impot-demarches">la retraite à l'étranger</a>{" "}
-            complète celui-ci.
+            Ce guide s'adresse à ceux qui ont cotisé en France et dans un pays voisin (Suisse,
+            Luxembourg, Belgique, Allemagne). Pour le calcul d'une pension française seule, voyez{" "}
+            <a href="/guide/estimer-sa-pension-retraite-taux-de-remplacement">l'estimation de la pension</a> ;
+            pour les dates à respecter,{" "}
+            <a href="/guide/demande-de-retraite-demarches-calendrier">démarches et calendrier</a>. Si
+            vous quittez la France pour vivre dans un autre pays, lisez aussi{" "}
+            <a href="/guide/retraite-a-l-etranger-pension-impot-demarches">la retraite à l'étranger</a>.
           </p>
 
           <h2 id="information">Comment savoir ce que l'on a acquis dans chaque pays ?</h2>
           <p>
-            Commencez par un inventaire. Côté France, le compte retraite sur{" "}
+            Pour la France, le compte retraite sur{" "}
             <a href="https://www.info-retraite.fr" target="_blank" rel="noopener noreferrer">info-retraite.fr</a>{" "}
             donne le relevé de carrière (voir{" "}
             <a href="/guide/verifier-releve-de-carriere-retraite">comment le vérifier</a>) ; le portail
-            propose aussi des informations adaptées aux parcours internationaux. Côté étranger,
-            adressez-vous à l'organisme de pension de chaque pays pour obtenir un relevé de vos
-            périodes d'assurance. Gardez vos anciens certificats de salaire et contrats : ils
-            servent de preuves si une période manque.
+            propose aussi des informations adaptées aux parcours internationaux. Pour l'étranger,
+            demandez à l'organisme de pension de chaque pays un relevé de vos périodes d'assurance.
+            Gardez vos anciens certificats de salaire et contrats, qui servent de preuves si une
+            période manque.
           </p>
 
           <h2 id="etapes">Comment demander sa retraite quand on a travaillé dans plusieurs pays ?</h2>
@@ -207,8 +203,8 @@ export default function GuideRetraiteFrontalier() {
             </table>
           </div>
           <p>
-            Ces règles changent selon les situations ; confirmez avec la caisse avant de
-            déposer, et conservez un accusé de réception.
+            Demandez à la caisse de vous confirmer le bon interlocuteur avant de déposer, et conservez
+            un accusé de réception.
           </p>
 
           <h2 id="totalisation">Comment fonctionnent la totalisation et le prorata ?</h2>
@@ -219,8 +215,8 @@ export default function GuideRetraiteFrontalier() {
             <strong>prorata</strong> : chaque pays détermine un montant théorique, comme si toute la
             carrière y avait été accomplie, puis applique la proportion de la durée réellement
             effectuée chez lui. Il compare ce résultat à sa pension nationale et verse le plus
-            élevé (Your Europe). Chaque pays paie donc sa part : la totalisation ouvre le droit,
-            elle ne fait pas payer l'autre pays à votre place.
+            élevé (Your Europe). La totalisation sert donc à ouvrir le droit ; elle n'augmente pas la part
+            que chaque pays doit payer.
           </p>
 
           <h2 id="suisse">Et la Suisse ?</h2>
@@ -234,25 +230,24 @@ export default function GuideRetraiteFrontalier() {
             caisse suisse compétente) sont à confirmer avec la caisse.
           </p>
           <p>
-            Attention : la prévoyance professionnelle suisse (deuxième pilier) et l'épargne
-            individuelle suisse (troisième pilier) suivent des règles propres, différentes de celles de
-            la pension de base ; elles ne sont pas traitées ici. Renseignez-vous auprès de
-            l'institution concernée.
+            La prévoyance professionnelle suisse (deuxième pilier) et l'épargne individuelle suisse
+            (troisième pilier) suivent d'autres règles que la pension de base. Nous ne les traitons
+            pas ici : renseignez-vous auprès de l'institution concernée.
           </p>
 
           <h2 id="impots">Quels impôts et prélèvements sur des pensions de plusieurs pays ?</h2>
           <p>
-            C'est le point le plus variable. La résidence fiscale et la convention fiscale entre la
-            France et l'autre pays déterminent où une pension est imposée et comment éviter la double
-            imposition ; les pensions privées et publiques n'y sont pas toujours traitées de la même
+            La réponse change d'un pays à l'autre. Votre résidence fiscale et la convention fiscale
+            entre la France et l'autre pays déterminent où une pension est imposée et comment éviter
+            la double imposition ; les pensions privées et publiques n'y sont pas toujours traitées de la même
             façon. Cleiss et l'administration fiscale publient des informations par pays. Les
             prélèvements sociaux appliqués aux pensions étrangères d'un résident français, ou à la pension
             française d'un résident à l'étranger, dépendent de votre protection sociale :
             consultez votre caisse d'assurance maladie et votre centre des impôts.
           </p>
           <p>
-            Dans tous les cas, déclarez vos pensions étrangères dans votre déclaration de revenus
-            quand la règle l'exige, et conservez les attestations de chaque organisme.
+            Déclarez vos pensions étrangères dans votre déclaration de revenus quand la règle l'exige,
+            et conservez les attestations de chaque organisme.
           </p>
 
           <h2 id="documents">Quels documents préparer, quels délais ?</h2>
@@ -264,18 +259,17 @@ export default function GuideRetraiteFrontalier() {
             <li>Certificat d'existence annuel pour les pays qui le demandent.</li>
           </ul>
           <p>
-            Côté délais, la seule recommandation chiffrée est de contacter la caisse compétente
-            environ {delaiContact} mois avant la date souhaitée. En pratique, plusieurs pays instruisent
-            le dossier avec leurs propres délais : prévoyez de la trésorerie, car la première
-            pension de chacun peut arriver à des dates différentes.
+            Contactez la caisse compétente environ {delaiContact} mois avant la date souhaitée : c'est
+            la seule recommandation chiffrée. Chaque pays instruit ensuite le dossier à son rythme.
+            Gardez une réserve d'argent, car les premières pensions peuvent arriver à des dates
+            différentes.
           </p>
 
           <h2 id="exemple">Exemple chiffré</h2>
           <div className="note">
             <p>
-              Hypothèses d'illustration, sans lien avec un cas réel. Le calcul réel est plus
-              complexe (comparaison avec la pension nationale, règles propres à chaque pays) :
-              ce n'est ni une prévision ni un conseil personnalisé.
+              Exemple fictif et simplifié. Le calcul réel est plus complexe (comparaison avec la
+              pension nationale, règles propres à chaque pays).
             </p>
           </div>
           <p>
@@ -317,11 +311,10 @@ export default function GuideRetraiteFrontalier() {
             </table>
           </div>
           <p>
-            Ce que montre l'exemple : sans totalisation, chaque pays n'aurait vu que sa part de
-            carrière, avec le risque de ne pas atteindre la durée minimale ; avec elle, les
-            périodes s'additionnent pour ouvrir le droit, mais le montant versé par chacun reste
-            proportionnel à ce qu'il a effectivement couvert. Montants bruts, avant impôts et
-            prélèvements éventuels.
+            Sans totalisation, chaque pays n'aurait vu que sa part de carrière, et Julien aurait pu ne
+            pas atteindre la durée minimale. Avec elle, les périodes s'additionnent pour ouvrir le
+            droit, mais chacun ne paie qu'en proportion de la durée accomplie chez lui. Les montants
+            sont bruts, avant impôts et prélèvements éventuels.
           </p>
 
           <h2 id="pieges">Quels pièges éviter ?</h2>
@@ -343,8 +336,8 @@ export default function GuideRetraiteFrontalier() {
               maladie.
             </li>
             <li>
-              <strong>Ne pas prévoir de trésorerie</strong> : plusieurs pays, plusieurs calendriers de
-              paiement.
+              <strong>Ne pas prévoir de réserve d'argent</strong> : chaque pays paie selon son propre
+              calendrier.
             </li>
             <li>
               <strong>Ignorer le certificat d'existence</strong> demandé par certaines caisses.
@@ -353,8 +346,8 @@ export default function GuideRetraiteFrontalier() {
 
           <h2 id="limites">Ce que ce guide ne couvre pas</h2>
           <p>
-            Pays par pays, les montants, les âges de départ, les formulaires et la fiscalité
-            changent. Ce guide ne couvre ni les régimes spéciaux, ni le calcul détaillé des
+            Les montants, les âges de départ, les formulaires et la fiscalité changent d'un pays à
+            l'autre. Ce guide ne couvre ni les régimes spéciaux, ni le calcul détaillé des
             pensions étrangères, ni la protection sociale du frontalier retraité (couverture
             maladie, droit d'option selon les pays), ni les cas hors Europe. Pour votre dossier :
             Info Retraite, votre caisse, le Cleiss, l'organisme étranger et, pour l'impôt,
@@ -366,8 +359,8 @@ export default function GuideRetraiteFrontalier() {
             <table>
               <thead>
                 <tr>
-                  <th>Ça vaut le coup de déposer quand…</th>
-                  <th>À différer quand…</th>
+                  <th>Vous pouvez déposer si…</th>
+                  <th>Attendez encore si…</th>
                 </tr>
               </thead>
               <tbody>
@@ -423,8 +416,8 @@ export default function GuideRetraiteFrontalier() {
 
           <h3>Quels impôts sur la retraite d'un frontalier ?</h3>
           <p>
-            Cela dépend de la résidence fiscale et de la convention fiscale applicable. Faites
-            confirmer votre cas par l'administration fiscale.
+            Votre résidence fiscale et la convention signée entre les deux pays déterminent où chaque
+            pension est imposée. Faites confirmer votre cas par l'administration fiscale.
           </p>
 
           <h3>La CSG s'applique-t-elle aux pensions de frontaliers ?</h3>
@@ -446,23 +439,22 @@ export default function GuideRetraiteFrontalier() {
             résidence. Demandez les conditions à votre institution de prévoyance avant de décider.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Et après la demande ?</h2>
           <p>
-            Une carrière en France et dans un pays voisin se traite en une démarche, mais avec
-            plusieurs interlocuteurs et plusieurs pensions. Les trois réflexes utiles : dresser
-            l'inventaire de ses périodes, identifier l'organisme de dépôt, et ne pas considérer le
-            montant total sans l'impôt et les prélèvements qui s'y appliqueront.
-          </p>
-          <p>
-            Pour situer le total que ces pensions peuvent représenter face à vos dépenses, le{" "}
+            Additionnez les pensions attendues de chaque pays, retirez l'impôt et les prélèvements, puis
+            comparez le résultat à vos dépenses. Le{" "}
             <a href="/simulateur-retraite">simulateur de retraite</a> et notre{" "}
             <a href="/guide/preparer-sa-retraite-guide-complet">guide complet pour préparer sa retraite</a>{" "}
-            posent les bases. Le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>{" "}
-            permet d'articuler ces pensions avec votre épargne. Si un capital doit compléter ces
-            pensions, voir <a href="/retraite-par-capitalisation">la retraite par
-            capitalisation</a> ; selon votre statut, des repères figurent aussi dans{" "}
+            vous aideront à faire ce calcul.
+          </p>
+          <p>
+            S'il manque un complément, voyez <a href="/retraite-par-capitalisation">la retraite par
+            capitalisation</a> et, selon votre statut,{" "}
             <a href="/salaries">l'espace salariés</a>, <a href="/independants">l'espace
             indépendants</a> ou <a href="/professions-liberales">l'espace professions libérales</a>.
+            Vous pouvez aussi réserver un{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> pour regarder avec nous
+            ce que votre épargne peut ajouter à ces pensions.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
@@ -501,7 +493,7 @@ export default function GuideRetraiteFrontalier() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Plusieurs pays, plusieurs pensions : vérifions ce que votre épargne doit compléter." />
+      <CtaBanner title="Vos pensions de plusieurs pays suffiront-elles ? Faisons le calcul ensemble." />
     </>
   );
 }

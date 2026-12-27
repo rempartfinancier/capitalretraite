@@ -31,7 +31,7 @@ export const CALC = {
 export const FAQ = [
   {
     q: "À partir de quel âge faut-il sécuriser son capital retraite ?",
-    a: "Il n'existe pas d'âge réglementaire : tout dépend de l'horizon et de l'importance du capital dans votre revenu futur. Les méthodes de glissement progressif commencent souvent plusieurs années avant le départ et réduisent la part en actions par étapes. Commencer trop tôt coûte du rendement, trop tard laisse exposé au risque de séquence.",
+    a: "Aucun âge n'est fixé. Les méthodes de glissement progressif commencent souvent plusieurs années avant le départ et réduisent la part en actions par étapes. Anticipez davantage si votre capital doit fournir une grande partie de vos revenus. Commencer trop tôt coûte du rendement ; trop tard, vous restez exposé à une baisse juste avant les retraits.",
   },
   {
     q: "Qu'est-ce que le glissement progressif de l'épargne retraite ?",
@@ -43,18 +43,18 @@ export const FAQ = [
   },
   {
     q: "Tout mettre en fonds en euros juste avant le départ est-il une bonne idée ?",
-    a: `Cela supprime le risque de marché sur cette poche, mais pas les autres risques : l'inflation grignote le pouvoir d'achat (${pct(INFL)} sur un an en novembre 2026, résultat provisoire de l'INSEE), le rendement futur n'est pas connu (${pct(V7_PROTEGER.fondsEurosRendement2025)} en 2025, jamais un taux futur) et la garantie du capital dépend de l'assureur et de ses limites.`,
+    a: `Cela supprime le risque de marché sur cette poche, mais pas les autres risques : l'inflation grignote le pouvoir d'achat (${pct(INFL)} sur un an en novembre 2026, résultat provisoire de l'INSEE), le rendement futur n'est pas connu (${pct(V7_PROTEGER.fondsEurosRendement2025)} en 2025) et la garantie du capital dépend de l'assureur et de ses limites.`,
   },
   {
     q: "Que faire si les marchés baissent juste avant la retraite ?",
-    a: `Il n'existe pas de réponse unique. Les approches couramment décrites consistent à relire le plan prévu à l'avance, à puiser dans une réserve plutôt qu'à vendre à bas prix, ou à réduire temporairement les retraits si le budget le permet. Reporter le départ ou recourir au cumul emploi-retraite sont d'autres options, sous conditions. Le détail chiffré est dans notre guide sur le krach juste avant la retraite.`,
+    a: `Évitez de tout vendre dans l'urgence. Relisez le plan prévu à l'avance, puisez dans votre réserve si vous en avez une, ou réduisez temporairement les retraits si votre budget le permet. Vous pouvez aussi reporter le départ ou cumuler emploi et retraite, sous conditions. Notre guide sur le krach juste avant la retraite donne les chiffres.`,
   },
   {
     q: "Combien d'années de retraits faut-il mettre de côté ?",
-    a: `Il n'y a pas de règle officielle. Les approches de réserve couvrent souvent de ${V6_KRACH.anneesReserveGrille[0]} à ${V6_KRACH.anneesReserveGrille[V6_KRACH.anneesReserveGrille.length - 1]} années de retraits sur un support stable. Pour ${euros(RETRAIT_CAPITAL.retraitAnnuelSequence)} par an, cela représente de ${euros(RETRAIT_CAPITAL.retraitAnnuelSequence * V6_KRACH.anneesReserveGrille[0])} à ${euros(RETRAIT_CAPITAL.retraitAnnuelSequence * V6_KRACH.anneesReserveGrille[V6_KRACH.anneesReserveGrille.length - 1])}, au prix d'un capital moins exposé.`,
+    a: `Il n'y a pas de règle officielle. Les approches de réserve couvrent souvent de ${V6_KRACH.anneesReserveGrille[0]} à ${V6_KRACH.anneesReserveGrille[V6_KRACH.anneesReserveGrille.length - 1]} années de retraits sur un support stable. À raison de ${euros(RETRAIT_CAPITAL.retraitAnnuelSequence)} par an, il faut donc de ${euros(RETRAIT_CAPITAL.retraitAnnuelSequence * V6_KRACH.anneesReserveGrille[0])} à ${euros(RETRAIT_CAPITAL.retraitAnnuelSequence * V6_KRACH.anneesReserveGrille[V6_KRACH.anneesReserveGrille.length - 1])}, au prix d'un capital moins exposé.`,
   },
   {
     q: "Sécuriser son capital protège-t-il de l'inflation ?",
-    a: `Non, pas automatiquement. Un capital placé sur des supports très prudents peut perdre du pouvoir d'achat si leur rendement reste inférieur à l'inflation. À titre d'illustration, ${euros(E.capital)} gardés ${CALC.HORIZON} ans avec ${pct(INFL)} d'inflation annuelle constante ne pèsent plus que ${euros(CALC.valeurInflation)} d'aujourd'hui. Sécuriser réduit un risque et en laisse un autre.`,
+    a: `Non. Un capital placé sur des supports très prudents peut perdre du pouvoir d'achat si leur rendement reste inférieur à l'inflation. Par exemple, ${euros(E.capital)} gardés ${CALC.HORIZON} ans avec ${pct(INFL)} d'inflation annuelle constante ne pèsent plus que ${euros(CALC.valeurInflation)} d'aujourd'hui.`,
   },
 ];

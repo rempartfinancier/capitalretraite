@@ -64,12 +64,12 @@ export default function GuideCumulEmploiRetraiteDemarches() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · Cumul emploi-retraite</span>
+          <span className="eyebrow">Cumul emploi-retraite</span>
           <h1>Cumul emploi-retraite : démarches et déclarations pas à pas</h1>
           <p className="sub">
-            Quelles conditions remplir avant de reprendre une activité, que déclarer, à qui, dans
-            quel délai, et ce qui change pour les pensions prenant effet à partir de 2027. Mis à
-            jour le {C.maj}.
+            Ce qu'il faut vérifier avant de reprendre une activité, ce qu'il faut déclarer, à qui et
+            dans quel délai. Avec les règles propres aux pensions prenant effet à partir de 2027.
+            Mis à jour en {C.maj}.
           </p>
         </div>
       </section>
@@ -99,46 +99,45 @@ export default function GuideCumulEmploiRetraiteDemarches() {
               <li><a href="#pieges">Quels pièges éviter ?</a></li>
               <li><a href="#quand">Cumul, retraite progressive ou arrêt complet : comment choisir ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Avant d'accepter</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Imaginons Marc, 63 ans, ancien responsable logistique, retraité depuis quelques mois
-            (cas composite, sans lien avec une situation réelle). Son ancienne entreprise lui
-            propose de revenir deux jours par semaine. Il se demande s'il peut accepter tout de
-            suite, ce qu'il doit déclarer et si sa pension va baisser. Il craint surtout une
-            suspension de pension pour un oubli de déclaration.
+            Prenons un cas inventé, celui de Marc, 63 ans, ancien responsable logistique, retraité
+            depuis quelques mois. Son ancienne entreprise lui propose de revenir deux jours par
+            semaine. Peut-il accepter tout de suite ? Que doit-il déclarer, et sa pension va-t-elle
+            baisser ? Il craint surtout qu'on la lui suspende pour un oubli de déclaration.
           </p>
           <p>
             Notre guide sur <a href="/guide/cumul-emploi-retraite-comment-ca-marche">le cumul emploi-retraite : comment ça marche</a>{" "}
-            explique la logique et les limites du dispositif, et celui sur{" "}
+            explique le principe et les limites du dispositif, et celui sur{" "}
             <a href="/guide/retraite-progressive-ou-cumul-emploi-retraite">la retraite progressive ou le cumul</a>{" "}
-            compare les deux formules. Ce guide-ci prend l'angle inverse : une fois la décision
-            prise, quelles formalités accomplir dans quel ordre. Il vise les salariés du régime
-            général ; les autres régimes ont leurs propres modalités.
+            compare les deux formules. Ici, nous partons du moment où votre décision est prise :
+            quelles formalités accomplir, et dans quel ordre. Ce guide s'adresse aux salariés du
+            régime général ; les autres régimes ont leurs propres modalités.
           </p>
 
           <h2 id="conditions">Quelles conditions remplir avant de reprendre une activité ?</h2>
           <p>
-            La condition commune est d'avoir demandé et obtenu toutes les pensions de base et
-            complémentaires, françaises et étrangères, auxquelles on a droit à l'âge de reprise
-            (fiche F13243). Concrètement, avant de signer un contrat :
+            Dans tous les cas, il faut avoir demandé et obtenu toutes les pensions de base et
+            complémentaires, françaises et étrangères, auxquelles vous avez droit à l'âge de la
+            reprise (fiche F13243). Avant de signer un contrat, assurez-vous de trois points :
           </p>
           <ul>
             <li>
               Votre dossier de <a href="/guide/demande-de-retraite-demarches-calendrier">demande de retraite</a>{" "}
-              est déposé auprès de tous vos régimes : un régime oublié suspend la pension de
+              est déposé auprès de tous vos régimes. Un régime oublié suspend la pension de
               base dans les cas concernés.
             </li>
             <li>
               Vous savez si vous relevez du cumul <strong>intégral</strong> (sans plafond de
-              revenus) ou du cumul <strong>plafonné</strong>, car les règles sont différentes.
+              revenus) ou du cumul <strong>plafonné</strong>.
             </li>
             <li>
-              Vous connaissez la date d'effet de votre pension : elle détermine le régime de
-              cumul applicable (avant ou à partir du 1er janvier 2027).
+              Vous connaissez la date d'effet de votre pension. Les règles de cumul ne sont pas les
+              mêmes avant le 1er janvier 2027 et à partir de cette date.
             </li>
           </ul>
 
@@ -150,7 +149,7 @@ export default function GuideCumulEmploiRetraiteDemarches() {
               et contrôlez qu'aucune n'a été oubliée.
             </li>
             <li>
-              <strong>Qualifier sa situation.</strong> Pour une pension prenant effet avant 2027 :
+              <strong>Savoir quelle règle s'applique.</strong> Pour une pension prenant effet avant 2027 :
               taux plein entre 62 et 67 ans (ou à 67 ans et plus) pour le cumul intégral, ou
               activité librement cumulable ; sinon, cumul plafonné. Pour 2027 et après :
               activité librement autorisée, ou règle des {euros(seuil2027)} par an entre l'âge légal
@@ -169,7 +168,7 @@ export default function GuideCumulEmploiRetraiteDemarches() {
               cumul intégral, revenus et bulletins de paie pour le cumul plafonné.
             </li>
             <li>
-              <strong>Signaler tout changement de revenus</strong> : le plafond est contrôlé en
+              <strong>Signaler tout changement de revenus.</strong> Le plafond est contrôlé en
               continu, et une variation peut déclencher une retenue.
             </li>
             <li>
@@ -180,13 +179,12 @@ export default function GuideCumulEmploiRetraiteDemarches() {
 
           <h2 id="employeur">Peut-on reprendre chez son dernier employeur ?</h2>
           <p>
-            Chez un employeur différent, la reprise est possible dès la retraite ou à tout
-            moment. Chez le dernier employeur, elle n'est possible sans conséquence que{" "}
-            {delaiEmployeur} mois après la fin du contrat précédant la retraite. Une reprise plus
-            tôt expose à la suspension de la pension de base, du 1er jour du mois de reprise
-            jusqu'au dernier jour du mois de cessation, sans dépasser la fin du {delaiEmployeur}e mois
-            suivant la retraite (fiche F13243). Pour Marc, qui retourne dans son entreprise,
-            le calendrier du contrat est donc la première vérification.
+            Oui, mais il faut attendre {delaiEmployeur} mois après la fin du contrat qui a précédé la
+            retraite. Si vous reprenez plus tôt, votre pension de base peut être suspendue du 1er
+            jour du mois de reprise jusqu'au dernier jour du mois de cessation, sans dépasser la fin
+            du {delaiEmployeur}e mois suivant la retraite (fiche F13243). Chez un autre employeur, la
+            reprise est possible dès la retraite ou à tout moment. Marc, qui retourne dans son
+            entreprise, doit donc commencer par regarder la date de début du contrat proposé.
           </p>
 
           <h2 id="plafond">Quel plafond et quelle retenue sur la pension ?</h2>
@@ -231,25 +229,30 @@ export default function GuideCumulEmploiRetraiteDemarches() {
             </table>
           </div>
           <p>
-            Dans le cumul plafonné, si la reprise est déclarée dans le mois, la réduction
-            s'applique au 1er jour du mois suivant la notification de la Carsat ; sinon, elle
-            prend effet dès le mois du dépassement (fiche F13243). Pour les pensions à partir de
-            2027, la fiche indique qu'une reprise non déclarée entraîne une suspension
-            conservatoire de la pension.
+            Déclarer à temps a un intérêt direct. Dans le cumul plafonné, si la reprise est déclarée
+            dans le mois, la réduction s'applique au 1er jour du mois suivant la notification de la
+            Carsat ; sinon, elle prend effet dès le mois du dépassement (fiche F13243). Pour les
+            pensions à partir de 2027, la fiche indique qu'une reprise non déclarée entraîne une
+            suspension conservatoire de la pension.
           </p>
 
           <h2 id="droits">Les cotisations créent-elles encore des droits ?</h2>
           <p>
-            Dans le cumul plafonné, l'activité n'ouvre aucun nouveau droit et les pensions ne sont
-            pas recalculées. Dans le cumul intégral, l'activité peut ouvrir de nouveaux droits
-            auprès de la caisse de base concernée : une nouvelle pension de base, sans majoration
-            pour enfants, plafonnée à {R.tauxPassSecondePension} % du PASS (soit{" "}
-            {euros((R.pass2026 * R.tauxPassSecondePension) / 100)} bruts par an en 2026) et
-            obtenue une seule fois par caisse ; chez le dernier employeur, un supplément
-            n'est acquis que si la reprise intervient au moins {delaiEmployeur} mois après la retraite.
+            Dans le cumul plafonné, non : l'activité n'ouvre aucun nouveau droit et les pensions ne
+            sont pas recalculées.
+          </p>
+          <p>
+            Dans le cumul intégral, elle peut ouvrir droit à une nouvelle pension auprès de la caisse
+            de base concernée. Cette pension est versée sans majoration pour enfants, plafonnée
+            à {R.tauxPassSecondePension} % du PASS (soit{" "}
+            {euros((R.pass2026 * R.tauxPassSecondePension) / 100)} bruts par an en 2026) et obtenue
+            une seule fois par caisse. Chez le dernier employeur, le supplément n'est acquis que si
+            la reprise intervient au moins {delaiEmployeur} mois après la retraite. Des droits
+            Agirc-Arrco complémentaires peuvent aussi être acquis.
+          </p>
+          <p>
             Pour les pensions à partir de 2027, de nouveaux droits ne s'ouvrent qu'à partir de {ageLibre} ans.
-            Des droits Agirc-Arrco complémentaires peuvent aussi être acquis. Les montants exacts
-            se lisent sur la fiche F13243 et auprès de vos caisses.
+            Les montants exacts se lisent sur la fiche F13243 et auprès de vos caisses.
           </p>
 
           <h2 id="documents">Quels documents fournir, et quand ?</h2>
@@ -261,16 +264,15 @@ export default function GuideCumulEmploiRetraiteDemarches() {
             <li>Plus tard, pour une nouvelle retraite : demande via le service dédié du portail, ouvert {C.delaiOuvertureServiceNouvelleRetraiteMois} mois avant la date souhaitée.</li>
           </ul>
           <p>
-            Il n'y a pas de frais de dossier. Le coût est ailleurs : la retenue éventuelle sur la
-            pension et l'imposition du revenu d'activité, qui s'ajoute aux pensions dans votre
-            déclaration de revenus.
+            Il n'y a pas de frais de dossier. Ce que le cumul peut vous coûter, c'est la retenue
+            éventuelle sur la pension et l'impôt sur le revenu d'activité, qui s'ajoute aux pensions
+            dans votre déclaration.
           </p>
 
           <h2 id="exemple">Exemples chiffrés</h2>
           <div className="note">
             <p>
-              Hypothèses d'illustration, sans lien avec un cas réel : ni une prévision ni un
-              conseil personnalisé. Montants bruts.
+              Chiffres inventés pour montrer le calcul. Montants bruts.
             </p>
           </div>
           <p>
@@ -318,10 +320,9 @@ export default function GuideCumulEmploiRetraiteDemarches() {
             </table>
           </div>
           <p>
-            Ces montants arrondis à l'euro sont indicatifs ; la Carsat calcule la retenue au
-            centime. Dans ce cas, le cumul reste possible mais une partie du revenu est
-            « absorbée » par la baisse de pension : l'intérêt réel de la reprise se juge sur le
-            total, pas sur le seul salaire.
+            Les montants sont arrondis à l'euro ; la Carsat calcule la retenue au centime. Marc peut
+            donc cumuler, mais une partie de ce qu'il gagne est absorbée par la baisse de sa pension.
+            Avant d'accepter, il doit comparer le total de ses revenus avec et sans l'activité.
           </p>
           <p>
             <strong>Pension à partir de 2027, entre l'âge légal et {ageLibre} ans.</strong> Avec une pension de base de{" "}
@@ -335,8 +336,8 @@ export default function GuideCumulEmploiRetraiteDemarches() {
           <h2 id="pieges">Quels pièges éviter ?</h2>
           <ul>
             <li>
-              <strong>Reprendre avant d'avoir demandé toutes ses pensions.</strong> Cela peut
-              suspendre la pension de base.
+              <strong>Reprendre avant d'avoir demandé toutes ses pensions.</strong> La pension de base
+              peut être suspendue.
             </li>
             <li>
               <strong>Oublier le délai de {delaiEmployeur} mois</strong> chez le dernier employeur.
@@ -346,15 +347,14 @@ export default function GuideCumulEmploiRetraiteDemarches() {
               mois du dépassement.
             </li>
             <li>
-              <strong>Ne pas signaler une hausse de revenus</strong> : la retenue peut être
+              <strong>Ne pas signaler une hausse de revenus.</strong> La retenue peut être
               rétroactive.
             </li>
             <li>
               <strong>Compter sur de nouveaux droits.</strong> En cumul plafonné, il n'y en a aucun.
             </li>
             <li>
-              <strong>Ignorer la fiscalité.</strong> Pensions et salaire s'additionnent au barème
-              de l'impôt : voir{" "}
+              <strong>Oublier l'impôt.</strong> Pensions et salaire s'additionnent au barème : voir{" "}
               <a href="/guide/revenus-locatifs-et-retraite-cumul-impots-cotisations">revenus locatifs et retraite : impôts et cotisations</a>.
             </li>
           </ul>
@@ -375,7 +375,7 @@ export default function GuideCumulEmploiRetraiteDemarches() {
                 </tr>
                 <tr>
                   <td>Les revenus restent sous le seuil de la règle applicable à votre date d'effet</td>
-                  <td>Le revenu dépasse nettement le seuil et la retenue annule l'essentiel du gain</td>
+                  <td>Le revenu dépasse nettement le seuil et la retenue annule la plus grande partie du gain</td>
                 </tr>
                 <tr>
                   <td>Vous préférez une transition à temps partiel avec pension partielle : comparez la <a href="/guide/retraite-progressive-ou-cumul-emploi-retraite">retraite progressive</a></td>
@@ -389,23 +389,23 @@ export default function GuideCumulEmploiRetraiteDemarches() {
 
           <h3>Comment faire la demande de cumul emploi-retraite ?</h3>
           <p>
-            Il n'y a pas de demande d'autorisation : on déclare la reprise à la Carsat par écrit,
-            dans le mois, avec les pièces de sa situation (attestation sur l'honneur pour le
-            cumul intégral, bulletins de paie pour le cumul plafonné).
+            Vous n'avez pas d'autorisation à demander. Déclarez la reprise à la Carsat par écrit,
+            dans le mois, avec une attestation sur l'honneur pour le cumul intégral ou vos bulletins
+            de paie pour le cumul plafonné.
           </p>
 
           <h3>Quelles démarches faire auprès de son employeur ?</h3>
           <p>
-            Le contrat de travail est conclu normalement. L'employeur peut être sollicité pour
-            une attestation (temps partiel) ou pour les bulletins de paie. Chez le dernier
-            employeur, respectez le délai de {delaiEmployeur} mois.
+            Le contrat de travail est conclu normalement. Vous pouvez avoir besoin de lui demander
+            une attestation (temps partiel) ou vos bulletins de paie. Chez le dernier employeur,
+            respectez le délai de {delaiEmployeur} mois.
           </p>
 
           <h3>Faut-il déclarer son cumul emploi-retraite à l'Agirc-Arrco ?</h3>
           <p>
-            Le service-public.gouv.fr décrit la déclaration auprès de la Carsat pour le régime de
-            base. Pour la retraite complémentaire, renseignez-vous auprès de l'Agirc-Arrco, qui
-            précise ses propres règles de cumul et de nouveaux droits.
+            La fiche de service-public.gouv.fr ne décrit que la déclaration à la Carsat, pour le
+            régime de base. Pour la complémentaire, posez la question à l'Agirc-Arrco, qui a ses
+            propres règles de cumul et de nouveaux droits.
           </p>
 
           <h3>Quel est le délai de carence pour reprendre chez son dernier employeur ?</h3>
@@ -416,8 +416,8 @@ export default function GuideCumulEmploiRetraiteDemarches() {
 
           <h3>Que se passe-t-il si l'on ne déclare pas sa reprise ?</h3>
           <p>
-            La réduction peut s'appliquer dès le mois du dépassement, et pour les pensions à
-            partir de 2027 la pension est suspendue à titre conservatoire (fiche F13243).
+            La réduction peut s'appliquer dès le mois du dépassement. Si votre pension prend effet à
+            partir de 2027, elle est suspendue à titre conservatoire (fiche F13243).
           </p>
 
           <h3>Peut-on cumuler sans limite après 67 ans ?</h3>
@@ -438,21 +438,19 @@ export default function GuideCumulEmploiRetraiteDemarches() {
             portail Info Retraite, ouvert {C.delaiOuvertureServiceNouvelleRetraiteMois} mois avant la date souhaitée.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Avant d'accepter</h2>
           <p>
-            Le cumul emploi-retraite est une formalité de déclaration plus qu'une démarche
-            d'autorisation : tout se joue sur l'ordre des opérations (pensions liquidées d'abord,
-            reprise ensuite), sur le délai chez le dernier employeur et sur la déclaration
-            dans le mois. La date d'effet de la pension, avant ou après le 1er janvier 2027,
-            change les règles de plafond et de droits nouveaux : elle se vérifie dès le départ.
+            Commencez par la date d'effet de votre pension : selon qu'elle tombe avant ou après le
+            1er janvier 2027, ni le plafond ni les droits nouveaux ne sont les mêmes. Respectez
+            ensuite l'ordre, c'est-à-dire les pensions liquidées d'abord, la reprise après.
           </p>
           <p>
-            Pour mesurer ce que la reprise apporte réellement, le{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> aide à situer vos revenus, et
-            notre <a href="/guide/preparer-sa-retraite-guide-complet">guide complet pour préparer sa retraite</a>{" "}
-            replace cette décision dans une stratégie d'ensemble. Pour articuler activité,
-            pensions et épargne, le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>{" "}
-            permet de poser le cadre.
+            Pour savoir où en sont vos revenus sans cette activité, utilisez le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a>. Notre{" "}
+            <a href="/guide/preparer-sa-retraite-guide-complet">guide complet pour préparer sa retraite</a>{" "}
+            couvre les autres décisions à prendre à cette période. Et si vous hésitez entre
+            travailler encore et puiser dans votre épargne, parlons-en lors du{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
@@ -479,15 +477,14 @@ export default function GuideCumulEmploiRetraiteDemarches() {
             <p>
               Cette analyse est générale et ne constitue pas un conseil personnalisé : votre
               caisse de retraite est seule compétente pour apprécier votre situation. Les règles
-              citées sont celles en vigueur en novembre 2026 (les règles applicables aux pensions
-              à partir du 1er janvier 2027 sont récentes) et peuvent évoluer. Les cas chiffrés
-              sont des illustrations pédagogiques. Les placements en unités de compte présentent
-              un risque de perte en capital ; les performances passées ne préjugent pas des
-              performances futures.
+              citées sont celles en vigueur en novembre 2026 et peuvent évoluer ; celles qui
+              s'appliquent aux pensions à partir du 1er janvier 2027 sont récentes. Les placements
+              en unités de compte présentent un risque de perte en capital ; les performances
+              passées ne préjugent pas des performances futures.
             </p>
           </div>
           <p>
-            Pour prolonger cette lecture : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a> et l'<a href="/salaries">espace salariés</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+            À lire aussi : le <a href="/retraite-par-capitalisation">guide de la retraite par capitalisation</a> et l'<a href="/salaries">espace salariés</a>.
           </p>
           <AuthorBox />
           <RiskNotice />

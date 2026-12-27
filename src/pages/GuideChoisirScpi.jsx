@@ -96,13 +96,11 @@ export default function GuideChoisirScpi() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide d'achat · SCPI et retraite</span>
+          <span className="eyebrow">SCPI</span>
           <h1>Comment choisir une SCPI : la check-list avant de souscrire</h1>
           <p className="sub">
-            Il n'existe pas de « meilleure SCPI » valable pour tous : il existe une méthode pour
-            juger celle qu'on vous propose. Dix points à vérifier, les différences entre SCPI et
-            entre modes de détention, les alternatives, le coût réel et les étapes de souscription.
-            Par Alexandre Pollet. Mis à jour le 22 décembre 2026.
+            Dix points à vérifier sur la SCPI qu'on vous propose, son coût sur dix ans, et les cas où
+            il vaut mieux ne pas souscrire. Par Alexandre Pollet. Mis à jour le 22 décembre 2026.
           </p>
         </div>
       </section>
@@ -113,18 +111,18 @@ export default function GuideChoisirScpi() {
               <strong>L'essentiel :</strong> avant de souscrire une SCPI, lisez le document
               d'informations clés et vérifiez dix points : indicateur de risque, taux de
               distribution et taux d'occupation, frais, stratégie, endettement, délai de
-              jouissance, prix de part, liquidité, label. Ne comparez jamais un taux de
-              distribution isolé : en 2025, le taux de distribution moyen du marché était de{" "}
+              jouissance, prix de part, liquidité, label. Le taux de distribution ne suffit
+              pas : en 2025, le taux de distribution moyen du marché était de{" "}
               {pct1(M.tauxDistribution2025)}, mais le prix de part moyen reculait de{" "}
               {pct1(Math.abs(M.variationPrixPart2025))} (ASPIM). Ce guide ne classe aucune SCPI et
               ne désigne aucun produit.
             </p>
             <p>
-              Pour la retraite, la question décisive est souvent moins « quelle SCPI ? » que
-              « dans quel cadre la détenir ? ». En direct, les loyers sont imposés chaque année ;
+              Pour la retraite, la façon de détenir la SCPI compte souvent plus que le choix de la
+              SCPI. En direct, les loyers sont imposés chaque année ;
               dans une assurance-vie ou un plan d'épargne retraite (PER), ils restent dans le
-              contrat, au prix de frais supplémentaires. Et dans plusieurs situations décrites
-              plus bas, le bon choix est de ne pas souscrire.
+              contrat, au prix de frais supplémentaires. Si vous pouvez avoir besoin de l'argent
+              dans les huit ans, mieux vaut ne pas souscrire.
             </p>
           </div>
 
@@ -133,8 +131,8 @@ export default function GuideChoisirScpi() {
             <ol>
               <li><a href="#meilleure">Quelle est la meilleure SCPI pour préparer sa retraite ?</a></li>
               <li><a href="#checklist">Comment choisir une SCPI ? Les dix points à vérifier</a></li>
-              <li><a href="#distribution">Taux de distribution, TOF, performance : que comparer vraiment ?</a></li>
-              <li><a href="#exemple">Un exemple chiffré : une part fictive pas à pas</a></li>
+              <li><a href="#distribution">Taux de distribution, TOF, performance : que comparer ?</a></li>
+              <li><a href="#exemple">Exemple chiffré sur une part fictive</a></li>
               <li><a href="#frais">Comment lire les frais, et combien coûte une SCPI sur dix ans ?</a></li>
               <li><a href="#differences">Quelle est la différence entre les SCPI, et entre les façons de les détenir ?</a></li>
               <li><a href="#alternatives">Quelles sont les alternatives à la SCPI ?</a></li>
@@ -143,39 +141,35 @@ export default function GuideChoisirScpi() {
               <li><a href="#tableau">Quand souscrire, quand attendre</a></li>
               <li><a href="#prudence">Quels risques garder en tête en 2026 ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Dans quel ordre décider</a></li>
               <li><a href="#aller-plus-loin">Pour aller plus loin</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            La requête « meilleure SCPI » est l'une des plus tapées par les épargnants qui préparent
-            leur retraite. Elle appelle un classement : trois ou cinq noms, un taux, une étoile.
-            C'est précisément ce que ce guide ne fera pas, parce que ce classement n'existe pas de
-            façon honnête : un taux passé ne prédit rien, et la SCPI qui convient à un investisseur
-            peut ne pas convenir à un autre.
+            Quand on cherche la « meilleure SCPI », on tombe sur des classements : trois ou cinq noms,
+            un taux, une étoile. Vous n'en trouverez pas ici. Un taux passé ne prédit rien, et la
+            SCPI qui convient à un investisseur peut ne pas convenir à un autre.
           </p>
           <p>
-            Prenons un profil illustratif, sans lien avec un cas réel : un salarié de 59 ans
-            hésite à placer une partie de son capital en SCPI. Il a reçu trois plaquettes, chacune
-            avec un taux différent, et ne sait pas lesquelles comparer. Ce qu'il lui faut n'est pas
-            un nom, mais une grille de lecture. Pour comprendre le placement lui-même, voyez d'abord{" "}
+            Imaginez un salarié de 59 ans qui hésite à placer une partie de son capital en SCPI. Il a
+            reçu trois plaquettes, chacune avec un taux différent, et ne sait pas comment les
+            comparer. Ce guide lui donne les points à regarder, dans l'ordre. Si vous découvrez le
+            placement, commencez par{" "}
             <a href="/guide/scpi-preparer-sa-retraite">notre guide sur les SCPI pour la retraite</a>.
           </p>
 
           <h2 id="meilleure">Quelle est la meilleure SCPI pour préparer sa retraite ?</h2>
           <p>
-            Aucune en particulier : il n'existe pas de meilleure SCPI en soi, seulement des SCPI plus ou moins
-            adaptées à un objectif, un horizon, une fiscalité et une tolérance au risque. Les
-            performances passées ne préjugent pas des performances futures, et une SCPI en tête
-            d'un classement une année peut reculer l'année suivante.
+            Aucune en particulier. Une SCPI convient plus ou moins bien selon ce que vous en attendez,
+            la durée du placement, votre impôt et les pertes que vous pouvez supporter. Et celle qui
+            est en tête d'un classement une année peut reculer l'année suivante.
           </p>
           <p>
-            Ce que l'on peut faire, c'est une méthode : définir ce que l'on attend (revenu, capital,
-            fiscalité), lire les documents réglementaires, vérifier dix points précis, puis comparer
-            deux ou trois SCPI sur ces points, jamais sur le taux seul. C'est l'objet de la
-            check-list qui suit. Elle ne remplace pas l'avis d'un conseiller en investissements
+            Commencez par décider ce que vous voulez (un revenu, un capital, moins d'impôt), lisez
+            les documents réglementaires, puis comparez deux ou trois SCPI sur les dix points de la
+            check-list, jamais sur le taux seul. Elle ne remplace pas l'avis d'un conseiller en investissements
             financiers, qui peut adapter l'analyse à votre situation.
           </p>
 
@@ -187,12 +181,12 @@ export default function GuideChoisirScpi() {
             leurs immeubles après la baisse des prix et affichent des taux élevés, mais sur un
             historique de deux ou trois ans seulement. Enfin, il ne dit rien de la part de la
             distribution prélevée sur les réserves. Beaucoup de ces classements sont en outre
-            publiés par des distributeurs rémunérés sur les souscriptions : ce n'est pas
-            illégitime, mais il faut le savoir en les lisant.
+            publiés par des distributeurs rémunérés sur les souscriptions. C'est légitime, mais
+            gardez-le en tête en les lisant.
           </p>
           <p>
-            Un classement sérieux pondérerait plusieurs critères, dans cet ordre d'importance pour
-            un épargnant qui prépare sa retraite :
+            Pour préparer votre retraite, regardez plutôt ces critères, du plus important au moins
+            important :
           </p>
           <ol>
             <li>
@@ -224,9 +218,8 @@ export default function GuideChoisirScpi() {
 
           <h3>Quelle SCPI pour quel profil ?</h3>
           <p>
-            Les profils ci-dessous sont des cas d'école, sans lien avec des personnes réelles. Ils
-            montrent que la réponse change avec l'âge, la fiscalité et l'usage attendu du capital ;
-            ils ne constituent pas une recommandation.
+            La réponse change avec l'âge, l'impôt et ce que vous comptez faire du capital. Ces cinq
+            profils sont fictifs et ne constituent pas une recommandation.
           </p>
           <div className="table-scroll">
             <table>
@@ -276,19 +269,17 @@ export default function GuideChoisirScpi() {
             </table>
           </div>
           <p>
-            Retenez la logique plutôt que les cases : on choisit d'abord l'usage (revenu immédiat
-            ou capital pour plus tard), puis le cadre de détention, et seulement ensuite la ou les
-            SCPI. Faire l'inverse, c'est partir d'un taux et lui chercher une justification.
+            Votre cas n'est pas dans le tableau ? Procédez dans le même ordre : décidez d'abord si vous
+            voulez un revenu tout de suite ou un capital pour plus tard, puis si vous achetez en direct
+            ou dans un contrat. Choisissez la ou les SCPI en dernier.
           </p>
 
           <h2 id="checklist">Comment choisir une SCPI ? Les dix points à vérifier avant de souscrire</h2>
           <p>
-            On choisit une SCPI en trois temps : on vérifie d'abord qu'elle correspond à son
-            horizon et à son besoin de liquidité, on examine ensuite la qualité du patrimoine et
-            des loyers, on compare enfin les frais et le prix payé. Les dix points ci-dessous
-            suivent cet ordre de lecture des documents. Tous ne pèsent pas autant : si le temps
-            vous manque, regardez en priorité la durée de placement recommandée, la liquidité,
-            la part de la distribution issue des loyers et le coût total.
+            Vérifiez d'abord que la SCPI correspond à la durée pendant laquelle vous pouvez vous passer
+            de l'argent. Examinez ensuite la qualité des immeubles et des loyers, puis comparez les
+            frais et le prix payé. Si le temps vous manque, regardez en priorité la durée de placement
+            recommandée, la liquidité, la part de la distribution issue des loyers et le coût total.
           </p>
           <ol>
             <li>
@@ -299,12 +290,12 @@ export default function GuideChoisirScpi() {
             </li>
             <li>
               <strong>L'indicateur synthétique de risque (SRI).</strong> Échelle de 1 à{" "}
-              {M.dicIndicateurRisqueEchelle}. Une SCPI n'est pas un livret : même au bas de
-              l'échelle, le capital n'est pas garanti.
+              {M.dicIndicateurRisqueEchelle}. Même au bas de l'échelle, le capital n'est pas garanti,
+              contrairement à celui d'un livret.
             </li>
             <li>
               <strong>Le taux de distribution.</strong> Revenu distribué rapporté au prix de part.
-              Comparez-le avec le taux d'occupation et le prix de part, pas seul (voir plus bas).
+              Regardez-le toujours avec le taux d'occupation et le prix de part (voir plus bas).
             </li>
             <li>
               <strong>Le taux d'occupation financier (TOF).</strong> Part des loyers facturés par rapport aux loyers facturables si tout le patrimoine était loué : un TOF bas annonce des distributions
@@ -341,7 +332,7 @@ export default function GuideChoisirScpi() {
             </li>
           </ol>
 
-          <h3>Trois vérifications que les plaquettes ne mettent pas en avant</h3>
+          <h3>Trois vérifications à faire dans le rapport annuel</h3>
           <ul>
             <li>
               <strong>Le prix de part comparé à la valeur de reconstitution.</strong> La valeur de
@@ -367,15 +358,15 @@ export default function GuideChoisirScpi() {
           </ul>
           <p>
             Ces informations se trouvent dans le rapport annuel et les bulletins périodiques,
-            disponibles sur le site de chaque société de gestion. Si un distributeur ne peut pas
-            vous les fournir ou vous les commenter, c'est en soi une information.
+            disponibles sur le site de chaque société de gestion. Méfiez-vous d'un distributeur qui ne
+            peut ni vous les fournir ni vous les commenter.
           </p>
 
-          <h2 id="distribution">Taux de distribution, TOF, performance : que comparer vraiment ?</h2>
+          <h2 id="distribution">Taux de distribution, TOF, performance : que comparer ?</h2>
           <p>
-            Trois notions voisines sont souvent confondues. Le taux de distribution mesure le revenu
-            versé ; le taux d'occupation, la santé locative ; la performance globale, l'ensemble
-            des gains et pertes, prix de part compris.
+            Le taux de distribution mesure le revenu versé. Le taux d'occupation dit si les immeubles
+            sont bien loués. La performance globale additionne tous les gains et pertes, prix de part
+            compris : c'est elle qu'il faut comparer d'une SCPI à l'autre.
           </p>
           <div className="table-scroll">
             <table>
@@ -406,20 +397,19 @@ export default function GuideChoisirScpi() {
             </table>
           </div>
           <p>
-            Ordre de grandeur de marché, repris des communiqués de l'ASPIM : en 2025, taux de
-            distribution moyen pondéré de {pct1(M.tauxDistribution2025)}, variation du prix de part
-            moyen de {pct1(M.variationPrixPart2025)}, taux de rendement global de{" "}
-            {pct1(M.performanceGlobale2025)}. Ce sont des moyennes de marché, pas la situation d'une
-            SCPI donnée : l'écart entre le taux de distribution et la performance globale illustre
-            simplement pourquoi un taux affiché ne suffit pas.
+            L'année 2025 le montre bien. Selon les communiqués de l'ASPIM, le taux de
+            distribution moyen pondéré était de {pct1(M.tauxDistribution2025)}, la variation du prix
+            de part moyen de {pct1(M.variationPrixPart2025)}, et le taux de rendement global de{" "}
+            {pct1(M.performanceGlobale2025)} seulement. Ce sont des moyennes de marché : une SCPI
+            donnée a pu faire mieux ou moins bien.
           </p>
 
-          <h2 id="exemple">Un exemple chiffré : une part fictive pas à pas</h2>
+          <h2 id="exemple">Exemple chiffré sur une part fictive</h2>
           <div className="note">
             <p>
-              Part purement fictive, sans lien avec une SCPI réelle ni projection. La part
-              prélevée sur les réserves est une hypothèse d'école, utilisée pour montrer l'effet
-              possible d'une distribution non entièrement issue des loyers.
+              La part est fictive et le calcul n'est pas une projection. La somme prélevée sur les
+              réserves est une hypothèse, pour montrer ce qui se passe quand la distribution ne vient
+              pas entièrement des loyers.
             </p>
           </div>
           <div className="table-scroll">
@@ -471,25 +461,22 @@ export default function GuideChoisirScpi() {
             </table>
           </div>
           <p>
-            Trois enseignements, sans qu'aucun ne soit une prévision. Le taux affiché inclut les
-            frais d'entrée dans son dénominateur, donc la base réellement investie est plus
-            petite. La qualité d'un taux dépend de la part issue des loyers, ce que le bulletin
-            trimestriel et le rapport annuel permettent de vérifier. Et le prix de part peut faire
-            plus que contrebalancer la distribution une année donnée.
+            Le taux affiché est calculé sur un prix qui comprend les frais d'entrée : la somme
+            réellement investie est plus petite. Un bon taux est un taux payé par les loyers, ce que
+            le bulletin trimestriel et le rapport annuel permettent de vérifier. Enfin, une année
+            donnée, la baisse du prix de part peut coûter plus que ce que la distribution rapporte.
           </p>
 
           <h2 id="frais">Comment lire les frais, et combien coûte une SCPI sur dix ans ?</h2>
           <p>
-            Les frais se lisent en deux temps : ceux de l'entrée, payés une fois, et ceux de la vie
-            de la part, prélevés chaque année. Les premiers pèsent sur l'horizon court, les seconds
-            sur le long terme.
+            Vous payez des frais une fois à l'entrée, puis d'autres chaque année. Si vous revendez tôt,
+            ce sont les premiers qui coûtent le plus ; si vous gardez longtemps, ce sont les seconds.
           </p>
           <ul>
             <li>
               <strong>Frais de souscription.</strong> Ils réduisent d'emblée la valeur de retrait.
               Certaines SCPI récentes n'en affichent pas à l'entrée, mais prélèvent davantage à la
-              gestion ou à la sortie : comparez le coût total sur votre durée de détention, pas
-              une ligne isolée.
+              gestion ou à la sortie : comparez le coût total sur votre durée de détention.
             </li>
             <li>
               <strong>Frais de gestion.</strong> Exprimés en pourcentage des loyers, ils figurent
@@ -502,22 +489,20 @@ export default function GuideChoisirScpi() {
             </li>
           </ul>
           <p>
-            Si vous envisagez une détention via un contrat d'assurance-vie ou un PER, les frais du
-            contrat s'ajoutent : voir <a href="/guide/scpi-assurance-vie-ou-per">SCPI en assurance-vie ou PER</a>,
-            qui détaille ce que chaque enveloppe change pour l'impôt et pour la disponibilité des
-            fonds.
+            Dans une assurance-vie ou un PER, les frais du contrat s'ajoutent. L'effet de chacun sur
+            l'impôt et sur la disponibilité de l'argent est détaillé dans{" "}
+            <a href="/guide/scpi-assurance-vie-ou-per">SCPI en assurance-vie ou PER</a>.
           </p>
 
-          <h3>Combien coûte réellement une SCPI sur {C.dureeAns} ans ?</h3>
+          <h3>Combien coûte une SCPI sur {C.dureeAns} ans ?</h3>
           <div className="note">
             <p>
-              Hypothèses fictives, choisies pour rendre le calcul lisible et non pour décrire un
-              contrat ou une SCPI réels : {euros(C.montant)} investis pendant {C.dureeAns} ans,
+              Hypothèses fictives, choisies pour rendre le calcul lisible : {euros(C.montant)} investis pendant {C.dureeAns} ans,
               frais de souscription de {pct1(E.fraisSouscriptionPct)}, frais de gestion du contrat
               de {pct1(C.fraisGestionContratPct)} par an, {pct1(C.partLoyersConserveeAssureurPct)}{" "}
               des loyers conservés par l'assureur, distribution de {pct1(tauxDistribution)} par an,
               valeur de la part supposée constante. Ni l'impôt ni l'évolution du prix de part ne
-              sont pris en compte. Ce n'est pas une projection.
+              sont pris en compte.
             </p>
           </div>
           <div className="table-scroll">
@@ -565,13 +550,12 @@ export default function GuideChoisirScpi() {
             </table>
           </div>
           <p>
-            Ce tableau ne dit pas que la détention en direct est préférable. Il dit que l'enveloppe
-            a un prix, qu'il faut mettre en regard de ce qu'elle apporte : en direct, les loyers
-            sont imposés chaque année à votre taux marginal, auquel s'ajoutent les prélèvements
-            sociaux ; dans un contrat, ils ne le sont pas tant que vous ne retirez rien. Pour un
-            contribuable fortement imposé, l'économie d'impôt peut dépasser le surcoût ; pour un
-            retraité peu imposé, c'est moins sûr. Le calcul se fait avec vos chiffres, pas avec
-            ceux d'un exemple. Sur l'effet des frais dans le temps, voyez{" "}
+            La détention en direct coûte donc moins cher, mais les loyers y sont imposés chaque année à
+            votre taux marginal, auquel s'ajoutent les prélèvements sociaux. Dans un contrat, ils ne
+            le sont pas tant que vous ne retirez rien. Si vous êtes fortement imposé, l'économie
+            d'impôt peut dépasser le surcoût ; si vous êtes retraité et peu imposé, c'est moins sûr.
+            Refaites le calcul avec votre tranche et les frais de votre contrat. Sur l'effet des frais
+            dans le temps, voyez{" "}
             <a href="/guide/frais-de-gestion-effet-sur-20-ans-epargne-retraite">
               ce que coûtent les frais de gestion sur vingt ans
             </a>.
@@ -579,9 +563,8 @@ export default function GuideChoisirScpi() {
 
           <h2 id="differences">Quelle est la différence entre les SCPI, et entre les façons de les détenir ?</h2>
           <p>
-            Deux SCPI peuvent n'avoir en commun que leur nom. Avant de comparer des taux, vérifiez
-            que vous comparez des produits de même nature : même objectif, même mode de sortie,
-            même structure de frais.
+            Avant de comparer deux taux, vérifiez que les deux SCPI ont le même objectif, le même mode de
+            sortie et la même structure de frais. Sinon, la comparaison ne vaut rien.
           </p>
           <div className="table-scroll">
             <table>
@@ -640,12 +623,12 @@ export default function GuideChoisirScpi() {
             </table>
           </div>
           <p>
-            La question des frais d'entrée mérite un mot. Avec {pct1(E.fraisSouscriptionPct)} de
+            Faut-il préférer une SCPI sans frais d'entrée ? Avec {pct1(E.fraisSouscriptionPct)} de
             frais de souscription, notre part fictive demandait environ{" "}
             {anneesPourCouvrirFrais.toLocaleString("fr-FR")} ans de distribution pour les couvrir.
-            Une SCPI sans frais d'entrée supprime cet obstacle, mais prélève davantage chaque
-            année. Le point d'équilibre dépend de votre durée de détention : plus elle est longue,
-            plus le modèle classique redevient compétitif. Demandez au distributeur le coût total
+            Une SCPI sans frais d'entrée vous évite cette attente, mais prélève davantage chaque
+            année. Plus vous gardez vos parts longtemps, plus le modèle classique redevient
+            compétitif. Demandez au distributeur le coût total
             des deux formules sur votre horizon, en euros.
           </p>
 
@@ -713,10 +696,9 @@ export default function GuideChoisirScpi() {
             </table>
           </div>
           <p>
-            Deux précisions. La disponibilité en assurance-vie est assurée par l'assureur dans des
-            conditions normales de marché ; les conditions générales et la loi prévoient des
-            mécanismes de limitation des rachats en cas de crise. Et l'assureur applique ses
-            propres règles : délai de jouissance, part des loyers reversée, valeur retenue pour
+            En assurance-vie, l'assureur vous rachète vos parts dans des conditions normales de marché.
+            En cas de crise, les conditions générales et la loi prévoient des mécanismes de limitation
+            des rachats. L'assureur applique aussi ses propres règles : délai de jouissance, part des loyers reversée, valeur retenue pour
             l'achat et la revente des unités de compte. Ces règles figurent dans l'annexe
             financière du contrat ; elles varient d'un assureur à l'autre pour une même SCPI. Le
             détail est traité dans <a href="/guide/scpi-assurance-vie-ou-per">SCPI en assurance-vie ou PER</a>,
@@ -726,10 +708,9 @@ export default function GuideChoisirScpi() {
 
           <h2 id="alternatives">Quelles sont les alternatives à la SCPI ?</h2>
           <p>
-            La SCPI n'est qu'une façon parmi d'autres d'obtenir un revenu complémentaire ou de
-            détenir de l'immobilier sans le gérer. Avant de souscrire, comparez-la au moins à
-            deux autres solutions : c'est souvent ainsi qu'on découvre ce qu'on attend vraiment
-            d'un placement.
+            D'autres placements procurent un revenu complémentaire ou permettent de détenir de
+            l'immobilier sans le gérer. Avant de souscrire, comparez la SCPI à au moins deux d'entre
+            eux.
           </p>
           <div className="table-scroll">
             <table>
@@ -798,10 +779,11 @@ export default function GuideChoisirScpi() {
             </table>
           </div>
           <p>
-            Aucune de ces solutions ne domine les autres. Les foncières cotées et la SCPI portent
-            toutes deux sur de l'immobilier, mais la première se revend en une journée à un prix
-            qui varie fortement, la seconde affiche un prix stable et se revend sans garantie de
-            délai. Les deux risques existent ; ils ne se voient pas au même endroit.
+            Prenez les foncières cotées et la SCPI : toutes deux investissent dans l'immobilier. La
+            foncière se revend en une journée, à un prix qui varie fortement. La SCPI affiche un prix
+            plus stable, mais se revend sans garantie de délai. Si vous pouvez avoir besoin de l'argent
+            rapidement, la foncière est plus pratique, à condition d'accepter de vendre à perte
+            certaines années.
           </p>
 
           <h3>Dans quels cas vaut-il mieux ne pas souscrire de SCPI ?</h3>
@@ -817,8 +799,8 @@ export default function GuideChoisirScpi() {
             </li>
             <li>
               <strong>Vous êtes fortement imposé et vous souscrivez en direct pour capitaliser.</strong>{" "}
-              Des revenus dont vous n'avez pas besoin, imposés chaque année au taux marginal,
-              sont un mauvais calcul ; une enveloppe ou la nue-propriété se discutent d'abord.
+              Toucher des revenus dont vous n'avez pas besoin, imposés chaque année au taux marginal,
+              est un mauvais calcul. Regardez d'abord l'assurance-vie, le PER ou la nue-propriété.
             </li>
             <li>
               <strong>Votre patrimoine est déjà concentré sur l'immobilier.</strong> Résidence
@@ -834,16 +816,12 @@ export default function GuideChoisirScpi() {
               raison suffisante pour attendre.
             </li>
           </ul>
-          <p>
-            Nous préférons vous le dire avant un rendez-vous qu'après : dans ces situations, la
-            SCPI n'est pas la réponse, quelle que soit sa qualité.
-          </p>
 
           <h2 id="souscription">Quelles sont les solutions du marché et comment souscrire ?</h2>
           <p>
             Une même SCPI peut s'acheter par plusieurs canaux. Le prix de la part est identique
-            partout, puisqu'il est fixé par la société de gestion ; ce qui change, c'est le
-            conseil reçu, le choix proposé et, dans un contrat, les frais de l'enveloppe.
+            partout, puisqu'il est fixé par la société de gestion. Le conseil reçu, le choix proposé et,
+            dans un contrat, les frais annuels changent d'un canal à l'autre.
           </p>
           <div className="table-scroll">
             <table>
@@ -884,7 +862,7 @@ export default function GuideChoisirScpi() {
                   <td>Intermédiaire en assurance (courtier ou mandataire)</td>
                   <td>SCPI sous forme d'unités de compte dans une assurance-vie, un contrat de capitalisation ou un PER</td>
                   <td>Commissions sur les frais du contrat, parfois honoraires</td>
-                  <td>Liste des SCPI du contrat, frais de l'enveloppe, règles de l'assureur sur les loyers</td>
+                  <td>Liste des SCPI du contrat, frais du contrat, règles de l'assureur sur les loyers</td>
                 </tr>
               </tbody>
             </table>
@@ -906,7 +884,7 @@ export default function GuideChoisirScpi() {
           <h3>Les étapes d'une souscription</h3>
           <ol>
             <li>
-              <strong>Cadrer votre projet.</strong> Montant, horizon, mode de détention (direct,
+              <strong>Définir votre projet.</strong> Montant, durée, mode de détention (direct,
               assurance-vie, PER), fiscalité, tolérance à une baisse de capital.
             </li>
             <li>
@@ -973,13 +951,14 @@ export default function GuideChoisirScpi() {
             </table>
           </div>
           <p>
-            Ces délais sont des ordres de grandeur ; seuls ceux de la note d'information et des
-            conditions du contrat vous engagent.
+            Ces délais sont indicatifs. Ceux qui s'appliquent à vous figurent dans la note d'information
+            et les conditions du contrat.
           </p>
 
           <h3>Peut-on se rétracter après avoir souscrit ?</h3>
           <p>
-            Cela dépend du cadre. Pour une assurance-vie ou un contrat de capitalisation, vous
+            Oui à l'ouverture d'un contrat, en général non pour des parts achetées en direct. Pour une
+            assurance-vie ou un contrat de capitalisation, vous
             disposez de trente jours calendaires à compter du moment où vous êtes informé de la
             conclusion du contrat pour y renoncer, par lettre recommandée, et être remboursé des
             sommes versées (article L132-5-1 du Code des assurances). Ce droit porte sur le
@@ -992,22 +971,21 @@ export default function GuideChoisirScpi() {
             avez été démarché, le Code monétaire et financier prévoit des délais de réflexion ou
             de rétractation ; leur durée et leurs conditions figurent sur le bulletin de
             souscription, et il faut les vérifier avant de signer. Si l'achat est financé par un
-            crédit, les règles du crédit s'appliquent en plus. Dans tous les cas, la meilleure
-            protection reste de ne rien signer le jour de la présentation.
+            crédit, les règles du crédit s'appliquent en plus. Le plus sûr est de ne rien signer le jour
+            de la présentation.
           </p>
 
           <h3>Où demander un avis avant de décider ?</h3>
           <p>
-            Trois démarches sont utiles et gratuites. Lisez le guide de l'AMF cité en sources.
-            Demandez à deux distributeurs différents leur avis sur la même SCPI, et comparez ce
-            que chacun vous dit des risques. Enfin, replacez la décision dans votre trajectoire de
-            retraite : quel revenu vous manquera, à partir de quand, et quelle part de votre
-            patrimoine peut rester immobilisée. C'est l'objet de notre{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>, qui ne porte pas
-            sur un produit mais sur ce cadrage ; vous pouvez aussi nous écrire depuis la page{" "}
-            <a href="/contact">contact</a>. Si une SCPI en assurance-vie ou en PER s'avère
-            cohérente avec votre situation, nous pourrons l'étudier ensemble ; sinon, nous vous
-            le dirons.
+            Lisez d'abord le guide de l'AMF cité en sources, il est gratuit.
+            Demandez ensuite à deux distributeurs différents leur avis sur la même SCPI, et comparez
+            ce que chacun vous dit des risques. Il vous reste à savoir quel revenu vous manquera à la
+            retraite, à partir de quand, et quelle part de votre patrimoine peut rester immobilisée.
+            Nous en parlons avec vous lors du{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>, sans partir d'un
+            produit ; vous pouvez aussi nous écrire depuis la page{" "}
+            <a href="/contact">contact</a>. Si une SCPI en assurance-vie ou en PER vous convient,
+            nous pourrons l'étudier ensemble.
           </p>
           <p>
             Pour approfondir une souscription accompagnée, vous pouvez consulter{" "}
@@ -1029,8 +1007,8 @@ export default function GuideChoisirScpi() {
               garanti.
             </li>
             <li>
-              <strong>Confondre TOF et taux de distribution.</strong> Le premier mesure la santé
-              locative, le second le revenu versé.
+              <strong>Confondre TOF et taux de distribution.</strong> Le premier dit si les immeubles
+              sont loués, le second ce que vous touchez.
             </li>
             <li>
               <strong>Sous-estimer la liquidité.</strong> Un retrait n'est pas garanti : en 2026,
@@ -1042,7 +1020,7 @@ export default function GuideChoisirScpi() {
               concentré expose à un seul gestionnaire et à une seule stratégie.
             </li>
             <li>
-              <strong>Emprunter sans test de résistance.</strong> Voir{" "}
+              <strong>Emprunter sans avoir calculé ce qui se passe si la distribution baisse.</strong> Voir{" "}
               <a href="/guide/scpi-a-credit-ou-comptant">SCPI à crédit ou comptant</a>.
             </li>
             <li>
@@ -1057,13 +1035,13 @@ export default function GuideChoisirScpi() {
               <thead>
                 <tr>
                   <th>Situation</th>
-                  <th>Piste de réflexion</th>
+                  <th>Que faire</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
                   <td>Horizon long, capital qui n'est pas nécessaire à court terme, réserve déjà constituée</td>
-                  <td>Une souscription progressive peut se discuter, après lecture du DIC.</td>
+                  <td>Souscrire progressivement peut se défendre, après lecture du DIC.</td>
                 </tr>
                 <tr>
                   <td>Besoin possible du capital dans les prochaines années</td>
@@ -1087,8 +1065,8 @@ export default function GuideChoisirScpi() {
 
           <h2 id="prudence">Quels risques garder en tête en 2026 ?</h2>
           <p>
-            Une SCPI comporte cinq risques, que le document d'informations clés décrit et qu'il
-            faut avoir acceptés avant de signer :
+            Le document d'informations clés décrit ces cinq risques. Ne signez que si vous pouvez les
+            supporter :
           </p>
           <ul>
             <li>
@@ -1108,12 +1086,12 @@ export default function GuideChoisirScpi() {
               peuvent peser lourd dans le patrimoine.
             </li>
             <li>
-              <strong>Le levier.</strong> La dette de la SCPI, et le crédit que vous souscririez
+              <strong>L'endettement.</strong> La dette de la SCPI, et le crédit que vous souscririez
               vous-même, amplifient les pertes comme les gains.
             </li>
           </ul>
           <p>
-            Le marché des SCPI a traversé une phase de tension : selon l'ASPIM, le prix de part
+            Ces risques se sont vus récemment : selon l'ASPIM, le prix de part
             moyen a reculé de {pct1(Math.abs(M.variationPrixPart2025))} en 2025 et de{" "}
             {pct1(Math.abs(M.variationPrixPartS12026))} au premier semestre 2026, et{" "}
             {M.partsEnAttenteS12026Pct.toLocaleString("fr-FR")} % de la capitalisation attendait un
@@ -1121,24 +1099,19 @@ export default function GuideChoisirScpi() {
             d'euros). D'après les reprises par la presse spécialisée des statistiques ASPIM-IEIF
             publiées en novembre 2026, le montant des parts en attente restait de l'ordre de deux
             milliards d'euros au 30 septembre ; nous n'avons pas pu consulter le communiqué
-            lui-même, et ce chiffre reste à vérifier à la source. Ces données évoluent à chaque
-            publication ; elles ne disent rien de l'avenir.
+            lui-même, et ce chiffre reste à vérifier à la source.
             La fiscalité peut aussi évoluer avec la loi de finances pour 2027 : vérifiez les
             règles en vigueur au moment de souscrire.
-          </p>
-          <p>
-            Prudence ne veut pas dire abstention : elle veut dire ne pas souscrire sous la pression,
-            lire les documents et mesurer ce que l'on peut perdre.
           </p>
 
           <h2 id="faq">Questions fréquentes</h2>
 
           <h3>Quelle est la meilleure SCPI en 2026 ?</h3>
           <p>
-            Aucune réponse honnête ne peut désigner un nom : la meilleure SCPI dépend de votre
-            objectif, de votre horizon et de votre fiscalité, et les performances passées ne
+            Nous ne donnons pas de nom : la réponse change selon que vous cherchez un revenu ou un
+            capital, selon la durée du placement et selon votre impôt. Et les performances passées ne
             préjugent pas des performances futures. Utilisez la check-list ci-dessus pour comparer
-            deux ou trois SCPI sur des critères objectifs.
+            deux ou trois SCPI.
           </p>
 
           <h3>Quelle est la SCPI la plus rentable ?</h3>
@@ -1170,9 +1143,8 @@ export default function GuideChoisirScpi() {
 
           <h3>Que signifie le label ISR pour une SCPI ?</h3>
           <p>
-            Il atteste une démarche d'investissement socialement responsable, définie par un
-            cahier des charges. Il ne garantit ni un meilleur rendement ni une moindre
-            volatilité : c'est un critère de choix parmi d'autres.
+            Que ses investissements suivent un cahier des charges d'investissement socialement
+            responsable. Il ne garantit ni un meilleur rendement ni une moindre volatilité.
           </p>
 
           <h3>Peut-on vendre ses parts de SCPI quand on veut ?</h3>
@@ -1199,10 +1171,9 @@ export default function GuideChoisirScpi() {
 
           <h3>Quelle part de son épargne peut-on placer en SCPI ?</h3>
           <p>
-            Cela dépend du reste de votre patrimoine. Comptez d'abord l'immobilier que vous
-            possédez déjà, résidence principale comprise, puis l'épargne dont vous pourriez avoir
-            besoin dans les prochaines années : la SCPI ne devrait porter que sur ce qui peut
-            rester immobilisé huit à dix ans. Voir{" "}
+            Uniquement ce qui peut rester immobilisé huit à dix ans. Mettez de côté l'épargne dont vous
+            pourriez avoir besoin d'ici là, puis comptez l'immobilier que vous possédez déjà,
+            résidence principale comprise : s'il pèse lourd, limitez la part de SCPI. Voir{" "}
             <a href="/guide/diversifier-son-epargne-combien-de-contrats-quelle-repartition">
               comment répartir son épargne
             </a>.
@@ -1228,26 +1199,20 @@ export default function GuideChoisirScpi() {
           <p>
             Les immeubles appartiennent à la SCPI, donc aux associés, et non à la société de
             gestion ; un dépositaire contrôle les actifs. Les associés peuvent désigner une autre
-            société de gestion. Le risque principal d'une SCPI reste la valeur des immeubles et
-            des loyers, pas la solvabilité du gérant.
+            société de gestion. Inquiétez-vous davantage de la valeur des immeubles et des loyers que
+            de la solvabilité du gérant.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Dans quel ordre décider</h2>
           <p>
-            Choisir une SCPI revient moins à désigner la gagnante qu'à éliminer les mauvaises
-            raisons de souscrire : un taux isolé, une plaquette, la pression d'un conseiller. La
-            check-list de ce guide force à regarder le risque, les frais, la liquidité et ce que
-            contient réellement la distribution.
+            Décidez d'abord à quoi servira ce capital, ensuite si vous achetez en direct ou dans un
+            contrat. Comparez enfin deux ou trois SCPI sur les dix points de la check-list. Si la seule
+            raison de souscrire est un taux, une plaquette ou l'insistance d'un conseiller,
+            abstenez-vous : vous risquez de mettre des années à absorber les frais d'entrée, d'avoir un
+            capital bloqué au mauvais moment ou de voir baisser un revenu sur lequel vous comptiez.
           </p>
           <p>
-            Ne pas faire ce travail a un coût précis : des frais d'entrée absorbés pendant des
-            années, un capital bloqué au mauvais moment, ou une distribution qui baisse quand on
-            comptait dessus.
-          </p>
-          <p>
-            La suite logique tient en trois décisions, dans cet ordre : l'usage que vous attendez
-            de ce capital, le cadre de détention, puis deux ou trois SCPI comparées sur les dix
-            points de la check-list. Notre rôle, comme intermédiaire en assurance, se limite à
+            Notre rôle, comme intermédiaire en assurance, se limite à
             l'assurance-vie, au contrat de capitalisation et au PER : nous pouvons vous aider à
             juger si des unités de compte immobilières y ont leur place, et dans quelle
             proportion.
@@ -1255,9 +1220,8 @@ export default function GuideChoisirScpi() {
           <p>
             Si vous hésitez encore entre SCPI et un bien meublé, voyez{" "}
             <a href="/guide/scpi-ou-lmnp-pour-completer-sa-retraite">SCPI ou LMNP pour compléter sa retraite</a>.
-            Pour replacer l'immobilier dans votre trajectoire globale, le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à poser le
-            cadre.
+            Pour savoir de quel revenu vous aurez besoin avant de placer quoi que ce soit, commencez par le{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>.
           </p>
 
           <h2 id="aller-plus-loin">Pour aller plus loin</h2>
@@ -1269,7 +1233,7 @@ export default function GuideChoisirScpi() {
             </li>
             <li>
               <a href="/guide/scpi-assurance-vie-ou-per">SCPI en assurance-vie ou PER</a> : pour
-              trancher la question de l'enveloppe une fois la SCPI jugée.
+              choisir entre les deux contrats une fois la SCPI jugée.
             </li>
             <li>
               <a href="/guide/meilleure-assurance-vie-retraite">Quelle assurance-vie pour la retraite ?</a>{" "}
@@ -1309,20 +1273,20 @@ export default function GuideChoisirScpi() {
             <p>
               Cette analyse est générale et ne constitue pas un conseil personnalisé ni une
               recommandation d'investissement. Les données de marché citées proviennent de
-              communiqués de l'ASPIM et peuvent évoluer. L'exemple chiffré est une illustration
-              pédagogique sans valeur de promesse. Un investissement en SCPI présente un risque de
+              communiqués de l'ASPIM et peuvent évoluer. Les exemples chiffrés sont fictifs et ne
+              promettent rien. Un investissement en SCPI présente un risque de
               perte en capital et une liquidité limitée ; les performances passées ne préjugent pas
               des performances futures.
             </p>
           </div>
           <p>
-            Pour prolonger cette lecture : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a>, le <a href="/simulateur-retraite">simulateur de retraite</a> pour chiffrer un ordre de grandeur selon vos propres hypothèses et les espaces dédiés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+            Vous pouvez aussi lire notre guide de la <a href="/retraite-par-capitalisation">retraite par capitalisation</a>, faire vos calculs avec le <a href="/simulateur-retraite">simulateur de retraite</a> ou ouvrir l'espace qui correspond à votre métier : <a href="/salaries">salariés</a>, <a href="/independants">indépendants</a> ou <a href="/professions-liberales">professions libérales</a>.
           </p>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Une SCPI se vérifie. Sa place dans votre retraite se construit." />
+      <CtaBanner title="Une SCPI a-t-elle sa place dans votre retraite ? Parlons-en" />
     </>
   );
 }

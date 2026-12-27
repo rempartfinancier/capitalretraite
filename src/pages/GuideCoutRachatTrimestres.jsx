@@ -39,7 +39,7 @@ export default function GuideCoutRachatTrimestres() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Le coût que personne ne détaille</span>
+          <span className="eyebrow">Guide</span>
           <h1>Combien coûte le rachat de trimestres pour la retraite ?</h1>
         </div>
       </section>
@@ -47,13 +47,11 @@ export default function GuideCoutRachatTrimestres() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> il n'existe pas de prix fixe pour un trimestre
-              racheté (le nom officiel est « versement pour la retraite », parfois encore appelé
-              « rachat Fillon » par habitude). Le montant dépend de trois paramètres propres à
-              votre situation — l'âge que vous avez au moment de la demande, votre revenu des
-              dernières années, et l'option choisie (taux seul, ou taux et durée
-              d'assurance) — et il évolue chaque année selon un barème publié par l'administration.
-              Seul le simulateur officiel sur{" "}
+              <strong>L'essentiel :</strong> le prix d'un trimestre racheté est calculé
+              individuellement. Il dépend de votre âge au moment de la demande, de votre revenu des
+              dernières années et de l'option choisie (taux seul, ou taux et durée d'assurance). Le
+              barème est publié par l'administration et change chaque année. Seul le simulateur
+              officiel sur{" "}
               <a href="https://www.info-retraite.fr" target="_blank" rel="noopener noreferrer">
                 info-retraite.fr
               </a>{" "}
@@ -61,43 +59,31 @@ export default function GuideCoutRachatTrimestres() {
               <a href="https://www.service-public.fr" target="_blank" rel="noopener noreferrer">
                 service-public.fr
               </a>{" "}
-              peut vous donner un montant réel. Ce que l'on peut en revanche établir sans
-              simulateur : vous ne pouvez pas racheter plus de{" "}
-              {REGIME_GENERAL.rachatTrimestresPlafond} trimestres au total, et la rentabilité de
-              l'opération se juge en comparant ce que vous payez au gain de pension mensuelle que
-              vous toucherez ensuite, multiplié par le nombre d'années où vous percevrez cette
-              pension.
+              peut vous donner un montant réel. Vous ne pouvez pas racheter plus de{" "}
+              {REGIME_GENERAL.rachatTrimestresPlafond} trimestres au total. Pour savoir si
+              l'opération est rentable, comparez ce que vous payez au supplément de pension que vous
+              toucherez, multiplié par le nombre d'années de retraite.
             </p>
           </div>
 
           <p>
-            « Combien ça va me coûter, racheter mes trimestres manquants ? » C'est la première
-            question que pose presque tout le monde en découvrant ce dispositif — et c'est
-            précisément la question à laquelle aucun article sérieux ne peut répondre par un
-            chiffre unique, malgré ce que laissent parfois entendre certains titres racoleurs en
-            ligne. Prenons une situation composite, illustrative, construite à partir de profils
-            que nous croisons régulièrement en rendez-vous : un cadre de 58 ans découvre, en
-            consultant son relevé de carrière, qu'il lui manque six trimestres pour partir à taux
-            plein à 64 ans. Il cherche un prix. Il tombe sur des exemples chiffrés très différents
-            les uns des autres, sans comprendre pourquoi le rachat d'un collègue du même âge
-            coûterait un montant totalement différent du sien.
+            Prenons un exemple fictif. Un cadre de 58 ans découvre, en consultant son relevé de
+            carrière, qu'il lui manque six trimestres pour partir à taux plein à 64 ans. Il cherche
+            un prix et tombe sur des montants très différents les uns des autres. Un collègue du même
+            âge a lui aussi reçu un devis, sans rapport avec le sien.
           </p>
           <p>
-            La réponse tient en une phrase, et elle mérite d'être comprise avant d'aller plus
-            loin : le prix d'un trimestre n'est pas un tarif catalogue, c'est le résultat d'un
-            calcul actuariel (une évaluation financière qui tient compte de la probabilité et de
-            la durée du versement futur d'une pension) mené par la Caisse nationale d'assurance
-            vieillesse, individuellement, pour chaque demandeur. Deux personnes du même âge peuvent
-            payer des montants très différents parce que leurs revenus, et donc leurs futures
-            pensions, ne sont pas les mêmes.
+            L'écart s'explique. La Caisse nationale d'assurance vieillesse fixe le prix demande par
+            demande, avec un calcul actuariel, c'est-à-dire une évaluation qui tient compte de la
+            probabilité et de la durée du versement futur de la pension. Deux personnes du même âge
+            peuvent donc payer des montants très différents, parce que leurs revenus, et donc leurs
+            futures pensions, ne sont pas les mêmes.
           </p>
           <p>
-            Cet article ne vous donnera donc aucun prix en euros — ce serait vous induire en
-            erreur, et nous nous l'interdisons. Il vous donnera en revanche ce qu'aucun simulateur
-            ne fait à votre place : comprendre le mécanisme, savoir quels facteurs font varier la
-            facture, connaître le plafond légal de trimestres rachetables, et disposer d'une
-            méthode pour juger, une fois le devis officiel en main, si l'opération est rentable
-            pour vous.
+            Vous ne trouverez donc pas de tarif ici : il serait faux pour presque tout le monde. Nous
+            expliquons ce qui fait varier la facture, combien de trimestres la loi permet de
+            racheter, et comment juger, une fois le devis officiel en main, si l'opération est
+            rentable pour vous.
           </p>
 
           <div className="sommaire">
@@ -115,7 +101,7 @@ export default function GuideCoutRachatTrimestres() {
               <li><a href="#alternatives">Quelles sont les alternatives au rachat de trimestres ?</a></li>
               <li><a href="#passer-a-l-acte">Quelles sont les solutions possibles, et comment passer à l'acte ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Dans quel ordre procéder</a></li>
             </ol>
           </div>
 
@@ -123,34 +109,29 @@ export default function GuideCoutRachatTrimestres() {
           <h2 id="definition">Qu'est-ce que le rachat de trimestres (versement pour la retraite) ?</h2>
           <p>
             Le rachat de trimestres, dont le nom administratif exact est « versement pour la
-            retraite » (VPLR), est une démarche volontaire qui consiste à payer une somme d'argent
-            à votre régime de retraite de base pour faire valider des trimestres qui, sans ce
-            versement, ne compteraient pas — ou compteraient moins — dans le calcul de votre
-            pension. On l'appelle encore souvent « rachat Fillon », du nom de la loi de 2003 qui a
-            créé ce dispositif ; l'appellation officielle a changé depuis, pas le principe.
+            retraite » (VPLR), est volontaire. Vous payez une somme à votre régime de retraite de
+            base pour faire valider des trimestres qui, sans ce versement, compteraient moins dans le
+            calcul de votre pension, ou pas du tout. On l'appelle encore souvent « rachat Fillon »,
+            du nom de la loi de 2003 qui a créé ce dispositif.
           </p>
           <p>
-            Deux catégories de périodes peuvent faire l'objet d'un rachat. D'une part, les années
-            d'études supérieures validées par un diplôme (dans la limite de 12 trimestres, tous
-            régimes confondus). D'autre part, dans certaines conditions, des années
-            incomplètes — typiquement des années où vous avez travaillé, mais où le nombre de
-            trimestres validés au titre de vos revenus (un trimestre est validé dès qu'un salaire
-            plancher a été cotisé, indépendamment du nombre de mois réellement travaillés) est
-            resté inférieur à quatre.
+            Vous pouvez racheter les années d'études supérieures validées par un diplôme (dans la
+            limite de 12 trimestres, tous régimes confondus) et, dans certaines conditions, des
+            années incomplètes. Ce sont des années où vous avez travaillé, mais validé moins de quatre
+            trimestres. Un trimestre est en effet validé dès qu'un salaire plancher a été cotisé, quel
+            que soit le nombre de mois réellement travaillés.
           </p>
           <p>
-            Le principe reste toujours le même : vous payez aujourd'hui pour combler, plus tard,
-            un manque de trimestres qui, sinon, se traduirait par une décote (une réduction
-            définitive de votre pension si vous partez avant d'avoir la durée d'assurance requise
-            ou l'âge du taux plein automatique) ou par un départ plus tardif que souhaité. Le
-            rachat ne rapporte jamais de trimestres « en plus » de ce qui vous manque réellement :
-            il ne fait que combler un vide identifié sur votre relevé de carrière.
+            Vous payez aujourd'hui pour éviter plus tard une décote (une réduction définitive de votre
+            pension si vous partez avant d'avoir la durée d'assurance requise ou l'âge du taux plein
+            automatique) ou un départ plus tardif que souhaité. Le rachat ne sert qu'à combler un vide
+            identifié sur votre relevé de carrière : il n'apporte rien au-delà de ce qui vous manque
+            réellement.
           </p>
           <p>
-            D'où un préalable qui vaut d'être posé avant tout chiffrage : un trimestre absent du
-            relevé par erreur de report n'a pas à être racheté, il doit être rétabli sur
-            justificatifs — et cette rectification, elle, est gratuite. Contrôler son relevé avant
-            d'envisager un versement est donc le premier réflexe, décrit pas à pas dans{" "}
+            Commencez donc par contrôler ce relevé. Un trimestre absent à cause d'une erreur de report
+            n'a pas à être racheté : il est rétabli sur justificatifs, gratuitement. La marche à
+            suivre est décrite pas à pas dans{" "}
             <a href="/guide/verifier-releve-de-carriere-retraite">
               notre guide sur la vérification du relevé de carrière
             </a>
@@ -159,9 +140,8 @@ export default function GuideCoutRachatTrimestres() {
 
           <h2 id="options">Les deux options de rachat : taux seul, ou taux et durée d'assurance</h2>
           <p>
-            C'est le premier choix à faire, et il a un impact direct sur le prix : la Caisse
-            nationale d'assurance vieillesse propose deux options, qui ne rachètent pas tout à fait
-            la même chose.
+            La Caisse nationale d'assurance vieillesse propose deux options, qui n'ouvrent pas les
+            mêmes droits et n'ont pas le même prix.
           </p>
           <div className="table-scroll">
             <table>
@@ -169,7 +149,7 @@ export default function GuideCoutRachatTrimestres() {
                 <tr>
                   <th>Option</th>
                   <th>Ce qu'elle améliore</th>
-                  <th>Effet concret</th>
+                  <th>Effet sur la pension</th>
                   <th>Coût relatif</th>
                 </tr>
               </thead>
@@ -190,98 +170,84 @@ export default function GuideCoutRachatTrimestres() {
             </table>
           </div>
           <p>
-            Concrètement : si votre seul objectif est d'éviter une décote au régime général sans
-            chercher à jouer sur la durée d'assurance globale, l'option « taux seul » suffit et
-            coûte moins cher. Si vous visez aussi une pension de base plus élevée grâce à une
-            durée d'assurance plus longue, l'option « taux et durée d'assurance » est nécessaire —
-            mais elle a un prix plus élevé, car elle achète davantage de droits. Aucune des deux
+            Si vous cherchez seulement à éviter une décote au régime général, l'option « taux seul »
+            suffit et coûte moins cher. Si vous voulez aussi une pension de base plus élevée grâce à
+            une durée d'assurance plus longue, il faut l'option « taux et durée d'assurance », plus
+            chère parce qu'elle donne davantage de droits. Aucune des deux
             n'ajoute de points Agirc-Arrco, et les trimestres rachetés ne sont pas pris en compte
             pour ouvrir le droit à une retraite anticipée (service-public.gouv.fr, F32743). Le simulateur officiel demande de préciser
-            l'option choisie avant de calculer un montant : c'est la première décision à
-            trancher, avant même de simuler quoi que ce soit.
+            l'option avant de calculer un montant. En cas de doute, faites les deux simulations.
           </p>
 
           <h2 id="facteurs">Qu'est-ce qui fait varier le prix d'un trimestre racheté ?</h2>
           <p>
-            Voici le cœur du sujet, et la raison pour laquelle aucun article — y compris
-            celui-ci — ne peut légitimement vous donner un montant en euros. Le prix est recalculé
-            individuellement pour chaque demande, en fonction de trois facteurs principaux.
+            Le prix est recalculé pour chaque demande, en fonction de trois facteurs principaux.
           </p>
           <ul>
             <li>
               <strong>Votre âge au moment du rachat.</strong> Plus vous rachetez tôt, moins le
-              trimestre coûte cher. La logique est actuarielle : racheter à 30 ans revient moins
-              cher qu'à 58 ans, parce que la caisse de retraite capitalise implicitement votre
-              versement sur une durée plus longue avant de vous verser la pension correspondante.
-              C'est souvent l'inverse de l'intuition : on pense au rachat de trimestres en fin de
-              carrière, au moment où le manque devient visible sur le relevé, alors que le
-              rachat aurait été nettement moins coûteux quinze ou vingt ans plus tôt.
+              trimestre coûte cher. Racheter à 30 ans revient moins
+              cher qu'à 58 ans, parce que la caisse dispose de votre versement plus longtemps avant
+              de vous verser la pension correspondante. Or on y pense surtout en fin de carrière,
+              quand le manque devient visible sur le relevé, alors que le rachat aurait été nettement
+              moins coûteux quinze ou vingt ans plus tôt.
             </li>
             <li>
               <strong>Vos revenus d'activité récents.</strong> Le barème officiel comporte trois tranches, selon que votre revenu moyen est inférieur à 75 % du plafond de la sécurité sociale, compris entre 75 % et 100 %, ou supérieur ; la période retenue vous est précisée par le simulateur et le formulaire. Plus vos
-              revenus sont élevés, plus le trimestre racheté est cher — car la future pension que
-              ce trimestre contribue à financer sera elle-même plus élevée.
+              revenus sont élevés, plus le trimestre racheté est cher, car la pension qu'il contribue
+              à financer sera elle-même plus élevée.
             </li>
             <li>
-              <strong>L'option choisie</strong> (taux seul, ou taux et durée d'assurance) — détaillée
-              plus haut, elle fait varier le prix pour un même âge et un même revenu.
+              <strong>L'option choisie</strong> (taux seul, ou taux et durée d'assurance). À âge et
+              revenu égaux, la seconde coûte plus cher.
             </li>
           </ul>
           <p>
-            À cela s'ajoute un paramètre collectif : le barème est révisé chaque année par arrêté
-            ministériel. Le montant obtenu aujourd'hui pour un trimestre ne sera pas
-            nécessairement identique à celui obtenu l'an prochain, pour une situation en apparence
-            comparable.
+            Le barème est en outre révisé chaque année par arrêté ministériel. Un devis obtenu
+            aujourd'hui peut donc différer de celui que vous obtiendriez l'an prochain dans les mêmes
+            conditions.
           </p>
           <div className="note">
             <p>
-              Conséquence pratique : ignorez tout article, forum ou vidéo qui affiche un prix « au
-              trimestre » sans préciser l'âge, le revenu et l'option retenus — ce chiffre ne vous
-              concerne pas. La seule démarche fiable consiste à demander une évaluation
-              personnalisée sur{" "}
+              Ignorez les articles, forums ou vidéos qui affichent un prix « au trimestre » sans
+              préciser l'âge, le revenu et l'option retenus : ce chiffre ne vous concerne pas.
+              Demandez plutôt une évaluation personnalisée sur{" "}
               <a href="https://www.info-retraite.fr" target="_blank" rel="noopener noreferrer">
                 info-retraite.fr
               </a>{" "}
               (espace personnel, rubrique dédiée au rachat de trimestres) ou auprès de votre
-              caisse de retraite, en précisant votre situation exacte. Cette évaluation est
-              gratuite et sans engagement ; elle seule vaut un montant réel, valable pour l'année
-              en cours.
+              caisse de retraite. Elle est gratuite, sans engagement, et valable pour l'année en
+              cours.
             </p>
           </div>
 
           <h2 id="plafond">Combien de trimestres peut-on racheter au maximum ?</h2>
           <p>
-            C'est l'un des rares chiffres stables du dispositif, fixé par la loi et non par un
-            barème annuel : vous pouvez racheter au maximum{" "}
+            La loi fixe le maximum, qui ne change pas avec le barème annuel : vous pouvez racheter
+            jusqu'à{" "}
             <strong>{REGIME_GENERAL.rachatTrimestresPlafond} trimestres</strong>, soit l'équivalent
             de trois années, tous régimes d'affiliation confondus. Ce plafond s'applique
             globalement, que vous rachetiez des trimestres d'études, des années incomplètes, ou
             un mélange des deux.
           </p>
           <p>
-            Douze trimestres, c'est significatif mais cela reste borné : si votre relevé de
-            carrière affiche vingt trimestres manquants pour le taux plein, le rachat ne pourra
-            en combler qu'une partie. Les autres devront s'obtenir autrement — en travaillant plus
-            longtemps, en jouant sur l'âge de départ, ou en acceptant une décote partielle. C'est
-            pourquoi la première étape, avant même de songer au rachat, consiste à obtenir un
-            relevé de situation individuelle précis et à identifier l'écart réel entre votre durée
-            d'assurance actuelle et celle exigée pour votre génération.
+            Si votre relevé de carrière affiche vingt trimestres manquants pour le taux plein, le
+            rachat n'en comblera donc qu'une partie. Pour le reste, il faudra travailler plus
+            longtemps, décaler le départ ou accepter une décote partielle. Demandez un relevé de
+            situation individuelle à jour et mesurez l'écart entre votre durée d'assurance actuelle et
+            celle exigée pour votre génération avant de songer au rachat.
           </p>
           <p>
-            Ce plafond de {REGIME_GENERAL.rachatTrimestresPlafond} trimestres est aussi une bonne
-            raison de ne pas attendre le dernier moment pour se poser la question : plus l'écart à
-            combler est identifié tôt, plus vous avez de marge pour arbitrer entre rachat partiel,
-            poursuite d'activité, ou{" "}
+            N'attendez pas la dernière année pour faire ce compte. Plus l'écart est identifié tôt,
+            plus vous avez de marge pour choisir entre un rachat partiel, une poursuite d'activité ou
+            un{" "}
             <a href="/guide/cumul-emploi-retraite-comment-ca-marche">cumul emploi-retraite</a>{" "}
             si le rachat total ne suffit pas à atteindre le taux plein.
           </p>
 
           <h2 id="rentabilite">Le rachat de trimestres est-il rentable ? La méthode du seuil de rentabilité</h2>
           <p>
-            Une fois le devis officiel obtenu, la vraie question devient : cette somme
-            vaut-elle le coup ? La méthode de raisonnement est simple dans son principe, même si
-            le montant à y injecter (le prix réel du rachat) ne peut venir que du simulateur
-            officiel. Il s'agit de comparer :
+            Une fois le devis officiel obtenu, comparez :
           </p>
           <ul>
             <li>ce que vous payez aujourd'hui (le prix du rachat, donné par info-retraite.fr) ;</li>
@@ -291,58 +257,43 @@ export default function GuideCoutRachatTrimestres() {
             </li>
           </ul>
           <p>
-            Le nombre d'années pendant lequel une pension est perçue détermine directement combien
-            de temps il faut pour que le gain cumulé dépasse le prix payé — c'est ce qu'on appelle
-            le seuil de rentabilité, ou point mort.
+            Le seuil de rentabilité, ou point mort, est le nombre d'années de retraite au bout duquel
+            le gain cumulé dépasse le prix payé.
           </p>
           <div className="note">
             <p>
-              <strong>Avertissement avant les chiffres qui suivent :</strong> l'exemple ci-dessous
-              est entièrement illustratif. Il utilise une pension mensuelle hypothétique
-              ({euros(ILLUSTRATIF.pensionMensuelleIllustrative)} par mois) et un taux de
-              décote/surcote par trimestre issu du barème légal du régime général
-              ({pct(REGIME_GENERAL.decoteParTrimestre)} par trimestre manquant ou excédentaire),
-              uniquement pour illustrer la méthode de calcul. Il n'a strictement aucun lien avec un
-              tarif de rachat réel, qui dépend de votre âge, de votre revenu et de l'option
-              choisie, et que seul le simulateur officiel peut établir.
+              <strong>Exemple fictif.</strong> Le calcul part d'une pension hypothétique
+              ({euros(ILLUSTRATIF.pensionMensuelleIllustrative)} par mois) et du taux légal de
+              décote ou de surcote du régime général
+              ({pct(REGIME_GENERAL.decoteParTrimestre)} par trimestre manquant ou excédentaire). Il
+              montre la méthode et ne donne aucun tarif de rachat réel.
             </p>
           </div>
           <p>
             Reprenons notre cadre fictif de 58 ans, avec une pension de base illustrative de{" "}
-            {euros(ILLUSTRATIF.pensionMensuelleIllustrative)} par mois à taux plein. Un trimestre
-            manquant qui resterait non racheté entraînerait, dans cet exemple, une décote de{" "}
-            {pct(REGIME_GENERAL.decoteParTrimestre)} appliquée à cette pension — soit, à l'inverse,
-            un gain d'environ{" "}
-            {euros(gainMensuelIllustratifParTrimestre)} par mois si ce trimestre est racheté et
-            validé, dans la limite du plafond de {REGIME_GENERAL.decotePlafondTrimestres}{" "}
-            trimestres de décote maximale prévu par le régime général. Ce gain mensuel, une fois
-            connu, se compare ensuite au prix réel du rachat obtenu via le simulateur : divisez ce
-            prix par le gain mensuel pour obtenir, en mois, le délai à partir duquel l'opération
-            devient rentable. Si ce délai est très inférieur à votre espérance de perception de la
-            pension, l'opération tend à être rentable ; s'il l'approche ou le dépasse, la prudence
-            s'impose.
+            {euros(ILLUSTRATIF.pensionMensuelleIllustrative)} par mois à taux plein. Chaque trimestre
+            manquant entraîne une décote de {pct(REGIME_GENERAL.decoteParTrimestre)}. Le racheter
+            rapporte donc environ {euros(gainMensuelIllustratifParTrimestre)} par mois, dans la limite
+            des {REGIME_GENERAL.decotePlafondTrimestres} trimestres de décote maximale prévus par le
+            régime général. Divisez le prix du devis par ce gain mensuel : vous obtenez, en mois, le
+            délai à partir duquel l'opération devient rentable. S'il est très inférieur à la durée de
+            retraite que vous pouvez espérer, le rachat tend à être rentable. S'il l'approche ou la
+            dépasse, mieux vaut s'abstenir ou racheter moins.
           </p>
           <p>
-            Notre analyse : cette logique de seuil de rentabilité doit systématiquement intégrer
-            deux nuances. D'abord, la déductibilité fiscale : les sommes versées au titre du
-            rachat de trimestres sont déductibles du revenu imposable de l'année du versement,
-            ce qui réduit le coût réel pour les foyers fortement imposés — un avantage à intégrer
-            au calcul, en parallèle du prix affiché par le simulateur. Ensuite, l'incertitude sur
-            la durée de perception : personne ne connaît sa propre espérance de vie, et le
-            rachat de trimestres a, de ce point de vue, la nature d'un pari sur la longévité —
-            un pari qui devient d'autant plus favorable que la pension est perçue longtemps. Ce
-            n'est jamais une certitude absolue, contrairement à ce qu'affichent certains
-            comparatifs simplistes.
+            Deux points modifient ce calcul. Les sommes versées sont déductibles du revenu imposable
+            de l'année du versement, ce qui réduit le coût réel pour les foyers fortement imposés :
+            raisonnez sur le prix après économie d'impôt. Et personne ne sait combien de temps il
+            touchera sa pension. Un rachat est donc un pari sur la longévité, gagnant si votre
+            retraite est longue, perdant si elle est courte.
           </p>
 
           <h2 id="per-ou-rachat">Rachat de trimestres ou épargne sur un PER : lequel privilégier ?</h2>
           <p>
-            La question revient souvent, car les deux dispositifs partagent un point commun : une
-            déduction fiscale à l'entrée. Le versement pour la retraite comme les versements
+            Les deux donnent droit à une déduction fiscale l'année du versement. Le versement pour la retraite comme les versements
             volontaires sur un{" "}
             <a href="/strategies/per">PER (plan d'épargne retraite)</a> viennent réduire le revenu
-            imposable de l'année, dans des plafonds différents. Au-delà de ce point commun, leur
-            nature est très différente.
+            imposable, dans des plafonds différents. Le reste diffère.
           </p>
           <div className="table-scroll">
             <table>
@@ -367,7 +318,7 @@ export default function GuideCoutRachatTrimestres() {
                   </td>
                   <td>
                     Un capital ou une rente dont le montant dépend des supports choisis et de leur
-                    performance — sans garantie sur les supports en unités de compte
+                    performance, sans garantie sur les supports en unités de compte
                   </td>
                 </tr>
                 <tr>
@@ -377,7 +328,7 @@ export default function GuideCoutRachatTrimestres() {
                     de récupérer la somme versée
                   </td>
                   <td>
-                    Relative : les supports peuvent être arbitrés, et l'épargne reste identifiable
+                    Relative : vous pouvez changer de supports, et l'épargne reste identifiable
                     jusqu'à la liquidation (hors cas de déblocage anticipé)
                   </td>
                 </tr>
@@ -404,42 +355,35 @@ export default function GuideCoutRachatTrimestres() {
             </table>
           </div>
           <p>
-            Notre analyse : les deux ne sont pas substituables, ils répondent à des besoins
-            différents. Le rachat de trimestres a du sens quand l'objectif est précis et daté —
-            atteindre le taux plein à un âge donné, éviter une décote identifiée — et que le calcul de seuil de rentabilité, une fois le
-            devis officiel obtenu, se révèle favorable compte tenu de votre situation personnelle
-            et familiale. Le PER a davantage vocation à constituer un complément de revenu
-            disponible et piloté, avec plus de souplesse mais sans la garantie viagère d'une
-            pension de régime général. Nombre de situations gagnent d'ailleurs à combiner les
-            deux plutôt qu'à choisir l'un contre l'autre — c'est un arbitrage qui mérite d'être
-            posé avec un{" "}
-            <a href="/guide/conseiller-ou-gerer-seul-sa-retraite">regard extérieur</a>, tant les
-            paramètres (âge, carrière, fiscalité, situation familiale) sont propres à chacun. Pour
-            les indépendants, la question se pose différemment compte tenu de l'existence du{" "}
-            <a href="/guide/retraite-independants-per-ou-madelin">PER ou Madelin</a>, avec ses
-            propres règles de déduction.
+            Le rachat a du sens quand l'objectif est précis et daté (atteindre le taux plein à un âge
+            donné, éviter une décote identifiée) et que le devis officiel donne un point mort
+            favorable. Le PER sert plutôt à constituer un complément de revenu que vous pilotez
+            vous-même, avec plus de souplesse mais sans la garantie à vie d'une pension du régime
+            général. On peut aussi faire les deux. Si vous hésitez sur la répartition, notre guide{" "}
+            <a href="/guide/conseiller-ou-gerer-seul-sa-retraite">conseiller ou gérer seul</a> aide à
+            savoir quand un regard extérieur est utile. Les indépendants ont leurs propres règles de
+            déduction : voir <a href="/guide/retraite-independants-per-ou-madelin">PER ou Madelin</a>.
           </p>
 
           <h2 id="comment-choisir">Comment choisir entre racheter des trimestres et épargner autrement ?</h2>
           <p>
-            Avant de comparer des produits, il faut savoir ce que l'on cherche à acheter. Un rachat
-            de trimestres achète une pension plus élevée, versée à vie, ou la possibilité de partir
-            plus tôt sans minoration. Une épargne achète un capital dont vous restez maître. Les
-            deux répondent rarement au même besoin. Nous examinons les critères dans cet ordre en
-            rendez-vous, du plus déterminant au plus secondaire.
+            Un rachat de trimestres donne une pension plus élevée, versée à vie, ou la possibilité de
+            partir plus tôt sans minoration. Une épargne donne un capital dont vous restez maître. Les
+            deux répondent rarement au même besoin. Pour choisir, posez-vous ces questions dans
+            l'ordre, de la plus déterminante à la plus secondaire.
           </p>
           <ol>
             <li>
               <strong>Le manque est-il réel ?</strong> Un trimestre oublié sur le relevé se
               rétablit gratuitement sur justificatifs. Un trimestre qui sera de toute façon acquis
-              en travaillant jusqu'à la date de départ prévue n'a pas à être payé. Seul l'écart qui
-              subsiste à la date de départ visée mérite un chiffrage.
+              en travaillant jusqu'à la date de départ prévue n'a pas à être payé. Ne chiffrez que
+              l'écart qui subsiste à la date de départ visée.
             </li>
             <li>
               <strong>La date de départ est-elle arrêtée ?</strong> Le rachat est définitif. Si
               vous travaillez finalement plus longtemps que prévu, les trimestres rachetés peuvent
-              devenir inutiles, et la somme versée ne vous est pas rendue. Plus la date de départ
-              est incertaine, plus la prudence s'impose.
+              devenir inutiles, et la somme versée ne vous est pas rendue. Si votre date de
+              départ est incertaine, attendez de l'avoir fixée.
             </li>
             <li>
               <strong>Combien d'années faut-il pour rentrer dans ses frais ?</strong> C'est le
@@ -468,7 +412,7 @@ export default function GuideCoutRachatTrimestres() {
             <li>
               <strong>Quel est votre état de santé, et quelle longévité observe-t-on dans votre
               famille ?</strong> Personne ne connaît la durée de sa retraite, mais c'est elle qui
-              décide de la rentabilité. Ce critère est personnel, et il ne se délègue pas.
+              décide de la rentabilité. Vous seul pouvez répondre.
             </li>
           </ol>
           <h3>Les vérifications à faire avant de demander un devis</h3>
@@ -480,7 +424,7 @@ export default function GuideCoutRachatTrimestres() {
             <li>Relever la tranche marginale d'imposition sur le dernier avis d'impôt.</li>
             <li>Demander l'évaluation pour les deux options, afin de comparer deux prix et deux gains.</li>
           </ul>
-          <h3>Les pièges que nous rencontrons le plus souvent</h3>
+          <h3>Les pièges à éviter</h3>
           <ul>
             <li>
               <strong>Racheter pour une carrière longue.</strong> Les trimestres rachetés au titre
@@ -513,11 +457,10 @@ export default function GuideCoutRachatTrimestres() {
 
           <h2 id="meilleur-choix">Quel est le meilleur choix : rachat de trimestres, PER ou assurance-vie ?</h2>
           <p>
-            Il n'y a pas de meilleur choix dans l'absolu, et un classement général serait
-            trompeur. Le résultat dépend de quatre données : le nombre de trimestres manquants,
-            le temps qui vous sépare du départ, votre tranche d'imposition et ce que vous voulez
-            laisser à vos proches. Les profils qui suivent sont des cas d'école, construits pour
-            montrer le raisonnement. Ils ne décrivent aucun client réel et ne valent pas
+            Près du départ, avec peu de trimestres manquants et une tranche à 30 % ou plus, regardez
+            d'abord le rachat. Loin du départ, une épargne est plus adaptable. Ce que vous
+            voulez laisser à vos proches compte aussi. Les profils du
+            tableau sont des cas d'école ; ils ne décrivent aucun client réel et ne valent pas
             recommandation.
           </p>
           <div className="table-scroll">
@@ -571,11 +514,11 @@ export default function GuideCoutRachatTrimestres() {
             </table>
           </div>
           <p>
-            Pour départager deux pistes, nous retenons toujours les mêmes critères : le coût net
-            d'impôt, la durée nécessaire pour récupérer la mise, la part de l'effort que vous
-            pouvez reprendre en cas de besoin, le degré de certitude du résultat et ce qui revient
-            à vos proches. Le rachat l'emporte sur la certitude et sur la durée, puisque la pension
-            est versée à vie. L'épargne l'emporte sur la souplesse et sur la transmission. Aucun
+            Pour départager deux pistes, comparez le coût net d'impôt, la durée nécessaire pour
+            récupérer la mise, la part de l'argent que vous pouvez reprendre en cas de besoin, le
+            degré de certitude du résultat et ce qui revient à vos proches. Le rachat l'emporte sur la
+            certitude et sur la durée, puisque la pension est versée à vie. L'épargne l'emporte sur la
+            souplesse et sur la transmission. Aucun
             contrat d'épargne ne valide de trimestres, et aucun rachat ne constitue un capital.
             Pour le choix du contrat lui-même, voir{" "}
             <a href="/guide/quel-est-le-meilleur-per">quel est le meilleur PER</a> et{" "}
@@ -587,9 +530,9 @@ export default function GuideCoutRachatTrimestres() {
 
           <h2 id="differences">Quelle est la différence entre le rachat de trimestres, le PER et l'assurance-vie ?</h2>
           <p>
-            Le tableau de la section précédente opposait le rachat au seul PER. Celui-ci ajoute
-            l'assurance-vie et porte sur les points pratiques : qui reçoit l'argent, quand il
-            redevient disponible, ce qu'il coûte et ce que l'on peut encore changer après coup.
+            Ce tableau ajoute l'assurance-vie et répond aux questions pratiques : qui reçoit l'argent,
+            quand il redevient disponible, ce qu'il coûte et ce que l'on peut encore changer après
+            coup.
           </p>
           <div className="table-scroll">
             <table>
@@ -660,8 +603,7 @@ export default function GuideCoutRachatTrimestres() {
             </table>
           </div>
           <p>
-            Deux lignes décident souvent de tout : la disponibilité et la possibilité de revenir
-            en arrière. Le rachat est le seul des trois où l'argent ne revient jamais sous forme de
+            Regardez surtout la disponibilité et la possibilité de revenir en arrière. Le rachat est le seul des trois où l'argent ne revient jamais sous forme de
             capital. C'est aussi le seul qui ne dépend ni des marchés ni d'un niveau de frais. Sur
             le détail des deux contrats d'épargne, voir{" "}
             <a href="/guide/per-vs-assurance-vie-retraite">
@@ -673,9 +615,8 @@ export default function GuideCoutRachatTrimestres() {
 
           <h2 id="alternatives">Quelles sont les alternatives au rachat de trimestres ?</h2>
           <p>
-            Le rachat n'est qu'une des façons de traiter un manque de trimestres, et ce n'est pas
-            toujours la première à étudier. Les solutions gratuites passent avant les solutions
-            payantes.
+            Il existe d'autres façons de traiter un manque de trimestres. Commencez par celles qui sont
+            gratuites.
           </p>
           <ul>
             <li>
@@ -743,10 +684,9 @@ export default function GuideCoutRachatTrimestres() {
 
           <h2 id="passer-a-l-acte">Quelles sont les solutions possibles, et comment passer à l'acte ?</h2>
           <p>
-            Le rachat de trimestres ne s'achète pas chez un intermédiaire. Il se demande à la
-            caisse de retraite dont vous relevez, et à elle seule. Aucun courtier, aucune banque,
-            aucun cabinet ne peut le vendre à sa place, et l'évaluation de la caisse est gratuite.
-            Trois types d'acteurs interviennent, chacun dans son rôle.
+            Le rachat se demande à la caisse de retraite dont vous relevez, et à elle seule. Aucun
+            courtier, aucune banque, aucun cabinet ne peut le vendre à sa place, et l'évaluation de la
+            caisse est gratuite. Trois types d'acteurs peuvent intervenir.
           </p>
           <div className="table-scroll">
             <table>
@@ -784,7 +724,7 @@ export default function GuideCoutRachatTrimestres() {
           <p>
             Le tableau qui suit applique la méthode à un devis inventé pour l'exemple. Le montant
             de {euros(devisFictif)} pour {trimestresFictifs} trimestres est une hypothèse de
-            calcul et non un tarif : il ne correspond à aucun barème. La pension de{" "}
+            calcul, qui ne correspond à aucun barème. La pension de{" "}
             {euros(ILLUSTRATIF.pensionMensuelleIllustrative)} par mois et la tranche à {tmiFictive} %
             sont également des hypothèses. Remplacez-les par votre devis, votre estimation de
             pension et votre tranche.
@@ -840,8 +780,8 @@ export default function GuideCoutRachatTrimestres() {
           <p>
             Cet exemple ne tient compte ni de la revalorisation des pensions, ni de l'impôt sur le
             supplément de pension, ni d'un éventuel effet sur la retraite complémentaire, ni de ce
-            qu'aurait rapporté ou perdu la même somme placée ailleurs. Il donne un ordre de
-            raisonnement, pas un résultat. La comparaison complète avec un PER, à montant égal,
+            qu'aurait rapporté ou perdu la même somme placée ailleurs. Refaites le calcul avec vos
+            propres chiffres. La comparaison complète avec un PER, à montant égal,
             figure dans{" "}
             <a href="/guide/rachat-de-trimestres-ou-per-que-choisir">notre guide « rachat de trimestres ou PER »</a>.
           </p>
@@ -884,15 +824,13 @@ export default function GuideCoutRachatTrimestres() {
             </li>
           </ol>
           <p>
-            Sur la renonciation, les règles s'opposent. Un rachat de trimestres payé ne se rétracte
-            pas et ne se rembourse pas. Un contrat d'assurance-vie ou un PER assurantiel ouvre un
+            Un rachat de trimestres payé ne se rétracte pas et ne se rembourse pas. Un contrat d'assurance-vie ou un PER assurantiel ouvre un
             délai de renonciation de 30 jours calendaires à compter du moment où vous êtes informé
-            de la conclusion du contrat (article L. 132-5-1 du Code des assurances). La prudence
-            n'a donc pas le même prix des deux côtés : une erreur sur un contrat se corrige, une
-            erreur sur un rachat se conserve. Le détail de la procédure, formulaire par formulaire,
-            est décrit dans{" "}
+            de la conclusion du contrat (article L. 132-5-1 du Code des assurances). Vous avez donc
+            davantage intérêt à prendre votre temps avant un rachat. La procédure est décrite,
+            formulaire par formulaire, dans{" "}
             <a href="/guide/racheter-des-trimestres-demarche-option-deduction">
-              notre guide de la démarche de rachat
+              notre guide de la demande de rachat
             </a>
             .
           </p>
@@ -921,24 +859,22 @@ export default function GuideCoutRachatTrimestres() {
           <p>
             Non. Une fois le versement effectué et les trimestres validés, l'opération est
             définitive. Il n'existe pas de droit de rétractation ni de remboursement, y compris si
-            votre situation professionnelle ou personnelle change ensuite. C'est précisément
-            pourquoi le calcul de seuil de rentabilité doit être fait avant de payer, jamais après.
+            votre situation professionnelle ou personnelle change ensuite. Faites donc
+            le calcul de rentabilité avant de payer.
           </p>
           <h3>Peut-on payer le rachat de trimestres en plusieurs fois ?</h3>
           <p>
-            Un paiement échelonné est possible dans certains cas, sur une durée qui dépend du
-            nombre de trimestres rachetés, mais les modalités précises (durée, majoration
-            éventuelle en cas d'étalement) doivent être vérifiées directement auprès de votre
-            caisse de retraite ou sur info-retraite.fr au moment de la demande, car elles peuvent
-            évoluer.
+            Oui, dans certains cas, sur une durée qui dépend du nombre de trimestres rachetés. Les
+            modalités (durée, majoration éventuelle en cas d'étalement) peuvent évoluer :
+            vérifiez-les auprès de votre caisse de retraite ou sur info-retraite.fr au moment de la
+            demande.
           </p>
           <h3>Le rachat de trimestres d'études coûte-t-il le même prix que le rachat d'années incomplètes ?</h3>
           <p>
             Le mode de calcul du prix repose sur les mêmes facteurs (âge, revenu, option), que le
             trimestre racheté corresponde à une année d'études ou à une année incomplète. En
-            revanche, un tarif réduit existe pour le rachat d'années d'études supérieures demandé au plus tard le 31 décembre de l'année des 40 ans, dans la limite d'un nombre de trimestres — un point à
-            vérifier explicitement lors de la simulation, car il peut réduire sensiblement le
-            montant.
+            revanche, un tarif réduit existe pour le rachat d'années d'études supérieures demandé au plus tard le 31 décembre de l'année des 40 ans, dans la limite d'un nombre de trimestres. Vérifiez ce
+            point lors de la simulation, car il peut réduire sensiblement le montant.
           </p>
           <h3>Le rachat de trimestres améliore-t-il aussi ma retraite complémentaire Agirc-Arrco ?</h3>
           <p>
@@ -951,12 +887,10 @@ export default function GuideCoutRachatTrimestres() {
           </p>
           <h3>À quel âge faut-il envisager un rachat de trimestres ?</h3>
           <p>
-            Il n'y a pas d'âge unique, mais un principe : plus vous rachetez tôt, moins le
-            trimestre coûte cher, car le calcul actuariel est plus favorable à distance de la
-            retraite. Dans la pratique, la plupart des demandes se concentrent entre 50 et 60 ans,
-            au moment où l'écart de trimestres devient visible et où le projet de départ se
-            précise — mais rien n'empêche, sur le plan des règles, une demande plus précoce si le
-            manque est déjà identifié.
+            Plus vous rachetez tôt, moins le trimestre coûte cher, car le calcul actuariel est plus
+            favorable loin de la retraite. La plupart des demandes se concentrent entre 50 et 60 ans,
+            quand l'écart de trimestres devient visible et que le projet de départ se précise. Les
+            règles permettent une demande plus précoce si le manque est déjà identifié.
           </p>
           <h3>Le rachat de trimestres évite-t-il automatiquement toute décote ?</h3>
           <p>
@@ -971,53 +905,38 @@ export default function GuideCoutRachatTrimestres() {
           <p>
             Oui, un dispositif de rachat existe également dans la fonction publique, avec ses
             propres règles de calcul et sa propre caisse de gestion (la CNRACL notamment). Les
-            grands principes — âge, revenu, option, plafond de trimestres — restent comparables,
-            mais les montants et certaines conditions diffèrent du régime général des salariés du
+            grands principes (âge, revenu, option, plafond de trimestres) restent comparables, mais les montants et certaines conditions diffèrent du régime général des salariés du
             privé. Voir notre guide dédié à{" "}
             <a href="/guide/retraite-fonctionnaires-completer">la retraite des fonctionnaires</a>.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Dans quel ordre procéder</h2>
           <p>
-            Reprenons le fil. Le rachat de trimestres n'a pas de prix universel, et c'est
-            précisément ce qui en fait un sujet mal traité en ligne : on cherche un tarif, on ne
-            trouve que des exemples qui ne correspondent jamais tout à fait à sa propre situation.
-            Ce que l'on peut établir sans simulateur, en revanche, structure déjà une bonne partie
-            de la décision : le prix dépend de l'âge, du revenu et de l'option choisie ; le
-            plafond légal est de {REGIME_GENERAL.rachatTrimestresPlafond} trimestres ; et la
-            rentabilité se juge en comparant le prix payé (une fois connu) au gain de pension
-            mensuelle, multiplié par la durée probable de perception.
+            Demandez d'abord un relevé de situation individuelle à jour, pour connaître le nombre de
+            trimestres qui vous manquent réellement. Faites ensuite chiffrer le rachat sur
+            info-retraite.fr, pour les deux options si vous hésitez. Avec ce montant, calculez le point
+            mort en tenant compte de la déduction fiscale et de votre situation familiale.
           </p>
           <p>
-            La démarche que nous recommandons, dans l'ordre : obtenir d'abord un relevé de
-            situation individuelle précis pour quantifier l'écart réel de trimestres ; demander
-            ensuite une évaluation chiffrée personnalisée sur info-retraite.fr, pour les deux
-            options si le doute persiste ; appliquer alors la méthode de seuil de rentabilité à ce
-            montant réel, en tenant compte de la déduction fiscale et de votre situation
-            familiale ; et enfin, si l'écart dépasse ce que le rachat peut combler, explorer les
-            compléments — décalage du départ, <a href="/guide/cumul-emploi-retraite-comment-ca-marche">cumul emploi-retraite</a>,
-            ou renforcement de l'épargne via un{" "}
-            <a href="/guide/faut-il-ouvrir-un-per">PER</a>. Le mécanisme de décote lui-même, et la
-            façon dont il s'articule avec l'âge du taux plein automatique
-            ({REGIME_GENERAL.ageTauxPleinAutomatique} ans), fait l'objet de notre guide sur{" "}
-            <a href="/guide/surcote-decote-retraite">la surcote et la décote</a>, complémentaire de
-            celui-ci.
+            Si l'écart dépasse ce que le rachat peut combler, regardez les compléments : décaler le
+            départ, un <a href="/guide/cumul-emploi-retraite-comment-ca-marche">cumul emploi-retraite</a>{" "}
+            ou une épargne sur un <a href="/guide/faut-il-ouvrir-un-per">PER</a>. Pour comprendre la
+            décote et ce qui change à l'âge du taux plein automatique
+            ({REGIME_GENERAL.ageTauxPleinAutomatique} ans), lisez notre guide sur{" "}
+            <a href="/guide/surcote-decote-retraite">la surcote et la décote</a>.
           </p>
           <p>
-            Cette décision engage une somme définitive et non récupérable : elle mérite d'être
-            posée avec l'ensemble de votre relevé de carrière sous les yeux, pas isolément. C'est
-            exactement l'objet de notre{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit</a> : nous reprenons avec vous votre
-            relevé de situation individuelle, le devis officiel une fois obtenu, et le comparons
-            aux autres leviers disponibles pour votre horizon de départ.
+            La somme versée ne se récupère pas : prenez le temps de comparer. Lors du{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit</a>, nous reprenons avec vous votre relevé
+            et le devis officiel, puis nous les comparons aux autres solutions possibles d'ici votre
+            départ.
           </p>
           <div className="note">
             <p>
               Cet article décrit un mécanisme légal et ses facteurs de variation ; il ne constitue
               ni un devis ni un conseil personnalisé. Aucun montant en euros cité ici ne
-              correspond à un prix de rachat réel — seuls le simulateur officiel d'info-retraite.fr
-              et votre caisse de retraite peuvent établir un chiffre valable pour votre situation,
-              à la date de votre demande. Les exemples chiffrés de cet article reposent sur des
+              correspond à un prix de rachat réel : seuls le simulateur officiel d'info-retraite.fr
+              et votre caisse de retraite peuvent établir le vôtre, à la date de votre demande. Les exemples chiffrés de cet article reposent sur des
               hypothèses illustratives et sur les barèmes légaux en vigueur en {HYPOTHESES_MAJ},
               susceptibles d'évoluer.
             </p>
@@ -1029,7 +948,7 @@ export default function GuideCoutRachatTrimestres() {
           </ul>
 
           <p>
-            Pour prolonger cette lecture : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a>, le <a href="/simulateur-retraite">simulateur de retraite</a> pour chiffrer un ordre de grandeur selon vos propres hypothèses et l'<a href="/salaries">espace salariés</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+            À lire aussi : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a>, le <a href="/simulateur-retraite">simulateur de retraite</a> pour faire vos calculs avec vos propres hypothèses et l'<a href="/salaries">espace salariés</a>.
           </p>
           <AuthorBox />
           <RiskNotice />

@@ -79,7 +79,7 @@ const fgap = GARANTIES.fgapPlafondParAssureParAssureur;
 export const FAQ = [
   {
     q: "Quelle est la différence entre capitalisation individuelle et collective ?",
-    a: `En capitalisation individuelle, vous ouvrez le contrat, choisissez les supports et décidez de vos versements : c'est le cas du PER individuel, de l'assurance-vie et du PEA. En capitalisation collective, l'entreprise ou un régime fixe le cadre : plan, supports proposés, cotisations, parfois un abondement de l'employeur. Vous gagnez en aide, vous perdez en liberté de choix.`,
+    a: `En capitalisation individuelle, vous ouvrez le contrat, choisissez les supports et décidez de vos versements, comme avec un PER individuel, une assurance-vie ou un PEA. En capitalisation collective, l'entreprise ou un régime décide du plan, des supports proposés et des cotisations. L'employeur ajoute parfois un abondement, mais vous avez moins de choix.`,
   },
   {
     q: "Un fonds de pension existe-t-il en France ?",
@@ -87,11 +87,11 @@ export const FAQ = [
   },
   {
     q: "Qu'est-ce que le RAFP et est-ce un fonds de pension ?",
-    a: `Le RAFP est un régime obligatoire par points et par capitalisation, créé en 2005 pour les fonctionnaires. Selon son rapport 2025, il gère ${fmt(R.actifsMdEur)} milliards d'euros pour ${fmt(R.cotisantsMillions)} millions d'agents cotisants. Ses actifs sont placés comme ceux d'un fonds de pension, mais l'affiliation est obligatoire et les droits sont des points, pas un compte individuel librement géré.`,
+    a: `Le RAFP est un régime obligatoire par points et par capitalisation, créé en 2005 pour les fonctionnaires. Selon son rapport 2025, il gère ${fmt(R.actifsMdEur)} milliards d'euros pour ${fmt(R.cotisantsMillions)} millions d'agents cotisants. Ses actifs sont placés comme ceux d'un fonds de pension, mais l'affiliation est obligatoire et vous accumulez des points, sans compte individuel à gérer.`,
   },
   {
     q: "L'abondement de l'employeur vaut-il vraiment le coup ?",
-    a: `C'est souvent l'avantage le plus fort d'un plan d'entreprise : dans notre exemple, ${euros(v)} par mois et un abondement de ${pct(C.abondementTauxPct)} donnent environ ${euros(capCollBas)} après ${duree} ans, contre ${euros(capIndiv)} sans abondement (hypothèses d'école, avant fiscalité). Il reste soumis au règlement du plan, à des plafonds légaux et à la durée de présence dans l'entreprise.`,
+    a: `Oui, c'est souvent le meilleur argument d'un plan d'entreprise. Dans notre exemple, ${euros(v)} par mois et un abondement de ${pct(C.abondementTauxPct)} donnent environ ${euros(capCollBas)} après ${duree} ans, contre ${euros(capIndiv)} sans abondement (avant fiscalité, rendement supposé). Le règlement du plan, les plafonds légaux et votre durée de présence en limitent le montant.`,
   },
   {
     q: "Que devient mon PER d'entreprise si je quitte mon employeur ?",
@@ -99,11 +99,11 @@ export const FAQ = [
   },
   {
     q: "Peut-on sortir en capital d'un plan collectif ?",
-    a: `Selon l'origine des sommes. Pour un PER d'entreprise, les versements volontaires et l'épargne salariale peuvent en principe sortir en capital, en rente ou en combinaison, alors que les droits issus de versements obligatoires de l'employeur sont liquidés en rente viagère, avec conversion en capital possible si la rente mensuelle ne dépasse pas ${euros(seuilRente)}. Le règlement du plan prime : à lire.`,
+    a: `Selon l'origine des sommes. Pour un PER d'entreprise, les versements volontaires et l'épargne salariale peuvent en principe sortir en capital, en rente ou en combinaison, alors que les droits issus de versements obligatoires de l'employeur sont liquidés en rente viagère, avec conversion en capital possible si la rente mensuelle ne dépasse pas ${euros(seuilRente)}. Lisez le règlement de votre plan.`,
   },
   {
     q: "Qui porte le risque : moi ou l'organisme ?",
-    a: `En capitalisation à cotisations définies, c'est vous : la valeur du compte varie avec les marchés et les frais, et la perte en capital est possible sur les unités de compte. Dans un régime en points comme le RAFP, le risque est mutualisé et piloté par le conseil d'administration, qui fixe la valeur du point. Aucun de ces modèles ne garantit un niveau de retraite.`,
+    a: `Avec des cotisations définies, c'est vous : le compte varie avec les marchés, et vous pouvez perdre en capital sur les unités de compte. Dans un régime en points comme le RAFP, le risque est partagé entre les affiliés et le conseil d'administration fixe la valeur du point. Aucun de ces modèles ne garantit un niveau de retraite.`,
   },
 ];
 
@@ -116,10 +116,11 @@ const sommaire = [
   ["tableau", "Comment se comparent gouvernance, frais, portabilité et risque ?"],
   ["abondement", "Combien vaut l'abondement, en exemples chiffrés ?"],
   ["ocde", "Que montre le panorama international ?"],
-  ["choisir", "Comment articuler les trois ?"],
-  ["erreurs", "Quelles erreurs fréquentes éviter ?"],
+  ["choisir", "Comment combiner les trois ?"],
+  ["erreurs", "Les erreurs fréquentes"],
+  ["inconnu", "Ce que cette page ne peut pas vous dire"],
   ["faq", "Questions fréquentes"],
-  ["synthese", "Que retenir de notre analyse ?"],
+  ["synthese", "Par où commencer ?"],
 ];
 
 export default function GuideCapitalisationIndivCollective() {
@@ -127,12 +128,11 @@ export default function GuideCapitalisationIndivCollective() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide comparatif · Retraite par capitalisation</span>
+          <span className="eyebrow">Guide comparatif</span>
           <h1>{TITRE}</h1>
           <p className="sub">
-            PER individuel, plan d'entreprise, RAFP, fonds de pension : qui décide, qui paie les
-            frais, qui porte le risque, et ce que vaut un abondement, avec des exemples chiffrés et
-            sans promesse de rendement.
+            PER individuel, plan d'entreprise, RAFP, fonds de pension : qui décide des placements, qui
+            porte le risque, et ce que vaut un abondement, exemples chiffrés à l'appui.
           </p>
           <DatesPage publie={V6_BIG5.publie} modifie={V6_BIG5.modifie} />
         </div>
@@ -148,20 +148,17 @@ export default function GuideCapitalisationIndivCollective() {
       <section className="section">
         <div className="container prose">
           <EnBref>
-            la capitalisation individuelle (PER individuel, assurance-vie, PEA) laisse le choix des
-            supports à l'épargnant ; la capitalisation collective (PER d'entreprise, épargne
-            salariale) s'exerce dans un cadre fixé par l'employeur, souvent avec un abondement ; un
-            fonds de pension est l'organisme qui gère ces capitaux. Le risque de marché reste porté
-            par l'épargnant, sauf dans les régimes en points.
+            avec un PER individuel, une assurance-vie ou un PEA, vous choisissez vous-même vos supports.
+            Avec un PER d'entreprise ou l'épargne salariale, l'employeur fixe le cadre et ajoute
+            souvent un abondement. Un fonds de pension est l'organisme qui gère ces capitaux. Le
+            risque de marché reste pour vous, sauf dans les régimes en points.
           </EnBref>
 
           <p>
-            « Mon entreprise me propose un plan retraite : est-ce mieux que mon propre PER ? » et «
-            la France n'a-t-elle pas de fonds de pension ? » reviennent régulièrement. Les deux
-            questions touchent à la même distinction : qui choisit, qui gère et qui supporte le
-            risque. Cette page pose le vocabulaire, compare les trois modèles dans des tableaux et
-            chiffre l'effet d'un abondement sur un cas composite, sans lien avec un cas réel. Elle
-            complète notre{" "}
+            Le plan retraite de votre entreprise est-il préférable à votre propre PER ? Pour le
+            savoir, regardez qui choisit les placements, qui les gère et qui supporte les pertes.
+            Nous définissons ici les termes, comparons les trois modèles dans un tableau et chiffrons
+            l'effet d'un abondement sur un cas fictif. Cette page complète notre{" "}
             <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet de la retraite par capitalisation</a>{" "}
             et la page <a href="/retraite-par-capitalisation">retraite par capitalisation</a>.
           </p>
@@ -171,9 +168,9 @@ export default function GuideCapitalisationIndivCollective() {
           <h2 id="difference">Quelle différence entre capitalisation individuelle et collective ?</h2>
           <Reponse>
             En capitalisation individuelle, vous ouvrez le contrat, choisissez les supports et
-            décidez des versements. En capitalisation collective, un cadre commun (plan d'entreprise
-            ou régime) fixe les règles, souvent avec une participation de l'employeur. Dans les deux
-            cas, le capital est placé sur les marchés : seule la gouvernance change.
+            décidez des versements. En capitalisation collective, un plan d'entreprise ou un régime
+            fixe les règles pour tous, souvent avec une participation de l'employeur. Dans les deux
+            cas, le capital est placé sur les marchés. Seule change la personne qui décide.
           </Reponse>
           <Definition terme="Retraite par capitalisation">
             système dans lequel les cotisations sont placées, et où la retraite provient du capital
@@ -194,20 +191,20 @@ export default function GuideCapitalisationIndivCollective() {
             service-public.gouv.fr, et ses versements avant 70 ans sont déductibles par principe.
           </Reponse>
           <p>
-            Avantage : liberté de choix et indépendance vis-à-vis de l'employeur. Inconvénient :
-            c'est à vous de choisir, de surveiller les frais et de tenir dans la durée. Le transfert
+            Vous êtes libre de vos choix et votre contrat ne dépend pas de votre employeur. En échange,
+            c'est à vous de choisir les supports, de surveiller les frais et de verser régulièrement. Le transfert
             d'un PER individuel est gratuit après {C.transfertIndividuelGratuitApresAns} ans de
             détention ; avant, les frais sont plafonnés à {pct(C.transfertIndividuelFraisMaxPct)} de
-            l'épargne accumulée (fiche F34982). Pour les duels entre enveloppes individuelles, voir{" "}
+            l'épargne accumulée (fiche F34982). Pour comparer ces placements entre eux, voir{" "}
             <a href="/guide/per-assurance-vie-pea-scpi-capitaliser-matrice-de-decision">la matrice de décision</a>{" "}
             et <a href="/guide/per-vs-assurance-vie-retraite">PER ou assurance-vie</a>.
           </p>
 
           <h2 id="collective">Que recouvre la capitalisation collective via l'entreprise ?</h2>
           <Reponse>
-            Le PER d'entreprise collectif, le PER d'entreprise obligatoire, et plus largement
-            l'épargne salariale (participation, intéressement, abondement). Le plan est mis en place
-            par l'entreprise, les supports sont ceux de son règlement, et l'employeur peut abonder.
+            Elle comprend le PER d'entreprise collectif, le PER d'entreprise obligatoire et, plus
+            largement, l'épargne salariale (participation, intéressement, abondement). L'entreprise
+            met en place le plan, son règlement fixe les supports, et l'employeur peut abonder.
             Ouvert à tous les salariés, il peut exiger une ancienneté de {C.ancienneteMaxMois} mois
             au plus.
           </Reponse>
@@ -216,9 +213,9 @@ export default function GuideCapitalisationIndivCollective() {
             distingue trois PER : individuel, d'entreprise collectif et d'entreprise obligatoire. Le
             PER d'entreprise obligatoire concerne tous les salariés ou certaines catégories définies
             objectivement, avec une adhésion obligatoire, et la fiche indique qu'il « succède aux
-            contrats article 83 », anciens contrats collectifs obligatoires. Ce que nous ne détaillons
-            pas : les règlements de plans (très variables) et les anciens contrats, à lire
-            document par document. Le versant « sortie à la retraite » est traité dans{" "}
+            contrats article 83 », anciens contrats collectifs obligatoires. Les règlements de plans et
+            les anciens contrats varient trop pour être résumés ici : lisez le vôtre. Pour la sortie
+            au moment de la retraite, voir{" "}
             <a href="/guide/debloquer-pee-perco-depart-retraite">débloquer son PEE et son PERCO au départ en retraite</a>.
           </p>
 
@@ -233,10 +230,9 @@ export default function GuideCapitalisationIndivCollective() {
           <p>
             Le FRPS résulte de l'ordonnance n° 2017-484 du 6 avril 2017 ; son activité suppose un
             agrément de l'ACPR, et le Code des assurances (titre VIII, articles L381-1 et suivants)
-            lui impose une marge de solvabilité. Ces références sont à vérifier sur Légifrance, que
-            nous ne pouvons pas tester automatiquement. Pour l'épargnant, l'important est que
-            l'organisme gestionnaire (assureur, gestionnaire d'actifs, FRPS) ne change pas la
-            logique : à cotisations définies, le risque de marché reste le vôtre.
+            lui impose une marge de solvabilité. Ces textes se consultent sur Légifrance. Pour vous,
+            le type de gestionnaire (assureur, gestionnaire d'actifs, FRPS) ne change rien sur un
+            point : à cotisations définies, le risque de marché reste le vôtre.
           </p>
 
           <h2 id="rafp">Qu'est-ce que le RAFP, régime public par capitalisation ?</h2>
@@ -247,24 +243,24 @@ export default function GuideCapitalisationIndivCollective() {
             annuel 2025 de l'ERAFP). Il complète la pension principale sur une partie des primes.
           </Reponse>
           <p>
-            Paramètres lus dans le rapport annuel 2025 : les primes et rémunérations accessoires sont
+            D'après le rapport annuel 2025, les primes et rémunérations accessoires sont
             cotisées jusqu'à {R.plafondAssietteSurTraitementPct} % du traitement indiciaire brut, au
             taux global de {R.tauxCotisationPct} % (réparti à parts égales : {parts} % employeur,{" "}
             {parts} % agent). En 2025, {fmt(R.valeurAcquisitionPoint2025 * 100, 2)} € de cotisations
             achètent 100 points, et 100 points ajoutent {fmt(R.valeurServicePoint2025 * 100, 2)} €
             de rente annuelle. Le conseil d'administration, de {R.membresConseil} membres, fixe ces
             valeurs. Le taux de rendement interne annualisé depuis la création est de{" "}
-            {pct(R.tauxRendementInterne)}, mais ce chiffre passé n'est pas une promesse.
+            {pct(R.tauxRendementInterne)}, ce qui ne préjuge pas des années à venir.
           </p>
-          <h3>Exemple composite : ce que représente un an de cotisation</h3>
+          <h3>Exemple : ce que rapporte un an de cotisation</h3>
           <p>
-            Un agent au traitement indiciaire brut de {euros(traitement)} par an, avec{" "}
+            Prenons un agent fictif au traitement indiciaire brut de {euros(traitement)} par an, avec{" "}
             {pct(R.partPrimesExemplePct)} de primes ({euros(primes)}). L'assiette est plafonnée à{" "}
-            {pct(R.plafondAssietteSurTraitementPct)} du traitement, soit {euros(assiette)} ;
-            cotisation totale {euros(cotisationAn)} par an, soit environ {fmt(points, 0)} points et
+            {pct(R.plafondAssietteSurTraitementPct)} du traitement, soit {euros(assiette)}. La
+            cotisation totale est de {euros(cotisationAn)} par an. Elle donne environ {fmt(points, 0)} points et
             une rente annuelle d'environ {fmt(renteAn, 0)} € pour une année cotisée. Sur{" "}
-            {R.anneesExemple} ans aux mêmes paramètres : environ {euros(renteCarriere)} par an,
-            soit environ {euros(renteCarriere / 12)} par mois. Hypothèse d'école : les paramètres
+            {R.anneesExemple} ans aux mêmes paramètres, la rente atteint environ {euros(renteCarriere)} par an,
+            soit environ {euros(renteCarriere / 12)} par mois. Le calcul est simplifié : les paramètres
             évoluent chaque année, et la rente moyenne liquidée en 2025 est de {euros(R.renteMoyenneLiquidee2025)} par an
             parce que le régime monte en charge. Pour la situation complète des fonctionnaires, voir{" "}
             <a href="/guide/retraite-fonctionnaires-completer">compléter sa retraite de fonctionnaire</a>.
@@ -272,16 +268,16 @@ export default function GuideCapitalisationIndivCollective() {
 
           <h2 id="tableau">Comment se comparent gouvernance, frais, portabilité et risque ?</h2>
           <Reponse>
-            Les trois modèles se distinguent par la gouvernance et l'aide de l'employeur, pas par la
-            nature des marchés. Le tableau compare huit points : qui décide du placement, les frais,
-            l'abondement, la portabilité, la sortie, la protection en cas de défaillance et le
-            risque porté.
+            Les trois modèles investissent sur les mêmes marchés. Ce qui les sépare, c'est la personne
+            qui décide et l'aide éventuelle de l'employeur. Le tableau compare huit points, dont les
+            frais, l'abondement, le transfert, la sortie, la protection en cas de défaillance et le
+            risque que vous portez.
           </Reponse>
           <Tableau
             legende="Comparatif de trois modèles (décembre 2026). Règles de service-public.gouv.fr F34982, ERAFP 2025 ; frais : ordres de grandeur."
             colonnes={["Critère", "Individuelle (PER individuel, assurance-vie, PEA)", "Collective d'entreprise (PER d'entreprise, épargne salariale)", "Régime en points (RAFP)"]}
             lignes={[
-              ["Qui décide du placement", "Vous, parmi les supports du contrat", "L'entreprise fixe le plan et les supports ; vous choisissez parmi eux", `Le conseil d'administration (${R.membresConseil} membres) fixe la politique de placement ; l'agent n'arbitre pas`],
+              ["Qui décide du placement", "Vous, parmi les supports du contrat", "L'entreprise fixe le plan et les supports ; vous choisissez parmi eux", `Le conseil d'administration (${R.membresConseil} membres) fixe la politique de placement ; l'agent ne choisit pas`],
               ["Gouvernance", "Contrat entre vous et l'assureur ou l'établissement", "Règlement de plan négocié ou décidé par l'employeur ; gestionnaire choisi par l'entreprise", "Établissement (ERAFP) dirigé par un conseil d'administration d'inspiration paritaire"],
               ["Frais", "Choisis par vous : contrat en ligne ou bancaire, supports", `Selon le plan ; fonds d'épargne salariale souvent plus chers, de l'ordre de ${pct(C.fraisCollectifHautPct)} par an (hypothèse haute)`, "Frais de gestion intégrés au régime, non choisis par l'agent"],
               ["Abondement employeur", "Aucun", `Possible : plafonné à ${C.abondementMultipleMax} fois votre versement et à ${euros(C.abondementPlafondAnnuel)} par an (plafond de 16 % du PASS, valeur 2026)`, `Cotisation employeur de ${parts} % de l'assiette`],
@@ -292,8 +288,9 @@ export default function GuideCapitalisationIndivCollective() {
             ]}
           />
           <p>
-            Ce tableau décrit des catégories, pas des produits. Le seuil de points du RAFP
-            pour une sortie en capital se lit dans le rapport annuel ; nous ne l'interprétons pas davantage.
+            Ce tableau décrit des catégories. À l'intérieur de chacune, les contrats diffèrent, surtout
+            par leurs frais. Le seuil de points du RAFP pour une sortie en capital figure dans le
+            rapport annuel.
           </p>
 
           <h2 id="abondement">Combien vaut l'abondement, en exemples chiffrés ?</h2>
@@ -301,13 +298,13 @@ export default function GuideCapitalisationIndivCollective() {
             Pour {euros(v)} versés chaque mois pendant {duree} ans, un abondement de{" "}
             {pct(C.abondementTauxPct)} fait passer le capital estimé de {euros(capIndiv)} à{" "}
             {euros(capCollBas)}, même si les frais du plan collectif sont plus élevés ({euros(capCollHaut)} à{" "}
-            {pct(C.fraisCollectifHautPct)} de frais). L'abondement est un apport de l'employeur, pas un rendement.
+            {pct(C.fraisCollectifHautPct)} de frais). La différence vient de l'argent versé par l'employeur.
           </Reponse>
           <p>
-            Hypothèses : rendement brut {pct(C.tauxBrutPct)} ; frais de {pct(C.fraisIndividuelPct)}{" "}
+            Nous supposons un rendement brut de {pct(C.tauxBrutPct)} ; des frais de {pct(C.fraisIndividuelPct)}{" "}
             sur le PER individuel (net {pct(nIndiv)}), de {pct(C.fraisCollectifBasPct)} puis de{" "}
             {pct(C.fraisCollectifHautPct)} sur le plan collectif (net {pct(nCollBas)} puis{" "}
-            {pct(nCollHaut)}) ; durée {duree} ans ; capitaux avant fiscalité et avant inflation. Vous
+            {pct(nCollHaut)}) ; une durée de {duree} ans. Les capitaux s'entendent avant fiscalité et avant inflation. Vous
             versez {euros(verseSalarie)} au total ; avec abondement, {euros(verseTotal)} entrent dans
             le plan.
           </p>
@@ -322,13 +319,13 @@ export default function GuideCapitalisationIndivCollective() {
             ]}
           />
           <p>
-            Lecture : l'abondement ({euros(abAnnuel)} par an dans l'exemple) pèse davantage que la
-            différence de frais, tant qu'il existe. Mais des frais de {pct(C.fraisCollectifHautPct)}{" "}
+            Tant qu'il existe, l'abondement ({euros(abAnnuel)} par an dans l'exemple) pèse davantage que la
+            différence de frais. Mais des frais de {pct(C.fraisCollectifHautPct)}{" "}
             sur vingt ans ôtent environ {euros(capCollBas - capCollHaut)} au capital par rapport à
-            des frais de {pct(C.fraisCollectifBasPct)} : c'est pourquoi on lit toujours le coût du
+            des frais de {pct(C.fraisCollectifBasPct)}. Regardez donc aussi le coût du
             plan (voir <a href="/guide/frais-de-gestion-effet-sur-20-ans-epargne-retraite">l'effet des frais sur vingt ans</a>).
           </p>
-          <h3>Sensibilité au taux d'abondement</h3>
+          <h3>Le résultat selon le taux d'abondement</h3>
           <Tableau
             legende={`${euros(gv)} versés par mois pendant ${gd} ans, net ${pct(nIndiv)}. L'abondement dépend du règlement du plan ; les plafonds légaux s'appliquent.`}
             colonnes={["Taux d'abondement", "Abondement par an", "Dans les plafonds légaux ?", "Capital estimé", "Écart avec l'absence d'abondement"]}
@@ -341,8 +338,8 @@ export default function GuideCapitalisationIndivCollective() {
             ])}
           />
           <p>
-            Ce tableau mesure une sensibilité, pas une attente : les taux de la grille sont des
-            hypothèses (le taux réel figure dans le règlement du plan), et l'abondement peut cesser si vous quittez l'entreprise ou si le règlement change.
+            Les taux de cette grille sont des hypothèses. Le vôtre figure dans le règlement du plan, et
+            l'abondement peut cesser si vous quittez l'entreprise ou si le règlement change.
             Pour l'épargne salariale et ses déblocages, voir{" "}
             <a href="/guide/debloquer-pee-perco-depart-retraite">débloquer son PEE et son PERCO</a>.
             Pour les indépendants, qui n'ont pas de plan d'entreprise, voir{" "}
@@ -357,34 +354,31 @@ export default function GuideCapitalisationIndivCollective() {
           </Reponse>
           <p>
             Ce total comprend {fmt(O.reservesPublicRepartitionBillionsUsd)} billions de dollars de
-            réserves de régimes publics par répartition. Autrement dit, « capitalisation » recouvre
-            des réalités très différentes selon les pays : régimes professionnels obligatoires,
-            plans personnels volontaires, fonds de réserve publics. Le même rapport relève que la
+            réserves de régimes publics par répartition. Le mot « capitalisation » recouvre donc des systèmes très différents selon les pays : régimes
+            professionnels obligatoires, plans personnels volontaires, fonds de réserve publics. Le même rapport relève que la
             France a cherché à augmenter la participation aux plans de retraite via la réforme de la
-            loi Pacte, qui a simplifié l'offre autour de trois types de PER. Nous ne reprenons pas
-            d'autres chiffres du rapport : la lecture détaillée et la comparaison avec la France sont
-            à faire dans la source. Pour une comparaison par pays, voir notre{" "}
+            loi Pacte, qui a simplifié l'offre autour de trois types de PER. Pour une comparaison par pays, voir notre{" "}
             <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet</a>.
           </p>
 
-          <h2 id="choisir">Comment articuler capitalisation individuelle, collective et régimes en points ?</h2>
+          <h2 id="choisir">Comment combiner capitalisation individuelle, collective et régimes en points ?</h2>
           <Reponse>
-            Dans cet ordre de questions : existe-t-il un plan d'entreprise avec abondement ? Les
-            frais du plan sont-ils raisonnables ? Reste-t-il de la place pour un PER ou une
-            assurance-vie individuels ? L'abondement se saisit d'abord, puis on complète avec la
-            liberté de l'individuel, sous réserve des plafonds de déduction communs.
+            Si votre entreprise abonde et que les frais du plan sont raisonnables, versez-y d'abord
+            de quoi obtenir l'abondement. Complétez ensuite avec un PER ou une assurance-vie à votre
+            nom, que vous choisissez librement. Attention au plafond de déduction : il est commun aux
+            versements sur le PER d'entreprise et sur le PER individuel.
           </Reponse>
           <ol>
-            <li>Lister les plans existants : PEE, PER collectif, PER obligatoire, anciens contrats.</li>
-            <li>Relever l'abondement, les frais et les supports de chaque plan.</li>
-            <li>Mesurer le plafond de déduction restant avant d'ouvrir un PER individuel.</li>
-            <li>Décider la part individuelle selon la TMI et la liquidité voulue.</li>
-            <li>Revoir chaque année : départ de l'entreprise, changement de règlement, transferts.</li>
+            <li>Listez vos plans existants : PEE, PER collectif, PER obligatoire, anciens contrats.</li>
+            <li>Relevez l'abondement, les frais et les supports de chaque plan.</li>
+            <li>Calculez le plafond de déduction qu'il vous reste avant d'ouvrir un PER individuel.</li>
+            <li>Décidez de la part individuelle selon votre TMI et l'argent que vous voulez garder disponible.</li>
+            <li>Refaites le point chaque année : départ de l'entreprise, changement de règlement, transferts.</li>
           </ol>
 
           <PourQui
             titrePour="Quand le plan collectif vaut le coup"
-            titrePasPour="Quand le préférer moins"
+            titrePasPour="Quand il est moins intéressant"
             pour={[
               "Un abondement existe et vous pouvez en bénéficier pleinement.",
               "Les frais du plan restent proches de ceux d'un contrat individuel.",
@@ -399,15 +393,14 @@ export default function GuideCapitalisationIndivCollective() {
 
           <ARetenir
             points={[
-              "Individuelle ou collective : la différence tient à la gouvernance et à l'aide de l'employeur, pas aux marchés.",
-              `L'abondement est l'avantage propre du collectif : ${euros(capCollBas)} contre ${euros(capIndiv)} dans notre exemple, avant fiscalité.`,
+              "Individuelle ou collective, l'épargne est investie sur les mêmes marchés. Changent la personne qui décide et l'aide de l'employeur.",
+              `L'abondement fait la force du plan d'entreprise : ${euros(capCollBas)} contre ${euros(capIndiv)} dans notre exemple, avant fiscalité.`,
               "Un fonds de pension est un organisme gestionnaire ; en France le statut proche est le FRPS ; le RAFP est un régime public par capitalisation.",
-              "En cotisations définies, le risque de marché reste à l'épargnant ; dans un régime en points, il est mutualisé mais la valeur du point est révisable.",
-              "Aucun modèle ne garantit un niveau de retraite.",
+              "À cotisations définies, le risque de marché reste pour vous. Dans un régime en points, il est mutualisé, mais la valeur du point est révisable.",
             ]}
           />
 
-          <h2 id="erreurs">Quelles erreurs fréquentes éviter ?</h2>
+          <h2 id="erreurs">Les erreurs fréquentes</h2>
           <ul>
             <li>
               <strong>Croire que « collectif » veut dire « garanti ».</strong> Un plan d'entreprise
@@ -415,7 +408,7 @@ export default function GuideCapitalisationIndivCollective() {
             </li>
             <li>
               <strong>Ignorer les frais du plan.</strong> Les fonds d'épargne salariale peuvent être
-              plus chers qu'un contrat individuel ; on lit le document d'information.
+              plus chers qu'un contrat individuel. Les frais figurent dans le document d'information.
             </li>
             <li>
               <strong>Oublier le plafond commun de déduction.</strong> Les versements volontaires sur
@@ -428,29 +421,27 @@ export default function GuideCapitalisationIndivCollective() {
               transférable ; le PER est un compte.
             </li>
             <li>
-              <strong>Laisser un ancien plan dormir.</strong> Après un départ, la portabilité existe :
+              <strong>Laisser un ancien plan dormir.</strong> Après un départ, vous pouvez le transférer :
               voir <a href="/guide/transferer-son-per-frais-demarche">le transfert de PER</a>.
             </li>
           </ul>
 
-          <h2 id="inconnu">Que ne savons-nous pas ?</h2>
+          <h2 id="inconnu">Ce que cette page ne peut pas vous dire</h2>
           <p>
-            Nous ne connaissons pas le règlement de votre plan, ses frais réels ni le taux
-            d'abondement que votre employeur applique. Les paramètres du RAFP changent chaque année
-            et ce que vous toucherez dépend de votre carrière. Les chiffres internationaux sont ceux
-            du rapport cité, à la date de sa publication. Les exemples sont des hypothèses d'école.
+            Le règlement de votre plan, ses frais réels et le taux d'abondement de votre employeur
+            sont à demander à votre service des ressources humaines ou au gestionnaire. Les paramètres
+            du RAFP changent chaque année, et ce que vous toucherez dépend de votre carrière. Les
+            chiffres internationaux sont ceux du rapport cité, à la date de sa publication.
           </p>
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Que retenir de notre analyse ?</h2>
+          <h2 id="synthese">Par où commencer ?</h2>
           <p>
-            La capitalisation individuelle donne le contrôle ; la collective apporte, quand il existe,
-            l'abondement ; les régimes en points mutualisent le risque. Un fonds de pension n'est pas
-            un produit mais un gestionnaire. Pour un salarié de 45 à 60 ans, la démarche raisonnable
-            est de compter d'abord ce qu'offre l'entreprise, de vérifier les frais, puis de compléter à
-            titre individuel selon la TMI, la liquidité et la transmission. Pour la méthode de choix
-            entre enveloppes individuelles, voir la{" "}
+            Si vous êtes salarié et avez entre 45 et 60 ans, regardez d'abord ce qu'offre votre
+            entreprise et ce que coûte son plan. Complétez ensuite à titre individuel, selon votre TMI,
+            le besoin de garder de l'argent disponible et ce que vous voulez transmettre. Pour choisir
+            entre PER, assurance-vie, PEA et SCPI, voir la{" "}
             <a href="/guide/per-assurance-vie-pea-scpi-capitaliser-matrice-de-decision">matrice de décision</a> ;
             pour un chiffrage personnel, le <a href="/simulateur-retraite">simulateur de retraite</a> et
             le <a href="/bilan-retraite">bilan retraite</a>.
@@ -473,19 +464,17 @@ export default function GuideCapitalisationIndivCollective() {
 
           <div className="note">
             <p>
-              <strong>Note de conformité.</strong> Contenu pédagogique et général, sans conseil
-              personnalisé ni recommandation de produit. Les cas présentés sont fictifs et
-              composites ; les rendements retenus sont des hypothèses d'école, pas des projections.
-              Les rendements passés ne préjugent pas des rendements futurs. Règles de service-public.gouv.fr
-              et chiffres des rapports cités à vérifier sur les sources officielles. Ce site est édité
-              par EXP Capital, cabinet de conseil en gestion de patrimoine : un accompagnement
+              <strong>Note de conformité.</strong> Les cas présentés sont fictifs et les rendements retenus sont des hypothèses de calcul.
+              Les rendements passés ne préjugent pas des rendements futurs. Les règles et les chiffres
+              cités peuvent changer : recoupez-les avec les sources officielles ci-dessus. Ce site est édité
+              par EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915) : un accompagnement
               peut être rémunéré (honoraires et/ou commissions selon la mission, communiqués avant
               tout engagement), ce qui constitue un conflit d'intérêts potentiel que nous signalons.
             </p>
           </div>
 
           <p>
-            Pour prolonger cette lecture : les espaces dédiés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+            Nous avons aussi des guides par métier, pour les <a href="/salaries">salariés</a>, les <a href="/independants">indépendants</a> et les <a href="/professions-liberales">professions libérales</a>.
           </p>
           <AuthorBox />
           <RiskNotice />

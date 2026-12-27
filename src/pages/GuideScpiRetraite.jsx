@@ -61,11 +61,11 @@ export default function GuideScpiRetraite() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Immobilier · revenus complémentaires</span>
+          <span className="eyebrow">SCPI</span>
           <h1>SCPI et retraite : comment s'en servir pour préparer ses revenus ?</h1>
           <p className="sub">
-            Un revenu régulier, mais ni garanti ni facile à récupérer : ce qu'il faut comprendre
-            avant de souscrire. Mis à jour le {IMMO.maj}.
+            Une SCPI verse un revenu régulier, mais non garanti, et la revente peut prendre du temps. Ce
+            qu'il faut comprendre avant de souscrire. Mis à jour le {IMMO.maj}.
           </p>
         </div>
       </section>
@@ -79,24 +79,22 @@ export default function GuideScpiRetraite() {
               de {pct1(M.tauxDistribution2025)} en 2025, mais le prix de la part a varié de{" "}
               {pct1(M.variationPrixPart2025)} la même année : le rendement global moyen ressort à{" "}
               {pct1(M.performanceGlobale2025)}. Le capital n'est pas garanti, les revenus non plus,
-              et la sortie peut prendre du temps. Utilisée avec mesure, la SCPI peut compléter un
-              budget de retraite ; ce n'est ni un livret ni une rente.
+              et la sortie peut prendre du temps. Une SCPI peut compléter vos pensions, à condition de
+              n'y mettre que de l'argent dont vous pouvez vous passer longtemps.
             </p>
           </div>
 
           <p>
-            À l'approche de la retraite, une question revient souvent : comment remplacer une
-            partie du salaire par un revenu qui tombe tous les trimestres, sans gérer un
-            appartement soi-même ? La SCPI est l'une des réponses les plus citées. Elle est aussi
-            l'une des plus mal comprises.
+            Remplacer une partie du salaire par un revenu qui tombe tous les trimestres, sans gérer un
+            appartement soi-même : c'est ce qui attire vers les SCPI à l'approche de la retraite. Le
+            placement est souvent cité, et souvent mal compris.
           </p>
           <p>
-            Prenons une situation illustrative et composite, sans lien avec un cas réel : Hélène,
-            salariée proche de la retraite, hésite à placer une somme en SCPI pour s'assurer un
-            complément de revenu une fois ses pensions liquidées. Elle ne sait pas si
-            elle pourra récupérer son argent en cas d'imprévu, ni ce que les taux
-            annoncés représentent vraiment. Cet article répond à ces questions de fond. Pour une
-            vue d'ensemble de l'immobilier dans une stratégie de retraite, voir notre{" "}
+            Prenons un exemple fictif. Hélène, salariée proche de la retraite, hésite à placer une somme
+            en SCPI pour s'assurer un complément de revenu une fois ses pensions liquidées. Elle ne
+            sait pas si elle pourra récupérer son argent en cas d'imprévu, ni ce que valent les taux
+            annoncés. Cet article répond à ces questions. Pour comparer avec les autres façons
+            d'investir dans la pierre, voir notre{" "}
             <a href="/strategies/immobilier-retraite">stratégie immobilier</a>.
           </p>
 
@@ -113,15 +111,15 @@ export default function GuideScpiRetraite() {
               <li><a href="#checklist">Huit questions à poser avant de souscrire</a></li>
               <li><a href="#erreurs">Quelles erreurs éviter ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Notre avis</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            La SCPI n'est qu'une brique d'une{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>. Pour un
-            professionnel libéral qui complète sa retraite, voir{" "}
+            La SCPI n'est qu'un des placements possibles pour une{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>. Si vous exercez
+            en libéral, lisez{" "}
             <Link to="/professions-liberales/assurance-vie-scpi-lmnp-liberaux">assurance-vie, SCPI et LMNP pour un libéral</Link> ;
             les <a href="/independants">indépendants</a> et les <a href="/salaries">salariés</a>{" "}
             ont aussi leurs espaces dédiés.
@@ -135,27 +133,24 @@ export default function GuideScpiRetraite() {
             sous forme de revenus, en général chaque trimestre.
           </p>
           <p>
-            Vous ne choisissez pas les immeubles et vous ne gérez aucun locataire. En échange, vous
-            ne décidez de rien non plus : la stratégie appartient à la société de gestion,
-            contrôlée dans le cadre fixé par l'AMF. Cette délégation est la raison d'être de la
-            SCPI, et aussi l'une de ses limites : la qualité du placement dépend de la qualité de
-            la gestion.
+            Vous ne gérez aucun locataire, mais vous ne choisissez pas non plus les immeubles : la
+            stratégie appartient à la société de gestion, contrôlée dans le cadre fixé par l'AMF. Le
+            résultat dépend donc beaucoup de la qualité de cette société.
           </p>
           <p>
-            Vos revenus proviennent de deux sources possibles : les loyers encaissés (la
-            distribution), et, à la revente des parts, la différence entre le prix de sortie et le
-            prix d'entrée. Seule la première est régulière ; la seconde peut être positive, nulle ou
-            négative.
+            Vous pouvez gagner de l'argent de deux façons. Les loyers encaissés vous sont versés
+            régulièrement : c'est la distribution. À la revente des parts, la différence entre le prix
+            de sortie et le prix d'entrée peut être positive, nulle ou négative.
           </p>
           <p>
-            Détenues en direct, les parts produisent des revenus imposés comme des revenus
-            fonciers : barème de l'impôt sur le revenu, auxquels s'ajoutent{" "}
-            {pct1(FISCALITE.prelevementsSociaux.immobilier)} de prélèvements sociaux. Le détail
-            fait l'objet d'un guide dédié :{" "}
+            Si vous détenez les parts en direct, ces revenus sont imposés comme des revenus fonciers, au
+            barème de l'impôt sur le revenu, plus{" "}
+            {pct1(FISCALITE.prelevementsSociaux.immobilier)} de prélèvements sociaux. Tout est
+            détaillé dans{" "}
             <a href="/guide/scpi-fiscalite-revenus-plus-values">
               fiscalité des SCPI, revenus et plus-values
             </a>
-            . Le choix de l'enveloppe est traité dans{" "}
+            . Pour savoir où loger vos parts, voir{" "}
             <a href="/guide/scpi-assurance-vie-ou-per">SCPI en direct, en assurance-vie ou en PER</a>
             .
           </p>
@@ -163,30 +158,28 @@ export default function GuideScpiRetraite() {
           <h2 id="rendement">Taux de distribution ou rendement global : que mesure-t-on ?</h2>
           <p>
             Le chiffre mis en avant est presque toujours le <strong>taux de distribution</strong> :
-            les revenus versés sur l'année, rapportés au prix de la part. Il dit ce que vous avez
-            reçu, pas ce que votre capital est devenu.
+            les revenus versés sur l'année, rapportés au prix de la part. Il ne dit rien de
+            l'évolution de votre capital.
           </p>
           <p>
             Le <strong>taux de rendement global</strong> ajoute à la distribution la variation du
             prix de la part sur la période. Si vous recevez {pct1(M.tauxDistribution2025)} mais que
             le prix de la part recule de {pct1(Math.abs(M.variationPrixPart2025))}, votre année est
-            nettement moins bonne que ne le suggère le taux de distribution : c'est exactement
-            l'écart observé en 2025 pour le marché pris dans son ensemble.
+            nettement moins bonne que ne le suggère le taux de distribution. C'est ce qui s'est passé en
+            2025 pour le marché pris dans son ensemble.
           </p>
           <div className="note">
             <p>
-              Un taux de distribution n'est pas un rendement garanti. Les performances passées ne
-              préjugent pas des performances futures, et la distribution d'une année peut aussi
-              s'appuyer sur des réserves constituées les années précédentes, ce qui ne se renouvelle
-              pas indéfiniment.
+              La distribution d'une année peut aussi s'appuyer sur des réserves constituées les années
+              précédentes. Ces réserves finissent par s'épuiser : regardez si la SCPI y puise.
             </p>
           </div>
 
           <h2 id="marche">Que disent les chiffres du marché en 2025 et en 2026 ?</h2>
           <p>
             Les chiffres ci-dessous sont des moyennes publiées par l'ASPIM, l'association
-            professionnelle du secteur (communiqués de février et d'août 2026). Ils décrivent le
-            marché, pas une SCPI en particulier : l'écart entre véhicules est important.
+            professionnelle du secteur (communiqués de février et d'août 2026). D'une SCPI à l'autre,
+            l'écart est important.
           </p>
           <div className="table-scroll">
             <table>
@@ -237,20 +230,21 @@ export default function GuideScpiRetraite() {
             </table>
           </div>
           <p>
-            Deux lectures s'imposent. D'abord, les revenus restent proches de ce que le marché
-            distribue depuis plusieurs années, mais le prix des parts a reculé en 2025 puis encore
-            au premier semestre 2026 : les investisseurs qui ont acheté plus tôt ont vu la valeur
-            de leurs parts baisser. Ensuite, des parts en attente de retrait existent : cela
-            signifie que des associés ont demandé à sortir et n'ont pas encore trouvé
-            d'acheteur. D'après les sources consultées, le premier semestre 2026 a aussi vu la
+            Les revenus restent proches de ce que le marché distribue depuis plusieurs années, mais le
+            prix des parts a reculé en 2025 puis encore au premier semestre 2026. Les investisseurs
+            qui ont acheté plus tôt ont vu la valeur de leurs parts baisser.
+          </p>
+          <p>
+            Quant aux parts en attente de retrait, elles appartiennent à des associés qui ont demandé
+            à sortir et n'ont pas encore trouvé d'acheteur. D'après les sources consultées, le premier semestre 2026 a aussi vu la
             suspension temporaire de la variabilité du capital pour plusieurs SCPI, et une baisse
-            marquée du prix des SCPI à capital fixe ; les chiffres par véhicule varient, à
-            confirmer dans la documentation de chaque SCPI.
+            marquée du prix des SCPI à capital fixe. Pour une SCPI donnée, vérifiez les chiffres dans sa
+            documentation.
           </p>
 
           <h2 id="frais">Quels frais faut-il payer ?</h2>
           <p>
-            Deux familles de frais pèsent sur le résultat. Leur niveau figure dans le document
+            Vous payez des frais à l'achat, puis chaque année. Leur niveau figure dans le document
             d'informations clés (DIC) et dans la note d'information de chaque SCPI.
           </p>
           <ul>
@@ -259,19 +253,17 @@ export default function GuideScpiRetraite() {
               guide de l'AMF cite une fourchette de {M.fraisSouscriptionAmfMin} % à{" "}
               {M.fraisSouscriptionAmfMax} % du prix (niveau exact à lire dans chaque
               documentation). Ils servent notamment à rémunérer la commercialisation et la
-              collecte. Ils ne se traduisent pas par des parts : une partie de votre mise ne
-              travaille pas.
+              collecte. Cette partie de votre mise n'est pas investie dans des immeubles.
             </li>
             <li>
               <strong>Les frais de gestion</strong>, retenus chaque année sur les loyers avant
-              distribution. Ils sont donc déjà déduits du taux de distribution affiché ; ils ne
-              se voient pas sur votre relevé, mais réduisent le revenu reçu.
+              distribution. Vous ne les voyez pas sur votre relevé, car le taux de distribution affiché
+              en tient déjà compte.
             </li>
           </ul>
           <p>
-            Des frais peuvent aussi s'ajouter à la sortie ou lors de la cession, selon les
-            véhicules. Pour situer l'ordre de grandeur des frais d'un placement immobilier face
-            aux autres, voir{" "}
+            Certaines SCPI prélèvent aussi des frais à la sortie ou lors de la cession. Pour comparer avec
+            les frais d'un logement acheté en direct, voir{" "}
             <a href="/guide/combien-coute-un-investissement-locatif">
               combien coûte un investissement locatif
             </a>
@@ -280,9 +272,8 @@ export default function GuideScpiRetraite() {
 
           <h2 id="exemple">Que représentent 10 000 € de parts ?</h2>
           <p>
-            Pour se représenter les ordres de grandeur, voici un calcul volontairement simple, à
-            partir des données du marché ci-dessus. Il ne prédit rien : il montre l'effet mécanique
-            des frais de souscription et du taux de distribution.
+            Ce calcul simple, fait à partir des données du marché ci-dessus, montre l'effet des frais de
+            souscription et du taux de distribution.
           </p>
           <div className="table-scroll">
             <table>
@@ -316,28 +307,26 @@ export default function GuideScpiRetraite() {
             prélèvements sociaux.
           </p>
           <p>
-            Que retenir ? Si vous aviez besoin de récupérer votre mise le lendemain de la
-            souscription, et à supposer que le prix de la part n'ait pas changé, vous récupéreriez
-            la valeur de retrait, inférieure à ce que vous avez payé. Le revenu, lui, est calculé sur
-            le prix payé : rapporté au capital réellement investi après frais, il correspond à un
+            Si vous deviez revendre le lendemain de la souscription, à prix de part inchangé, vous
+            récupéreriez la valeur de retrait, inférieure à ce que vous avez payé. Le revenu est
+            calculé sur le prix payé. Rapporté au capital réellement investi après frais, il correspond à un
             taux d'environ {pct1(tauxSurCapitalInvestiMax(M.fraisSouscriptionAmfMin))} à{" "}
             {pct1(tauxSurCapitalInvestiMax(M.fraisSouscriptionAmfMax))} selon les frais retenus.
-            C'est l'une des raisons pour lesquelles la durée de détention recommandée est longue.
+            Il faut du temps pour amortir ces frais, et c'est l'une des raisons pour lesquelles la durée
+            de détention recommandée est longue.
           </p>
           <div className="note">
             <p>
-              Cet exemple est illustratif. Il suppose un prix de part inchangé et un taux de
-              distribution identique à la moyenne 2025 : aucune de ces deux hypothèses n'est une
-              prévision. Une SCPI réelle peut distribuer moins, ou plus, et son prix de part peut
-              baisser comme monter.
+              L'exemple suppose un prix de part inchangé et un taux de distribution égal à la moyenne
+              2025. Une SCPI réelle peut distribuer moins, ou plus, et son prix de part peut baisser
+              comme monter.
             </p>
           </div>
 
           <h2 id="risques">Quels sont les risques d'une SCPI ?</h2>
           <p>
             Le DIC présente un indicateur de risque sur une échelle de 1 à{" "}
-            {M.dicIndicateurRisqueEchelle}. Au-delà du chiffre, voici les risques à comprendre en
-            clair.
+            {M.dicIndicateurRisqueEchelle}. Ce chiffre recouvre plusieurs risques.
           </p>
           <ul>
             <li>
@@ -353,8 +342,8 @@ export default function GuideScpiRetraite() {
             <li>
               <strong>Risque de liquidité.</strong> Une SCPI n'est pas cotée comme une action : pour
               sortir, il faut un acheteur. En cas de forte demande de retraits, des parts peuvent
-              rester en attente, comme l'indiquent les chiffres du marché plus haut. Dans ce cas,
-              l'attente peut durer, et la liquidité n'est pas garantie.
+              rester en attente, comme l'indiquent les chiffres du marché plus haut, et l'attente peut
+              durer.
             </li>
             <li>
               <strong>Suspension de la variabilité du capital.</strong> Une SCPI à capital variable
@@ -362,9 +351,9 @@ export default function GuideScpiRetraite() {
               retraits. Pendant ce temps, vous ne pouvez plus sortir par le mécanisme habituel.
             </li>
             <li>
-              <strong>Valeur de retrait inférieure au prix d'achat.</strong> Même sans baisse du
-              prix de part, les frais de souscription creusent l'écart, comme le tableau
-              précédent l'a montré.
+              <strong>Valeur de retrait inférieure au prix d'achat.</strong> Même sans baisse du prix de
+              part, les frais de souscription suffisent à créer cet écart, comme le montre le tableau
+              précédent.
             </li>
             <li>
               <strong>Risque de gestion et de concentration.</strong> Une SCPI peut concentrer ses
@@ -377,59 +366,57 @@ export default function GuideScpiRetraite() {
             </li>
           </ul>
           <p>
-            Le risque change encore de nature si la souscription est financée à crédit : voir{" "}
+            Acheter à crédit ajoute d'autres risques : voir{" "}
             <a href="/guide/scpi-a-credit-ou-comptant">SCPI à crédit ou comptant</a>.
           </p>
 
           <h2 id="budget">Quelle place dans un budget de retraite ?</h2>
           <p>
-            Il n'existe pas de pourcentage de patrimoine qui s'appliquerait à tous, et nous n'en
-            proposons aucun : la bonne proportion dépend de vos pensions, de votre épargne
-            disponible, de vos dépenses fixes et de votre tolérance à ne pas pouvoir récupérer une
-            somme rapidement. Quelques repères de raisonnement :
+            Aucun pourcentage de patrimoine ne convient à tout le monde. La bonne proportion dépend de vos
+            pensions, de votre épargne disponible, de vos dépenses fixes et du temps pendant lequel
+            vous acceptez de ne pas pouvoir récupérer la somme. Pour la fixer, partez de ces points :
           </p>
           <ul>
             <li>
-              <strong>Un revenu complémentaire, pas le socle.</strong> Un revenu variable et peu
-              liquide se rattache plutôt aux dépenses que l'on peut ajuster (loisirs, voyages,
-              aide à la famille) qu'aux dépenses incompressibles (logement, santé, alimentation),
-              que les pensions couvrent mieux.
+              <strong>Un revenu complémentaire.</strong> Comme il varie, réservez-le aux dépenses que
+              vous pouvez ajuster (loisirs, voyages, aide à la famille). Les dépenses incompressibles
+              (logement, santé, alimentation) sont mieux couvertes par les pensions.
             </li>
             <li>
-              <strong>Une épargne de précaution intacte.</strong> L'argent placé en SCPI ne doit
-              pas être celui dont vous pourriez avoir besoin dans les années qui viennent.
+              <strong>Une épargne de précaution intacte.</strong> Ne placez pas en SCPI l'argent dont
+              vous pourriez avoir besoin dans les années qui viennent.
             </li>
             <li>
-              <strong>Un horizon long.</strong> La durée de détention recommandée, à lire dans le
-              DIC, est en pratique longue. Plus on s'approche de la retraite, moins il reste de
-              temps pour absorber une baisse du prix de part.
+              <strong>Une longue durée devant soi.</strong> La durée de détention recommandée, à lire
+              dans le DIC, est en pratique longue. Plus vous achetez tard, moins il vous reste de
+              temps pour attendre qu'une baisse du prix de part se rattrape, si elle se rattrape.
             </li>
             <li>
-              <strong>Des revenus imposés.</strong> Les revenus fonciers entrent dans le revenu
-              imposable et peuvent peser sur d'autres éléments de la situation fiscale, par
-              exemple le revenu fiscal de référence, dont dépend le taux de CSG sur les
-              pensions (voir{" "}
+              <strong>Des revenus imposés.</strong> Les revenus fonciers s'ajoutent à votre revenu
+              imposable et augmentent le revenu fiscal de référence, dont dépend le taux de CSG sur
+              les pensions (voir{" "}
               <a href="/guide/immobilier-a-la-retraite-revenus-transmission">
                 immobilier à la retraite
               </a>
-              ). Ils se comparent au net, pas au brut.
+              ). Comparez donc les placements une fois l'impôt payé.
             </li>
           </ul>
           <p>
-            Pour situer la SCPI parmi les autres solutions, voir{" "}
+            Si vous hésitez avec un autre placement, voir{" "}
             <a href="/guide/per-ou-immobilier-locatif">PER ou immobilier locatif</a> et{" "}
             <a href="/guide/immobilier-locatif-ou-assurance-vie">
               immobilier locatif ou assurance-vie
             </a>
-            . Pour l'ordre dans lequel mobiliser ses placements une fois à la retraite, voir{" "}
-            <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a> et la{" "}
+            . Une fois à la retraite, vous aurez aussi à choisir dans quel ordre puiser dans vos
+            comptes : voir <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a>{" "}
+            et la{" "}
             <a href="/strategies/decumulation">stratégie de décumulation</a>.
           </p>
 
           <h2 id="checklist">Huit questions à poser avant de souscrire</h2>
           <p>
-            La liste ci-dessous n'est pas une recommandation, mais une grille de lecture. Si l'une
-            des réponses manque dans la documentation, c'est déjà une information.
+            Les réponses se trouvent dans la documentation de la SCPI. S'il en manque une, demandez-la à la
+            société de gestion avant de signer.
           </p>
           <ol>
             <li>
@@ -462,11 +449,12 @@ export default function GuideScpiRetraite() {
             </li>
             <li>
               <strong>Quelle fiscalité pour moi ?</strong> Revenus fonciers, éventuels revenus de
-              source étrangère, enveloppe choisie, et effet sur l'ensemble de mes revenus.
+              source étrangère, détention en direct ou dans un contrat, et effet sur l'ensemble de mes
+              revenus.
             </li>
           </ol>
           <p>
-            Pour comparer les véhicules entre eux, consultez{" "}
+            Pour comparer les SCPI entre elles, consultez{" "}
             <a href="https://immobilierpassif.com" target="_blank" rel="noopener noreferrer">
               immobilierpassif.com
             </a>
@@ -474,7 +462,7 @@ export default function GuideScpiRetraite() {
             <a href="https://scpirentable.fr" target="_blank" rel="noopener noreferrer">
               scpirentable.fr
             </a>
-            . Nous ne détaillons pas ici l'analyse véhicule par véhicule.
+            .
           </p>
 
           <h2 id="erreurs">Quelles erreurs éviter ?</h2>
@@ -488,8 +476,8 @@ export default function GuideScpiRetraite() {
               valeur de retrait.
             </li>
             <li>
-              <strong>Placer l'argent dont on peut avoir besoin.</strong> La liquidité n'est pas
-              garantie, et peut se dégrader dans les moments où l'on en a le plus besoin.
+              <strong>Placer l'argent dont on peut avoir besoin.</strong> La revente peut devenir plus
+              difficile au moment où vous en auriez le plus besoin.
             </li>
             <li>
               <strong>Raisonner en brut.</strong> Impôt et prélèvements sociaux se déduisent du
@@ -518,22 +506,21 @@ export default function GuideScpiRetraite() {
           <h2 id="faq">Questions fréquentes</h2>
           <h3>Une SCPI est-elle un placement sûr ?</h3>
           <p>
-            Non au sens où le capital n'est pas garanti : la valeur des parts varie, les revenus ne
-            sont pas garantis, et la liquidité non plus. La diversification entre plusieurs
-            immeubles réduit certains risques, elle n'en supprime aucun.
+            Non. La valeur des parts varie, et ni le capital, ni les revenus, ni la possibilité de revendre
+            vite ne sont garantis. Répartir l'argent entre plusieurs immeubles réduit certains
+            risques sans en supprimer aucun.
           </p>
           <h3>Peut-on récupérer son argent à tout moment ?</h3>
           <p>
-            Pas avec certitude. Le retrait suppose qu'un acheteur existe ou que la société puisse
-            satisfaire la demande ; des parts en attente existent sur le marché, comme le montrent
-            les chiffres de l'ASPIM.
+            Pas avec certitude. Il faut un acheteur, ou que la société puisse satisfaire la demande. Les
+            chiffres de l'ASPIM montrent que des parts sont en attente sur le marché.
           </p>
           <h3>Quel taux de distribution a-t-on observé ?</h3>
           <p>
             Le taux moyen du marché a été de {pct1(M.tauxDistribution2025)} en 2025, avec des
             écarts de {pct1(M.tauxDistributionStrategieMin)} à {pct1(M.tauxDistributionStrategieMax)}{" "}
-            selon les stratégies. C'est un constat passé, pas une prévision, et le rendement global
-            a été de {pct1(M.performanceGlobale2025)}.
+            selon les stratégies. En comptant la baisse du prix des parts, le rendement global de cette
+            même année a été de {pct1(M.performanceGlobale2025)}.
           </p>
           <h3>Les revenus d'une SCPI sont-ils imposés ?</h3>
           <p>
@@ -545,41 +532,37 @@ export default function GuideScpiRetraite() {
           </p>
           <h3>Vaut-il mieux une SCPI qu'un investissement locatif en direct ?</h3>
           <p>
-            Les deux n'ont pas les mêmes contraintes : la SCPI demande moins de gestion et se
-            souscrit par petites sommes, le locatif en direct laisse plus de maîtrise. Nous les
-            comparons dans notre{" "}
-            <a href="/strategies/immobilier-retraite">stratégie immobilier</a> et sur le LMNP dans{" "}
+            La SCPI demande moins de gestion et se souscrit par petites sommes. Le locatif en direct vous
+            laisse décider de tout, avec le travail que cela suppose. Nous les comparons dans notre{" "}
+            <a href="/strategies/immobilier-retraite">stratégie immobilier</a>. Pour la location meublée,
+            voir{" "}
             <a href="/guide/lmnp-ou-locatif-nu">LMNP ou locatif nu</a>.
           </p>
           <h3>Quel rôle pour l'assurance-vie ou le PER ?</h3>
           <p>
-            Certaines SCPI se détiennent aussi dans une enveloppe. La fiscalité et les frais
+            Certaines SCPI peuvent être logées dans une assurance-vie ou un PER. La fiscalité et les frais
             changent alors ; nous les détaillons dans{" "}
             <a href="/guide/scpi-assurance-vie-ou-per">SCPI en direct, en assurance-vie ou en PER</a>
             . Pour choisir l'assurance-vie elle-même, voir{" "}
             <a href="/guide/meilleure-assurance-vie-retraite">notre guide sur les contrats</a>.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Notre avis</h2>
           <p>
-            La SCPI sert un besoin précis : toucher un revenu issu de l'immobilier sans le gérer.
-            Elle ne garantit ni ce revenu ni le capital, et la sortie peut demander du temps. Les
-            chiffres de 2025 et du premier semestre 2026 le rappellent : un taux de distribution
-            honorable peut coexister avec un prix de part en baisse et un rendement global bien
+            La SCPI convient à ceux qui veulent un revenu immobilier sans rien gérer, et qui ont déjà de
+            quoi vivre avec leurs pensions. Ne vous arrêtez pas au taux de distribution : en 2025, il
+            était correct alors que le prix des parts baissait et que le rendement global était bien
             plus faible.
           </p>
           <p>
-            Sa place dans un budget de retraite se juge donc à trois critères : l'horizon (long),
-            la liquidité dont vous avez besoin (à garder ailleurs) et la part des dépenses que ce
-            revenu aurait vocation à couvrir (plutôt les dépenses ajustables). Aucun pourcentage de
-            patrimoine ne vaut pour tous.
+            Si vous risquez d'avoir besoin de cet argent dans les prochaines années, ou si ce revenu doit
+            payer votre logement ou vos soins, choisissez un placement plus facile à récupérer.
           </p>
           <p>
-            Pour replacer cette réflexion dans votre budget, l'ordre de grandeur de vos pensions se
-            lit dans notre <a href="/simulateur-retraite">simulateur de retraite</a>. Si vous
-            souhaitez ensuite situer l'immobilier parmi vos autres placements, le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à poser ce
-            cadre général.
+            Commencez par estimer vos pensions avec notre{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a> : vous saurez quel complément il
+            vous faut. Pour passer en revue vos autres placements avec nous, réservez un{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
@@ -605,15 +588,14 @@ export default function GuideScpiRetraite() {
               tient pas compte de votre situation, de vos objectifs ni de votre tolérance au risque.
               Les règles citées sont celles publiées au {IMMO.maj} et peuvent évoluer ; les
               chiffres de marché sont des moyennes passées, qui ne préjugent pas des résultats
-              futurs, et l'exemple chiffré est une illustration pédagogique sur hypothèses
-              affichées. Le document d'informations clés de chaque SCPI fait foi.
+              futurs. Le capital investi en SCPI n'est pas garanti. Le document d'informations clés de chaque SCPI fait foi.
             </p>
           </div>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Un revenu immobilier se place dans un budget, pas à côté." />
+      <CtaBanner title="Quel complément de revenu vous faudra-t-il à la retraite ?" />
     </>
   );
 }

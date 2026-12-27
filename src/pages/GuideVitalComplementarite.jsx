@@ -81,7 +81,7 @@ export default function GuideVitalComplementarite() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide · Pourquoi la capitalisation compte · Complémentarité</span>
+          <span className="eyebrow">Guide</span>
           <h1>Répartition et capitalisation : deux piliers complémentaires, quelle part pour chacun ?</h1>
           <p className="sub">
             Publié le {DATE} · mis à jour le {DATE}
@@ -92,22 +92,20 @@ export default function GuideVitalComplementarite() {
       <section className="section">
         <div className="container prose">
           <EnBref>
-            la répartition et la capitalisation ne s'opposent pas : elles reposent sur des risques différents.
+            la répartition et la capitalisation portent des risques différents, et c'est ce qui rend leur association utile.
             Selon la DREES (édition 2026, données 2024), la retraite supplémentaire par capitalisation représente
             environ {pct(V5_FRANCE.partCotisationsSupplementairesPct)} des cotisations retraite et{" "}
             {pct(V5_FRANCE.partPrestationsSupplementairesPct)} des prestations en France. Selon le COR (rapport de juin 2026),
             la pension moyenne rapportée au revenu d'activité moyen passerait de {pct(P25)} en 2025 à {pct(P70)} en
-            2070 dans le scénario de référence. Dans l'exemple de cette page, viser {euros(CIBLE)} par mois à
-            partir d'une pension de {euros(PENSION_70)} laisse un écart de {euros(ECART_70)} par mois à couvrir
-            autrement. Aucun résultat n'est garanti.
+            2070 dans le scénario de référence. Dans l'exemple de cette page, viser {euros(CIBLE)} par mois avec
+            une pension de {euros(PENSION_70)} laisse {euros(ECART_70)} par mois à trouver ailleurs.
           </EnBref>
 
           <p>
-            Un couple de quinquagénaires entend deux discours opposés. Le premier affirme que la pension de
-            répartition suffira ; le second, qu'il faut tout capitaliser. Aucun des deux ne décrit la réalité d'un
-            ménage ordinaire, qui perçoit une pension de répartition et, le cas échéant, des revenus d'épargne. Ce guide
-            explique pourquoi les deux systèmes se complètent, quels risques chacun porte, et comment réfléchir à la part
-            de chacun. Il s'inscrit dans la série{" "}
+            On entend souvent deux discours opposés : la pension suffira, ou bien il faut tout capitaliser. La plupart des
+            ménages vivront pourtant d'une pension de répartition, complétée ou non par des revenus d'épargne. Ce guide
+            explique les risques que porte chaque système et comment réfléchir à la part
+            de chacun. Il fait partie de la série{" "}
             <a href="/guide/pourquoi-la-retraite-par-capitalisation-est-devenue-vitale">pourquoi la retraite par capitalisation est devenue vitale</a>{" "}
             et prolonge le comparatif{" "}
             <a href="/guide/capitalisation-ou-repartition-differences-risques">capitalisation ou répartition : différences et risques</a>.
@@ -126,7 +124,7 @@ export default function GuideVitalComplementarite() {
               ["pour-qui", "Pour qui un mix est-il adapté ?"],
               ["incertitudes", "Ce que nous ne savons pas"],
               ["faq", "Questions fréquentes"],
-              ["synthese", "Notre analyse, en synthèse"],
+              ["synthese", "Ce que nous retenons"],
             ]}
           />
 
@@ -134,8 +132,8 @@ export default function GuideVitalComplementarite() {
           <Reponse>
             Oui. Dans la répartition, les cotisations des actifs financent les pensions des retraités de la même
             période ; dans la capitalisation, chacun épargne pour lui-même un capital qu'il transformera en revenus. Les deux
-            ne mobilisent pas les mêmes ressources ni les mêmes risques : les associer répartit les sources de revenu plutôt que
-            de tout faire reposer sur une seule.
+            n'ont ni les mêmes ressources ni les mêmes risques : les associer évite de tout faire reposer sur une seule source
+            de revenu.
           </Reponse>
           <Definition terme="Retraite par répartition">
             système dans lequel les cotisations versées une année servent à payer les pensions de la même année. Les droits
@@ -146,18 +144,18 @@ export default function GuideVitalComplementarite() {
             retraits. Le niveau des revenus dépend de l'épargne versée, des frais, des rendements et de l'inflation.
           </Definition>
           <p>
-            Opposer les deux est une facilité de langage. Dans les faits, tous les grands pays combinent des degrés
-            variables de l'un et de l'autre. En France, les régimes obligatoires fonctionnent par répartition, à l'exception
-            du régime additionnel de la fonction publique (RAFP), créé en {V5_FRANCE.rafpCreation} et fonctionnant par capitalisation obligatoire. Les dispositifs supplémentaires, eux, fonctionnent
-            pour l'essentiel par capitalisation. Pour un panorama des dispositifs, voir{" "}
+            Tous les grands pays combinent les deux, à des degrés
+            variables. En France, les régimes obligatoires fonctionnent par répartition, à l'exception
+            du régime additionnel de la fonction publique (RAFP), créé en {V5_FRANCE.rafpCreation} et fonctionnant par capitalisation obligatoire. Les dispositifs supplémentaires fonctionnent
+            pour l'essentiel par capitalisation. Pour les passer en revue, voir{" "}
             <a href="/guide/retraite-par-capitalisation-en-france-quelles-enveloppes">la retraite par capitalisation en France : quelles enveloppes</a>.
           </p>
 
           <h2 id="risques">Quels risques différents portent les deux systèmes ?</h2>
           <Reponse>
             La répartition porte un risque collectif : démographie, croissance, règles décidées par la collectivité. La capitalisation
-            porte un risque individuel : marchés, inflation, frais, durée de vie. Un choc sur l'un n'est pas un choc sur l'autre, ce
-            qui est précisément l'intérêt de ne pas dépendre d'une seule source.
+            porte un risque individuel : marchés, inflation, frais, durée de vie. Un choc sur l'une ne frappe pas forcément l'autre,
+            d'où l'intérêt de ne pas dépendre d'une seule source.
           </Reponse>
           <Tableau
             colonnes={["Risque", "Répartition", "Capitalisation"]}
@@ -168,22 +166,22 @@ export default function GuideVitalComplementarite() {
               ["Inflation", "Dépend de l'indexation des pensions décidée par les règles en vigueur", "Érosion d'un capital non investi ou d'une rente non revalorisée"],
               ["Longévité", "Mutualisée : la pension est versée à vie", "Individuelle : le capital peut s'épuiser, sauf rente viagère"],
               ["Frais", "Gestion du régime, peu visible pour l'assuré", "Frais de contrat et de supports, visibles et cumulatifs"],
-              ["Transmission", "Limitée (réversion sous conditions)", "Possible, selon l'enveloppe et le mode de sortie"],
+              ["Transmission", "Limitée (réversion sous conditions)", "Possible, selon le placement et le mode de sortie"],
             ]}
-            legende="Des risques de nature différente, sans hiérarchie. Source : analyse de la rédaction, à partir des textes et rapports cités."
+            legende="Source : analyse de la rédaction, à partir des textes et rapports cités."
           />
           <p>
             Le COR (rapport de juin 2026) précise que ses projections reposent sur l'hypothèse de structures de patrimoine
-            inchangées, et que les assurés pourraient accroître leur effort d'épargne ou repousser leur départ. Sa lecture est
-            sobre : le système peut évoluer par plusieurs leviers (cotisations, âge de départ, indexation, ressources), et nous ne
-            tranchons pas entre eux. Pour aller plus loin sur les risques propres à la capitalisation, voir{" "}
+            inchangées, et que les assurés pourraient accroître leur effort d'épargne ou repousser leur départ. Le système
+            peut évoluer de plusieurs façons (cotisations, âge de départ, indexation, ressources), et nous ne
+            tranchons pas entre elles. Pour les risques propres à la capitalisation, voir{" "}
             <a href="/guide/risques-retraite-par-capitalisation-inflation-krach-longevite">risques de la retraite par capitalisation : inflation, krach, longévité</a>.
           </p>
           <ARetenir
             points={[
               "Les deux systèmes ne sont pas exposés aux mêmes chocs : c'est la raison principale de les associer.",
-              "La longévité est mutualisée en répartition, individuelle en capitalisation.",
-              "Aucun système n'est sans risque ; chacun peut décevoir autrement.",
+              "La répartition mutualise le risque de vivre longtemps ; la capitalisation le laisse à chacun.",
+              "Les deux comportent des risques.",
             ]}
           />
 
@@ -191,12 +189,12 @@ export default function GuideVitalComplementarite() {
           <Reponse>
             Un poids encore limité. Selon la DREES (édition 2026, données 2024), les dispositifs supplémentaires par capitalisation
             représentent environ {pct(V5_FRANCE.partCotisationsSupplementairesPct)} des cotisations retraite ({dec(V5_FRANCE.cotisationsSupplementairesMdEur2024)} Md€) et environ{" "}
-            {pct(V5_FRANCE.partPrestationsSupplementairesPct)} des prestations ({dec(V5_FRANCE.prestationsSupplementairesMdEur2024)} Md€). L'essentiel des pensions vient de la répartition.
+            {pct(V5_FRANCE.partPrestationsSupplementairesPct)} des prestations ({dec(V5_FRANCE.prestationsSupplementairesMdEur2024)} Md€). La plus grande partie des pensions vient de la répartition.
           </Reponse>
           <p>
-            Ces ordres de grandeur ne disent pas que la capitalisation est marginale pour chacun : elle peut peser davantage pour un
-            indépendant, un cadre ou un fonctionnaire, selon son statut. Ils montrent que, à l'échelle nationale, la capitalisation
-            est encore un complément. Les prestations pèsent moins que les cotisations notamment parce que les dispositifs récents, comme le plan d'épargne retraite
+            Il s'agit d'une moyenne nationale. La capitalisation peut peser davantage pour un
+            indépendant, un cadre ou un fonctionnaire, selon son statut. Les prestations
+            pèsent moins que les cotisations notamment parce que les dispositifs récents, comme le plan d'épargne retraite
             (PER) commercialisé depuis le {V5_FRANCE.perDateCommercialisation}, sont encore en phase d'accumulation.
           </p>
           <Tableau
@@ -209,15 +207,15 @@ export default function GuideVitalComplementarite() {
             ]}
           />
           <p>
-            Le constat tient en une phrase : en France, la répartition reste le socle, et l'épargne retraite en est le complément
-            dont le poids progresse. Selon votre statut, voir l'espace{" "}
+            En France, la répartition reste donc le socle, et l'épargne retraite un complément
+            dont le poids progresse. Les dispositifs disponibles changent avec le statut : voir l'espace{" "}
             <a href="/professions-liberales">professions libérales</a>, l'espace <a href="/independants">indépendants</a> ou l'espace{" "}
-            <a href="/salaries">salariés</a>, où les dispositifs disponibles diffèrent.
+            <a href="/salaries">salariés</a>.
           </p>
 
           <h2 id="etranger">Que montre la comparaison internationale ?</h2>
           <Reponse>
-            Elle montre des dosages très différents, sans modèle universel. Selon l'OCDE (Pensions at a Glance 2025), les actifs
+            Les dosages varient beaucoup, sans modèle universel. Selon l'OCDE (Pensions at a Glance 2025), les actifs
             des fonds de retraite atteignent {pct(PAYS_BAS.actifsPibPct)} du PIB aux Pays-Bas, {pct(FRANCE.actifsPibPct)} en
             France et {pct(ALLEMAGNE.actifsPibPct)} en Allemagne. Ces chiffres ne se comparent pas directement : périmètres et règles diffèrent.
           </Reponse>
@@ -227,37 +225,37 @@ export default function GuideVitalComplementarite() {
               ...V5_PAYS.lignes.map((l) => [l.pays, pct(l.actifsPibPct), pct(l.remplacementNetPct), `${l.agePension} ans`]),
               ["Moyenne OCDE", pct(V5_PAYS.moyenneOcdeActifsPibPct), pct(V5_PAYS.moyenneOcdeRemplacementNetPct), "—"],
             ]}
-            legende="OCDE, Pensions at a Glance 2025 (tableaux 9.2 et 4.4) : taux de remplacement net, carrière complète, salarié au salaire moyen, régimes obligatoires. Prudence de lecture ci-dessous."
+            legende="OCDE, Pensions at a Glance 2025 (tableaux 9.2 et 4.4) : taux de remplacement net, carrière complète, salarié au salaire moyen, régimes obligatoires."
           />
           <p>
-            Trois mises en garde. D'abord, une part importante des actifs danois et néerlandais relève de fonds de pension professionnels
-            collectifs obligatoires ou quasi obligatoires : on n'y trouve pas une épargne individuelle libre comme en France. Ensuite, le taux
-            de remplacement dépend du périmètre, de la carrière type et de l'âge de pension du modèle : un taux de {pct(FRANCE.remplacementNetPct)} pour la
-            France ne dit rien du niveau réel de chaque retraité. Enfin, un actif élevé en pourcentage du PIB ne mesure ni le niveau de vie des retraités ni la
+            Ce tableau se lit avec prudence. Une part importante des actifs danois et néerlandais relève de fonds de pension professionnels
+            collectifs obligatoires ou quasi obligatoires, très différents de l'épargne individuelle libre que l'on connaît en France. Le taux
+            de remplacement dépend du périmètre, de la carrière type et de l'âge de pension du modèle : les {pct(FRANCE.remplacementNetPct)} affichés pour la
+            France ne disent rien de ce que touche réellement chaque retraité. Enfin, des actifs élevés en pourcentage du PIB ne mesurent ni le niveau de vie des retraités ni la
             solidité du système.
           </p>
           <p>
-            Quelques exemples de dosage, selon les sources officielles de chaque pays. En Suède, la cotisation de{" "}
+            Les sources officielles de chaque pays donnent une idée des dosages. En Suède, la cotisation de{" "}
             {pct(V5_PAYS.suedeCotisationTotalPct)} se partage entre {pct(V5_PAYS.suedeCotisationNotionnellePct)} vers un compte notionnel (répartition) et{" "}
             {pct(V5_PAYS.suedeCotisationPremiumPct)} vers des comptes individuels capitalisés. Au Royaume-Uni, l'inscription automatique à un régime
             d'entreprise représente au minimum {pct(V5_PAYS.royaumeUniAutoEnrolmentTotalPct)} du revenu éligible (dont {pct(V5_PAYS.royaumeUniAutoEnrolmentEmployeurPct)} par l'employeur). En Australie, la cotisation employeur obligatoire
             est de {pct(V5_PAYS.australieSuperGuaranteePct)} depuis le 1er juillet 2025. Le Chili a ajouté en 2025 une cotisation employeur, qui atteindrait {pct(V5_PAYS.chiliCotisationEmployeurTotalPct)} au total
-            à terme. Ces pays combinent tous plusieurs piliers, et plusieurs ajustent encore leurs règles. Pour le détail, voir{" "}
+            à terme. Plusieurs de ces pays ajustent encore leurs règles. Pour le détail, voir{" "}
             <a href="/guide/retraite-par-capitalisation-pays-etrangers-enseignements">la retraite par capitalisation à l'étranger : enseignements</a>.
           </p>
 
           <h2 id="mix">À quoi ressemble un mix de revenus à la retraite ?</h2>
           <Reponse>
-            Un mix de revenus associe plusieurs sources : pension de base, retraite complémentaire, épargne retraite, patrimoine
-            immobilier, éventuel revenu d'activité. Il n'existe pas de proportion idéale. Le dosage dépend de la carrière, du statut, de
+            Il associe plusieurs sources : pension de base, retraite complémentaire, épargne retraite, patrimoine
+            immobilier, éventuel revenu d'activité. Aucune proportion n'est idéale pour tous. Le dosage dépend de la carrière, du statut, de
             l'âge, de la tolérance au risque et du patrimoine déjà constitué.
           </Reponse>
           <p>
-            L'exemple ci-dessous est illustratif, sans lien avec un cas réel. Un ménage dispose d'un revenu d'activité net de {euros(REV)} par mois.
-            Il souhaite, à titre d'hypothèse, retrouver {pct(OBJ)} de ce revenu, soit {euros(CIBLE)} par mois en euros constants, pendant {DUREE} ans à
+            Prenons un ménage dont le revenu d'activité net est de {euros(REV)} par mois.
+            Il souhaite retrouver {pct(OBJ)} de ce revenu, soit {euros(CIBLE)} par mois en euros constants, pendant {DUREE} ans à
             partir de {AGE_DEP} ans. Le tableau montre trois mix possibles et le capital que la part de capitalisation exigerait selon trois scénarios de
-            rendement réel, net de frais et d'inflation ({pct(D.rendementReelPct)}, {pct(M.rendementReelPct)} et {pct(F.rendementReelPct)} par an). Ces scénarios
-            encadrent l'incertitude ; ils ne sont pas des prévisions.
+            rendement réel, net de frais et d'inflation ({pct(D.rendementReelPct)}, {pct(M.rendementReelPct)} et {pct(F.rendementReelPct)} par an).
+            Ces taux sont des hypothèses, pas des prévisions.
           </p>
           <Tableau
             colonnes={["Part issue de la capitalisation", "Revenu issu de la répartition", "Revenu issu de la capitalisation", `Capital requis, scénario ${D.libelle}`, `Capital requis, scénario ${M.libelle}`, `Capital requis, scénario ${F.libelle}`]}
@@ -265,28 +263,29 @@ export default function GuideVitalComplementarite() {
             legende={`Revenu visé : ${euros(CIBLE)} par mois pendant ${DUREE} ans, en euros constants, avant impôts et prélèvements. Capital calculé par la fonction capitalPourRente de capitalisation-calculs.`}
           />
           <p>
-            Lecture : plus la part issue de la capitalisation est grande, plus le capital à constituer l'est aussi, et plus l'hypothèse de rendement pèse. Dans le scénario {D.libelle}, le capital requis pour
+            Plus la part issue de la capitalisation est grande, plus le capital à constituer l'est aussi, et plus l'hypothèse de rendement pèse. Dans le scénario {D.libelle}, le capital requis pour
             la part la plus élevée est de {euros(capital((CIBLE * MIX.partsCapitalisationPct[2]) / 100, D))}, contre {euros(capital((CIBLE * MIX.partsCapitalisationPct[2]) / 100, F))} dans
             le scénario {F.libelle}.
           </p>
+          <p>Pour faire le même exercice avec vos chiffres :</p>
           <ol>
             <li>Estimer sa pension de répartition à partir du relevé de carrière, sur le portail officiel info-retraite.fr.</li>
             <li>Fixer un revenu visé, en euros constants, et en déduire l'écart éventuel.</li>
             <li>Lister les autres sources possibles : épargne retraite, patrimoine immobilier, revenu d'activité à temps partiel.</li>
             <li>Tester plusieurs hypothèses de rendement, d'inflation et de durée dans le <a href="/simulateur-retraite">simulateur de retraite</a>.</li>
-            <li>Choisir les enveloppes en fonction de leurs frais, de leur fiscalité et de leur disponibilité.</li>
+            <li>Choisir les placements en fonction de leurs frais, de leur fiscalité et de leur disponibilité.</li>
           </ol>
 
           <h2 id="ecart">Comment chiffrer l'écart à combler ?</h2>
           <Reponse>
             On compare le revenu visé à la pension attendue, puis on calcule le capital et l'effort mensuel que l'écart représente. Dans l'exemple, appliquer
-            les taux moyens du COR au cas composite donne un écart de {euros(ECART_25)} à {euros(ECART_70)} par mois. Ce calcul est une illustration, pas
-            une estimation de votre pension.
+            les taux moyens du COR donne un écart de {euros(ECART_25)} à {euros(ECART_70)} par mois. Votre propre pension peut s'éloigner nettement
+            de cette moyenne.
           </Reponse>
           <p>
             Selon le COR (rapport de juin 2026), la pension moyenne représente {pct(P25)} du revenu d'activité moyen en 2025 et
-            en représenterait {pct(P70)} en 2070 dans le scénario de référence. Appliquer ce ratio moyen à un cas individuel est une simplification : le taux de
-            remplacement d'une personne dépend de sa carrière et de son régime. Le tableau ci-dessous l'utilise pour un cas composite seulement. L'effort
+            en représenterait {pct(P70)} en 2070 dans le scénario de référence. Appliquer ce ratio moyen à un ménage est une simplification, car le taux de
+            remplacement d'une personne dépend de sa carrière et de son régime. L'effort
             mensuel suppose {HORIZON} ans d'épargne, au rendement réel du scénario {M.libelle} ({pct(M.rendementReelPct)} par an).
           </p>
           <Tableau
@@ -296,8 +295,8 @@ export default function GuideVitalComplementarite() {
           />
           <p>
             Avec un rendement réel nul, le même écart de {euros(ECART_70)} par mois exigerait {euros(capital(ECART_70, D))} de capital et {euros(effort(ECART_70, D))} d'épargne mensuelle
-            sur {HORIZON} ans. Avec un rendement réel de {pct(F.rendementReelPct)}, l'effort descendrait à {euros(effort(ECART_70, F))}. Ces écarts ne sont pas un classement de produits : ils montrent la sensibilité du résultat à des hypothèses
-            que personne ne connaît à l'avance. Pour des repères par âge, voir{" "}
+            sur {HORIZON} ans. Avec un rendement réel de {pct(F.rendementReelPct)}, l'effort descendrait à {euros(effort(ECART_70, F))}. Personne ne connaît
+            à l'avance le rendement qu'il obtiendra : faites le calcul avec plusieurs taux. Pour des repères par âge, voir{" "}
             <a href="/guide/combien-capitaliser-pour-sa-retraite-selon-age-et-revenu">combien capitaliser selon l'âge et le revenu</a> et{" "}
             <a href="/guide/retraite-par-capitalisation-que-faire-selon-son-age">que faire à 30, 40, 50 ou 60 ans</a>. Pour la lecture du taux de remplacement, voir{" "}
             <a href="/guide/taux-de-remplacement-retraite-en-baisse-quel-revenu">taux de remplacement en baisse : quel revenu garder ?</a>.
@@ -306,21 +305,21 @@ export default function GuideVitalComplementarite() {
             points={[
               `Dans l'exemple, l'écart à couvrir va de ${euros(ECART_25)} à ${euros(ECART_70)} par mois selon la pension retenue.`,
               `Le capital requis dépend fortement du rendement réel : de ${euros(capital(ECART_70, F))} à ${euros(capital(ECART_70, D))} pour le même écart.`,
-              "La capitalisation ne comble jamais un écart de façon certaine : elle le réduit selon l'effort, les frais, le temps et les marchés.",
+              "La capitalisation réduit l'écart sans garantir de le combler : le résultat dépend de l'effort, des frais, du temps et des marchés.",
             ]}
           />
 
           <h2 id="erreurs">Quelles erreurs éviter ?</h2>
           <Reponse>
-            Les deux erreurs symétriques sont d'opposer les systèmes et de tout capitaliser. Une troisième consiste à ignorer ses droits à répartition. Un plan solide part
-            des droits connus, mesure l'écart, puis choisit des sources diversifiées en connaissant leurs frais, leur fiscalité et leurs limites.
+            On peut se tromper en attendant tout de la pension, en capitalisant tout, ou en ignorant ses droits à répartition. Partez
+            de vos droits connus, mesurez l'écart, puis choisissez des sources diversifiées en connaissant leurs frais, leur fiscalité et leurs limites.
           </Reponse>
           <ul>
-            <li>Opposer les deux systèmes comme s'il fallait choisir un camp : un ménage dépend en général des deux.</li>
-            <li>Tout capitaliser : cela concentre le risque de marché, d'inflation et de longévité sur une seule source, sans mutualisation.</li>
-            <li>Tout attendre de la pension : cela expose à des évolutions de règles que l'on ne maîtrise pas.</li>
+            <li>Opposer les deux systèmes comme s'il fallait choisir un camp, alors qu'un ménage dépend en général des deux.</li>
+            <li>Tout capitaliser. Les risques de marché, d'inflation et de longévité pèsent alors sur une seule source, sans mutualisation.</li>
+            <li>Tout attendre de la pension, dont les règles peuvent changer sans que vous y puissiez rien.</li>
             <li>Ne pas vérifier ses droits : le relevé de carrière peut comporter des erreurs ou des lacunes.</li>
-            <li>Ignorer les frais et la fiscalité : ils réduisent le revenu final et diffèrent selon les enveloppes.</li>
+            <li>Ignorer les frais et la fiscalité, qui réduisent le revenu final et varient selon les placements.</li>
           </ul>
           <p>
             Pour vérifier vos droits avant tout calcul, voir{" "}
@@ -332,17 +331,17 @@ export default function GuideVitalComplementarite() {
 
           <h2 id="pour-qui">Pour qui un mix de revenus est-il adapté ?</h2>
           <Reponse>
-            Un mix peut convenir aux ménages qui disposent d'une pension de répartition et d'une capacité d'épargne régulière, même modeste. Il l'est moins pour ceux
-            qui n'ont aucune capacité d'épargne, qui ont besoin de liquidité à court terme ou qui ne supporteraient pas la variation de valeur d'un capital.
+            Un mix peut convenir aux ménages qui disposent d'une pension de répartition et d'une capacité d'épargne régulière, même modeste. Il convient moins à ceux
+            qui ne peuvent pas épargner, qui auront besoin de leur argent à court terme ou qui ne supporteraient pas de voir leur capital varier.
           </Reponse>
           <PourQui
             pour={[
               "Un ménage qui souhaite réduire sa dépendance à une seule source de revenu à la retraite.",
-              "Quelqu'un qui dispose d'un horizon d'au moins une dizaine d'années et d'une épargne de précaution hors enveloppes bloquées.",
+              "Quelqu'un qui dispose d'un horizon d'au moins une dizaine d'années et d'une épargne de précaution hors placements bloqués.",
               "Un indépendant, un professionnel libéral ou un cadre dont la pension de répartition remplace une part plus faible du revenu.",
             ]}
             pasPour={[
-              "Une personne dont le budget ne laisse aucune marge d'épargne : la priorité est alors de sécuriser le présent.",
+              "Une personne dont le budget ne laisse aucune marge d'épargne : mieux vaut d'abord sécuriser le présent.",
               "Quelqu'un qui aurait besoin de son épargne à court terme et la bloquerait sur un PER.",
               "Une personne qui attend de la capitalisation un revenu garanti : aucun scénario de cette page n'en est un.",
             ]}
@@ -350,27 +349,27 @@ export default function GuideVitalComplementarite() {
 
           <h2 id="incertitudes">Ce que nous ne savons pas</h2>
           <ul>
-            <li>La part de capitalisation que le ménage de l'exemple, ou le vôtre, aurait intérêt à retenir : elle dépend de la situation de chacun.</li>
+            <li>La part de capitalisation que vous auriez intérêt à retenir : elle dépend de votre pension, de votre âge, de votre patrimoine et de votre tolérance au risque.</li>
             <li>L'évolution des règles de la répartition (âge, durée, indexation, cotisations) et celle de la fiscalité de l'épargne retraite.</li>
-            <li>Les rendements réels, l'inflation et les frais des prochaines décennies : les scénarios de cette page les encadrent sans les prévoir.</li>
-            <li>La durée de vie de chacun : le capital requis est calculé sur {DUREE} ans, durée d'illustration.</li>
-            <li>Le poids futur de la capitalisation en France : les chiffres de la DREES décrivent 2024, pas l'avenir.</li>
+            <li>Les rendements réels, l'inflation et les frais des prochaines décennies.</li>
+            <li>La durée de vie de chacun : le capital requis est calculé sur {DUREE} ans, par hypothèse.</li>
+            <li>Le poids futur de la capitalisation en France : les chiffres de la DREES décrivent 2024.</li>
           </ul>
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Ce que nous retenons</h2>
           <p>
-            Répartition et capitalisation répondent à des risques différents ; dépendre d'une seule expose à une seule famille de risques. La répartition mutualise la longévité et ne dépend pas
-            des marchés, mais elle dépend de règles que la collectivité peut modifier. La capitalisation donne le contrôle de son épargne, mais elle en fait porter les risques à l'épargnant.
-            En France, elle ne représente aujourd'hui qu'environ {pct(V5_FRANCE.partPrestationsSupplementairesPct)} des prestations (DREES). La question utile n'est donc pas « laquelle choisir ? » mais
-            « quelle part de mes revenus futurs veux-je faire reposer sur chaque source, et à quel coût ? ».
+            La répartition verse une pension à vie et ne dépend pas directement
+            des marchés, mais la collectivité peut en modifier les règles. La capitalisation vous laisse la maîtrise de votre épargne et vous en fait porter les risques.
+            En France, elle ne représente aujourd'hui qu'environ {pct(V5_FRANCE.partPrestationsSupplementairesPct)} des prestations (DREES). Plutôt que de choisir un camp, partez de votre
+            pension estimée, puis décidez quelle part de vos revenus futurs vous voulez tirer de votre épargne, et à quel coût.
           </p>
           <p>
-            Pour y répondre dans votre situation, vous pouvez tester vos hypothèses dans le <a href="/simulateur-retraite">simulateur de retraite</a>, consulter le{" "}
-            <a href="/retraite-par-capitalisation">hub retraite par capitalisation</a> ou le{" "}
-            <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet de la retraite par capitalisation</a>, puis, si vous le souhaitez, en discuter lors du{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>. Pour ordonner vos démarches, voir{" "}
+            Vous pouvez tester vos hypothèses dans le <a href="/simulateur-retraite">simulateur de retraite</a>, consulter{" "}
+            <a href="/retraite-par-capitalisation">tous nos guides sur la retraite par capitalisation</a> ou commencer par le{" "}
+            <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet de la retraite par capitalisation</a>, puis en discuter avec nous lors du{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>. Pour savoir dans quel ordre avancer, voir{" "}
             <a href="/guide/construire-sa-retraite-par-capitalisation-plan-pas-a-pas">construire sa retraite par capitalisation pas à pas</a>.
           </p>
 
@@ -390,17 +389,16 @@ export default function GuideVitalComplementarite() {
 
           <div className="note">
             <p>
-              Cette analyse est générale et ne constitue pas un conseil personnalisé : elle ne tient pas compte de votre situation, de vos objectifs ni de votre tolérance au risque. Les exemples chiffrés sont des illustrations pédagogiques
-              sur hypothèses affichées, sans lien avec un cas réel ; ils ne préjugent pas des résultats futurs. Les rendements passés ne préjugent pas des rendements futurs, et tout placement comporte un risque de perte en
-              capital, d'érosion par l'inflation, de frais, d'illiquidité et de changement de règles fiscales. Les règles citées sont celles connues au {DATE} et peuvent évoluer. Selon votre statut, voir l'espace professions
-              libérales, indépendants ou salariés.
+              Cette analyse est générale et ne constitue pas un conseil personnalisé : elle ne tient pas compte de vos revenus, de vos objectifs ni de votre tolérance au risque. Les exemples chiffrés reposent
+              sur les hypothèses affichées, sans lien avec un cas réel. Les rendements passés ne préjugent pas des rendements futurs, et tout placement comporte un risque de perte en
+              capital, d'érosion par l'inflation, de frais, d'illiquidité et de changement de règles fiscales. Les règles citées sont celles connues au {DATE} et peuvent évoluer.
             </p>
           </div>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Mesurer votre écart et choisir vos sources de revenu : un point de départ pour votre bilan retraite." />
+      <CtaBanner title="Quel écart entre votre future pension et vos besoins ?" />
     </>
   );
 }

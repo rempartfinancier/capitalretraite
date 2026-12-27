@@ -105,11 +105,11 @@ export default function GuideCombienEpargner() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide — la question n°1 · Mis à jour {EX.maj}</span>
+          <span className="eyebrow">Guide · Mis à jour {EX.maj}</span>
           <h1>Combien épargner pour sa retraite ? Par mois, selon l'âge et le revenu</h1>
           <p className="sub">
-            Il n'existe pas de montant unique : l'effort mensuel dépend du complément de revenu visé
-            et du temps restant. Dans nos illustrations, viser {euros(complementReference)} de plus
+            L'effort mensuel dépend du complément de revenu que vous visez
+            et du temps qu'il vous reste. Dans nos exemples, obtenir {euros(complementReference)} de plus
             par mois à {EX.ageDepart} ans demande de l'ordre de {euros(grilleAges[0].parComplement[1].central)}{" "}
             par mois à {grilleAges[0].age} ans, mais {euros(grilleAges[2].parComplement[1].central)} à{" "}
             {grilleAges[2].age} ans.
@@ -121,13 +121,12 @@ export default function GuideCombienEpargner() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> il n'existe pas de chiffre unique valable pour tout le
-              monde, mais une méthode en trois étapes — revenu cible, lacune mensuelle, capital
-              nécessaire pour la financer. Dans un exemple illustratif courant (une lacune de{" "}
-              {euros(lacuneMensuelleExemple)} par mois face aux pensions estimées), le capital à
-              constituer se situe grosso modo entre {euros(capitalBasExemple)} et{" "}
-              {euros(capitalHautExemple)}. L'effort d'épargne mensuel qui en découle dépend ensuite
-              presque entièrement de deux paramètres : le capital déjà constitué et le temps restant
+              <strong>L'essentiel :</strong> fixez le revenu que vous voulez à la retraite, retirez vos
+              pensions estimées, puis calculez le capital qui financera la différence. S'il vous manque{" "}
+              {euros(lacuneMensuelleExemple)} par mois, il faut constituer
+              entre {euros(capitalBasExemple)} et{" "}
+              {euros(capitalHautExemple)} environ. Le versement mensuel dépend ensuite
+              presque entièrement de ce que vous avez déjà mis de côté et du temps restant
               avant le départ.
             </p>
           </div>
@@ -135,9 +134,9 @@ export default function GuideCombienEpargner() {
           <div className="sommaire">
             <strong>Sommaire</strong>
             <ol>
-              <li><a href="#chiffre-magique">Pourquoi il n'existe pas de chiffre magique</a></li>
-              <li><a href="#methode">La méthode en trois questions</a></li>
-              <li><a href="#par-mois">Et donc, combien épargner chaque mois ?</a></li>
+              <li><a href="#chiffre-magique">Pourquoi le montant varie d'une personne à l'autre</a></li>
+              <li><a href="#methode">Faire le calcul en trois questions</a></li>
+              <li><a href="#par-mois">Combien épargner chaque mois ?</a></li>
               <li><a href="#regle-age">Combien épargner par mois selon l'âge et la part du revenu ?</a></li>
               <li><a href="#capital-complement">Quel complément mensuel pour quel capital ?</a></li>
               <li><a href="#frais-inflation">Frais et inflation : que deviennent {euros(FI.versement)} par mois sur {HORIZON} ans ?</a></li>
@@ -147,71 +146,63 @@ export default function GuideCombienEpargner() {
             </ol>
           </div>
 
-          <h2 id="chiffre-magique">Pourquoi il n'existe pas de chiffre magique</h2>
+          <h2 id="chiffre-magique">Pourquoi le montant varie d'une personne à l'autre</h2>
           <p>
-            Les articles qui annoncent « il vous faut X euros pour votre retraite » vendent une
-            illusion : le bon montant dépend de votre niveau de vie cible, de votre âge de départ,
-            de vos pensions futures, de votre situation immobilière (propriétaire ou locataire à la
-            retraite, cela change tout) et de la durée que vous devrez financer. Deux voisins de
-            palier au même salaire peuvent avoir besoin de capitaux du simple au triple.
+            Méfiez-vous des articles qui annoncent « il vous faut X euros pour votre retraite ». Le
+            montant dépend du niveau de vie que vous visez, de votre âge de départ, de vos pensions
+            et de la durée à financer. Être propriétaire ou locataire à la retraite change aussi
+            beaucoup le résultat. À salaire égal, deux voisins de palier peuvent avoir besoin de
+            capitaux du simple au triple.
           </p>
 
           <h2>Le point de départ : le taux de remplacement</h2>
           <p>
             Le taux de remplacement est le rapport entre votre première pension et votre dernier
-            revenu d'activité. C'est la donnée qui structure tout le reste. Sa logique est
-            connue : plus vos revenus sont élevés, plus ce taux diminue, car les régimes
+            revenu d'activité. Plus vos revenus sont élevés, plus ce taux diminue, car les régimes
             complémentaires couvrent proportionnellement moins bien les tranches hautes de salaire.
-            Le mécanisme est chiffré, tranche par tranche, dans{" "}
+            Le calcul est détaillé, tranche par tranche, dans{" "}
             <a href="/guide/retraite-complementaire-agirc-arrco-cadres-calcul">
               notre guide sur le calcul de la retraite Agirc-Arrco des cadres
             </a>
             .
-            Un cadre supérieur du privé doit donc s'attendre à un décrochage de revenus nettement
-            plus marqué qu'un salarié au revenu médian — c'est précisément cet écart que votre
-            épargne doit combler. Le choix de l'enveloppe qui accueillera cette épargne (PER,
-            assurance-vie, PEA) a lui-même un effet sur le revenu net final : notre guide{" "}
-            <a href="/guide/meilleure-enveloppe-retraite">quelle est la meilleure enveloppe pour préparer sa retraite</a>{" "}
-            détaille comment choisir, une fois l'objectif chiffré ci-dessous posé.
+            Un cadre supérieur du privé doit donc s'attendre à une baisse de revenus nettement
+            plus marquée qu'un salarié au revenu médian. C'est cette baisse que votre
+            épargne doit compenser.
           </p>
           <p>
-            Première étape concrète : récupérer votre estimation personnalisée sur
-            info-retraite.fr (le simulateur officiel M@rel, alimenté par vos droits réels). C'est
-            la seule base sérieuse — toute projection qui ne part pas de vos droits réels est une
-            spéculation.
+            Commencez par récupérer votre estimation personnalisée sur
+            info-retraite.fr (le simulateur officiel M@rel, alimenté par vos droits réels). Un calcul
+            qui part d'une moyenne nationale ou d'un pourcentage au hasard ne vous apprendra rien
+            sur votre pension.
           </p>
 
-          <h2 id="methode">La méthode en trois questions</h2>
+          <h2 id="methode">Faire le calcul en trois questions</h2>
           <h3>1. Quel revenu mensuel voulez-vous à la retraite ?</h3>
           <p>
             Partez de votre budget actuel, retirez ce qui disparaîtra (crédit immobilier soldé,
             enfants autonomes, charges professionnelles), ajoutez ce qui apparaîtra (santé,
             loisirs, éventuellement un loyer). On retient souvent, comme repère de départ, un
-            revenu de 70 % à 90 % du revenu net actuel : un ordre de grandeur, à ajuster à votre
-            situation.
+            revenu de 70 % à 90 % du revenu net actuel. Votre budget donnera un chiffre plus juste.
           </p>
-          <h3>2. Quelle sera votre lacune mensuelle ?</h3>
+          <h3>2. Combien vous manquera-t-il chaque mois ?</h3>
           <p>
-            Revenu cible moins pensions estimées : c'est votre lacune. C'est elle — et elle seule —
-            que votre capital devra financer. Exemple purement illustratif : viser{" "}
+            Retirez vos pensions estimées du revenu visé. Ce qui reste est la somme que votre capital
+            devra financer. Si vous visez{" "}
             {euros(revenuCibleMensuelExemple)} par mois avec {euros(pensionsEstimeesMensuelExemple)}{" "}
-            de pensions estimées crée une lacune de {euros(lacuneMensuelleExemple)} par mois, soit{" "}
+            de pensions estimées, il manque {euros(lacuneMensuelleExemple)} par mois, soit{" "}
             {euros(lacuneAnnuelleExemple)} par an.
           </p>
-          <h3>3. Quel capital faut-il pour financer cette lacune ?</h3>
+          <h3>3. Quel capital faut-il pour financer ce manque ?</h3>
           <p>
-            Repère empirique de notre cabinet, et non un standard de marché : pour financer
-            durablement un revenu annuel donné sur une retraite complète, il faut un capital
-            représentant grosso modo {multipleBas} à {multipleHaut} fois ce revenu annuel. Ce
-            multiple n'est pas arbitraire : il découle directement d'un taux de conversion en rente
+            Pour financer un revenu annuel sur toute une retraite, nous retenons un capital
+            de {multipleBas} à {multipleHaut} fois ce revenu. C'est notre repère, et non un standard
+            de marché. Il découle d'un taux de conversion en rente
             viagère à 65 ans de l'ordre de {pct(DECUMULATION.tauxConversionRente65.min)} à{" "}
-            {pct(DECUMULATION.tauxConversionRente65.max)} (rente annuelle = capital × taux), les
-            barèmes réels variant ensuite selon l'assureur, l'âge de départ, la part sécurisée du
-            patrimoine et l'hypothèse de rendement retenue — que nous ne fixerons pas ici, car elle
-            n'est jamais garantie. Dans notre exemple illustratif, la lacune de{" "}
-            {euros(lacuneAnnuelleExemple)} par an appellerait donc un capital de l'ordre de{" "}
-            {euros(capitalBasExemple)} à {euros(capitalHautExemple)}. Ce n'est pas une promesse :
-            c'est un cadre de raisonnement, à affiner avec vos données réelles.
+            {pct(DECUMULATION.tauxConversionRente65.max)} (rente annuelle = capital × taux). Les
+            barèmes réels varient selon l'assureur, l'âge de départ, la part sécurisée du
+            patrimoine et le rendement supposé. Dans notre exemple, un manque de{" "}
+            {euros(lacuneAnnuelleExemple)} par an demanderait donc un capital de l'ordre de{" "}
+            {euros(capitalBasExemple)} à {euros(capitalHautExemple)}.
           </p>
 
           <div className="table-scroll">
@@ -219,7 +210,7 @@ export default function GuideCombienEpargner() {
               <thead>
                 <tr>
                   <th>Étape</th>
-                  <th>Valeur illustrative</th>
+                  <th>Dans notre exemple</th>
                 </tr>
               </thead>
               <tbody>
@@ -232,16 +223,16 @@ export default function GuideCombienEpargner() {
                   <td>{euros(pensionsEstimeesMensuelExemple)}</td>
                 </tr>
                 <tr>
-                  <td>Lacune mensuelle à financer par le capital</td>
+                  <td>Manque mensuel à financer par le capital</td>
                   <td>{euros(lacuneMensuelleExemple)}</td>
                 </tr>
                 <tr>
-                  <td>Lacune annuelle à financer</td>
+                  <td>Manque annuel à financer</td>
                   <td>{euros(lacuneAnnuelleExemple)}</td>
                 </tr>
                 <tr>
                   <td>
-                    Capital cible (multiple {multipleBas} à {multipleHaut}× la lacune annuelle)
+                    Capital cible ({multipleBas} à {multipleHaut} fois le manque annuel)
                   </td>
                   <td>
                     {euros(capitalBasExemple)} à {euros(capitalHautExemple)}
@@ -251,32 +242,29 @@ export default function GuideCombienEpargner() {
             </table>
           </div>
           <p>
-            Ce tableau reprend simplement, ligne par ligne, l'exemple illustratif détaillé ci-dessus
-            — il ne remplace pas un calcul fait à partir de vos chiffres réels.
+            Refaites ce tableau avec vos propres chiffres : seules les deux premières lignes sont à
+            remplir, les autres s'en déduisent.
           </p>
 
-          <h2 id="par-mois">Et donc, combien épargner chaque mois ?</h2>
+          <h2 id="par-mois">Combien épargner chaque mois ?</h2>
           <p>
-            Cela dépend du capital déjà constitué et du temps restant. À 45 ans avec 20 ans devant
-            soi, l'effort mensuel pour atteindre un objectif donné est sans commune mesure avec le
-            même objectif visé à 55 ans : le temps est votre principal allié, bien plus que la
-            recherche de performance. C'est aussi pourquoi la question « quelle enveloppe ? » (PER,
-            assurance-vie, PEA) vient <em>après</em> la question « quel objectif et quel effort ? »
-            — jamais avant.
+            Tout dépend de ce que vous avez déjà et du temps restant. À 45 ans, avec 20 ans devant
+            vous, l'effort mensuel est sans commune mesure avec celui qu'il faudrait fournir à 55 ans
+            pour le même objectif. Les années comptent bien plus que la recherche de performance.
+            Fixez donc l'objectif et le versement d'abord, et choisissez ensuite entre PER,
+            assurance-vie et PEA.
           </p>
-
 
           <h2 id="regle-age">Combien épargner par mois selon l'âge et la part du revenu ?</h2>
           <p>
-            Voici la règle de pouce que nous utilisons pour cadrer la discussion : plus on démarre
-            tard, plus la part du revenu à mettre de côté grimpe, et ce de façon non linéaire. Le
-            tableau ci-dessous indique l'effort mensuel nécessaire pour financer un complément de
+            Plus on démarre tard, plus la part du revenu à mettre de côté grimpe, et de plus en plus
+            vite. Le tableau ci-dessous indique l'effort mensuel nécessaire pour financer un complément de
             revenu de {euros(EX.complementsMensuelsCibles[0])}, {euros(EX.complementsMensuelsCibles[1])}{" "}
             ou {euros(EX.complementsMensuelsCibles[2])} par mois pendant {EX.dureeRetraiteAnnees} ans
             de retraite à partir de {EX.ageDepart} ans, avec un rendement net de frais de{" "}
-            {pct(rendementCentral)} par an. Il est exprimé en euros d'aujourd'hui, donc inflation
+            {pct(rendementCentral)} par an. Les montants sont en euros d'aujourd'hui, donc inflation
             incluse ({pct(EX.inflationAnnuelle)} par an), et la part du revenu se rapporte à un
-            revenu net illustratif de {euros(EP.revenuNetMensuelIllustratif)} par mois.
+            revenu net de {euros(EP.revenuNetMensuelIllustratif)} par mois.
           </p>
           <div className="table-scroll">
             <table>
@@ -309,12 +297,11 @@ export default function GuideCombienEpargner() {
             {euros(complementReference)} par mois visé à partir de {grilleAges[1].age} ans, l'effort
             ressort à environ {euros(grilleAges[1].parComplement[1].haut)} par mois avec un
             rendement net hypothétique de {pct(rendementHaut)} et à environ{" "}
-            {euros(grilleAges[1].parComplement[1].bas)} avec {pct(rendementBas)}. Ces hypothèses
-            sont illustratives : aucun rendement n'est garanti, et un marché actions peut baisser
-            durablement. À lire comme un ordre de grandeur, pas comme une prévision — et à
-            confronter à vos pensions réelles, que vous pouvez estimer avec notre{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a>. Pour aller plus loin sur la
-            logique par tranche d'âge, voyez le guide{" "}
+            {euros(grilleAges[1].parComplement[1].bas)} avec {pct(rendementBas)}. Aucun de ces rendements
+            n'est garanti, et un marché actions peut baisser durablement. Vous pouvez changer les
+            hypothèses et estimer votre pension avec notre{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a>. Pour un détail par tranche
+            d'âge, voyez le guide{" "}
             <a href="/guide/combien-epargner-par-mois-pour-la-retraite-selon-age">
               combien épargner par mois pour la retraite selon son âge
             </a>
@@ -323,13 +310,13 @@ export default function GuideCombienEpargner() {
 
           <h2 id="capital-complement">Quel complément mensuel pour quel capital ?</h2>
           <p>
-            Lire la question à l'envers aide aussi : de combien de revenu mensuel un capital donné
-            dispose-t-il ? Le tableau compare trois lectures du même capital constitué à l'âge de
-            départ, avant impôt : la règle dite des {EX.regleRetraitAnnuel} % (un retrait annuel
-            initial égal à {pct(EX.regleRetraitAnnuel)} du capital, ordre de grandeur non garanti),
-            des retraits indexés sur l'inflation étalés sur {EX.dureeRetraiteAnnees} ans avec un
-            rendement net de {pct(EX.rendementDecaissementNet)} pendant les retraits, et une rente
-            viagère (non indexée) au taux de conversion indicatif de{" "}
+            On peut aussi partir du capital et chercher le revenu mensuel qu'il procure. Le tableau
+            compare trois façons d'utiliser la même somme à l'âge de
+            départ, avant impôt. La règle dite des {EX.regleRetraitAnnuel} % consiste à retirer la première
+            année {pct(EX.regleRetraitAnnuel)} du capital (ordre de grandeur non garanti). La deuxième
+            méthode étale des retraits indexés sur l'inflation sur {EX.dureeRetraiteAnnees} ans, avec un
+            rendement net de {pct(EX.rendementDecaissementNet)} pendant les retraits. La troisième
+            donne une rente viagère, non indexée, au taux de conversion indicatif de{" "}
             {pct(DECUMULATION.tauxConversionRente65.min)} à {pct(DECUMULATION.tauxConversionRente65.max)}.
           </p>
           <div className="table-scroll">
@@ -357,10 +344,10 @@ export default function GuideCombienEpargner() {
             </table>
           </div>
           <p>
-            Ces trois colonnes ne se valent pas : la rente viagère dure toute la vie mais n'est pas
-            revalorisée comme les retraits indexés, et ces retraits s'arrêtent au bout de{" "}
-            {EX.dureeRetraiteAnnees} ans alors que l'on peut vivre bien plus longtemps. Aucun de
-            ces montants ne tient compte de la fiscalité de sortie, qui varie selon l'enveloppe. Pour
+            Ces montants ne se comparent pas directement. La rente viagère dure toute la vie, mais elle
+            n'est pas revalorisée. Les retraits indexés suivent les prix, mais s'arrêtent au bout de{" "}
+            {EX.dureeRetraiteAnnees} ans alors que l'on peut vivre bien plus longtemps. L'impôt à la
+            sortie, qui varie selon le placement, viendra en déduction dans les trois cas. Pour
             construire un objectif de capital complet, consultez notre guide{" "}
             <a href="/guide/capital-retraite-objectif-et-construction">
               capital retraite : objectif et construction
@@ -370,7 +357,7 @@ export default function GuideCombienEpargner() {
 
           <h2 id="frais-inflation">Frais et inflation : que deviennent {euros(FI.versement)} par mois sur {HORIZON} ans ?</h2>
           <p>
-            Deux forces silencieuses rongent l'épargne retraite : les frais et l'inflation. Prenons{" "}
+            Les frais et l'inflation réduisent votre épargne chaque année, sans que cela se voie toujours. Prenons{" "}
             {euros(FI.versement)} par mois pendant {HORIZON} ans ({euros(FI.verse)} versés) avec un
             rendement brut hypothétique de {pct(FI.brut)} par an. Avec des frais annuels de{" "}
             {pct(FI.etf.frais)} (type fonds indiciel), le rendement net est de {pct(FI.etf.net)} et
@@ -403,22 +390,21 @@ export default function GuideCombienEpargner() {
           </div>
           <p>
             L'écart dû aux frais atteint environ {euros(FI.ecartReel)} en euros d'aujourd'hui, pour
-            exactement le même effort. Côté inflation : sur {HORIZON} ans, un complément de{" "}
+            exactement le même effort. L'inflation compte aussi : sur {HORIZON} ans, un complément de{" "}
             {euros(complementReference)} par mois d'aujourd'hui devra représenter environ{" "}
             {euros(FI.complementNominal)} par mois en euros courants pour conserver le même pouvoir
             d'achat ; sans revalorisation, {euros(complementReference)} ne vaudraient plus qu'environ{" "}
-            {FI.pouvoirAchatPct} % de leur pouvoir d'achat actuel. Hypothèses illustratives : les
-            frais réels dépendent du contrat et du support, et rien ne garantit un rendement.
+            {FI.pouvoirAchatPct} % de leur pouvoir d'achat actuel. Vos
+            frais réels dépendent du contrat et des fonds choisis : relevez-les avant de refaire le calcul.
           </p>
 
           <h2 id="ou-placer">Où placer cette épargne : PER, assurance-vie ou PEA ?</h2>
           <p>
-            Une fois l'effort mensuel posé, reste la question du contenant. Le PER réduit l'impôt
-            à l'entrée mais bloque l'épargne jusqu'à la retraite, avec une fiscalité à la sortie ;
-            l'assurance-vie offre de la souplesse et une transmission avantageuse ; le PEA est
-            ouvert aux actions européennes avec une fiscalité allégée après cinq ans. Il n'y a pas
-            de meilleure enveloppe dans l'absolu, chacune répond à un besoin différent et beaucoup
-            de dossiers en combinent plusieurs. Pour trancher, lisez{" "}
+            Le PER réduit l'impôt à l'entrée, mais il bloque l'épargne jusqu'à la retraite et la sortie
+            est imposée. L'assurance-vie laisse l'argent disponible et avantage la transmission. Le PEA est
+            ouvert aux actions européennes, avec une fiscalité allégée après cinq ans. Votre tranche
+            d'imposition et la date à laquelle vous aurez besoin de l'argent orientent le choix, et rien
+            n'empêche d'en combiner plusieurs. Pour trancher, lisez{" "}
             <a href="/guide/meilleure-enveloppe-retraite">la meilleure enveloppe pour préparer sa retraite</a>,
             puis les comparatifs{" "}
             <a href="/guide/pea-ou-per-pour-la-retraite">PEA ou PER</a>,{" "}
@@ -432,28 +418,27 @@ export default function GuideCombienEpargner() {
 
           <h2 id="erreurs">Les erreurs qui faussent tous les calculs</h2>
           <ul>
-            <li>Ignorer l'inflation : un revenu cible défini en euros d'aujourd'hui doit être revalorisé sur la durée ;</li>
-            <li>Oublier la fiscalité de sortie : 300 000 € dans un PER et 300 000 € dans un PEA ne financent pas le même revenu net ;</li>
-            <li>Sous-estimer la durée : planifier jusqu'à 82 ans quand on peut vivre jusqu'à 95, c'est planifier un problème ;</li>
-            <li>Négliger les frais : un écart de frais annuels, composé sur {HORIZON} ans, pèse plusieurs milliers d'euros (voir le tableau ci-dessus) ;</li>
-            <li>Raisonner en rendement garanti : les projections ci-dessus sont des hypothèses, et un marché actions peut décevoir longtemps, y compris juste avant le départ ;</li>
+            <li>Ignorer l'inflation : un revenu cible défini en euros d'aujourd'hui doit être revalorisé sur la durée.</li>
+            <li>Oublier la fiscalité de sortie : 300 000 € dans un PER et 300 000 € dans un PEA ne financent pas le même revenu net.</li>
+            <li>Sous-estimer la durée : si votre plan s'arrête à 82 ans et que vous vivez jusqu'à 95, il manquera treize ans de revenus.</li>
+            <li>Négliger les frais : un écart de frais annuels, composé sur {HORIZON} ans, pèse plusieurs milliers d'euros (voir le tableau ci-dessus).</li>
+            <li>Compter sur un rendement garanti : un marché actions peut décevoir longtemps, y compris juste avant le départ.</li>
             <li>Attendre « d'avoir plus de revenus » pour commencer : retarder l'épargne coûte plus cher que de démarrer petit, comme le montre la progression du tableau selon l'âge.</li>
           </ul>
 
           <h2 id="faq">Questions fréquentes</h2>
           <h3>Combien épargner par mois pour sa retraite à 30, 40 ou 50 ans ?</h3>
           <p>
-            Dans nos hypothèses illustratives (complément de {euros(complementReference)} par mois,
+            Avec nos hypothèses (complément de {euros(complementReference)} par mois,
             rendement net de {pct(rendementCentral)}), l'effort ressort à environ{" "}
             {euros(grilleAges[0].parComplement[1].central)} par mois à {grilleAges[0].age} ans,{" "}
             {euros(grilleAges[1].parComplement[1].central)} à {grilleAges[1].age} ans et{" "}
-            {euros(grilleAges[2].parComplement[1].central)} à {grilleAges[2].age} ans. Ce sont des
-            ordres de grandeur, pas une recommandation personnalisée : votre situation réelle
-            change les montants.
+            {euros(grilleAges[2].parComplement[1].central)} à {grilleAges[2].age} ans. L'épargne que vous
+            avez déjà et votre âge de départ changeront ces montants.
           </p>
           <h3>Quelle part de son revenu faut-il mettre de côté pour la retraite ?</h3>
           <p>
-            Sur un revenu net illustratif de {euros(EP.revenuNetMensuelIllustratif)} par mois,
+            Sur un revenu net de {euros(EP.revenuNetMensuelIllustratif)} par mois,
             l'effort représente environ {partRevenu(grilleAges[0].parComplement[1].central)} % à{" "}
             {grilleAges[0].age} ans et {partRevenu(grilleAges[2].parComplement[1].central)} % à{" "}
             {grilleAges[2].age} ans pour le même complément visé. Plus on démarre tôt, plus
@@ -461,108 +446,98 @@ export default function GuideCombienEpargner() {
           </p>
           <h3>Combien faut-il de capital pour toucher {euros(complementReference)} de plus par mois ?</h3>
           <p>
-            Selon la lecture retenue, entre environ {euros(Math.round(capitalPourComplement(complementReference) / 1000) * 1000)}{" "}
+            Selon la méthode de calcul, entre environ {euros(Math.round(capitalPourComplement(complementReference) / 1000) * 1000)}{" "}
             (retraits indexés sur {EX.dureeRetraiteAnnees} ans, rendement net de{" "}
             {pct(EX.rendementDecaissementNet)}) et {euros((complementReference * 12 * 100) / EX.regleRetraitAnnuel)}{" "}
-            (règle des {EX.regleRetraitAnnuel} %), avant fiscalité de sortie. La fourchette est
-            large car elle dépend de la durée à financer et du rendement, qui n'est jamais garanti.
+            (règle des {EX.regleRetraitAnnuel} %), avant fiscalité de sortie. L'écart vient de la durée à financer et du rendement supposé pendant les retraits.
           </p>
           <h3>Vaut-il mieux épargner dans un PER, une assurance-vie ou un PEA ?</h3>
           <p>
-            Cela dépend de votre tranche d'imposition, de votre besoin de disponibilité et de
-            votre horizon. Voir le guide{" "}
+            Le PER prend de l'intérêt quand votre tranche d'imposition est élevée et que vous pouvez
+            bloquer l'argent jusqu'à la retraite. Sinon, regardez d'abord l'assurance-vie ou le PEA, qui
+            restent disponibles. Voir le guide{" "}
             <a href="/guide/meilleure-enveloppe-retraite">meilleure enveloppe retraite</a> et la
             comparaison <a href="/guide/pea-ou-per-pour-la-retraite">PEA ou PER</a>.
           </p>
           <h3>Comment tenir compte de l'inflation dans le calcul ?</h3>
           <p>
-            Raisonnez en euros d'aujourd'hui, comme dans les tableaux de cette page : le rendement
-            retenu est déflaté de l'inflation hypothétique de {pct(EX.inflationAnnuelle)} par an, ce
-            qui évite de sous-estimer l'objectif. Un revenu cible exprimé en euros courants à une
-            date lointaine donne une fausse impression de confort.
+            Raisonnez en euros d'aujourd'hui, comme dans les tableaux de cette page. Nous retirons du
+            rendement une inflation supposée de {pct(EX.inflationAnnuelle)} par an, ce
+            qui évite de sous-estimer l'objectif. Un revenu exprimé en euros courants à une
+            date lointaine paraît toujours plus confortable qu'il ne le sera.
           </p>
           <h3>Peut-on rattraper son retard en épargnant davantage plus tard ?</h3>
           <p>
             En partie seulement : pour le même objectif, l'effort mensuel à {EX.agesActuels[2]} ans
             représente environ {(grilleAges[2].parComplement[1].central / grilleAges[0].parComplement[1].central).toLocaleString("fr-FR", { maximumFractionDigits: 1 })}{" "}
-            fois celui demandé à {EX.agesActuels[0]} ans. Décaler l'âge de départ, ajuster le
-            niveau de vie visé ou mobiliser un capital existant sont d'autres leviers.
+            fois celui demandé à {EX.agesActuels[0]} ans. Vous pouvez aussi partir plus tard, viser un
+            niveau de vie un peu plus bas ou utiliser un capital existant.
           </p>
           <h3>Et si je suis fonctionnaire ?</h3>
           <p>
-            La méthode reste la même, mais le calcul de la lacune change de nature : le taux de
-            remplacement des fonctionnaires se calcule sur le seul traitement indiciaire des six
-            derniers mois, primes exclues — ce qui crée souvent une lacune plus large qu'attendu
-            pour les profils fortement primés. Notre guide{" "}
+            Le calcul est le même, mais surveillez vos primes : la pension des
+            fonctionnaires se calcule sur le seul traitement indiciaire des six
+            derniers mois, primes exclues. Si vos primes sont élevées, il vous manquera souvent plus
+            que prévu. Notre guide{" "}
             <a href="/guide/retraite-fonctionnaires-completer">la retraite des fonctionnaires : comment la compléter</a>{" "}
-            détaille ce mécanisme et les leviers propres à la fonction publique.
+            détaille ce calcul et les solutions propres à la fonction publique.
           </p>
           <h3>Et si je suis indépendant ou TNS ?</h3>
           <p>
-            Le raisonnement lacune/capital s'applique à l'identique, mais les régimes obligatoires
-            des travailleurs non salariés délivrent en général un taux de remplacement plus faible
-            que celui d'un salarié à revenu équivalent, ce qui rend l'épargne complémentaire
-            structurellement plus déterminante. Notre guide{" "}
+            Le calcul est identique, mais les régimes obligatoires
+            des travailleurs non salariés donnent en général un taux de remplacement plus faible
+            que celui d'un salarié à revenu équivalent. Il faut donc épargner davantage par
+            vous-même. Notre guide{" "}
             <a href="/guide/retraite-independants-per-ou-madelin">PER ou Madelin pour les indépendants</a>{" "}
-            compare les enveloppes adaptées à ce statut pour combler cette lacune.
+            compare ces deux contrats.
           </p>
           <h3>À partir de quel âge commencer à épargner pour la retraite ?</h3>
           <p>
-            Le plus tôt possible, pour une raison arithmétique plus que psychologique : le temps
-            permet de lisser les à-coups des marchés et démultiplie l'effet des intérêts composés,
-            si bien qu'un effort mensuel modeste démarré tôt peut égaler un effort bien plus lourd
-            démarré tard. Cela dit, « trop tôt » n'existe pas vraiment, alors que « trop tard »
-            appelle simplement une méthode différente (voir question suivante).
+            Le plus tôt possible. Le temps
+            permet de lisser les à-coups des marchés et laisse agir les intérêts composés :
+            un effort mensuel modeste démarré tôt peut égaler un effort bien plus lourd
+            démarré tard. Si vous avez déjà pris du retard, lisez la réponse suivante.
           </p>
           <h3>Que faire si j'ai commencé à épargner trop tard ?</h3>
           <p>
-            Recalculer honnêtement la lacune et le capital cible avec le temps réellement restant,
-            puis ajuster les curseurs disponibles : augmenter l'effort mensuel, décaler l'âge de
-            départ de quelques trimestres, revoir le niveau de vie cible à la baisse, ou mobiliser
-            un capital existant (immobilier, épargne dormante) plutôt que de partir de zéro. Un
-            départ tardif rend la méthode plus importante, pas moins pertinente.
+            Refaites le calcul avec le temps qu'il vous reste vraiment. Vous pouvez ensuite
+            augmenter le versement mensuel, décaler votre
+            départ de quelques trimestres, revoir le niveau de vie visé à la baisse, ou utiliser
+            un capital existant (immobilier, épargne dormante) pour ne pas partir de zéro.
           </p>
           <h3>Faut-il inclure la valeur de sa résidence principale dans le capital cible ?</h3>
           <p>
-            Non, pas directement : une résidence principale que vous occupez ne génère pas de
-            revenu pour combler votre lacune mensuelle, sauf à envisager un viager, une vente avec
-            réemploi, ou une colocation d'une partie du bien. Elle reste un élément de patrimoine
-            important, mais à traiter séparément du calcul du capital de complément de revenu.
+            Non, pas directement. Le logement que vous occupez ne vous verse aucun
+            revenu, sauf à envisager un viager, une vente avec
+            réemploi, ou une colocation d'une partie du bien. Il compte dans votre patrimoine, mais
+            laissez-le en dehors de ce calcul.
           </p>
           <h3>Le capital cible doit-il être garanti ou peut-il rester investi en actions ?</h3>
           <p>
-            Les deux approches coexistent, et le bon dosage dépend de votre horizon et de votre
-            tolérance au risque : plus le départ est proche, plus la part sécurisée du capital cible
-            tend logiquement à augmenter, afin de ne pas subir une baisse de marché juste avant d'en
-            avoir besoin. C'est un arbitrage à revoir régulièrement, pas une décision figée une fois
-            pour toutes.
+            Les deux se combinent, selon les années qui vous séparent du départ et les baisses que vous
+            pouvez supporter. Plus le départ est proche, plus la part sécurisée
+            devrait augmenter, afin de ne pas subir une baisse de marché juste avant d'avoir besoin de
+            l'argent. Revoyez cette répartition régulièrement.
           </p>
           <h3>Ce calcul suffit-il, ou faut-il aussi prévoir une épargne de précaution à part ?</h3>
           <p>
-            Le capital cible calculé ici finance votre niveau de vie à la retraite ; il ne doit pas
-            être confondu avec une épargne de précaution destinée aux imprévus (santé, dépendance,
-            aléas familiaux), qui reste à constituer séparément et à ne pas intégrer dans le calcul
-            de la lacune.
+            Prévoyez-la à part. Le capital calculé ici finance votre niveau de vie à la retraite.
+            L'épargne de précaution sert aux imprévus (santé, dépendance,
+            aléas familiaux) et ne doit pas entrer dans ce calcul.
           </p>
 
           <div className="note">
-            Piste de réflexion : le calcul complet — lacune réelle, capital cible, effort mensuel,
-            répartition par enveloppe — est exactement ce que nous faisons pendant le bilan
-            retraite gratuit, à partir de vos chiffres, pas de moyennes nationales.
+            Pendant le bilan retraite gratuit, nous faisons ce calcul avec vos chiffres : ce qui vous
+            manquera, le capital à viser, le versement mensuel et sa répartition entre vos placements.
           </div>
 
-          <h2>En résumé</h2>
+          <h2>Une fois l'objectif chiffré</h2>
           <p>
-            Il n'y a pas de chiffre magique, mais une méthode qui tient en trois questions : quel
-            revenu voulez-vous, quelle lacune cela crée face à vos pensions futures, et quel capital
-            cette lacune appelle. Ne pas faire ce calcul n'évite pas le problème : cela revient
-            simplement à découvrir sa lacune réelle au moment du départ, quand il ne reste plus de
-            levier temps pour la corriger — le coût de l'inaction se mesure justement en années
-            perdues à ne pas capitaliser. Une fois l'objectif chiffré, l'étape suivante consiste à
-            choisir l'enveloppe la plus adaptée pour l'atteindre, détaillée dans notre guide{" "}
-            <a href="/guide/meilleure-enveloppe-retraite">quelle est la meilleure enveloppe pour préparer sa retraite</a>.
-            C'est aussi précisément ce que nous reprenons, avec vos chiffres réels et non des
-            moyennes nationales, lors d'un bilan retraite gratuit.
+            Faites ce calcul maintenant, même approximatif. Au moment du départ, il ne reste plus
+            d'années pour corriger un manque. Quand vous connaissez le montant à épargner, il reste à
+            choisir où le placer : notre guide{" "}
+            <a href="/guide/meilleure-enveloppe-retraite">quelle est la meilleure enveloppe pour préparer sa retraite</a>{" "}
+            compare les solutions.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
@@ -574,14 +549,14 @@ export default function GuideCombienEpargner() {
           </ul>
 
           <p>
-            Pour prolonger cette lecture : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a> et les espaces dédiés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+            Voir aussi <a href="/retraite-par-capitalisation">tous nos guides sur la retraite par capitalisation</a>, et ceux qui concernent les <a href="/salaries">salariés</a>, les <a href="/independants">indépendants</a> et les <a href="/professions-liberales">professions libérales</a>.
           </p>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
 
-      <CtaBanner title="Votre lacune, vos chiffres, votre plan : calculons-les ensemble." />
+      <CtaBanner title="Calculons ensemble ce qu'il vous manquera à la retraite" />
     </>
   );
 }

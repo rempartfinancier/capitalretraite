@@ -121,7 +121,7 @@ function Footer() {
             Rempart Financier
           </a>
         </p>
-        <p>EXP Capital, SASU au capital de 1 000 €, RCS Versailles 987 986 247, ORIAS n° 25005915</p>
+        <p>EXP Capital, SASU au capital de 1 000 €, RCS Versailles 987 986 247. Mandataire d'intermédiaire d'assurance, ORIAS n° 25005915</p>
         <p className="footer-legal">
           Les informations publiées sur ce site ont un caractère pédagogique général. Elles ne
           constituent pas un conseil personnalisé en investissement. Tout investissement comporte

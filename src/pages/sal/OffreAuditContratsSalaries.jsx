@@ -6,104 +6,104 @@ import { SAL_S20 as C } from "../../components/hypotheses-sal.js";
 import meta from "./OffreAuditContratsSalaries.meta.js";
 
 const checklist = [
-  ["Frais", "Frais d'entrée, de gestion sur le contrat et sur les supports, frais d'arbitrage, frais de transfert éventuels."],
-  ["Allocation", "Fonds en euros, unités de compte, gestion pilotée ou libre : composition, risque de perte en capital, évolution selon l'âge."],
-  ["Conditions de sortie", "Capital, rente ou mixte, cas de déblocage anticipé, âge de sortie, règles propres au contrat d'entreprise."],
-  ["Transfert", "Faculté de transférer, délais, frais éventuels et conséquences sur ce qui est conservé ou perdu."],
-  ["Abondement et versements de l'employeur", "Abondement lié au plan d'entreprise, cotisations obligatoires, effet d'un départ de l'entreprise."],
-  ["Fiscalité", "Traitement des versements passés et fiscalité de la sortie, selon les références officielles en vigueur."],
+  ["Frais", "Frais d'entrée, frais annuels du contrat et des supports, frais d'arbitrage et de transfert."],
+  ["Allocation", "Répartition entre fonds en euros et unités de compte, gestion pilotée ou libre, risque de perte en capital, évolution avec l'âge."],
+  ["Conditions de sortie", "Capital, rente ou mixte, âge de sortie, déblocage anticipé, règles propres au contrat d'entreprise."],
+  ["Transfert", "Possible ou non, délais, frais éventuels, et ce que vous gardez ou perdez en partant."],
+  ["Versements de l'employeur", "Abondement lié au plan d'entreprise, cotisations obligatoires, conséquences si vous quittez l'entreprise."],
+  ["Fiscalité", "Régime des versements passés et imposition à la sortie, selon les références officielles en vigueur."],
 ];
 
 const contrats = [
-  ["PER collectif / PEE", "Plan d'entreprise ouvert à tous les salariés ; abondement possible de l'employeur.", "Règlement du plan, conditions de déblocage, sort de l'abondement en cas de transfert."],
-  ["PER obligatoire / article 83", "Contrat collectif à cotisations définies, obligatoire pour la catégorie de salariés concernée.", "Sortie en rente par principe, déblocages anticipés limités, sort de l'épargne au départ de l'entreprise."],
-  ["PER individuel", "Plan ouvert à titre personnel, versements volontaires.", "Frais, gestion, déduction des versements, sortie en capital ou en rente."],
+  ["PER collectif / PEE", "Plan d'entreprise ouvert à tous les salariés, que l'employeur peut abonder.", "Règlement du plan, conditions de déblocage, sort de l'abondement en cas de transfert."],
+  ["PER obligatoire / article 83", "Contrat collectif à cotisations définies, obligatoire pour la catégorie de salariés concernée.", "Sortie en rente par principe, peu de déblocages anticipés, sort de l'épargne quand on quitte l'entreprise."],
+  ["PER individuel", "Plan que vous ouvrez vous-même, avec des versements volontaires.", "Frais, gestion, déduction des versements, sortie en capital ou en rente."],
   ["Assurance-vie", "Contrat d'épargne sans âge de sortie imposé.", "Frais, supports, ancienneté du contrat, clause bénéficiaire, fiscalité du rachat."],
 ];
 
 const etapes = [
   {
     titre: "Collecte des pièces",
-    texte: "Vous transmettez conditions générales, relevés annuels, détail des frais, et les documents d'entreprise (règlement du plan, notice d'information). Les pièces manquantes sont listées : un examen partiel est signalé comme tel.",
+    texte: "Côté personnel, les conditions générales, les relevés annuels et le détail des frais. Côté entreprise, le règlement du plan et la notice d'information. Ce qui manque est listé, et l'examen est alors signalé comme partiel.",
   },
   {
     titre: "Examen selon la check-list",
-    texte: "Chaque contrat est passé en revue point par point, sans note globale artificielle : les caractéristiques sont décrites avec leurs avantages et leurs contreparties.",
+    texte: "Six points par contrat, avec les avantages et les contreparties de chacun. Nous ne donnons pas de note globale.",
   },
   {
-    titre: "Mise en regard avec votre situation",
-    texte: "Les caractéristiques sont rapprochées de votre horizon de départ, de votre situation professionnelle, de votre tolérance au risque et de vos besoins de liquidité.",
+    titre: "Rapprochement avec votre carrière",
+    texte: "Pensez-vous rester dans l'entreprise, en changer, partir bientôt à la retraite ? La réponse change l'intérêt de chaque contrat, tout comme le risque que vous acceptez et l'argent dont vous aurez besoin.",
   },
   {
     titre: "Restitution écrite",
-    texte: "Vous recevez une synthèse écrite : constats, options possibles (conserver, compléter, transférer) et points de vigilance. La décision reste la vôtre.",
+    texte: "Vous recevez nos constats, les options (conserver, compléter, transférer) et les points à surveiller. C'est vous qui tranchez.",
   },
 ];
 
 const livrables = [
   "Une fiche par contrat : caractéristiques, frais relevés, allocation, conditions de sortie.",
-  "Une lecture des options possibles, avec leurs contreparties et leurs coûts éventuels.",
-  "L'identification de l'abondement ou des cotisations de l'employeur à préserver.",
-  "La liste des points non vérifiables faute de pièces ou de source officielle.",
+  "Les options possibles, avec leurs contreparties et leur coût éventuel.",
+  "Ce que verse votre employeur (abondement ou cotisations) et ce qu'il faut faire pour ne pas le perdre.",
+  "La liste de ce que nous n'avons pas pu vérifier, faute de document ou de source officielle.",
 ];
 
 export default function OffreAuditContratsSalaries() {
   return (
     <>
       <EnTeteSal
-        eyebrow="Salariés — offre"
+        eyebrow="Salariés"
         h1={meta.h1}
-        sub="Un examen écrit de vos contrats d'entreprise et individuels pour comprendre ce qu'ils contiennent, ce qu'ils coûtent et quelles options s'offrent à vous."
+        sub="PER collectif, article 83, PEE, puis peut-être un PER ou une assurance-vie à vous : les contrats s'empilent au fil des employeurs. Nous les relisons et nous vous écrivons ce qu'ils contiennent, ce qu'ils coûtent et comment en sortir."
       />
       <section className="section">
         <div className="container prose">
           <EnBref>
-            l'audit s'adresse aux salariés qui détiennent un PER collectif, un contrat article 83, un PEE, un PER individuel ou une assurance-vie. Il décrit les frais, l'allocation, les conditions de sortie et de transfert, et signale l'abondement de l'employeur à préserver. Il ne garantit aucun rendement et ne remplace pas un conseil fiscal ou juridique.
+            nous relisons vos contrats d'entreprise (PER collectif, article 83, PEE) et vos contrats personnels (PER, assurance-vie). Vous saurez ce qu'ils coûtent, comment ils sont investis, quand vous pourrez en sortir et quel abondement vous perdriez en les transférant. L'audit ne garantit aucun rendement et ne remplace pas un conseil fiscal ou juridique.
           </EnBref>
           <Sommaire
             items={[
-              ["pour-qui", "À qui s'adresse cet audit ?"],
-              ["contrats", "Quels contrats sont examinés ?"],
-              ["checklist", "Que vérifie la check-list ?"],
-              ["deroule", "Comment se déroule l'audit ?"],
-              ["abondement", "Comment préserver l'abondement de l'employeur ?"],
-              ["livrables", "Que recevez-vous à l'issue de l'audit ?"],
-              ["limites", "Que ne faisons-nous pas ?"],
+              ["pour-qui", "Cet audit est-il pour vous ?"],
+              ["contrats", "Les contrats que nous relisons"],
+              ["checklist", "Ce que nous regardons"],
+              ["deroule", "Les quatre étapes de l'audit"],
+              ["abondement", "Ne pas perdre l'abondement de l'employeur"],
+              ["livrables", "Le document remis"],
+              ["limites", "Ce qui reste en dehors de l'audit"],
               ["remuneration", "Comment l'accompagnement est-il rémunéré ?"],
-              ["risques", "Quels risques garder en tête ?"],
+              ["risques", "Les risques à peser avant un transfert"],
               ["faq", "Questions fréquentes"],
               ["sources", "Sources"],
             ]}
           />
 
           <Definition terme="Audit de contrats retraite">
-            examen écrit de contrats déjà souscrits (PER collectif, PER obligatoire, article 83, PEE, PER individuel, assurance-vie) qui en décrit les frais, l'allocation, les conditions de sortie et de transfert, et présente les options possibles avec leurs contreparties.
+            lecture écrite de contrats déjà souscrits, d'entreprise (PER collectif, PER obligatoire, article 83, PEE) ou individuels (PER, assurance-vie), qui décrit leurs frais, leur allocation, leurs conditions de sortie et de transfert, et présente les options possibles avec leurs contreparties.
           </Definition>
 
-          <h2 id="pour-qui">À qui s'adresse cet audit de contrats retraite ?</h2>
+          <h2 id="pour-qui">Cet audit est-il pour vous ?</h2>
           <Reponse>
-            Il s'adresse aux salariés qui détiennent déjà un ou plusieurs contrats d'épargne retraite, d'entreprise ou individuels, et n'en connaissent plus précisément les frais ou les conditions de sortie. Il suppose de fournir les documents des contrats et d'accepter que l'audit décrive des options sans promettre de résultat.
+            Oui, si vous avez au moins un contrat d'épargne retraite, choisi par votre entreprise ou par vous, dont vous ne connaissez plus bien les frais ni les conditions de sortie. Vous devrez nous en fournir les documents. Nous vous dirons ce qui est possible, sans vous promettre de résultat.
           </Reponse>
           <p>
-            Pour situer le cadre avant de venir, voyez <LienSal slug="article-83-per-obligatoire-salarie">l'article 83 et le PER obligatoire</LienSal>, <LienSal slug="per-collectif-epargne-salariale-retraite">le PER collectif et l'épargne salariale</LienSal> et <LienSal slug="per-individuel-salarie">le PER individuel du salarié</LienSal>. Si vous partez de zéro, le <LienSal slug="offre-bilan-retraite-salaries">bilan retraite du salarié</LienSal> couvre la vue d'ensemble.
+            Chaque type de contrat a son guide : <LienSal slug="article-83-per-obligatoire-salarie">l'article 83 et le PER obligatoire</LienSal>, <LienSal slug="per-collectif-epargne-salariale-retraite">le PER collectif et l'épargne salariale</LienSal>, <LienSal slug="per-individuel-salarie">le PER individuel du salarié</LienSal>. Si vous voulez surtout savoir combien vous toucherez à la retraite, voyez plutôt le <LienSal slug="offre-bilan-retraite-salaries">bilan retraite du salarié</LienSal>.
           </p>
 
-          <h2 id="contrats">Quels contrats d'entreprise et individuels sont examinés ?</h2>
+          <h2 id="contrats">Les contrats que nous relisons</h2>
           <Reponse>
-            L'audit porte sur les contrats d'entreprise (PER collectif, PER obligatoire ou article 83, PEE) et sur les contrats individuels (PER, assurance-vie). Chacun obéit à des règles propres de versement, de sortie et de transfert : l'examen les décrit contrat par contrat, plutôt que de les mélanger.
+            D'un côté, ceux de l'entreprise : PER collectif, PER obligatoire ou article 83, PEE. De l'autre, ceux que vous avez ouverts vous-même : PER et assurance-vie. Les règles de versement, de sortie et de transfert ne sont pas les mêmes, et nous les examinons donc un par un.
           </Reponse>
           <Tableau colonnes={["Contrat", "Principe", "Points d'attention"]} lignes={contrats} />
           <p>
-            Pour comparer les formes de PER entre elles, voyez <LienSal slug="comparatif-per-individuel-collectif-article-83">le comparatif PER individuel, collectif et obligatoire</LienSal>.
+            Les trois formes de PER sont mises côte à côte dans <LienSal slug="comparatif-per-individuel-collectif-article-83">le comparatif PER individuel, collectif et obligatoire</LienSal>.
           </p>
 
-          <h2 id="checklist">Que vérifie la check-list de l'audit ?</h2>
+          <h2 id="checklist">Ce que nous regardons dans chaque contrat</h2>
           <Reponse>
-            La check-list passe en revue six points pour chaque contrat : les frais, l'allocation et son risque, les conditions de sortie, le transfert, l'abondement ou les cotisations de l'employeur, et la fiscalité. Elle décrit chaque point sans classement artificiel, pour comparer les contreparties en connaissance de cause.
+            Les frais, l'allocation et son risque, les conditions de sortie, le transfert, ce que verse l'employeur, la fiscalité. Nous décrivons les six points pour chaque contrat, sans classement, et nous lisons ensemble les frais et l'abondement : l'abondement peut compenser une partie des frais.
           </Reponse>
           <Tableau colonnes={["Point examiné", "Ce que l'on regarde"]} lignes={checklist} />
           <p>
-            Sur la déduction des versements, voyez <LienSal slug="deduction-fiscale-retraite-salaries">la déduction fiscale retraite du salarié</LienSal>.
+            Vos versements volontaires sont-ils déductibles, et dans quelle limite ? Voyez <LienSal slug="deduction-fiscale-retraite-salaries">la déduction fiscale retraite du salarié</LienSal>.
           </p>
         </div>
       </section>
@@ -122,22 +122,22 @@ export default function OffreAuditContratsSalaries() {
       </section>
       <section className="section">
         <div className="container prose">
-          <h2 id="deroule">Comment se déroule l'audit ?</h2>
+          <h2 id="deroule">Les quatre étapes de l'audit</h2>
           <Reponse>
-            L'audit se déroule en quatre temps : collecte des pièces de chaque contrat, examen selon la check-list, mise en regard avec votre situation, puis restitution écrite. La durée et le calendrier dépendent du nombre de contrats et de la disponibilité des documents ; ils sont précisés par écrit avant tout engagement.
+            Vous réunissez les pièces, nous examinons les contrats, nous tenons compte de vos projets professionnels, puis nous vous remettons nos conclusions par écrit. La durée et le calendrier dépendent du nombre de contrats et de la disponibilité des documents, surtout ceux de l'entreprise ; ils sont précisés par écrit avant tout engagement.
           </Reponse>
 
-          <h2 id="abondement">Comment préserver l'abondement de l'employeur ?</h2>
+          <h2 id="abondement">Ne pas perdre l'abondement de l'employeur</h2>
           <Reponse>
-            L'abondement est lié au plan d'entreprise : un transfert vers un PER individuel peut en priver les versements futurs, alors que l'épargne déjà constituée suit le transfert. L'audit identifie ce point avant toute décision, à partir du règlement du plan, pour que vous puissiez arbitrer en connaissance de cause.
+            L'abondement est attaché au plan de l'entreprise. Si vous transférez votre épargne vers un PER individuel, ce qui est déjà sur le plan vous suit, mais vous pouvez perdre l'abondement des versements futurs. Nous le vérifions dans le règlement du plan avant que vous ne décidiez quoi que ce soit.
           </Reponse>
           <p>
-            Les frais de transfert d'un PER sont encadrés par la loi (Code monétaire et financier, art. L. 224-6) et les délais figurent dans <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34982" rel="noopener">la fiche Service-public sur le PER</a>. Les montants de frais de transfert et leur durée d'application ne sont pas rappelés ici : ils figurent dans la notice de chaque contrat et dans les textes en vigueur. Pour un contrat article 83, l'épargne acquise est en principe conservée sur le contrat lorsque le salarié quitte l'entreprise, sous réserve du règlement du contrat et de la fiche Service-public F36526. Pour la démarche, voyez notre guide <Link to="/guide/transferer-son-per-frais-demarche">transférer son PER : frais et démarche</Link> et, pour la sortie d'un PEE ou d'un PER collectif, <Link to="/guide/debloquer-pee-perco-depart-retraite">débloquer son PEE et son PERCO à la retraite</Link>.
+            La loi encadre les frais de transfert d'un PER (Code monétaire et financier, art. L. 224-6), et les délais figurent dans <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34982" rel="noopener">la fiche Service-public sur le PER</a>. Nous ne donnons pas ici les montants ni leur durée d'application : cherchez-les dans la notice de votre contrat et dans les textes en vigueur. Si vous quittez une entreprise où vous aviez un article 83, l'épargne acquise reste en principe sur le contrat, sous réserve de son règlement et de la fiche Service-public F36526. Deux guides expliquent la marche à suivre : <Link to="/guide/transferer-son-per-frais-demarche">transférer son PER : frais et démarche</Link> et, pour la sortie d'un PEE ou d'un PER collectif, <Link to="/guide/debloquer-pee-perco-depart-retraite">débloquer son PEE et son PERCO à la retraite</Link>.
           </p>
 
-          <h2 id="livrables">Que recevez-vous à l'issue de l'audit ?</h2>
+          <h2 id="livrables">Le document remis</h2>
           <Reponse>
-            Vous recevez une synthèse écrite : une fiche par contrat avec ses caractéristiques et ses frais, une lecture des options possibles avec leurs contreparties, la liste des points qui n'ont pu être vérifiés et un plan d'actions ordonné. Le contenu exact et le format sont précisés par écrit avant tout engagement.
+            Une synthèse écrite, avec une fiche par contrat (frais, allocation, sortie), les options possibles et leurs contreparties, ce que verse votre employeur et la liste des points restés sans réponse. Un plan d'actions ordonné la complète. Le contenu exact et le format sont précisés par écrit avant tout engagement.
           </Reponse>
           <ul className="reassurance-list">
             {livrables.map((l) => (
@@ -145,40 +145,39 @@ export default function OffreAuditContratsSalaries() {
             ))}
           </ul>
 
-          <h2 id="limites">Que ne faisons-nous pas ?</h2>
+          <h2 id="limites">Ce qui reste en dehors de l'audit</h2>
           <Reponse>
-            L'audit ne comprend ni conseil fiscal personnalisé, ni assistance juridique, ni établissement de votre déclaration d'impôt. Il n'offre aucune garantie de rendement ni de résultat, et ne procède à aucune souscription ou aucun transfert à votre place. Le périmètre exact est confirmé par écrit avant tout engagement.
+            Nous ne négocions pas avec votre employeur et nous ne souscrivons ni ne transférons rien à votre place. Le conseil fiscal personnalisé, l'assistance juridique et votre déclaration d'impôt ne sont pas compris. Aucun rendement ni résultat n'est garanti. Le périmètre exact est confirmé par écrit avant tout engagement.
           </Reponse>
           <Tableau
             colonnes={["Inclus", "Non inclus"]}
             lignes={[
-              ["Examen écrit de vos contrats existants", "Conseil fiscal personnalisé (à demander à un professionnel du droit ou de la fiscalité)"],
-              ["Description des frais, de l'allocation et des conditions de sortie", "Assistance juridique ou négociation avec l'employeur"],
-              ["Options possibles avec leurs contreparties", "Garantie de rendement ou de résultat"],
-              ["Liste des points non vérifiables", "Établissement de votre déclaration d'impôt"],
+              ["Lecture écrite de vos contrats d'entreprise et personnels", "Conseil fiscal personnalisé (à demander à un professionnel du droit ou de la fiscalité)"],
+              ["Frais, allocation et conditions de sortie", "Assistance juridique ou négociation avec l'employeur"],
+              ["Options possibles, avec leurs contreparties", "Garantie de rendement ou de résultat"],
+              ["Liste des points non vérifiés", "Établissement de votre déclaration d'impôt"],
               ["Plan d'actions que vous restez libre de suivre ou non", "Souscription ou transfert à votre place"],
             ]}
           />
 
           <h2 id="remuneration">Comment l'accompagnement est-il rémunéré ?</h2>
           <Reponse>
-            Les modalités de rémunération sont décrites par écrit avant tout engagement. Ce site est édité par EXP Capital, cabinet de conseil en gestion de patrimoine, dont l'accompagnement peut être rémunéré par des honoraires et/ou des commissions selon la mission : c'est un conflit d'intérêts potentiel que nous signalons.
+            Les modalités de rémunération sont décrites par écrit avant tout engagement. Ce site est édité par EXP Capital, mandataire d'intermédiaire d'assurance (ORIAS n° 25005915), dont l'accompagnement peut être rémunéré par des honoraires et/ou des commissions selon la mission : c'est un conflit d'intérêts potentiel que nous signalons.
           </Reponse>
           <p>
             Si une évolution de contrat était envisagée, des commissions pourraient être perçues sur un produit souscrit : vous en seriez informé par écrit avant toute décision. Voyez <Link to="/comment-nous-travaillons">notre méthode et notre cadre réglementaire</Link> et le guide{" "}
             <Link to="/guide/combien-coute-un-conseiller-en-gestion-de-patrimoine">Combien coûte un conseiller en gestion de patrimoine ?</Link>
           </p>
 
-          <h2 id="risques">Quels risques garder en tête ?</h2>
+          <h2 id="risques">Les risques à peser avant un transfert</h2>
           <Reponse>
-            Modifier ou transférer un contrat comporte des risques : frais de transfert, perte d'abondement futur ou d'ancienneté fiscale, perte en capital sur les supports en unités de compte, blocage de l'épargne jusqu'à la retraite et évolution des règles fiscales. L'audit les expose pour éclairer la décision, il ne les supprime pas.
+            Un transfert peut vous coûter des frais, l'abondement futur ou une ancienneté fiscale. Le nouveau contrat peut contenir des unités de compte, dont la valeur peut baisser, et bloquer l'épargne jusqu'à la retraite. Les règles fiscales bougent aussi. L'audit met ces risques sur la table avant la décision, il ne les supprime pas.
           </Reponse>
 
           <ARetenir
             points={[
-              "L'audit décrit des contrats déjà souscrits : frais, allocation, sortie, transfert, fiscalité.",
-              "L'abondement de l'employeur est lié au plan d'entreprise : un transfert peut en priver les versements futurs.",
-              "Il ne remplace ni un conseil fiscal, ni une assistance juridique, et ne garantit aucun résultat.",
+              "Avant de transférer un plan d'entreprise, vérifiez ce que devient l'abondement.",
+              "Un article 83 ne disparaît pas quand vous changez d'employeur : retrouvez le contrat et sa notice.",
               "Rémunération, durée et conditions de fin de mission sont précisées par écrit avant tout engagement.",
             ]}
           />
@@ -213,7 +212,7 @@ export default function OffreAuditContratsSalaries() {
           <AuthorBox />
         </div>
       </section>
-      <CtaBanner title="Un échange de 15 minutes pour faire le point sur vos contrats retraite de salarié." />
+      <CtaBanner title="Des contrats ouverts chez plusieurs employeurs ? Parlons-en 15 minutes." />
     </>
   );
 }

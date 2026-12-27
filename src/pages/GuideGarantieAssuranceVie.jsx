@@ -50,7 +50,7 @@ export default function GuideGarantieAssuranceVie() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide · Protéger son épargne · Assurance-vie</span>
+          <span className="eyebrow">Protéger son épargne</span>
           <h1>Assurance-vie : que se passe-t-il si l'assureur fait faillite ? (FGAP)</h1>
           <p className="sub">
             Publié le {V7.maj} · mis à jour le {V7.maj}
@@ -61,21 +61,20 @@ export default function GuideGarantieAssuranceVie() {
       <section className="section">
         <div className="container prose">
           <EnBref>
-            en assurance-vie, le débiteur est l'assureur. S'il ne peut plus payer, le fonds de garantie des
-            assurances de personnes (FGAP) intervient, selon son site consulté en décembre 2026, dans la limite de{" "}
-            {euros(PLAFOND)} par personne et par assureur, tous contrats confondus. Pour {euros(PATRIMOINE)}{" "}
-            détenus chez un seul assureur, {euros(unAssureur.couvert)} entrent dans ce plafond ; répartis à parts
-            égales chez deux assureurs, {euros(deuxAssureurs.couvert)}. La baisse de valeur des unités de compte
-            n'est jamais couverte. Les défaillances d'assureurs sont rares et encadrées, sans être impossibles.
+            si votre assureur ne peut plus payer, le fonds de garantie des assurances de personnes (FGAP)
+            intervient dans la limite de {euros(PLAFOND)} par personne et par assureur, tous contrats confondus
+            (site du FGAP consulté en décembre 2026). Pour {euros(PATRIMOINE)} détenus chez un seul
+            assureur, {euros(unAssureur.couvert)} entrent dans ce plafond ; répartis à parts égales chez deux
+            assureurs, {euros(deuxAssureurs.couvert)}. La baisse de valeur des unités de compte n'est jamais
+            couverte. Les défaillances d'assureurs sont rares et encadrées, sans être impossibles.
           </EnBref>
 
           <p>
-            Une personne de 58 ans possède une assurance-vie qui représente l'essentiel de son épargne. Elle lit
-            qu'une banque ou un assureur a connu des difficultés dans un autre pays et se demande ce qui
-            arriverait à son contrat. Cette page répond à cette question de façon factuelle : qui doit payer, ce que
-            couvre le FGAP, comment se déroule une indemnisation, et ce qui reste hors garantie. Pour une vue d'ensemble
-            des protections de l'épargne, consultez le hub{" "}
-            <a href="/proteger-son-epargne">protéger son épargne</a> ; pour les risques propres au contrat, voir{" "}
+            Vous avez 58 ans, presque toute votre épargne est sur une assurance-vie, et vous lisez qu'un assureur a
+            connu des difficultés dans un autre pays. Que deviendrait votre contrat ? Il faut savoir qui vous doit
+            l'argent, jusqu'où va la garantie et ce qu'elle laisse de côté. Pour les autres protections (comptes
+            bancaires, titres), voyez nos guides pour{" "}
+            <a href="/proteger-son-epargne">protéger son épargne</a> ; pour les frais, les marchés et l'inflation,{" "}
             <a href="/guide/risques-assurance-vie">les risques de l'assurance-vie</a>.
           </p>
 
@@ -84,52 +83,49 @@ export default function GuideGarantieAssuranceVie() {
               ["debiteur", "Qui doit payer mon assurance-vie : la banque ou l'assureur ?"],
               ["fgap", "Que couvre le FGAP, et jusqu'à quel montant ?"],
               ["exemple", "Un exemple chiffré : un ou deux assureurs"],
-              ["couple", "Et pour un contrat à deux souscripteurs ?"],
+              ["couple", "Contrat à deux souscripteurs : quel plafond ?"],
               ["procedure", "Comment se déroule l'indemnisation : valeur de rachat et délai"],
-              ["europe", "Et si l'assureur est européen, hors de France ?"],
+              ["europe", "Assureur européen hors de France : quelle garantie ?"],
               ["actifs", "Les actifs de l'assureur sont-ils protégés ?"],
               ["uc", "Les unités de compte sont-elles garanties ?"],
               ["sure", "Mon assurance-vie est-elle sûre ?"],
-              ["tableau", "Récapitulatif : qu'est-ce que le FGAP couvre, ou non ?"],
+              ["tableau", "Récapitulatif : ce que le FGAP couvre ou non"],
               ["pour-qui", "Pour qui ces mécanismes comptent le plus"],
               ["faq", "Questions fréquentes"],
-              ["synthese", "Notre analyse, en synthèse"],
+              ["synthese", "Que faire en pratique ?"],
             ]}
           />
 
           <h2 id="debiteur">Qui doit payer mon assurance-vie : la banque ou l'assureur ?</h2>
           <Reponse>
-            C'est l'assureur, même si le contrat a été souscrit auprès d'une banque ou d'un courtier. La banque ou
-            l'intermédiaire distribue le contrat, mais ne le doit pas. Si la banque tombe, le contrat reste
-            inchangé, selon le FGDR ; seule la situation de l'assureur, contrôlé par l'ACPR, détermine ce que vous
-            pouvez récupérer.
+            C'est l'assureur, même si vous avez signé dans une banque ou chez un courtier. Eux distribuent le
+            contrat, ils ne vous doivent pas l'argent. Si la banque tombe, le contrat reste inchangé, selon le
+            FGDR. Ce que vous pouvez récupérer dépend de la situation de l'assureur, contrôlé par l'ACPR.
           </Reponse>
           <Definition terme="Débiteur">
             personne qui doit payer une somme à une autre. Pour une assurance-vie, l'assureur s'engage à verser la
             valeur du contrat au souscripteur (rachat) ou au bénéficiaire (décès).
           </Definition>
           <p>
-            Cette distinction compte, car la protection n'est pas la même. Les comptes bancaires relèvent de la
-            garantie des dépôts du FGDR, détaillée dans le guide sur la{" "}
-            <a href="/guide/garantie-des-depots-100000-euros-fgdr-banque-faillite">garantie des dépôts</a>. L'assurance-vie
-            relève, elle, de la garantie des assurances de personnes (FGAP). Selon le FGDR, l'assurance-vie et la
-            capitalisation ne sont pas couvertes par la garantie des dépôts.
+            La protection change selon le débiteur. Vos comptes bancaires relèvent de la{" "}
+            <a href="/guide/garantie-des-depots-100000-euros-fgdr-banque-faillite">garantie des dépôts</a> du FGDR.
+            L'assurance-vie et la capitalisation n'y ont pas droit, le FGDR le précise lui-même : elles relèvent
+            de la garantie des assurances de personnes (FGAP).
           </p>
 
           <h2 id="fgap">Que couvre le FGAP, et jusqu'à quel montant ?</h2>
           <Reponse>
             Le FGAP indemnise les assurés d'un assureur défaillant dans la limite de {euros(PLAFOND)} par personne
             et par assureur, tous contrats confondus, selon son site consulté en décembre 2026. Il couvre
-            notamment l'assurance-vie et la capitalisation. Au-delà du plafond, la somme n'est pas indemnisée par le
+            notamment l'assurance-vie et la capitalisation. Ce qui dépasse le plafond n'est pas indemnisé par le
             fonds.
           </Reponse>
           <p>
-            Trois précisions utiles. D'abord, le plafond s'apprécie par personne et par assureur, pas par contrat :
-            deux contrats chez le même assureur s'additionnent. Ensuite, un plafond plus élevé de{" "}
-            {euros(PLAFOND_RENTES)} existe, mais il ne vise que certaines rentes d'incapacité ou d'invalidité et
-            certaines rentes issues de contrats décès : il ne concerne pas une assurance-vie classique. Enfin, ces
-            montants n'affichent pas de date d'entrée en vigueur sur le site du FGAP ; nous indiquons donc la
-            date de consultation.
+            Deux contrats chez le même assureur s'additionnent : en ouvrir un second au même endroit n'augmente pas
+            la garantie. Vous lirez parfois un plafond plus élevé, de {euros(PLAFOND_RENTES)}. Il ne vise que
+            certaines rentes d'incapacité ou d'invalidité et certaines rentes issues de contrats décès, et ne
+            concerne pas une assurance-vie classique. Le site du FGAP n'affiche pas de date d'entrée en vigueur
+            pour ces montants, c'est pourquoi nous indiquons la date à laquelle nous l'avons consulté.
           </p>
           {/* À VÉRIFIER : le FGAP couvre-t-il un PER assurantiel ? Non mentionné dans la FAQ lue, ne pas affirmer. */}
           <Tableau
@@ -146,14 +142,13 @@ export default function GuideGarantieAssuranceVie() {
           <Reponse>
             Pour {euros(PATRIMOINE)} chez un seul assureur, {euros(unAssureur.couvert)} entrent dans le plafond du
             FGAP et {euros(unAssureur.reste)} le dépassent. Répartis à parts égales chez deux assureurs, {euros(deuxAssureurs.couvert)}
-            {" "}entrent dans les plafonds. Le calcul est simple, mais il ne dit rien de ce qui serait récupéré au-delà.
+            {" "}entrent dans les plafonds. Ce qui dépasse n'est pas forcément perdu, mais n'est pas garanti par le fonds.
           </Reponse>
           <p>
-            <strong>Exemple illustratif, sans lien avec un cas réel.</strong> Hypothèses : une personne seule, des
-            valeurs de rachat égales à {euros(PATRIMOINE)} au total, un plafond de {euros(PLAFOND)} par assureur
-            (site du FGAP consulté en décembre 2026), et le cas où chacun des assureurs serait défaillant, ce qui est
-            une hypothèse d'école et non une prévision. Montant couvert = plus petit montant entre la valeur chez l'assureur
-            et le plafond.
+            <strong>Hypothèses :</strong> une personne seule, des valeurs de rachat égales à {euros(PATRIMOINE)} au
+            total, un plafond de {euros(PLAFOND)} par assureur, et tous les assureurs défaillants en même temps, ce
+            qui est une hypothèse d'école. Le montant couvert est le plus petit des deux : la valeur détenue chez
+            l'assureur ou le plafond.
           </p>
           <Tableau
             legende={`Montant entrant dans le plafond du FGAP pour ${euros(PATRIMOINE)} d'assurance-vie`}
@@ -164,17 +159,16 @@ export default function GuideGarantieAssuranceVie() {
             ]}
           />
           <p>
-            Ce que le tableau ne dit pas : la partie au-delà du plafond n'est pas forcément perdue. Elle dépend de
-            la procédure de liquidation et des actifs de l'assureur (voir plus bas). Il ne dit pas non plus
-            qu'il faille répartir : plusieurs contrats chez des assureurs différents peuvent compliquer la
-            gestion, la fiscalité ou la transmission. Le guide sur{" "}
+            Le sort de la partie au-delà du plafond dépend de la procédure de liquidation et des actifs de l'assureur
+            (voir plus bas). Avant de répartir votre épargne, pesez aussi les inconvénients : plusieurs contrats
+            chez des assureurs différents peuvent compliquer la gestion, la fiscalité ou la transmission. Pour
+            décider, lisez{" "}
             <a href="/guide/assurance-vie-garantie-repartir-plusieurs-contrats">la garantie et la répartition sur plusieurs contrats</a>{" "}
-            et celui sur{" "}
-            <a href="/guide/diversifier-son-epargne-combien-de-contrats-quelle-repartition">la diversification de l'épargne</a>{" "}
-            détaillent ces arbitrages.
+            et{" "}
+            <a href="/guide/diversifier-son-epargne-combien-de-contrats-quelle-repartition">la diversification de l'épargne</a>.
           </p>
 
-          <h2 id="couple">Et pour un contrat à deux souscripteurs ?</h2>
+          <h2 id="couple">Contrat à deux souscripteurs : quel plafond ?</h2>
           <Reponse>
             Le plafond du FGAP s'apprécie par personne. Selon le FGAP, un contrat à deux souscripteurs peut donc
             être couvert jusqu'à {euros(plafondCouple)}, soit {euros(PLAFOND)} pour chacun. Cela suppose que chacun n'ait pas
@@ -185,8 +179,8 @@ export default function GuideGarantieAssuranceVie() {
             deux personnes à titre d'hypothèse, soit {euros(demi)} chacune. Chaque personne entre dans le plafond
             à hauteur de {euros(couvert(demi))}, donc {euros(deuxSouscripteurs.couvert)} au total, et {euros(deuxSouscripteurs.reste)}
             {" "}dépassent. Si l'une des deux personnes a aussi un contrat personnel chez le même assureur, son
-            plafond individuel est déjà partiellement utilisé. La manière dont le fonds répartit les droits
-            entre cotitulaires se vérifie auprès du FGAP.
+            plafond individuel est déjà partiellement utilisé. Le partage à parts égales est notre hypothèse :
+            demandez au FGAP comment il répartit les droits entre cotitulaires.
           </p>
 
           <h2 id="procedure">Comment se déroule l'indemnisation : valeur de rachat et délai de {DELAI} mois ?</h2>
@@ -196,27 +190,25 @@ export default function GuideGarantieAssuranceVie() {
             demande de celui-ci. Les assurés sont ensuite payés par le liquidateur.
           </Reponse>
           <p>
-            Le déclenchement n'est pas automatique. L'ACPR, l'autorité de contrôle, décide de saisir le FGAP après
-            consultation, puis le liquidateur désigné dépose la demande. Le délai de {DELAI} mois court donc à partir de
-            cette demande, pas de la date de défaillance. En pratique, plusieurs étapes précèdent le paiement, et le calendrier
-            exact dépend de la procédure. Les autorités peuvent aussi privilégier d'autres solutions que la liquidation, comme
-            le transfert du portefeuille de contrats à un autre assureur, sans qu'il soit possible de préjuger du cas
-            d'espèce.
+            Attendez-vous à patienter plus de {DELAI} mois après la défaillance. L'ACPR, l'autorité de contrôle, décide
+            d'abord de saisir le FGAP après consultation, puis le liquidateur désigné dépose la demande. Le délai ne
+            court qu'à partir de cette demande, et le calendrier exact dépend de la procédure. Les autorités peuvent
+            aussi préférer une autre solution que la liquidation, comme le transfert des contrats à un autre assureur.
           </p>
           {/* À VÉRIFIER : rôle exact de l'ACPR (résolution, transfert de portefeuille, liquidation, C. assur. L. 326-1 s.) non confirmé en source primaire ; décrit à grands traits. */}
 
-          <h2 id="europe">Et si l'assureur est européen, hors de France ? (contrats luxembourgeois)</h2>
+          <h2 id="europe">Assureur européen hors de France : quelle garantie ? (contrats luxembourgeois)</h2>
           <Reponse>
             Selon le FGAP, les assureurs dont le siège est dans un autre pays de l'Union européenne ne relèvent pas de
             sa garantie, même s'ils vendent en France. C'est le cas d'un assureur luxembourgeois. Les contrats sont alors
-            protégés par un autre dispositif, propre à ce pays, qui mérite d'être lu contrat par contrat.
+            protégés par un autre dispositif, propre à ce pays, à lire contrat par contrat.
           </Reponse>
           <p>
             À l'inverse, les assureurs agréés en France relèvent du FGAP, y compris pour leur activité dans d'autres pays
             de l'Union européenne. Les contrats luxembourgeois reposent sur un mécanisme dit « de sécurité » : les actifs qui
             représentent les contrats sont placés chez un dépositaire (une banque) sous le contrôle du superviseur
-            local. Ce mécanisme est décrit de manière générale par les distributeurs ; nous ne le détaillons pas ici
-            faute de texte officiel consulté. Le guide sur{" "}
+            local. Nous nous en tenons à cette description, celle des distributeurs, car nous n'avons pas consulté le
+            texte officiel. Le guide sur{" "}
             <a href="/guide/assurance-vie-luxembourgeoise">l'assurance-vie luxembourgeoise</a> présente ses
             caractéristiques et ses limites.
           </p>
@@ -229,10 +221,9 @@ export default function GuideGarantieAssuranceVie() {
             remplace pas, et son effet dépend de la valeur de ces actifs au moment de la procédure.
           </Reponse>
           <p>
-            Autrement dit, un assureur doit détenir des actifs en face de ses engagements, et ces actifs sont affectés au
-            paiement des assurés avant d'autres créanciers. Cette description est volontairement générale : les règles de
-            cantonnement et de rang des créanciers sont précises et techniques, et leur application dépend de chaque
-            situation. Pour le texte, consultez{" "}
+            L'assureur doit détenir des actifs en face de ce qu'il vous doit, et ces actifs servent à payer les assurés
+            avant d'autres créanciers. Nous restons ici à grands traits : les règles de cantonnement et de rang des
+            créanciers sont techniques, et leur application varie d'un dossier à l'autre. Pour le texte, consultez{" "}
             <a href={V7.sources.legifrance.url} target="_blank" rel="noopener noreferrer">Légifrance</a> (Code des assurances) et la FAQ du{" "}
             <a href={V7.sources.fgapFaq.url} target="_blank" rel="noopener noreferrer">FGAP</a>.
           </p>
@@ -240,13 +231,13 @@ export default function GuideGarantieAssuranceVie() {
 
           <h2 id="uc">Les unités de compte sont-elles garanties en cas de faillite de l'assureur ?</h2>
           <Reponse>
-            La garantie du FGAP s'applique à la valeur de rachat, que le contrat soit en fonds euros ou en unités
-            de compte, dans la limite du plafond. En revanche, la baisse de valeur des supports en unités de compte,
-            liée aux marchés, n'est jamais garantie : elle existe même si l'assureur va bien.
+            Oui pour leur valeur de rachat, dans la limite du plafond, comme pour un fonds en euros. Mais si cette
+            valeur a baissé avec les marchés, personne ne compense la perte, ni le FGAP ni l'assureur. Ce risque
+            existe même quand l'assureur va bien.
           </Reponse>
           <p>
-            Il faut séparer deux risques. Le risque de l'assureur concerne sa capacité à payer. Le risque de marché
-            concerne la valeur des supports, qui peut baisser sans qu'aucun assureur soit en cause. La part des unités de
+            Un assureur peut faire faillite alors que vos fonds se portent bien, et vos fonds peuvent chuter chez un
+            assureur très solide. Le FGAP ne traite que le premier cas. La part des unités de
             compte dans les provisions des assureurs représentait {pct(V7.ucPartProvisions2025)} fin 2025, selon France
             Assureurs. Ce que garantit chaque support (capital, nombre de parts, euro-croissance) est comparé dans le guide{" "}
             <a href="/guide/fonds-euros-ou-unites-de-compte-ou-est-le-risque">fonds en euros ou unités de compte : où est le risque ?</a>
@@ -254,21 +245,20 @@ export default function GuideGarantieAssuranceVie() {
 
           <h2 id="sure">Mon assurance-vie est-elle sûre ?</h2>
           <Reponse>
-            Elle repose sur plusieurs protections (contrôle de l'ACPR, actifs affectés aux engagements, FGAP), mais aucune
-            n'est absolue. Le risque principal pour l'épargnant est rarement la faillite de l'assureur : il tient plus
-            souvent à la baisse des marchés, à l'inflation ou aux frais. Chaque risque se comprend séparément.
+            Elle est protégée à plusieurs niveaux (contrôle de l'ACPR, actifs affectés aux engagements, FGAP), mais aucune
+            de ces protections n'est absolue. La faillite de l'assureur est rarement le risque principal : vous
+            risquez plus souvent de perdre de l'argent à cause des marchés, de l'inflation ou des frais.
           </Reponse>
           <p>
-            Les défaillances d'assureurs-vie sont rares et encadrées. Cela ne veut pas dire qu'elles soient impossibles, ni
-            qu'une garantie plafonnée suffise pour tous les montants. Les pistes habituelles sont de connaître le plafond, de
-            savoir quel assureur est le débiteur de chaque contrat, et de décider, selon votre situation, s'il y a lieu
-            d'avoir plusieurs assureurs. Elles n'ont rien d'urgent : le sujet est un point de vigilance, pas une raison d'agir
-            dans la précipitation. La{" "}
+            Commencez par repérer quel assureur se trouve derrière chacun de vos contrats, puis additionnez ce que vous
+            détenez chez lui. Si le total reste sous le plafond, vous n'avez rien à changer pour cette raison. S'il le
+            dépasse nettement, demandez-vous si un second assureur vaut la peine, sans précipitation : les défaillances
+            d'assureurs-vie sont rares et encadrées. La{" "}
             <a href="/guide/mon-epargne-est-elle-protegee-checklist">check-list « mon épargne est-elle protégée ? »</a>{" "}
-            en fait un point parmi douze.
+            reprend ce point parmi douze.
           </p>
 
-          <h2 id="tableau">Récapitulatif : qu'est-ce que le FGAP couvre, et qu'est-ce qu'il laisse de côté ?</h2>
+          <h2 id="tableau">Récapitulatif : ce que le FGAP couvre ou non</h2>
           <Reponse>
             Le FGAP couvre la valeur de rachat d'un contrat d'assurance de personnes dans la limite du plafond, si l'assureur
             est agréé en France. Il ne couvre ni la baisse de valeur des unités de compte, ni les assureurs de siège européen hors
@@ -299,47 +289,44 @@ export default function GuideGarantieAssuranceVie() {
 
           <h2 id="pour-qui">Pour qui ces mécanismes comptent-ils le plus ?</h2>
           <p>
-            Ces règles pèsent davantage quand une grande part de l'épargne est concentrée chez un seul assureur. Le bloc
-            ci-dessous décrit des situations où le sujet mérite d'être regardé de plus près et d'autres où il est secondaire.
+            Ces règles pèsent davantage quand une grande part de l'épargne est concentrée chez un seul assureur.
           </p>
           <PourQui
             pour={[
-              "Une personne dont l'assurance-vie dépasse nettement le plafond du FGAP chez un même assureur.",
-              "Un couple qui souhaite savoir comment le plafond s'apprécie pour un contrat à deux.",
-              "Un épargnant qui détient un contrat auprès d'un assureur de siège européen hors de France et veut en comprendre le mécanisme.",
+              "Votre assurance-vie dépasse nettement le plafond du FGAP chez un même assureur.",
+              "Vous êtes en couple et vous avez, ou envisagez, un contrat à deux.",
+              "Votre contrat est chez un assureur de siège européen hors de France, luxembourgeois par exemple.",
             ]}
             pasPour={[
-              "Une personne dont les contrats restent sous le plafond chez chaque assureur : la question du dépassement se pose moins.",
-              "Quelqu'un qui cherche une garantie contre la baisse des marchés : le FGAP ne la fournit pas.",
-              "Une personne qui voudrait changer de contrat par crainte : les défaillances sont rares, et un arbitrage mérite d'être pesé (frais, fiscalité, antériorité).",
+              "Vos contrats restent sous le plafond chez chaque assureur : la question du dépassement se pose moins.",
+              "Vous cherchez une garantie contre la baisse des marchés : le FGAP ne la fournit pas.",
+              "Vous voulez changer de contrat par crainte : les défaillances sont rares, et fermer un contrat a un coût (frais, fiscalité, perte de l'antériorité).",
             ]}
           />
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Que faire en pratique ?</h2>
           <p>
-            En assurance-vie, la solidité de l'assureur compte plus que celle de la banque qui a distribué le contrat. Plusieurs
-            protections coexistent : le contrôle de l'ACPR, des actifs affectés aux engagements et le FGAP, plafonné. Ce
-            plafond se lit par personne et par assureur. Il ne protège pas de la baisse des marchés, et il ne s'applique pas aux
-            assureurs de siège européen hors de France. Connaître ces limites suffit déjà à se situer ; une éventuelle
-            répartition entre assureurs reste un choix personnel, à peser avec ses coûts. La garantie des comptes bancaires, celle
-            des titres, et les règles fiscales à venir sont traitées dans les guides{" "}
+            Cherchez le nom de l'assureur sur votre relevé annuel : il diffère souvent de celui de la banque qui vous a
+            vendu le contrat. Regardez aussi où se trouve son siège, puisque le FGAP ne couvre pas les assureurs européens
+            hors de France. Si vous dépassez le plafond, comparez le coût d'une répartition avec le risque, faible, d'une
+            défaillance. Pour vos autres placements, lisez les guides{" "}
             <a href="/guide/garantie-des-depots-100000-euros-fgdr-banque-faillite">garantie des dépôts</a>,{" "}
             <a href="/guide/garantie-des-titres-pea-compte-titres-faillite-courtier">garantie des titres</a> et{" "}
             <a href="/guide/risques-fiscaux-reglementaires-epargne-taxe-blocage-assurance-vie">risques fiscaux et réglementaires</a>.
           </p>
           <p>
-            Pour replacer ce point dans une stratégie de retraite, voir le{" "}
-            <a href="/retraite-par-capitalisation">hub de la retraite par capitalisation</a>, le{" "}
+            Si vous préparez votre retraite, voyez aussi{" "}
+            <a href="/retraite-par-capitalisation">nos guides sur la retraite par capitalisation</a>, le{" "}
             <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet</a> et la page{" "}
-            <a href="/strategies/assurance-vie-retraite">assurance-vie et retraite</a>. Vous pouvez aussi, si vous le souhaitez,
-            en discuter lors du <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>.
+            <a href="/strategies/assurance-vie-retraite">assurance-vie et retraite</a>. Vous pouvez aussi nous en parler lors
+            du <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>.
           </p>
 
           <LiensConnexes
             liens={[
-              ["/proteger-son-epargne", "Protéger son épargne : le hub"],
+              ["/proteger-son-epargne", "Protéger son épargne : tous les guides"],
               ["/guide/risques-assurance-vie", "Les risques de l'assurance-vie"],
               ["/guide/assurance-vie-garantie-repartir-plusieurs-contrats", "Garantie et répartition sur plusieurs contrats"],
               ["/guide/assurance-vie-luxembourgeoise", "L'assurance-vie luxembourgeoise"],
@@ -354,9 +341,7 @@ export default function GuideGarantieAssuranceVie() {
           <div className="note">
             <p>
               Cette analyse est générale et ne constitue pas un conseil personnalisé : elle ne tient pas compte de votre
-              situation, de vos objectifs ni de votre tolérance au risque. Les exemples chiffrés sont des illustrations
-              pédagogiques sur hypothèses affichées, sans lien avec un cas réel ; ils ne préjugent pas des résultats futurs.
-              Les montants de garantie sont ceux affichés sur le site du FGAP consulté en décembre 2026. Tout placement
+              situation, de vos objectifs ni de votre tolérance au risque. Les exemples chiffrés sont fictifs. Les montants de garantie sont ceux affichés sur le site du FGAP consulté en décembre 2026. Tout placement
               comporte un risque, notamment de perte en capital pour les unités de compte. Les règles citées sont celles connues
               au {V7.maj} et susceptibles d'évoluer.
             </p>
@@ -365,7 +350,7 @@ export default function GuideGarantieAssuranceVie() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Faire le point sur la protection de votre épargne : un point de départ pour votre bilan retraite." />
+      <CtaBanner title="Votre épargne est-elle bien protégée ? Faisons le point." />
     </>
   );
 }

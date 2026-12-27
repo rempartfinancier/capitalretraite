@@ -88,7 +88,7 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
           <h1>Ouvrir une assurance-vie luxembourgeoise : les étapes</h1>
           <p className="sub">
             Intermédiaire, dossier, signature, déclaration du contrat à l'étranger (formulaire{" "}
-            {H.formulaireDeclaration}), frais et fiscalité française : la démarche pas à pas. Mis à
+            {H.formulaireDeclaration}), frais et fiscalité française : tout ce qu'il faut prévoir. Mis à
             jour en {maj}.
           </p>
         </div>
@@ -97,22 +97,22 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> un résident fiscal français ouvre une assurance-vie
-              luxembourgeoise en passant par un intermédiaire, avec un dossier d'identification
-              plus complet qu'en France, puis doit déclarer le contrat chaque année à l'administration
-              fiscale (formulaire {H.formulaireDeclaration}, avec la déclaration de revenus). La
-              fiscalité des rachats et du décès reste celle d'un contrat français (articles 125-0 A et
-              990 I du Code général des impôts) : le Luxembourg n'apporte pas d'avantage d'impôt. Sur{" "}
-              {euros(capital)}, une grille de frais fictive montre qu'un contrat luxembourgeois peut
-              coûter {euros(ecartFrais)} de plus en {duree} ans qu'un contrat en ligne français : la
-              démarche se justifie par le cadre de protection ou les supports, pas par le coût.
+              <strong>L'essentiel :</strong> pour ouvrir une assurance-vie luxembourgeoise, un résident
+              fiscal français passe par un intermédiaire et fournit un dossier d'identification plus
+              complet qu'en France. Il doit ensuite déclarer le contrat chaque année à
+              l'administration fiscale (formulaire {H.formulaireDeclaration}, avec la déclaration de
+              revenus). La fiscalité des rachats et du décès reste celle d'un contrat français
+              (articles 125-0 A et 990 I du Code général des impôts) : vous ne paierez pas moins
+              d'impôt. Sur {euros(capital)}, une grille de frais fictive montre qu'un contrat
+              luxembourgeois peut coûter {euros(ecartFrais)} de plus en {duree} ans qu'un contrat en
+              ligne français. On le choisit pour son cadre de protection ou ses supports.
             </p>
           </div>
 
           <div className="sommaire">
             <strong>Sommaire</strong>
             <ol>
-              <li><a href="#avant">Faut-il vraiment ouvrir un contrat luxembourgeois ?</a></li>
+              <li><a href="#avant">Faut-il ouvrir un contrat luxembourgeois ?</a></li>
               <li><a href="#etapes">Comment ouvrir une assurance-vie luxembourgeoise, étape par étape ?</a></li>
               <li><a href="#intermediaire">Par qui passer, et que vérifier ?</a></li>
               <li><a href="#securite">Triangle de sécurité, super-privilège, LPS : que contrôler à la souscription ?</a></li>
@@ -121,10 +121,10 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
               <li><a href="#minimums">Quels minimums d'entrée, quels frais ?</a></li>
               <li><a href="#fiscalite">La fiscalité est-elle la même qu'en France ? Un exemple calculé</a></li>
               <li><a href="#checklist">Check-list et délais</a></li>
-              <li><a href="#tableau">Pour qui, quand ça vaut le coup, quand éviter</a></li>
+              <li><a href="#tableau">Pour qui c'est utile, et quand l'éviter</a></li>
               <li><a href="#pieges">Pièges fréquents</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Notre avis</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
@@ -132,34 +132,34 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
           <p>
             Prenons un cas composite, sans lien avec une personne réelle : un couple de
             cinquante-huit ans qui vend une entreprise familiale et dispose de {euros(capital)} à
-            placer. Leur conseiller leur parle d'un contrat « au Luxembourg ». Ils veulent savoir ce
-            que cela implique concrètement : à qui s'adresser, quels papiers, que déclarer à
-            l'administration, et ce que cela change pour les impôts.
+            placer. Leur conseiller leur parle d'un contrat « au Luxembourg ». Ils veulent savoir à
+            qui s'adresser, quels papiers réunir, que déclarer à l'administration, et ce que cela
+            change pour leurs impôts.
           </p>
           <p>
-            Ce guide traite de la démarche. Pour comprendre ce qu'est ce type de contrat, ses
-            avantages réels et ses limites, lisez d'abord{" "}
+            Ce guide traite des formalités. Pour comprendre ce qu'est ce type de contrat, ses
+            avantages et ses limites, lisez d'abord{" "}
             <a href="/guide/assurance-vie-luxembourgeoise">
               notre présentation de l'assurance-vie luxembourgeoise
             </a>
-            . Pour ouvrir un contrat français, voir{" "}
-            <a href="/guide/comment-ouvrir-une-assurance-vie-etapes">la démarche d'ouverture</a>.
+            . Pour un contrat français, voyez{" "}
+            <a href="/guide/comment-ouvrir-une-assurance-vie-etapes">comment ouvrir une assurance-vie</a>.
           </p>
 
-          <h2 id="avant">Faut-il vraiment ouvrir un contrat luxembourgeois ?</h2>
+          <h2 id="avant">Faut-il ouvrir un contrat luxembourgeois ?</h2>
           <p>
-            Avant la démarche, une question : qu'attendez-vous du contrat ? Si la réponse est « payer
-            moins d'impôt », elle est mauvaise : pour un résident fiscal français, l'impôt est le
-            même. Si c'est un cadre de protection plus étendu ou l'accès à des supports particuliers
-            sur un patrimoine important, la démarche a un sens. Elle suppose aussi d'accepter une
-            formalité fiscale annuelle de plus, d'où la check-list de ce guide.
+            Tout dépend de ce que vous en attendez. Si vous espérez payer moins d'impôt, passez votre
+            chemin : pour un résident fiscal français, l'impôt est le même. Si vous cherchez un cadre
+            de protection plus étendu ou l'accès à des supports particuliers pour un patrimoine
+            important, le contrat a un sens. Il faut alors accepter une formalité fiscale de plus
+            chaque année.
           </p>
 
           <h2 id="etapes">Comment ouvrir une assurance-vie luxembourgeoise, étape par étape ?</h2>
           <ol>
             <li>
-              <strong>Clarifier l'objectif et le montant</strong> : protection, supports,
-              projet d'expatriation ; ne pas confondre avec une économie d'impôt.
+              <strong>Clarifier l'objectif et le montant</strong> : protection, supports ou projet
+              d'expatriation, mais pas économie d'impôt.
             </li>
             <li>
               <strong>Choisir un intermédiaire</strong> (courtier, conseiller en gestion de
@@ -192,18 +192,20 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
           <p>
             Un intermédiaire exerçant en France doit être immatriculé auprès de l'Orias, le registre
             des intermédiaires en assurance, banque et finance : vérifiez-le avant de signer. Demandez
-            par écrit comment il est rémunéré (commissions de l'assureur, honoraires, ou les deux) :
-            cela fait partie du coût réel. Un bilan patrimonial indépendant peut être facturé de{" "}
-            {euros(CONSEIL.honorairesBilanPatrimonial.min)} à {euros(CONSEIL.honorairesBilanPatrimonial.max)} environ, selon le périmètre. Méfiez-vous des
-            démarchages promettant un avantage fiscal propre au Luxembourg ou un rendement garanti
-            sur des unités de compte : ni l'un ni l'autre n'existe.
+            par écrit comment il est rémunéré (commissions de l'assureur, honoraires, ou les deux),
+            car cela fait partie du coût. Un bilan patrimonial indépendant peut être facturé de{" "}
+            {euros(CONSEIL.honorairesBilanPatrimonial.min)} à {euros(CONSEIL.honorairesBilanPatrimonial.max)} environ, selon le périmètre.
+          </p>
+          <p>
+            Méfiez-vous des démarcheurs qui promettent un avantage fiscal propre au Luxembourg ou un
+            rendement garanti sur des unités de compte : ni l'un ni l'autre n'existe.
           </p>
 
           <h2 id="securite">Triangle de sécurité, super-privilège, LPS : que contrôler à la souscription ?</h2>
           <p>
-            Ces trois notions sont présentées en détail dans{" "}
+            Ces trois notions sont expliquées dans{" "}
             <a href="/guide/assurance-vie-luxembourgeoise">notre guide de présentation</a>. Au moment
-            d'ouvrir, il s'agit de les vérifier concrètement :
+            d'ouvrir le contrat, contrôlez ceci :
           </p>
           <ul>
             <li>
@@ -214,21 +216,21 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
             </li>
             <li>
               <strong>Super-privilège</strong> : en cas de défaillance de l'assureur, les
-              souscripteurs sont payés en priorité sur les actifs affectés à leur contrat. Il
-              protège contre la défaillance de l'assureur, pas contre la baisse des marchés.
+              souscripteurs sont payés en priorité sur les actifs affectés à leur contrat. Il ne
+              protège pas contre la baisse des marchés.
             </li>
             <li>
               <strong>LPS (libre prestation de services)</strong> : l'assureur luxembourgeois vend en
               France sans y avoir de succursale, en s'appuyant sur le droit européen. Le contrat doit
-              vous être présenté avec une documentation d'information claire en français ; ne signez
-              pas un document que vous ne comprenez pas.
+              vous être présenté avec une documentation claire en français ; ne signez pas un
+              document que vous ne comprenez pas.
             </li>
           </ul>
           <p>
-            À titre de comparaison, le fonds de garantie français couvre {euros(fgap)} par assuré et
-            par assureur : pour {euros(capital)} sur un seul contrat français, cela représente{" "}
+            En France, le fonds de garantie couvre {euros(fgap)} par assuré et par assureur. Pour{" "}
+            {euros(capital)} sur un seul contrat français, cela représente{" "}
             {pct(partFgap)} du capital. Cette comparaison ne dit pas qu'un cadre vaut mieux que
-            l'autre, mais pourquoi la question se pose pour un capital important. Voir aussi{" "}
+            l'autre, mais elle montre pourquoi la question se pose pour un capital important. Voir aussi{" "}
             <a href="/guide/assurance-vie-garantie-repartir-plusieurs-contrats">
               la garantie et la répartition entre plusieurs contrats
             </a>
@@ -249,21 +251,21 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
             <li>Profil d'investisseur et choix des supports, avec les documents d'informations clés.</li>
           </ul>
           <p>
-            Un dossier complet évite des allers-retours ; l'assureur peut demander des pièces
-            supplémentaires selon le montant. Le délai de renonciation prévu par le Code des
-            assurances (art. L132-5-1) est de {renonciation} jours calendaires à compter du moment
-            où vous êtes informé de la conclusion du contrat : vérifiez qu'il figure, avec son
+            Un dossier complet évite des allers-retours, et l'assureur peut demander des pièces
+            supplémentaires selon le montant. Vous disposez d'un délai de renonciation, prévu par le
+            Code des assurances (art. L132-5-1) : {renonciation} jours calendaires à compter du moment
+            où vous êtes informé de la conclusion du contrat. Vérifiez qu'il figure, avec son
             modèle de lettre, dans la documentation remise.
           </p>
 
           <h2 id="declaration">Comment déclarer le contrat à l'administration fiscale ?</h2>
           <p>
-            Le contrat d'assurance-vie souscrit hors de France doit être déclaré chaque année avec
-            la déclaration de revenus, sur l'imprimé unique {H.formulaireUnique} : le contrat relève
+            Un contrat d'assurance-vie souscrit hors de France se déclare chaque année avec
+            la déclaration de revenus, sur l'imprimé unique {H.formulaireUnique}. Le contrat relève
             du volet {H.formulaireDeclaration} (cadre réservé aux contrats de capitalisation et
-            d'assurance-vie), le volet 3916-bis visant, lui, les comptes d'actifs numériques. Une
-            déclaration est établie pour chaque contrat ; en ligne, elle se fait dans un parcours
-            dédié de la déclaration de revenus. Précisions pratiques :
+            d'assurance-vie) ; le volet 3916-bis vise, lui, les comptes d'actifs numériques. Il faut
+            une déclaration par contrat. En ligne, elle se fait dans un parcours dédié de la
+            déclaration de revenus.
           </p>
           <ol>
             <li>
@@ -275,21 +277,20 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
               si aucun rachat n'a eu lieu dans l'année.
             </li>
             <li>
-              <strong>Déclarer aussi les gains</strong> lors d'un rachat : l'assureur étant établi hors
+              <strong>Déclarer aussi les gains</strong> lors d'un rachat. L'assureur étant établi hors
               de France, l'acompte d'impôt et les prélèvements sociaux ne sont pas toujours retenus à
               la source. S'il ne s'en charge pas, c'est à vous de les verser (formulaire
               n° 2778-SD, dans les quinze premiers jours du mois suivant le rachat), puis de
-              déclarer le rachat avec vos revenus : demandez par écrit à l'assureur ce qu'il prend
+              déclarer le rachat avec vos revenus. Demandez par écrit à l'assureur ce qu'il prend
               en charge.
               {/* À VÉRIFIER : prise en charge de l'acompte de 12,8 %/7,5 % et des PS par les assureurs luxembourgeois (mandat, CGI art. 125 D) ; délai 2778-SD lu sur la notice 2026 */}
             </li>
           </ol>
           <p>
-            Les sanctions en cas d'omission peuvent être lourdes (amende par contrat non déclaré)
-            et l'administration peut remonter plusieurs années en arrière : voir la page officielle
-            citée en source et la notice du formulaire. Les exceptions publiées par
-            l'administration visent certains comptes de paiement en ligne, pas les contrats
-            d'assurance-vie. Voir aussi{" "}
+            Un oubli peut coûter cher (amende par contrat non déclaré), et l'administration peut
+            remonter plusieurs années en arrière : voyez la page officielle citée en source et la
+            notice du formulaire. Les exceptions publiées par l'administration visent certains
+            comptes de paiement en ligne, pas les contrats d'assurance-vie. Voir aussi{" "}
             <a href="/guide/declarer-rachat-assurance-vie-sortie-per">
               déclarer un rachat d'assurance-vie
             </a>
@@ -298,13 +299,14 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
 
           <h2 id="minimums">Quels minimums d'entrée, quels frais ?</h2>
           <p>
-            Les minimums d'entrée ne sont pas fixés par la loi : ils varient selon l'assureur, le
-            distributeur et la formule, de quelques dizaines de milliers d'euros à plusieurs
-            centaines de milliers d'euros, et davantage pour des fonds internes dédiés. Demandez-les
-            par écrit. Côté frais, voici un exemple avec une grille <strong>fictive</strong> (jamais
-            celle d'un assureur) comparée à un contrat en ligne français, pour {euros(capital)} à
-            encours constant sur {duree} ans, hors frais des supports et honoraires de
-            l'intermédiaire.
+            La loi ne fixe pas de minimum d'entrée. Il varie selon l'assureur, le distributeur et la
+            formule, de quelques dizaines de milliers d'euros à plusieurs centaines de milliers
+            d'euros, et davantage pour des fonds internes dédiés. Demandez-le par écrit.
+          </p>
+          <p>
+            Pour les frais, comparons une grille <strong>fictive</strong> (jamais celle d'un
+            assureur) à un contrat en ligne français, pour {euros(capital)} à encours constant
+            sur {duree} ans, hors frais des supports et honoraires de l'intermédiaire.
           </p>
           <div className="table-scroll">
             <table>
@@ -335,22 +337,23 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
             </table>
           </div>
           <p>
-            L'écart est de {euros(ecartFrais)} dans cet exemple. Il n'est ni une règle ni une
-            comparaison d'offres réelles : il montre qu'un surcoût de frais, même de quelques
-            dixièmes de point, pèse sur {duree} ans. Comparez la grille complète (frais des supports et
-            des fonds dédiés inclus) avant de signer. Pour ce que coûte une assurance-vie en
-            général, voir{" "}
+            L'écart est de {euros(ecartFrais)} dans cet exemple, qui ne compare pas des offres réelles.
+            Il montre que quelques dixièmes de point de frais en plus finissent par peser
+            sur {duree} ans. Comparez la grille complète (frais des supports et des fonds dédiés
+            inclus) avant de signer. Pour l'assurance-vie en général, voyez{" "}
             <a href="/guide/combien-coute-une-assurance-vie">combien coûte une assurance-vie</a>.
           </p>
 
           <h2 id="fiscalite">La fiscalité est-elle la même qu'en France ? Un exemple calculé</h2>
           <p>
-            Oui, pour un résident fiscal français : les rachats relèvent de l'article 125-0 A du
+            Oui, pour un résident fiscal français. Les rachats relèvent de l'article 125-0 A du
             Code général des impôts, et les capitaux décès des articles 990 I et 757 B, comme pour un
-            contrat français. C'est la résidence fiscale qui compte, pas le pays de l'assureur. Un
-            exemple, pour une personne seule, avec un contrat de plus de {dureeAv} ans valant{" "}
-            {euros(C.valeurContrat)}, {euros(C.primesNonRemboursees)} de primes non remboursées et un
-            rachat de {euros(C.rachat)} (prélèvements sociaux supposés non encore prélevés) :
+            contrat français. C'est la résidence fiscale qui compte, pas le pays de l'assureur.
+          </p>
+          <p>
+            Prenons une personne seule, avec un contrat de plus de {dureeAv} ans
+            valant {euros(C.valeurContrat)}, {euros(C.primesNonRemboursees)} de primes non remboursées
+            et un rachat de {euros(C.rachat)} (prélèvements sociaux supposés non encore prélevés) :
           </p>
           <div className="table-scroll">
             <table>
@@ -396,18 +399,19 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
             primes versées avant 70 ans est le même. Les détails du rachat sont dans{" "}
             <a href="/guide/rachat-partiel-assurance-vie-imposition">notre guide sur l'imposition du
             rachat partiel</a>. Les taux sont ceux de {maj}, à vérifier au moment du rachat. Si
-            vous quittez la France, la résidence fiscale à la date du rachat détermine ensuite les
-            règles applicables, à faire confirmer par un professionnel.
+            vous quittez la France, c'est votre résidence fiscale à la date du rachat qui détermine
+            les règles applicables ; faites-les confirmer par un professionnel.
           </p>
 
           <h2 id="checklist">Check-list et délais</h2>
           <p>
             Comptez en général plusieurs semaines entre le premier contact et l'investissement
-            effectif, selon la complétude du dossier et le montant ; la déclaration {H.formulaireDeclaration}
-            suit à la déclaration de revenus suivante.
+            effectif, selon le montant et l'état de votre dossier. La
+            déclaration {H.formulaireDeclaration} vient ensuite, avec votre déclaration de revenus
+            suivante.
           </p>
           <ul>
-            <li>L'objectif du contrat est clair, et ce n'est pas l'économie d'impôt.</li>
+            <li>L'objectif du contrat est clair, et il est autre que l'économie d'impôt.</li>
             <li>L'intermédiaire est immatriculé à l'Orias et sa rémunération est connue par écrit.</li>
             <li>Le dépositaire, l'assureur et le régulateur sont identifiés.</li>
             <li>Les frais complets (versement, gestion, supports) sont chiffrés sur la durée de détention ({duree} ans dans l'exemple).</li>
@@ -416,12 +420,12 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
             <li>Le formulaire {H.formulaireDeclaration} est prévu à chaque déclaration de revenus.</li>
           </ul>
 
-          <h2 id="tableau">Pour qui, quand ça vaut le coup, quand éviter</h2>
+          <h2 id="tableau">Pour qui c'est utile, et quand l'éviter</h2>
           <div className="table-scroll">
             <table>
               <thead>
                 <tr>
-                  <th>La démarche vaut le coup si…</th>
+                  <th>Le contrat a un intérêt si…</th>
                   <th>Mieux vaut éviter ou différer si…</th>
                 </tr>
               </thead>
@@ -449,27 +453,26 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
           <h2 id="pieges">Pièges fréquents</h2>
           <ul>
             <li>
-              <strong>Oublier la déclaration {H.formulaireDeclaration}</strong> : l'omission est
-              sanctionnée et peut remonter loin.
+              <strong>Oublier la déclaration {H.formulaireDeclaration}.</strong> L'omission est
+              sanctionnée et le contrôle peut remonter loin.
             </li>
             <li>
-              <strong>Croire à un avantage fiscal</strong> : pour un résident français, l'impôt est
-              le même.
+              <strong>Croire à un avantage fiscal.</strong> Pour un résident français, il n'y en a pas.
             </li>
             <li>
-              <strong>Ne pas lire la grille complète</strong> : frais de supports et de fonds dédiés
+              <strong>Ne pas lire la grille complète</strong>, frais de supports et de fonds dédiés
               inclus.
             </li>
             <li>
-              <strong>Confondre protection et rendement :</strong> le triangle de sécurité ne couvre
+              <strong>Confondre protection et rendement.</strong> Le triangle de sécurité ne couvre
               pas la baisse des marchés.
             </li>
             <li>
-              <strong>Signer sans comprendre la documentation</strong> : exigez les documents en
+              <strong>Signer sans comprendre la documentation.</strong> Exigez les documents en
               français.
             </li>
             <li>
-              <strong>Négliger la clause bénéficiaire</strong> et l'origine des fonds.
+              <strong>Négliger la clause bénéficiaire</strong> ou les justificatifs d'origine des fonds.
             </li>
           </ul>
 
@@ -505,7 +508,7 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
           <h3>L'assurance-vie luxembourgeoise est-elle imposée comme une assurance-vie française ?</h3>
           <p>
             Oui, pour un résident fiscal français : mêmes règles sur les rachats (article 125-0 A) et
-            sur le décès (articles 990 I et 757 B). L'exemple de ce guide le montre.
+            sur le décès (articles 990 I et 757 B). Notre exemple calculé plus haut vaut pour les deux.
           </p>
 
           <h3>Quel montant minimum pour ouvrir une assurance-vie luxembourgeoise ?</h3>
@@ -531,31 +534,31 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
           <h3>Quels risques présente une assurance-vie luxembourgeoise ?</h3>
           <p>
             Les mêmes que tout contrat en unités de compte : perte en capital possible, frais
-            parfois plus élevés, absence de rendement garanti. S'y ajoutent la formalité
-            déclarative annuelle et le risque de sanction en cas d'oubli. Aucun avantage fiscal
-            n'est à attendre pour un résident français.
+            parfois plus élevés, absence de rendement garanti. S'y ajoutent la déclaration annuelle et
+            le risque de sanction en cas d'oubli. N'en attendez aucun avantage fiscal si vous êtes
+            résident français.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Notre avis</h2>
           <p>
-            Ouvrir une assurance-vie luxembourgeoise est une démarche plus lourde qu'un contrat
-            français : intermédiaire à vérifier, dossier d'identification plus détaillé, déclaration
-            annuelle {H.formulaireDeclaration}, frais à chiffrer sur la durée. Elle peut se justifier
-            pour un patrimoine important ou un projet d'expatriation ; elle ne se justifie pas par la
-            fiscalité, identique à celle d'un contrat français. Dans l'exemple, une grille fictive
-            coûte {euros(ecartFrais)} de plus en {duree} ans qu'un contrat en ligne.
+            Une assurance-vie luxembourgeoise demande plus de travail qu'un contrat français :
+            intermédiaire à vérifier, dossier plus détaillé, déclaration
+            annuelle {H.formulaireDeclaration}, frais à chiffrer sur la durée. Cet effort peut se
+            justifier pour un patrimoine important ou un projet d'expatriation. Si votre seul but est
+            de réduire l'impôt, gardez un contrat français : la fiscalité est identique, et notre
+            grille fictive coûte {euros(ecartFrais)} de plus en {duree} ans.
           </p>
           <p>
-            Pour la vue d'ensemble, voir{" "}
-            <a href="/strategies/assurance-vie-retraite">la stratégie assurance-vie et retraite</a>,{" "}
-            <a href="/guide/meilleure-enveloppe-retraite">le comparatif des enveloppes</a> et{" "}
+            Pour élargir, voyez{" "}
+            <a href="/strategies/assurance-vie-retraite">l'assurance-vie pour la retraite</a>,{" "}
+            <a href="/guide/meilleure-enveloppe-retraite">le comparatif des placements retraite</a> et{" "}
             <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a>. Le site{" "}
             <a href="https://assurancevie.lu" target="_blank" rel="noopener noreferrer">
               assurancevie.lu
             </a>
-            , partenaire du réseau, est cité à titre d'information. Pour confronter ces pistes à votre situation, le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à poser le
-            cadre avant de décider.
+            , partenaire du réseau, est cité à titre d'information. Pour en parler avec nous avant de
+            décider, réservez un{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>.
           </p>
 
           <h2 id="aller-plus-loin">Pour aller plus loin</h2>
@@ -565,14 +568,14 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
             <li><a href="/guide/assurance-vie-garantie-repartir-plusieurs-contrats">Garantie et répartition entre contrats</a></li>
             <li><a href="/guide/transferer-assurance-vie-sans-perdre-anteriorite">Transférer une assurance-vie sans perdre l'antériorité</a></li>
             <li><a href="/guide/meilleure-assurance-vie-retraite">Critères d'une bonne assurance-vie pour la retraite</a></li>
-            <li><a href="/retraite-par-capitalisation">Retraite par capitalisation : le cadre général</a></li>
+            <li><a href="/retraite-par-capitalisation">La retraite par capitalisation, guide général</a></li>
             <li><a href="/simulateur-retraite">Simulateur retraite : estimer son écart de revenu</a></li>
           </ul>
           <p>
             Selon votre statut, les espaces <a href="/salaries">salariés</a>,{" "}
             <a href="/independants">indépendants</a> et{" "}
-            <a href="/professions-liberales">professions libérales</a> précisent comment
-            intégrer ce type de contrat à une préparation de retraite.
+            <a href="/professions-liberales">professions libérales</a> expliquent quelle place donner à
+            ce type de contrat dans la préparation de votre retraite.
           </p>
 
           <h2 id="sources">Sources officielles</h2>
@@ -589,12 +592,11 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
 
           <div className="note">
             <p>
-              Cette analyse est générale et ne constitue pas un conseil personnalisé : elle se
-              limite à une piste de réflexion à examiner cas par cas. Les règles, taux et obligations
-              déclaratives cités sont ceux en vigueur en {maj} et peuvent évoluer ; les exceptions et
-              sanctions sont à confirmer auprès de l'administration fiscale. Les exemples chiffrés
-              sont des illustrations composites, avec une grille de frais fictive, sans promesse de
-              rendement. Les supports en unités de compte présentent un risque de perte en capital ;
+              Cette analyse est générale et ne constitue pas un conseil personnalisé. Les règles, taux
+              et obligations déclaratives cités sont ceux en vigueur en {maj} et peuvent évoluer ;
+              les exceptions et sanctions sont à confirmer auprès de l'administration fiscale. Les
+              exemples chiffrés sont des illustrations composites, avec une grille de frais fictive.
+              Les supports en unités de compte présentent un risque de perte en capital ;
               les performances passées ne préjugent pas des performances futures.
             </p>
           </div>
@@ -602,7 +604,7 @@ export default function GuideOuvrirAssuranceVieLuxembourgeoise() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Un contrat luxembourgeois se justifie par votre situation, pas par la fiscalité. Faisons le point." />
+      <CtaBanner title="Un contrat luxembourgeois vaut-il son prix pour vous ? Faisons le point." />
     </>
   );
 }

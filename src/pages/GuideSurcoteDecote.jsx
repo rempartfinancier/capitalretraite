@@ -46,7 +46,7 @@ export default function GuideSurcoteDecote() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Le mécanisme qui change le montant de votre pension</span>
+          <span className="eyebrow">Calcul de la pension</span>
           <h1>Surcote ou décote à la retraite : comment ça se calcule, et comment l'anticiper ?</h1>
         </div>
       </section>
@@ -60,35 +60,30 @@ export default function GuideSurcoteDecote() {
               {REGIME_GENERAL.decotePlafondTrimestres} trimestres (soit {pct(decoteMaximalePct)}{" "}
               de réduction maximale). La surcote fait l'inverse : elle augmente la pension de{" "}
               {pct(REGIME_GENERAL.surcoteParTrimestre)} par trimestre travaillé au-delà du taux
-              plein et de l'âge légal, sans plafond. Entre les deux, l'écart peut représenter
-              plusieurs centaines d'euros par mois dans l'exemple illustratif de cette page, sur
-              toute la durée de la retraite — un enjeu
-              qui se joue des années avant la liquidation, pas le jour du départ.
+              plein et de l'âge légal, sans plafond. Dans l'exemple de cette page, l'écart entre les
+              deux peut atteindre plusieurs centaines d'euros par mois, pendant toute la retraite.
+              Vérifiez votre nombre de trimestres plusieurs années avant de partir.
             </p>
           </div>
           <p>
-            C'est souvent au moment de demander son relevé de situation individuelle, ou lors
-            d'une simulation sur info-retraite.fr, que la découverte a lieu : « il vous manque
-            sept trimestres pour le taux plein ». Beaucoup découvrent ce chiffre tard — parfois
-            à un ou deux ans du départ souhaité — alors que la marge de manœuvre pour le corriger
-            s'est déjà réduite.
+            « Il vous manque sept trimestres pour le taux plein. » On l'apprend souvent en demandant
+            son relevé de situation individuelle ou en faisant une simulation sur info-retraite.fr,
+            parfois à un ou deux ans du départ souhaité. À ce moment-là, il ne reste plus beaucoup de
+            moyens de corriger. Le relevé, lui, se consulte bien avant, et le calcul n'est pas
+            compliqué une fois que l'on connaît sa durée d'assurance et son âge de départ.
           </p>
           <p>
-            Prenons une situation composite, à but purement illustratif : une personne qui a
-            commencé à travailler tardivement, connu une interruption de carrière, et qui envisage
-            de partir à 63 ans alors que sa durée d'assurance ne sera complète qu'à 64 ans et demi.
-            Sans action de sa part, sa pension sera calculée avec une décote. À l'inverse, quelqu'un
-            qui a validé tous ses trimestres à 62 ans mais choisit de continuer à travailler
-            jusqu'à 64 ans verra sa pension majorée par la surcote. Ce sont les deux faces d'un même
-            mécanisme, et c'est précisément ce que cet article détaille.
+            Imaginez quelqu'un qui a commencé à travailler tard et connu une interruption de
+            carrière. Il veut partir à 63 ans, alors que sa durée d'assurance ne sera complète qu'à 64
+            ans et demi. S'il ne fait rien, sa pension sera calculée avec une décote. À l'inverse,
+            une personne qui a validé tous ses trimestres à 62 ans mais choisit de continuer à
+            travailler jusqu'à 64 ans verra sa pension majorée par la surcote.
           </p>
           <p>
-            La décote (une minoration définitive du montant de la pension) et la surcote (une
-            majoration définitive) ne sont pas des pénalités ou des primes arbitraires : ce sont
-            des règles de calcul du régime général, prévisibles, qui se lisent sur un relevé de
-            carrière avant même le départ. Notre objectif ici : vous donner la mécanique exacte,
-            un exemple chiffré pour vous situer, et les leviers concrets pour l'anticiper plutôt
-            que la subir.
+            La décote est une minoration définitive de la pension, la surcote une majoration
+            définitive. Les deux se calculent à l'avance, à partir du relevé de carrière. Nous
+            expliquons les règles du régime général, avec un exemple chiffré, puis ce que vous pouvez
+            faire si des trimestres vous manquent.
           </p>
 
           <div className="sommaire">
@@ -97,11 +92,11 @@ export default function GuideSurcoteDecote() {
               <li><a href="#decote">Qu'est-ce que la décote, et comment se calcule-t-elle ?</a></li>
               <li><a href="#surcote">Qu'est-ce que la surcote, et comment se calcule-t-elle ?</a></li>
               <li><a href="#age-taux-plein">À partir de quel âge la décote disparaît-elle automatiquement ?</a></li>
-              <li><a href="#exemple-chiffre">Quel est l'impact réel sur une pension ? Un exemple chiffré</a></li>
+              <li><a href="#exemple-chiffre">Un exemple chiffré</a></li>
               <li><a href="#eviter-decote">Comment éviter ou limiter la décote ?</a></li>
-              <li><a href="#viser-surcote">Faut-il viser la surcote ? Le calcul coût-bénéfice</a></li>
+              <li><a href="#viser-surcote">Faut-il viser la surcote ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Ce que vous pouvez faire dès maintenant</a></li>
             </ol>
           </div>
 
@@ -117,26 +112,26 @@ export default function GuideSurcoteDecote() {
             La décote est plafonnée : le nombre de trimestres manquants pris
             en compte pour son calcul ne peut pas dépasser{" "}
             {REGIME_GENERAL.decotePlafondTrimestres} trimestres, soit une décote maximale de{" "}
-            {pct(decoteMaximalePct)} de la pension de base — même si l'écart réel avec la durée
-            requise est supérieur à {REGIME_GENERAL.decotePlafondTrimestres} trimestres. Les
-            paramètres affichés sont ceux retenus par ce site ; ils se confirment sur votre
-            relevé de situation individuelle.
+            {pct(decoteMaximalePct)} de la pension de base, même si l'écart réel avec la durée
+            requise est supérieur à {REGIME_GENERAL.decotePlafondTrimestres} trimestres.
+            Avec {trimestresManquantsExemple} trimestres manquants, par exemple, la réduction est
+            de {pct(decotePctExemple)}. Elle s'applique pendant toute la retraite : la pension ne
+            remonte pas au taux plein quand vous atteignez, plus tard, l'âge du taux plein
+            automatique.
           </p>
           <p>
-            Deux nombres de trimestres manquants sont en réalité comparés, et c'est le plus
-            favorable à l'assuré qui est retenu : les trimestres manquants pour atteindre la durée
-            d'assurance requise, et ceux manquants pour atteindre l'âge du taux plein automatique
-            (voir la section suivante). La décote se calcule sur celui des deux écarts qui est le
-            plus petit.
+            La caisse compare deux nombres : les trimestres qui vous manquent pour atteindre la durée
+            d'assurance requise, et ceux qui vous séparent de l'âge du taux plein automatique
+            (voir plus bas). Elle retient le plus petit des deux, donc le plus favorable pour
+            vous. Quelqu'un à qui il manque beaucoup de trimestres, mais qui part peu de temps avant
+            cet âge, n'est ainsi pénalisé que pour les trimestres qui l'en séparent.
           </p>
           <p>
-            Point important : la décote ne s'applique qu'à la pension de base du régime général.
-            Les régimes complémentaires (Agirc-Arrco pour les salariés du privé) appliquent leurs
-            propres règles de minoration, parfois temporaires et distinctes de celles du régime
-            général — un sujet qui dépasse le cadre de cet article et mérite d'être vérifié
-            spécifiquement lors d'un bilan retraite.
-            Pour la complémentaire, le calcul des points et les coefficients de minoration sont
-            détaillés dans{" "}
+            Cette décote ne s'applique qu'à la pension de base du régime général. Les régimes
+            complémentaires (Agirc-Arrco pour les salariés du privé) ont leurs propres règles de
+            minoration, parfois temporaires. Si vous êtes salarié du privé, il faut donc faire deux
+            vérifications, une par pension. Le calcul des points et les coefficients de minoration
+            sont détaillés dans{" "}
             <a href="/guide/retraite-complementaire-agirc-arrco-cadres-calcul">
               notre guide sur la retraite Agirc-Arrco des cadres
             </a>
@@ -145,64 +140,57 @@ export default function GuideSurcoteDecote() {
 
           <h2 id="surcote">Qu'est-ce que la surcote, et comment se calcule-t-elle ?</h2>
           <p>
-            La surcote fonctionne à l'inverse de la décote : si vous continuez à travailler
-            au-delà de l'âge légal de départ ET après avoir déjà validé tous les trimestres
-            requis pour le taux plein, chaque trimestre supplémentaire cotisé majore votre
-            pension de base de {pct(REGIME_GENERAL.surcoteParTrimestre)}.
+            Chaque trimestre cotisé en plus majore votre pension de base
+            de {pct(REGIME_GENERAL.surcoteParTrimestre)}, à deux conditions : vous avez dépassé l'âge
+            légal de départ, et vous avez déjà tous les trimestres requis pour le taux plein.
+            Contrairement à la décote, la surcote n'est pas plafonnée. Elle continue d'augmenter tant
+            que vous travaillez dans ces conditions : {trimestresSurcoteExemple} trimestres de plus
+            représentent une majoration de {pct(surcotePctExemple)}, acquise elle aussi pour toute la
+            retraite.
           </p>
           <p>
-            Contrairement à la décote, la surcote n'est pas plafonnée : chaque trimestre
-            supplémentaire travaillé dans ces conditions continue de majorer la pension, sans
-            limite de durée. Deux conditions cumulatives sont donc nécessaires pour qu'un
-            trimestre travaillé génère de la surcote : avoir dépassé l'âge légal de départ, et
-            avoir déjà atteint le nombre de trimestres requis pour le taux plein. Un trimestre
-            cotisé avant l'âge légal, même si la durée d'assurance est déjà complète, ne génère
-            pas de surcote.
-          </p>
-          <p>
-            C'est un point souvent mal compris : la surcote récompense le report de la
-            liquidation après le taux plein atteint, pas simplement le fait d'avoir « beaucoup »
-            cotisé. Quelqu'un qui a commencé à travailler très jeune et validé tous ses
-            trimestres dès 60 ans peut générer plusieurs trimestres de surcote s'il continue
-            au-delà de l'âge légal, alors que quelqu'un qui n'atteint le taux plein qu'à l'âge
-            légal lui-même ne génère aucune surcote avant d'avoir travaillé au-delà.
+            Un trimestre cotisé avant l'âge légal ne donne pas de surcote, même si votre durée
+            d'assurance est déjà complète. Il ne suffit donc pas d'avoir beaucoup cotisé. Prenez
+            une personne qui a commencé très jeune et validé tous ses trimestres dès 60 ans : elle
+            peut gagner plusieurs trimestres de surcote, mais seulement si elle continue au-delà de
+            l'âge légal. Une autre, qui n'atteint le taux plein qu'à l'âge légal, commencera à en
+            gagner en travaillant après cette date.
           </p>
 
           <h2 id="age-taux-plein">À partir de quel âge la décote disparaît-elle automatiquement ?</h2>
           <p>
-            Quel que soit le nombre de trimestres validés, la décote disparaît automatiquement à
-            partir de {REGIME_GENERAL.ageTauxPleinAutomatique} ans : c'est l'âge du taux plein
-            automatique (parfois appelé « âge d'annulation de la décote »). À partir de cet âge,
-            vous obtenez le taux plein sur votre pension de base même s'il vous manque des
-            trimestres — la décote ne s'applique jamais au-delà.
+            À {REGIME_GENERAL.ageTauxPleinAutomatique} ans, quel que soit le nombre de trimestres
+            validés. C'est l'âge du taux plein automatique, parfois appelé « âge d'annulation de la
+            décote ». À partir de là, votre pension de base est calculée au taux plein même s'il vous
+            manque des trimestres.
           </p>
           <p>
-            Cet âge constitue donc un filet de sécurité : même une carrière incomplète, marquée
-            par des interruptions ou une entrée tardive sur le marché du travail, ne subit jamais
-            de décote au-delà de {REGIME_GENERAL.ageTauxPleinAutomatique} ans. En contrepartie,
-            attendre {REGIME_GENERAL.ageTauxPleinAutomatique} ans pour partir sans décote alors que
-            l'âge légal est atteint plus tôt représente, pour beaucoup, plusieurs années de
-            revenus d'activité ou de transition à couvrir autrement — c'est tout l'arbitrage
-            détaillé plus bas.
+            Cette règle protège les carrières incomplètes, marquées par des interruptions ou une
+            entrée tardive sur le marché du travail. Mais si vous atteignez l'âge légal plus tôt,
+            attendre {REGIME_GENERAL.ageTauxPleinAutomatique} ans suppose souvent de continuer à
+            travailler, ou de vivre sur autre chose, pendant plusieurs années. Avant de choisir cette
+            solution, comparez-la à un départ plus tôt avec une décote, en regardant ce que vous
+            toucheriez au total dans chaque cas et de quoi vous vivriez en attendant.
           </p>
           <div className="note">
             <p>
               Cet âge de {REGIME_GENERAL.ageTauxPleinAutomatique} ans, comme les taux de{" "}
               {pct(REGIME_GENERAL.decoteParTrimestre)} et {pct(REGIME_GENERAL.surcoteParTrimestre)}{" "}
               par trimestre, correspond aux règles du régime général telles que publiées par
-              service-public.fr et info-retraite.fr. Ces paramètres peuvent évoluer par la loi ;
-              vérifiez toujours le chiffre applicable à votre génération sur votre relevé de
-              situation individuelle ou auprès de votre caisse de retraite.
+              service-public.fr et info-retraite.fr. La loi peut les modifier : vérifiez le chiffre
+              applicable à votre génération sur votre relevé de situation individuelle ou auprès de
+              votre caisse de retraite.
             </p>
           </div>
 
-          <h2 id="exemple-chiffre">Quel est l'impact réel sur une pension ? Un exemple chiffré</h2>
+          <h2 id="exemple-chiffre">Un exemple chiffré</h2>
           <p>
-            Avant de continuer : l'exemple qui suit est purement illustratif, construit à partir
-            d'une pension de référence fictive de {euros(ILLUSTRATIF.pensionMensuelleIllustrative)}{" "}
-            par mois, choisie uniquement pour rendre le calcul lisible. Elle ne correspond à
-            aucun cas réel et ne doit pas être prise comme un ordre de grandeur de votre propre
-            pension — seul un relevé de carrière individuel permet ce calcul pour votre situation.
+            Nous partons d'une pension fictive de {euros(ILLUSTRATIF.pensionMensuelleIllustrative)}{" "}
+            par mois à taux plein, choisie pour rendre le calcul lisible. Pour refaire le calcul avec
+            la vôtre, il vous faut votre relevé de carrière et une estimation de votre pension de base
+            au taux plein. Appliquez ensuite {pct(REGIME_GENERAL.decoteParTrimestre)} de moins par
+            trimestre manquant, ou {pct(REGIME_GENERAL.surcoteParTrimestre)} de plus par trimestre
+            travaillé au-delà du taux plein et de l'âge légal.
           </p>
           <div className="table-scroll">
             <table>
@@ -211,7 +199,7 @@ export default function GuideSurcoteDecote() {
                   <th>Situation</th>
                   <th>Trimestres concernés</th>
                   <th>Coefficient appliqué</th>
-                  <th>Pension mensuelle illustrative</th>
+                  <th>Pension mensuelle</th>
                   <th>Écart mensuel</th>
                 </tr>
               </thead>
@@ -248,29 +236,32 @@ export default function GuideSurcoteDecote() {
             </table>
           </div>
           <p>
-            Sur cet exemple illustratif, l'écart mensuel entre la situation décotée et la
-            situation surcotée atteint{" "}
-            {euros(ecartMensuelDecote + ecartMensuelSurcote)} — et cet écart mensuel se répète
-            chaque mois, potentiellement pendant vingt à trente ans de retraite. C'est ce facteur
-            de répétition, plus que le pourcentage lui-même, qui justifie d'anticiper le sujet
-            plutôt que de le découvrir a posteriori. Nous insistons : ces montants ne sont qu'une
-            démonstration du mécanisme de calcul, pas une projection de votre propre pension.
+            Avec {trimestresManquantsExemple} trimestres manquants, la pension
+            perd {euros(ecartMensuelDecote)} par mois. Au plafond de la décote, elle en
+            perd {euros(ecartMensuelDecoteMax)}. Dans l'autre sens, {trimestresSurcoteExemple}{" "}
+            trimestres travaillés après le taux plein
+            ajoutent {euros(ecartMensuelSurcote)} par mois. Le tableau ne porte que sur la pension de
+            base : la complémentaire s'y ajoute, avec ses propres règles.
+          </p>
+          <p>
+            Entre {trimestresManquantsExemple} trimestres manquants et {trimestresSurcoteExemple}{" "}
+            trimestres en plus, l'écart atteint{" "}
+            {euros(ecartMensuelDecote + ecartMensuelSurcote)} par mois. Les pourcentages paraissent
+            petits, mais cette différence se répète chaque mois, potentiellement pendant vingt à
+            trente ans de retraite.
           </p>
 
           <h2 id="eviter-decote">Comment éviter ou limiter la décote ?</h2>
           <p>
-            Trois leviers concrets permettent d'agir sur une décote anticipée, à des horizons de
-            temps différents.
+            Vous avez trois solutions, à envisager dans cet ordre.
           </p>
           <p>
-            <strong>Vérifier son relevé de carrière tôt.</strong> C'est le point de départ de
-            tout le reste : un relevé de situation individuelle demandé à 50 ou 55 ans, plutôt
-            qu'à 61 ou 62 ans, laisse le temps de corriger des anomalies (trimestres de stage non
-            reportés, période d'apprentissage mal comptabilisée, erreur d'employeur) et de
-            construire une stratégie sur plusieurs années. Découvrir un manque de trimestres à
-            deux ans du départ souhaité laisse beaucoup moins d'options. La marche à suivre — où
-            trouver le relevé, quelles périodes contrôler en priorité, comment faire rectifier une
-            anomalie sur justificatifs — est détaillée dans{" "}
+            <strong>Vérifier son relevé de carrière tôt.</strong> Demandez votre relevé de situation
+            individuelle à 50 ou 55 ans plutôt qu'à 61 ou 62. Vous aurez le temps de faire corriger
+            les anomalies (trimestres de stage non reportés, période d'apprentissage mal
+            comptabilisée, erreur d'employeur) et de vous organiser sur plusieurs années. Où trouver
+            le relevé, quelles périodes contrôler en priorité, comment faire rectifier une anomalie
+            sur justificatifs : tout est dans{" "}
             <a href="/guide/verifier-releve-de-carriere-retraite">
               notre guide sur la vérification du relevé de carrière
             </a>
@@ -279,88 +270,77 @@ export default function GuideSurcoteDecote() {
           <p>
             <strong>Racheter des trimestres manquants.</strong> Le rachat de trimestres (verser
             une somme pour valider des trimestres au titre d'années d'études supérieures ou
-            d'années incomplètes) est un des rares leviers directs pour combler un écart identifié
-            avant la décote. Son coût varie fortement selon l'âge au moment du rachat et l'option
-            choisie ; nous détaillons ce calcul dans notre guide dédié sur{" "}
-            <a href="/guide/combien-coute-rachat-trimestres-retraite">le coût du rachat de trimestres</a>,
-            qui permet de comparer ce coût au gain de pension évité par l'absence de décote.
+            d'années incomplètes) est l'un des rares moyens directs de combler un manque avant le
+            départ. Son coût varie fortement selon l'âge au moment du rachat et l'option
+            choisie. Notre guide sur{" "}
+            <a href="/guide/combien-coute-rachat-trimestres-retraite">le coût du rachat de trimestres</a>{" "}
+            montre comment le comparer à la perte de pension que vous évitez.
           </p>
           <p>
             <strong>Décaler la date de départ.</strong> Travailler quelques trimestres de plus
-            avant de liquider réduit mécaniquement, voire annule, l'écart à la durée requise. Ce
-            levier n'a pas de coût financier direct au sens du rachat, mais un coût en temps de
-            vie active — c'est précisément l'objet de l'arbitrage traité juste après, qui vaut
-            aussi bien pour sortir d'une décote que pour entrer en surcote.
+            avant de demander sa pension réduit l'écart à la durée requise, et peut l'annuler. Vous
+            n'avez rien à payer, contrairement au rachat, mais vous partez plus tard. La même solution
+            sert à sortir d'une décote puis, une fois le taux plein atteint, à obtenir une surcote.
           </p>
           <p>
-            Ces trois leviers ne sont pas exclusifs : un rachat partiel combiné à un report de
-            quelques mois peut suffire à passer d'une décote significative à une pension à taux
-            plein, sans attendre l'âge du taux plein automatique.
+            On peut combiner les trois. Un rachat partiel et un report de quelques mois peuvent
+            suffire à passer d'une décote significative à une pension à taux plein, sans attendre
+            l'âge du taux plein automatique.
           </p>
 
-          <h2 id="viser-surcote">Faut-il viser la surcote ? Le calcul coût-bénéfice</h2>
+          <h2 id="viser-surcote">Faut-il viser la surcote ?</h2>
           <p>
-            Une fois le taux plein atteint, la question s'inverse : faut-il liquider
-            immédiatement, ou continuer pour engranger de la surcote ? Il n'y a pas de réponse
-            universelle — notre analyse est qu'il s'agit d'un arbitrage personnel, pas d'une
-            règle générale à appliquer systématiquement.
+            Une fois le taux plein atteint, vous pouvez demander votre pension tout de suite ou
+            continuer à travailler pour l'augmenter. Le gain se calcule facilement :{" "}
+            {pct(REGIME_GENERAL.surcoteParTrimestre)}{" "}
+            de plus par trimestre travaillé, sans plafond, à vie. Sur plusieurs années de retraite,
+            le total peut devenir important, comme le montre l'exemple plus haut.
           </p>
           <p>
-            Le côté « gain » est clair et se calcule facilement : {pct(REGIME_GENERAL.surcoteParTrimestre)}{" "}
-            de plus par trimestre travaillé, sans plafond, appliqués à vie sur la pension. Sur
-            plusieurs années de retraite, ce gain cumulé peut être substantiel, comme le montre
-            l'exemple chiffré plus haut.
+            En face, chaque trimestre travaillé en plus est un trimestre de retraite en moins. Votre
+            santé, vos proches et votre envie de profiter de votre temps comptent autant que le
+            pourcentage. Regardez aussi ce que vous toucherez pendant ces mois-là : les revenus
+            d'activité sont souvent proches de la pension que vous auriez perçue en partant, voire
+            supérieurs, mais ils ne supportent ni les mêmes impôts ni les mêmes cotisations.
           </p>
           <p>
-            Le côté « coût » est moins souvent chiffré, mais tout aussi réel : chaque trimestre
-            travaillé en plus est un trimestre de retraite en moins, à un âge où la santé, la
-            disponibilité pour les proches ou simplement l'envie de profiter du temps libre pèsent
-            différemment selon les personnes. Il y a aussi un coût d'opportunité financier parfois
-            négligé : les revenus d'activité pendant cette période sont souvent proches, voire
-            supérieurs, à la pension qui serait perçue en cas de départ immédiat — mais ils sont
-            fiscalisés et cotisés différemment, et ne remplacent pas le confort d'un temps
-            entièrement disponible.
-          </p>
-          <p>
-            Un paramètre à connaître si vous envisagez de continuer une activité après le taux
-            plein sans forcément viser la surcote au sens strict : le cumul emploi-retraite
-            (poursuivre ou reprendre une activité tout en percevant sa pension) n'est possible
-            sans aucun plafond de revenu qu'après avoir atteint le taux plein — c'est-à-dire
+            Il existe une autre possibilité : demander sa pension et continuer à travailler. Ce cumul
+            emploi-retraite n'est possible sans aucun plafond de revenu qu'après avoir atteint le
+            taux plein, c'est-à-dire
             après avoir soit réuni la durée d'assurance requise, soit atteint l'âge du taux plein
-            automatique, soit généré de la surcote. Avant le taux plein, le cumul reste possible
-            mais plafonné. Les deux mécanismes — éviter la décote et accéder au cumul sans plafond
-            — sont donc liés ; notre guide sur{" "}
-            <a href="/guide/cumul-emploi-retraite-comment-ca-marche">le cumul emploi-retraite</a>{" "}
-            détaille ce fonctionnement. Et si l'idée est de réduire son activité avant d'avoir
-            demandé sa retraite, c'est un autre dispositif qui s'applique : notre comparaison{" "}
+            automatique, soit généré de la surcote. Avant le taux plein, il reste possible
+            mais plafonné. Voyez notre guide sur{" "}
+            <a href="/guide/cumul-emploi-retraite-comment-ca-marche">le cumul emploi-retraite</a>.
+            Si vous préférez réduire votre activité avant d'avoir demandé votre retraite, un autre
+            dispositif s'applique : notre comparaison{" "}
             <a href="/guide/retraite-progressive-ou-cumul-emploi-retraite">
               retraite progressive ou cumul emploi-retraite
             </a>{" "}
             montre ce qui les distingue.
           </p>
           <p>
-            Notre recommandation, si l'on peut en formuler une : faites le calcul avec vos propres
-            chiffres — nombre de trimestres de surcote envisageables, pension de base réelle,
-            horizon de vie estimé — avant de décider, plutôt que de vous fier à une intuition sur
-            « travailler plus rapporte forcément plus ». C'est exactement le type de calcul que
-            nous effectuons lors d'un bilan retraite.
+            Travailler plus longtemps ne rapporte pas forcément plus. Avant de décider, faites le
+            calcul avec votre pension de base réelle, le nombre de trimestres que vous êtes prêt à
+            ajouter et la durée de retraite que vous envisagez. Plus cette durée est longue, plus la
+            surcote a le temps de compenser les mois de pension auxquels vous avez renoncé en
+            restant au travail. Si elle est courte, partir dès le taux plein est souvent le choix le
+            plus raisonnable. Nous pouvons faire ce calcul avec vous lors
+            d'un bilan retraite.
           </p>
 
           <h2 id="faq">Questions fréquentes</h2>
           <h3>La décote s'applique-t-elle aussi aux régimes complémentaires (Agirc-Arrco) ?</h3>
           <p>
-            Les régimes complémentaires appliquent des règles de minoration qui leur sont propres,
-            distinctes de celles du régime général présentées ici, et parfois temporaires plutôt
-            que définitives. Ce point mérite d'être vérifié spécifiquement pour votre situation,
-            au-delà du cadre de cet article centré sur le régime général.
+            Non, pas celle qui est décrite ici. Les régimes complémentaires ont leurs propres règles
+            de minoration, parfois temporaires et non définitives. Vérifiez celles de votre caisse
+            complémentaire en plus de celles du régime général.
           </p>
           <h3>Peut-on cumuler décote et surcote sur une même carrière ?</h3>
           <p>
-            Non, au sens où une même liquidation ne peut pas être à la fois décotée et surcotée :
-            soit la durée d'assurance et l'âge de départ génèrent une décote, soit ils permettent
-            une surcote, soit ni l'un ni l'autre (départ pile à taux plein, sans trimestre
-            supplémentaire). Le calcul se fait au moment de la liquidation, sur la situation
-            constatée à cette date précise.
+            Non. Selon votre durée d'assurance et votre âge au départ, votre pension est minorée,
+            majorée, ou ni l'un ni l'autre si vous partez pile au taux plein, sans trimestre
+            supplémentaire. Le calcul se fait une fois, sur votre situation à la date où la pension
+            est liquidée.
           </p>
           <h3>La décote et la surcote s'appliquent-elles au montant brut ou net de la pension ?</h3>
           <p>
@@ -372,8 +352,8 @@ export default function GuideSurcoteDecote() {
           <p>
             En principe oui, selon l'option choisie lors du rachat : un trimestre racheté au
             titre du taux compte dans le calcul de la durée d'assurance, ce qui réduit d'autant
-            le nombre de trimestres manquants retenus pour la décote. Le coût de ce rachat doit néanmoins être comparé au
-            gain de pension obtenu — voir notre guide dédié sur{" "}
+            le nombre de trimestres manquants retenus pour la décote. Comparez quand même le prix au
+            gain de pension, avec notre guide sur{" "}
             <a href="/guide/combien-coute-rachat-trimestres-retraite">le coût du rachat de trimestres</a>.
           </p>
           <h3>La décote est-elle définitive, ou peut-elle être corrigée après la liquidation ?</h3>
@@ -381,74 +361,59 @@ export default function GuideSurcoteDecote() {
             Le coefficient de décote (ou de surcote) est en principe fixé définitivement au
             moment de la liquidation de la pension de base et ne se recalcule pas ensuite, sauf
             cas particuliers de révision liés à une erreur ou à un droit non pris en compte à
-            tort. C'est une raison supplémentaire de vérifier sa situation avant de liquider,
-            plutôt qu'après.
+            tort. Vérifiez donc votre relevé avant de demander votre pension.
           </p>
           <h3>Les indépendants et les fonctionnaires sont-ils soumis aux mêmes règles de décote et de surcote ?</h3>
           <p>
-            Le principe général — minoration en cas de trimestres manquants, majoration en cas de
-            trimestres travaillés au-delà du taux plein — se retrouve dans plusieurs régimes,
-            mais les paramètres précis (taux, plafonds, âges de référence) peuvent différer selon
-            le régime d'affiliation. Les indépendants relèvent, pour leur retraite de base, de
-            règles proches du régime général ; notre guide sur{" "}
-            <a href="/guide/retraite-independants-per-ou-madelin">la retraite des indépendants</a>{" "}
-            aborde leurs spécificités de préparation. Les fonctionnaires, eux, relèvent d'un
-            régime distinct détaillé dans notre guide sur{" "}
+            Le principe se retrouve dans plusieurs régimes, mais les taux, les plafonds et les âges
+            de référence peuvent différer. Les indépendants relèvent, pour leur retraite de base, de
+            règles proches du régime général (voir{" "}
+            <a href="/guide/retraite-independants-per-ou-madelin">la retraite des indépendants</a>).
+            Les fonctionnaires ont un régime distinct, présenté dans notre guide sur{" "}
             <a href="/guide/retraite-fonctionnaires-completer">compléter sa retraite de fonctionnaire</a>.
           </p>
           <h3>À quel âge dois-je commencer à me préoccuper de la décote ou de la surcote ?</h3>
           <p>
-            Il n'y a pas d'âge trop tôt pour vérifier son relevé de carrière, mais en pratique,
-            un premier contrôle sérieux entre 50 et 55 ans laisse le temps d'agir — racheter des
-            trimestres, corriger une anomalie, ou simplement ajuster son projet de date de départ
-            — avant que les options ne se réduisent à l'approche de l'âge légal.
+            Faites un premier contrôle sérieux entre 50 et 55 ans, ou avant si vous le pouvez. Il vous
+            restera le temps de corriger une anomalie, de racheter des trimestres ou de changer votre
+            date de départ. À l'approche de l'âge légal, ces possibilités se réduisent.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Ce que vous pouvez faire dès maintenant</h2>
           <p>
-            La décote et la surcote ne sont ni des sanctions ni des récompenses au sens moral du
-            terme : ce sont deux faces d'un même coefficient de calcul, entièrement prévisibles
-            à partir du moment où l'on connaît sa durée d'assurance et son âge de départ envisagé.
-            La décote retire jusqu'à {pct(decoteMaximalePct)} de la pension de base pour un
-            départ trop précoce au regard des trimestres validés ; la surcote ajoute{" "}
-            {pct(REGIME_GENERAL.surcoteParTrimestre)} par trimestre pour un départ différé après
-            le taux plein, sans limite. Entre les deux se joue un écart qui, une fois répété
-            chaque mois sur toute la durée de la retraite, dépasse largement l'intuition qu'on
-            s'en fait au premier abord.
+            Téléchargez votre relevé de carrière et comptez vos trimestres. Comparez le total à la
+            durée requise pour votre année de naissance, puis à l'âge auquel vous voulez partir. Vous
+            saurez alors si vous risquez une décote de {pct(REGIME_GENERAL.decoteParTrimestre)} par
+            trimestre manquant, ou si vous pouvez prétendre à une surcote.
           </p>
           <p>
-            Ce qui distingue une décote subie d'une décote évitée, ou une surcote maximisée d'une
-            surcote laissée de côté, c'est presque toujours le moment où l'on s'est penché sur la
-            question : un relevé de carrière vérifié à 52 ans laisse des options qu'un relevé
-            découvert à 61 ans ne laisse plus. Le rachat de trimestres, le report de quelques
-            mois, ou au contraire un départ dès le taux plein atteint sans chercher la surcote à
-            tout prix, sont trois réponses légitimes selon les situations — aucune n'est
-            supérieure dans l'absolu. C'est aussi ce qui relie ce sujet à des choix voisins : le{" "}
-            <a href="/guide/cumul-emploi-retraite-comment-ca-marche">cumul emploi-retraite</a>{" "}
-            une fois le taux plein atteint, ou la question plus large de{" "}
-            <a href="/guide/combien-faut-il-epargner-pour-la-retraite">combien épargner pour la retraite</a>{" "}
-            en complément d'une pension qui, elle, dépend de ces règles de calcul.
+            À 52 ans, vous pouvez
+            encore choisir entre racheter, partir un peu plus tard ou accepter une décote que vous
+            aurez chiffrée. À 61 ans, une partie de ces possibilités a disparu. Et si vous avez déjà
+            le taux plein, rien ne vous oblige à chercher la surcote : partir tout de suite est
+            aussi un bon choix si votre pension vous suffit. Vous pouvez également la percevoir tout en
+            gardant une activité, grâce au{" "}
+            <a href="/guide/cumul-emploi-retraite-comment-ca-marche">cumul emploi-retraite</a>.
           </p>
           <p>
-            Pour mesurer l'effet de ces coefficients sur votre taux de remplacement, le{" "}
+            Si elle ne suffit pas, il faut regarder du côté de l'épargne. Le{" "}
             <a href="/simulateur-retraite">simulateur de retraite</a> donne un premier ordre de
-            grandeur. Compléter la pension de base par une{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> est l'une des
-            options étudiées dans nos espaces <a href="/salaries">salariés</a>,{" "}
+            grandeur de ce que votre pension remplacera, et notre guide explique{" "}
+            <a href="/guide/combien-faut-il-epargner-pour-la-retraite">combien épargner pour la retraite</a>.
+            La <a href="/retraite-par-capitalisation">retraite par capitalisation</a> est aussi
+            présentée par métier : <a href="/salaries">salariés</a>,{" "}
             <a href="/independants">indépendants</a> et{" "}
-            <a href="/professions-liberales">professions libérales</a> : tout placement comporte
-            un risque de perte en capital et aucun rendement n'est garanti.
+            <a href="/professions-liberales">professions libérales</a>. Tout placement comporte un
+            risque de perte en capital et aucun rendement n'est garanti.
           </p>
           <div className="note">
             <p>
               Cette analyse décrit les règles de calcul du régime général telles que publiées par
               service-public.fr et info-retraite.fr ; elle ne constitue pas un conseil
-              personnalisé et ne remplace pas un relevé de situation individuelle. Les exemples
-              chiffrés de cet article sont purement illustratifs et pédagogiques, construits à
-              partir d'une pension de référence fictive : ils ne préjugent en rien du montant de
-              votre propre pension. Pour un calcul appliqué à votre carrière réelle, un{" "}
-              <a href="/bilan-retraite">bilan retraite gratuit</a> permet de reprendre votre
-              relevé de carrière et de chiffrer précisément vos options.
+              personnalisé et ne remplace pas un relevé de situation individuelle. Pour un calcul
+              sur votre carrière réelle, un{" "}
+              <a href="/bilan-retraite">bilan retraite gratuit</a> permet de reprendre votre relevé
+              et de chiffrer vos options.
             </p>
           </div>
           <h2 id="lire-aussi">Pour aller plus loin</h2>
@@ -462,7 +427,7 @@ export default function GuideSurcoteDecote() {
         </div>
       </section>
       <CtaBanner
-        title="Vérifiez l'impact de la décote ou de la surcote sur votre propre pension"
+        title="Décote ou surcote : calculons l'effet sur votre pension"
         button="Demander mon bilan retraite gratuit"
         to="/bilan-retraite"
       />

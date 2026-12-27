@@ -8,8 +8,8 @@ export default function MentionsLegales() {
 
         <p>
           Éditeur : EXP Capital, SASU au capital de 1 000 €, immatriculée au RCS de Versailles
-          sous le n° 987 986 247, siège social 25 bis rue de la Côte, 78220 Viroflay. Inscrite à
-          l'ORIAS sous le n° 25005915 (<a href="https://www.orias.fr" target="_blank" rel="noopener noreferrer">www.orias.fr</a>).
+          sous le n° 987 986 247, siège social 25 bis rue de la Côte, 78220 Viroflay. Mandataire
+          d'intermédiaire d'assurance inscrit à l'ORIAS sous le n° 25005915 (<a href="https://www.orias.fr" target="_blank" rel="noopener noreferrer">www.orias.fr</a>).
           Directeur de la publication : Alexandre Pollet.
           <br />
           Contact : <Link to="/contact">page contact</Link> ou téléphone au{" "}

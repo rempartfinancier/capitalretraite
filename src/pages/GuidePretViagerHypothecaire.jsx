@@ -66,11 +66,11 @@ export default function GuidePretViagerHypothecaire() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide de décision · Immobilier et décumulation</span>
+          <span className="eyebrow">Immobilier</span>
           <h1>Prêt viager hypothécaire ou viager : que choisir pour sa retraite ?</h1>
           <p className="sub">
-            Conditions, montant avancé, intérêts capitalisés, remboursement au décès, frais,
-            et comparaison avec la vente en viager. Mis à jour en {maj}.
+            Combien le prêteur avance, ce que devient la dette, ce qui se passe au décès, et ce qui
+            change si vous vendez en viager. Mis à jour en {maj}.
           </p>
         </div>
       </section>
@@ -84,18 +84,19 @@ export default function GuidePretViagerHypothecaire() {
               qu'une partie de la valeur (de {P.fourchettePretPctMin} % à {P.fourchettePretPctMax} %
               selon justice.fr). Mais les intérêts se capitalisent : dans l'exemple de cette page,
               {" "}{euros(pret)} empruntés pendant {P.dureeAnnees} ans à {pct1(P.tauxAnnuelCapitalise)}{" "}
-              deviennent {euros(detteFinale)}, soit {pct1(detteSurValeur)} de la valeur du bien. La
-              vente en viager, elle, transfère la propriété contre bouquet et rente. Ce guide
-              ne constitue pas un conseil personnalisé.
+              deviennent {euros(detteFinale)}, soit {pct1(detteSurValeur)} de la valeur du bien. En
+              viager, vous vendez : la propriété passe à l'acheteur contre un bouquet et une rente.
+              Ce guide ne constitue pas un conseil personnalisé.
             </p>
           </div>
 
           <p>
             Prenons Jeanne, 75 ans, veuve, propriétaire d'une maison de {euros(P.valeurBien)} sans
             crédit en cours. Sa pension couvre ses dépenses courantes, mais pas les travaux à
-            venir ni une éventuelle aide à domicile. Elle ne veut pas quitter sa maison. Les
-            enfants évoquent un « viager » ; la banque, un « prêt viager hypothécaire ». Profil
-            composite, sans lien avec un cas réel : les deux solutions sont très différentes.
+            venir ni une éventuelle aide à domicile. Elle ne veut pas quitter sa maison. Ses
+            enfants lui parlent de « viager », sa banque de « prêt viager hypothécaire ». Les mots se
+            ressemblent, mais dans un cas elle vend sa maison, dans l'autre elle emprunte. (Jeanne
+            est un personnage fictif.)
           </p>
 
           <div className="sommaire">
@@ -107,11 +108,11 @@ export default function GuidePretViagerHypothecaire() {
               <li><a href="#couts">Quels frais et quels coûts ?</a></li>
               <li><a href="#exemple">Exemple chiffré : ce que devient la dette</a></li>
               <li><a href="#viager">Prêt viager hypothécaire ou vente en viager ?</a></li>
-              <li><a href="#alternatives">Quelles alternatives avant de s'engager ?</a></li>
-              <li><a href="#risques">Quels risques en clair ?</a></li>
+              <li><a href="#alternatives">Les autres solutions à regarder avant</a></li>
+              <li><a href="#risques">Les risques</a></li>
               <li><a href="#tableau">Quand ça peut valoir le coup, quand l'éviter</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Notre avis</a></li>
               <li><a href="#lire-aussi">Pour aller plus loin</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
@@ -122,14 +123,13 @@ export default function GuidePretViagerHypothecaire() {
             C'est un crédit garanti par une hypothèque sur un logement d'habitation dont vous êtes
             propriétaire. Dans sa version « classique », vous ne remboursez rien de votre vivant :
             capital et intérêts sont dus au décès ou à la vente du bien. Les intérêts s'accumulent
-            pendant toute la durée du prêt, ce qui fait grossir la dette chaque année. Il existe
-            deux autres formes : avec paiement périodique des intérêts (le capital est dû à la
-            fin) et l'avance mutation, plus spécifique, détaillée dans la fiche officielle.
+            et la dette grossit chaque année. Il existe deux autres formes : le prêt avec paiement
+            périodique des intérêts (le capital est dû à la fin) et l'avance mutation, plus
+            particulière, détaillée dans la fiche officielle.
           </p>
           <p>
-            Vous restez propriétaire et occupant : pas de déménagement, pas de transfert de
-            propriété. En contrepartie, le bien reste hypothéqué, et vos héritiers devront, au décès,
-            rembourser la dette ou laisser vendre le bien pour la solder. Si la vente ne couvre pas
+            Vous restez chez vous, et la maison reste à vous. Mais elle est hypothéquée : à votre
+            décès, vos héritiers devront rembourser la dette ou laisser vendre le bien pour la solder. Si la vente ne couvre pas
             la dette, ils n'ont pas à payer la différence : selon justice.fr, leur responsabilité est
             limitée à la valeur du bien hypothéqué, et aucun autre bien ne peut être saisi. Ce produit n'est aujourd'hui
             proposé que par quelques établissements spécialisés.
@@ -148,8 +148,8 @@ export default function GuidePretViagerHypothecaire() {
             </li>
             <li>
               <strong>Un montant plafonné par la valeur du bien.</strong> Il dépend de la valeur
-              estimée par un expert (à vos frais), de votre âge et de votre sexe, par le calcul de la
-              durée probable du prêt. Le prêt varie en général de {P.fourchettePretPctMin} % à{" "}
+              estimée par un expert (à vos frais), ainsi que de votre âge et de votre sexe, qui
+              servent à estimer la durée probable du prêt. Le prêt varie en général de {P.fourchettePretPctMin} % à{" "}
               {P.fourchettePretPctMax} % de la valeur ; plus on est âgé, plus la part avancée est élevée.
             </li>
             <li>
@@ -164,8 +164,8 @@ export default function GuidePretViagerHypothecaire() {
           <h2 id="etapes">Comment faire la demande : les étapes</h2>
           <ol>
             <li>
-              <strong>Informez et associez vos proches.</strong> Le prêt grève la future succession :
-              parlez-en à vos enfants et héritiers avant de signer.
+              <strong>Parlez-en à vos proches.</strong> Le prêt réduira votre succession : vos enfants
+              et héritiers doivent le savoir avant que vous signiez.
             </li>
             <li>
               <strong>Faites estimer le bien.</strong> L'expert est choisi avec le prêteur ; les frais
@@ -265,15 +265,15 @@ export default function GuidePretViagerHypothecaire() {
             </li>
           </ol>
           <p>
-            La même somme reçue en vendant puis en louant donne un autre tableau. Hypothèses : vente à{" "}
+            Et si Jeanne vendait pour louer ? Hypothèses : vente à{" "}
             {euros(P.valeurBien)} avec {pct1(V4_VENTE_RP.fraisAgenceVentePct)} de frais d'agence
             ({euros(fraisVente)}), capital de {euros(capitalVente)}, location d'un logement équivalent à{" "}
             {euros(P.loyerMensuelAlternative)} par mois, soit {euros(loyerAnnuel)} par an, sans
-            hausse de loyer ni rendement du capital (exercice volontairement simple). Au bout de{" "}
+            hausse de loyer ni rendement du capital. Au bout de{" "}
             {P.dureeAnnees} ans : {euros(capitalVente)} − {euros(loyersCumules)} de loyers ={" "}
-            <strong>{euros(capitalApresLoyers)}</strong>. Ce n'est pas un classement : on compare
-            deux arbitrages (rester et s'endetter, ou vendre et louer), sans compter les
-            rendements du capital, l'évolution des loyers, ni celle du prix de l'immobilier.
+            <strong>{euros(capitalApresLoyers)}</strong>. N'en déduisez pas que vendre est toujours
+            préférable : dans le premier cas, Jeanne est restée chez elle, et le calcul ignore la
+            hausse des loyers, le rendement du capital et l'évolution des prix de l'immobilier.
           </p>
 
           <h2 id="viager">Prêt viager hypothécaire ou vente en viager ?</h2>
@@ -343,19 +343,19 @@ export default function GuidePretViagerHypothecaire() {
             <a href="/guide/fiscalite-rente-viagere-titre-onereux">fiscalité de la rente viagère à titre onéreux</a>.
             L'exonération de plus-value suppose que le logement soit votre résidence principale au
             jour de la vente ; elle reste applicable si vous ne cédez que la nue-propriété en
-            gardant l'usufruit (BOFiP, BOI-RFPI-PVI-10-40-10, § 90). Le viager ne se compare donc pas qu'en euros : on renonce
-            à la propriété et à toute revalorisation du bien, définitivement, alors que le prêt
-            laisse la propriété mais endette.
+            gardant l'usufruit (BOFiP, BOI-RFPI-PVI-10-40-10, § 90).
           </p>
           <p>
-            Pour une vue d'ensemble de ces options, voir{" "}
+            En viager, vous renoncez définitivement à la maison et à toute hausse de sa valeur. Avec
+            le prêt, vous la gardez, mais vous vous endettez. Les autres façons de tirer un revenu
+            d'un bien sont dans{" "}
             <a href="/guide/immobilier-a-la-retraite-revenus-transmission">
               immobilier à la retraite : revenus et transmission
             </a>
             .
           </p>
 
-          <h2 id="alternatives">Quelles alternatives avant de s'engager ?</h2>
+          <h2 id="alternatives">Les autres solutions à regarder avant</h2>
           <ul>
             <li>
               <strong>Vendre et louer, ou vendre et racheter plus petit</strong> : voir{" "}
@@ -365,10 +365,10 @@ export default function GuidePretViagerHypothecaire() {
               .
             </li>
             <li>
-              <strong>Mobiliser l'épargne existante</strong> : rachats programmés sur une
-              assurance-vie (<a href="/guide/rachats-programmes-assurance-vie-retraite">rachats programmés</a>),
-              sortie du PER (<a href="/guide/liquider-son-per-a-la-retraite-demarche">liquider son PER</a>),
-              ou <a href="/guide/ordre-de-decaissement-retraite">ordre de décaissement</a> des enveloppes.
+              <strong>Puiser d'abord dans votre épargne</strong> : par des{" "}
+              <a href="/guide/rachats-programmes-assurance-vie-retraite">rachats programmés</a> sur une
+              assurance-vie, ou en sortant l'argent du PER (<a href="/guide/liquider-son-per-a-la-retraite-demarche">liquider son PER</a>).
+              L'<a href="/guide/ordre-de-decaissement-retraite">ordre de décaissement</a> compte aussi.
             </li>
             <li>
               <strong>Louer une partie du logement</strong> ou en céder la nue-propriété :{" "}
@@ -379,12 +379,12 @@ export default function GuidePretViagerHypothecaire() {
               progressive ou le cumul emploi-retraite</a>.
             </li>
             <li>
-              <strong>Faire les comptes des aides</strong> existantes (travaux, perte d'autonomie)
+              <strong>Chercher les aides</strong> auxquelles vous avez droit (travaux, perte d'autonomie)
               avant d'emprunter : renseignez-vous auprès de votre mairie ou de votre caisse de retraite.
             </li>
           </ul>
 
-          <h2 id="risques">Quels risques en clair ?</h2>
+          <h2 id="risques">Les risques</h2>
           <ul>
             <li>
               <strong>La dette grossit vite.</strong> Avec la capitalisation, elle double à peu près en{" "}
@@ -397,19 +397,18 @@ export default function GuidePretViagerHypothecaire() {
               toutefois limité à la valeur du bien.
             </li>
             <li>
-              <strong>Le prix du bien peut baisser</strong>, tandis que la dette, elle, continue de
-              monter.
+              <strong>Le prix du bien peut baisser</strong>, tandis que la dette continue de monter.
             </li>
             <li>
-              <strong>La flexibilité est limitée</strong> : accord du prêteur pour louer, entretien
-              obligatoire, indemnités en cas de remboursement anticipé.
+              <strong>Vous n'êtes plus tout à fait libre</strong> : accord du prêteur pour louer,
+              entretien obligatoire, indemnités en cas de remboursement anticipé.
             </li>
             <li>
-              <strong>Peu de prêteurs</strong> : la concurrence est faible, la comparaison difficile.
+              <strong>Il y a peu de prêteurs</strong> : la concurrence est faible, la comparaison difficile.
             </li>
             <li>
               <strong>Le viager est définitif</strong> : on ne revient pas sur la vente, même si le
-              bien prend de la valeur ou si l'on décède tôt (ou tard) par rapport à la table.
+              bien prend de la valeur ou si l'on décède bien plus tôt que prévu.
             </li>
           </ul>
 
@@ -418,7 +417,7 @@ export default function GuidePretViagerHypothecaire() {
             <table>
               <thead>
                 <tr>
-                  <th>Piste de réflexion</th>
+                  <th>Solution</th>
                   <th>Peut avoir du sens si…</th>
                   <th>À éviter si…</th>
                 </tr>
@@ -482,9 +481,9 @@ export default function GuidePretViagerHypothecaire() {
           </p>
           <h3>Un prêt viager hypothécaire est-il imposable ?</h3>
           <p>
-            Les sommes reçues sont un crédit, pas un revenu : en principe, pas d'impôt sur le
-            revenu à ce titre. La dette vient en déduction de l'actif successoral ; le détail relève
-            d'un notaire.
+            En principe, non : les sommes reçues sont un crédit, elles ne sont donc pas soumises à
+            l'impôt sur le revenu. La dette vient en déduction de l'actif successoral ; demandez le
+            détail à un notaire.
           </p>
           <h3>Quelle différence entre prêt viager hypothécaire et viager ?</h3>
           <p>
@@ -500,33 +499,33 @@ export default function GuidePretViagerHypothecaire() {
           </p>
           <h3>Vaut-il mieux un prêt viager hypothécaire ou vendre ?</h3>
           <p>
-            Il n'y a pas de réponse générale : cela dépend de l'attachement au logement, de la
-            volonté de transmettre et des autres ressources. Chiffrez les deux scénarios sur
-            plusieurs durées avant de décider.
+            Si vous tenez à rester chez vous et que transmettre la maison n'est pas une priorité, le
+            prêt peut se défendre. Si le logement est trop grand, si vous voulez laisser quelque chose
+            à vos enfants ou si vous avez d'autres ressources, regardez d'abord la vente ou votre
+            épargne. Chiffrez les deux scénarios sur plusieurs durées avant de décider.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Notre avis</h2>
           <p>
-            Le prêt viager hypothécaire est une solution de liquidité, pas un placement : il rend
-            possible de rester chez soi, au prix d'une dette qui grossit. Dans l'exemple, la dette
-            atteint {pct1(detteSurValeur)} de la valeur du bien en {P.dureeAnnees} ans, ce qui
-            pèse sur la succession. Le viager transfère le bien, ce que le prêt évite, mais il
-            est définitif. Dans les deux cas, le point de départ est la même question : de quel
-            revenu, ou de quelle somme, avez-vous réellement besoin, et pour combien de temps ?
+            Le prêt viager hypothécaire coûte cher : dans l'exemple, la dette
+            atteint {pct1(detteSurValeur)} de la valeur du bien en {P.dureeAnnees} ans. Nous le
+            réserverions à ceux qui veulent à tout prix rester chez eux, ont un besoin ponctuel et ont
+            déjà utilisé leurs autres ressources. Le viager convient mieux à qui cherche une rente à
+            vie et n'a pas d'enfants à protéger. Avant de choisir, chiffrez la somme ou le revenu dont
+            vous avez besoin, et pour combien de temps.
           </p>
           <p>
-            Notre <a href="/simulateur-retraite">simulateur de retraite</a> donne un premier ordre de
-            grandeur de pension ; le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à poser le cadre
-            général avant d'engager le bien qui constitue souvent l'essentiel du patrimoine. Selon
-            votre statut, les espaces <a href="/salaries">salariés</a>,{" "}
+            Pour estimer votre pension, utilisez notre{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a>. Vous pouvez aussi nous en
+            parler lors d'un <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>, avant
+            d'engager une maison qui représente souvent la plus grande part du patrimoine. Les règles
+            de pension propres à chaque métier sont dans les espaces <a href="/salaries">salariés</a>,{" "}
             <a href="/independants">indépendants</a> et{" "}
-            <a href="/professions-liberales">professions libérales</a> détaillent les
-            régimes de retraite concernés, et la page{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> rappelle
-            comment une épargne constituée en amont (assurance-vie, PER) peut éviter de recourir
-            au logement, sans garantie de résultat : ces supports comportent un risque de perte
-            en capital pour les unités de compte.
+            <a href="/professions-liberales">professions libérales</a>. Si la retraite est encore
+            loin, la page{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> explique comment
+            une épargne constituée assez tôt (assurance-vie, PER) peut éviter de toucher au logement,
+            avec un risque de perte en capital sur les unités de compte.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
@@ -552,11 +551,10 @@ export default function GuidePretViagerHypothecaire() {
 
           <div className="note">
             <p>
-              Cette analyse est générale et ne constitue pas un conseil personnalisé : elle se
-              limite à une piste de réflexion à examiner cas par cas, avec un notaire. Les
-              règles citées sont celles publiées en {maj} et peuvent évoluer ; les taux et montants
-              varient selon les prêteurs. Les exemples chiffrés sont des illustrations composites,
-              sans lien avec une offre réelle, qui ne préjugent pas des conditions que vous
+              Cette analyse est générale et ne constitue pas un conseil personnalisé : examinez
+              votre cas avec un notaire. Les règles citées sont celles publiées en {maj} et peuvent
+              évoluer ; les taux et montants varient selon les prêteurs. Les exemples chiffrés sont
+              fictifs, sans lien avec une offre réelle, et ne préjugent pas des conditions que vous
               obtiendrez. Un prêt garanti par votre logement vous expose à la perte de ce bien en cas de
               défaut des obligations prévues au contrat ; les prix de l'immobilier peuvent baisser.
             </p>
@@ -565,7 +563,7 @@ export default function GuidePretViagerHypothecaire() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Faire du logement une ressource se décide avec le reste du patrimoine, pas seul." />
+      <CtaBanner title="Avant d'engager votre maison, faisons le point sur vos autres ressources" />
     </>
   );
 }

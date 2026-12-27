@@ -44,12 +44,11 @@ export default function GuidePilierPreparerRetraite() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide complet · de la première estimation à la transmission</span>
+          <span className="eyebrow">Guide complet</span>
           <h1>Préparer sa retraite : le guide complet, étape par étape</h1>
           <p className="sub">
-            Droits, estimation de la pension, objectif de capital, enveloppes d'épargne retraite,
-            décaissement et transmission : sept étapes dans l'ordre, et pour chacune les guides qui la détaillent. Mis à jour le{" "}
-            {R.maj}.
+            Sept étapes, du relevé de carrière à la transmission, avec pour chacune les guides à lire.
+            Mis à jour le {R.maj}.
           </p>
         </div>
       </section>
@@ -57,32 +56,27 @@ export default function GuidePilierPreparerRetraite() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> préparer sa retraite n'est pas choisir un placement,
-              c'est enchaîner sept décisions dans le bon ordre : connaître ses droits, estimer sa
-              pension, fixer un objectif de revenu, choisir les enveloppes, épargner, décaisser,
-              puis transmettre. Chaque étape ci-dessous est résumée en quelques lignes et renvoie
-              vers les guides qui l'approfondissent. Rien n'y est un conseil personnalisé : la
-              bonne réponse dépend de votre âge, de votre carrière, de votre fiscalité et de votre
-              tolérance au risque.
+              <strong>L'essentiel :</strong> commencez par votre relevé de carrière et l'estimation de
+              votre pension. Fixez ensuite le revenu que vous voulez à la retraite, et seulement
+              après choisissez où épargner. Viennent enfin les versements réguliers, les retraits et
+              la transmission. Vos choix dépendront de votre âge, de votre carrière, de votre
+              tranche d'imposition et de votre tolérance au risque.
             </p>
           </div>
 
           <p>
-            Beaucoup de lecteurs commencent par la fin : quel est le meilleur placement ? Or la
-            question utile vient plus tôt. Prenons une situation illustrative et composite, qui ne
-            correspond à aucun cas réel : un couple de salariés autour de quarante-cinq ans, qui
-            épargne un peu sans plan, a ouvert un contrat par-ci, un autre par-là, et ne sait ni
-            ce que sera sa pension, ni de combien de capital il aura besoin, ni dans quel ordre
-            utiliser ses comptes le moment venu.
+            Imaginons un couple de salariés d'environ quarante-cinq ans. Ils épargnent un peu, sans
+            plan, et ont ouvert un contrat par-ci, un autre par-là. Ils se demandent quel est le
+            meilleur placement, alors qu'ils ne savent encore ni ce que sera leur pension, ni de quel
+            capital ils auront besoin, ni dans quel ordre ils utiliseront leurs comptes.
           </p>
           <p>
-            Ce guide fait office de carte. Il ne remplace pas les articles détaillés : il explique
-            à quoi sert chaque étape, ce qui se passe quand on la saute, et où lire la suite. Vous
-            pouvez le parcourir dans l'ordre ou aller directement à l'étape qui vous bloque.
+            Pour chaque étape, nous expliquons à quoi elle sert et où lire le détail. Suivez-les dans
+            l'ordre, ou allez directement à celle qui vous bloque.
           </p>
           <p>
-            Pour comprendre la logique de fond (financer sa retraite par ses propres versements
-            plutôt que par ceux des actifs), voir notre page{" "}
+            Si l'idée de financer une partie de sa retraite par ses propres versements est nouvelle pour
+            vous, commencez par notre page{" "}
             <a href="/retraite-par-capitalisation">retraite par capitalisation</a> et notre guide{" "}
             <a href="/guide/retraite-par-capitalisation-guide-complet">
               retraite par capitalisation : le guide complet
@@ -96,29 +90,29 @@ export default function GuidePilierPreparerRetraite() {
               <li><a href="#droits">Étape 1 : comment comprendre ses droits à la retraite ?</a></li>
               <li><a href="#estimer">Étape 2 : comment estimer sa future pension ?</a></li>
               <li><a href="#objectif">Étape 3 : comment fixer son objectif de capital et de revenu ?</a></li>
-              <li><a href="#enveloppes">Étape 4 : comment choisir ses enveloppes d'épargne ?</a></li>
-              <li><a href="#epargner">Étape 5 : comment épargner régulièrement et efficacement ?</a></li>
-              <li><a href="#decaisser">Étape 6 : comment décaisser son capital à la retraite ?</a></li>
+              <li><a href="#enveloppes">Étape 4 : où placer son épargne retraite ?</a></li>
+              <li><a href="#epargner">Étape 5 : comment épargner régulièrement ?</a></li>
+              <li><a href="#decaisser">Étape 6 : comment retirer son capital à la retraite ?</a></li>
               <li><a href="#transmettre">Étape 7 : comment transmettre ce qui reste ?</a></li>
               <li><a href="#age">Que faire selon son âge : 40, 50, 55 ans et plus ?</a></li>
               <li><a href="#checklist">La checklist pour préparer sa retraite</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Passer à votre cas</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <h2 id="droits">Étape 1 : comment comprendre ses droits à la retraite ?</h2>
           <p>
-            Tout part du relevé de carrière : c'est sur lui que reposent la durée d'assurance, le
-            salaire de référence et les points de retraite complémentaire. Une erreur ou un oubli
-            se paie pendant toute la retraite, et se corrige d'autant plus facilement qu'on s'y
-            prend tôt. Il faut ensuite situer l'âge légal de sa génération, le nombre de
-            trimestres exigés, et mesurer ce que changent une décote ou une surcote.
+            Votre durée d'assurance, votre salaire de référence et vos points de complémentaire
+            viennent tous du relevé de carrière. Une erreur ou un oubli vous coûtera pendant toute
+            la retraite, et se corrige plus facilement si vous vous y prenez tôt. Regardez ensuite
+            l'âge légal de votre génération, le nombre de trimestres exigés et ce que changerait une
+            décote ou une surcote.
           </p>
           <p>
-            Repères ({V5_LOI.maj}) : l'âge légal est actuellement gelé à {V5_LOI.agelegalGele}, la
-            montée en charge de la réforme de 2023 étant suspendue temporairement ; l'âge de
+            En {V5_LOI.maj}, l'âge légal est gelé à {V5_LOI.agelegalGele}, la
+            montée en charge de la réforme de 2023 étant suspendue temporairement. L'âge de
             départ effectif moyen était de {V5_LOI.ageEffectifFin2024} fin 2024 selon la DREES.
             Ces règles peuvent changer à chaque loi de financement de la sécurité sociale : la
             durée d'assurance exigée pour votre génération se vérifie sur info-retraite.fr ou
@@ -141,18 +135,17 @@ export default function GuidePilierPreparerRetraite() {
 
           <h2 id="estimer">Étape 2 : comment estimer sa future pension ?</h2>
           <p>
-            Les caisses fournissent une estimation officielle, mais elle est exprimée en euros
-            bruts, sans lien avec votre niveau de vie actuel. Le réflexe utile consiste à la
-            comparer à ce que vous gagnez aujourd'hui : c'est le taux de remplacement, la mesure
-            du « trou » à combler. Un simulateur donne un premier ordre de grandeur avant de
-            solliciter les outils officiels.
+            Vos caisses fournissent une estimation officielle, en euros bruts. Comparez-la à ce que vous
+            gagnez aujourd'hui : vous obtenez votre taux de remplacement, c'est-à-dire la part de
+            votre revenu que la pension couvrira. Un simulateur donne une première idée avant de
+            passer aux outils officiels.
           </p>
           <p>
-            Pour situer l'enjeu : selon la DREES (édition 2026), la pension moyenne de droit
+            Selon la DREES (édition 2026), la pension moyenne de droit
             direct était d'environ {euros(V5_FRANCE.pensionMoyenneBrute)} bruts par mois fin 2024
-            pour les retraités résidant en France, tous régimes confondus. C'est une moyenne, très
-            éloignée de nombreuses carrières individuelles, notamment celles des cadres, dont le
-            taux de remplacement est souvent plus bas que celui des salaires moyens.
+            pour les retraités résidant en France, tous régimes confondus. Beaucoup de carrières
+            s'écartent de cette moyenne. Celles des cadres, par exemple, ont souvent un taux de
+            remplacement plus bas que celui des salaires moyens.
           </p>
           <ul>
             <li><a href="/guide/estimer-sa-pension-retraite-taux-de-remplacement">Estimer sa pension de retraite et son taux de remplacement</a></li>
@@ -164,19 +157,19 @@ export default function GuidePilierPreparerRetraite() {
 
           <h2 id="objectif">Étape 3 : comment fixer son objectif de capital et de revenu ?</h2>
           <p>
-            L'objectif se formule en revenu mensuel complémentaire, puis se traduit en capital :
-            c'est un ordre de grandeur, pas une cible précise. Plusieurs méthodes existent, et
-            aucune n'est sûre, parce que la durée de la retraite, l'inflation et les marchés sont
-            incertains. Cette étape sert surtout à savoir si l'effort demandé est réaliste.
+            Fixez d'abord le revenu mensuel que vous voulez ajouter à votre pension, puis traduisez-le
+            en capital. Le résultat restera approximatif, quelle que soit la méthode, parce que
+            personne ne connaît d'avance la durée de sa retraite, l'inflation ou les marchés. Il
+            suffit à savoir si l'effort demandé est réaliste.
           </p>
           <p>
-            Méthode simple : (1) estimer le revenu mensuel souhaité à la retraite, en euros
-            d'aujourd'hui ; (2) retrancher la pension estimée par vos caisses ; (3) multiplier
-            l'écart par la durée de retraite envisagée, puis tester plusieurs hypothèses de
-            rendement, dont une défavorable. Ce calcul ignore la fiscalité de sortie et
-            l'inflation s'il est fait en euros courants : le{" "}
+            Une méthode simple : (1) estimez le revenu mensuel que vous souhaitez à la retraite, en
+            euros d'aujourd'hui ; (2) retirez-en la pension estimée par vos caisses ; (3) multipliez
+            l'écart par la durée de retraite envisagée, puis testez plusieurs hypothèses de
+            rendement, dont une défavorable. Ce calcul ignore la fiscalité de sortie, et
+            l'inflation s'il est fait en euros courants. Le{" "}
             <a href="/simulateur-retraite">simulateur de retraite</a> permet de le refaire avec vos
-            paramètres, et la page <a href="/retraite-par-capitalisation">retraite par capitalisation</a>{" "}
+            chiffres, et la page <a href="/retraite-par-capitalisation">retraite par capitalisation</a>{" "}
             détaille les scénarios.
           </p>
           <ul>
@@ -187,33 +180,33 @@ export default function GuidePilierPreparerRetraite() {
             <li><a href="/guide/completer-sa-retraite-sans-per">Compléter sa retraite sans PER</a></li>
           </ul>
 
-          <h2 id="enveloppes">Étape 4 : comment choisir ses enveloppes d'épargne ?</h2>
+          <h2 id="enveloppes">Étape 4 : où placer son épargne retraite ?</h2>
           <p>
-            PER, assurance-vie, PEA, immobilier : chaque enveloppe répond à une contrainte
-            différente (déduction à l'entrée, disponibilité, fiscalité de sortie, transmission).
-            La plupart des épargnants gagnent à les combiner plutôt qu'à en choisir une seule.
-            Le tableau comparatif d'une enveloppe n'a de sens qu'une fois connus votre tranche
-            marginale d'imposition et votre horizon.
+            PER, assurance-vie, PEA et immobilier diffèrent par la déduction à l'entrée, la
+            disponibilité de l'argent, l'impôt à la sortie et la transmission. La plupart des
+            épargnants gagnent à en combiner plusieurs. Avant de les comparer, il vous faut
+            connaître votre tranche marginale d'imposition et la date à laquelle vous aurez besoin
+            de l'argent.
           </p>
           <p>
-            Repère ({HYPOTHESES_MAJ}) : les versements volontaires sur un PER sont déductibles dans
-            la limite de {pct(PER_PLAFOND.tauxRevenusActivite)} des revenus d'activité de l'année
+            En {HYPOTHESES_MAJ}, les versements volontaires sur un PER sont déductibles dans la limite de {pct(PER_PLAFOND.tauxRevenusActivite)} des revenus d'activité de l'année
             précédente (retenus jusqu'à {PER_PLAFOND.multiplePassMaximum} fois le plafond annuel de
             la sécurité sociale), avec un plancher de {pct(PER_PLAFOND.tauxPlancherPass)} de ce
             plafond. L'économie d'impôt dépend de votre tranche marginale d'imposition, et la
-            somme est imposée à la sortie : l'avantage n'est donc pas acquis d'avance.
+            somme est imposée à la sortie. Vous y gagnez surtout si votre tranche est plus basse à la
+            retraite que pendant votre vie active.
           </p>
           <p>
-            <strong>Les trois enveloppes de base.</strong>
+            <strong>PER, assurance-vie, PEA</strong>
           </p>
           <ul>
-            <li><a href="/strategies/per">Stratégie PER : puissant, mais pas pour tout le monde</a></li>
-            <li><a href="/strategies/assurance-vie-retraite">Stratégie assurance-vie : la souplesse d'abord</a></li>
-            <li><a href="/strategies/pea-retraite">Stratégie PEA : le levier sous-estimé</a></li>
+            <li><a href="/strategies/per">PER : pour qui, et pour qui pas</a></li>
+            <li><a href="/strategies/assurance-vie-retraite">L'assurance-vie pour la retraite</a></li>
+            <li><a href="/strategies/pea-retraite">Le PEA pour la retraite</a></li>
             <li><a href="/guide/meilleure-enveloppe-retraite">Quelle est la meilleure enveloppe pour préparer sa retraite ?</a></li>
           </ul>
           <p>
-            <strong>Les comparaisons qui reviennent le plus.</strong>
+            <strong>Les comparaisons</strong>
           </p>
           <ul>
             <li><a href="/guide/per-vs-assurance-vie-retraite">PER ou assurance-vie : selon la TMI et l'horizon</a></li>
@@ -225,7 +218,7 @@ export default function GuidePilierPreparerRetraite() {
             <li><a href="/guide/per-ou-immobilier-locatif">PER ou immobilier locatif</a></li>
           </ul>
           <p>
-            <strong>Choisir un contrat, des frais, un mode de gestion.</strong>
+            <strong>Choisir un contrat, comparer les frais et les modes de gestion</strong>
           </p>
           <ul>
             <li><a href="/guide/meilleure-assurance-vie-retraite">Assurance-vie pour la retraite : laquelle choisir</a></li>
@@ -240,20 +233,18 @@ export default function GuidePilierPreparerRetraite() {
             <li><a href="/guide/assurance-vie-luxembourgeoise">Assurance-vie luxembourgeoise : pour qui ?</a></li>
           </ul>
           <p>
-            <strong>L'immobilier comme pilier.</strong> Le sujet est assez vaste pour avoir son
-            propre guide complet :{" "}
-            <a href="/guide/immobilier-et-retraite-guide-complet">immobilier et retraite</a>, avec
-            la stratégie{" "}
-            <a href="/strategies/immobilier-retraite">immobilier-retraite</a> comme point d'entrée.
+            <strong>L'immobilier.</strong> Commencez par notre page{" "}
+            <a href="/strategies/immobilier-retraite">immobilier-retraite</a>. Le guide complet{" "}
+            <a href="/guide/immobilier-et-retraite-guide-complet">immobilier et retraite</a> entre
+            dans le détail.
           </p>
 
-          <h2 id="epargner">Étape 5 : comment épargner régulièrement et efficacement ?</h2>
+          <h2 id="epargner">Étape 5 : comment épargner régulièrement ?</h2>
           <p>
-            Une fois les enveloppes choisies, la régularité compte plus que le timing : un
-            virement automatique, un plafond de versement connu, une date limite de déduction à
-            ne pas manquer. C'est aussi à ce stade qu'on vérifie les frais et qu'on arbitre entre
-            sécurité et croissance, en gardant à l'esprit que tout support risqué peut perdre de
-            la valeur et que les performances passées ne préjugent pas des performances futures.
+            Verser régulièrement compte plus que choisir le bon moment. Mettez en place un virement
+            automatique, vérifiez votre plafond de versement et notez la date limite pour déduire.
+            Profitez-en pour regarder les frais et décider quelle part de votre épargne vous acceptez
+            d'exposer aux marchés, sachant que tout support risqué peut perdre de la valeur.
           </p>
           <ul>
             <li><a href="/guide/plafond-per-versement-avant-31-decembre-2026">PER : jusqu'à quand verser et dans quelle limite déduire</a></li>
@@ -265,13 +256,12 @@ export default function GuidePilierPreparerRetraite() {
             <li><a href="/guide/combien-coute-un-conseiller-en-gestion-de-patrimoine">Combien coûte un conseiller en gestion de patrimoine ?</a></li>
           </ul>
 
-          <h2 id="decaisser">Étape 6 : comment décaisser son capital à la retraite ?</h2>
+          <h2 id="decaisser">Étape 6 : comment retirer son capital à la retraite ?</h2>
           <p>
-            C'est l'étape la plus négligée, et pourtant celle où l'on peut perdre le plus : un
-            capital bien constitué, mal retiré, génère plus d'impôt que nécessaire ou s'épuise
-            trop vite. Il faut connaître les âges de disponibilité de chaque enveloppe, choisir
-            entre capital, retraits programmés et rente, et déterminer l'ordre dans lequel on
-            puise.
+            On néglige souvent cette étape, alors que des retraits mal organisés peuvent coûter plus
+            d'impôt que nécessaire ou épuiser le capital trop vite. Vérifiez à partir de quand chaque
+            placement est disponible. Choisissez ensuite entre capital, retraits programmés et rente,
+            puis l'ordre dans lequel vous puiserez dans vos comptes.
           </p>
           <ul>
             <li><a href="/strategies/decumulation">Stratégie de décumulation : convertir son capital en revenus</a></li>
@@ -291,10 +281,11 @@ export default function GuidePilierPreparerRetraite() {
 
           <h2 id="transmettre">Étape 7 : comment transmettre ce qui reste ?</h2>
           <p>
-            La transmission se prépare pendant la retraite, voire avant : elle influence le choix
-            des enveloppes (clause bénéficiaire, donation, démembrement) autant que celui du mode
-            de décaissement. Les règles diffèrent selon la situation familiale, d'où l'intérêt
-            d'en parler tôt, en couple comme avec ses proches.
+            La transmission se prépare pendant la retraite, voire avant. Ce que vous voulez laisser, et
+            à qui, joue sur le choix des placements (clause bénéficiaire, donation, démembrement) et
+            sur la façon de retirer votre argent. Les règles ne sont pas les mêmes selon que vous
+            êtes marié, pacsé ou en union libre, avec ou sans enfants. Parlez-en tôt, en couple et
+            avec vos proches.
           </p>
           <ul>
             <li><a href="/guide/epargne-retraite-en-couple-et-transmission">Épargne retraite en couple et transmission</a></li>
@@ -305,10 +296,9 @@ export default function GuidePilierPreparerRetraite() {
 
           <h2 id="age">Que faire selon son âge : 40, 50, 55 ans et plus ?</h2>
           <p>
-            L'âge ne change pas la méthode, il change les priorités : à quarante ans, c'est le
-            temps qui travaille ; à cinquante, il faut arbitrer ; à cinquante-cinq et plus, on
-            sécurise et on prépare la sortie. Ces repères sont des pistes de réflexion, à adapter
-            cas par cas.
+            Les étapes restent les mêmes, mais pas les priorités. À quarante ans, le temps joue
+            pour vous. À cinquante, il faut chiffrer l'écart et décider comment le rattraper. À partir
+            de cinquante-cinq ans, on sécurise peu à peu et on prépare les retraits.
           </p>
           <div className="table-scroll">
             <table>
@@ -322,7 +312,7 @@ export default function GuidePilierPreparerRetraite() {
               <tbody>
                 <tr>
                   <td>Autour de 40 ans</td>
-                  <td>Vérifier ses droits, démarrer une épargne régulière, choisir des enveloppes adaptées à un horizon long</td>
+                  <td>Vérifier ses droits, démarrer une épargne régulière, choisir des placements adaptés à un horizon long</td>
                   <td>
                     <a href="/guide/preparer-sa-retraite-a-40-ans">Préparer sa retraite à 40 ans</a>,{" "}
                     <a href="/guide/combien-epargner-par-mois-pour-la-retraite-selon-age">épargne mensuelle selon l'âge</a>
@@ -330,7 +320,7 @@ export default function GuidePilierPreparerRetraite() {
                 </tr>
                 <tr>
                   <td>Autour de 50 ans</td>
-                  <td>Chiffrer l'écart avec la pension, rattraper si besoin, optimiser l'impôt et réduire les erreurs de frais</td>
+                  <td>Chiffrer l'écart avec la pension, rattraper si besoin, réduire l'impôt et les frais</td>
                   <td>
                     <a href="/guide/preparer-sa-retraite-a-50-ans">Préparer sa retraite à 50 ans</a>,{" "}
                     <a href="/guide/capital-necessaire-completer-pension-retraite-65-ans">capital pour compléter sa pension</a>
@@ -356,9 +346,9 @@ export default function GuidePilierPreparerRetraite() {
             <li>Obtenir l'estimation de pension de ses caisses et la comparer à son revenu actuel.</li>
             <li>Convertir l'écart en revenu mensuel cible, puis en ordre de grandeur de capital.</li>
             <li>Inventorier ses contrats existants : frais, supports, clauses bénéficiaires.</li>
-            <li>Choisir une combinaison d'enveloppes en fonction de sa TMI et de son horizon.</li>
+            <li>Choisir entre PER, assurance-vie et PEA selon sa TMI et la date du départ.</li>
             <li>Automatiser un versement régulier et noter les dates limites de déduction.</li>
-            <li>Revoir son allocation une fois par an, et la sécuriser à l'approche du départ.</li>
+            <li>Revoir une fois par an la répartition de son épargne, et la sécuriser à l'approche du départ.</li>
             <li>Définir l'ordre de décaissement et le mode de sortie (capital, retraits, rente).</li>
             <li>Mettre à jour les clauses bénéficiaires et discuter de la transmission en famille.</li>
           </ol>
@@ -367,46 +357,47 @@ export default function GuidePilierPreparerRetraite() {
           <h3>Par où commencer pour préparer sa retraite ?</h3>
           <p>
             Par le relevé de carrière et l'estimation de pension : sans ces deux documents, tout
-            objectif d'épargne reste une supposition. Les enveloppes viennent après.
+            objectif d'épargne reste une supposition. Le choix des placements vient après.
           </p>
           <h3>À quel âge faut-il commencer à épargner pour la retraite ?</h3>
           <p>
-            Le plus tôt possible est une règle de bon sens, mais il n'y a pas d'âge trop tardif
-            pour s'y mettre : l'effort à fournir et les outils pertinents changent simplement avec
-            l'horizon. Les guides par âge de la section dédiée détaillent ces différences.
+            Le plus tôt possible, car l'effort mensuel est alors plus léger. Mais il n'y a pas d'âge trop
+            tardif pour s'y mettre : l'effort à fournir et les placements adaptés changent avec le
+            temps qui reste. Voyez nos guides pour 40, 50 et 55 ans, plus haut dans cette page.
           </p>
           <h3>Faut-il forcément un PER ?</h3>
           <p>
             Non. Le PER est utile surtout si votre tranche marginale d'imposition est élevée et si
             vous acceptez un capital bloqué jusqu'à la retraite, sauf cas de déblocage anticipé.
-            Plusieurs alternatives existent, voir notre guide pour{" "}
+            Sinon, voyez notre guide pour{" "}
             <a href="/guide/completer-sa-retraite-sans-per">compléter sa retraite sans PER</a>.
           </p>
           <h3>Peut-on cumuler plusieurs enveloppes ?</h3>
           <p>
-            Oui, et c'est souvent pertinent : chaque enveloppe a son rôle (déduction, souplesse,
-            transmission). L'enjeu est alors de prévoir l'ordre dans lequel on les utilisera.
+            Oui, et c'est souvent une bonne idée : le PER pour la déduction, l'assurance-vie pour la
+            souplesse et la transmission, par exemple. Prévoyez aussi l'ordre dans lequel vous les
+            utiliserez.
           </p>
           <h3>Quand faut-il commencer à sécuriser son capital ?</h3>
           <p>
-            Pas à une date unique : la bascule progressive, quelques années avant la sortie, est
-            une piste courante, à moduler selon votre tolérance au risque et vos autres revenus.
-            Aucun support risqué ne garantit le capital.
+            On le fait souvent progressivement, quelques années avant d'avoir besoin de l'argent. Vous
+            pouvez aller plus lentement si vos autres revenus couvrent vos dépenses et si une baisse
+            ne vous inquiète pas. Aucun support risqué ne garantit le capital.
           </p>
           <h3>Un conseiller est-il indispensable ?</h3>
           <p>
-            Non, mais l'avis d'un professionnel peut aider sur les arbitrages fiscaux et la
-            transmission. Notre comparaison sur{" "}
+            Non, mais l'avis d'un professionnel peut aider sur les choix fiscaux et la transmission.
+            Notre comparaison{" "}
             <a href="/guide/conseiller-ou-gerer-seul-sa-retraite">conseiller ou gestion en solo</a>{" "}
             en pèse les avantages et le coût.
           </p>
           <h3>Combien faut-il épargner pour compenser la baisse de revenu à la retraite ?</h3>
           <p>
-            Il n'existe pas de montant universel : il dépend de l'écart entre votre revenu actuel
-            et votre pension estimée, de votre horizon et du rendement net obtenu, qui n'est jamais
-            garanti. Le guide{" "}
+            Le montant dépend de l'écart entre votre revenu actuel et votre pension estimée, du nombre
+            d'années qui vous restent et du rendement net obtenu, qui n'est jamais garanti. Le
+            guide{" "}
             <a href="/guide/combien-epargner-par-mois-pour-la-retraite-selon-age">combien épargner par mois selon l'âge</a>{" "}
-            propose des ordres de grandeur sur hypothèses affichées.
+            donne des montants, avec les hypothèses de calcul.
           </p>
           <h3>Où trouver les informations officielles sur mes droits ?</h3>
           <p>
@@ -414,19 +405,13 @@ export default function GuidePilierPreparerRetraite() {
             l'Agirc-Arrco. Ces sources figurent en fin de page.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Passer à votre cas</h2>
           <p>
-            Préparer sa retraite est un enchaînement, pas un produit. Comprendre ses droits,
-            estimer sa pension et fixer un objectif viennent avant le choix des enveloppes ;
-            l'épargne régulière nourrit le projet ; le décaissement et la transmission en
-            déterminent le rendement réel après impôt. Sauter une étape se paie plus tard, et en
-            général plus cher.
-          </p>
-          <p>
-            Pour passer de la carte à votre cas, deux outils sont à votre disposition : le{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> pour un premier ordre de
-            grandeur, et le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>{" "}
-            pour poser l'ensemble à plat.
+            Si vous ne faites qu'une chose cette semaine, téléchargez votre relevé de carrière et
+            l'estimation de votre pension sur info-retraite.fr. Entrez ensuite vos chiffres dans le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a> pour savoir combien il vous
+            manquera. Pour en discuter, prenez rendez-vous pour un{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>.
           </p>
 
           <h2>Pour aller plus loin</h2>
@@ -468,8 +453,7 @@ export default function GuidePilierPreparerRetraite() {
             <p>
               Ce guide est général et ne constitue pas un conseil personnalisé : seuls vos caisses
               de retraite et vos conseillers peuvent apprécier votre situation. Tout placement
-              comporte un risque de perte en capital, et les performances passées ne préjugent pas
-              des performances futures. Les règles fiscales et sociales évoluent : vérifiez-les
+              comporte un risque de perte en capital. Les règles fiscales et sociales évoluent : vérifiez-les
               auprès des sources officielles.
             </p>
           </div>
@@ -477,7 +461,7 @@ export default function GuidePilierPreparerRetraite() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Une carte complète, puis votre propre plan : commencez par un bilan retraite." />
+      <CtaBanner title="Vous ne savez pas par quelle étape commencer ? Parlons-en." />
     </>
   );
 }

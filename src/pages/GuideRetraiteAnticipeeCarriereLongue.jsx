@@ -89,11 +89,11 @@ export default function GuideRetraiteAnticipeeCarriereLongue() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · Départ anticipé</span>
+          <span className="eyebrow">Guide pratique</span>
           <h1>Retraite anticipée pour carrière longue : conditions et démarche</h1>
           <p className="sub">
-            Début d'activité, trimestres cotisés, attestation, pièges et effet sur l'épargne à
-            constituer : le dispositif pas à pas. Mis à jour le {C.maj}.
+            Qui peut partir avant l'âge légal, avec combien de trimestres, comment obtenir
+            l'attestation et ce que ce départ change pour votre épargne. Mis à jour le {C.maj}.
           </p>
         </div>
       </section>
@@ -103,7 +103,7 @@ export default function GuideRetraiteAnticipeeCarriereLongue() {
             <p>
               <strong>L'essentiel :</strong> la retraite anticipée pour carrière longue permet de
               partir avant l'âge légal si vous avez commencé à travailler avant {seuils[0]},{" "}
-              {seuils[1]}, {seuils[2]} ou {seuils[3]} ans et justifié d'une durée d'assurance
+              {seuils[1]}, {seuils[2]} ou {seuils[3]} ans et si vous justifiez d'une durée d'assurance
               cotisée suffisante, tous régimes confondus. Il faut aussi avoir validé{" "}
               {C.trimestresDebutActivite} trimestres en tout début d'activité ({C.trimestresDebutActiviteNesT4}{" "}
               si vous êtes né entre le 1er octobre et le 31 décembre). La durée cotisée exigée
@@ -125,35 +125,33 @@ export default function GuideRetraiteAnticipeeCarriereLongue() {
               <li><a href="#epargne">Quel impact sur l'épargne à constituer ?</a></li>
               <li><a href="#exemple">Exemple chiffré : un départ à {C.ageDepartExemple} ans</a></li>
               <li><a href="#pieges">Quels pièges éviter ?</a></li>
-              <li><a href="#quand">Partir plus tôt : quand ça vaut le coup, quand éviter</a></li>
+              <li><a href="#quand">Dans quels cas partir plus tôt ou attendre</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Avant de fixer une date</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Prenons Karim, {C.ageActuelExemple} ans (cas composite, sans lien avec une situation réelle). Il a
-            commencé comme apprenti à 17 ans, n'a presque jamais interrompu sa carrière, et entend
-            dire qu'il pourrait partir à 60 ans. Il veut savoir ce qui est exact, à quelles
-            conditions, et ce que cela change pour l'épargne qu'il doit encore constituer.
+            Prenons un personnage fictif : Karim, {C.ageActuelExemple} ans. Il a commencé comme
+            apprenti à 17 ans, n'a presque jamais interrompu sa carrière, et entend dire qu'il
+            pourrait partir à 60 ans. Est-ce exact, à quelles conditions, et combien doit-il encore
+            épargner d'ici là ?
           </p>
           <p>
-            Le dispositif de carrière longue est l'une des rares exceptions à l'âge légal de départ.
-            Il est réservé à ceux qui ont commencé tôt et cotisé longtemps ; il ne se confond ni
-            avec le rachat de trimestres, ni avec la retraite progressive. Ce guide expose les
-            conditions, la démarche et ses limites. Les âges et durées cotisées cités reprennent
-            la circulaire de la Cnav applicable aux départs à compter du 1er septembre 2026 ; votre
-            situation personnelle se vérifie sur{" "}
-            <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F13845" target="_blank" rel="noopener noreferrer">service-public.gouv.fr</a>{" "}
+            Le départ pour carrière longue est l'une des rares exceptions à l'âge légal. Il est
+            réservé à ceux qui ont commencé tôt et cotisé longtemps, et n'a rien à voir avec le
+            rachat de trimestres ni avec la retraite progressive. Les âges et durées cotisées cités
+            dans ce guide reprennent la circulaire de la Cnav applicable aux départs à compter du
+            1er septembre 2026. Vous pouvez vérifier votre cas sur <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F13845" target="_blank" rel="noopener noreferrer">service-public.gouv.fr</a>{" "}
             ou sur <a href="https://www.info-retraite.fr" target="_blank" rel="noopener noreferrer">info-retraite.fr</a>.
           </p>
 
           <h2 id="conditions">Quelles sont les conditions de la retraite anticipée carrière longue ?</h2>
           <p>
-            Trois conditions se cumulent : un début d'activité précoce, un nombre minimal de
-            trimestres validés en tout début de carrière, et une durée d'assurance cotisée
-            suffisante, tous régimes confondus (service-public.gouv.fr, F13845).
+            Il faut remplir trois conditions à la fois : un début d'activité précoce, un nombre
+            minimal de trimestres validés en tout début de carrière, et une durée d'assurance
+            cotisée suffisante, tous régimes confondus (service-public.gouv.fr, F13845).
           </p>
           <ol>
             <li>
@@ -172,11 +170,10 @@ export default function GuideRetraiteAnticipeeCarriereLongue() {
             </li>
           </ol>
           <p>
-            Les barèmes, seuils et trimestres cités ici sont ceux publiés par service-public.gouv.fr
-            et par la Cnav (circulaire du 4 septembre 2026, qui intègre la suspension de la réforme
-            de 2023 par la loi de financement de la sécurité sociale pour 2026) ; ils ont été
-            modifiés plusieurs fois ces dernières années. Un contrôle sur votre compte
-            retraite reste indispensable.
+            Ces seuils sont ceux publiés par service-public.gouv.fr et par la Cnav (circulaire du 4
+            septembre 2026, qui intègre la suspension de la réforme de 2023 par la loi de
+            financement de la sécurité sociale pour 2026). Ils ont été modifiés plusieurs fois ces
+            dernières années : contrôlez les vôtres sur votre compte retraite avant de vous engager.
           </p>
 
           <h2 id="age">À quel âge partir selon la date de début d'activité ?</h2>
@@ -185,9 +182,9 @@ export default function GuideRetraiteAnticipeeCarriereLongue() {
             Pour les assurés nés à partir de {C.generationBaremeComplet}, il est de{" "}
             {agesAnticipes.join(", ")} ans, pour des débuts avant {seuils.join(", ")} ans
             respectivement. Pour les générations antérieures, l'âge lié à un début avant{" "}
-            {seuils[2]} ans est plus bas, à la suite de la suspension de la réforme de 2023. Ces âges
-            sont à comparer à l'âge légal de votre génération ; le tableau ne dit rien de votre
-            éligibilité.
+            {seuils[2]} ans est plus bas, à la suite de la suspension de la réforme de 2023. Comparez
+            ces âges à l'âge légal de votre génération. Le tableau indique un âge possible, à
+            condition d'avoir aussi les trimestres exigés.
           </p>
           <div className="table-scroll">
             <table>
@@ -225,10 +222,10 @@ export default function GuideRetraiteAnticipeeCarriereLongue() {
 
           <h2 id="cotises">Quels trimestres comptent comme « cotisés » ?</h2>
           <p>
-            La condition de durée porte sur la durée cotisée, pas sur la durée d'assurance totale :
-            certaines périodes, comme le chômage indemnisé ou la maladie, valident des trimestres
-            pour la retraite sans toujours compter comme cotisés pour la carrière longue. Seule la
-            règle en vigueur, lue sur votre compte, fait foi.
+            La condition porte sur la durée cotisée, qui peut être plus courte que votre durée
+            d'assurance totale. Certaines périodes, comme le chômage indemnisé ou la maladie,
+            valident des trimestres pour la retraite sans toujours compter comme cotisés pour la
+            carrière longue. C'est le décompte affiché sur votre compte retraite qui fait foi.
           </p>
           <ul>
             <li>
@@ -245,7 +242,7 @@ export default function GuideRetraiteAnticipeeCarriereLongue() {
             </li>
           </ul>
           <p>
-            D'où l'importance d'un relevé de carrière irréprochable :{" "}
+            Une erreur sur le relevé de carrière peut donc suffire à vous faire manquer la condition :{" "}
             <a href="/guide/verifier-releve-de-carriere-retraite">notre guide sur la vérification du relevé</a>{" "}
             détaille les périodes les plus souvent oubliées, notamment celles du tout début de
             carrière.
@@ -254,8 +251,8 @@ export default function GuideRetraiteAnticipeeCarriereLongue() {
           <h2 id="demarche">Comment demander sa retraite anticipée, étape par étape ?</h2>
           <ol>
             <li>
-              <strong>Faire corriger le relevé de carrière.</strong> Une période de début
-              d'activité manquante peut vous faire échouer à la condition des {C.trimestresDebutActivite}{" "}
+              <strong>Faire corriger le relevé de carrière.</strong> S'il manque une période de
+              début d'activité, vous pouvez échouer à la condition des {C.trimestresDebutActivite}{" "}
               trimestres.
             </li>
             <li>
@@ -282,13 +279,13 @@ export default function GuideRetraiteAnticipeeCarriereLongue() {
 
           <h2 id="rachat">Peut-on racheter des trimestres pour y accéder ?</h2>
           <p>
-            Le rachat de trimestres, ou « versement pour la retraite », sert à compléter la durée
-            d'assurance. Mais il ne remplace pas, en règle générale, la durée cotisée exigée par
-            le dispositif de carrière longue : selon la circulaire Cnav du 4 septembre 2026, les
-            versements au titre des études supérieures ou des années incomplètes demandés depuis
-            le 13 octobre 2008 ne comptent pas comme cotisés pour cette condition, alors que ceux
-            effectués au titre des années d'apprentissage sont retenus. Faites confirmer le cas
-            de votre dossier par votre caisse avant tout versement, car l'erreur coûte cher.
+            Le plus souvent, non. Le rachat de trimestres, ou « versement pour la retraite »,
+            complète la durée d'assurance, mais il ne remplace pas, en règle générale, la durée
+            cotisée exigée pour une carrière longue. Selon la circulaire Cnav du 4 septembre 2026,
+            les versements au titre des études supérieures ou des années incomplètes demandés depuis
+            le 13 octobre 2008 ne comptent pas comme cotisés pour cette condition. Ceux effectués au
+            titre des années d'apprentissage sont retenus. Faites confirmer votre cas par votre
+            caisse avant tout versement, car l'erreur coûte cher.
           </p>
           <p>
             Pour mesurer ce qu'un rachat apporte réellement, voir{" "}
@@ -298,24 +295,21 @@ export default function GuideRetraiteAnticipeeCarriereLongue() {
 
           <h2 id="epargne">Quel impact sur l'épargne à constituer ?</h2>
           <p>
-            Partir plus tôt réduit la durée de cotisation et d'épargne, et allonge la durée pendant
-            laquelle il faut vivre de sa retraite. Deux effets s'ajoutent : moins d'années pour
-            alimenter un PER ou une assurance-vie, et plus d'années à financer avec la pension et
-            l'épargne. La retraite complémentaire peut, selon la situation, être touchée
-            différemment de la retraite de base : consultez la notification de chaque régime.
+            Partir plus tôt laisse moins d'années pour alimenter un PER ou une assurance-vie, et
+            ajoute des années à financer avec la pension et l'épargne. La retraite complémentaire
+            peut aussi être touchée différemment de la retraite de base, puisqu'elle a ses propres
+            règles d'anticipation : consultez la notification de chaque régime.
           </p>
           <p>
-            Il n'existe pas de règle générale : l'écart dépend du complément de revenu recherché,
-            des produits d'épargne détenus et de l'âge de départ. Notre{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> permet de tester différents
-            âges et niveaux d'effort.
+            Le montant à épargner dépend du complément de revenu que vous recherchez, des placements
+            que vous avez déjà et de votre âge de départ. Notre <a href="/simulateur-retraite">simulateur
+            de retraite</a> permet de tester différents âges et niveaux d'effort.
           </p>
 
           <h2 id="exemple">Exemple chiffré : un départ à {C.ageDepartExemple} ans</h2>
           <div className="note">
             <p>
-              Hypothèses d'illustration, sans lien avec un cas réel : pas de rendement, pas
-              d'inflation, aucune prévision.
+              Exemple fictif, calculé sans rendement ni inflation. Il ne prévoit rien.
             </p>
           </div>
           <p>
@@ -358,18 +352,18 @@ export default function GuideRetraiteAnticipeeCarriereLongue() {
             </table>
           </div>
           <p>
-            Ce chiffrage est une borne simple : un rendement positif réduirait l'effort, un
-            rendement négatif l'augmenterait, et l'inflation en élèverait le montant réel. Il
-            montre surtout que quelques années gagnées sur l'âge légal se paient avec une épargne
-            régulière, d'où l'intérêt de commencer avant 50 ans (voir{" "}
-            <a href="/guide/preparer-sa-retraite-a-50-ans">préparer sa retraite à 50 ans</a>).
+            Le calcul est volontairement simple : un rendement positif réduirait l'effort, un
+            rendement négatif l'augmenterait, et l'inflation en élèverait le montant réel. Quelques
+            années gagnées sur l'âge légal demandent une épargne régulière, d'où l'intérêt de
+            commencer avant 50 ans (voir <a href="/guide/preparer-sa-retraite-a-50-ans">préparer sa
+            retraite à 50 ans</a>).
           </p>
 
           <h2 id="pieges">Quels pièges éviter ?</h2>
           <ul>
             <li>
-              <strong>Se fier aux « on dit ».</strong> Les seuils et les durées changent : ne vous
-              fiez qu'au simulateur officiel et à votre attestation.
+              <strong>Se fier au cas d'un collègue.</strong> Les seuils et les durées changent selon
+              la génération : ne vous fiez qu'au simulateur officiel et à votre attestation.
             </li>
             <li>
               <strong>Oublier un trimestre de début d'activité.</strong> Un job d'été ou un
@@ -392,13 +386,13 @@ export default function GuideRetraiteAnticipeeCarriereLongue() {
             </li>
           </ul>
 
-          <h2 id="quand">Partir plus tôt : quand ça vaut le coup, quand éviter</h2>
+          <h2 id="quand">Dans quels cas partir plus tôt ou attendre</h2>
           <div className="table-scroll">
             <table>
               <thead>
                 <tr>
-                  <th>Ça vaut le coup quand…</th>
-                  <th>À éviter quand…</th>
+                  <th>Vous pouvez partir plus tôt si…</th>
+                  <th>Mieux vaut attendre si…</th>
                 </tr>
               </thead>
               <tbody>
@@ -456,9 +450,8 @@ export default function GuideRetraiteAnticipeeCarriereLongue() {
 
           <h3>Les trimestres de chômage comptent-ils pour la carrière longue ?</h3>
           <p>
-            Certains oui, dans des limites fixées par les textes, d'autres non : tout dépend du
-            type de période. Vérifiez la règle actuelle sur la fiche F13845 ou auprès de votre
-            caisse.
+            Certains oui, dans des limites fixées par les textes, d'autres non, selon le type de
+            période. Vérifiez la règle actuelle sur la fiche F13845 ou auprès de votre caisse.
           </p>
 
           <h3>Peut-on cumuler carrière longue et rachat de trimestres ?</h3>
@@ -480,34 +473,31 @@ export default function GuideRetraiteAnticipeeCarriereLongue() {
 
           <h3>Faut-il continuer à épargner si l'on part en carrière longue ?</h3>
           <p>
-            Oui, d'autant plus que la retraite durera plus longtemps. L'effort se calcule avec le
-            complément de revenu visé et l'horizon restant, comme dans l'exemple ci-dessus.
+            Oui, d'autant plus que la retraite durera plus longtemps. Partez du complément de revenu
+            visé et du nombre d'années qui vous restent, comme dans l'exemple ci-dessus.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Avant de fixer une date</h2>
           <p>
-            La carrière longue est un droit précieux, mais conditionnel : début d'activité précoce,
-            trimestres de début de carrière, durée cotisée. La première décision utile n'est donc pas
-            de choisir un âge de départ, mais de vérifier si on y a droit, avec un relevé de carrière
-            à jour et l'outil officiel.
+            Commencez par vérifier que vous y avez droit, avec un relevé de carrière à jour et
+            l'outil officiel. Tant que l'attestation n'est pas obtenue, la date de départ n'est
+            qu'une hypothèse, et mieux vaut ne rien annoncer à votre employeur.
           </p>
           <p>
-            Ensuite, l'enjeu devient financier : les années gagnées doivent être financées. Une
-            mesure simple, comme celle de l'exemple, aide à calibrer l'effort. Pour replacer cette
-            décision dans une stratégie d'ensemble, voir{" "}
-            <a href="/guide/preparer-sa-retraite-guide-complet">notre guide complet pour préparer sa retraite</a>{" "}
-            et notre page sur <a href="/strategies/per">le PER</a>. La{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> offre un cadre
-            plus large pour financer ces années, sans garantie de résultat et avec un risque de perte
-            en capital. Selon votre statut, consultez aussi l'espace{" "}
-            <a href="/salaries">salariés</a>, l'espace <a href="/independants">indépendants</a> ou
-            l'espace <a href="/professions-liberales">professions libérales</a> : les règles de
-            départ anticipé des régimes non salariés diffèrent de celles décrites ici.
+            Chiffrez ensuite les années gagnées, comme dans l'exemple, pour savoir combien mettre de
+            côté chaque mois. Notre <a href="/guide/preparer-sa-retraite-guide-complet">guide
+            complet pour préparer sa retraite</a> et notre page sur <a href="/strategies/per">le
+            PER</a> vous aideront à choisir où placer cette épargne. La <a href="/retraite-par-capitalisation">retraite
+            par capitalisation</a> peut financer une partie de ces années, sans garantie de résultat
+            et avec un risque de perte en capital. Selon votre statut, consultez aussi l'espace <a href="/salaries">salariés</a>,
+            l'espace <a href="/independants">indépendants</a> ou l'espace <a href="/professions-liberales">professions
+            libérales</a> : les règles de départ anticipé des régimes non salariés diffèrent de
+            celles décrites ici.
           </p>
           <p>
-            Si vous voulez savoir ce qu'un départ anticipé change pour votre épargne, le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert à poser ce cadre
-            avant toute décision.
+            Vous voulez savoir ce qu'un départ anticipé change pour votre épargne ? Nous pouvons le
+            regarder avec vous lors du <a href="/bilan-retraite">bilan retraite gratuit de 15
+            minutes</a>.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
@@ -535,16 +525,15 @@ export default function GuideRetraiteAnticipeeCarriereLongue() {
               Cette analyse est générale et ne constitue pas un conseil personnalisé : seule votre
               caisse de retraite peut confirmer votre éligibilité. Les seuils, âges et trimestres
               cités sont ceux affichés par les sources officielles en novembre 2026 et peuvent
-              évoluer. Le cas chiffré est une illustration pédagogique, sans rendement ni
-              inflation. Les placements en unités de compte présentent un risque de perte en
-              capital ; les performances passées ne préjugent pas des performances futures.
+              évoluer. Les placements en unités de compte présentent un risque de perte en capital ;
+              les performances passées ne préjugent pas des performances futures.
             </p>
           </div>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Partir plus tôt se prépare. L'épargne qui finance les années gagnées aussi." />
+      <CtaBanner title="Vous envisagez un départ anticipé ? Calculons ce qu'il faut épargner pour le financer." />
     </>
   );
 }

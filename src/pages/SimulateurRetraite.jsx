@@ -38,17 +38,17 @@ const NIVEAUX_SCORE = {
   excellent: {
     emoji: "🟢",
     label: "Excellent",
-    detail: "Votre trajectoire actuelle couvre l'essentiel du capital nécessaire. L'enjeu est de consolider, pas de rattraper.",
+    detail: "À votre rythme actuel, vous couvrez la plus grande partie du capital nécessaire. Il reste à conserver ce rythme.",
   },
   attention: {
     emoji: "🟠",
     label: "Attention",
-    detail: "Un écart existe, mais vous avez des leviers : le temps qui reste travaille encore pour vous.",
+    detail: "Il vous manque une partie du capital. Vous pouvez encore épargner davantage, partir un peu plus tard ou viser un revenu un peu plus bas.",
   },
   critique: {
     emoji: "🔴",
     label: "Écart important",
-    detail: "En l'état, la trajectoire ne couvre qu'une faible part du besoin. Plus vous agissez tôt, plus l'effort mensuel restera raisonnable.",
+    detail: "Votre épargne actuelle ne couvre qu'une faible part du besoin. Plus vous commencez tôt, moins l'effort mensuel sera lourd.",
   },
 };
 
@@ -121,32 +121,32 @@ const PISTES = [
     nom: "PER",
     to: "/strategies/per",
     apporte:
-      "D'abord un outil de protection familiale et de transmission ; la déduction des versements est un report d'imposition, utile selon votre fiscalité.",
-    vigilance: "Épargne bloquée jusqu'à la retraite (sauf cas légaux), frais du contrat, fiscalité à la sortie.",
+      "Il protège d'abord la famille et sert à transmettre. La déduction des versements reporte l'impôt à plus tard : plus votre tranche est élevée aujourd'hui, plus elle est utile.",
+    vigilance: "L'épargne est bloquée jusqu'à la retraite (sauf cas légaux) et imposée à la sortie. Regardez aussi les frais du contrat.",
   },
   {
     nom: "Assurance-vie",
     to: "/strategies/assurance-vie-retraite",
-    apporte: "Souplesse des rachats à tout moment, fiscalité adoucie après 8 ans, atouts successoraux.",
-    vigilance: "Frais d'entrée et de gestion très variables selon les contrats, fonds « maison » peu diversifiés.",
+    apporte: "Vous retirez votre argent quand vous voulez. L'impôt s'allège après 8 ans, et la transmission est avantagée.",
+    vigilance: "Les frais d'entrée et de gestion varient beaucoup d'un contrat à l'autre, et certains ne proposent que des fonds « maison » peu diversifiés.",
   },
   {
     nom: "PEA",
     to: "/strategies/pea-retraite",
-    apporte: "Capitalisation actions de long terme, exonération d'impôt sur les plus-values après 5 ans.",
-    vigilance: "Plafond de 150 000 €, univers restreint aux actions ; enveloppe à consommer de son vivant (clôturée au décès).",
+    apporte: "Pour investir en actions sur longue durée. Après 5 ans, les plus-values échappent à l'impôt sur le revenu.",
+    vigilance: "Versements plafonnés à 150 000 €, actions uniquement. Le plan est clôturé au décès : il vaut mieux l'utiliser de son vivant.",
   },
   {
     nom: "Immobilier",
     to: "/strategies/immobilier-retraite",
-    apporte: "Effet de levier du crédit : le loyer et la banque financent une partie du capital.",
-    vigilance: "Coûts complets souvent sous-estimés (notaire, gestion, vacance, fiscalité), liquidité faible.",
+    apporte: "Avec l'effet de levier du crédit, la banque et les loyers financent une partie du bien.",
+    vigilance: "Notaire, gestion, logement vide, impôts : le coût complet est souvent sous-estimé. La revente prend du temps.",
   },
   {
     nom: "Décumulation",
     to: "/strategies/decumulation",
-    apporte: "L'ordre dans lequel vous puiserez dans vos enveloppes à la retraite pèse autant que leur remplissage.",
-    vigilance: "Se prépare avant le départ : fiscalité de sortie et risque de longévité s'anticipent, au cas par cas.",
+    apporte: "À la retraite, l'ordre dans lequel vous videz vos comptes compte autant que ce que vous y avez mis.",
+    vigilance: "À préparer avant le départ, en tenant compte de l'impôt à la sortie et du risque de vivre plus longtemps que son épargne.",
   },
 ];
 
@@ -228,11 +228,11 @@ export default function SimulateurRetraite({ etapeInitiale = 1 }) {
   const precedent = () => setEtape((e) => Math.max(1, e - 1));
 
   const LABELS_SUIVANT = [
-    "Estimer ma retraite →",
-    "Choisir mon objectif →",
-    "Voir mon score retraite →",
-    "Explorer les pistes →",
-    "Voir ma feuille de route →",
+    "Estimer ma retraite",
+    "Choisir mon objectif",
+    "Voir mon score retraite",
+    "Voir les pistes",
+    "Voir ma feuille de route",
   ];
 
   return (
@@ -242,9 +242,10 @@ export default function SimulateurRetraite({ etapeInitiale = 1 }) {
           <span className="eyebrow">Diagnostic gratuit</span>
           <h1>Votre retraite est-elle vraiment préparée ?</h1>
           <p className="sub">
-            Un diagnostic en six étapes, trois minutes : votre score retraite sur 100, la baisse de
-            revenus qui vous attend, le capital pour la combler et l'effort d'épargne correspondant.
-            Sans compte, sans email obligatoire — toutes les hypothèses sont affichées.
+            En trois minutes et six étapes, vous saurez de combien vos revenus vont baisser, quel
+            capital compenserait cette baisse et combien épargner chaque mois. Vous obtenez aussi un
+            score sur 100. Pas de compte à créer, pas d'email obligatoire, et les hypothèses de
+            calcul sont affichées en bas de page.
           </p>
         </div>
       </section>
@@ -311,9 +312,9 @@ export default function SimulateurRetraite({ etapeInitiale = 1 }) {
                   />
                 </div>
                 <p className="sim-note">
-                  Astuce : raisonnez aussi en événements. Une fin de crédit immobilier ou des enfants
-                  devenus autonomes libèrent une capacité d'épargne — vous pourrez la tester à
-                  l'étape 4 en ajustant l'épargne mensuelle.
+                  Pensez à ce qui va changer : un crédit immobilier qui se termine ou des enfants qui
+                  prennent leur indépendance vous permettront d'épargner davantage. Pour voir l'effet
+                  sur votre score, revenez ici et augmentez l'épargne mensuelle.
                 </p>
               </div>
             )}
@@ -355,8 +356,8 @@ export default function SimulateurRetraite({ etapeInitiale = 1 }) {
                   <Barre label="À la retraite" valeur={calc.pensionEstimeeMensuelle} max={maxBarre} variante="pension" />
                 </div>
                 <p className="sim-note">
-                  Le jour du départ, le revenu ne baisse pas progressivement : il décroche d'un coup.
-                  C'est cet écart, cumulé sur toute la retraite, que le capital doit amortir.
+                  Le revenu baisse d'un coup, dès le premier mois de retraite. Votre capital devra
+                  compenser cette différence jusqu'au bout.
                 </p>
               </div>
             )}
@@ -386,8 +387,8 @@ export default function SimulateurRetraite({ etapeInitiale = 1 }) {
                 <p className="sim-note">
                   La fourchette usuelle en conseil patrimonial va de 70 à 100 % du revenu d'activité :
                   certaines charges disparaissent à la retraite (trajets, cotisations, souvent le
-                  crédit), d'autres augmentent (santé, loisirs). Hypothèse indicative, à ajuster à
-                  votre situation.
+                  crédit), d'autres augmentent (santé, loisirs). Si vous aurez encore un loyer ou un
+                  crédit à payer, visez plutôt le haut.
                 </p>
               </div>
             )}
@@ -441,7 +442,7 @@ export default function SimulateurRetraite({ etapeInitiale = 1 }) {
                         </>
                       ) : (
                         <tr>
-                          <td colSpan={2}>🎉 Votre trajectoire actuelle couvre déjà le capital nécessaire.</td>
+                          <td colSpan={2}>Votre épargne actuelle couvre déjà le capital nécessaire.</td>
                         </tr>
                       )}
                     </tbody>
@@ -449,9 +450,9 @@ export default function SimulateurRetraite({ etapeInitiale = 1 }) {
                 </div>
                 {calc.nbMoisAvantDepart === 0 && calc.capitalManquant > 0 && (
                   <p className="sim-note">
-                    À l'âge de départ choisi, l'épargne mensuelle n'a plus le temps d'agir : les
-                    leviers restants sont le report du départ ou la mobilisation du patrimoine
-                    existant — un sujet de bilan, pas de simulateur.
+                    À l'âge de départ choisi, il ne reste plus de temps pour épargner. Vous pouvez encore
+                    reporter le départ ou utiliser le patrimoine que vous avez déjà, ce que ce
+                    simulateur ne sait pas calculer.
                   </p>
                 )}
 
@@ -466,7 +467,7 @@ export default function SimulateurRetraite({ etapeInitiale = 1 }) {
                 />
 
                 <p className="sim-titre" style={{ marginTop: "1.6rem", fontSize: "1rem" }}>
-                  Et si… ? Cinq scénarios comparés
+                  Cinq scénarios comparés
                 </p>
                 <div className="sim-resultat table-scroll sim-sans-accent">
                   <table>
@@ -493,9 +494,10 @@ export default function SimulateurRetraite({ etapeInitiale = 1 }) {
 
                 {calc.nbMoisAvantDepart > 0 && (
                   <p className="sim-whatif">
-                    💡 {INCREMENT_EPARGNE_WHATIF} €/mois d'épargne en plus dès aujourd'hui, c'est
-                    environ <strong>{euros(gainWhatIf)}</strong> de capital supplémentaire à{" "}
-                    {ageDepart} ans (à {rendement} %/an — hypothèse, pas une promesse).
+                    Épargner {INCREMENT_EPARGNE_WHATIF} € de plus par mois dès aujourd'hui ajouterait
+                    environ <strong>{euros(gainWhatIf)}</strong> de capital à{" "}
+                    {ageDepart} ans, avec un rendement supposé de {rendement} % par an, qui n'est pas
+                    garanti.
                   </p>
                 )}
 
@@ -523,9 +525,9 @@ export default function SimulateurRetraite({ etapeInitiale = 1 }) {
                   </table>
                 </div>
                 <p className="sim-note">
-                  Score et projections sont des indicateurs pédagogiques calculés à partir de vos
-                  données déclaratives et des hypothèses affichées en bas de page — ni un audit, ni
-                  un conseil personnalisé.
+                  Le score et les projections sont des indicateurs pédagogiques, calculés à partir de vos
+                  réponses et des hypothèses affichées en bas de page. Ils ne remplacent ni un audit,
+                  ni un conseil personnalisé, et tout placement comporte un risque de perte en capital.
                 </p>
               </div>
             )}
@@ -536,14 +538,15 @@ export default function SimulateurRetraite({ etapeInitiale = 1 }) {
                 <p className="sim-note" style={{ marginBottom: "0.8rem" }}>
                   {calc.capitalManquant > 0 ? (
                     <>
-                      Objectif : réunir environ <strong>{euros(calc.capitalManquant)}</strong> de plus
-                      d'ici {ageDepart} ans.
+                      Il vous faut réunir environ <strong>{euros(calc.capitalManquant)}</strong> de plus
+                      d'ici vos {ageDepart} ans.
                     </>
                   ) : (
-                    <>Votre trajectoire couvre le besoin : ces pistes servent alors à consolider et à mieux répartir.</>
+                    <>Votre épargne couvre déjà le besoin. Ces pistes peuvent servir à mieux la répartir.</>
                   )}{" "}
-                  Aucune enveloppe n'est « la meilleure » dans l'absolu — notre analyse : la bonne
-                  répartition dépend de votre fiscalité, de votre horizon et de vos projets.
+                  Aucun placement n'est le meilleur pour tout le monde. La bonne répartition dépend de
+                  votre tranche d'imposition, du nombre d'années avant le départ et de ce que vous
+                  voulez transmettre.
                 </p>
                 <div className="sim-resultat table-scroll sim-sans-accent">
                   <table>
@@ -568,8 +571,8 @@ export default function SimulateurRetraite({ etapeInitiale = 1 }) {
                   </table>
                 </div>
                 <p className="sim-note">
-                  Pour creuser : <Link to="/strategies">les 5 stratégies expliquées</Link> ou le guide{" "}
-                  <Link to="/guide/meilleure-enveloppe-retraite">quelle enveloppe choisir selon votre profil</Link>.
+                  Pour en savoir plus : <Link to="/strategies">les 5 stratégies expliquées</Link> ou le guide{" "}
+                  <Link to="/guide/meilleure-enveloppe-retraite">quel placement choisir selon votre profil</Link>.
                 </p>
               </div>
             )}
@@ -579,48 +582,47 @@ export default function SimulateurRetraite({ etapeInitiale = 1 }) {
                 <p className="sim-titre">Étape 6 — Votre feuille de route</p>
                 <ol className="sim-feuille-route">
                   <li>
-                    <strong>Votre cap :</strong> conserver {Math.round(objectif * 100)} % de votre
+                    <strong>Votre objectif :</strong> conserver {Math.round(objectif * 100)} % de votre
                     niveau de vie, soit {euros(objectifMensuel)}/mois à partir de {ageDepart} ans.
                   </li>
                   <li>
-                    <strong>Le chiffre à retenir :</strong> {euros(calc.capitalNecessaire)} de capital
-                    nécessaire ; votre trajectoire actuelle en couvre {calc.score.valeur} % (score{" "}
+                    <strong>Le capital nécessaire :</strong> {euros(calc.capitalNecessaire)}. Votre
+                    épargne actuelle en couvre {calc.score.valeur} % (score{" "}
                     {niveau.emoji} {calc.score.valeur}/100).
                   </li>
                   {calc.capitalManquant > 0 && calc.nbMoisAvantDepart > 0 && (
                     <li>
                       <strong>L'effort d'épargne :</strong> passer de {euros(epargne)}/mois à environ{" "}
                       {euros(epargne + calc.effortMensuelSupplementaire)}/mois, à {rendement} %/an
-                      d'hypothèse de rendement — ou combiner avec un départ un peu plus tardif (voir
-                      les scénarios de l'étape 4).
+                      d'hypothèse de rendement. Un départ un peu plus tardif réduit cet effort (voir les
+                      scénarios de l'étape 4).
                     </li>
                   )}
                   {calc.capitalManquant === 0 && (
                     <li>
                       <strong>L'effort d'épargne :</strong> votre rythme actuel de {euros(epargne)}/mois
-                      suffit dans les hypothèses retenues — l'enjeu devient la qualité des enveloppes
-                      (frais, supports) plus que le montant.
+                      suffit dans les hypothèses retenues. Regardez plutôt les frais de vos contrats et les
+                      fonds dans lesquels ils sont investis.
                     </li>
                   )}
                   <li>
-                    <strong>La répartition :</strong> ventiler cet effort entre{" "}
-                    <Link to="/strategies">les enveloppes adaptées à votre situation</Link> — fiscalité,
-                    horizon et projets de transmission se traitent au cas par cas.
+                    <strong>La répartition :</strong> partager cette épargne entre{" "}
+                    <Link to="/strategies">les placements qui vous conviennent</Link>, selon votre impôt,
+                    la date de votre départ et ce que vous voulez transmettre.
                   </li>
                   <li>
                     <strong>Avant le départ :</strong> préparer{" "}
-                    <Link to="/strategies/decumulation">l'ordre de décaissement</Link> — par quelle
-                    enveloppe commencer à la retraite pèse autant que la constitution du capital.
+                    <Link to="/strategies/decumulation">l'ordre de vos retraits</Link>. Le compte que vous
+                    viderez en premier change l'impôt à payer.
                   </li>
                   <li>
-                    <strong>Le suivi :</strong> refaire ce diagnostic tous les 3 à 5 ans, ou à chaque
-                    événement (fin de crédit, évolution de revenus, héritage) — les hypothèses bougent,
-                    votre trajectoire aussi.
+                    <strong>Le suivi :</strong> refaire ce diagnostic tous les 3 à 5 ans, et après une fin de
+                    crédit, un changement de revenus ou un héritage.
                   </li>
                 </ol>
                 <p style={{ marginTop: "1rem" }}>
-                  Cette feuille de route est un point de départ générique. Pour la transformer en plan
-                  d'action adapté à votre dossier,{" "}
+                  Ces chiffres reposent sur des moyennes. Pour les reprendre avec votre relevé de carrière et
+                  vos contrats,{" "}
                   <Link to="/bilan-retraite">demandez votre bilan retraite personnalisé gratuit</Link>.
                 </p>
               </div>
@@ -629,7 +631,7 @@ export default function SimulateurRetraite({ etapeInitiale = 1 }) {
             <div className="sim-nav">
               {etape > 1 ? (
                 <button type="button" className="btn btn-secondary" onClick={precedent}>
-                  ← Précédent
+                  Précédent
                 </button>
               ) : (
                 <span />
@@ -642,25 +644,25 @@ export default function SimulateurRetraite({ etapeInitiale = 1 }) {
             </div>
 
             <p className="maj-note">
-              Hypothèses de simulation (revues en {HYPOTHESES_MAJ}) : taux de remplacement par statut —
+              Hypothèses de simulation (revues en {HYPOTHESES_MAJ}) : taux de remplacement par statut,
               ordre de grandeur pédagogique inspiré des publications du COR (Conseil d'Orientation des
-              Retraites), pas un taux garanti ; objectif de niveau de vie retenu {Math.round(objectif * 100)} %
+              Retraites) et non garanti ; objectif de niveau de vie retenu {Math.round(objectif * 100)} %
               du revenu actuel (fourchette usuelle {Math.round(OBJECTIF_NIVEAU_VIE_RETRAITE.min * 100)}–
               {Math.round(OBJECTIF_NIVEAU_VIE_RETRAITE.max * 100)} %) ; horizon de décumulation retenu :{" "}
               {HORIZON_DECUMULATION_ANNEES} ans (espérance de vie moyenne à 65 ans, INSEE) ; rendement retenu{" "}
-              {rendement} %/an (fourchette indicative {RENDEMENT_PORTEFEUILLE.min}–{RENDEMENT_PORTEFEUILLE.max} %,
-              pas une performance promise) ; score retraite = part du capital nécessaire couverte par le
+              {rendement} %/an (fourchette indicative {RENDEMENT_PORTEFEUILLE.min}–{RENDEMENT_PORTEFEUILLE.max} %, sans
+              garantie de performance) ; score retraite = part du capital nécessaire couverte par le
               capital projeté (lecture : ≥ {SCORE_RETRAITE_SEUILS.excellent} solide, {SCORE_RETRAITE_SEUILS.attention}–
-              {SCORE_RETRAITE_SEUILS.excellent - 1} à surveiller, en dessous écart important — seuils
-              pédagogiques, pas une norme). Votre situation réelle dépend de votre régime de retraite, de
-              votre carrière et d'autres facteurs propres à votre dossier.
+              {SCORE_RETRAITE_SEUILS.excellent - 1} à surveiller, en dessous écart important ; ces seuils
+              sont un choix de notre part). Votre pension réelle dépend de votre régime de retraite et de
+              votre carrière.
             </p>
           </div>
         </div>
       </section>
 
       <CtaBanner
-        title="Ce diagnostic vous a donné un score. Un bilan vous donnera un plan."
+        title="Reprendre ces chiffres avec vos relevés et vos contrats."
         button="Faire mon bilan retraite gratuit"
         to="/bilan-retraite"
       />

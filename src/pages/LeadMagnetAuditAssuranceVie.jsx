@@ -13,35 +13,30 @@ export default function LeadMagnetAuditAssuranceVie() {
           <span className="eyebrow">Guide gratuit</span>
           <h1>Assurance-vie : la grille d'audit en 20 points</h1>
           <p className="sub">
-            Pour savoir en 20 minutes si votre contrat vous coûte cher — avec votre relevé annuel
-            en main, sans jargon ni rendez-vous.
+            Prenez votre dernier relevé annuel et comptez 20 minutes. À la fin, vous savez si votre contrat vous coûte cher, sans avoir eu à prendre rendez-vous.
           </p>
         </div>
       </section>
 
       <section className="section">
         <div className="container prose">
-          <h2>Ce que vous allez recevoir</h2>
+          <h2>Ce que contient le PDF</h2>
           <ul>
             <li>
-              Les 4 lignes de frais d'une assurance-vie et où les trouver exactement — sur votre
-              relevé annuel ou dans le DIC de chaque support.
+              Les 4 lignes de frais d'une assurance-vie, et l'endroit où les trouver : sur votre relevé annuel ou dans le DIC (document d'informations clés) de chaque support.
             </li>
             <li>
-              Une checklist notée en 4 blocs : frais du contrat, frais des supports et allocation,
+              Une liste de points à vérifier et à noter, en 4 blocs : frais du contrat, frais des supports et allocation,
               fiscalité de sortie, protection et clause bénéficiaire.
             </li>
             <li>
-              Un barème de référence (seuil « normal » vs « élevé ») sur chaque poste de frais, à
-              garder comme fiche de poche.
+              Pour chaque type de frais, le seuil « normal » et le seuil « élevé », sur une fiche à garder.
             </li>
             <li>
-              Un score sur 20 signaux avec 3 zones — vert, orange, rouge — pour savoir si un audit
-              approfondi s'impose.
+              Un score sur 20 signaux avec 3 zones (vert, orange, rouge), pour savoir s'il faut regarder votre contrat de plus près.
             </li>
             <li>
-              Les 5 questions à poser mot pour mot à votre conseiller ou à votre banque si le score
-              est orange ou rouge.
+              Si le score est orange ou rouge, 5 questions rédigées, à poser telles quelles à votre conseiller ou à votre banque.
             </li>
           </ul>
         </div>
@@ -61,26 +56,24 @@ export default function LeadMagnetAuditAssuranceVie() {
           <h2>Questions fréquentes</h2>
           <h3>Ce guide remplace-t-il un rendez-vous avec un conseiller ?</h3>
           <p>
-            Non. C'est un auto-diagnostic : un score et des points de vigilance, jamais une
-            recommandation d'action. Si votre score est orange ou rouge, l'étape suivante logique
-            est un <Link to="/bilan-retraite">bilan retraite gratuit</Link> pour reprendre le
-            diagnostic ligne à ligne avec un conseiller.
+            Non. Il vous donne un score et les points à surveiller, sans vous dire quoi faire de votre
+            contrat. Si le score est orange ou rouge, vous pouvez demander un{" "}
+            <Link to="/bilan-retraite">bilan retraite gratuit</Link> pour reprendre le diagnostic
+            ligne à ligne avec un conseiller.
           </p>
           <h3>Ai-je besoin de connaissances financières pour l'utiliser ?</h3>
           <p>
-            Non. Deux documents suffisent — votre relevé de situation annuel et le DIC de chaque
-            support en unités de compte — et 20 minutes pour cocher les cases dans l'ordre.
+            Non. Il vous faut votre relevé de situation annuel, le DIC de chaque support en unités de compte, et 20 minutes pour cocher les cases dans l'ordre.
           </p>
           <h3>Vais-je être démarché après le téléchargement ?</h3>
           <p>
-            Non. Vos données restent confidentielles et ne servent qu'à vous envoyer le guide —
-            pas de spam, pas d'appel commercial.
+            Non. Vos données restent confidentielles et ne servent qu'à vous envoyer le guide. Vous ne recevrez ni spam, ni appel commercial.
           </p>
         </div>
       </section>
 
       <CtaBanner
-        title="Score orange ou rouge ? Reprenons ce diagnostic ligne à ligne."
+        title="Score orange ou rouge ? Reprenons-le ensemble, ligne à ligne."
         button="Bilan retraite gratuit (15 min)"
         to="/bilan-retraite"
       />

@@ -100,12 +100,12 @@ export default function GuideAvApres70Ans() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · Assurance-vie et transmission</span>
+          <span className="eyebrow">Assurance-vie</span>
           <h1>Assurance-vie après 70 ans : fiscalité et succession</h1>
           <p className="sub">
-            Article 757 B, abattement global de {euros(abattementGlobal)}, intérêts exonérés,
-            clause bénéficiaire, déclaration : ce qui change vraiment, avec un exemple calculé.
-            Mis à jour en {maj}.
+            Ce que devient la fiscalité du décès quand vous versez après 70 ans : article 757
+            B, abattement global de {euros(abattementGlobal)}, intérêts exonérés, clause
+            bénéficiaire, déclaration. Avec un exemple calculé. Mis à jour en {maj}.
           </p>
         </div>
       </section>
@@ -113,16 +113,16 @@ export default function GuideAvApres70Ans() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> les primes versées après {agePivot} ans ne profitent
-              plus de l'abattement de {euros(abattement990I)} par bénéficiaire. Elles relèvent de
-              l'article 757 B du Code général des impôts : un abattement global de{" "}
-              {euros(abattementGlobal)}, partagé entre tous les bénéficiaires et tous les
-              contrats ; au-delà, les primes sont ajoutées à la succession et soumises aux droits
-              habituels. En revanche, les intérêts et gains produits par ces primes ne sont pas
-              réintégrés. Dans l'exemple de ce guide, {euros(primes)} versés après {agePivot} ans
-              et {euros(valeurDeces)} transmis donnent {eur(droitsTotal)} de droits au total pour
-              deux enfants, contre {eur(droitsHorsAvTotal)} si le même capital était resté hors
-              assurance-vie.
+              <strong>L'essentiel :</strong> les primes versées après {agePivot} ans ne
+              profitent plus de l'abattement de {euros(abattement990I)} par bénéficiaire.
+              Elles relèvent de l'article 757 B du Code général des impôts : un abattement
+              global de {euros(abattementGlobal)}, partagé entre tous les bénéficiaires et
+              tous les contrats. Au-delà, les primes s'ajoutent à la succession et supportent
+              les droits habituels. Les intérêts et gains qu'elles ont produits, eux, ne sont
+              pas réintégrés. Dans notre exemple, {euros(primes)} versés après {agePivot} ans
+              et {euros(valeurDeces)} transmis donnent {eur(droitsTotal)} de droits au total
+              pour deux enfants, contre {eur(droitsHorsAvTotal)} si le même capital était
+              resté hors assurance-vie.
             </p>
           </div>
 
@@ -133,46 +133,40 @@ export default function GuideAvApres70Ans() {
               <li><a href="#abattement">Comment fonctionne l'abattement global de {euros(abattementGlobal)} ?</a></li>
               <li><a href="#interets">Les intérêts sont-ils vraiment exonérés ?</a></li>
               <li><a href="#exemple">Combien de droits ? Un exemple chiffré</a></li>
-              <li><a href="#interet-reel">Quel est l'intérêt réel d'une assurance-vie après {agePivot} ans ?</a></li>
+              <li><a href="#interet-reel">Pourquoi verser encore après {agePivot} ans ?</a></li>
               <li><a href="#clause">Comment rédiger la clause bénéficiaire ?</a></li>
               <li><a href="#declaration">Comment déclarer, étape par étape ?</a></li>
               <li><a href="#documents">Documents, délais et coûts</a></li>
               <li><a href="#checklist">Check-list</a></li>
-              <li><a href="#tableau">Quand ça vaut le coup, quand éviter</a></li>
+              <li><a href="#tableau">Dans quels cas verser, dans quels cas éviter</a></li>
               <li><a href="#pieges">Pièges fréquents</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Avant de verser</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Prenons un cas composite, sans lien avec une personne réelle : une retraitée de{" "}
-            {agePivot + 3} ans, veuve, deux enfants. Elle a touché un héritage et se demande si elle
-            doit placer {euros(primes)} sur une assurance-vie « pour ses enfants », comme on le lui
-            a conseillé. Elle a entendu parler d'un « abattement de {euros(abattement990I)} »,
-            sans savoir que celui-ci disparaît pour les versements faits après ses {agePivot} ans.
-            Ce guide explique ce qui change, ce qui ne change pas, et comment s'organiser.
+            Prenons un cas fictif : une retraitée de {agePivot + 3} ans, veuve, deux enfants.
+            Elle a touché un héritage et on lui conseille de placer {euros(primes)} sur une
+            assurance-vie « pour ses enfants ». Elle a entendu parler d'un « abattement
+            de {euros(abattement990I)} », sans savoir qu'il disparaît pour les versements
+            faits après ses {agePivot} ans.
           </p>
           <p>
-            Il traite la fiscalité en cas de décès. Pour les rachats effectués de votre vivant,
-            reportez-vous à{" "}
-            <a href="/guide/rachat-partiel-assurance-vie-imposition">
-              notre guide du rachat partiel
-            </a>{" "}
-            ; pour le contrat de plus de huit ans en général,{" "}
-            <a href="/guide/assurance-vie-apres-8-ans-fiscalite-et-rente">
-              le guide dédié
-            </a>
-            .
+            Cette page traite de la fiscalité en cas de décès. Pour les retraits faits de
+            votre vivant, lisez <a href="/guide/rachat-partiel-assurance-vie-imposition">notre
+            guide du rachat partiel</a> et, si votre contrat a plus de huit
+            ans, <a href="/guide/assurance-vie-apres-8-ans-fiscalite-et-rente">celui qui lui
+            est consacré</a>.
           </p>
 
           <h2 id="seuil">Que change le cap des {agePivot} ans ?</h2>
           <p>
-            Ce qui compte est l'âge de l'assuré au moment de chaque versement, et non l'âge à
-            l'ouverture du contrat : un contrat ouvert à 55 ans peut contenir des primes des deux
-            régimes. Chaque prime est classée selon la date à laquelle elle a été versée, et
-            l'assureur tient cette comptabilité.
+            C'est l'âge de l'assuré au moment de chaque versement qui compte, quel que soit
+            son âge à l'ouverture du contrat. Un contrat ouvert à 55 ans peut donc contenir
+            des primes des deux régimes. L'assureur classe chaque prime selon sa date de
+            versement et tient cette comptabilité.
           </p>
           <div className="table-scroll">
             <table>
@@ -213,52 +207,51 @@ export default function GuideAvApres70Ans() {
             </table>
           </div>
           <p>
-            Les contrats très anciens obéissent à des règles particulières, que l'assureur ou un
-            notaire peut préciser. Les montants ci-dessus sont ceux en vigueur en novembre 2026 ; ils
-            peuvent être modifiés par la loi.
+            Les contrats très anciens obéissent à des règles particulières, que l'assureur ou
+            un notaire peut préciser. Les montants ci-dessus sont ceux en vigueur en novembre
+            2026.
           </p>
 
           <h2 id="abattement">Comment fonctionne l'abattement global de {euros(abattementGlobal)} ?</h2>
           <p>
-            L'abattement de {euros(abattementGlobal)} s'applique une seule fois par assuré, quel que
-            soit le nombre de contrats et de bénéficiaires. Il porte sur les primes versées après{" "}
-            {agePivot} ans, et se répartit entre les bénéficiaires au prorata de leurs parts dans
-            ces primes. Le surplus est ajouté à l'actif de la succession et taxé comme n'importe quel
-            autre bien, en fonction du lien de parenté et après les abattements personnels de chaque
-            héritier.
+            L'abattement de {euros(abattementGlobal)} s'applique une seule fois par assuré,
+            quel que soit le nombre de contrats et de bénéficiaires. Il porte sur les primes
+            versées après {agePivot} ans et se répartit entre les bénéficiaires au prorata de
+            leurs parts dans ces primes. Le surplus rejoint l'actif de la succession. Il est
+            taxé comme n'importe quel autre bien, selon le lien de parenté et après les
+            abattements personnels de chaque héritier.
           </p>
           <p>
-            L'abattement n'est donc pas un seuil par bénéficiaire. Si vous versez {euros(primes)}{" "}
-            après {agePivot} ans, il couvre {pct(partAbattementPct)} de ces primes et le reste, soit{" "}
-            {euros(baseReintegree)}, est réintégré. Verser la même somme sur trois contrats ne
-            multiplie pas l'abattement par trois.
+            Si vous versez {euros(primes)} après {agePivot} ans, l'abattement
+            couvre {pct(partAbattementPct)} de ces primes et le reste,
+            soit {euros(baseReintegree)}, est réintégré. Verser la même somme sur trois
+            contrats n'y change rien.
           </p>
 
           <h2 id="interets">Les intérêts sont-ils vraiment exonérés ?</h2>
           <p>
-            Oui : selon le régime de l'article 757 B, les intérêts et gains produits par les primes
-            versées après {agePivot} ans ne sont pas soumis aux droits de succession. Seules les
-            primes comptent, quelle que soit la valeur du contrat au décès. C'est l'intérêt
-            principal de ce régime : sur un contrat qui a progressé, la différence peut être
-            significative. Elle joue en sens inverse si le contrat a perdu de la valeur : les
-            primes sont réintégrées même si le capital transmis est plus faible.
+            Oui, pour les droits de succession. L'article 757 B ne retient que les primes,
+            quelle que soit la valeur du contrat au décès : les intérêts et gains qu'ont
+            produits les versements faits après {agePivot} ans y échappent. C'est le principal
+            intérêt de ce régime, et il grandit avec les gains du contrat. Il joue en sens
+            inverse si le contrat a perdu de la valeur : les primes sont réintégrées même si
+            le capital transmis est plus faible.
           </p>
           <p>
-            Dans le même temps, les gains restent soumis, de votre vivant, à la fiscalité des
-            rachats, dont les prélèvements sociaux de {pct(tauxPS)} : l'exonération ne concerne que
-            les droits de succession. Les prélèvements sociaux annuels sur les fonds en euros
-            continuent de s'appliquer.
+            De votre vivant, les gains restent soumis à la fiscalité des rachats, dont les
+            prélèvements sociaux de {pct(tauxPS)}. Ceux qui sont prélevés chaque année sur les
+            fonds en euros continuent aussi de s'appliquer.
           </p>
 
           <h2 id="exemple">Combien de droits ? Un exemple chiffré</h2>
           <div className="note">
             <p>
-              Exemple illustratif, sans lien avec un cas réel. Une veuve verse {euros(primes)}{" "}
-              après {agePivot} ans. Au décès, le contrat vaut {euros(valeurDeces)}, soit{" "}
-              {euros(interets)} d'intérêts et de gains (hypothèse de calcul, pas un rendement
-              attendu). Les {nbEnfants} enfants sont bénéficiaires à parts égales. On suppose que
-              l'abattement de {euros(abattementEnfant)} de chaque enfant est déjà consommé par le
-              reste de la succession, et on applique le barème de la ligne directe.
+              Exemple fictif. Une veuve verse {euros(primes)} après {agePivot} ans. Au décès,
+              le contrat vaut {euros(valeurDeces)}, soit {euros(interets)} d'intérêts et de
+              gains (hypothèse de calcul, pas un rendement attendu). Les {nbEnfants} enfants
+              sont bénéficiaires à parts égales. On suppose que l'abattement
+              de {euros(abattementEnfant)} de chaque enfant est déjà consommé par le reste de
+              la succession, et on applique le barème de la ligne directe.
             </p>
           </div>
           <div className="table-scroll">
@@ -305,61 +298,54 @@ export default function GuideAvApres70Ans() {
             </table>
           </div>
           <p>
-            Pour mesurer ce que cela représente, deux comparaisons, avec la même hypothèse d'un
-            abattement personnel déjà épuisé :
+            Comparons avec deux autres situations, en supposant toujours l'abattement
+            personnel épuisé :
           </p>
           <ul>
             <li>
-              <strong>Même capital resté hors assurance-vie.</strong> Les {euros(valeurDeces)} sont
-              intégralement dans la succession : {euros(capitalParEnfantHorsAv)} par enfant, soit{" "}
-              {eur(droitsHorsAvParEnfant)} de droits chacun et {eur(droitsHorsAvTotal)} au total.
-              L'assurance-vie après {agePivot} ans économise {eur(differenceTotale)} dans cet
-              exemple.
+              <strong>Même capital resté hors
+              assurance-vie.</strong> Les {euros(valeurDeces)} sont intégralement dans la
+              succession : {euros(capitalParEnfantHorsAv)} par enfant,
+              soit {eur(droitsHorsAvParEnfant)} de droits chacun
+              et {eur(droitsHorsAvTotal)} au total. L'assurance-vie après {agePivot} ans
+              économise {eur(differenceTotale)} dans cet exemple.
             </li>
             <li>
-              <strong>Mêmes versements faits avant {agePivot} ans.</strong> Chaque enfant recevrait{" "}
-              {euros(parEnfantAvant70)}, {sousAbattement990I ? "inférieur" : "supérieur"} à l'abattement
+              <strong>Mêmes versements faits avant {agePivot} ans.</strong> Chaque enfant
+              recevrait {euros(parEnfantAvant70)}, {sousAbattement990I ? "inférieur" : "supérieur"} à
+              l'abattement
               de {euros(abattement990I)} : {sousAbattement990I ? "aucune taxation spécifique à ce niveau de capital" : "une taxation spécifique s'appliquerait sur l'excédent"}.
-              C'est l'écart entre les deux régimes, et la raison pour laquelle l'âge du versement
-              compte.
             </li>
           </ul>
           <p>
-            Dans la réalité, l'abattement de chaque enfant n'est pas toujours épuisé : lorsqu'il
-            reste de la place, les primes réintégrées peuvent être absorbées sans droits. Le
-            résultat dépend de l'ensemble de la succession, pas du seul contrat. Un notaire peut
-            en faire la simulation.
+            Vos enfants n'auront pas forcément épuisé leur abattement. S'il leur en reste, les
+            primes réintégrées peuvent être absorbées sans droits. Il faut donc regarder
+            l'ensemble de la succession, et un notaire peut en faire la simulation.
           </p>
 
-          <h2 id="interet-reel">Quel est l'intérêt réel d'une assurance-vie après {agePivot} ans ?</h2>
+          <h2 id="interet-reel">Pourquoi verser encore après {agePivot} ans ?</h2>
           <p>
-            L'intérêt n'est plus l'abattement par bénéficiaire, mais trois avantages moins
-            spectaculaires. D'abord, l'exonération des gains pour la transmission : plus l'espérance
-            de gains est élevée, plus l'économie potentielle l'est aussi (sans qu'aucun résultat
-            soit garanti). Ensuite, la libre désignation des bénéficiaires, hors réserve héréditaire
-            sous réserve des règles sur les primes manifestement exagérées. Enfin, la
-            disponibilité : l'argent reste accessible par rachat de votre vivant.
+            D'abord pour l'exonération des gains à la transmission : plus le contrat
+            progresse, plus l'économie est élevée, sans qu'aucun résultat soit garanti.
+            Ensuite pour choisir librement vos bénéficiaires, hors réserve héréditaire, sous
+            réserve des règles sur les primes manifestement exagérées. Enfin parce que
+            l'argent reste accessible par rachat de votre vivant.
           </p>
           <p>
-            En contrepartie, des frais de contrat peuvent absorber l'avantage si le capital est
-            modeste ou la durée courte. Et si la priorité est de transmettre, d'autres outils
-            existent : la{" "}
-            <a href="/guide/donation-ou-assurance-vie-transmission">
-              donation, comparée à l'assurance-vie
-            </a>
-            , ou le{" "}
-            <a href="/guide/demembrement-nue-propriete-retraite">démembrement</a> pour un bien
-            immobilier. Pour un couple, voir aussi{" "}
-            <a href="/guide/epargne-retraite-en-couple-et-transmission">
-              épargne retraite en couple et transmission
-            </a>
-            .
+            Si le capital est modeste ou la durée courte, les frais du contrat peuvent
+            absorber l'avantage. Et si votre priorité est de transmettre, regardez aussi
+            la <a href="/guide/donation-ou-assurance-vie-transmission">donation, comparée à
+            l'assurance-vie</a>, ou
+            le <a href="/guide/demembrement-nue-propriete-retraite">démembrement</a> pour un
+            bien immobilier. Les couples trouveront leur cas
+            dans <a href="/guide/epargne-retraite-en-couple-et-transmission">épargne retraite
+            en couple et transmission</a>.
           </p>
 
           <h2 id="clause">Comment rédiger la clause bénéficiaire ?</h2>
           <p>
-            La clause bénéficiaire désigne qui reçoit le capital ; une rédaction approximative peut
-            créer des litiges ou une répartition inattendue. Quelques principes :
+            La clause bénéficiaire désigne qui reçoit le capital. Mal rédigée, elle peut créer
+            des litiges ou une répartition que vous n'avez pas voulue. Pour l'éviter :
           </p>
           <ul>
             <li>
@@ -387,8 +373,8 @@ export default function GuideAvApres70Ans() {
 
           <h2 id="declaration">Comment déclarer, étape par étape ?</h2>
           <p>
-            Après le décès, ce sont les bénéficiaires, le notaire et l'assureur qui agissent, selon les cas.
-            Le déroulé habituel est le suivant :
+            Après le décès, ce sont les bénéficiaires, le notaire et l'assureur qui agissent,
+            selon les cas. Les étapes habituelles :
           </p>
           <ol>
             <li>
@@ -408,8 +394,8 @@ export default function GuideAvApres70Ans() {
             </li>
             <li>
               <strong>Déposer la déclaration si elle est due.</strong> Une succession ouverte en
-              France se déclare en principe dans les six mois du décès (à vérifier selon votre
-              situation). L'administration indique le formulaire à utiliser.
+              France se déclare en principe dans les six mois du décès. L'administration
+              indique le formulaire à utiliser.
             </li>
             <li>
               <strong>Régler les droits.</strong> Les droits dus sont payés au moment du dépôt de
@@ -437,13 +423,13 @@ export default function GuideAvApres70Ans() {
             <li>Une alternative (donation, démembrement) a été comparée.</li>
           </ul>
 
-          <h2 id="tableau">Quand ça vaut le coup, quand éviter</h2>
+          <h2 id="tableau">Dans quels cas verser, dans quels cas éviter</h2>
           <div className="table-scroll">
             <table>
               <thead>
                 <tr>
                   <th>L'assurance-vie après {agePivot} ans peut valoir le coup si…</th>
-                  <th>Mieux vaut y réfléchir à deux fois si…</th>
+                  <th>Mieux vaut comparer avec autre chose si…</th>
                 </tr>
               </thead>
               <tbody>
@@ -478,11 +464,11 @@ export default function GuideAvApres70Ans() {
               global.
             </li>
             <li>
-              <strong>Oublier que les primes sont taxées même en cas de perte :</strong> la valeur
-              de transmission peut être inférieure à la base réintégrée.
+              <strong>Oublier que les primes sont taxées même en cas de perte :</strong> le
+              capital transmis peut être inférieur à la base réintégrée.
             </li>
             <li>
-              <strong>Laisser une clause floue ou périmée :</strong> source de litiges.
+              <strong>Laisser une clause floue ou périmée :</strong> elle est source de litiges.
             </li>
             <li>
               <strong>Verser sans regarder les frais :</strong> l'économie de droits peut être
@@ -494,10 +480,10 @@ export default function GuideAvApres70Ans() {
 
           <h3>Que se passe-t-il pour une assurance-vie après 70 ans ?</h3>
           <p>
-            Elle reste utilisable : vous pouvez continuer à verser et racheter. Ce qui change est
-            la fiscalité du décès : les primes versées après {agePivot} ans sont taxées selon
-            l'article 757 B, avec un abattement global de {euros(abattementGlobal)}, et non selon
-            l'article 990 I.
+            Elle reste utilisable : vous pouvez continuer à verser et à racheter. Seule la
+            fiscalité du décès change. Les primes versées après {agePivot} ans relèvent de
+            l'article 757 B, avec un abattement global de {euros(abattementGlobal)}, et plus
+            de l'article 990 I.
           </p>
 
           <h3>Les intérêts d'une assurance-vie après 70 ans sont-ils taxés au décès ?</h3>
@@ -509,15 +495,15 @@ export default function GuideAvApres70Ans() {
 
           <h3>Quel est l'intérêt d'une assurance-vie après 70 ans ?</h3>
           <p>
-            L'exonération des gains pour la transmission, la libre désignation des bénéficiaires et
-            la disponibilité de l'épargne. L'avantage dépend de la valeur finale du contrat et des
-            frais ; il n'est jamais garanti, puisque les unités de compte peuvent perdre de la
+            L'exonération des gains à la transmission, le libre choix des bénéficiaires et une
+            épargne qui reste disponible. L'avantage dépend de la valeur finale du contrat et
+            des frais. Il n'est pas garanti : les unités de compte peuvent perdre de la
             valeur.
           </p>
 
           <h3>Faut-il déclarer l'assurance-vie au notaire ?</h3>
           <p>
-            Oui, il est prudent de l'informer : même si le capital est versé hors succession, les
+            Oui, il est prudent de l'informer. Le capital est versé hors succession, mais les
             primes versées après {agePivot} ans au-delà de l'abattement entrent dans l'actif
             successoral, et le notaire doit en tenir compte dans la déclaration.
           </p>
@@ -537,35 +523,28 @@ export default function GuideAvApres70Ans() {
 
           <h3>Vaut-il mieux donner de son vivant que verser sur une assurance-vie ?</h3>
           <p>
-            Cela dépend. La donation transfère la propriété immédiatement et bénéficie d'un
-            abattement renouvelable de {euros(abattementEnfant)} par parent et par enfant, mais
-            elle est irrévocable. L'assurance-vie reste disponible. Voir{" "}
-            <a href="/guide/donation-ou-assurance-vie-transmission">notre comparatif</a>.
+            Si vous n'aurez plus besoin de l'argent, la donation est à regarder d'abord : elle
+            bénéficie d'un abattement renouvelable de {euros(abattementEnfant)} par parent et
+            par enfant. Mais elle transfère la propriété immédiatement et elle est
+            irrévocable, alors que l'assurance-vie reste disponible.
+            Voir <a href="/guide/donation-ou-assurance-vie-transmission">notre comparatif</a>.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Avant de verser</h2>
           <p>
-            Après {agePivot} ans, l'assurance-vie change de nature fiscale : elle n'est plus
-            l'outil à abattement généreux que l'on décrit souvent, mais un contrat dont les primes
-            bénéficient d'un petit abattement global et dont les gains échappent aux droits. Dans
-            notre exemple, la différence avec un placement ordinaire est de {eur(differenceTotale)},
-            réelle mais très dépendante de la valeur finale du contrat et des abattements restants
-            des héritiers.
+            Dans notre exemple, verser après {agePivot} ans sur une assurance-vie fait
+            économiser {eur(differenceTotale)} par rapport à un placement ordinaire. Le gain
+            existe, mais il dépend beaucoup de la valeur finale du contrat et des abattements
+            qui restent à vos héritiers.
           </p>
           <p>
-            Avant de verser, la bonne démarche est de faire le point sur les abattements de vos
-            héritiers, de comparer avec une donation, de soigner la clause et de garder vos
-            liquidités. Pour la vue d'ensemble, voir{" "}
-            <a href="/strategies/assurance-vie-retraite">
-              la page assurance-vie pour la retraite
-            </a>{" "}
-            et{" "}
-            <a href="/guide/preparer-sa-retraite-guide-complet">
-              le guide complet pour préparer sa retraite
-            </a>
-            . Pour situer cette décision dans votre patrimoine, le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> peut servir de
-            point de départ.
+            Commencez donc par vérifier ces abattements, comparez avec une donation et gardez
+            de quoi financer votre propre retraite. Notre page
+            sur <a href="/strategies/assurance-vie-retraite">l'assurance-vie pour la
+            retraite</a> et <a href="/guide/preparer-sa-retraite-guide-complet">le guide
+            complet pour préparer sa retraite</a> donnent la vue d'ensemble. Vous pouvez aussi
+            nous poser vos questions lors du <a href="/bilan-retraite">bilan retraite gratuit
+            de 15 minutes</a>.
           </p>
 
           <h2 id="aller-plus-loin">Pour aller plus loin</h2>
@@ -606,22 +585,27 @@ export default function GuideAvApres70Ans() {
 
           <div className="note">
             <p>
-              Cette analyse est générale et ne constitue pas un conseil personnalisé ; en matière
-              de succession, un notaire peut examiner votre situation cas par cas. Les règles,
-              abattements et barèmes cités sont ceux en vigueur en novembre 2026 et peuvent être
-              modifiés. L'exemple chiffré est une illustration pédagogique sans lien avec un cas
-              réel : la valeur finale du contrat est une hypothèse et non un rendement attendu.
-              Les supports en unités de compte présentent un risque de perte en capital.
+              Cette analyse est générale et ne constitue pas un conseil personnalisé ; en
+              matière de succession, un notaire peut examiner votre cas. Les règles,
+              abattements et barèmes cités sont ceux en vigueur en novembre 2026 et peuvent
+              être modifiés. Dans l'exemple chiffré, la valeur finale du contrat est une
+              hypothèse et non un rendement attendu. Les supports en unités de compte
+              présentent un risque de perte en capital.
             </p>
           </div>
           <p>
-            Pour prolonger cette lecture : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a>, le <a href="/simulateur-retraite">simulateur de retraite</a> pour chiffrer un ordre de grandeur selon vos propres hypothèses et les espaces dédiés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+            À lire aussi : le <a href="/retraite-par-capitalisation">panorama de la retraite
+            par capitalisation</a>, le <a href="/simulateur-retraite">simulateur de
+            retraite</a> pour tester vos propres hypothèses, et les pages consacrées
+            aux <a href="/salaries">salariés</a>,
+            aux <a href="/independants">indépendants</a> et
+            aux <a href="/professions-liberales">professions libérales</a>.
           </p>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Transmettre se prépare avant 70 ans, et se vérifie après." />
+      <CtaBanner title="Vous voulez transmettre avec une assurance-vie ? Parlons de vos versements." />
     </>
   );
 }

@@ -97,12 +97,11 @@ export default function GuideScpiOuLmnp() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide décision · Immobilier et retraite</span>
+          <span className="eyebrow">Immobilier</span>
           <h1>SCPI ou LMNP pour compléter sa retraite : comment choisir ?</h1>
           <p className="sub">
-            Gestion, ticket d'entrée, liquidité, fiscalité, risques propres à chacun : un
-            comparatif pour décider, avec un exemple chiffré composite. Mis à jour en novembre
-            2026.
+            La gestion, la mise de départ, la revente, l'impôt et les risques de chacun, avec un
+            exemple chiffré. Mis à jour en novembre 2026.
           </p>
         </div>
       </section>
@@ -110,31 +109,30 @@ export default function GuideScpiOuLmnp() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> la SCPI est un placement délégué, accessible dès un
-              ticket modeste, mais peu liquide et dont le prix de part peut baisser. Le LMNP en
-              résidence gérée est un investissement immobilier direct, au ticket élevé, dont le
-              revenu dépend d'un exploitant. Aucun des deux ne garantit de revenu ni de capital.
+              <strong>L'essentiel :</strong> la SCPI se gère toute seule et s'achète avec une petite
+              somme, mais elle est peu liquide et le prix de la part peut baisser. Le LMNP en
+              résidence gérée demande un gros capital, et son revenu dépend d'un exploitant. Aucun des deux ne garantit de revenu ni de capital.
               Dans l'exemple chiffré de ce guide, pour {euros(C.capitalEngage)} engagés, le revenu
               net d'impôt s'établit autour de {eur(scpiNetMois)} par mois pour la SCPI et de{" "}
-              {eur(lmnpNetMois)} par mois pour le LMNP, selon des hypothèses fragiles qui montrent
-              surtout que la comparaison se joue sur les risques, pas sur le rendement affiché.
+              {eur(lmnpNetMois)} par mois pour le LMNP. Ces hypothèses sont fragiles : comparez surtout
+              ce que vous risquez de perdre de chaque côté.
             </p>
           </div>
 
           <div className="sommaire">
             <strong>Sommaire</strong>
             <ol>
-              <li><a href="#fond">SCPI ou LMNP : quelle différence de fond pour un futur retraité ?</a></li>
+              <li><a href="#fond">SCPI et LMNP : quelle différence ?</a></li>
               <li><a href="#gestion">Quelle gestion, et combien de temps faut-il y consacrer ?</a></li>
-              <li><a href="#ticket">Quel ticket d'entrée pour chacun ?</a></li>
-              <li><a href="#liquidite">Quelle liquidité, et que vaut une sortie ?</a></li>
+              <li><a href="#ticket">Combien faut-il pour commencer ?</a></li>
+              <li><a href="#liquidite">Peut-on revendre facilement ?</a></li>
               <li><a href="#fiscalite">Comment sont imposés les revenus de chacun ?</a></li>
-              <li><a href="#risques">Quels risques propres à chacun, résidence gérée comprise ?</a></li>
-              <li><a href="#exemple">Un exemple chiffré composite, sans promesse</a></li>
-              <li><a href="#tableau">Quand l'un, quand l'autre : le tableau de décision</a></li>
+              <li><a href="#risques">Quels sont les risques de chacun ?</a></li>
+              <li><a href="#exemple">Un exemple chiffré</a></li>
+              <li><a href="#tableau">SCPI ou LMNP selon votre cas</a></li>
               <li><a href="#demarche">Comment décider, étape par étape ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Notre avis</a></li>
               <li><a href="#aller-plus-loin">Pour aller plus loin</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
@@ -142,28 +140,25 @@ export default function GuideScpiOuLmnp() {
 
           <p>
             Quand on cherche un revenu complémentaire pour la retraite, l'immobilier vient vite à
-            l'esprit. Puis viennent deux visages très différents : des parts de SCPI, que l'on
-            souscrit en quelques clics, ou un appartement meublé en résidence gérée, acheté devant
-            notaire. Les deux promettent un revenu « sans gestion ». Mais la ressemblance s'arrête
-            là.
+            l'esprit. Vous pouvez souscrire des parts de SCPI en quelques clics, ou acheter devant
+            notaire un appartement meublé en résidence gérée. Les deux se vendent comme un revenu
+            « sans gestion », alors que ce sont des placements très différents.
           </p>
           <p>
-            Prenons un profil illustratif, sans lien avec un cas réel : un couple de 58 et 60 ans,
+            Prenons un exemple fictif : un couple de 58 et 60 ans,
             propriétaire de sa résidence principale, qui dispose de {euros(K)} à placer et veut
-            préparer un complément de revenus pour dans cinq à sept ans. Sa question : « SCPI ou
-            LMNP ? ». Ce guide donne les critères pour décider, sans désigner de produit. Pour
-            situer l'immobilier dans l'ensemble d'une stratégie, notre{" "}
-            <a href="/guide/immobilier-et-retraite-guide-complet">guide complet sur l'immobilier et la retraite</a>{" "}
-            en pose le cadre.
+            préparer un complément de revenus pour dans cinq à sept ans. Nous comparons les deux
+            solutions avec ses chiffres, sans recommander de produit. Si vous n'êtes pas encore sûr
+            de vouloir de l'immobilier, commencez par notre{" "}
+            <a href="/guide/immobilier-et-retraite-guide-complet">guide complet sur l'immobilier et la retraite</a>.
           </p>
 
-          <h2 id="fond">SCPI ou LMNP : quelle différence de fond pour un futur retraité ?</h2>
+          <h2 id="fond">SCPI et LMNP : quelle différence ?</h2>
           <p>
-            Une SCPI est une société qui détient un parc immobilier mutualisé, dont vous achetez des
-            parts ; vous êtes associé, sans propriété d'un bien précis. Le LMNP est un statut
-            fiscal : vous achetez un bien meublé (souvent en résidence gérée, avec un exploitant) et
-            en percevez les loyers. La première est un placement financier à sous-jacent immobilier,
-            le second un investissement immobilier direct.
+            Une SCPI est une société qui possède de nombreux immeubles. Vous en achetez des parts : vous
+            êtes associé, sans être propriétaire d'un bien précis. Le LMNP est un statut fiscal. Vous
+            achetez un logement meublé, souvent en résidence gérée avec un exploitant, et vous en
+            percevez les loyers.
           </p>
           <div className="table-scroll">
             <table>
@@ -186,7 +181,7 @@ export default function GuideScpiOuLmnp() {
                   <td>Déléguée à l'exploitant, mais vous restez propriétaire</td>
                 </tr>
                 <tr>
-                  <td>Ticket d'entrée</td>
+                  <td>Mise de départ</td>
                   <td>Quelques centaines d'euros pour une part, selon la SCPI</td>
                   <td>Plusieurs dizaines à plusieurs centaines de milliers d'euros</td>
                 </tr>
@@ -216,57 +211,53 @@ export default function GuideScpiOuLmnp() {
 
           <h2 id="gestion">Quelle gestion, et combien de temps faut-il y consacrer ?</h2>
           <p>
-            Dans les deux cas, le quotidien est délégué : la SCPI n'exige que le suivi de ses
-            comptes rendus et de son assemblée générale ; le LMNP en résidence gérée confie
-            l'exploitation à un gestionnaire lié par un bail commercial. La différence est ce que
-            vous restez à supporter.
+            Dans les deux cas, quelqu'un d'autre s'occupe du quotidien. Avec une SCPI, il vous reste à
+            lire les comptes rendus et à suivre l'assemblée générale. En LMNP en résidence gérée,
+            l'exploitation revient à un gestionnaire lié par un bail commercial.
           </p>
           <p>
-            En SCPI, vous ne gérez ni locataires ni travaux, mais vous ne décidez de rien non plus :
-            le choix des immeubles appartient à la société de gestion. En LMNP, vous êtes propriétaire
-            d'un lot : taxe foncière, charges de copropriété non récupérables, gros travaux et
-            déclarations annuelles (liasse fiscale au réel, ou case dédiée en micro-BIC) restent de
-            votre côté. Le gain de temps n'est donc pas équivalent.
+            La SCPI prend moins de temps. Vous ne gérez ni locataires ni travaux, mais vous ne choisissez
+            pas non plus les immeubles : c'est le rôle de la société de gestion. En LMNP, vous êtes
+            propriétaire d'un logement. La taxe foncière, les charges de copropriété non
+            récupérables, les gros travaux et les déclarations annuelles (liasse fiscale au réel, ou
+            case dédiée en micro-BIC) restent pour vous.
           </p>
 
-          <h2 id="ticket">Quel ticket d'entrée pour chacun ?</h2>
+          <h2 id="ticket">Combien faut-il pour commencer ?</h2>
           <p>
-            La SCPI permet de commencer petit et de lisser ses souscriptions dans le temps, ce qui
-            convient à un capital qui se libère par morceaux. Le LMNP exige un capital d'un seul
-            tenant ou un crédit : l'exemple de référence de ce site retient{" "}
-            {euros(IMMO_EXEMPLES.lmnpGere.prixAcquisitionHT)} hors taxes pour un lot neuf en résidence
-            gérée, avec {L.notaireNeufMin} à {L.notaireNeufMax} % de frais de notaire dans le neuf
-            (ordre de grandeur indicatif, à confirmer auprès du notaire pour un programme donné).
+            Avec une SCPI, vous pouvez commencer par quelques parts et en racheter quand vous avez de
+            l'argent disponible. Le LMNP demande tout le capital d'un coup, ou un crédit. Dans nos
+            guides, nous prenons l'exemple d'un logement neuf en résidence gérée
+            à {euros(IMMO_EXEMPLES.lmnpGere.prixAcquisitionHT)} hors taxes, avec {L.notaireNeufMin} à {L.notaireNeufMax} % de frais de notaire dans le neuf
+            (à confirmer auprès du notaire pour un programme donné).
           </p>
           <p>
-            Le financement par crédit change la nature du risque dans les deux cas : l'effort mensuel
-            reste dû même si le revenu baisse. Les subtilités sont traitées dans{" "}
+            Si vous empruntez, la mensualité reste due même quand le revenu baisse, avec l'une comme avec
+            l'autre. Voir{" "}
             <a href="/guide/scpi-a-credit-ou-comptant">notre guide sur la SCPI à crédit ou comptant</a>{" "}
             et <a href="/guide/combien-coute-un-investissement-locatif">celui sur le coût d'un investissement locatif</a>.
           </p>
 
-          <h2 id="liquidite">Quelle liquidité, et que vaut une sortie ?</h2>
+          <h2 id="liquidite">Peut-on revendre facilement ?</h2>
           <p>
-            La liquidité est le point faible commun, sous des formes différentes. Pour les SCPI,
-            l'ASPIM relève, pour le 1<sup>er</sup> semestre 2026, un prix de part moyen pondéré en
+            Non, dans les deux cas. Pour les SCPI, l'ASPIM relève, pour le 1<sup>er</sup> semestre 2026, un prix de part moyen pondéré en
             baisse de {pct1(Math.abs(M.variationPrixPartS12026))} et {pct1(M.partsEnAttenteS12026Pct)}{" "}
             de la capitalisation en attente de retrait ({M.partsEnAttenteS12026Md.toLocaleString("fr-FR")} milliards d'euros) ; en
             2025, le prix de part moyen avait déjà reculé de {pct1(Math.abs(M.variationPrixPart2025))}.
-            Un retrait n'est pas garanti : il dépend de la présence d'acheteurs.
+            Pour sortir, il faut qu'il y ait des acheteurs, et rien ne le garantit.
           </p>
           <p>
-            Pour le LMNP en résidence gérée, la sortie est une vente immobilière : délai de plusieurs
-            mois, frais, et un marché de seconde main où les acquéreurs paient moins cher que le
-            neuf. Les deux se pensent donc comme des placements à horizon long, que l'on ne
-            sollicite pas pour un besoin court. À la retraite, c'est un point d'attention : un
-            capital immobilisé ne peut pas servir à un imprévu.
+            Sortir d'un LMNP en résidence gérée, c'est vendre un logement. Il faut compter plusieurs mois
+            et des frais, sur un marché de seconde main où les acquéreurs paient moins cher que le
+            neuf. N'y mettez donc que de l'argent dont vous n'aurez pas besoin avant longtemps, et
+            gardez de côté de quoi faire face à un imprévu, surtout à la retraite.
           </p>
 
           <h2 id="fiscalite">Comment sont imposés les revenus de chacun ?</h2>
           <p>
-            Les revenus d'une SCPI détenue en direct sont des revenus fonciers : ajoutés à vos
-            autres revenus, imposés à votre tranche marginale, avec {pct(psFoncier)} de prélèvements
-            sociaux. Un abattement de {SF.microFoncierAbattement} % existe en micro-foncier sous{" "}
+            Les revenus d'une SCPI détenue en direct sont des revenus fonciers. Ils s'ajoutent à vos
+            autres revenus et sont imposés à votre tranche marginale, avec {pct(psFoncier)} de
+            prélèvements sociaux. Un abattement de {SF.microFoncierAbattement} % existe en micro-foncier sous{" "}
             {euros(SF.microFoncierPlafond)} de recettes, mais il n'est ouvert au porteur de parts que
             s'il loue aussi un bien nu en direct (CGI, art. 32) ; à défaut, c'est le régime réel. À la revente, la plus-value suit le régime des plus-values
             immobilières (impôt de {SF.pvIR} % avant abattements pour durée de détention, plus
@@ -280,18 +271,17 @@ export default function GuideScpiOuLmnp() {
             réduire fortement le résultat imposable. Depuis la loi de finances pour 2025, les
             amortissements déduits sont réintégrés dans le calcul de la plus-value à la revente (
             {L.texteReintegration}). Le projet de loi de finances pour 2027 (article 7) prévoyait
-            en outre de plafonner l'amortissement en LMNP ; toujours en discussion au Parlement et
-            non adopté au 23 novembre 2026, il montre que ce terrain reste mouvant : surveillez-le
-            avant de décider.
+            en outre de plafonner l'amortissement en LMNP. Il était toujours en discussion au Parlement
+            et non adopté au 23 novembre 2026 : vérifiez où il en est avant de décider.
           </p>
           <p>
-            Dans les deux cas, ces revenus entrent dans votre revenu fiscal de référence, qui
-            conditionne notamment le taux de CSG sur les pensions : voir{" "}
+            Dans les deux cas, ces revenus augmentent votre revenu fiscal de référence, dont dépend notamment le taux de CSG sur les pensions : voir{" "}
             <a href="/guide/revenus-locatifs-et-retraite-cumul-impots-cotisations">revenus locatifs et retraite : cumul, impôts, cotisations</a>.
-            Pour le détail SCPI, <a href="/guide/scpi-fiscalite-revenus-plus-values">notre guide sur la fiscalité des SCPI</a>.
+            Pour les SCPI, tout est détaillé dans{" "}
+            <a href="/guide/scpi-fiscalite-revenus-plus-values">notre guide sur la fiscalité des SCPI</a>.
           </p>
 
-          <h2 id="risques">Quels risques propres à chacun, résidence gérée comprise ?</h2>
+          <h2 id="risques">Quels sont les risques de chacun ?</h2>
           <h3>Les risques de la SCPI</h3>
           <ul>
             <li>
@@ -303,12 +293,12 @@ export default function GuideScpiOuLmnp() {
               et du taux d'occupation ; elles peuvent baisser.
             </li>
             <li>
-              <strong>Liquidité limitée.</strong> Les parts en attente de retrait montrent que la
-              sortie peut prendre du temps.
+              <strong>Revente lente.</strong> Des parts attendent aujourd'hui un acheteur : la sortie peut
+              prendre du temps.
             </li>
             <li>
-              <strong>Dépendance à la société de gestion.</strong> Stratégie, endettement et frais
-              relèvent de ses décisions.
+              <strong>Dépendance à la société de gestion.</strong> C'est elle qui décide de la
+              stratégie, de l'endettement et des frais.
             </li>
           </ul>
           <h3>Les risques du LMNP en résidence gérée</h3>
@@ -322,8 +312,8 @@ export default function GuideScpiOuLmnp() {
               (étudiant, senior, tourisme, santé).
             </li>
             <li>
-              <strong>Décote à la revente.</strong> Le neuf achète une partie de services et de
-              mobilier qui se déprécie.
+              <strong>Décote à la revente.</strong> Dans le prix du neuf, vous payez aussi des services et
+              du mobilier, qui perdent de la valeur.
             </li>
             <li>
               <strong>Réforme fiscale.</strong> L'avantage de l'amortissement a déjà été réduit
@@ -340,12 +330,11 @@ export default function GuideScpiOuLmnp() {
             <a href="/guide/lmnp-reforme-amortissement-plus-value">la réforme de l'amortissement</a>.
           </p>
 
-          <h2 id="exemple">Un exemple chiffré composite, sans promesse</h2>
+          <h2 id="exemple">Un exemple chiffré</h2>
           <div className="note">
             <p>
-              Cas purement illustratif, sans lien avec un cas réel et sans projection. Les taux de
-              distribution et de rendement sont des hypothèses de calcul : ils ne sont ni observés ni
-              garantis. Le calcul suppose un foyer à {pct(C.tmi)} de tranche marginale, aucun
+              Cet exemple est fictif. Les taux de distribution et de rendement sont des hypothèses de
+              calcul, ni observées ni garanties. Le calcul suppose un foyer à {pct(C.tmi)} de tranche marginale, aucun
               crédit, des revenus constants, un micro-BIC pour le LMNP et l'absence d'abattement en
               SCPI. Vacance locative, frais de revente, frais de notaire et mobilier ne sont pas
               pris en compte.
@@ -401,27 +390,28 @@ export default function GuideScpiOuLmnp() {
             </table>
           </div>
           <p>
-            Ce tableau ne dit pas que le LMNP « rapporte plus ». L'écart de revenu net dépend
-            presque entièrement de l'abattement micro-BIC, de l'absence de vacance et de frais
-            d'acquisition ignorés ; et surtout, il masque le risque : le LMNP concentre ces {euros(K)}{" "}
-            sur un seul exploitant, la SCPI les répartit sur un portefeuille mais expose le capital
-            à la baisse du prix de part. Pour juger de l'adéquation à votre situation, comparez
-            les <em>deux</em> colonnes de scénario défavorable, pas la ligne « revenu net ».
+            N'en concluez pas que le LMNP « rapporte plus ». L'écart de revenu net vient presque
+            entièrement de l'abattement micro-BIC, et de ce que nous avons laissé de côté : la vacance
+            et les frais d'acquisition. Le risque n'est pas le même non plus. Le LMNP place ces{" "}
+            {euros(K)} chez un seul exploitant ; la SCPI les répartit sur de nombreux immeubles, mais
+            votre capital baisse si le prix de la part baisse. La ligne à regarder est celle du
+            scénario défavorable, dans les <em>deux</em> colonnes : demandez-vous laquelle de ces
+            pertes vous supporteriez le mieux.
           </p>
 
-          <h2 id="tableau">Quand l'un, quand l'autre : le tableau de décision</h2>
+          <h2 id="tableau">SCPI ou LMNP selon votre cas</h2>
           <div className="table-scroll">
             <table>
               <thead>
                 <tr>
                   <th>Votre situation</th>
-                  <th>Piste de réflexion</th>
+                  <th>Ce qui convient plutôt</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
                   <td>Capital qui se libère par étapes, besoin de souplesse</td>
-                  <td>La SCPI permet des souscriptions progressives ; le LMNP, non.</td>
+                  <td>La SCPI, car vous pouvez souscrire petit à petit. Le LMNP ne le permet pas.</td>
                 </tr>
                 <tr>
                   <td>Capital important disponible d'un seul tenant, horizon long, goût pour la détention directe</td>
@@ -429,7 +419,7 @@ export default function GuideScpiOuLmnp() {
                 </tr>
                 <tr>
                   <td>Crainte de l'exploitant unique</td>
-                  <td>La SCPI mutualise ; le LMNP, non.</td>
+                  <td>La SCPI, qui répartit le risque entre de nombreux locataires.</td>
                 </tr>
                 <tr>
                   <td>Imposition élevée aujourd'hui, revenus futurs moins taxés</td>
@@ -441,7 +431,7 @@ export default function GuideScpiOuLmnp() {
                 </tr>
                 <tr>
                   <td>Aucun goût pour le suivi d'un bien</td>
-                  <td>La SCPI limite la charge administrative ; le LMNP en laisse davantage.</td>
+                  <td>La SCPI, qui demande moins de démarches administratives que le LMNP.</td>
                 </tr>
               </tbody>
             </table>
@@ -454,7 +444,7 @@ export default function GuideScpiOuLmnp() {
               voulez-vous lui confier, et que se passe-t-il si elle baisse de {pct1(C.lmnp.baisseLoyerPct)} ?
             </li>
             <li>
-              <strong>Constituer d'abord une réserve et regarder les autres enveloppes.</strong>{" "}
+              <strong>Constituer d'abord une réserve et regarder les autres placements.</strong>{" "}
               Comparez avec <a href="/guide/immobilier-locatif-ou-assurance-vie">l'assurance-vie</a>{" "}
               et <a href="/guide/per-ou-immobilier-locatif">le PER</a> avant de choisir l'immobilier.
             </li>
@@ -473,51 +463,52 @@ export default function GuideScpiOuLmnp() {
             </li>
             <li>
               <strong>Faire valider par un professionnel indépendant.</strong> Fiscalité,
-              succession, financement : un avis personnalisé s'impose avant tout engagement.
+              succession, financement : demandez un avis sur votre dossier avant de vous engager.
             </li>
           </ol>
           <p>
-            Check-list de départ : durée d'immobilisation acceptée ; part du patrimoine concernée ;
-            tolérance à une baisse de revenu ; besoin de capital éventuel ; frais d'entrée et de
-            sortie lus ; fiscalité chiffrée ; solution de repli si l'exploitant ou la société de
-            gestion change de stratégie.
+            Avant de signer, vous devez savoir combien de temps vous pouvez bloquer cet argent, quelle
+            part de votre patrimoine il représente et quelle baisse de revenu vous supporteriez.
+            Vérifiez aussi que vous avez lu les frais d'entrée et de sortie, chiffré l'impôt, et prévu
+            une solution de repli si l'exploitant ou la société de gestion change de stratégie.
           </p>
 
           <h2 id="faq">Questions fréquentes</h2>
 
           <h3>Vaut-il mieux investir en SCPI ou en LMNP ?</h3>
           <p>
-            Il n'y a pas de réponse générale : la SCPI mutualise le risque et demande peu de
-            capital, le LMNP est un bien unique, plus engageant et plus concentré. Le choix dépend
-            de votre capital, de votre horizon, de votre fiscalité et de votre tolérance au risque.
+            La SCPI répartit le risque et demande peu de capital : elle convient mieux si vous investissez
+            petit à petit ou si vous ne voulez pas suivre un bien. Le LMNP s'adresse à ceux qui ont un
+            capital important, du temps devant eux et qui acceptent de dépendre d'un seul exploitant.
           </p>
 
           <h3>Quels sont les inconvénients du LMNP ?</h3>
           <p>
-            Dépendance à un exploitant, ticket élevé, charges non récupérables, décote possible à
-            la revente et évolution de la fiscalité des amortissements. Détail dans{" "}
+            Vous dépendez d'un exploitant, il faut un gros capital, une partie des charges reste pour
+            vous, la revente peut se faire avec une décote et la fiscalité des amortissements a
+            changé. Le détail est dans{" "}
             <a href="/guide/lmnp-risques">notre guide des risques du LMNP</a>.
           </p>
 
           <h3>Le LMNP est-il vraiment rentable ?</h3>
           <p>
             Le rendement dépend du prix d'achat, du loyer et de l'exploitant. Un rendement brut
-            affiché ne dit rien de la vacance, des charges ni de la fiscalité : calculez le net sur
-            deux scénarios plutôt que de vous fier à une brochure.
+            affiché ne dit rien de la vacance, des charges ni de la fiscalité. Ne vous fiez pas à la
+            brochure : calculez le net avec un scénario central et un scénario défavorable.
           </p>
 
           <h3>Une SCPI est-elle un placement sûr ?</h3>
           <p>
-            Non, au sens où ni le capital ni le revenu ne sont garantis. Le prix de part peut
-            baisser, les distributions varier et la sortie prendre du temps. Les sociétés sont
-            encadrées par l'AMF, ce qui n'élimine pas le risque économique.
+            Non : ni le capital ni le revenu ne sont garantis. Le prix de part peut baisser, les
+            distributions varier et la sortie prendre du temps. L'AMF encadre ces sociétés, mais elle
+            ne vous protège pas contre une baisse du marché immobilier.
           </p>
 
           <h3>Peut-on cumuler SCPI et LMNP ?</h3>
           <p>
-            Oui, rien ne l'interdit, mais le cumul concentre une part importante du patrimoine
-            sur l'immobilier. Pensez à la diversification vers d'autres actifs avant de multiplier
-            les lignes immobilières.
+            Oui, rien ne l'interdit. Mais une part importante de votre patrimoine se retrouve alors dans
+            l'immobilier, surtout si vous êtes déjà propriétaire de votre logement. Pensez d'abord à
+            d'autres types de placements.
           </p>
 
           <h3>Quelle fiscalité à la revente ?</h3>
@@ -535,27 +526,27 @@ export default function GuideScpiOuLmnp() {
             <a href="/guide/lmnp-ou-locatif-nu">notre guide LMNP ou location nue</a>.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Notre avis</h2>
           <p>
-            SCPI et LMNP ne sont pas deux façons d'obtenir le même revenu : l'une achète une part de
-            portefeuille, l'autre un lot unique. Le critère de choix n'est pas le rendement affiché,
-            mais ce que vous acceptez de risquer et de bloquer. Dans l'exemple composite, l'écart
-            de revenu net s'efface devant l'écart de risque.
+            Choisissez d'abord selon ce que vous acceptez de risquer et de bloquer, ensuite selon le
+            rendement. Pour qui cherche un complément de retraite sans rien gérer, la SCPI est plus
+            simple et mieux répartie. Le LMNP en résidence gérée demande de croire en un exploitant
+            précis, dans un immeuble précis, après avoir lu son bail et ses comptes.
           </p>
           <p>
-            Ne pas mener cette comparaison a un coût : confier à l'immobilier une part du revenu de
-            retraite qu'une baisse de loyer ou de prix de part rendrait inconfortable, ou
-            immobiliser un capital dont on aurait eu besoin.
+            Dans les deux cas, limitez la somme. Une baisse de loyer ou de prix de part ne doit pas vous
+            mettre en difficulté, et vous ne devez pas bloquer un capital dont vous pourriez avoir
+            besoin.
           </p>
           <p>
-            Si la SCPI vous semble la piste la plus adaptée, la suite logique est la méthode pour la
-            choisir : <a href="/guide/comment-choisir-une-scpi-checklist">notre check-list avant de souscrire</a>.
-            Pour replacer l'immobilier dans votre trajectoire, le{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> donne un premier ordre de
-            grandeur, et le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> sert
-            à poser le cadre. L'immobilier n'est qu'une brique d'une{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> : professions
-            libérales, indépendants et salariés trouvent leurs repères dans les espaces{" "}
+            Vous penchez pour la SCPI ? Passez à{" "}
+            <a href="/guide/comment-choisir-une-scpi-checklist">notre check-list avant de souscrire</a>.
+            Pour savoir de quel complément vous aurez besoin, utilisez le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a> ou réservez un{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>. L'immobilier n'est
+            qu'une partie d'une{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> ; nous détaillons
+            les autres selon votre métier dans les espaces{" "}
             <a href="/professions-liberales">professions libérales</a>,{" "}
             <a href="/independants">indépendants</a> et <a href="/salaries">salariés</a>.
           </p>
@@ -598,9 +589,8 @@ export default function GuideScpiOuLmnp() {
             <p>
               Cette analyse est générale et ne constitue pas un conseil personnalisé. Les règles et
               taux cités sont ceux en vigueur en novembre 2026 ; le projet de loi de finances pour
-              2027 n'étant pas adopté à cette date, la fiscalité du LMNP peut évoluer. Les cas
-              chiffrés sont des illustrations pédagogiques sans valeur de promesse. Un
-              investissement immobilier, en direct ou via une SCPI, présente un risque de perte en
+              2027 n'étant pas adopté à cette date, la fiscalité du LMNP peut évoluer. Les exemples
+              chiffrés sont fictifs. Un investissement immobilier, en direct ou via une SCPI, présente un risque de perte en
               capital, une liquidité limitée, et les performances passées ne préjugent pas des
               performances futures.
             </p>
@@ -609,7 +599,7 @@ export default function GuideScpiOuLmnp() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="SCPI ou LMNP se compare. La bonne part d'immobilier se construit." />
+      <CtaBanner title="Quelle place pour l'immobilier dans votre retraite ?" />
     </>
   );
 }

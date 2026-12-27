@@ -73,11 +73,11 @@ export default function GuideRetraiteProgressiveDemarche() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · Démarches de fin de carrière</span>
+          <span className="eyebrow">Guide</span>
           <h1>Retraite progressive : la démarche, l'accord de l'employeur et les délais</h1>
           <p className="sub">
-            Qui doit demander quoi, à qui, dans quel ordre et avec quels délais pour passer à temps
-            partiel tout en touchant une fraction de sa pension. Mis à jour en {P.maj}.
+            À qui écrire, dans quel ordre et combien de temps à l'avance pour passer à temps partiel
+            tout en touchant une fraction de votre pension. Mis à jour en {P.maj}.
           </p>
         </div>
       </section>
@@ -85,13 +85,13 @@ export default function GuideRetraiteProgressiveDemarche() {
         <div className="container prose">
           <div className="resume-executif">
             <p>
-              <strong>L'essentiel :</strong> la retraite progressive suppose d'avoir au moins{" "}
+              <strong>L'essentiel :</strong> pour demander une retraite progressive, il faut au moins{" "}
               {R.ageRetraiteProgressive} ans, {R.trimestresRetraiteProgressive} trimestres et un
               temps de travail compris entre {R.quotiteMin} % et {R.quotiteMax} % d'un temps
-              complet. La démarche se déroule en deux temps : une lettre recommandée à l'employeur,
-              envoyée au moins {P.lettreEmployeurMoisAvant} mois avant la date souhaitée (il a{" "}
-              {R.delaiReponseEmployeurMois} mois pour répondre ; sans réponse écrite et motivée,
-              son accord est réputé acquis), puis une demande en ligne à la caisse, déposable au plus
+              complet. Envoyez d'abord une lettre recommandée à l'employeur, au
+              moins {P.lettreEmployeurMoisAvant} mois avant la date souhaitée. Il
+              a {R.delaiReponseEmployeurMois} mois pour répondre ; sans réponse écrite et motivée,
+              son accord est réputé acquis. Déposez ensuite une demande en ligne à la caisse, au plus
               tôt {R.delaiDemandeCaisseMois} mois avant la date de début. La fraction de pension
               versée est égale à 100 % moins la quotité travaillée.
             </p>
@@ -108,28 +108,25 @@ export default function GuideRetraiteProgressiveDemarche() {
               <li><a href="#montant">Comment est calculée la fraction de pension, et que deviennent les cotisations ?</a></li>
               <li><a href="#checklist">Check-list et documents à rassembler</a></li>
               <li><a href="#pieges">Quels pièges éviter ?</a></li>
-              <li><a href="#quand">Quand ça vaut le coup, quand éviter</a></li>
+              <li><a href="#quand">Pour qui la retraite progressive est-elle intéressante ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Compenser la baisse de revenu</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
 
           <p>
-            Prenons Marc, un salarié de 61 ans (cas composite, sans lien avec une situation réelle).
-            Il aimerait passer à trois jours par semaine à la rentrée, mais il hésite devant la
-            marche à suivre : faut-il d'abord prévenir son employeur ou déposer un dossier à la
-            caisse ? Que se passe-t-il si son responsable tarde à répondre ? Et à partir de quand
-            la fraction de pension sera-t-elle versée ?
+            Prenons Marc, un salarié de 61 ans (exemple fictif). Il aimerait passer à trois jours par
+            semaine à la rentrée. Il ne sait pas s'il doit d'abord prévenir son employeur ou déposer un
+            dossier à la caisse, ni ce qui se passe si son responsable tarde à répondre.
           </p>
           <p>
-            Ce guide est volontairement centré sur la <strong>démarche</strong> : conditions,
-            courriers, délais, pièges. La comparaison entre retraite progressive et cumul
-            emploi-retraite, les règles de 2027 et un exemple de calcul à 60 % de quotité sont dans
-            notre guide{" "}
-            <a href="/guide/retraite-progressive-ou-cumul-emploi-retraite">retraite progressive ou cumul emploi-retraite</a>.
-            Nous traitons ici le salarié du secteur privé ; les agents publics relèvent de règles
-            propres.
+            Ce guide détaille les conditions, les courriers et les délais pour un salarié du secteur
+            privé ; les agents publics ont leurs propres règles. Si vous hésitez encore avec le cumul
+            emploi-retraite, lisez d'abord{" "}
+            <a href="/guide/retraite-progressive-ou-cumul-emploi-retraite">retraite progressive ou cumul emploi-retraite</a>,
+            qui compare les deux, présente les règles de 2027 et donne un exemple de calcul à 60 % de
+            quotité (la part d'un temps complet que vous travaillez).
           </p>
 
           <h2 id="conditions">Quelles conditions remplir avant de commencer ?</h2>
@@ -171,8 +168,8 @@ export default function GuideRetraiteProgressiveDemarche() {
             </li>
             <li>
               <strong>Fixer la quotité et la date de début avec l'employeur.</strong> Les
-              conditions de travail (jours, horaires, charge) se définissent en concertation :
-              mieux vaut en parler avant d'écrire.
+              conditions de travail (jours, horaires, charge) se définissent en concertation.
+              Parlez-en avant d'écrire.
             </li>
             <li>
               <strong>Envoyer la lettre recommandée avec accusé de réception.</strong> Elle précise
@@ -202,14 +199,13 @@ export default function GuideRetraiteProgressiveDemarche() {
             L'employeur dispose de {R.delaiReponseEmployeurMois} mois à compter de la réception de
             la lettre. S'il ne répond pas par écrit de façon motivée dans ce délai, la demande est
             acceptée (service-public.gouv.fr, F12842). S'il refuse, il doit justifier que la durée
-            de travail demandée est incompatible avec l'activité économique de l'entreprise : un
-            refus non motivé ne tient pas.
+            de travail demandée est incompatible avec l'activité économique de l'entreprise. Un refus
+            non motivé ne suffit pas.
           </p>
           <p>
-            En pratique, le dialogue vaut mieux que la procédure. Proposer un planning précis
-            (jours travaillés, transmission des dossiers, éventuel tutorat) rend l'accord plus
-            facile. Gardez la preuve d'envoi et de réception de votre lettre : c'est elle qui fait
-            courir le délai. Un désaccord persistant relève du conseil des prud'hommes ou de
+            Pour faciliter l'accord, proposez un planning précis (jours travaillés, transmission des
+            dossiers, éventuel tutorat). Gardez la preuve d'envoi et de réception de votre lettre :
+            c'est la réception qui fait courir le délai. Un désaccord persistant relève du conseil des prud'hommes ou de
             l'inspection du travail ; un professionnel du droit social vous orientera selon votre
             convention collective.
           </p>
@@ -220,11 +216,11 @@ export default function GuideRetraiteProgressiveDemarche() {
             progressive », avec l'attestation de l'employeur. Elle peut être déposée au plus tôt{" "}
             {R.delaiDemandeCaisseMois} mois avant la date souhaitée. Le dossier peut être enregistré
             pendant {P.dossierEnregistreJours} jours pour être complété plus tard ; un formulaire
-            papier existe pour ceux qui ne passent pas par le numérique.
+            papier existe si vous préférez ne pas passer par internet.
           </p>
           <p>
-            La demande est distincte de la demande de retraite définitive, qui interviendra plus
-            tard, à l'arrêt complet de l'activité (voir{" "}
+            Vous devrez faire une autre demande, celle de la retraite définitive, à l'arrêt complet de
+            l'activité (voir{" "}
             <a href="/guide/demande-de-retraite-demarches-calendrier">notre guide sur la demande de retraite</a>).
             La retraite complémentaire Agirc-Arrco applique la même fraction, sur la base de la
             demande transmise.
@@ -232,10 +228,10 @@ export default function GuideRetraiteProgressiveDemarche() {
 
           <h2 id="calendrier">Quel calendrier suivre ? Un exemple daté</h2>
           <p>
-            Imaginons un début de retraite progressive au {debutTexte}. Le tableau ci-dessous place
-            chaque étape ; seuls les délais de {P.lettreEmployeurMoisAvant}, {R.delaiReponseEmployeurMois}{" "}
-            et {R.delaiDemandeCaisseMois} mois viennent de la source officielle, les autres repères
-            sont pratiques.
+            Le tableau suppose un début de retraite progressive au {debutTexte}. Les délais
+            de {P.lettreEmployeurMoisAvant}, {R.delaiReponseEmployeurMois}{" "}
+            et {R.delaiDemandeCaisseMois} mois viennent de la source officielle ; les autres dates sont
+            nos suggestions.
           </p>
           <div className="table-scroll">
             <table>
@@ -276,15 +272,14 @@ export default function GuideRetraiteProgressiveDemarche() {
             </table>
           </div>
           <p>
-            La date d'effet exacte de la pension et le délai de traitement dépendent de la caisse :
-            vérifiez-les dans votre espace personnel avant de poser votre calendrier.
+            La date d'effet exacte de la pension et le délai de traitement dépendent de la caisse.
+            Vérifiez-les dans votre espace personnel avant de fixer vos dates.
           </p>
 
           <h2 id="montant">Comment est calculée la fraction de pension, et que deviennent les cotisations ?</h2>
           <div className="note">
             <p>
-              Les montants ci-dessous sont des hypothèses d'illustration, sans lien avec un cas
-              réel. Ils ne constituent ni une prévision ni un conseil personnalisé.
+              Les montants ci-dessous sont fictifs et servent à montrer le calcul.
             </p>
           </div>
           <p>
@@ -366,25 +361,25 @@ export default function GuideRetraiteProgressiveDemarche() {
               sur votre convention collective.
             </li>
             <li>
-              <strong>Ignorer la suite.</strong> Poursuivre une activité après la retraite
-              définitive relève du{" "}
+              <strong>Oublier que les règles changent ensuite.</strong> Si vous poursuivez une activité
+              après la retraite définitive, vous relevez du{" "}
               <a href="/guide/cumul-emploi-retraite-comment-ca-marche">cumul emploi-retraite</a>.
             </li>
           </ul>
 
-          <h2 id="quand">Quand ça vaut le coup, quand éviter</h2>
+          <h2 id="quand">Pour qui la retraite progressive est-elle intéressante ?</h2>
           <div className="table-scroll">
             <table>
               <thead>
                 <tr>
-                  <th>Ça vaut le coup quand…</th>
-                  <th>À éviter ou à approfondir quand…</th>
+                  <th>Intéressante si…</th>
+                  <th>À éviter ou à approfondir si…</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
                   <td>Les {R.trimestresRetraiteProgressive} trimestres sont acquis et l'employeur est ouvert à un planning précis</td>
-                  <td>Il manque des trimestres : un rachat ou une régularisation peut d'abord s'imposer</td>
+                  <td>Il manque des trimestres : un rachat ou une régularisation peut d'abord être nécessaire</td>
                 </tr>
                 <tr>
                   <td>Le budget tient avec le salaire réduit et la fraction de pension</td>
@@ -452,7 +447,7 @@ export default function GuideRetraiteProgressiveDemarche() {
           <h3>Le prélèvement à la source s'applique-t-il à la fraction de pension ?</h3>
           <p>
             La pension est un revenu imposable ; son prélèvement relève des règles habituelles de
-            l'impôt sur le revenu. Le taux applicable se règle sur impots.gouv.fr, cas par cas.
+            l'impôt sur le revenu. Vous pouvez ajuster votre taux sur impots.gouv.fr.
           </p>
 
           <h3>Que se passe-t-il à l'arrêt complet de l'activité ?</h3>
@@ -470,24 +465,23 @@ export default function GuideRetraiteProgressiveDemarche() {
             <a href="/professions-liberales">l'espace professions libérales</a>.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Compenser la baisse de revenu</h2>
           <p>
-            La retraite progressive repose sur une chronologie simple mais stricte : relevé vérifié,
-            accord de l'employeur, demande à la caisse. L'essentiel des difficultés vient de la
-            preuve (lettre, réponse, attestation) et du calendrier, pas de la règle de calcul.
+            Si le salaire réduit et la fraction de pension ne couvrent pas vos dépenses, des retraits
+            sur votre épargne peuvent combler une partie de l'écart. Le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a> aide à le chiffrer, et notre
+            guide sur <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a>{" "}
+            explique quel placement utiliser en premier. Les placements non garantis
+            comportent un risque de perte en capital : un retrait après une baisse des marchés peut se
+            faire à perte.
           </p>
           <p>
-            Côté épargne, la baisse de revenu peut se couvrir en partie par des retraits maîtrisés :
-            notre guide sur{" "}
-            <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement</a> et le{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> aident à situer l'écart. Le{" "}
-            <a href="/guide/preparer-sa-retraite-guide-complet">guide complet pour préparer sa retraite</a>{" "}
-            replace cette étape dans une stratégie d'ensemble. Si vous souhaitez caler le calendrier
-            avec votre épargne, le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>{" "}
-            pose le cadre, cas par cas. Pour comprendre comment un capital peut compléter la baisse de
-            revenu, voir <a href="/retraite-par-capitalisation">la retraite par capitalisation</a>
-            et, pour les salariés, <a href="/salaries">l'espace salariés</a>. Tout retrait sur un
-            placement comporte un risque de perte en capital.
+            Pour préparer la suite, lisez le{" "}
+            <a href="/guide/preparer-sa-retraite-guide-complet">guide complet pour préparer sa retraite</a>,
+            la page sur <a href="/retraite-par-capitalisation">la retraite par capitalisation</a>{" "}
+            ou <a href="/salaries">l'espace salariés</a>. Vous pouvez aussi réserver un{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> pour caler avec nous le
+            calendrier et votre épargne.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
@@ -524,7 +518,7 @@ export default function GuideRetraiteProgressiveDemarche() {
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Passer à temps partiel se prépare des mois à l'avance, côté employeur comme côté épargne." />
+      <CtaBanner title="Vous préparez un passage à temps partiel ? Regardons vos revenus ensemble." />
     </>
   );
 }

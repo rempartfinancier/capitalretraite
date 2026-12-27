@@ -65,7 +65,7 @@ export default function GuideVitalReformes() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide · Pourquoi la capitalisation est devenue vitale · Réformes</span>
+          <span className="eyebrow">Guide</span>
           <h1>Réformes des retraites depuis 1993 : ce qui a changé pour votre pension</h1>
           <p className="sub">
             Publié le {V8_REFORMES.maj} · mis à jour le {V8_REFORMES.maj}
@@ -81,33 +81,33 @@ export default function GuideVitalReformes() {
             {REP.ageLegal.apres2010} ans en 2010, puis la loi du 14 avril 2023 a prévu {REP.ageLegal.cibleLoi2023} ans, avant
             une suspension temporaire votée pour 2026 (article {V5_LOI.lfss2026Article} de la loi de financement de la sécurité sociale).
             Selon le COR (rapport de {V5_COR.millesime}), le solde du système resterait déficitaire de{" "}
-            {dec(abs(V5_COR.soldeProjetePtPib[2070]))} points de PIB en 2070 dans le scénario de référence. Les règles ne sont donc pas figées, et le niveau de la pension future reste incertain.
+            {dec(abs(V5_COR.soldeProjetePtPib[2070]))} points de PIB en 2070 dans le scénario de référence. Les règles peuvent donc encore changer avant votre départ.
           </EnBref>
 
           <p>
             Une salariée de 45 ans regarde son relevé de carrière. Elle se souvient d'un âge de départ à 60 ans pour ses
             parents, d'un autre à 62 ans pour ses collègues plus âgés, et lit que la loi de 2023 a été suspendue en partie. Elle
-            se demande sur quelles règles elle peut compter. Ce guide retrace, de façon factuelle, les repères législatifs depuis
-            1993, ce que chaque texte a modifié et pourquoi le cadre peut encore évoluer. Il ne prend pas parti sur les choix
-            à faire : il explique ce que cette instabilité implique pour qui prépare sa retraite. Il fait partie de la série{" "}
+            se demande sur quelles règles elle peut compter. Ce guide reprend les textes depuis 1993, ce que chacun a modifié,
+            pourquoi les règles peuvent encore bouger et ce que vous pouvez faire en attendant. Il laisse de côté le débat
+            politique sur les réformes. Il fait partie de la série{" "}
             <a href="/guide/pourquoi-la-retraite-par-capitalisation-est-devenue-vitale">pourquoi la retraite par capitalisation est devenue vitale</a>.
           </p>
 
           <Sommaire
             items={[
               ["chronologie", "Quelles réformes des retraites depuis 1993 ?"],
-              ["effets", "Qu'ont changé ces réformes concrètement ?"],
+              ["effets", "Qu'ont changé ces réformes pour un assuré ?"],
               ["suspension", "Où en est la loi de 2023 avec la suspension de 2026 ?"],
               ["cor", "Que projette le COR après ces réformes ?"],
               ["evoluer", "Pourquoi les règles peuvent-elles encore changer ?"],
-              ["implications", "Que cela implique-t-il pour préparer sa retraite ?"],
+              ["implications", "Comment préparer sa retraite avec des règles instables ?"],
               ["exemple", "Un exemple chiffré : deux ans d'écart sur l'âge de départ"],
               ["verifier", "Que vérifier et dans quel ordre ?"],
-              ["pour-qui", "Pour qui cette lecture est-elle utile ?"],
+              ["pour-qui", "À qui s'adresse ce guide ?"],
               ["erreurs", "Quelles erreurs éviter ?"],
               ["incertitudes", "Ce que nous ne savons pas"],
               ["faq", "Questions fréquentes"],
-              ["synthese", "Notre analyse, en synthèse"],
+              ["synthese", "Notre avis"],
             ]}
           />
 
@@ -124,13 +124,11 @@ export default function GuideVitalReformes() {
           </Definition>
           <Definition terme="Durée d'assurance">
             nombre de trimestres validés, tous régimes confondus, qui conditionne le taux plein. Elle est exprimée en trimestres et
-            varie selon la génération. Nous ne la chiffrons pas ici : le chiffre exact de votre génération se lit sur
-            info-retraite.fr.
+            varie selon la génération. Le chiffre exact de la vôtre se lit sur info-retraite.fr.
           </Definition>
           <p>
-            Le tableau suivant reprend les textes principaux. Il s'agit de repères de droit, résumés : le détail de chaque
-            dispositif (régimes spéciaux, fonction publique, carrières longues, retraite anticipée) est plus fin et se vérifie dans
-            les sources officielles.
+            Le tableau suivant résume les textes principaux. Le détail de chaque dispositif (régimes spéciaux, fonction publique,
+            carrières longues, retraite anticipée) se vérifie dans les sources officielles.
           </p>
           <Tableau
             legende={`Repères législatifs depuis 1993 (mise à jour du ${V8_REFORMES.maj}, voir sources en fin de page)`}
@@ -138,20 +136,20 @@ export default function GuideVitalReformes() {
             lignes={lignesChronologie}
           />
           <p>
-            Cette liste n'est pas exhaustive : d'autres lois et accords ont touché la retraite complémentaire, les régimes de
-            la fonction publique, les carrières longues ou la pénibilité. Elle suffit pourtant à voir un fait : en trois décennies,
-            les paramètres essentiels ont été ajustés à plusieurs reprises, dans un sens (le plus souvent un allongement de la
-            durée ou un relèvement de l'âge) comme dans l'autre (une suspension, des départs anticipés pour carrière longue).
+            D'autres lois et accords ont touché la retraite complémentaire, les régimes de la fonction publique, les carrières
+            longues ou la pénibilité. En trois décennies, les règles ont donc été retouchées à plusieurs reprises. Le plus souvent, la
+            durée a été allongée ou l'âge relevé ; parfois, le mouvement est allé dans l'autre sens, avec une suspension ou des
+            départs anticipés pour carrière longue.
           </p>
 
-          <h2 id="effets">Qu'ont changé ces réformes concrètement ?</h2>
+          <h2 id="effets">Qu'ont changé ces réformes pour un assuré ?</h2>
           <Reponse>
             Elles ont agi sur quatre paramètres : l'âge à partir duquel on peut partir, la durée d'assurance exigée pour le taux
             plein, la base de calcul de la pension et la façon dont elle est revalorisée. Pour un assuré, cela se traduit par un
             départ plus tardif ou une pension calculée différemment, selon sa génération.
           </Reponse>
           <Tableau
-            legende="Les leviers modifiés par la loi, et ce qu'ils changent pour l'assuré"
+            legende="Les paramètres modifiés par la loi, et ce qu'ils changent pour l'assuré"
             colonnes={["Paramètre", "Exemples de changements", "Ce que cela change pour un assuré"]}
             lignes={[
               [
@@ -172,26 +170,25 @@ export default function GuideVitalReformes() {
               [
                 "Revalorisation des pensions",
                 "Indexation sur les prix à partir de 1993 (régime général du privé)",
-                "Un maintien du pouvoir d'achat lié à l'inflation, non à l'évolution des salaires",
+                "Une pension qui suit l'inflation et ne profite pas de la hausse des salaires",
               ],
             ]}
           />
           <p>
-            Ces changements ne produisent pas les mêmes effets pour tous. Une réforme qui relève l'âge pèse surtout sur les
-            personnes qui auraient atteint la durée requise avant l'âge légal, souvent celles qui ont commencé à travailler tôt
-            (sous réserve des dispositifs de carrière longue), tandis qu'un changement du salaire de
-            référence touche davantage les carrières accidentées ou en forte croissance. Pour mesurer votre situation, la page
-            sur <a href="/guide/age-de-depart-retraite-trimestres-duree-assurance">l'âge de départ, les trimestres et la durée d'assurance</a>{" "}
-            détaille les notions, et celle sur la{" "}
-            <a href="/guide/surcote-decote-retraite">surcote et la décote</a> explique ce qui se passe quand la durée n'est
-            pas atteinte ou est dépassée.
+            Tout le monde n'est pas touché de la même façon. Relever l'âge pénalise surtout les personnes qui auraient atteint la durée
+            requise avant l'âge légal, souvent celles qui ont commencé à travailler tôt (sous réserve des dispositifs de carrière
+            longue). Modifier le salaire de référence touche davantage les carrières accidentées ou en forte croissance. Les
+            notions sont expliquées dans notre guide sur{" "}
+            <a href="/guide/age-de-depart-retraite-trimestres-duree-assurance">l'âge de départ, les trimestres et la durée d'assurance</a>.
+            Si votre durée n'est pas atteinte ou si vous la dépassez, voyez aussi la{" "}
+            <a href="/guide/surcote-decote-retraite">surcote et la décote</a>.
           </p>
           <p>
-            L'effet moyen sur l'âge réel de départ est visible dans les statistiques : selon la DREES (édition 2026), l'âge
+            L'âge réel de départ en porte la trace. Selon la DREES (édition 2026), l'âge
             conjoncturel de départ effectif était de {V5_LOI.ageEffectifFin2024} fin 2024. Selon le COR (rapport de{" "}
             {V5_COR.millesime}), l'âge moyen de départ ressortirait à {dec(V5_COR.ageDepartMoyen[2025])} ans en 2025 et à{" "}
-            {dec(V5_COR.ageDepartMoyen.apres2040)} ans après 2040 dans le scénario de référence. Ces âges de départ sont des moyennes,
-            qui cachent des écarts importants entre carrières longues, carrières courtes et régimes.
+            {dec(V5_COR.ageDepartMoyen.apres2040)} ans après 2040 dans le scénario de référence. Ces moyennes
+            cachent des écarts importants entre carrières longues, carrières courtes et régimes.
           </p>
 
           <h2 id="suspension">Où en est la loi de 2023 avec la suspension de 2026 ?</h2>
@@ -204,33 +201,30 @@ export default function GuideVitalReformes() {
           <p>
             Selon la Direction de la sécurité sociale, cette suspension représente un coût de {dec(REP.coutSuspensionMdEur[2026])}{" "}
             milliard d'euros en 2026 et de {dec(REP.coutSuspensionMdEur[2027])} milliard d'euros en 2027. Selon le COR (rapport de{" "}
-            {V5_COR.millesime}), ses projections intègrent à la fois la loi de 2023 et cette suspension. Ce sont donc les règles
-            actuelles qui sont modélisées, pas une règle hypothétique future.
+            {V5_COR.millesime}), ses projections intègrent à la fois la loi de 2023 et cette suspension : elles reposent donc sur les
+            règles actuelles.
           </p>
           <p>
-            Deux points méritent d'être précisés. D'abord, la suspension est temporaire : en l'état du droit, la loi de 2023 reste
-            le texte de référence et le calendrier est décalé, non supprimé. Ensuite, elle ne concerne pas toutes les générations de la même
-            façon : son effet dépend de l'année de naissance, ce qui explique que deux collègues de quelques mois d'écart puissent
-            avoir des dates de départ différentes. Notre démarche s'arrête là : nous décrivons le droit en vigueur et ne
-            commentons pas son opportunité.
+            La suspension est temporaire. En l'état du droit, la loi de 2023 reste le texte de référence et son calendrier est
+            seulement décalé. L'effet dépend de votre année de naissance : deux collègues nés à quelques mois d'écart
+            peuvent avoir des dates de départ différentes.
           </p>
           <p>
-            Pour connaître votre propre âge d'ouverture des droits, utilisez les outils officiels. La page sur{" "}
-            <a href="/guide/verifier-releve-de-carriere-retraite">la vérification du relevé de carrière</a> indique comment
-            contrôler les trimestres enregistrés, et celle sur{" "}
-            <a href="/guide/estimer-sa-pension-retraite-taux-de-remplacement">l'estimation de la pension et du taux de remplacement</a>{" "}
-            montre comment passer du relevé à un ordre de grandeur de revenu.
+            Votre propre âge d'ouverture des droits se lit sur info-retraite.fr. Profitez-en pour contrôler les trimestres enregistrés
+            (voir <a href="/guide/verifier-releve-de-carriere-retraite">la vérification du relevé de carrière</a>), puis passez du
+            relevé à un revenu approximatif avec{" "}
+            <a href="/guide/estimer-sa-pension-retraite-taux-de-remplacement">l'estimation de la pension et du taux de remplacement</a>.
           </p>
 
           <h2 id="cor">Que projette le COR après ces réformes ?</h2>
           <Reponse>
             Dans son rapport de {V5_COR.millesime}, qui intègre la loi de 2023 et la suspension, le COR projette un solde du système
             de retraite de {dec(V5_COR.soldeProjetePtPib[2030])} point de PIB en 2030, {dec(V5_COR.soldeProjetePtPib[2045])} en 2045 et{" "}
-            {dec(V5_COR.soldeProjetePtPib[2070])} en 2070, dans le scénario de référence. Ces valeurs sont des projections sous hypothèses.
+            {dec(V5_COR.soldeProjetePtPib[2070])} en 2070, dans le scénario de référence. Ces valeurs reposent sur des hypothèses.
           </Reponse>
           <p>
-            Le COR est l'organisme chargé de publier chaque année, en juin, des projections de long terme. Il repose sur des
-            hypothèses explicites : productivité horaire de {pct(V5_COR.scenariosProductivite[1])} par an, fécondité, solde
+            Le Conseil d'orientation des retraites (COR) publie chaque année, en juin, des projections de long terme. Elles reposent sur
+            des hypothèses affichées : productivité horaire de {pct(V5_COR.scenariosProductivite[1])} par an, fécondité, solde
             migratoire, chômage. Le déficit projeté pour 2070 est de {dec(abs(V5_COR.coR2025Solde2070PtPib))}{" "}
             point de PIB dans le rapport de 2025, contre {dec(abs(V5_COR.soldeProjetePtPib[2070]))} points dans celui de 2026. Selon le COR, cet écart tient surtout à de nouvelles hypothèses démographiques
             (fécondité, notamment), à la revalorisation Agirc-Arrco et à l'intégration de la suspension.
@@ -245,65 +239,56 @@ export default function GuideVitalReformes() {
             ]}
           />
           <p>
-            Ce tableau montre une chose : même avec des règles données, le résultat dépend d'hypothèses qui ne dépendent pas de la
-            loi (croissance, démographie). C'est une raison de plus pour laquelle la loi peut être rouverte d'une année sur l'autre
-            quand la trajectoire s'écarte des projections. Pour le détail du diagnostic, voir{" "}
+            À règles identiques, le résultat varie donc beaucoup avec la croissance et la démographie, sur lesquelles la loi ne
+            décide pas. Quand la réalité s'écarte des projections, le législateur peut rouvrir le dossier d'une année sur
+            l'autre. Aucune de ces projections ne dit que le système « s'effondrera », ni qu'il sera équilibré. Le diagnostic
+            complet est dans{" "}
             <a href="/guide/retraite-par-repartition-est-elle-en-danger-ce-que-dit-le-cor">ce que dit le COR sur la répartition</a>.
-            Le COR ne présente pas ces chiffres comme une prévision, et nous ne le faisons pas non plus : aucune projection ne
-            dit que le système « s'effondrera » ou, à l'inverse, qu'il sera équilibré.
           </p>
 
           <h2 id="evoluer">Pourquoi les règles peuvent-elles encore changer ?</h2>
           <Reponse>
-            Parce qu'elles relèvent de la loi et que le système est ajusté régulièrement : une loi de financement de la sécurité
-            sociale est votée chaque année, le COR publie de nouvelles projections chaque juin, et plusieurs leviers existent
-            (cotisations, âge, durée, indexation, ressources). Aucun calendrier n'est donc définitivement acquis.
+            Parce qu'elles relèvent de la loi. Une loi de financement de la sécurité sociale est votée chaque année, le COR publie de
+            nouvelles projections chaque juin, et le législateur peut agir sur les cotisations, l'âge, la durée, l'indexation ou
+            les ressources. Aucun calendrier n'est donc définitivement acquis.
           </Reponse>
           <p>
-            Le calendrier institutionnel donne le rythme. Selon nos repères, la loi de financement de la sécurité sociale suit
-            ce cycle : {V5_CALENDRIER.plfss}. Le rapport annuel du COR paraît en {V5_CALENDRIER.corRapportAnnuel}. Chaque étape
-            peut modifier une règle ou l'éclairer. Cette page ne traite que du droit et des chiffres sourcés : elle ne commente
-            aucun débat politique.
+            Deux rendez-vous sont à surveiller chaque année. La loi de financement de la sécurité sociale suit
+            ce cycle : {V5_CALENDRIER.plfss}. Le rapport annuel du COR paraît en {V5_CALENDRIER.corRapportAnnuel}.
           </p>
           <p>
-            Les leviers possibles sont connus, sans que nous en recommandions un : relever les cotisations, modifier l'âge ou la
-            durée, changer l'indexation des pensions, mobiliser d'autres ressources. Chacun a des effets différents selon les
-            générations et les revenus. C'est pourquoi il est prudent de ne pas bâtir un projet de vie sur un seul paramètre
-            d'aujourd'hui : l'âge légal, la durée d'assurance ou le mode de revalorisation que vous connaissez ne sont pas
-            garantis pour la date de votre départ.
+            Relever les cotisations, modifier l'âge ou la durée, changer l'indexation des pensions, mobiliser d'autres ressources :
+            chaque option a des effets différents selon les générations et les revenus. L'âge légal, la durée d'assurance et le mode
+            de revalorisation que vous connaissez aujourd'hui ne sont pas garantis pour la date de votre départ. Gardez donc de la
+            marge dans vos projets.
           </p>
           <p>
-            Cette instabilité ne concerne pas que la répartition : les règles fiscales et les plafonds de l'épargne retraite peuvent
-            eux aussi évoluer. Voir{" "}
-            <a href="/guide/risques-retraite-par-capitalisation-inflation-krach-longevite">les risques de la retraite par capitalisation</a>,
-            dont le changement de règles. Aucun des deux systèmes n'est à l'abri d'un changement : ils exposent à des risques
-            différents.
+            L'épargne retraite n'est pas à l'abri non plus : sa fiscalité et ses plafonds peuvent eux aussi évoluer. Nous en parlons dans{" "}
+            <a href="/guide/risques-retraite-par-capitalisation-inflation-krach-longevite">les risques de la retraite par capitalisation</a>.
           </p>
 
-          <h2 id="implications">Que cela implique-t-il pour préparer sa retraite ?</h2>
+          <h2 id="implications">Comment préparer sa retraite avec des règles instables ?</h2>
           <Reponse>
-            Le niveau futur de la pension étant incertain, une piste de réflexion consiste à diversifier ses sources de revenus
-            à la retraite : pension de répartition, épargne personnelle, éventuellement patrimoine immobilier ou activité réduite.
-            Cela ne supprime pas l'incertitude, mais évite de dépendre d'un seul paramètre.
+            En prévoyant plusieurs sources de revenus : votre pension, une épargne personnelle, éventuellement un patrimoine
+            immobilier ou une activité réduite. L'incertitude demeure, mais un changement de règle ne touche alors qu'une partie de
+            vos revenus. Testez aussi vos projets avec un départ plus tardif que prévu.
           </Reponse>
           <p>
-            Les réformes ne disent pas dans quel sens les règles évolueront. Elles montrent seulement que les paramètres bougent.
-            L'implication pratique n'est donc ni d'« abandonner la répartition » ni de « tout capitaliser » : c'est de connaître sa
-            situation, de tester plusieurs hypothèses et de garder des marges. La page sur{" "}
-            <a href="/guide/repartition-et-capitalisation-complementaires-quelle-part">la complémentarité de la répartition et de la capitalisation</a>{" "}
-            développe cette idée, et celle sur{" "}
-            <a href="/guide/droits-a-la-retraite-futurs-incertitude-que-verifier">les droits futurs : ce qui est acquis et ce qui peut changer</a>{" "}
-            distingue les droits déjà constitués de ceux qui dépendent de règles à venir.
+            Le passé ne dit pas dans quel sens les règles évolueront. Commencez par séparer ce qui est déjà enregistré de ce qui
+            dépend de lois à venir : c'est l'objet de notre page sur{" "}
+            <a href="/guide/droits-a-la-retraite-futurs-incertitude-que-verifier">les droits futurs : ce qui est acquis et ce qui peut changer</a>.
+            Pour décider ensuite de la part à confier à l'épargne, lisez{" "}
+            <a href="/guide/repartition-et-capitalisation-complementaires-quelle-part">la complémentarité de la répartition et de la capitalisation</a>.
           </p>
           <p>
             Épargner pour la retraite comporte aussi des risques : perte en capital possible, inflation, longévité, frais, fiscalité
-            variable, blocage de l'épargne. Voir{" "}
+            variable, blocage de l'épargne sur un PER. Nous les comparons à ceux de la pension dans{" "}
             <a href="/guide/capitalisation-ou-repartition-differences-risques">capitalisation ou répartition : différences et risques</a>.
             Le{" "}
             <a href="/guide/retraite-par-capitalisation-guide-complet">guide complet de la retraite par capitalisation</a> présente
-            les enveloppes (PER, assurance-vie, PEA, immobilier) et leurs limites. Selon votre statut, voir l'espace{" "}
+            le PER, l'assurance-vie, le PEA, l'immobilier et leurs limites. Les règles varient aussi avec le statut : voyez l'espace{" "}
             <a href="/professions-liberales">professions libérales</a>, l'espace <a href="/independants">indépendants</a> ou l'espace{" "}
-            <a href="/salaries">salariés</a> ; pour la vue d'ensemble, voir{" "}
+            <a href="/salaries">salariés</a>. Tous nos guides sont classés sur{" "}
             <a href="/retraite-par-capitalisation">la page sur la retraite par capitalisation</a>.
           </p>
 
@@ -314,12 +299,11 @@ export default function GuideVitalReformes() {
             Deux ans d'épargne en plus ajoutent environ {euros(medianEpargneGain)} avec {euros(REF)} par mois.
           </Reponse>
           <p>
-            <strong>Exemple illustratif, sans lien avec un cas réel.</strong> Il ne s'agit pas d'une prévision de réforme : il
-            montre l'ordre de grandeur de ce que représente, pour un budget personnel, un décalage de {DECALAGE} ans dans le
-            calendrier de départ, comparable à l'écart entre {REP.ageLegal.apres2010} et {REP.ageLegal.cibleLoi2023} ans. Hypothèses :
+            <strong>Hypothèses du calcul.</strong> Cet exemple fictif n'annonce aucune réforme. Il montre ce que représente, pour un budget
+            personnel, un départ décalé de {DECALAGE} ans, comparable à l'écart entre {REP.ageLegal.apres2010} et {REP.ageLegal.cibleLoi2023} ans. Hypothèses :
             complément visé de {euros(GRAND)} par mois en euros constants, retraite financée par le capital sur {DUREE} ans, ou
             {" "}{DUREE - DECALAGE} ans si le départ est décalé de {DECALAGE} ans ; versements de {euros(REF)} par mois pendant{" "}
-            {HORIZON} ans, ou {HORIZON + DECALAGE} ans. Trois scénarios de rendement réel, à titre d'illustration et sans promesse.
+            {HORIZON} ans, ou {HORIZON + DECALAGE} ans. Trois scénarios de rendement réel sont testés, sans promesse.
           </p>
           <ConventionCalcul />
           <Tableau
@@ -334,26 +318,25 @@ export default function GuideVitalReformes() {
             lignes={lignesSensibilite}
           />
           <p>
-            Lecture : plus le rendement réel est faible, plus un décalage pèse sur le capital à réunir, parce que le capital
-            travaille moins. Dans le scénario défavorable, deux ans de retraite en moins à financer allègent le besoin de{" "}
+            Plus le rendement réel est faible, plus un décalage pèse sur le capital à réunir, parce que l'argent placé
+            rapporte moins. Dans le scénario défavorable, deux ans de retraite en moins à financer allègent le besoin de{" "}
             {euros(capitalPourRente(GRAND, D.rendementReelPct, DUREE) - capitalPourRente(GRAND, D.rendementReelPct, DUREE - DECALAGE))}.
             Dans le scénario favorable, l'allègement est de{" "}
             {euros(capitalPourRente(GRAND, F.rendementReelPct, DUREE) - capitalPourRente(GRAND, F.rendementReelPct, DUREE - DECALAGE))}.
-            Ce calcul est symétrique : si une règle repousse un départ, il faut tenir deux ans de plus avec d'autres revenus. Un
-            capital réservé à un « pont » entre l'arrêt d'activité et la pension est un exemple d'usage, non une recommandation.
+            À l'inverse, si une règle repousse votre pension alors que vous vous arrêtez à la date prévue, il faut tenir deux ans de
+            plus avec d'autres revenus. Un capital mis de côté peut servir à faire ce « pont ».
           </p>
           <p>
-            Pour mesurer l'effort mensuel correspondant à votre cas, le{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> permet de tester ces hypothèses, et la page{" "}
-            <a href="/guide/combien-capitaliser-pour-sa-retraite-selon-age-et-revenu">combien capitaliser selon l'âge et le revenu</a>{" "}
-            en donne des repères par âge.
+            Refaites ce calcul avec vos chiffres dans le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a>. Pour des repères par âge, voyez{" "}
+            <a href="/guide/combien-capitaliser-pour-sa-retraite-selon-age-et-revenu">combien capitaliser selon l'âge et le revenu</a>.
           </p>
           <ARetenir
             points={[
               `Les paramètres de la retraite (âge, durée, calcul, indexation) ont été modifiés à de multiples reprises depuis 1993, dont l'âge légal, passé de ${REP.ageLegal.avant2010} à ${REP.ageLegal.apres2010} ans en 2010.`,
               `La loi de 2023 vise ${REP.ageLegal.cibleLoi2023} ans, mais sa montée en charge est suspendue temporairement (article ${V5_LOI.lfss2026Article} de la loi de financement de la sécurité sociale pour 2026).`,
-              `Selon le COR (rapport de ${V5_COR.millesime}), le solde du système serait de ${dec(V5_COR.soldeProjetePtPib[2070])} points de PIB en 2070 dans le scénario de référence : une projection sous hypothèses, non une prévision.`,
-              "Les règles de demain ne sont pas connues : diversifier les sources de revenus est une piste de réflexion, sans garantie de résultat.",
+              `Selon le COR (rapport de ${V5_COR.millesime}), le solde du système serait de ${dec(V5_COR.soldeProjetePtPib[2070])} points de PIB en 2070 dans le scénario de référence.`,
+              "Avoir plusieurs sources de revenus limite l'effet d'un changement de règle, sans garantie de résultat.",
             ]}
           />
 
@@ -373,17 +356,17 @@ export default function GuideVitalReformes() {
             <li>Refaire ce point chaque année, ou après chaque loi de financement de la sécurité sociale.</li>
           </ol>
 
-          <h2 id="pour-qui">Pour qui cette lecture est-elle utile ?</h2>
+          <h2 id="pour-qui">À qui s'adresse ce guide ?</h2>
           <PourQui
             pour={[
-              "Une personne en milieu de carrière qui souhaite comprendre pourquoi les règles lui semblent instables.",
-              "Quelqu'un qui prépare une estimation de pension et veut savoir ce qui peut encore bouger.",
-              "Un lecteur qui compare plusieurs sources de revenus futurs (pension, épargne, patrimoine) sans parti pris.",
+              "Vous êtes en milieu de carrière et vous avez du mal à suivre les changements de règles.",
+              "Vous préparez une estimation de pension et voulez savoir ce qui peut encore bouger.",
+              "Vous comparez plusieurs sources de revenus pour plus tard : pension, épargne, patrimoine.",
             ]}
             pasPour={[
-              "Une personne qui attend une prévision de la prochaine réforme : nous n'en faisons pas et ne pouvons pas la prédire.",
-              "Quelqu'un qui cherche un avis politique sur les choix de financement : cette page se limite aux faits et aux chiffres.",
-              "Un assuré proche du départ qui a besoin d'une réponse sur son dossier : seul le régime concerné peut la donner.",
+              "Vous voulez savoir quelle sera la prochaine réforme : personne ne peut vous le dire.",
+              "Vous cherchez un avis politique sur le financement des retraites : nous n'en donnons pas ici.",
+              "Vous partez bientôt et avez une question sur votre dossier : seul votre régime peut y répondre.",
             ]}
           />
 
@@ -394,32 +377,29 @@ export default function GuideVitalReformes() {
             <li>Supposer que la suspension de 2026 est définitive, ou au contraire qu'elle a supprimé la loi de 2023.</li>
             <li>Utiliser une estimation de pension ancienne sans la mettre à jour après un changement de règles.</li>
             <li>Conclure d'un changement de règles qu'une pension sera forcément plus basse (ou plus haute) : l'effet dépend du paramètre et de la carrière.</li>
-            <li>Remplacer une incertitude par une autre : une épargne personnelle expose aussi à des risques (marché, inflation, frais, fiscalité).</li>
+            <li>Croire qu'une épargne personnelle supprime l'incertitude : elle a ses propres risques (marché, inflation, frais, fiscalité).</li>
           </ul>
 
           <h2 id="incertitudes">Ce que nous ne savons pas</h2>
           <ul>
             <li>Quelles réformes seront votées dans les années qui viennent, et ce qu'elles changeront pour votre génération.</li>
             <li>Si la suspension sera prolongée, suivie d'une reprise du calendrier ou remplacée par une autre règle.</li>
-            <li>Les hypothèses démographiques et économiques réelles : les projections du COR sont révisées chaque année.</li>
+            <li>Comment évolueront la démographie et l'économie : le COR révise ses projections chaque année.</li>
             <li>Le niveau de votre pension future : seule l'estimation officielle de votre régime, à une date donnée, s'en approche.</li>
-            <li>Les chiffres de notre exemple sont des illustrations : ils ne préjugent d'aucun résultat.</li>
           </ul>
 
           <FaqSection items={FAQ} />
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Notre avis</h2>
           <p>
-            Depuis 1993, la loi a ajusté à plusieurs reprises la durée d'assurance, l'âge, la base de calcul et l'indexation, et la
-            suspension de 2026 montre que même un calendrier voté peut être décalé. Les projections du COR sont fondées sur des
-            hypothèses révisées chaque année : elles décrivent un équilibre possible, non une certitude. L'enseignement n'est ni
-            alarmiste ni rassurant : les règles qui vous concerneront à votre départ ne sont pas connues, et il est raisonnable de ne
-            pas dépendre d'un seul paramètre.
+            La suspension de 2026 le montre : même un calendrier voté peut être décalé. Si vous partez dans dix ou vingt ans,
+            considérez l'âge et la durée d'aujourd'hui comme une hypothèse de travail, testez un départ deux ans plus tard et
+            prévoyez de quoi absorber l'écart. Si vous partez bientôt, fiez-vous à l'estimation de votre régime.
           </p>
           <p>
-            Pour situer votre cas, vous pouvez vérifier vos droits sur info-retraite.fr, puis estimer l'écart avec le{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a>. Si vous souhaitez en parler, le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet d'examiner votre situation, sans engagement.
+            Vérifiez d'abord vos droits sur info-retraite.fr, puis estimez l'écart avec le{" "}
+            <a href="/simulateur-retraite">simulateur de retraite</a>. Pour en parler avec nous, le{" "}
+            <a href="/bilan-retraite">bilan retraite de 15 minutes</a> est gratuit et sans engagement.
           </p>
 
           <LiensConnexes
@@ -438,8 +418,8 @@ export default function GuideVitalReformes() {
           <div className="note">
             <p>
               Cette analyse est générale et ne constitue pas un conseil personnalisé : elle ne tient pas compte de votre situation,
-              de vos objectifs ni de votre tolérance au risque. Les exemples chiffrés sont des illustrations pédagogiques sur
-              hypothèses affichées, sans lien avec un cas réel ; ils ne préjugent pas des résultats futurs. Les rendements passés ne
+              de vos objectifs ni de votre tolérance au risque. Les exemples chiffrés sont fictifs et reposent sur les hypothèses
+              affichées. Les rendements passés ne
               préjugent pas des rendements futurs, et tout placement comporte un risque de perte en capital. Les règles citées sont
               celles connues au {V8_REFORMES.maj} et peuvent évoluer ; les âges et durées exacts par génération se contrôlent sur
               info-retraite.fr.

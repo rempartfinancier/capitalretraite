@@ -84,11 +84,11 @@ export default function GuideRetraiteCadreOuFonctionnaire() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Comparaison · profils</span>
+          <span className="eyebrow">Comparaison</span>
           <h1>Retraite de cadre ou de fonctionnaire : quelles différences de calcul ?</h1>
           <p className="sub">
-            Deux logiques de calcul, deux taux de remplacement, deux besoins d'épargne. Mis à jour
-            en {CF.maj}.
+            À rémunération égale, un cadre du privé et un fonctionnaire ne toucheront pas la même
+            pension. Le calcul de chacun, avec un exemple chiffré. Mis à jour en {CF.maj}.
           </p>
         </div>
       </section>
@@ -102,27 +102,25 @@ export default function GuideRetraiteCadreOuFonctionnaire() {
               reçoit une pension fondée sur son traitement indiciaire des {CF.moisReferenceFonctionnaire}{" "}
               derniers mois, au taux maximal de {CF.tauxLiquidationMaxFonctionnaire} %, sans les
               primes, qui ne sont couvertes qu'en petite partie par la retraite additionnelle (RAFP).
-              Les deux pensions ne se comparent pas directement : le taux de remplacement, c'est-à-dire
-              la pension rapportée à la rémunération d'activité, dépend de la structure de la
-              rémunération et non du statut seul.
+              Le taux de remplacement, c'est-à-dire la pension rapportée à la rémunération
+              d'activité, varie donc surtout avec la part de primes pour le fonctionnaire et avec le
+              niveau de salaire pour le cadre. Le statut seul ne suffit pas à dire qui est le mieux
+              loti.
             </p>
           </div>
 
           <p>
-            Prenons deux situations illustratives et composites, qui ne correspondent à aucun cas
-            réel : Sophie, cadre dans une entreprise privée, et Julien, ingénieur territorial. Tous
-            deux gagnent, en brut, {euros(S)} par an en incluant les primes, tous deux ont une
-            carrière complète. Leur retraite sera pourtant calculée de façon très différente, et leur
-            besoin d'épargne complémentaire aussi.
+            Prenons deux personnages fictifs : Sophie, cadre dans une entreprise privée, et Julien,
+            ingénieur territorial. Tous deux gagnent, en brut, {euros(S)} par an primes comprises et
+            ont une carrière complète. Leur retraite sera pourtant calculée de façon très
+            différente, et leur besoin d'épargne aussi.
           </p>
           <p>
-            Cet article compare les mécanismes de calcul, avec un exemple chiffré à partir
-            de formules lisibles. Il ne détaille pas le fonctionnement des points Agirc-Arrco (voir{" "}
-            <a href="/guide/retraite-complementaire-agirc-arrco-cadres-calcul">le guide du calcul
-            de la retraite complémentaire des cadres</a>) ni les spécificités de la fonction
-            publique et les solutions d'épargne (voir{" "}
-            <a href="/guide/retraite-fonctionnaires-completer">compléter sa retraite de
-            fonctionnaire</a>).
+            Nous nous concentrons ici sur la comparaison des deux calculs. Pour le détail des points
+            Agirc-Arrco, voir <a href="/guide/retraite-complementaire-agirc-arrco-cadres-calcul">le
+            guide du calcul de la retraite complémentaire des cadres</a>. Pour les particularités de
+            la fonction publique et les solutions d'épargne, voir <a href="/guide/retraite-fonctionnaires-completer">compléter
+            sa retraite de fonctionnaire</a>.
           </p>
 
           <div className="sommaire">
@@ -135,7 +133,7 @@ export default function GuideRetraiteCadreOuFonctionnaire() {
               <li><a href="#epargne">Quelles conséquences sur le besoin d'épargne complémentaire ?</a></li>
               <li><a href="#limites">Quelles sont les limites de cette comparaison ?</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Calculer votre propre écart</a></li>
               <li><a href="#plus-loin">Pour aller plus loin</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
@@ -143,8 +141,8 @@ export default function GuideRetraiteCadreOuFonctionnaire() {
 
           <h2 id="cadre">Comment se calcule la retraite d'un cadre du privé ?</h2>
           <p>
-            Elle repose sur deux étages obligatoires. Le régime général verse une pension de base :
-            au taux plein de {A.tauxPleinRetraiteDeBase} %, appliqué au salaire annuel moyen, qui
+            Elle additionne deux pensions obligatoires. Le régime général verse la pension de base :
+            un taux plein de {A.tauxPleinRetraiteDeBase} %, appliqué au salaire annuel moyen, qui
             retient les meilleures années dans la limite du plafond annuel de la sécurité sociale
             ({euros(A.pass2026)} en 2026). Elle est ajustée par la durée d'assurance : une décote en
             cas de trimestres manquants, une surcote au-delà (voir{" "}
@@ -154,9 +152,9 @@ export default function GuideRetraiteCadreOuFonctionnaire() {
             L'Agirc-Arrco verse ensuite une retraite complémentaire, calculée en points sur toute la
             carrière : chaque année, une partie du salaire (jusqu'à {A.multiplePassTranche2} fois le
             plafond) est convertie en points au prix d'un « salaire de référence », puis ces points
-            sont multipliés par la valeur de service du point au départ. Le cadre dont le salaire
-            dépasse le plafond voit donc une part importante de sa retraite portée par ce second
-            étage, qui comprend la tranche 2 de rémunération.
+            sont multipliés par la valeur de service du point au départ. Si votre salaire dépasse le
+            plafond, une part importante de votre retraite viendra donc de cette complémentaire, qui
+            prend en compte la tranche 2 de rémunération.
           </p>
           <p>
             Exemple avec un salaire annuel brut constant de {euros(S)}, supposé stable sur{" "}
@@ -185,11 +183,10 @@ export default function GuideRetraiteCadreOuFonctionnaire() {
           </ol>
           <div className="note">
             <p>
-              Ordre de grandeur théorique, qui suppose une carrière complète au taux plein, un
-              salaire constant, des valeurs de point de 2026 et aucune décote ni majoration. En
-              pratique, les salaires évoluent, la valeur d'achat du point aussi, et la pension réelle
-              dépend de l'âge de départ et des trimestres validés. Montants bruts, avant prélèvements
-              sociaux et impôt.
+              Ce calcul suppose une carrière complète au taux plein, un salaire constant, les
+              valeurs de point de 2026 et aucune décote ni majoration. Dans la vie, les salaires
+              évoluent, la valeur d'achat du point aussi, et la pension réelle dépend de l'âge de
+              départ et des trimestres validés. Montants bruts, avant prélèvements sociaux et impôt.
             </p>
           </div>
 
@@ -205,8 +202,8 @@ export default function GuideRetraiteCadreOuFonctionnaire() {
           <p>
             Les primes entrent en partie dans un second régime, le RAFP (retraite additionnelle de la
             fonction publique), obligatoire, par points et alimenté par des cotisations assises sur
-            les primes dans une certaine limite. Nous n'en chiffrons pas les paramètres, qui sont
-            révisés : le site <a href="https://www.rafp.fr" target="_blank" rel="noopener noreferrer">rafp.fr</a>{" "}
+            les primes dans une certaine limite. Ses paramètres sont régulièrement révisés, et nous
+            ne les chiffrons pas ici : le site <a href="https://www.rafp.fr" target="_blank" rel="noopener noreferrer">rafp.fr</a>{" "}
             les publie, et le guide{" "}
             <a href="/guide/retraite-fonctionnaires-completer">retraite des fonctionnaires</a>{" "}
             en explique la logique.
@@ -311,21 +308,20 @@ export default function GuideRetraiteCadreOuFonctionnaire() {
             </table>
           </div>
           <p>
-            Le constat est mécanique : plus la part de primes est élevée, plus le taux de remplacement
-            baisse, pour une même rémunération totale. À l'inverse, pour le cadre, le taux dépend
-            surtout du niveau du salaire par rapport au plafond, puisque la base est plafonnée et que
-            la complémentaire est proportionnelle. Les résultats ci-dessus sont des formules
-            appliquées à des hypothèses, pas des prévisions de pension. Pour estimer votre propre
+            À rémunération totale égale, plus la part de primes est élevée, plus le taux de
+            remplacement du fonctionnaire baisse. Pour le cadre, le taux dépend surtout du niveau du
+            salaire par rapport au plafond, puisque la base est plafonnée et que la complémentaire
+            est proportionnelle. Ces résultats viennent de formules appliquées à des hypothèses et
+            ne prévoient pas votre pension. Pour estimer votre propre
             taux, voir <a href="/guide/estimer-sa-pension-retraite-taux-de-remplacement">comment
             estimer sa pension et son taux de remplacement</a>.
           </p>
 
           <h2 id="epargne">Quelles conséquences sur le besoin d'épargne complémentaire ?</h2>
           <p>
-            Pour illustrer, fixons un taux de remplacement visé de {CF.tauxRemplacementCible} % de la
-            rémunération brute, soit {euros(objectif)} par an. L'écart avec chaque pension se
-            convertit en capital avec la règle dite des {RETRAIT_CAPITAL.tauxRegle4Pct} %, un
-            repère de discussion non garanti (voir{" "}
+            Supposons que chacun vise {CF.tauxRemplacementCible} % de sa rémunération brute, soit{" "}
+            {euros(objectif)} par an. L'écart avec chaque pension se convertit en capital avec la
+            règle dite des {RETRAIT_CAPITAL.tauxRegle4Pct} %, un repère non garanti (voir{" "}
             <a href="/guide/combien-retirer-par-mois-capital-retraite">combien retirer de son
             capital retraite</a>) :
           </p>
@@ -356,11 +352,10 @@ export default function GuideRetraiteCadreOuFonctionnaire() {
             </table>
           </div>
           <p>
-            Lecture : dans cet exemple, l'écart est plus grand pour le profil fonctionnaire, dont la
-            rente RAFP viendrait en déduction, dans une proportion à vérifier sur son relevé. Cet
-            écart ne désigne ni un statut meilleur ni un statut moins bon : il reflète une structure
-            de rémunération. Selon la situation, ce besoin peut être couvert par un PER, une
-            assurance-vie, un PEA ou de l'immobilier ; voir{" "}
+            Dans cet exemple, c'est le fonctionnaire qui a le plus à épargner. Sa rente RAFP
+            réduirait l'écart, dans une proportion à vérifier sur son relevé. Avec moins de primes,
+            le résultat serait différent. Ce besoin peut être couvert par un PER, une assurance-vie,
+            un PEA ou de l'immobilier ; voir{" "}
             <a href="/guide/combien-epargner-par-mois-pour-la-retraite-selon-age">combien épargner
             par mois selon l'âge</a>, <a href="/strategies/per">la stratégie PER</a> et{" "}
             <a href="/guide/per-ou-assurance-vie-selon-age-et-tmi">PER ou assurance-vie selon l'âge
@@ -393,8 +388,10 @@ export default function GuideRetraiteCadreOuFonctionnaire() {
           <h2 id="faq">Questions fréquentes</h2>
           <h3>Un fonctionnaire a-t-il une meilleure retraite qu'un cadre du privé ?</h3>
           <p>
-            Pas de réponse générale. Le calcul diffère : taux et assiette ne sont pas les mêmes.
-            L'écart observé dépend de la part de primes, du niveau de salaire et de la carrière.
+            Pas toujours. Le taux et la base de calcul ne sont pas les mêmes, et l'écart dépend de
+            la part de primes, du niveau de salaire et de la carrière. Dans l'exemple de cette page,
+            le fonctionnaire touche {euros(pensionFonctExemple)} par an hors RAFP et le cadre{" "}
+            {euros(pensionCadre)}.
           </p>
           <h3>Sur quoi la retraite d'un fonctionnaire est-elle calculée ?</h3>
           <p>
@@ -419,7 +416,7 @@ export default function GuideRetraiteCadreOuFonctionnaire() {
           <p>
             Celui dont la pension attendue est la plus éloignée du revenu visé. Un fonctionnaire
             avec beaucoup de primes ou un cadre à fort salaire au-dessus du plafond peuvent être
-            concernés ; le simulateur donne un ordre de grandeur.
+            concernés. Le simulateur permet d'estimer l'écart.
           </p>
           <h3>Un fonctionnaire peut-il ouvrir un PER ?</h3>
           <p>
@@ -429,32 +426,31 @@ export default function GuideRetraiteCadreOuFonctionnaire() {
           </p>
           <h3>Quel taux de remplacement faut-il viser ?</h3>
           <p>
-            Il n'existe pas de taux universel. La cible dépend des charges à la retraite, du
-            patrimoine et du mode de vie ; {CF.tauxRemplacementCible} % n'est ici qu'un repère
-            d'illustration.
+            Tout dépend de vos charges à la retraite, de votre patrimoine et de votre mode de vie.
+            Un propriétaire qui a fini de rembourser son logement peut viser moins qu'un locataire.
+            Les {CF.tauxRemplacementCible} % utilisés ici ne sont qu'un repère d'illustration.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Calculer votre propre écart</h2>
           <p>
-            Cadre et fonctionnaire n'ont pas la même mécanique : points sur toute la carrière d'un
-            côté, traitement indiciaire de fin de carrière de l'autre, avec des primes traitées
-            différemment. Sur des hypothèses identiques, le fonctionnaire à fortes primes affiche un
-            taux de remplacement inférieur à celui d'un fonctionnaire sans primes, et le cadre à fort
-            salaire voit sa pension portée par la complémentaire.
+            Les deux points à vérifier ne sont pas les mêmes. Un fonctionnaire regardera d'abord la
+            part des primes dans sa rémunération, puisque c'est elle qui fait baisser son taux de
+            remplacement. Un cadre regardera la part de son salaire qui dépasse le plafond, et donc
+            le nombre de points Agirc-Arrco déjà acquis.
           </p>
           <p>
-            La bonne démarche consiste à calculer son propre taux à partir de son relevé de carrière
-            et de son estimation officielle, puis à mesurer l'écart avec le revenu visé. Notre{" "}
-            <a href="/simulateur-retraite">simulateur de retraite</a> donne un premier ordre de
-            grandeur, et le <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> aide à
-            poser ce cadre. Les exemples ne sont pas des projections, et les performances passées ne
+            Partez ensuite de votre relevé de carrière et de votre estimation officielle pour
+            calculer votre taux, puis mesurez l'écart avec le revenu que vous visez. Notre <a href="/simulateur-retraite">simulateur
+            de retraite</a> permet un premier calcul, et nous pouvons le reprendre ensemble lors du{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>. Si vous comptez sur
+            des placements pour combler l'écart, gardez en tête que les performances passées ne
             préjugent pas des performances futures.
           </p>
           <p>
-            Pour comprendre comment un capital constitué peut compléter les pensions obligatoires,
-            voir <a href="/retraite-par-capitalisation">la retraite par capitalisation</a> ; les
-            salariés du privé trouveront des contenus dédiés dans{" "}
-            <a href="/salaries">l'espace salariés</a>.
+            La page sur <a href="/retraite-par-capitalisation">la retraite par capitalisation</a>{" "}
+            explique comment un capital constitué peut compléter les pensions obligatoires, et les
+            salariés du privé trouveront des contenus dédiés dans <a href="/salaries">l'espace
+            salariés</a>.
           </p>
 
           <h2 id="plus-loin">Pour aller plus loin</h2>
@@ -482,16 +478,15 @@ export default function GuideRetraiteCadreOuFonctionnaire() {
             <p>
               Cette analyse est générale et ne constitue pas un conseil personnalisé : seules vos
               caisses de retraite peuvent confirmer vos droits et le montant de vos pensions. Les
-              règles citées sont celles publiées en {CF.maj} ; les exemples chiffrés sont des
-              illustrations pédagogiques en montants bruts, établies sur des hypothèses affichées, qui
-              ne préjugent ni de votre situation ni des règles futures.
+              règles citées sont celles publiées en {CF.maj} et peuvent changer. Les exemples
+              chiffrés sont en montants bruts et reposent sur les hypothèses affichées.
             </p>
           </div>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Connaître son taux de remplacement réel, c'est mesurer l'épargne à prévoir." />
+      <CtaBanner title="Quel sera votre taux de remplacement ? Calculons l'épargne à prévoir." />
     </>
   );
 }

@@ -3,24 +3,24 @@ export default {
   type: "offre",
   title: "Bilan retraite indépendant : conseil en 5 étapes",
   description:
-    "Bilan retraite en cinq étapes pour indépendants (TNS, assimilé salarié, micro) : collecte, estimation, écart, pistes, restitution, avec livrables et limites.",
+    "Bilan retraite pour TNS, assimilé salarié ou micro-entrepreneur : parcours, pension estimée, écart, pistes et compte rendu écrit. Étapes, durée et limites.",
   h1: "Bilan retraite pour indépendants : cadrage en 5 étapes",
   label: "Bilan retraite pour indépendants : cadrage en 5 étapes",
   resume:
-    "Une démarche en cinq étapes pour situer la retraite d'un indépendant : collecte, estimation, écart, pistes d'épargne et restitution écrite, avec ses limites.",
+    "Votre parcours statut par statut, la pension à en attendre, l'écart avec le revenu souhaité et les pistes pour le combler, avec un compte rendu écrit.",
   datePublished: "2026-12-06",
   faq: [
     {
       q: "À qui s'adresse ce bilan retraite ?",
-      a: "Il s'adresse aux indépendants qui veulent situer leurs droits : artisans, commerçants, micro-entrepreneurs, gérants majoritaires de SARL ou d'EURL, présidents de SASU ou de SAS (assimilés salariés) et conjoints collaborateurs. Il suppose un horizon de plusieurs années et d'accepter que la valeur d'une épargne investie fluctue.",
+      a: "Aux artisans, commerçants, micro-entrepreneurs, gérants majoritaires de SARL ou d'EURL, présidents de SASU ou de SAS (assimilés salariés) et conjoints collaborateurs qui veulent savoir où en sont leurs droits. Prévoyez un horizon de plusieurs années et acceptez que la valeur d'une épargne investie fluctue.",
     },
     {
       q: "Que fait un conseiller retraite pour un indépendant ?",
-      a: "Il rassemble les faits (relevés de carrière, revenus, épargne et contrats existants), estime la pension avec des hypothèses explicites, mesure l'écart avec un objectif de revenu, présente les pistes possibles avec leurs contreparties, puis remet une synthèse écrite. Il ne garantit ni rendement ni résultat.",
+      a: "Il reprend vos relevés de carrière, vos revenus, votre épargne et vos contrats, puis il estime votre pension avec des hypothèses explicites. Il mesure ce qui manque pour atteindre le revenu souhaité, présente les pistes et leurs contreparties, et rédige une synthèse. Il ne garantit ni rendement ni résultat.",
     },
     {
       q: "Combien de temps dure le bilan ?",
-      a: "La durée dépend du statut, du nombre de régimes concernés et des contrats à examiner. Le calendrier est précisé par écrit avant tout engagement.",
+      a: "Elle varie avec votre statut, le nombre de régimes où vous avez cotisé et les contrats à examiner. Le calendrier est précisé par écrit avant tout engagement.",
     },
     {
       q: "Combien cela coûte-t-il ?",
@@ -28,15 +28,15 @@ export default {
     },
     {
       q: "Le bilan remplace-t-il un conseil fiscal, juridique ou comptable ?",
-      a: "Non. Le conseil fiscal personnalisé, l'assistance juridique ou notariale, la tenue de la comptabilité et l'établissement de la déclaration d'impôt ne font pas partie du périmètre. Pour ces sujets, il convient de s'adresser à un expert-comptable, un avocat ou un notaire selon le cas.",
+      a: "Non. Le conseil fiscal personnalisé, l'assistance juridique ou notariale, la comptabilité et la déclaration d'impôt n'en font pas partie. Voyez selon le cas votre expert-comptable, un avocat ou un notaire.",
     },
     {
       q: "Peut-on souscrire un contrat Madelin dans ce cadre ?",
-      a: "Non : les contrats Madelin ne sont plus commercialisés aux nouvelles souscriptions depuis le 1er octobre 2020. Le bilan peut en revanche situer un contrat Madelin déjà détenu par rapport au PER, dont les règles sont détaillées dans nos guides.",
+      a: "Non, il n'est plus commercialisé aux nouvelles souscriptions depuis le 1er octobre 2020. Un Madelin ouvert avant cette date entre bien dans le bilan : nous le comparons au PER, dont les règles sont dans nos guides.",
     },
     {
       q: "Suis-je obligé de mettre en œuvre les pistes avec EXP Capital ?",
-      a: "Non. Le plan d'actions remis par écrit peut être mis en œuvre librement, avec nous ou non. Les modalités d'un éventuel suivi sont précisées par écrit avant tout engagement.",
+      a: "Non. Vous suivez le plan d'actions avec nous, seul, ou vous le laissez de côté. Les modalités d'un éventuel suivi sont précisées par écrit avant tout engagement.",
     },
   ],
 };

@@ -56,11 +56,11 @@ export default function GuideClauseBeneficiaireAv() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Guide pratique · Assurance-vie et transmission</span>
+          <span className="eyebrow">Assurance-vie</span>
           <h1>Clause bénéficiaire d'assurance-vie : comment la rédiger</h1>
           <p className="sub">
-            Clause standard, nominative, démembrée, ordre des bénéficiaires, mineur, mise à jour :
-            les étapes et les erreurs à éviter. Mis à jour en {V3_AVA_CLAUSE.maj}.
+            Quelle formule choisir, dans quel ordre citer vos proches, et quand la relire. Mis à jour
+            en {V3_AVA_CLAUSE.maj}.
           </p>
         </div>
       </section>
@@ -69,12 +69,13 @@ export default function GuideClauseBeneficiaireAv() {
           <div className="resume-executif">
             <p>
               <strong>L'essentiel :</strong> la clause bénéficiaire décide de qui recevra le
-              capital de votre assurance-vie. Rédigée avec soin, elle est précise, à jour et
-              adaptée à votre situation familiale ; mal rédigée ou oubliée, elle peut aboutir à un
-              résultat contraire à vos souhaits. Côté fiscalité, un abattement de{" "}
-              {euros(abatt990)} par bénéficiaire s'applique en principe aux capitaux issus de
-              primes versées avant 70 ans ; après 70 ans, la règle diffère (abattement global de{" "}
-              {euros(abatt757)}). Les cas complexes méritent l'avis d'un notaire.
+              capital de votre assurance-vie. Désignez chaque personne précisément, prévoyez toujours
+              un remplaçant (« à défaut ») et relisez le texte après chaque événement familial :
+              une clause oubliée peut envoyer l'argent à quelqu'un d'autre que prévu. Un abattement
+              de {euros(abatt990)} par bénéficiaire s'applique en principe aux capitaux issus de
+              primes versées avant 70 ans. Après 70 ans, l'abattement est global, de{" "}
+              {euros(abatt757)}. Famille recomposée, enfant mineur ou démembrement : voyez un
+              notaire.
             </p>
           </div>
 
@@ -83,16 +84,16 @@ export default function GuideClauseBeneficiaireAv() {
             <ol>
               <li><a href="#role">À quoi sert la clause bénéficiaire ?</a></li>
               <li><a href="#types">Clause standard, nominative ou démembrée : laquelle choisir ?</a></li>
-              <li><a href="#ordre">Comment organiser l'ordre des bénéficiaires ?</a></li>
+              <li><a href="#ordre">Dans quel ordre citer les bénéficiaires ?</a></li>
               <li><a href="#cas">Mineur, conjoint, partenaire de Pacs : quelles précautions ?</a></li>
               <li><a href="#etapes">Comment rédiger et déposer sa clause ? Étapes</a></li>
               <li><a href="#acceptation">Acceptation du bénéficiaire : ce que ça change</a></li>
               <li><a href="#fiscalite">Quelle fiscalité sur le capital transmis ?</a></li>
               <li><a href="#exemple">Exemple chiffré : le capital réparti entre {nb} bénéficiaires</a></li>
-              <li><a href="#erreurs">Quelles erreurs fréquentes éviter ?</a></li>
+              <li><a href="#erreurs">Les erreurs fréquentes</a></li>
               <li><a href="#tableau">Quand une clause simple suffit, quand consulter un notaire</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Ce que nous en pensons</a></li>
               <li><a href="#lire-aussi">Pour aller plus loin</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
@@ -101,26 +102,24 @@ export default function GuideClauseBeneficiaireAv() {
           <p>
             Imaginons Nadine, 61 ans, remariée, mère de deux enfants d'un premier mariage, qui a
             ouvert son contrat il y a quinze ans. La clause, choisie à l'époque, mentionne
-            « mon conjoint ». Depuis, elle a divorcé puis s'est remariée : le sens de ces trois
-            mots a changé sans qu'elle s'en aperçoive. Ce profil composite, sans lien avec un cas
-            réel, illustre pourquoi une clause se relit régulièrement.
+            « mon conjoint ». Depuis, elle a divorcé puis s'est remariée. Ces mots ne désignent plus la
+            même personne, et elle ne s'en est pas aperçue. L'exemple est fictif, mais il montre
+            pourquoi une clause se relit régulièrement.
           </p>
           <p>
-            Ce guide présente le mécanisme, les types de clauses, les étapes pour la rédiger et
-            les écueils les plus courants. Il donne des repères généraux et ne constitue pas un
-            conseil personnalisé : la rédaction d'une clause dépend de votre famille, de votre
-            régime matrimonial et de votre patrimoine ; dès que la situation est complexe,
-            adressez-vous à un notaire.
+            La bonne rédaction dépend de votre famille, de votre régime matrimonial et de votre
+            patrimoine. Vous trouverez ici les types de clauses, les étapes pour écrire la vôtre et
+            les cas où il faut un notaire. Ce guide donne des repères généraux et ne constitue pas un
+            conseil personnalisé.
           </p>
 
           <h2 id="role">À quoi sert la clause bénéficiaire ?</h2>
           <p>
             La clause bénéficiaire désigne la ou les personnes qui percevront le capital au
-            décès de l'assuré. C'est ce qui permet à l'assurance-vie de se transmettre
-            en principe hors de la succession, selon des règles fiscales propres (voir plus
-            bas). Sans clause valable, ou si les bénéficiaires désignés ne peuvent pas la
-            recueillir, le capital peut tomber dans la succession, avec des conséquences
-            fiscales et civiles différentes.
+            décès de l'assuré. Grâce à elle, l'assurance-vie se transmet en principe hors de la
+            succession, avec ses propres règles fiscales (voir plus bas). Sans clause valable, ou si
+            les bénéficiaires désignés ne peuvent pas recevoir le capital, celui-ci peut tomber dans
+            la succession : le partage et l'impôt ne sont alors plus les mêmes.
           </p>
           <p>
             Pour comparer l'assurance-vie à une donation, voyez notre guide{" "}
@@ -158,17 +157,17 @@ export default function GuideClauseBeneficiaireAv() {
             </table>
           </div>
           <p>
-            Il n'existe pas de modèle universel. La clause standard convient souvent à une
-            situation familiale simple et stable ; la clause nominative devient utile dès qu'on
-            veut désigner précisément ou écarter quelqu'un ; la clause démembrée répond à un
-            besoin particulier de protection du conjoint, avec un cadre à valider.
+            La clause standard convient souvent à une famille simple et stable. Dès que vous voulez
+            désigner quelqu'un précisément, ou l'écarter, passez à la clause nominative. La clause
+            démembrée sert surtout à protéger le conjoint tout en réservant le capital aux enfants :
+            faites-la valider par un notaire.
           </p>
 
-          <h2 id="ordre">Comment organiser l'ordre des bénéficiaires ?</h2>
+          <h2 id="ordre">Dans quel ordre citer les bénéficiaires ?</h2>
           <p>
-            Une clause fonctionne en cascade : on désigne un premier bénéficiaire, puis,
-            « à défaut », un deuxième, puis un troisième. Cette hiérarchie évite que le capital
-            tombe dans la succession si le premier bénéficiaire est décédé ou renonce.
+            On désigne un premier bénéficiaire, puis, « à défaut », un deuxième, puis un troisième.
+            Si le premier est décédé ou renonce, le capital va au suivant au lieu de tomber dans la
+            succession.
           </p>
           <ul>
             <li>
@@ -179,12 +178,12 @@ export default function GuideClauseBeneficiaireAv() {
               plusieurs bénéficiaires de même rang.
             </li>
             <li>
-              Pour la représentation, indiquez si les descendants d'un enfant prédécédé
-              recueillent sa part (« vivants ou représentés »).
+              Indiquez si les descendants d'un enfant décédé avant vous recueillent sa part : c'est le
+              sens de la formule « vivants ou représentés ».
             </li>
             <li>
-              Attention aux formulations vagues (« ma famille », « mes proches ») : elles
-              laissent place à l'interprétation, voire au contentieux.
+              Évitez les formules vagues (« ma famille », « mes proches »), qui laissent place à
+              l'interprétation, voire au contentieux.
             </li>
           </ul>
 
@@ -192,9 +191,8 @@ export default function GuideClauseBeneficiaireAv() {
           <p>
             <strong>Un mineur bénéficiaire.</strong> Un enfant mineur peut être désigné, mais le
             capital sera géré par son représentant légal (en principe ses parents) jusqu'à sa
-            majorité. Il est possible de prévoir une clause à terme ou une gestion encadrée pour
-            éviter que l'enfant reçoive seul un capital important à 18 ans. La rédaction
-            demande de la précision : un notaire peut la sécuriser.
+            majorité. Pour éviter qu'il reçoive seul une grosse somme à 18 ans, vous pouvez prévoir une
+            clause à terme ou une gestion encadrée. Faites-la rédiger par un notaire.
           </p>
           <p>
             <strong>Conjoint et partenaire de Pacs.</strong> Le conjoint survivant et le
@@ -206,17 +204,16 @@ export default function GuideClauseBeneficiaireAv() {
             plus lourde.
           </p>
           <p>
-            <strong>Un enfant d'un premier lit, un proche non parent, une association.</strong>
-            Ces choix se prévoient par une clause nominative. Les conséquences fiscales et
-            civiles dépendent du lien de parenté et de la situation : consultez un
-            professionnel.
+            <strong>Un enfant d'un premier lit, un proche non parent, une association.</strong>{" "}
+            Utilisez une clause nominative. Les conséquences fiscales et civiles dépendent du lien
+            de parenté : consultez un professionnel avant de signer.
           </p>
 
           <h2 id="etapes">Comment rédiger et déposer sa clause ? Étapes</h2>
           <ol>
             <li>
-              <strong>Dresser la liste des personnes à protéger</strong> et des intentions
-              (protéger un conjoint, favoriser un enfant, léguer à une association).
+              <strong>Dresser la liste des personnes concernées</strong> et de ce que vous voulez pour
+              elles (protéger un conjoint, favoriser un enfant, léguer à une association).
             </li>
             <li>
               <strong>Vérifier les contraintes civiles</strong> : régime matrimonial,
@@ -244,9 +241,8 @@ export default function GuideClauseBeneficiaireAv() {
           </ol>
           <p>
             La clause peut aussi être rédigée devant notaire (acte authentique) ou sous seing
-            privé ; un acte notarié apporte une preuve de la date et du contenu, utile quand la
-            situation est sensible. Dans tous les cas, l'assureur doit en avoir connaissance
-            pour la mettre en œuvre.
+            privé. L'acte notarié prouve la date et le contenu, ce qui est utile si vous craignez une
+            contestation. Dans tous les cas, l'assureur doit en avoir connaissance pour l'appliquer.
           </p>
 
           <h2 id="acceptation">Acceptation du bénéficiaire : ce que ça change</h2>
@@ -254,16 +250,14 @@ export default function GuideClauseBeneficiaireAv() {
             Tant qu'un bénéficiaire n'a pas accepté la désignation, vous pouvez en principe
             modifier la clause librement. Si le bénéficiaire accepte (de son vivant, selon des
             formes prévues par le code des assurances), la désignation devient plus difficile à
-            révoquer : elle suppose alors son accord. L'acceptation limite donc votre liberté
-            de modifier la clause, et peut aussi restreindre les opérations sur le contrat
-            (rachat, avance). Elle se décide en connaissance de cause, de préférence avec un
-            conseil, et n'est pas à encourager sans raison précise.
+            révoquer : il faut alors son accord. L'acceptation peut aussi restreindre les opérations
+            sur le contrat (rachat, avance). Ne l'encouragez pas sans raison précise, et faites-vous
+            conseiller avant.
           </p>
 
           <h2 id="fiscalite">Quelle fiscalité sur le capital transmis ?</h2>
           <p>
-            Deux régimes coexistent selon l'âge auquel les primes ont été versées. Les chiffres
-            ci-dessous sont des règles générales, à vérifier selon votre situation.
+            Tout dépend de l'âge auquel les primes ont été versées, avant ou après 70 ans.
           </p>
           <div className="table-scroll">
             <table>
@@ -306,28 +300,26 @@ export default function GuideClauseBeneficiaireAv() {
 
           <h2 id="exemple">Exemple chiffré : le capital réparti entre {nb} bénéficiaires</h2>
           <p>
-            Exemple illustratif, sans lien avec un cas réel : un contrat de {euros(capital)}{" "}
-            alimenté entièrement avant 70 ans, avec {nb} enfants bénéficiaires à parts égales,
-            chacun reçoit {euros(part)}. Après l'abattement de {euros(abatt990)} par
+            Prenons un contrat de {euros(capital)}{" "}
+            alimenté entièrement avant 70 ans, avec {nb} enfants bénéficiaires à parts égales.
+            Chacun reçoit {euros(part)}. Après l'abattement de {euros(abatt990)} par
             bénéficiaire, la part taxable est de {euros(taxable)}, taxée à {pct(taux1)} : soit{" "}
             {euros(prelevementParBenef)} par bénéficiaire et {euros(prelevementTotal)} au total.
           </p>
           <p>
             Si le même capital était attribué à un seul bénéficiaire, un seul abattement
             s'appliquerait : la part taxable serait de {euros(taxableUnique)} et le prélèvement de{" "}
-            {euros(prelevementUnique)}. La clause n'est donc pas neutre : répartir entre
-            plusieurs bénéficiaires permet de multiplier l'abattement, mais ce choix doit
-            avant tout correspondre à votre volonté de transmettre.
+            {euros(prelevementUnique)}. Répartir entre plusieurs bénéficiaires multiplie donc
+            l'abattement. Choisissez d'abord à qui vous voulez transmettre, l'impôt vient ensuite.
           </p>
           <p>
             Pour un contrat alimenté par {euros(primes70)} de primes après 70 ans (hors
             gains), l'abattement global de {euros(abatt757)} laisse {euros(reintegre)} ajoutés à la
-            succession : ce montant est taxé selon le lien de parenté, et les gains restent
-            exonérés. Cette comparaison est indicative et ne tient pas compte de vos autres
-            biens ni de votre situation familiale.
+            succession. Ce montant est taxé selon le lien de parenté, et les gains restent
+            exonérés. Ces calculs ne tiennent pas compte de vos autres biens.
           </p>
 
-          <h2 id="erreurs">Quelles erreurs fréquentes éviter ?</h2>
+          <h2 id="erreurs">Les erreurs fréquentes</h2>
           <ul>
             <li>
               <strong>Garder la clause standard par défaut</strong> sans la relire.
@@ -351,9 +343,8 @@ export default function GuideClauseBeneficiaireAv() {
             </li>
             <li>
               <strong>Croire que l'assurance-vie échappe à toute règle civile.</strong> Des
-              primes manifestement exagérées au regard de votre situation peuvent être
-              contestées ; les règles dépendent des faits et doivent être appréciées au cas par
-              cas.
+              primes manifestement exagérées au regard de votre situation peuvent être contestées,
+              et c'est alors une appréciation au cas par cas.
             </li>
             <li>
               <strong>Avoir plusieurs contrats avec des clauses incohérentes</strong> entre
@@ -395,9 +386,9 @@ export default function GuideClauseBeneficiaireAv() {
 
           <h3>Comment rédiger une clause bénéficiaire d'assurance-vie ?</h3>
           <p>
-            En désignant clairement les bénéficiaires, leur ordre et leurs parts, puis en la
-            déposant auprès de l'assureur. Une clause nominative, précise, est généralement plus
-            sûre qu'une formule vague. Voir les étapes ci-dessus.
+            Désignez clairement les bénéficiaires, leur ordre et leurs parts, puis déposez la clause
+            auprès de l'assureur. Une clause nominative et précise est généralement plus sûre qu'une
+            formule vague. Les étapes sont détaillées plus haut.
           </p>
 
           <h3>Peut-on modifier la clause bénéficiaire à tout moment ?</h3>
@@ -422,16 +413,14 @@ export default function GuideClauseBeneficiaireAv() {
           <h3>Comment fonctionne la clause démembrée ?</h3>
           <p>
             L'usufruit du capital va à un bénéficiaire (par exemple le conjoint) et la
-            nue-propriété à d'autres (par exemple les enfants). Elle suppose de préciser les
-            droits de chacun, notamment sur l'usage du capital ; un notaire sécurise la
-            rédaction.
+            nue-propriété à d'autres (par exemple les enfants). Il faut préciser les droits de chacun,
+            notamment sur l'usage du capital, et passer par un notaire pour la rédaction.
           </p>
 
           <h3>Que devient le capital si aucune clause n'est valable ?</h3>
           <p>
-            Il peut revenir à la succession, avec des règles de partage et de fiscalité
-            différentes. C'est la raison pour laquelle on prévoit toujours un bénéficiaire « à
-            défaut ».
+            Il peut revenir à la succession, avec des règles de partage et de fiscalité différentes.
+            Prévoyez donc toujours un bénéficiaire « à défaut ».
           </p>
 
           <h3>Quelle fiscalité pour les bénéficiaires ?</h3>
@@ -442,26 +431,24 @@ export default function GuideClauseBeneficiaireAv() {
             {euros(abatt757)}, le surplus étant soumis aux droits de succession.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Ce que nous en pensons</h2>
           <p>
-            La clause bénéficiaire est la partie du contrat dont l'effet est le plus durable et
-            la plus facile à oublier. Une clause précise, avec un « à défaut », relue après chaque
-            événement familial, évite l'essentiel des mauvaises surprises. Sur le plan fiscal,
-            l'abattement de {euros(abatt990)} par bénéficiaire pour les primes versées avant 70
-            ans rend utile de réfléchir à la répartition ; l'exemple de ce guide montre que la
-            différence se compte en milliers d'euros, mais la volonté de transmettre doit
-            guider le choix avant l'optimisation.
+            La clause est la partie du contrat la plus facile à oublier, et ses effets sont définitifs
+            après votre décès. Si votre contrat a été ouvert avant un mariage, un divorce ou une
+            naissance, relisez-la sans attendre. L'exemple de ce guide montre aussi que la
+            répartition entre bénéficiaires peut changer l'impôt de plusieurs milliers d'euros pour
+            les primes versées avant 70 ans.
           </p>
           <p>
-            Pour replacer la clause dans une stratégie de transmission d'ensemble, voyez{" "}
+            Pour la transmission au sens large, voyez{" "}
             <a href="/guide/epargne-retraite-en-couple-et-transmission">épargne retraite en couple et transmission</a>{" "}
             et{" "}
             <a href="/guide/donation-ou-assurance-vie-transmission">donation ou assurance-vie</a>.
             Si vous ouvrez un contrat, la clause se rédige dès le départ (
             <a href="/guide/comment-ouvrir-une-assurance-vie-etapes">comment ouvrir une assurance-vie</a>
             ). Le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> peut aider à
-            situer ces choix dans votre projet global.
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> permet d'en parler avec
+            le reste de votre épargne.
           </p>
 
           <h2 id="lire-aussi">Pour aller plus loin</h2>
@@ -495,13 +482,13 @@ export default function GuideClauseBeneficiaireAv() {
             </p>
           </div>
           <p>
-            Pour prolonger cette lecture : le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a>, le <a href="/simulateur-retraite">simulateur de retraite</a> pour chiffrer un ordre de grandeur selon vos propres hypothèses et les espaces dédiés aux <a href="/salaries">salariés</a>, aux <a href="/independants">indépendants</a> et aux <a href="/professions-liberales">professions libérales</a>. Ces outils et pages sont informatifs et ne constituent pas un conseil personnalisé.
+            Voir aussi le <a href="/retraite-par-capitalisation">panorama de la retraite par capitalisation</a>, le <a href="/simulateur-retraite">simulateur de retraite</a>, à remplir avec vos propres hypothèses, et nos guides pour les <a href="/salaries">salariés</a>, les <a href="/independants">indépendants</a> et les <a href="/professions-liberales">professions libérales</a>.
           </p>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Une clause se rédige une fois. Elle se relit à chaque changement de vie." />
+      <CtaBanner title="Votre clause bénéficiaire date d'avant un changement familial ? Parlons-en." />
     </>
   );
 }

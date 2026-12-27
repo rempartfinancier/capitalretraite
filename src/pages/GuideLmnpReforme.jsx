@@ -107,11 +107,11 @@ export default function GuideLmnpReforme() {
     <>
       <section className="page-header">
         <div className="container">
-          <span className="eyebrow">Immobilier meublé · fiscalité de la revente</span>
+          <span className="eyebrow">Location meublée</span>
           <h1>LMNP : amortissement et plus-value, ce que change la réintégration à la revente</h1>
           <p className="sub">
-            L'amortissement allège l'impôt pendant la détention, mais il peut le renchérir à la
-            sortie. Un exemple chiffré et simplifié pour comprendre le mécanisme. Mis à jour le{" "}
+            L'amortissement allège l'impôt pendant la location, mais il peut l'alourdir à la
+            revente. Le calcul complet, sur un exemple simplifié. Mis à jour le{" "}
             {IMMO.maj}.
           </p>
         </div>
@@ -127,31 +127,29 @@ export default function GuideLmnpReforme() {
               de {euros(amortissementCumule)} fait passer la plus-value de{" "}
               {euros(sans.plusValue)} à {euros(avec.plusValue)}, et l'impôt total de{" "}
               {euros(sans.total)} à {euros(avec.total)}, soit {euros(ecart)} de plus. L'effet
-              diminue avec la durée de détention, et le cadre reste en discussion.
+              diminue avec la durée de détention, et les règles sont encore en discussion.
             </p>
           </div>
 
           <p>
-            L'argument phare du LMNP au régime réel est l'amortissement : il réduit, voire annule,
-            l'impôt sur les loyers pendant des années. Longtemps, il n'avait pas de contrepartie
-            à la revente. Depuis la loi de finances pour 2025, il en a une. Pour un futur retraité
-            qui comptait sur la revente ou sur la transmission du bien, la question est donc de
-            savoir ce que cette réintégration change.
+            On choisit le LMNP au régime réel pour l'amortissement, qui réduit, voire annule,
+            l'impôt sur les loyers pendant des années. Longtemps, il n'y avait rien à rendre à la
+            revente. Depuis la loi de finances pour 2025, l'administration en reprend une partie.
+            Si vous comptiez vendre le bien au moment de la retraite, refaites votre calcul.
           </p>
           <p>
-            Nous ne redéveloppons pas ici l'ensemble des risques du LMNP, traités dans{" "}
-            <a href="/guide/lmnp-risques">LMNP : les risques que l'on vous cache</a>, ni la
-            logique d'une résidence gérée, expliquée dans{" "}
+            Prenons un exemple fictif : Marc, 61 ans, a acheté il y a quelques années un logement
+            meublé en résidence gérée, amorti au régime réel. Il envisage de le revendre autour de
+            la retraite pour financer un projet, et veut savoir quel impôt il paiera sur la
+            plus-value.
+          </p>
+          <p>
+            Les autres risques du statut sont traités dans{" "}
+            <a href="/guide/lmnp-risques">LMNP : les risques à connaître avant d'acheter</a>, et les
+            résidences gérées dans{" "}
             <a href="/guide/lmnp-residence-geree-retraite">
               LMNP en résidence gérée : que vaut ce revenu pour la retraite ?
             </a>
-            . Nous posons ici un calcul, que les deux autres articles ne donnent pas.
-          </p>
-          <p>
-            Prenons une situation illustrative et composite, sans lien avec un cas réel :
-            Marc, 61 ans, a acheté il y a quelques années un logement meublé en résidence gérée,
-            amorti au régime réel. Il envisage de le revendre autour de la retraite pour financer
-            un projet, et se demande si l'impôt sur la plus-value lui réserve une surprise.
           </p>
 
           <div className="sommaire">
@@ -161,12 +159,12 @@ export default function GuideLmnpReforme() {
               <li><a href="#exceptions">Quelles résidences échappent à la réintégration ?</a></li>
               <li><a href="#exemple">Que donne la réintégration sur un exemple chiffré ?</a></li>
               <li><a href="#duree">Que change la durée de détention ({F.pvExonerationIRAnnees} ans, {F.pvExonerationPSAnnees} ans) ?</a></li>
-              <li><a href="#arbitrage">Garder jusqu'à la transmission ou vendre : quelles questions se poser ?</a></li>
+              <li><a href="#arbitrage">Vendre ou garder pour transmettre ?</a></li>
               <li><a href="#debat">Où en est le débat sur l'amortissement en meublé ?</a></li>
-              <li><a href="#jeanbrun">Le dispositif Jeanbrun : une autre voie, en location nue</a></li>
+              <li><a href="#jeanbrun">Le dispositif Jeanbrun, en location nue</a></li>
               <li><a href="#chronologie">Chronologie : de 2024 à fin 2026</a></li>
               <li><a href="#faq">Questions fréquentes</a></li>
-              <li><a href="#synthese">Notre analyse, en synthèse</a></li>
+              <li><a href="#synthese">Avant de décider de vendre</a></li>
               <li><a href="#sources">Sources officielles</a></li>
             </ol>
           </div>
@@ -174,26 +172,23 @@ export default function GuideLmnpReforme() {
           <p>Pour un libéral qui envisage le LMNP comme complément de retraite, voir <Link to="/professions-liberales/assurance-vie-scpi-lmnp-liberaux">assurance-vie, SCPI et LMNP pour un libéral</Link>.</p>
           <h2 id="logique">Qu'a changé la loi de finances pour 2025 ?</h2>
           <p>
-            Le texte à l'origine de la réforme est l'{L.texteReintegration}. Sa logique est
-            simple : un amortissement est une charge comptable qui a réduit votre bénéfice
-            imposable chaque année, parce que le logement est supposé s'user. Le législateur a
-            choisi d'en tenir compte à la revente : l'avantage obtenu pendant la détention est
-            en partie repris au moment de la plus-value.
+            La réforme vient de l'{L.texteReintegration}. Un amortissement est une charge comptable
+            qui a réduit votre bénéfice imposable chaque année, parce que le logement est supposé
+            s'user. Le législateur a choisi d'en tenir compte à la revente : l'avantage obtenu
+            pendant la détention est en partie repris au moment de la plus-value.
           </p>
           <p>
-            Techniquement, le prix d'acquisition retenu pour calculer la plus-value est diminué
-            des amortissements déduits. Le prix d'acquisition « corrigé » est plus bas, donc la
-            plus-value est plus haute, donc l'impôt aussi. Selon les sources consultées, la mesure
+            Pour cela, on retire les amortissements déduits du prix d'acquisition. Ce prix
+            « corrigé » étant plus bas, la plus-value est plus haute, et l'impôt aussi. Selon les sources consultées, la mesure
             s'applique aux cessions réalisées à compter de la mi-février 2025 (le jour exact dépend du décompte de la promulgation : {L.dateReintegrationAmortissements}). Selon la
             réponse ministérielle du 24 mars 2026, elle s'applique quelle que soit la date de mise
             en location du bien : un logement acheté et loué avant 2025 est concerné.
           </p>
           <p>
-            Autre précision : la réintégration concerne les amortissements effectivement déduits.
-            Si vous avez été au micro-BIC, dont l'abattement forfaitaire n'est pas un amortissement
-            déduit, la question se pose différemment : faites vérifier votre cas. Le sort des
-            amortissements non déduits (en report) et du mobilier est également à confirmer auprès
-            d'un professionnel.
+            Seuls comptent les amortissements effectivement déduits. L'abattement forfaitaire du
+            micro-BIC n'en est pas un : si vous avez été à ce régime, faites vérifier votre cas. Le
+            sort des amortissements non déduits (en report) et du mobilier est également à
+            confirmer auprès d'un professionnel.
           </p>
 
           <h2 id="exceptions">Quelles résidences échappent à la réintégration ?</h2>
@@ -215,15 +210,14 @@ export default function GuideLmnpReforme() {
           <p>
             Les résidences de tourisme et d'affaires paraissent, a priori, concernées par la
             réintégration : à confirmer par un professionnel ou sur le texte consolidé. Quant aux
-            résidences seniors non médicalisées, les conditions de l'exception se vérifient au
-            cas par cas dans le texte : nous n'affirmons ni qu'elles en bénéficient ni qu'elles en
-            sont exclues. Demandez au vendeur une réponse écrite, et faites-la relire par un
-            conseil indépendant.
+            résidences seniors non médicalisées, les conditions de l'exception se vérifient au cas par
+            cas dans le texte : ne tenez l'exception ni pour acquise, ni pour exclue. Demandez au
+            vendeur une réponse écrite, et faites-la relire par un conseil indépendant.
           </p>
 
           <h2 id="exemple">Que donne la réintégration sur un exemple chiffré ?</h2>
           <p>
-            Reprenons un exemple composite, volontairement simplifié. Hypothèses : un logement
+            Voici les hypothèses de notre exemple simplifié : un logement
             acheté {euros(E.prixAcquisition)}, dont {E.partAmortissable} % sont amortissables
             (hors terrain), amorti de façon linéaire sur {E.dureeAmortissementAnnees} ans, détenu{" "}
             {E.dureeDetentionAnnees} ans et revendu {euros(E.prixCession)}.
@@ -284,12 +278,11 @@ export default function GuideLmnpReforme() {
           </p>
           <div className="note">
             <p>
-              <strong>Un exemple volontairement simplifié.</strong> Il ignore les frais
+              <strong>Ce que l'exemple laisse de côté.</strong> Les frais
               d'acquisition, les travaux, les forfaits éventuels, le mobilier, la part de
               terrain réelle, l'exonération pour cession d'un faible montant et toute situation
-              particulière. Un amortissement réel est rarement parfaitement linéaire. Ce
-              calcul sert à comprendre l'ordre de grandeur du mécanisme, pas à estimer votre
-              impôt.
+              particulière. Un amortissement réel est rarement parfaitement linéaire. Votre impôt
+              sera donc différent : faites-le calculer avec vos chiffres.
             </p>
           </div>
 
@@ -319,81 +312,76 @@ export default function GuideLmnpReforme() {
             </li>
           </ul>
           <p>
-            Un détail utile : un investisseur qui garderait son bien plus de{" "}
-            {F.pvExonerationPSAnnees} ans sortirait, selon les règles actuelles, du champ de
-            l'impôt sur la plus-value : la réintégration ne coûterait alors rien en impôt sur la
-            plus-value. C'est
-            une durée très longue, qui suppose de rester propriétaire bien au-delà de la retraite.
+            Selon les règles actuelles, la réintégration ne coûte donc rien à celui qui garde son bien
+            plus de {F.pvExonerationPSAnnees} ans. Mais pour un logement acheté à la cinquantaine,
+            cela suppose de rester propriétaire bien au-delà de la retraite.
           </p>
 
-          <h2 id="arbitrage">Garder jusqu'à la transmission ou vendre : quelles questions se poser ?</h2>
+          <h2 id="arbitrage">Vendre ou garder pour transmettre ?</h2>
           <p>
-            Il ne s'agit pas de dire ce qu'il faut faire, mais de poser les bonnes questions.
+            Quatre points font pencher d'un côté ou de l'autre.
           </p>
           <ul>
             <li>
-              <strong>De quoi ai-je besoin, et quand ?</strong> Un capital à date fixe (projet,
-              dépendance, aide aux enfants) ne se pilote pas comme un patrimoine destiné à rester
-              dans la famille.
+              <strong>La date où vous aurez besoin de l'argent.</strong> S'il vous faut un capital
+              à date fixe (projet, dépendance, aide aux enfants), vous n'avez pas la même liberté
+              que si le bien doit rester dans la famille.
             </li>
             <li>
-              <strong>Où en est mon horizon de détention ?</strong> L'écart de fiscalité entre
+              <strong>Le nombre d'années de détention.</strong> L'écart d'impôt entre
               une vente après {E.dureeDetentionAnnees} ans et une vente après {F.pvExonerationIRAnnees} ans, ou{" "}
               {F.pvExonerationPSAnnees} ans, peut peser
               plus lourd que l'avantage fiscal annuel de l'amortissement.
             </li>
             <li>
-              <strong>Quelle est la solidité du revenu ?</strong> Si le loyer venait à baisser,
-              le bien perdrait de l'intérêt avant d'avoir atteint l'horizon d'exonération.
+              <strong>La solidité du loyer.</strong> S'il venait à baisser, le bien perdrait de
+              l'intérêt avant d'avoir atteint la durée d'exonération.
             </li>
             <li>
-              <strong>Et la transmission ?</strong> La fiscalité d'une transmission ne se
-              confond pas avec celle d'une vente : elle relève d'autres règles, que notre guide{" "}
+              <strong>La transmission.</strong> Elle est imposée selon d'autres règles qu'une
+              vente. Voyez notre guide{" "}
               <a href="/guide/donation-ou-assurance-vie-transmission">
                 donation ou assurance-vie
               </a>{" "}
-              aborde, et que notre guide sur{" "}
-              <a href="/strategies/decumulation">la décumulation</a> replace dans une stratégie
-              d'ensemble.
+              et celui sur{" "}
+              <a href="/strategies/decumulation">la décumulation</a>, c'est-à-dire les années où
+              l'on puise dans son patrimoine.
             </li>
           </ul>
           <p>
-            Pour situer la vente dans votre ordre de retraits, voir{" "}
+            Faut-il vendre ce bien avant de puiser dans vos autres placements ? C'est le sujet de{" "}
             <a href="/guide/ordre-de-decaissement-retraite">l'ordre de décaissement à la retraite</a>
-            . Ces questions se traitent avec un expert-comptable ou un notaire, qui connaissent
-            votre situation.
+            . Pour le calcul de l'impôt, adressez-vous à un expert-comptable ou à un notaire.
           </p>
 
           <h2 id="debat">Où en est le débat sur l'amortissement en meublé ?</h2>
           <p>
-            La fiscalité du meublé n'est pas stabilisée. Le projet de loi de finances pour 2027
+            Les règles du meublé peuvent encore changer. Le projet de loi de finances pour 2027
             (projet n° 3210, déposé le 1er octobre 2026) contient, à son article 7, des
             dispositions sur l'amortissement en meublé. Elles sont en discussion au {IMMO.maj} et
             ne sont pas adoptées ; leur contenu et leur calendrier peuvent évoluer. Nous ne
-            chiffrons rien à ce stade, et nous vous conseillons de vérifier le texte final
-            publié avant toute décision.
+            chiffrons rien à ce stade. Lisez le texte final publié avant toute décision.
           </p>
           <div className="note">
             <p>
-              Pour un investisseur qui n'a pas encore acheté, l'incertitude change la manière de
-              bâtir le calcul : mieux vaut un projet qui reste cohérent sans l'avantage de
-              l'amortissement que celui qui en dépend. Pour un propriétaire en place, les
-              règles qui s'appliqueront sont celles en vigueur à la date de la cession, et non
-              celles du jour de l'achat.
+              Vous n'avez pas encore acheté ? Refaites le calcul sans l'amortissement : si le projet
+              ne tient plus, il dépend trop d'une règle qui peut changer. Si vous êtes déjà
+              propriétaire, sachez que les règles applicables seront celles en vigueur à la date de
+              la vente, et non celles du jour de l'achat.
             </p>
           </div>
 
-          <h2 id="jeanbrun">Le dispositif Jeanbrun : une autre voie, en location nue</h2>
+          <h2 id="jeanbrun">Le dispositif Jeanbrun, en location nue</h2>
           <p>
             La loi de finances pour 2026 (loi n° 2026-103 du 19 février 2026), à son article 47, a
             créé le dispositif dit « Jeanbrun » : un amortissement en location <em>nue</em>, avec
             un engagement de location de {IMMO.demembrement.jeanbrunDureeEngagementAnnees} ans, pour des acquisitions jusqu'au{" "}
             {IMMO.demembrement.jeanbrunDateLimite}, et un plafond annuel d'amortissement de{" "}
             {euros(IMMO.demembrement.jeanbrunPlafondAmortissement)}. Il ne concerne pas la location
-            meublée. Nous ne le détaillons pas : les conditions (type de bien, zone, travaux)
-            sont techniques et se lisent sur la fiche officielle de Service-Public (F39735).
-            C'est une voie alternative, pas une équivalence : une comparaison avec le meublé se
-            lit dans notre guide <a href="/guide/lmnp-ou-locatif-nu">LMNP ou locatif nu</a>.
+            meublée. Les conditions (type de bien, zone, travaux) sont techniques : elles figurent sur
+            la fiche officielle de Service-Public (F39735). Pour comparer la location nue et la
+            location meublée, lisez notre guide{" "}
+            <a href="/guide/lmnp-ou-locatif-nu">LMNP ou locatif nu</a>.
           </p>
 
           <h2 id="chronologie">Chronologie : de 2024 à fin 2026</h2>
@@ -427,7 +415,7 @@ export default function GuideLmnpReforme() {
           <p>
             Non : l'article 84 prévoit des exceptions (étudiantes, médico-sociales, certaines
             résidences-services). Les résidences de tourisme et d'affaires paraissent a priori
-            concernées, mais le point est à confirmer pour chaque situation.
+            concernées, mais le point est à confirmer pour chaque résidence.
           </p>
           <h3>Mon bien a été acheté avant 2025 : suis-je concerné ?</h3>
           <p>
@@ -436,9 +424,9 @@ export default function GuideLmnpReforme() {
           </p>
           <h3>Peut-on éviter la réintégration en n'amortissant pas ?</h3>
           <p>
-            Ne pas déduire d'amortissement réduit l'effet de la réintégration, mais prive d'un
-            avantage fiscal pendant la détention. Le choix se calcule avec un expert-comptable,
-            sur votre situation.
+            Ne pas déduire d'amortissement réduit l'effet de la réintégration, mais vous payez alors
+            plus d'impôt sur les loyers chaque année. Demandez à un expert-comptable de chiffrer
+            les deux, avec la date de vente que vous visez.
           </p>
           <h3>La réforme est-elle définitive ?</h3>
           <p>
@@ -447,37 +435,32 @@ export default function GuideLmnpReforme() {
           </p>
           <h3>Où trouver une aide pour estimer mon cas ?</h3>
           <p>
-            Un expert-comptable ou un notaire peuvent faire le calcul avec vos chiffres réels. Pour
-            replacer la vente dans votre retraite, le{" "}
-            <a href="/simulateur-retraite">simulateur retraite</a> et le{" "}
-            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a> servent de point de
-            départ.
+            Un expert-comptable ou un notaire peut faire le calcul avec vos chiffres réels. Pour
+            voir ce que la vente apporterait à votre retraite, commencez par le{" "}
+            <a href="/simulateur-retraite">simulateur retraite</a> ou le{" "}
+            <a href="/bilan-retraite">bilan retraite gratuit de 15 minutes</a>.
           </p>
 
-          <h2 id="synthese">Notre analyse, en synthèse</h2>
+          <h2 id="synthese">Avant de décider de vendre</h2>
           <p>
-            La réintégration déplace une partie de l'avantage fiscal du LMNP : moins d'impôt
-            pendant la détention, plus d'impôt à la revente. Dans notre exemple simplifié, l'impôt
-            sur la plus-value passe de {euros(sans.total)} à {euros(avec.total)} pour une revente
-            après {E.dureeDetentionAnnees} ans. L'effet diminue avec la durée de détention et
-            disparaît, pour la plus-value, après {F.pvExonerationPSAnnees} ans, mais le cadre reste
-            évolutif.
+            Vérifiez d'abord si votre résidence relève des exceptions. Situez ensuite la date de
+            vente par rapport aux seuils de {F.pvExonerationIRAnnees} et{" "}
+            {F.pvExonerationPSAnnees} ans : dans notre exemple, pour une
+            vente après {E.dureeDetentionAnnees} ans, la réintégration fait passer l'impôt
+            de {euros(sans.total)} à {euros(avec.total)}. Enfin, lisez le texte final de la loi de finances pour 2027 dès
+            qu'il est publié.
           </p>
           <p>
-            Trois repères de lecture : savoir si votre résidence relève ou non des exceptions ;
-            situer votre horizon de revente par rapport aux seuils de {F.pvExonerationIRAnnees} et{" "}
-            {F.pvExonerationPSAnnees} ans ; suivre le
-            texte final de la loi de finances pour 2027. Pour la place d'un bien meublé dans
-            l'ensemble de votre stratégie, voir{" "}
+            Pour comparer un bien meublé aux autres façons d'investir dans la pierre, voir{" "}
             <a href="/strategies/immobilier-retraite">l'immobilier dans la stratégie retraite</a>{" "}
             et{" "}
             <a href="/guide/cinq-erreurs-investissement-locatif-retraite">
               les cinq erreurs de l'investissement locatif
             </a>
-            . Pour comparer le meublé aux autres enveloppes de la{" "}
-            <a href="/retraite-par-capitalisation">retraite par capitalisation</a> (assurance-vie,
-            PER, SCPI), gardez en tête que l'immobilier direct ne garantit ni les loyers ni le
-            capital : un bien peut se revendre moins cher qu'à l'achat.
+            . L'assurance-vie, le PER et les SCPI sont présentés dans le guide de la{" "}
+            <a href="/retraite-par-capitalisation">retraite par capitalisation</a>. En immobilier
+            direct, ni les loyers ni le capital ne sont garantis : un bien peut se revendre moins
+            cher qu'à l'achat.
           </p>
 
           <h2 id="sources">Sources officielles</h2>
@@ -496,16 +479,14 @@ export default function GuideLmnpReforme() {
             <p>
               Cette analyse est générale et ne constitue pas un conseil personnalisé. Les règles
               citées sont celles publiées au {IMMO.maj} et peuvent évoluer. L'exemple chiffré est
-              une illustration pédagogique, composite et sans lien avec un cas réel, établie sur
-              des hypothèses affichées et simplifiées ; il ne préjuge ni de votre situation, ni
-              des règles futures.
+              fictif et simplifié ; il ne préjuge ni de votre impôt, ni des règles futures.
             </p>
           </div>
           <AuthorBox />
           <RiskNotice />
         </div>
       </section>
-      <CtaBanner title="Avant de vendre ou de garder un bien meublé, chiffrez l'horizon avec vos vrais chiffres." />
+      <CtaBanner title="Vendre ou garder votre bien meublé ? Faites le calcul avec vos chiffres" />
     </>
   );
 }
