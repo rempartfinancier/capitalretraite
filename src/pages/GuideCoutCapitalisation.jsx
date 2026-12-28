@@ -385,7 +385,7 @@ export default function GuideCoutCapitalisation() {
             sont pas inclus dans notre hypothèse. Notre guide{" "}
             <a href="/guide/combien-coute-un-conseiller-en-gestion-de-patrimoine">combien coûte un conseiller en gestion de patrimoine</a>{" "}
             détaille les modèles de rémunération. Précision de transparence : ce site est édité par
-            EXP Capital, cabinet de conseil en gestion de patrimoine (CIF), dont un accompagnement
+            EXP Capital, mandataire d'intermédiaire d'assurance, dont un accompagnement
             peut être rémunéré (honoraires et/ou commissions selon la mission, communiqués avant
             tout engagement). C'est un conflit d'intérêts potentiel que nous signalons.
           </p>

@@ -62,4 +62,4 @@ export function noteMoyenne(cle, profil = "neutre") {
 export const noteTexte = (n) => n.toFixed(1).replace(".", ",") + " / 5";
 
 export const CONFLIT_INTERETS =
-  "Ce site est édité par EXP Capital, cabinet de conseil en gestion de patrimoine (CIF) : un accompagnement peut être rémunéré (honoraires et/ou commissions selon la mission, communiqués avant tout engagement). C'est un conflit d'intérêts potentiel que nous signalons ; cette page décrit des catégories, pas des produits à vendre.";
+  "Ce site est édité par EXP Capital, mandataire d'intermédiaire d'assurance : un accompagnement peut être rémunéré (honoraires et/ou commissions selon la mission, communiqués avant tout engagement). C'est un conflit d'intérêts potentiel que nous signalons ; cette page décrit des catégories, pas des produits à vendre.";

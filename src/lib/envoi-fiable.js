@@ -24,17 +24,30 @@ function ecrire(liste) {
 }
 const retirer = (id) => ecrire(lire().filter((e) => e.id !== id));
 
-async function poster(url, corps) {
+// Si le serveur dit que le CRM a déjà la demande, on le note dans le corps (et dans l'attente
+// enregistrée) pour que les nouveaux essais ne créent pas de doublon.
+async function noterCrm(r, corps, id) {
+  try {
+    if ((await r.json()).crm !== true) return;
+  } catch {
+    return;
+  }
+  corps.crmDejaRecu = true;
+  ecrire(lire().map((e) => (e.id === id ? { ...e, corps: { ...e.corps, crmDejaRecu: true } } : e)));
+}
+
+async function poster(url, corps, id) {
   const r = await fetch(url, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(corps),
   });
+  if (!r.ok) await noterCrm(r, corps, id);
   return r.ok;
 }
 
 // POST avec 3 essais (réseau ou 5xx/429), 4xx définitifs sans nouvel essai.
-async function posterAvecReprises(url, corps) {
+async function posterAvecReprises(url, corps, id) {
   for (let i = 1; i <= 3; i++) {
     try {
       const r = await fetch(url, {
@@ -43,6 +56,7 @@ async function posterAvecReprises(url, corps) {
         body: JSON.stringify(corps),
       });
       if (r.ok) return true;
+      await noterCrm(r, corps, id);
       if (r.status >= 400 && r.status < 500 && r.status !== 429) return false;
     } catch {
       /* réseau : on retente */
@@ -56,7 +70,7 @@ async function posterAvecReprises(url, corps) {
 export async function envoyerFiable(url, corps) {
   const id = `${Date.now()}-${Math.random().toString(36).slice(2, 10)}`;
   ecrire([...lire(), { id, url, corps, creeLe: Date.now(), tentatives: 1 }]);
-  const ok = await posterAvecReprises(url, corps);
+  const ok = await posterAvecReprises(url, corps, id);
   if (ok) retirer(id);
   return ok;
 }
@@ -74,7 +88,7 @@ export async function rejouerEnvoisEnAttente() {
       }
       ecrire(lire().map((x) => (x.id === e.id ? { ...x, tentatives: x.tentatives + 1 } : x)));
       try {
-        if (await poster(e.url, e.corps)) retirer(e.id);
+        if (await poster(e.url, e.corps, e.id)) retirer(e.id);
       } catch {
         /* toujours hors ligne : conservé */
       }

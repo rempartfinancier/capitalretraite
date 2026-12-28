@@ -1,10 +1,13 @@
-import { useState } from "react";
+import { Suspense, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { getMeta } from "../routes.jsx";
+import SecoursPage, { PageAffichee } from "./SecoursPage.jsx";
 import { SITE_MAJ, PILIER } from "./Parcours.jsx";
 import { plNav } from "../lib/pl-registry.js";
 import { indNav } from "../lib/ind-registry.js";
 import { salNav } from "../lib/sal-registry.js";
+import BandeauCookies from "./BandeauCookies.jsx";
+import { EVENEMENT_REOUVRIR } from "../lib/consentement.js";
 
 const HUB_URL = "https://rempartfinancier.fr";
 
@@ -147,7 +150,7 @@ function Footer() {
         </div>
         <p className="footer-brand">
           © {year} capitalretraite.com — Un service{" "}
-          <a href={HUB_URL} target="_blank" rel="noopener noreferrer">
+          <a href={HUB_URL} target="_blank" rel="nofollow noopener noreferrer">
             Le Rempart Financier
           </a>
         </p>
@@ -165,6 +168,9 @@ function Footer() {
           <Link to="/mentions-legales">Mentions légales</Link>
           <Link to="/confidentialite">Confidentialité</Link>
           <Link to="/contact">Nous contacter</Link>
+          <button type="button" className="lien-cookies" onClick={() => window.dispatchEvent(new Event(EVENEMENT_REOUVRIR))}>
+            Gérer les cookies
+          </button>
         </div>
       </div>
     </footer>
@@ -205,12 +211,23 @@ export function CtaBanner({
 }
 
 export default function Layout({ children }) {
+  const { pathname } = useLocation();
   return (
     <>
       <Header />
       <Breadcrumb />
-      <main>{children}</main>
+      {/* Frontière d'attente : chaque page a son propre fichier JavaScript. Pendant son
+          chargement, React garde le HTML prérendu tel quel. */}
+      <main>
+        <SecoursPage chemin={pathname}>
+          <Suspense fallback={null}>
+            {children}
+            <PageAffichee key={pathname} />
+          </Suspense>
+        </SecoursPage>
+      </main>
       <Footer />
+      <BandeauCookies />
     </>
   );
 }

@@ -135,6 +135,10 @@ function buildHead(meta) {
     `<meta property="og:url" content="${canonical}" />`,
     `<meta property="og:type" content="${isArticle ? "article" : "website"}" />`,
     `<meta property="og:locale" content="fr_FR" />`,
+    `<meta property="og:image" content="${SITE_URL}/og-image.png" />`,
+    `<meta property="og:image:width" content="600" />`,
+    `<meta property="og:image:height" content="600" />`,
+    `<meta name="twitter:card" content="summary" />`,
     ...(isArticle
       ? [
           `<meta property="article:published_time" content="${meta.datePublished}" />`,

@@ -129,7 +129,7 @@ export default function OffreBilanRetraiteLiberaux() {
 
           <h2 id="remuneration">Comment l'accompagnement est-il rémunéré ?</h2>
           <Reponse>
-            Les modalités de rémunération sont décrites par écrit avant tout engagement. Ce site est édité par EXP Capital, cabinet de conseil en gestion de patrimoine (CIF), dont l'accompagnement peut être rémunéré par des honoraires et/ou des commissions selon la mission : c'est un conflit d'intérêts potentiel que nous signalons.
+            Les modalités de rémunération sont décrites par écrit avant tout engagement. Ce site est édité par EXP Capital, mandataire d'intermédiaire d'assurance, dont l'accompagnement peut être rémunéré par des honoraires et/ou des commissions selon la mission : c'est un conflit d'intérêts potentiel que nous signalons.
           </Reponse>
           <p>
             La durée de la mission, le nombre de rendez-vous, la fréquence du suivi et les conditions de fin de mission ne sont pas fixés sur cette page : ils sont convenus par écrit avant tout engagement, et vous restez libre de ne pas donner suite. Le premier échange de 15 minutes a pour seul objet de situer votre besoin ; ses conditions vous sont confirmées au moment de la prise de rendez-vous. Pour comprendre les différents modes de rémunération et leurs risques, voyez <Link to="/comment-nous-travaillons">notre méthode et notre cadre réglementaire</Link> et le guide{" "}
