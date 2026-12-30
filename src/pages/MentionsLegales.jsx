@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { PHOTOS } from "../../scripts/og/photos.mjs";
 
 export default function MentionsLegales() {
   return (
@@ -35,6 +36,22 @@ export default function MentionsLegales() {
           par le droit de la propriété intellectuelle. Toute reproduction non autorisée est
           interdite.
         </p>
+
+        <h2 id="credits-photos">Crédits photos</h2>
+        <p>
+          Images d'aperçu affichées lors du partage d'une page (Wikimedia Commons), recadrées et
+          accompagnées d'un titre. Licences :{" "}
+          <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.fr" target="_blank" rel="noopener noreferrer">CC0</a>,{" "}
+          <a href="https://creativecommons.org/licenses/by/2.0/deed.fr" target="_blank" rel="noopener noreferrer">CC BY 2.0</a>{" "}
+          ou domaine public.
+        </p>
+        <ul>
+          {Object.values(PHOTOS).map((p) => (
+            <li key={p.source}>
+              <a href={p.source} target="_blank" rel="noopener noreferrer">{p.titre}</a>, {p.auteur}, {p.licence}
+            </li>
+          ))}
+        </ul>
 
         <h2>Réclamations</h2>
         <p>
