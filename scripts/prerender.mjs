@@ -6,6 +6,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { fichierOg, theme } from "./og/regles.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, "..");
@@ -125,6 +126,14 @@ function buildHead(meta) {
       ? [orgJsonLd, websiteJsonLd, financialServiceJsonLd]
       : [breadcrumbJsonLd(meta.breadcrumb), ...extraJsonLd(meta, canonical)];
   const isArticle = Boolean(meta.datePublished);
+  // Image de partage de la page (npm run og) ; à défaut celle de son thème, jamais une URL introuvable.
+  let image = `og/${fichierOg(meta.path)}`;
+  if (!fs.existsSync(path.join(dist, image))) {
+    console.warn(`Image de partage manquante, secours utilisé (lancer npm run og) : ${meta.path}`);
+    image = `og/secours/${theme(meta.path).id}.jpg`;
+    if (!fs.existsSync(path.join(dist, image))) image = "og/secours/defaut.jpg";
+  }
+  const imageUrl = `${SITE_URL}/${image}`;
   return [
     `<title>${meta.title}</title>`,
     `<meta name="description" content="${meta.description.replace(/"/g, "&quot;")}" />`,
@@ -135,10 +144,12 @@ function buildHead(meta) {
     `<meta property="og:url" content="${canonical}" />`,
     `<meta property="og:type" content="${isArticle ? "article" : "website"}" />`,
     `<meta property="og:locale" content="fr_FR" />`,
-    `<meta property="og:image" content="${SITE_URL}/og-image.png" />`,
-    `<meta property="og:image:width" content="600" />`,
-    `<meta property="og:image:height" content="600" />`,
-    `<meta name="twitter:card" content="summary" />`,
+    `<meta property="og:image" content="${imageUrl}" />`,
+    `<meta property="og:image:width" content="1200" />`,
+    `<meta property="og:image:height" content="630" />`,
+    `<meta property="og:image:alt" content="${meta.title.replace(/"/g, "&quot;")}" />`,
+    `<meta name="twitter:card" content="summary_large_image" />`,
+    `<meta name="twitter:image" content="${imageUrl}" />`,
     ...(isArticle
       ? [
           `<meta property="article:published_time" content="${meta.datePublished}" />`,

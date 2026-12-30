@@ -8,6 +8,7 @@
     "build": "vite build --outDir dist && vite build --ssr src/entry-server.jsx --outDir dist-server && node scripts/prerender.mjs",
     "preview": "vite preview",
     "test": "vitest run",
+    "og": "node scripts/og/generer.mjs",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
