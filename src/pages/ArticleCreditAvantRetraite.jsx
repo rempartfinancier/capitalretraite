@@ -58,8 +58,8 @@ export default function ArticleCreditAvantRetraite() {
             Soit il garde ses livrets et s'en sert pour payer les échéances. Qui a le plus d'argent au bout de {X.annees} ans ?
           </p>
           <Tableau
-            legende="Avantage du remboursement au terme du prêt, pénalité maximale déduite, hors assurance"
-            colonnes={["Taux du crédit", "Mensualité", "Pénalité maximale", "Rembourser rapporte"]}
+            legende="Gain de celui qui rembourse, au terme du prêt, pénalité maximale déduite et hors assurance"
+            colonnes={["Taux", "Mensualité", "Pénalité", "Gain"]}
             lignes={X.taux.map((t) => [
               pct(t),
               euros(mensualiteCredit(X.capital, t, X.annees)),

@@ -405,6 +405,10 @@ export default function GuideDemandeRetraiteDemarches() {
               souhaitée peut décaler le premier versement ; respectez le délai conseillé.
             </li>
             <li>
+              <strong>Oublier la mutuelle.</strong> Vous avez six mois après la fin du contrat pour{" "}
+              <a href="/guide/garder-mutuelle-entreprise-retraite">garder celle de l'entreprise</a>, à un prix plus élevé.
+            </li>
+            <li>
               <strong>Négliger le préavis.</strong> L'employeur doit être informé avec un préavis
               qui suit les règles applicables au licenciement ; un oubli peut compliquer la date de
               départ.

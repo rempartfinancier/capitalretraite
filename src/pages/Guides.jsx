@@ -617,6 +617,11 @@ const categories = [
     name: "Comprendre le système de retraite",
     items: [
       {
+        to: "/guide/garder-mutuelle-entreprise-retraite",
+        title: "Garder la mutuelle de l'entreprise à la retraite : prix, droits, délais",
+        text: "Six mois pour la demander, un prix encadré trois ans. Quand la garder, quand changer.",
+      },
+      {
         to: "/guide/retraite-2027-ce-qui-change",
         title: "Ce qui change pour votre retraite en 2027",
         text: "Travailler après la retraite, impôt sur les pensions, montants de l'année : ce qui s'applique depuis le 1er janvier.",
@@ -712,6 +717,11 @@ const categories = [
     id: "profils-specifiques",
     name: "Profils spécifiques",
     items: [
+      {
+        to: "/guide/aider-ses-enfants-sans-abimer-sa-retraite",
+        title: "Aider ses enfants financièrement sans abîmer sa propre retraite",
+        text: "Don, prêt ou aide mensuelle : ce que chaque somme vous enlève, et ce qui se donne sans impôt.",
+      },
       {
         to: "/guide/couple-non-marie-retraite-deces-reversion",
         title: "Vivre ensemble sans être mariés : ce que l'autre touchera à votre décès",

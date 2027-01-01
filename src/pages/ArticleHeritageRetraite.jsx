@@ -153,7 +153,8 @@ export default function ArticleHeritageRetraite() {
           </p>
           <p>
             Dernière chose. Une partie de cet argent pourrait aussi aider vos enfants. Pensez-y après avoir chiffré
-            votre retraite, et dans cet ordre.
+            votre retraite, et dans cet ordre. Nous avons calculé{" "}
+            <a href="/guide/aider-ses-enfants-sans-abimer-sa-retraite">ce qu'un don enlève à votre revenu</a>.
           </p>
 
           <FaqSection items={FAQ} />

@@ -196,6 +196,8 @@ import ArticleParentDependant from "./pages/ArticleParentDependant.jsx";
 import ArticleCreditAvantRetraite from "./pages/ArticleCreditAvantRetraite.jsx";
 import ArticleLivretsTropGarnis from "./pages/ArticleLivretsTropGarnis.jsx";
 import ArticleCoupleNonMarie from "./pages/ArticleCoupleNonMarie.jsx";
+import ArticleAiderEnfants from "./pages/ArticleAiderEnfants.jsx";
+import ArticleMutuelleRetraite from "./pages/ArticleMutuelleRetraite.jsx";
 import GuideVitalPourquoi from "./pages/GuideVitalPourquoi.jsx";
 import GuideVitalRatio from "./pages/GuideVitalRatio.jsx";
 import GuideVitalRemplacement from "./pages/GuideVitalRemplacement.jsx";
@@ -418,6 +420,8 @@ export default function App() {
           <Route path="/guide/rembourser-credit-immobilier-avant-retraite" element={<ArticleCreditAvantRetraite />} />
           <Route path="/guide/trop-d-argent-livrets-a-60-ans" element={<ArticleLivretsTropGarnis />} />
           <Route path="/guide/couple-non-marie-retraite-deces-reversion" element={<ArticleCoupleNonMarie />} />
+          <Route path="/guide/aider-ses-enfants-sans-abimer-sa-retraite" element={<ArticleAiderEnfants />} />
+          <Route path="/guide/garder-mutuelle-entreprise-retraite" element={<ArticleMutuelleRetraite />} />
           <Route path="/guide/pourquoi-la-retraite-par-capitalisation-est-devenue-vitale" element={<GuideVitalPourquoi />} />
           <Route path="/guide/ratio-cotisants-retraites-vieillissement-ce-que-cela-change" element={<GuideVitalRatio />} />
           <Route path="/guide/taux-de-remplacement-retraite-en-baisse-quel-revenu" element={<GuideVitalRemplacement />} />

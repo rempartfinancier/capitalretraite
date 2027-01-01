@@ -49,3 +49,14 @@ est citée, seul son extrait donné par le moteur de recherche a été lu : **à
     parle au contraire d'une suspension en cas de Pacs ou de concubinage. À trancher sur la réglementation Agirc-Arrco.
 22. Le taux de 60 % après 1 594 € pour un concubin est déduit du cas « étranger du point de vue fiscal » de la fiche F35794.
 23. Le mot « conjoint » dans une clause bénéficiaire désigne un époux : usage juridique courant, non sourcé dans l'article.
+
+## Aider ses enfants (`/guide/aider-ses-enfants-sans-abimer-sa-retraite`)
+24. Exonération de 2025 pour un logement ou une rénovation énergétique : la fiche F36656 l'annonce jusqu'au 31 décembre 2026. Prolongation éventuelle
+    par la loi de finances pour 2027 non vérifiée.
+25. Don familial et abattement : fiches de janvier et mai 2026, à contrôler avec la loi de finances pour 2027.
+26. Prise en compte des dons entre enfants au moment de la succession, caution, irrévocabilité d'un don : règles générales du code civil, non relues sur Legifrance.
+27. Rendement réel de 1,5 % sur 25 ans : même hypothèse que l'article Héritage.
+
+## Mutuelle (`/guide/garder-mutuelle-entreprise-retraite`)
+28. Décret fixant les plafonds de hausse (100, 125 puis 150 %) : lu sur la fiche F20744 (novembre 2025), pas sur Legifrance.
+29. Cotisation de 110 € par mois : exemple fictif. Aucun prix moyen officiel n'a pu être lu (Drees, extraits tronqués), donc aucun n'est cité.

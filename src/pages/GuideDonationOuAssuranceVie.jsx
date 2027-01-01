@@ -91,7 +91,8 @@ export default function GuideDonationOuAssuranceVie() {
             La donation sert donc à aider maintenant : financer des études, un
             premier achat immobilier, un projet professionnel. Le donateur s'appauvrit d'autant,
             tout de suite, et cet argent ne l'aidera plus à financer sa propre retraite. L'assurance-vie convient à celui qui veut continuer à épargner, garder
-            son argent disponible et préparer la transmission en même temps.
+            son argent disponible et préparer la transmission en même temps. Pour savoir combien vous pouvez donner sans manquer plus tard, lisez{" "}
+            <a href="/guide/aider-ses-enfants-sans-abimer-sa-retraite">aider ses enfants sans abîmer sa retraite</a>.
           </p>
 
           <h2 id="donation">La donation : {euros(TRANSMISSION.abattementDonationParEnfant)} d'abattement tous les {TRANSMISSION.renouvellementDonationAnnees} ans, sans retour possible</h2>

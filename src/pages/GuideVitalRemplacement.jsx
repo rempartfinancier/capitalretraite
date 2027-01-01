@@ -184,7 +184,8 @@ export default function GuideVitalRemplacement() {
             Votre pension dépend de votre parcours : vos salaires, votre durée d'assurance, vos régimes (base et
             complémentaire), votre âge de départ et les éventuelles décotes ou surcotes. Deux salariés qui gagnent
             la même chose aujourd'hui peuvent toucher des pensions sensiblement différentes. Un taux moyen ne
-            suffit donc pas pour préparer votre budget.
+            suffit donc pas pour préparer votre budget. Certaines dépenses augmentent même au départ, comme{" "}
+            <a href="/guide/garder-mutuelle-entreprise-retraite">la mutuelle</a>, dont l'employeur ne paie plus sa part.
           </Reponse>
           <p>Quatre éléments comptent le plus :</p>
           <ul>

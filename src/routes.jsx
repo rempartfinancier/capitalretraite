@@ -41,7 +41,7 @@ import { FAQ as FAQ_D_DIVORCE } from "./lib/articles-dec-faq-divorce.js";
 import { FAQ as FAQ_D_CHOMAGE } from "./lib/articles-dec-faq-chomage.js";
 import { FAQ as FAQ_D_PER_FIN } from "./lib/articles-dec-faq-per-fin.js";
 import { FAQ_AV_COMMUNE, FAQ_BITCOIN, FAQ_BOURSE, FAQ_REPARTITION } from "./lib/articles-video-faq.js";
-import { FAQ_2027, FAQ_HERITAGE, FAQ_VEUVAGE, FAQ_INVALIDITE, FAQ_AIDANT, FAQ_CREDIT, FAQ_LIVRETS, FAQ_NON_MARIES } from "./lib/articles-janv27-faq.js";
+import { FAQ_2027, FAQ_HERITAGE, FAQ_VEUVAGE, FAQ_INVALIDITE, FAQ_AIDANT, FAQ_CREDIT, FAQ_LIVRETS, FAQ_NON_MARIES, FAQ_ENFANTS, FAQ_MUTUELLE } from "./lib/articles-janv27-faq.js";
 import { plRoutesMeta } from "./lib/pl-registry.js";
 import { FAQ_PL_HUB } from "./lib/pl-hub-faq.js";
 import { indRoutesMeta } from "./lib/ind-registry.js";
@@ -2330,6 +2330,36 @@ const baseRoutesMeta = [
       ["Accueil", "/"],
       ["Guides", "/guides"],
       ["Couple non marié et retraite", "/guide/couple-non-marie-retraite-deces-reversion"],
+    ],
+  },
+  {
+    path: "/guide/aider-ses-enfants-sans-abimer-sa-retraite",
+    title: "Aider ses enfants sans abîmer sa retraite : combien donner ?",
+    h1: "Aider ses enfants financièrement sans abîmer sa propre retraite",
+    description:
+      "Don, prêt, caution ou aide mensuelle : ce que chaque somme enlève à votre revenu de retraite, et ce qui se donne sans impôt à un enfant.",
+    datePublished: "2027-01-01",
+    dateModified: "2027-01-01",
+    faq: FAQ_ENFANTS,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Aider ses enfants", "/guide/aider-ses-enfants-sans-abimer-sa-retraite"],
+    ],
+  },
+  {
+    path: "/guide/garder-mutuelle-entreprise-retraite",
+    title: "Garder sa mutuelle d'entreprise à la retraite : prix, délais",
+    h1: "Garder la mutuelle de l'entreprise à la retraite : prix, droits, délais",
+    description:
+      "Six mois pour demander, une hausse limitée pendant trois ans, puis un tarif libre : ce que coûte la mutuelle de l'entreprise une fois à la retraite.",
+    datePublished: "2027-01-01",
+    dateModified: "2027-01-01",
+    faq: FAQ_MUTUELLE,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Mutuelle à la retraite", "/guide/garder-mutuelle-entreprise-retraite"],
     ],
   },
   {

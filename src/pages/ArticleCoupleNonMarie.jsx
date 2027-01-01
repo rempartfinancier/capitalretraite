@@ -55,13 +55,14 @@ export default function ArticleCoupleNonMarie() {
 
           <h2 id="comparer">Marié, pacsé, en union libre : la comparaison</h2>
           <Tableau
+            legende="Assurance-vie : versements faits avant 70 ans. Capital décès : celui de la Sécurité sociale. « Possible » : sous conditions."
             colonnes={["Au décès de l'un", "Mariés", "Pacsés", "Union libre"]}
             lignes={[
-              ["Pension de réversion", "Oui, sous conditions", "Non", "Non"],
+              ["Pension de réversion", "Possible", "Non", "Non"],
               ["Héritage sans testament", "Oui", "Non", "Non"],
               ["Droits de succession", "Aucun", "Aucun", `${pct(N.tauxTiers)} après ${euros(N.abattementTiers)}`],
-              ["Assurance-vie versée avant 70 ans", "Sans impôt", "Sans impôt", `${pct(N.tauxAv)} au-delà de ${euros(T.abattementSuccessionAvParBeneficiaire)}`],
-              ["Capital décès de la Sécurité sociale", "Oui, sous conditions", "Oui, sous conditions", "Non prévu"],
+              ["Impôt sur l'assurance-vie", "Aucun", "Aucun", `${pct(N.tauxAv)} au-delà de ${euros(T.abattementSuccessionAvParBeneficiaire)}`],
+              ["Capital décès", "Possible", "Possible", "Non"],
             ]}
           />
 

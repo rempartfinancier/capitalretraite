@@ -219,10 +219,12 @@ export const ETAPES_HUB = [
     liens: [
       "/guide/demande-de-retraite-demarches-calendrier",
       "/guide/retraite-2027-ce-qui-change",
+      "/guide/garder-mutuelle-entreprise-retraite",
       "/guide/licenciement-58-60-ans-avant-retraite",
       "/guide/invalidite-longue-maladie-avant-retraite",
       "/guide/aider-parent-dependant-trimestres-retraite",
       "/guide/heriter-a-55-60-ans-retraite",
+      "/guide/aider-ses-enfants-sans-abimer-sa-retraite",
       "/guide/trop-d-argent-livrets-a-60-ans",
       "/guide/declarer-pension-de-retraite-impots-abattement",
       "/guide/csg-retraite-taux-selon-revenu-fiscal",
