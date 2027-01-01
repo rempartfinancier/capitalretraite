@@ -257,6 +257,7 @@ export const PROFILS_HUB = [
     texte: "Pension calculée sur le traitement indiciaire hors primes : l'écart se creuse quand la part de primes est élevée.",
     liens: [
       "/guide/retraite-fonctionnaires-completer",
+      "/guide/rafp-retraite-additionnelle-fonctionnaires-capital-ou-rente",
       "/guide/retraite-cadre-ou-fonctionnaire-comparaison",
       "/guide/completer-sa-retraite-sans-per",
       "/guide/estimer-sa-pension-retraite-taux-de-remplacement",

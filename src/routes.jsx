@@ -577,6 +577,17 @@ const baseRoutesMeta = [
     ],
   },
   {
+    path: "/guide/rafp-retraite-additionnelle-fonctionnaires-capital-ou-rente",
+    title: "RAFP 2027 : valeur du point, capital ou rente, calcul",
+    description:
+      "Valeur du point RAFP en 2027, plafond de 20 % sur les primes, seuil de 5 125 points entre capital et rente, effet de l'âge et impôt : calculs détaillés.",
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["RAFP : capital ou rente", "/guide/rafp-retraite-additionnelle-fonctionnaires-capital-ou-rente"],
+    ],
+  },
+  {
     path: "/guide/plafond-per-versement-avant-31-decembre-2026",
     title: "Plafond PER 2026 : verser avant le 31 décembre",
     description:

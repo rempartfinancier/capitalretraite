@@ -205,11 +205,12 @@ export default function GuideRetraiteCadreOuFonctionnaire() {
           <p>
             Les primes entrent en partie dans un second régime, le RAFP (retraite additionnelle de la
             fonction publique), obligatoire, par points et alimenté par des cotisations assises sur
-            les primes dans une certaine limite. Nous n'en chiffrons pas les paramètres, qui sont
+            les primes dans une certaine limite. Nous n'en chiffrons pas ici les paramètres, qui sont
             révisés : le site <a href="https://www.rafp.fr" target="_blank" rel="noopener noreferrer">rafp.fr</a>{" "}
             les publie, et le guide{" "}
             <a href="/guide/retraite-fonctionnaires-completer">retraite des fonctionnaires</a>{" "}
-            en explique la logique.
+            en explique la logique. Pour un calcul aux paramètres 2027, voir{" "}
+            <a href="/guide/rafp-retraite-additionnelle-fonctionnaires-capital-ou-rente">le RAFP : points, capital ou rente</a>.
           </p>
           <p>
             Exemple pour une rémunération brute totale de {euros(S)} par an dont {CF.partPrimesExemple} %

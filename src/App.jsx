@@ -113,6 +113,7 @@ import GuideSeptErreursCapitalisation from "./pages/GuideSeptErreursCapitalisati
 import GuideInconvenientsCapitalisation from "./pages/GuideInconvenientsCapitalisation.jsx";
 import GuideKrachAvantRetraite from "./pages/GuideKrachAvantRetraite.jsx";
 import GuideMatriceCapitalisation from "./pages/GuideMatriceCapitalisation.jsx";
+import GuideRafp from "./pages/GuideRafp.jsx";
 import GuideCapitalisationIndivCollective from "./pages/GuideCapitalisationIndivCollective.jsx";
 import GuideImmobilierOuBourseCapitalisation from "./pages/GuideImmobilierOuBourseCapitalisation.jsx";
 import GuideAvisPer from "./pages/GuideAvisPer.jsx";
@@ -399,6 +400,7 @@ export default function App() {
           <Route path="/guide/retraite-par-capitalisation-que-faire-selon-son-age" element={<GuideVitalAge />} />
           <Route path="/proteger-son-epargne" element={<ProtegerEpargne />} />
           <Route path="/guide/per-assurance-vie-pea-scpi-capitaliser-matrice-de-decision" element={<GuideMatriceCapitalisation />} />
+          <Route path="/guide/rafp-retraite-additionnelle-fonctionnaires-capital-ou-rente" element={<GuideRafp />} />
           <Route path="/guide/capitalisation-individuelle-collective-fonds-de-pension" element={<GuideCapitalisationIndivCollective />} />
           <Route path="/guide/capitaliser-immobilier-ou-bourse-retraite" element={<GuideImmobilierOuBourseCapitalisation />} />
           <Route path="/guide/avis-per-retraite-ce-que-disent-les-chiffres" element={<GuideAvisPer />} />

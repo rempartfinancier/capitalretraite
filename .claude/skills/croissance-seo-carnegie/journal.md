@@ -229,3 +229,60 @@ prerendues après ce cycle (51 avant, +2 guides).
   déjà assignée par la plateforme, sans pouvoir la renommer — intention du garde-fou
   respectée (aucun commit direct sur main, PR, pas d'auto-merge) même quand le nom
   littéral `seo-cycle-AAAA-MM-JJ` n'est pas utilisé.
+
+---
+
+## Cycle 003 — clôturé le 2027-01-01 (guide : RAFP, points, capital ou rente)
+
+**Branche : `claude/zen-fermi-xv1imt` (assignée par la plateforme), PR vers main.**
+Dernière clôture connue : 2026-12-18, lue dans la PR #32 **non mergée** (14 jours d'écart,
+cycle dû). Sur `main`, ce journal s'arrêtait au cycle 001 : **avant de choisir un sujet,
+lire aussi les branches et PR ouvertes**, pas seulement ce fichier.
+
+### Phase 1 — Bilan
+- KPIs **non vérifiables** : ni Search Console, ni GA4, ni Ahrefs (proxy 403). Rien d'inventé.
+- Erreur à reconnaître : la routine a produit des doublons. PR #7, #9, #12, #13, #15, #19 et
+  #21 traitent toutes le « transfert de PER », déjà sur `main` (`/guide/transferer-son-per-frais-demarche`) ;
+  #31 et #32 traitent toutes deux « PER et décès ». Cause : le journal n'arrive pas sur `main`.
+- Outreach : aucun contact envoyé à ce jour, donc aucune relance.
+
+### Phase 2 — Recherche
+- **Retenu : le RAFP.** Mentionné dans une dizaine de pages, sans page dédiée ; cœur de cible
+  (fonctionnaires 45-60 ans). Nouveaux paramètres en vigueur le 1er janvier 2027. Volume de recherche non mesuré.
+- Écartés car déjà écrits sur des branches non mergées : divorce, veuvage, invalidité,
+  héritage, mutuelle, couple non marié, retraite 2027 (`claude/articles-janvier-2027`) ; PER et décès (#31, #32).
+
+### Phase 3 — Production
+- `/guide/rafp-retraite-additionnelle-fonctionnaires-capital-ou-rente` (`GuideRafp.jsx`),
+  catégorie **profils-specifiques**, rattaché au profil « Fonctionnaire » du hub.
+- Chiffres : nouveau bloc `RAFP_2027` dans `hypotheses.js`, lu sur service-public.gouv.fr (F12387, F415).
+- Maillage entrant : `GuideRetraiteFonctionnaires`, `GuideRetraiteCadreOuFonctionnaire`. Sortant : 9 guides + bilan retraite.
+- Checklist de câblage à jour : routes.jsx, App.jsx, Guides.jsx, sitemap.xml **et `src/lib/hub-capitalisation.js`** (exigé par `refonte.test.jsx`).
+
+### À valider par Alexandre
+1. Valeurs 2026 du point (1,4596 € et 0,05671 €) : lues dans un extrait de la délibération
+   de l'ERAFP (BOAC, ECOY2632258X), document non ouvert.
+2. Capital versé en deux fois (4 900 à 5 124 points) : options d'impôt non tranchées dans le guide.
+3. La fiche F12387 contient une coquille (« 319 points », puis 349 dans le calcul) ; 349 est le bon résultat.
+4. **Doctrine CIF contradictoire.** SKILL.md impose la mention « via Épargne Plurielle, CIF » ;
+   `main` interdit depuis le 25 décembre 2026 de présenter un conseil CIF par un tiers
+   (`conformite-cif.test.js`). Le guide ne contient aucune mention CIF. SKILL.md est à mettre à jour.
+
+### Positions éditoriales en attente
+Aucune tranchée. La rente du RAFP est imposée par le régime : le guide compare rente et capital
+sans recommander l'une ou l'autre, et ne parle pas de la rente viagère hors PER.
+
+### Phase 4 — Netlinking
+Aucun brouillon : sites tiers bloqués (proxy 403 ou ENOTFOUND), donc aucune lecture ni citation honnête possible.
+Seul service-public.gouv.fr s'ouvre. Cible la plus adaptée : **jobpublic.fr**, qui a un article
+RAFP (https://jobpublic.fr/blog/taxe-rafp-fonctionnaire-tout-comprendre-en-2026), vu dans les
+résultats de recherche, non lu. Nouvelles cibles à qualifier : infos.emploipublic.fr, netfonctionnaire.fr.
+
+### Phase 5 — Preuve sociale
+Aucune donnée accessible (CRM, avis, mentions).
+
+### Décisions pour le cycle 004 (à partir du 2027-01-15)
+1. Merger ou fermer les PR de cycle avant tout nouveau guide. Si la file est toujours là,
+   faire un cycle de maillage plutôt qu'un guide de plus.
+2. Si Alexandre transmet ses notes sur l'article de jobpublic.fr : le citer dans le guide RAFP, puis rédiger le message.
+3. Mettre à jour `/guide/plafond-per-versement-avant-31-decembre-2026`, périmé depuis aujourd'hui.
