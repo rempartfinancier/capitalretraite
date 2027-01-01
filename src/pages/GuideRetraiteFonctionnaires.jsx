@@ -144,8 +144,10 @@ export default function GuideRetraiteFonctionnaires() {
             complément de retraite, là où elle est absente du calcul principal. Dans la pratique,
             le RAFP reste un régime additionnel au sens strict du terme — un complément, pas un
             substitut. Le taux de cotisation appliqué et le plafond de primes pris en compte sont
-            fixés réglementairement et peuvent évoluer ; nous ne les indiquons pas ici pour éviter
-            de diffuser un chiffre daté ou obsolète. Le site rafp.fr publie les paramètres à jour,
+            fixés réglementairement et peuvent évoluer ; les paramètres 2027 et les calculs
+            détaillés figurent dans notre guide{" "}
+            <a href="/guide/rafp-retraite-additionnelle-fonctionnaires-capital-ou-rente">RAFP : points,
+            capital ou rente</a>. Le site rafp.fr publie les paramètres à jour,
             votre relevé de points RAFP (consultable sur info-retraite.fr) et une estimation de
             rente en fonction des points accumulés.
           </p>

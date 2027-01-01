@@ -703,6 +703,11 @@ const categories = [
         text: "Calcul sur les 6 derniers mois, RAFP : ce qui distingue la fonction publique du régime général.",
       },
       {
+        to: "/guide/rafp-retraite-additionnelle-fonctionnaires-capital-ou-rente",
+        title: "RAFP : combien rapportent les primes d'un fonctionnaire ?",
+        text: "Points, plafond de 20 % sur les primes, seuil entre capital et rente, effet de l'âge et impôt, aux paramètres 2027.",
+      },
+      {
         to: "/guide/declarer-pension-de-retraite-impots-abattement",
         title: "Déclarer sa pension de retraite aux impôts",
         text: "Pensions pré-remplies, abattement de 10 %, cases 1AS/1BS et prélèvement à la source : que vérifier et comment.",

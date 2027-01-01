@@ -2164,3 +2164,46 @@ export const V8_INFLATION_INDEXATION = {
   maj: "6 décembre 2026",
   source: "COR, rapport annuel de juin 2026 (synthèse et version complète, cor-retraites.fr) : revalorisation du 1er janvier 2026 ; projection de référence (pension moyenne +0,2 %/an en réel, revenu d'activité +0,7 %/an)",
 };
+
+// ---- Guide « RAFP : points, capital ou rente » (cycle SEO du 1er janvier 2027) ----
+// Lu sur service-public.gouv.fr, fiche F12387, « Vérifié le 01 janvier 2027 » (page ouverte le 1er janvier 2027) ;
+// imposition du capital : fiche F415 (ouverte le même jour). Les valeurs 2026 viennent d'un EXTRAIT de la
+// délibération de l'ERAFP (BOAC, ECOY2632258X) : document non ouvert, accès réseau bloqué — À VÉRIFIER.
+export const RAFP_2027 = {
+  annee: 2027,
+  publie: { iso: "2027-01-01", affiche: "1er janvier 2027" },
+  creation: 2005,
+  cotisationAgentPct: 5, // % de l'assiette
+  cotisationEmployeurPct: 5, // % de l'assiette
+  plafondAssiettePct: 20, // assiette limitée à 20 % du traitement indiciaire brut annuel
+  valeurAchat: 1.2925, // € pour un point acquis en 2027
+  valeurService: 0.05816, // € de rente annuelle par point, avant majoration d'âge
+  valeurAchat2026: 1.4596, // À VÉRIFIER (extrait seulement)
+  valeurService2026: 0.05671, // À VÉRIFIER (extrait seulement)
+  seuilFractionnement: 4900, // capital versé en deux fois à partir de ce nombre de points
+  seuilRente: 5125, // rente mensuelle à partir de ce nombre de points
+  premierePartMois: 4, // première part du capital fractionné : 4 douzièmes de la rente annuelle
+  soldeMoisMax: 16, // solde au plus tard le 16e mois suivant le départ
+  // [âge, coefficient de majoration, coefficient de conversion en capital]
+  bareme: [
+    [62, 1, 27.11],
+    [63, 1.04, 26.34],
+    [64, 1.08, 25.57],
+    [65, 1.13, 24.79],
+    [66, 1.18, 24.02],
+    [67, 1.24, 23.25],
+    [70, 1.43, 20.92],
+    [75, 1.88, 17.07],
+  ],
+  prelevementCapitalPct: 7.5, // option d'imposition du capital (fiche F415)
+  abattementCapitalPct: 10, // appliqué avant le prélèvement
+  // Exemples fictifs
+  ageExemple: 64,
+  traitementExemple: 45000, // traitement indiciaire brut annuel (€)
+  primesExemple: 15000, // primes annuelles (€)
+  grilleAgents: [[28000, 3000], [36000, 9000], [45000, 15000]], // [traitement, primes] (€ par an)
+  pointsCapitalExemple: 4000,
+  pointsRenteExemple: 6000,
+  anneesExemple: 20,
+  source: "service-public.gouv.fr, fiches F12387 et F415, consultées le 1er janvier 2027",
+};

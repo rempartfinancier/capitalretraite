@@ -27,6 +27,8 @@ export const SRC = {
   chiliReforme: { label: "Chili — Nota técnica, Reforma de Pensiones, Ley n° 21.735 (PDF)", url: "https://previsionsocial.gob.cl/wp-content/uploads/2025/08/Nota-Tecnica-Reforma-de-Pensiones-Ley-N°21.735.pdf" },
   nbim2025: { label: "NBIM (Norvège) — Résultats 2025 du fonds souverain (communiqué)", url: "https://www.nbim.no/en/news-and-insights/the-press/press-releases/2026/strong-return-in-2025/" },
   presidentielle2027: { label: "Service-Public.gouv.fr — Élection présidentielle 2027 : dates des tours", url: "https://www.service-public.gouv.fr/particuliers/actualites/A15053?lang=fr" },
+  spRafp: { label: "Service-Public.gouv.fr — Retraite complémentaire d'un fonctionnaire (Rafp), fiche F12387", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F12387" },
+  spPensionsImposables: { label: "Service-Public.gouv.fr — Déclarer les pensions de retraite, fiche F415", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F415" },
   infoRetraite: { label: "Info-retraite.fr — Portail officiel (relevé de carrière, estimation)", url: "https://www.info-retraite.fr/" },
   spPerDeduction: { label: "Service-Public.gouv.fr — Épargne retraite : déduction des versements, fiche F34982", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F34982" },
   spPerCotisations: { label: "Service-Public.gouv.fr — Cotisations d'épargne retraite, fiche F14709", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F14709" },
