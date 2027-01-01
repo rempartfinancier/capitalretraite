@@ -41,7 +41,7 @@ import { FAQ as FAQ_D_DIVORCE } from "./lib/articles-dec-faq-divorce.js";
 import { FAQ as FAQ_D_CHOMAGE } from "./lib/articles-dec-faq-chomage.js";
 import { FAQ as FAQ_D_PER_FIN } from "./lib/articles-dec-faq-per-fin.js";
 import { FAQ_AV_COMMUNE, FAQ_BITCOIN, FAQ_BOURSE, FAQ_REPARTITION } from "./lib/articles-video-faq.js";
-import { FAQ_2027, FAQ_HERITAGE, FAQ_VEUVAGE, FAQ_INVALIDITE, FAQ_AIDANT, FAQ_CREDIT } from "./lib/articles-janv27-faq.js";
+import { FAQ_2027, FAQ_HERITAGE, FAQ_VEUVAGE, FAQ_INVALIDITE, FAQ_AIDANT, FAQ_CREDIT, FAQ_LIVRETS, FAQ_NON_MARIES } from "./lib/articles-janv27-faq.js";
 import { plRoutesMeta } from "./lib/pl-registry.js";
 import { FAQ_PL_HUB } from "./lib/pl-hub-faq.js";
 import { indRoutesMeta } from "./lib/ind-registry.js";
@@ -2300,6 +2300,36 @@ const baseRoutesMeta = [
       ["Accueil", "/"],
       ["Guides", "/guides"],
       ["Rembourser son crédit avant la retraite", "/guide/rembourser-credit-immobilier-avant-retraite"],
+    ],
+  },
+  {
+    path: "/guide/trop-d-argent-livrets-a-60-ans",
+    title: "Trop d'argent sur les livrets à 60 ans : que faire ?",
+    h1: "Trop d'argent sur les livrets à 60 ans : que garder, que déplacer",
+    description:
+      "Quelle somme garder sur vos livrets à 60 ans, quel livret vider en premier et où placer le reste : un exemple de 92 000 € chiffré, impôts compris.",
+    datePublished: "2027-01-01",
+    dateModified: "2027-01-01",
+    faq: FAQ_LIVRETS,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Trop d'argent sur les livrets", "/guide/trop-d-argent-livrets-a-60-ans"],
+    ],
+  },
+  {
+    path: "/guide/couple-non-marie-retraite-deces-reversion",
+    title: "Couple non marié : que touchera l'autre à votre décès ?",
+    h1: "Vivre ensemble sans être mariés : ce que l'autre touchera à votre décès",
+    description:
+      "Pacs ou union libre : pas de réversion, parfois pas d'héritage. Comparaison chiffrée avec le mariage, et les moyens de protéger l'autre.",
+    datePublished: "2027-01-01",
+    dateModified: "2027-01-01",
+    faq: FAQ_NON_MARIES,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Couple non marié et retraite", "/guide/couple-non-marie-retraite-deces-reversion"],
     ],
   },
   {

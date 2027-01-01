@@ -134,7 +134,8 @@ export default function GuidePensionReversion() {
             Seulement les personnes qui ont été mariées avec le défunt. Le partenaire de Pacs et le
             concubin n'y ont pas droit, quelle que soit la durée de la vie commune. Un couple non marié
             doit donc prévoir autre chose, par exemple une assurance-vie dont l'un désigne l'autre
-            comme bénéficiaire.
+            comme bénéficiaire. Les montants en jeu sont comparés dans{" "}
+            <a href="/guide/couple-non-marie-retraite-deces-reversion">vivre ensemble sans être mariés</a>.
           </p>
           <div className="table-scroll">
             <table>

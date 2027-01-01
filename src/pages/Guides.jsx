@@ -713,6 +713,16 @@ const categories = [
     name: "Profils spécifiques",
     items: [
       {
+        to: "/guide/couple-non-marie-retraite-deces-reversion",
+        title: "Vivre ensemble sans être mariés : ce que l'autre touchera à votre décès",
+        text: "Pacs ou union libre, sans réversion. Les montants en jeu et les moyens de protéger l'autre.",
+      },
+      {
+        to: "/guide/trop-d-argent-livrets-a-60-ans",
+        title: "Trop d'argent sur les livrets à 60 ans : que garder, que déplacer",
+        text: "Quel livret vider en premier, combien garder et où placer le reste, sur un exemple de 92 000 €.",
+      },
+      {
         to: "/guide/aider-parent-dependant-trimestres-retraite",
         title: "Aider un parent dépendant : quels trimestres, quel effet sur votre retraite",
         text: "Mi-temps ou congé de proche aidant : ce que vous perdez, ce qui est compensé, et la demande à ne pas oublier.",

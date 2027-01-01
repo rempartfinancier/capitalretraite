@@ -36,3 +36,16 @@ est citée, seul son extrait donné par le moteur de recherche a été lu : **à
 ## Crédit (`/guide/rembourser-credit-immobilier-avant-retraite`)
 15. Seuils d'avis (rembourser au-dessus de 3 %, garder l'épargne sous 1,7 %) : déduits du calcul de la page avec le livret A à 1,7 %. À valider
     par Alexandre, et à refaire si le taux du livret change en février 2027.
+
+## Livrets (`/guide/trop-d-argent-livrets-a-60-ans`)
+16. Taux (1,7 % et 2,5 %) valables depuis le 1er août 2026 : à mettre à jour si la révision de février 2027 les change. Plafonds de revenus du LEP : 2026.
+17. Livret bancaire à 0,8 % brut : hypothèse d'exemple, pas un taux constaté. Fonds en euros à 2,6 % : constante existante du site.
+18. Vidéo « L'erreur des épargnants prudents » placée sans commentaire de son contenu : Alexandre doit confirmer qu'elle parle bien du sujet.
+19. Garantie des dépôts : le site du FGDR n'a pas pu être ouvert. L'article renvoie au guide existant.
+
+## Couple non marié (`/guide/couple-non-marie-retraite-deces-reversion`)
+20. Plafonds de ressources de la réversion : valeurs 2026.
+21. Fin de la réversion Agirc-Arrco en cas de remariage, maintien en cas de Pacs : lus par extraits (agirc-arrco.fr). Une page d'Info Retraite
+    parle au contraire d'une suspension en cas de Pacs ou de concubinage. À trancher sur la réglementation Agirc-Arrco.
+22. Le taux de 60 % après 1 594 € pour un concubin est déduit du cas « étranger du point de vue fiscal » de la fiche F35794.
+23. Le mot « conjoint » dans une clause bénéficiaire désigne un époux : usage juridique courant, non sourcé dans l'article.

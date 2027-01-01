@@ -193,7 +193,8 @@ export default function GuideProtegerInflation() {
             Le Livret A est disponible immédiatement, et son capital est garanti par l'État et couvert par la garantie des dépôts.
             Le LEP est à {pct(V.lepTaux)} et le CEL à{" "}
             {pct(V.celTaux)} sur la même période, selon Service-Public. Ces livrets conviennent à l'argent dont vous pourriez
-            avoir besoin vite. Pour une épargne longue, leur plafond et un taux parfois inférieur à l'inflation les limitent. Le
+            avoir besoin vite. Notre page sur{" "}
+            <a href="/guide/trop-d-argent-livrets-a-60-ans">l'argent des livrets à 60 ans</a> aide à fixer le montant à garder. Pour une épargne longue, leur plafond et un taux parfois inférieur à l'inflation les limitent. Le
             cas d'une banque en défaut est traité dans le guide{" "}
             <a href="/guide/garantie-des-depots-100000-euros-fgdr-banque-faillite">garantie des dépôts : 100 000 € par banque</a>.
           </p>

@@ -296,7 +296,8 @@ export default function GuideRetraiteCoupleTransmission() {
             qui explique le succès de la clause standard « mon conjoint, à défaut mes enfants ». Elle
             ne convient pas à tous les couples. Avant de la garder, regardez quatre points. Pour ce qui se passe
             au moment du décès, lisez{" "}
-            <a href="/guide/deces-conjoint-avant-retraite-pension-epargne">perdre son conjoint à l'approche de la retraite</a>.
+            <a href="/guide/deces-conjoint-avant-retraite-pension-epargne">perdre son conjoint à l'approche de la retraite</a>, ou, si vous n'êtes pas mariés,{" "}
+            <a href="/guide/couple-non-marie-retraite-deces-reversion">ce que l'autre touchera</a>.
           </p>
           <ul>
             <li>

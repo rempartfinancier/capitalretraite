@@ -311,3 +311,61 @@ export function ecartRemboursement(capital, tauxPct, annees, tauxPlacementPct) {
   const m = mensualiteCredit(capital, tauxPct, annees);
   return (m * (croissance - 1)) / j - (capital + indemniteRemboursement(capital, tauxPct)) * croissance;
 }
+
+// ---- Trop d'argent sur les livrets à 60 ans ----
+export const LEP = {
+  plafond: 10000, // F2367 et F34393 (1er août 2026)
+  tauxPct: 2.5,
+  rfrSeul: 23028, // revenu fiscal de référence, une part, métropole, ouverture en 2026
+  rfrCouple: 35326, // deux parts
+};
+export const LIVRETS_EXEMPLE = {
+  total: 92000, // € d'épargne sur livrets
+  depenses: 2200, // € par mois
+  moisReserve: 6,
+  travaux: 12000, // € prévus dans les deux ans
+  tauxLivretBanque: 0.8, // % brut, hypothèse
+  annees: 10,
+};
+
+// ---- Vivre ensemble sans être mariés ----
+export const NON_MARIES = {
+  abattementTiers: 1594, // F35794 (19 août 2026), personne sans lien de parenté
+  tauxTiers: 60, // %
+  tauxAv: 20, // % entre 152 500 € et 700 000 € par bénéficiaire (F22414, 15 avril 2026)
+  logementPacsMois: 12, // F1621 (16 juin 2026)
+};
+export const NON_MARIES_EXEMPLE = {
+  pensionBase: 1200, // € par mois, défunt
+  complementaire: 400, // € par mois
+  legs: 200000, // € légués par testament
+  assuranceVie: 150000, // € versés avant 70 ans
+};
+
+// ---- Aider ses enfants ----
+export const ENFANTS = {
+  donFamilial: 31865, // F36656 (1er janvier 2026), donateur de moins de 80 ans, tous les 15 ans
+  ageDonateur: 80,
+  pensionMajeur: 7006, // € déductibles par enfant majeur, revenus 2026 (F2, 1er janvier 2027)
+  forfaitHebergement: 4165, // € par enfant hébergé (F2)
+  pretDeclaration: 5000, // € par an (F1059, 1er janvier 2027)
+  pretEcrit: 1500, // € (F2975)
+};
+export const ENFANTS_EXEMPLE = {
+  don: 50000, // €
+  aideMensuelle: 300, // € par mois
+  anneesAide: 5,
+  rendementReelPct: 1.5, // % par an après frais et inflation, hypothèse
+  annees: 25, // durée de retraite retenue
+};
+
+// ---- Garder la mutuelle de l'entreprise (F20744, 26 novembre 2025) ----
+export const MUTUELLE = {
+  delaiMois: 6,
+  propositionMois: 2,
+  plafonds: [0, 25, 50], // % de hausse maximale par rapport au tarif des actifs, années 1 à 3
+  partEmployeurMin: 50, // % (F20739, 15 mai 2024)
+  c2sSeul: [10421, 14069], // € par an, gratuite puis payante (F10027, 1er janvier 2027)
+  c2sCouple: [15632, 21103],
+};
+export const MUTUELLE_EXEMPLE = { cotisationTotale: 110, partSalarie: 50 }; // € par mois ; %

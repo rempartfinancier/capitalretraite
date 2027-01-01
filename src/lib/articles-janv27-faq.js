@@ -1,6 +1,6 @@
 // FAQ des articles de janvier 2027 : alimentent la page et le JSON-LD (routes.jsx).
-import { euros, pct } from "../components/hypotheses.js";
-import { AIDANT as A, AN_2027 as N, CREDIT as C, HERITAGE as H, INVALIDITE as I, LIVRETS as L, VEUVAGE as V, eurosCts } from "../components/hypotheses-articles.js";
+import { euros, pct, TRANSMISSION as T } from "../components/hypotheses.js";
+import { AIDANT as A, AN_2027 as N, CREDIT as C, ENFANTS as E, HERITAGE as H, INVALIDITE as I, LEP, LIVRETS as L, MUTUELLE as M, NON_MARIES as NM, VEUVAGE as V, eurosCts } from "../components/hypotheses-articles.js";
 
 export const FAQ_2027 = [
   { q: "Je suis retraité depuis 2024 : le nouveau cumul emploi-retraite me concerne-t-il ?", a: "Non. Les règles de 2027 visent les personnes qui obtiennent leur première pension à partir du 1er janvier 2027. Vous gardez les anciennes, même si vous reprenez un travail cette année." },
@@ -44,4 +44,32 @@ export const FAQ_CREDIT = [
   { q: "Faut-il rembourser un crédit à 1 % ?", a: `Le calcul dit non tant que le livret A rapporte ${pct(L.tauxPct)} net. Rembourser reste défendable si la mensualité est trop lourde pour votre future pension.` },
   { q: "La banque peut-elle refuser mon remboursement ?", a: `Elle ne peut pas refuser que vous soldiez le prêt. Pour un remboursement partiel, le contrat peut exiger au moins ${pct(C.minimumPctPret)} du montant initial.` },
   { q: "Puis-je partir à la retraite avec un crédit en cours ?", a: "Oui, rien ne l'interdit. Vérifiez seulement que la mensualité passe avec votre pension nette, et que l'assurance du prêt vous couvre encore à cet âge." },
+];
+
+export const FAQ_LIVRETS = [
+  { q: "Combien peut-on mettre sur des livrets sans impôt ?", a: `${euros(L.livretAPlafond)} sur le livret A et ${euros(L.lddsPlafond)} sur le LDDS, par personne. Si vos revenus le permettent, le livret d'épargne populaire ajoute ${euros(LEP.plafond)}.` },
+  { q: "Faut-il vider son livret A pour une assurance-vie ?", a: "Rarement en entier. Gardez-y votre réserve et les dépenses prévues dans les trois ans. Déplacez d'abord l'argent des livrets bancaires imposés." },
+  { q: "Un fonds en euros peut-il perdre de l'argent ?", a: "L'assureur garantit le capital versé, selon les contrats avant ou après frais de gestion. Le rendement, lui, n'est pas garanti d'une année sur l'autre et peut être inférieur à l'inflation." },
+  { q: "À 60 ans, est-il trop tard pour les actions ?", a: "Pas pour l'argent dont vous n'aurez pas besoin avant une dizaine d'années. La valeur peut chuter fortement entre-temps. Pour une dépense proche, c'est non." },
+];
+
+export const FAQ_NON_MARIES = [
+  { q: "Le Pacs donne-t-il droit à la réversion après vingt ans ?", a: "Non. La durée du Pacs ou de la vie commune ne change rien. Il faut avoir été marié avec la personne décédée." },
+  { q: "Mon concubin paiera-t-il des droits sur mon héritage ?", a: `Oui : ${pct(NM.tauxTiers)} après un abattement de ${euros(NM.abattementTiers)}, comme toute personne sans lien de parenté. Le partenaire de Pacs n'en paie pas.` },
+  { q: "L'assurance-vie peut-elle revenir à mon concubin sans impôt ?", a: `Oui, jusqu'à ${euros(T.abattementSuccessionAvParBeneficiaire)} pour les versements faits avant 70 ans, tous contrats confondus à son profit.` },
+  { q: "Ma réversion s'arrête-t-elle si je me remarie ?", a: "Celle de l'Agirc-Arrco, oui, et définitivement. Pour la retraite de base, les ressources du nouveau couple sont prises en compte." },
+];
+
+export const FAQ_ENFANTS = [
+  { q: "Combien puis-je donner à mon enfant sans impôt ?", a: `Jusqu'à ${euros(E.donFamilial + T.abattementDonationParEnfant)} par parent et par enfant tous les ${T.renouvellementDonationAnnees} ans, en ajoutant le don familial en argent (donateur de moins de ${E.ageDonateur} ans, enfant majeur) et l'abattement général.` },
+  { q: "Faut-il déclarer un virement à son enfant ?", a: "Un don d'argent se déclare dans le mois, même s'il est exonéré, et c'est à l'enfant de le faire. Un cadeau d'usage proportionné à vos moyens, pour un mariage ou un anniversaire, n'est pas concerné." },
+  { q: "Un prêt sans intérêts à mon enfant est-il autorisé ?", a: `Oui. Faites un écrit à partir de ${euros(E.pretEcrit)}. Au-delà de ${euros(E.pretDeclaration)} dans l'année, le prêt doit être déclaré à l'administration fiscale.` },
+  { q: "Puis-je reprendre un don si j'ai besoin d'argent ?", a: "En principe non. C'est pour cela qu'il faut vérifier votre budget de retraite avant, et garder votre réserve." },
+];
+
+export const FAQ_MUTUELLE = [
+  { q: "Combien de temps puis-je garder la mutuelle de mon entreprise ?", a: "Sans limite de durée. Seule la hausse du prix est encadrée, et seulement pendant les trois premières années." },
+  { q: "Quel est le délai pour la demander ?", a: `${M.delaiMois} mois à partir de la fin du contrat de travail. L'assureur doit vous envoyer sa proposition dans les ${M.propositionMois} mois.` },
+  { q: "Mon conjoint reste-t-il couvert ?", a: "Ce n'est pas garanti. L'assureur n'est pas obligé de maintenir les garanties des membres de votre famille. Demandez une réponse écrite avant votre départ." },
+  { q: "L'employeur continue-t-il à payer sa part ?", a: "La loi ne le prévoit pas : vous payez la cotisation entière. Certaines entreprises ont des accords plus favorables, renseignez-vous avant de partir." },
 ];

@@ -107,6 +107,8 @@ export default function ArticleHeritageRetraite() {
           <p>
             L'argent dont vous aurez besoin dans les deux ou trois ans reste sur les livrets. Le livret A et le LDDS
             acceptent ensemble {euros(livretsMax)} par personne, à {pct(L.tauxPct)}, sans impôt.
+            Si les vôtres sont déjà pleins, voyez{" "}
+            <a href="/guide/trop-d-argent-livrets-a-60-ans">que faire du surplus</a>.
           </p>
           <p>
             Pour les dépenses de vos dix premières années de retraite, l'assurance-vie fait bien le travail, avec une
