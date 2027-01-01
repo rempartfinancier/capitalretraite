@@ -126,7 +126,7 @@ export default function GuidePerMadelinLiberaux() {
             colonnes={["Mode de sortie", "Versements déduits", "Versements non déduits"]}
             lignes={[
               ["Capital", "Versements : barème de l'IR, sans abattement de 10 % ni prélèvements sociaux. Gains : prélèvement forfaitaire", "Versements : ni impôt ni prélèvements sociaux. Gains : prélèvement forfaitaire"],
-              ["Rente viagère", "Règles des pensions (abattement de 10 %) ; prélèvements sociaux sur une fraction selon l'âge au premier versement", "Règles des rentes viagères à titre onéreux, seule une fraction est imposable"],
+              ["Rente viagère", "Règles des pensions (abattement de 10 %, plafonné) ; prélèvements sociaux sur une fraction selon l'âge au premier versement", "Règles des rentes viagères à titre onéreux, seule une fraction est imposable"],
             ]}
           />
           <p>

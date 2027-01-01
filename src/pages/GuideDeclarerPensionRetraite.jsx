@@ -2,12 +2,12 @@ import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import { V4_PENSION_DECLARATION, euros } from "../components/hypotheses.js";
 
 // ---- Paramètres lus dans hypotheses.js (aucun chiffre en dur) ----
-import { AN_2027 } from "../components/hypotheses-articles.js";
 
 const P = V4_PENSION_DECLARATION;
 const taux = P.abattementTauxPct;
 const minAbat = P.abattementMin;
 const maxAbat = P.abattementMax;
+const maxAvant = P.abattementMaxAvant;
 
 // Abattement : 10 % par pensionné, avec un minimum par pensionné (dans la limite de la pension)
 const abatPensionne = (pension) =>
@@ -31,6 +31,10 @@ const brutCouple = P.couplePensionA + P.couplePensionB;
 const imposableCouple = brutCouple - abatCouple;
 
 const sources = [
+  {
+    label: "Légifrance — Loi n° 2026-1330 du 30 décembre 2026 de finances pour 2027",
+    url: "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055398620",
+  },
   {
     label:
       "Service-Public.gouv.fr — Impôt sur le revenu : déclarer les pensions de retraite, fiche F415 (abattement de 10 %, pensions pré-remplies, vérifiée le 15 avril 2026)",
@@ -84,7 +88,8 @@ export default function GuideDeclarerPensionRetraite() {
               réversion) sont en principe déjà pré-remplies dans la déclaration en ligne : il vous
               reste à les contrôler. Un abattement de {taux} % est
               appliqué automatiquement, avec un minimum de {euros(minAbat)} par pensionné et un
-              maximum de {euros(maxAbat)} par foyer fiscal (service-public.gouv.fr, fiche F415).
+              maximum qui tombe à {euros(maxAbat)} par foyer fiscal pour les revenus de 2026, déclarés au
+              printemps 2027, contre {euros(maxAvant)} l'an dernier.
               Les erreurs viennent plutôt d'une pension manquante ou en double, d'une rente à titre
               onéreux mal classée, ou d'un taux de prélèvement à la source qui ne suit pas la
               baisse de revenus du départ.
@@ -184,12 +189,13 @@ export default function GuideDeclarerPensionRetraite() {
           <h2 id="abattement">Comment fonctionne l'abattement de {taux} % ?</h2>
           <p>
             L'abattement de {taux} % est appliqué automatiquement sur le total des pensions et rentes
-            déclarées du foyer fiscal : il n'y a rien à cocher. Il a un minimum et un maximum,
-            selon service-public.gouv.fr (F415, vérifiée le 15 avril 2026) :{" "}
-            {euros(minAbat)} au moins par pensionné et {euros(maxAbat)} au plus par foyer fiscal. Ces
-            montants concernent les revenus de 2025. Pour les revenus de 2026, à déclarer au printemps 2027, le
-            maximum tombe à {euros(AN_2027.abattementPensionsMax)} par foyer pour les pensions de
-            retraite : voir <a href="/guide/retraite-2027-ce-qui-change">ce qui change pour votre retraite en 2027</a>.
+            déclarées du foyer fiscal : il n'y a rien à cocher. Le maximum vient de changer. La loi de finances pour 2027 le fixe à {euros(maxAbat)} par
+            foyer pour les pensions de retraite, dès les revenus de 2026, contre {euros(maxAvant)} pour
+            ceux de 2025. Il est atteint dès {euros((maxAbat * 100) / taux)} de pensions par an. Les foyers
+            dont l'impôt était presque nul l'an dernier pourraient garder l'ancien maximum à titre
+            transitoire : vérifiez-le dans la notice du printemps. Le minimum est de {euros(minAbat)} par
+            pensionné pour les revenus de 2025 (fiche F415) ; il peut être revu chaque année. Le reste
+            des nouveautés est dans <a href="/guide/retraite-2027-ce-qui-change">ce qui change pour votre retraite en 2027</a>.
           </p>
           <div className="table-scroll">
             <table>
@@ -205,11 +211,11 @@ export default function GuideDeclarerPensionRetraite() {
                   <td>Le minimum par pensionné ({euros(minAbat)}), dans la limite de la pension</td>
                 </tr>
                 <tr>
-                  <td>Pension moyenne</td>
+                  <td>Pensions du foyer jusqu'à {euros((maxAbat * 100) / taux)} par an</td>
                   <td>{taux} % du montant déclaré</td>
                 </tr>
                 <tr>
-                  <td>Pensions élevées (cumul du foyer au-dessus du maximum)</td>
+                  <td>Pensions du foyer au-dessus de ce montant</td>
                   <td>Plafonné à {euros(maxAbat)} pour l'ensemble du foyer</td>
                 </tr>
               </tbody>
@@ -311,7 +317,7 @@ export default function GuideDeclarerPensionRetraite() {
                 <tr>
                   <td>Retraité seul : base {euros(P.seulPensionBase)} + complémentaire {euros(P.seulPensionComplementaire)}</td>
                   <td>{euros(brutSeul)}</td>
-                  <td>{taux} % = {euros(abatSeul)}</td>
+                  <td>{taux} % = {euros((brutSeul * taux) / 100)}, plafonné à {euros(abatSeul)}</td>
                   <td>{euros(imposableSeul)}</td>
                 </tr>
                 <tr>
@@ -332,10 +338,10 @@ export default function GuideDeclarerPensionRetraite() {
             </table>
           </div>
           <p>
-            Le retraité seul a droit aux {taux} % complets. Pour la petite pension, c'est le minimum
-            qui s'applique. Le couple dépasse le plafond du foyer et perd{" "}
-            {euros(abatCoupleBrut - abatCouple)} d'abattement par rapport à {taux} % de chaque
-            pension. Une fois ce plafond atteint, chaque euro de pension supplémentaire est imposé
+            Avec les règles de l'an dernier, le retraité seul aurait déduit{" "}
+            {euros(Math.min(maxAvant, (brutSeul * taux) / 100))} et le couple {euros(Math.min(maxAvant, abatCoupleBrut))}.
+            Leur revenu imposable augmente donc sans que leur pension ait bougé. Pour la petite pension,
+            c'est le minimum qui s'applique. Une fois ce plafond atteint, chaque euro de pension supplémentaire est imposé
             sans abattement.
           </p>
 
@@ -415,8 +421,8 @@ export default function GuideDeclarerPensionRetraite() {
           <h3>Quel est l'abattement fiscal sur la retraite ?</h3>
           <p>
             {taux} % du montant des pensions, avec un minimum de {euros(minAbat)} par pensionné et un
-            maximum de {euros(maxAbat)} par foyer fiscal, selon la fiche F415 (à confirmer chaque
-            année).
+            maximum de {euros(maxAbat)} par foyer fiscal pour les pensions de retraite, à partir des
+            revenus de 2026. Le minimum est celui des revenus de 2025 (fiche F415).
           </p>
 
           <h3>Quelle case pour la pension de retraite : 1AS ou 1BS ?</h3>
@@ -489,7 +495,7 @@ export default function GuideDeclarerPensionRetraite() {
           </ul>
 
           <h2 id="sources">Sources officielles</h2>
-          <p>Sources consultées en novembre 2026 :</p>
+          <p>Sources consultées en novembre 2026 et janvier 2027 :</p>
           <ul>
             {sources.map((s) => (
               <li key={s.url}>
@@ -505,7 +511,7 @@ export default function GuideDeclarerPensionRetraite() {
               Cette analyse est générale et ne constitue pas un conseil personnalisé : la
               déclaration de revenus engage le foyer fiscal et l'administration reste seule
               compétente pour apprécier votre situation. Les règles citées sont celles en vigueur
-              en novembre 2026 ; les montants de l'abattement et la numérotation des cases sont
+              en janvier 2027 ; les montants de l'abattement et la numérotation des cases sont
               révisés régulièrement et sont à confirmer sur la notice de l'année.
             </p>
           </div>

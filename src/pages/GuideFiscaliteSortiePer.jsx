@@ -132,7 +132,7 @@ export default function GuideFiscaliteSortiePer() {
           <h2>Capital ou rente : quel régime fiscal pour la sortie en rente du PER ?</h2>
           <p>
             La rente issue d'un PER à versements déduits est imposée selon le régime des pensions :
-            elle entre au barème de l'impôt sur le revenu après l'abattement de 10 % applicable
+            elle entre au barème de l'impôt sur le revenu après l'abattement de 10 %, plafonné, applicable
             aux pensions, et supporte des prélèvements sociaux. Si les versements n'ont pas été
             déduits, la rente relève du régime des rentes viagères à titre onéreux, avec une
             fraction imposable fixée selon l'âge (voir notre guide sur la{" "}

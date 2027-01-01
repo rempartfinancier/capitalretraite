@@ -1175,13 +1175,14 @@ export const V3_AVA_GARANTIE_DEPOTS = {
 export const V4_PENSION_DECLARATION = {
   abattementTauxPct: 10, // abattement de 10 % sur les pensions et retraites (%)
   abattementMin: 454, // minimum, par pensionné (€), revenus 2025 déclarés en 2026 — service-public F415, vérifiée le 15 avril 2026 (relu le 29 novembre 2026)
-  abattementMax: 4439, // maximum, par foyer fiscal (€), revenus 2025 — idem
+  abattementMax: 1000, // maximum, par foyer fiscal (€), pensions de retraite, à partir des revenus 2026 — loi n° 2026-1330 du 30 décembre 2026, art. 7 (lu par sources secondaires concordantes, à relire sur Légifrance)
+  abattementMaxAvant: 4439, // ancien maximum (revenus 2025) ; conservé à titre transitoire si l'impôt sur les revenus 2025 était inférieur à 61 €
   seulPensionBase: 14400, // exemple 1 : pension de base annuelle (€) — illustratif
   seulPensionComplementaire: 7800, // exemple 1 : retraite complémentaire annuelle (€) — illustratif
   petitePension: 3000, // exemple « plancher » : pension annuelle faible (€) — illustratif
   couplePensionA: 31000, // exemple 2 : pensions annuelles du premier conjoint (€) — illustratif
   couplePensionB: 27000, // exemple 2 : pensions annuelles du second conjoint (€) — illustratif
-  maj: "novembre 2026",
+  maj: "janvier 2027",
   source: "service-public.gouv.fr, fiche F415 (vérifiée le 15 avril 2026 : 454 € / 4 439 € pour les revenus 2025) ; notice de la déclaration n° 2042 sur impots.gouv.fr (cases 1AS, 1BS, 1CS, 1DS) — montants min/max révisés chaque année : à relire à chaque campagne",
 };
 

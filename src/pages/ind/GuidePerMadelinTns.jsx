@@ -116,7 +116,7 @@ export default function GuidePerMadelinTns() {
             colonnes={["Mode de sortie", "Versements déduits", "Versements non déduits"]}
             lignes={[
               ["Capital", "Versements : barème de l'IR, sans abattement de 10 %. Gains : prélèvement forfaitaire", "Versements : ni impôt ni prélèvements sociaux. Gains : prélèvement forfaitaire"],
-              ["Rente viagère", "Règles des pensions (abattement de 10 %)", "Règles des rentes viagères à titre onéreux : seule une fraction est imposable"],
+              ["Rente viagère", "Règles des pensions (abattement de 10 %, plafonné)", "Règles des rentes viagères à titre onéreux : seule une fraction est imposable"],
             ]}
           />
           <p>

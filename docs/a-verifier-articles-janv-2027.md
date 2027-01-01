@@ -60,3 +60,9 @@ est citée, seul son extrait donné par le moteur de recherche a été lu : **à
 ## Mutuelle (`/guide/garder-mutuelle-entreprise-retraite`)
 28. Décret fixant les plafonds de hausse (100, 125 puis 150 %) : lu sur la fiche F20744 (novembre 2025), pas sur Legifrance.
 29. Cotisation de 110 € par mois : exemple fictif. Aucun prix moyen officiel n'a pu être lu (Drees, extraits tronqués), donc aucun n'est cité.
+
+## Ajouts au contrôle du 1er janvier 2027
+
+- Guide « déclarer sa pension » refait avec le plafond de 1 000 € par foyer (revenus 2026). Texte de la loi non lu directement (Légifrance refuse la lecture automatique) : sources secondaires concordantes. À relire : le texte exact du maintien transitoire de l'ancien plafond (impôt sur les revenus 2025 inférieur à 61 €) et le minimum par pensionné pour les revenus 2026 (454 € est celui de 2025).
+- Rente issue d'un PER à versements déduits : indiquée « abattement de 10 %, plafonné ». Confirmer qu'elle entre bien dans le nouveau plafond de 1 000 €.
+- Article livrets : vérifier que la vidéo « L'erreur des épargnants prudents » correspond au sujet.

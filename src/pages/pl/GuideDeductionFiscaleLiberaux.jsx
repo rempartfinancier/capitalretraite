@@ -128,7 +128,7 @@ export default function GuideDeductionFiscaleLiberaux() {
             colonnes={["Mode de sortie", "Versements déduits", "Versements non déduits"]}
             lignes={[
               ["Capital", "Versements : barème de l'IR sans abattement de 10 %. Gains : prélèvement forfaitaire", "Versements : exonérés. Gains : prélèvement forfaitaire"],
-              ["Rente viagère", "Imposée comme une pension (abattement de 10 %) ; prélèvements sociaux sur une fraction selon l'âge", "Régime des rentes viagères à titre onéreux : fraction imposable selon l'âge"],
+              ["Rente viagère", "Imposée comme une pension (abattement de 10 %, plafonné) ; prélèvements sociaux sur une fraction selon l'âge", "Régime des rentes viagères à titre onéreux : fraction imposable selon l'âge"],
             ]}
           />
           <p>

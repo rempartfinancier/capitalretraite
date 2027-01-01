@@ -139,7 +139,7 @@ export default function ArticleCoupleNonMarie() {
           </p>
           <p>
             Deux situations invitent à la prudence. Si l'un de vous touche déjà une réversion de l'Agirc-Arrco
-            après un veuvage, le remariage la supprime pour toujours. Le Pacs, lui, ne la supprime pas. Et si vous avez des enfants d'une première
+            après un veuvage, le remariage la supprime pour toujours. D'après l'Agirc-Arrco, le Pacs ne la supprime pas, mais faites-le confirmer par écrit avant de signer. Et si vous avez des enfants d'une première
             union, le mariage change leur part d'héritage. Voyez un notaire avant de fixer la date.
           </p>
           <p>
