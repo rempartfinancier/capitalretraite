@@ -188,6 +188,9 @@ import ArticleDeuxEurosPourUn from "./pages/ArticleDeuxEurosPourUn.jsx";
 import ArticleHuitPourCent from "./pages/ArticleHuitPourCent.jsx";
 import ArticleAvCommuneEpoux from "./pages/ArticleAvCommuneEpoux.jsx";
 import ArticleBitcoinRetraite from "./pages/ArticleBitcoinRetraite.jsx";
+import ArticleRetraite2027 from "./pages/ArticleRetraite2027.jsx";
+import ArticleHeritageRetraite from "./pages/ArticleHeritageRetraite.jsx";
+import ArticleVeuvageRetraite from "./pages/ArticleVeuvageRetraite.jsx";
 import GuideVitalPourquoi from "./pages/GuideVitalPourquoi.jsx";
 import GuideVitalRatio from "./pages/GuideVitalRatio.jsx";
 import GuideVitalRemplacement from "./pages/GuideVitalRemplacement.jsx";
@@ -402,6 +405,9 @@ export default function App() {
           <Route path="/guide/8-pour-cent-par-an-en-bourse-realiste" element={<ArticleHuitPourCent />} />
           <Route path="/guide/assurance-vie-commune-entre-epoux" element={<ArticleAvCommuneEpoux />} />
           <Route path="/guide/bitcoin-et-retraite" element={<ArticleBitcoinRetraite />} />
+          <Route path="/guide/retraite-2027-ce-qui-change" element={<ArticleRetraite2027 />} />
+          <Route path="/guide/heriter-a-55-60-ans-retraite" element={<ArticleHeritageRetraite />} />
+          <Route path="/guide/deces-conjoint-avant-retraite-pension-epargne" element={<ArticleVeuvageRetraite />} />
           <Route path="/guide/pourquoi-la-retraite-par-capitalisation-est-devenue-vitale" element={<GuideVitalPourquoi />} />
           <Route path="/guide/ratio-cotisants-retraites-vieillissement-ce-que-cela-change" element={<GuideVitalRatio />} />
           <Route path="/guide/taux-de-remplacement-retraite-en-baisse-quel-revenu" element={<GuideVitalRemplacement />} />

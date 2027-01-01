@@ -372,6 +372,9 @@ export default function GuidePensionReversion() {
             <a href="/guide/epargne-retraite-en-couple-et-transmission">l'épargne retraite en couple et la transmission</a>.
             Pour choisir comment transmettre, voyez{" "}
             <a href="/guide/donation-ou-assurance-vie-transmission">donation ou assurance-vie</a>.
+            Si le décès vient de survenir, notre article{" "}
+            <a href="/guide/deces-conjoint-avant-retraite-pension-epargne">perdre son conjoint à l'approche de la retraite</a>{" "}
+            classe les démarches par urgence.
           </p>
 
           <h2 id="pieges">Quels pièges éviter ?</h2>

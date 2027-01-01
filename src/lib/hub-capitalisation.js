@@ -217,7 +217,9 @@ export const ETAPES_HUB = [
       "Demander sa pension, la déclarer, comprendre les prélèvements, et continuer à travailler un peu si on le souhaite (cumul emploi-retraite, retraite progressive).",
     liens: [
       "/guide/demande-de-retraite-demarches-calendrier",
+      "/guide/retraite-2027-ce-qui-change",
       "/guide/licenciement-58-60-ans-avant-retraite",
+      "/guide/heriter-a-55-60-ans-retraite",
       "/guide/declarer-pension-de-retraite-impots-abattement",
       "/guide/csg-retraite-taux-selon-revenu-fiscal",
       "/guide/indemnite-depart-retraite-impot-que-faire",
@@ -238,6 +240,7 @@ export const ETAPES_HUB = [
       "/guide/epargne-retraite-en-couple-et-transmission",
       "/guide/pension-de-reversion-conditions-demarche",
       "/guide/divorce-apres-55-ans-retraite-epargne",
+      "/guide/deces-conjoint-avant-retraite-pension-epargne",
       "/guide/assurance-vie-commune-entre-epoux",
       "/guide/donation-ou-assurance-vie-transmission",
       "/guide/assurance-vie-apres-70-ans-fiscalite-succession",

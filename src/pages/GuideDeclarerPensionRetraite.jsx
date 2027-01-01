@@ -2,6 +2,8 @@ import { AuthorBox, CtaBanner, RiskNotice } from "../components/Layout.jsx";
 import { V4_PENSION_DECLARATION, euros } from "../components/hypotheses.js";
 
 // ---- Paramètres lus dans hypotheses.js (aucun chiffre en dur) ----
+import { AN_2027 } from "../components/hypotheses-articles.js";
+
 const P = V4_PENSION_DECLARATION;
 const taux = P.abattementTauxPct;
 const minAbat = P.abattementMin;
@@ -185,7 +187,9 @@ export default function GuideDeclarerPensionRetraite() {
             déclarées du foyer fiscal : il n'y a rien à cocher. Il a un minimum et un maximum,
             selon service-public.gouv.fr (F415, vérifiée le 15 avril 2026) :{" "}
             {euros(minAbat)} au moins par pensionné et {euros(maxAbat)} au plus par foyer fiscal. Ces
-            montants sont revalorisés régulièrement : consultez la fiche pour l'année en cours.
+            montants concernent les revenus de 2025. Pour les revenus de 2026, à déclarer au printemps 2027, le
+            maximum tombe à {euros(AN_2027.abattementPensionsMax)} par foyer pour les pensions de
+            retraite : voir <a href="/guide/retraite-2027-ce-qui-change">ce qui change pour votre retraite en 2027</a>.
           </p>
           <div className="table-scroll">
             <table>

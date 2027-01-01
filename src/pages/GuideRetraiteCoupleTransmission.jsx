@@ -294,7 +294,9 @@ export default function GuideRetraiteCoupleTransmission() {
             La clause bénéficiaire désigne qui reçoit le capital d'une assurance-vie au décès de
             l'assuré. Le conjoint survivant, marié ou pacsé, est exonéré de droits de succession, ce
             qui explique le succès de la clause standard « mon conjoint, à défaut mes enfants ». Elle
-            ne convient pas à tous les couples. Avant de la garder, regardez quatre points.
+            ne convient pas à tous les couples. Avant de la garder, regardez quatre points. Pour ce qui se passe
+            au moment du décès, lisez{" "}
+            <a href="/guide/deces-conjoint-avant-retraite-pension-epargne">perdre son conjoint à l'approche de la retraite</a>.
           </p>
           <ul>
             <li>

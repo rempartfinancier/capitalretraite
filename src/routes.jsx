@@ -41,6 +41,7 @@ import { FAQ as FAQ_D_DIVORCE } from "./lib/articles-dec-faq-divorce.js";
 import { FAQ as FAQ_D_CHOMAGE } from "./lib/articles-dec-faq-chomage.js";
 import { FAQ as FAQ_D_PER_FIN } from "./lib/articles-dec-faq-per-fin.js";
 import { FAQ_AV_COMMUNE, FAQ_BITCOIN, FAQ_BOURSE, FAQ_REPARTITION } from "./lib/articles-video-faq.js";
+import { FAQ_2027, FAQ_HERITAGE, FAQ_VEUVAGE } from "./lib/articles-janv27-faq.js";
 import { plRoutesMeta } from "./lib/pl-registry.js";
 import { FAQ_PL_HUB } from "./lib/pl-hub-faq.js";
 import { indRoutesMeta } from "./lib/ind-registry.js";
@@ -2209,6 +2210,51 @@ const baseRoutesMeta = [
       ["Accueil", "/"],
       ["Guides", "/guides"],
       ["Bitcoin et retraite", "/guide/bitcoin-et-retraite"],
+    ],
+  },
+  {
+    path: "/guide/retraite-2027-ce-qui-change",
+    title: "Retraite en 2027 : ce qui change au 1er janvier",
+    h1: "Ce qui change pour votre retraite en 2027",
+    description:
+      "Cumul emploi-retraite limité avant 67 ans, abattement de 10 % plafonné à 1 000 €, pensions de base à +1,8 % : les règles de retraite en vigueur en 2027.",
+    datePublished: "2027-01-01",
+    dateModified: "2027-01-01",
+    faq: FAQ_2027,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Retraite 2027, ce qui change", "/guide/retraite-2027-ce-qui-change"],
+    ],
+  },
+  {
+    path: "/guide/heriter-a-55-60-ans-retraite",
+    title: "Hériter à 55 ou 60 ans : que faire pour sa retraite ?",
+    h1: "Hériter à 55 ou 60 ans, que faire de cet argent pour sa retraite",
+    description:
+      "Droits de succession, crédit, réserve, placement : dans quel ordre utiliser un héritage reçu à 55 ou 60 ans, avec un exemple chiffré de 180 000 €.",
+    datePublished: "2027-01-01",
+    dateModified: "2027-01-01",
+    faq: FAQ_HERITAGE,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Hériter à 55 ou 60 ans", "/guide/heriter-a-55-60-ans-retraite"],
+    ],
+  },
+  {
+    path: "/guide/deces-conjoint-avant-retraite-pension-epargne",
+    title: "Décès du conjoint avant la retraite : pension, démarches",
+    h1: "Perdre son conjoint à l'approche de la retraite",
+    description:
+      "Réversion, capital décès, comptes, épargne : les démarches urgentes après le décès du conjoint, ce qui peut attendre, et un exemple de réversion réduite.",
+    datePublished: "2027-01-01",
+    dateModified: "2027-01-01",
+    faq: FAQ_VEUVAGE,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Perdre son conjoint avant la retraite", "/guide/deces-conjoint-avant-retraite-pension-epargne"],
     ],
   },
   {

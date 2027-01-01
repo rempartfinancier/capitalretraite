@@ -139,3 +139,102 @@ export const VIDEO_BITCOIN = {
   prelevementsSociauxPct: 18.6, // F2329, cas général, vérifiée le 30 juin 2026
   seuilCessions: 305, // € de cessions par an, même BOFiP
 };
+
+// ============================================================
+// Articles de janvier 2027. Cas chiffrés fictifs. Points à relire : docs/a-verifier-articles-janv-2027.md
+// ============================================================
+
+// ---- Valeurs en vigueur au 1er janvier 2027 ----
+export const AN_2027 = {
+  // service-public.gouv.fr, actualité A15386 (mise à jour le 2 décembre 2026), arrêté du 18 novembre 2026
+  pass: 48900,
+  passMensuel: 4075,
+  // A17008 (26 novembre 2026), décret n° 2026-1082 : montants en vigueur depuis le 1er décembre 2026
+  smicMensuelBrut: 1897.35,
+  // lassuranceretraite.fr, « Votre retraite en 2027 » (extrait lu par moteur de recherche, page non ouverte)
+  revalorisationBase: 1.8, // %
+  // A17790 (15 octobre 2026)
+  revalorisationAgircArrco: 1.4, // % au 1er novembre 2026
+  // loi n° 2026-1330 du 30 décembre 2026 et décision n° 2026-919 DC (extraits lus par moteur de recherche)
+  abattementPensionsMax: 1000, // € par foyer fiscal, pensions de retraite
+  abattementPensionsMaxAvant: 4439, // € par foyer fiscal, revenus 2025 (F415)
+  // lassuranceretraite.fr et boss.gouv.fr (extraits) : revenu fiscal de référence 2025, une part, métropole
+  csgSeuils: [13165, 17212, 26710], // € : début du taux de 3,8 %, de 6,6 %, de 8,3 %
+};
+
+// economie.gouv.fr, « Particuliers : ce qui change au 1er janvier 2027 » (extrait) : revenus de 2026
+export const BAREME_IR_2027 = [
+  { jusqua: 11855, taux: 0 },
+  { jusqua: 30230, taux: 11 },
+  { jusqua: 86438, taux: 30 },
+  { jusqua: 185919, taux: 41 },
+  { jusqua: Infinity, taux: 45 },
+];
+
+export const AN_2027_EXEMPLE = {
+  salaireCumul: 15000, // revenus d'activité bruts sur l'année (€)
+  pensionsSeul: 24000, // pensions annuelles imposables, personne seule (€)
+  pensionsCouple: 50000, // idem, couple (€)
+};
+
+// ---- Livrets : F2365, F2368 et F2367, vérifiées le 1er août 2026 (arrêté du 28 juillet 2026) ----
+export const LIVRETS = {
+  livretAPlafond: 22950,
+  lddsPlafond: 12000,
+  tauxPct: 1.7, // livret A et LDDS
+};
+
+// ---- Héritage à 55-60 ans ----
+export const HERITAGE = {
+  abattementEnfant: 100000, // F35794 (19 août 2026), par parent et par enfant
+  baremeLigneDirecte: [
+    { jusqua: 8072, taux: 5 },
+    { jusqua: 12109, taux: 10 },
+    { jusqua: 15932, taux: 15 },
+    { jusqua: 552324, taux: 20 },
+    { jusqua: 902838, taux: 30 },
+    { jusqua: 1805677, taux: 40 },
+    { jusqua: Infinity, taux: 45 },
+  ],
+  delaiDeclarationMois: 6, // F80 (14 septembre 2026), décès en France
+  fractionnement: { versements: 3, annees: 1, versementsIlliquide: 7, anneesIlliquide: 3 }, // F36432 (24 juillet 2025)
+};
+
+export function droitsLigneDirecte(part) {
+  let bas = 0;
+  let total = 0;
+  const taxable = Math.max(0, part - HERITAGE.abattementEnfant);
+  for (const { jusqua, taux } of HERITAGE.baremeLigneDirecte) {
+    if (taxable > bas) total += ((Math.min(taxable, jusqua) - bas) * taux) / 100;
+    bas = jusqua;
+  }
+  return total;
+}
+
+export const HERITAGE_EXEMPLE = {
+  part: 180000, // € reçus d'un parent, sans donation dans les quinze années précédentes
+  credit: 25000, // solde d'un crédit à rembourser (€)
+  reserve: 20000, // épargne de précaution (€)
+  salaireNetFrais: 45000, // revenus d'activité retenus pour le plafond du PER (€)
+  rendementReelPct: 1.5, // % par an après frais et inflation, hypothèse
+  annees: 25,
+};
+
+// ---- Décès du conjoint ----
+export const VEUVAGE = {
+  capitalDeces: 4009, // F3005 (1er avril 2026)
+  delaiPrioriteMois: 1,
+  delaiCapitalAnnees: 2,
+  allocationVeuvage: 719.58, // F744 (5 janvier 2026), net par mois
+  allocationPlafond: 899.48, // ressources mensuelles
+  partRevenusActivite: 70, // % des revenus d'activité comptés dans les ressources (F13104)
+  acteNotorieteSeuil: 5965, // € (F16507, 1er octobre 2026)
+  delaiRetroactiviteMois: 12,
+};
+
+// Cas fictif : survivante de 58 ans, seule, encore salariée.
+export const VEUVAGE_EXEMPLE = {
+  pensionBaseDefunt: 1300, // € par mois
+  complementaireDefunt: 500, // € par mois
+  salaireBrut: 2400, // € par mois
+};

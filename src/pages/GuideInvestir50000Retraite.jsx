@@ -171,7 +171,9 @@ export default function GuideInvestir50000Retraite() {
             retraite. Les conseils qu'elle reçoit se contredisent : « mets tout sur un PER, tu
             paieras moins d'impôt », « garde tout en assurance-vie, c'est disponible », « prends de
             la pierre papier ». Chacun a en partie raison, mais personne ne lui a demandé combien
-            elle garde de côté, quel est son plafond PER, ni quand elle aura besoin de l'argent.
+            elle garde de côté, quel est son plafond PER, ni quand elle aura besoin de l'argent. Pour un héritage,
+            la première question est celle des droits et des dettes : voir{" "}
+            <a href="/guide/heriter-a-55-60-ans-retraite">hériter à 55 ou 60 ans</a>.
           </p>
           <p>
             Avec {euros(capital)}, vous avez accès à tous ces placements, mais vous ne pouvez pas

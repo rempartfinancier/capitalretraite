@@ -202,7 +202,8 @@ export default function GuideCumulEmploiRetraite() {
             dépassement. À partir de {R.ageCumulLibre} ans, le cumul est libre, et c'est à partir de
             cet âge que l'activité ouvre de nouveaux droits. Notre comparaison{" "}
             <a href="/guide/retraite-progressive-ou-cumul-emploi-retraite">retraite progressive ou
-            cumul</a> donne des exemples chiffrés.
+            cumul</a> donne des exemples chiffrés, et notre page sur{" "}
+            <a href="/guide/retraite-2027-ce-qui-change">la retraite en 2027</a> reprend les autres changements de l'année.
           </p>
           <p>
             Les fonctionnaires et les professions libérales ont leurs propres règles : demandez à

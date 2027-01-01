@@ -161,7 +161,8 @@ export default function GuideInvestir100000Retraite() {
             départ) et veut les garder pour sa retraite. On lui dira de tout mettre sur un PER pour
             payer moins d'impôt, ou sur une assurance-vie parce que c'est souple, ou dans la pierre
             parce que c'est du concret. Chaque réponse convient à certaines personnes et en
-            pénaliserait d'autres.
+            pénaliserait d'autres. Si la somme vient d'une succession, réglez d'abord les droits et les dettes :
+            c'est l'objet de notre article <a href="/guide/heriter-a-55-60-ans-retraite">hériter à 55 ou 60 ans</a>.
           </p>
           <p>
             Nous expliquons ici comment décider, dans quel ordre et avec quels chiffres. Si vous

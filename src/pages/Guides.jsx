@@ -612,6 +612,11 @@ const categories = [
     name: "Comprendre le système de retraite",
     items: [
       {
+        to: "/guide/retraite-2027-ce-qui-change",
+        title: "Ce qui change pour votre retraite en 2027",
+        text: "Travailler après la retraite, impôt sur les pensions, montants de l'année : ce qui s'applique depuis le 1er janvier.",
+      },
+      {
         to: "/guide/rachat-trimestres-pieges-delai-amortissement-cas-chiffres",
         title: "Rachat de trimestres : 6 pièges et délai d'amortissement",
         text: "En combien d'années un rachat est-il remboursé ? Six pièges et trois solutions comparées sur des cas chiffrés.",
@@ -702,6 +707,16 @@ const categories = [
     id: "profils-specifiques",
     name: "Profils spécifiques",
     items: [
+      {
+        to: "/guide/deces-conjoint-avant-retraite-pension-epargne",
+        title: "Perdre son conjoint à l'approche de la retraite",
+        text: "Ce qui presse, ce qui peut attendre, et pourquoi un salaire peut réduire la réversion.",
+      },
+      {
+        to: "/guide/heriter-a-55-60-ans-retraite",
+        title: "Hériter à 55 ou 60 ans, que faire de cet argent pour sa retraite",
+        text: "Payer les droits, rembourser, garder une réserve, puis placer le reste. Un exemple de 180 000 € suivi pas à pas.",
+      },
       {
         to: "/guide/licenciement-58-60-ans-avant-retraite",
         title: "Licencié à 58, 59 ou 60 ans, comment tenir jusqu'à la retraite",
