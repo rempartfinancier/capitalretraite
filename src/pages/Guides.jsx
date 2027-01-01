@@ -252,6 +252,11 @@ const categories = [
         text: "Accidents de la vie ou achat de la résidence principale : deux régimes fiscaux très différents, et deux pièges coûteux.",
       },
       {
+        to: "/guide/per-deces-transmission-beneficiaires",
+        title: "PER et décès : ce que reçoivent vos proches",
+        text: "PER assurantiel ou bancaire, avant ou après 70 ans : abattements, clause bénéficiaire et cas du conjoint.",
+      },
+      {
         to: "/guide/a-quel-age-commencer-per",
         title: "À quel âge ouvrir un PER ?",
         text: "Le plus tôt possible — mais pas pour tout le monde. Pourquoi il n'est pas trop tard à 50 ans.",
