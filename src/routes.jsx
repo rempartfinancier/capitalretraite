@@ -41,7 +41,7 @@ import { FAQ as FAQ_D_DIVORCE } from "./lib/articles-dec-faq-divorce.js";
 import { FAQ as FAQ_D_CHOMAGE } from "./lib/articles-dec-faq-chomage.js";
 import { FAQ as FAQ_D_PER_FIN } from "./lib/articles-dec-faq-per-fin.js";
 import { FAQ_AV_COMMUNE, FAQ_BITCOIN, FAQ_BOURSE, FAQ_REPARTITION } from "./lib/articles-video-faq.js";
-import { FAQ_2027, FAQ_HERITAGE, FAQ_VEUVAGE } from "./lib/articles-janv27-faq.js";
+import { FAQ_2027, FAQ_HERITAGE, FAQ_VEUVAGE, FAQ_INVALIDITE, FAQ_AIDANT, FAQ_CREDIT } from "./lib/articles-janv27-faq.js";
 import { plRoutesMeta } from "./lib/pl-registry.js";
 import { FAQ_PL_HUB } from "./lib/pl-hub-faq.js";
 import { indRoutesMeta } from "./lib/ind-registry.js";
@@ -2255,6 +2255,51 @@ const baseRoutesMeta = [
       ["Accueil", "/"],
       ["Guides", "/guides"],
       ["Perdre son conjoint avant la retraite", "/guide/deces-conjoint-avant-retraite-pension-epargne"],
+    ],
+  },
+  {
+    path: "/guide/invalidite-longue-maladie-avant-retraite",
+    title: "Invalidité ou longue maladie : quelle retraite à 62 ans ?",
+    h1: "Invalidité ou longue maladie avant la retraite : âge, taux, pension",
+    description:
+      "Arrêt long ou invalidité : trimestres comptés, départ à 62 ans au taux plein, cumul avec un salaire, et un exemple de pension calculé pas à pas.",
+    datePublished: "2027-01-01",
+    dateModified: "2027-01-01",
+    faq: FAQ_INVALIDITE,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Invalidité avant la retraite", "/guide/invalidite-longue-maladie-avant-retraite"],
+    ],
+  },
+  {
+    path: "/guide/aider-parent-dependant-trimestres-retraite",
+    title: "Aider un parent dépendant : trimestres et retraite",
+    h1: "Aider un parent dépendant : quels trimestres, quel effet sur votre retraite",
+    description:
+      "Mi-temps, congé de proche aidant, allocation, trimestres gratuits : ce que l'aide à un parent dépendant coûte vraiment à votre retraite, chiffres à l'appui.",
+    datePublished: "2027-01-01",
+    dateModified: "2027-01-01",
+    faq: FAQ_AIDANT,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Aider un parent dépendant", "/guide/aider-parent-dependant-trimestres-retraite"],
+    ],
+  },
+  {
+    path: "/guide/rembourser-credit-immobilier-avant-retraite",
+    title: "Rembourser son crédit immobilier avant la retraite ?",
+    h1: "Rembourser son crédit immobilier avant la retraite, ou garder son épargne",
+    description:
+      "Solder son prêt avant la retraite ou garder ses livrets : calcul sur 60 000 € à trois taux, pénalités de la banque et épargne à conserver.",
+    datePublished: "2027-01-01",
+    dateModified: "2027-01-01",
+    faq: FAQ_CREDIT,
+    breadcrumb: [
+      ["Accueil", "/"],
+      ["Guides", "/guides"],
+      ["Rembourser son crédit avant la retraite", "/guide/rembourser-credit-immobilier-avant-retraite"],
     ],
   },
   {

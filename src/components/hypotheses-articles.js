@@ -238,3 +238,76 @@ export const VEUVAGE_EXEMPLE = {
   complementaireDefunt: 500, // € par mois
   salaireBrut: 2400, // € par mois
 };
+
+// ---- Invalidité, longue maladie (fiches service-public : F672 du 1er avril 2026, F3053 du 1er janvier 2027, F15973 du 1er janvier 2026) ----
+export const INVALIDITE = {
+  reductionCapacite: "deux tiers",
+  ijMaxJour: 43.67, // € bruts par jour
+  ijMoisMax: 12, // mois d'indemnités par période de 3 ans, hors affection de longue durée
+  ijAldAnnees: 3,
+  joursParTrimestre: 60, // jours indemnisés pour un trimestre (F1761)
+  taux: [30, 50, 50], // % du salaire annuel moyen, catégories 1, 2 et 3
+  min: 338.31, // € par mois
+  max: [1201.5, 2002.5], // € par mois, catégorie 1 puis 2
+  minTiercePersonne: 1636.76,
+  maxTiercePersonne: 3300.95,
+  ageInaptitude: 62, // F16337 (21 août 2025)
+  ageMaxCumul: 67,
+  tauxInaptitude: 50, // incapacité permanente, %
+  moisChomage: 6,
+};
+// Cas fictif : personne née en 1969, 172 trimestres exigés.
+export const INVALIDITE_EXEMPLE = {
+  salaireMoyen: 28000, // € par an, moyenne des 25 meilleures années
+  trimestres62: 140,
+  requis: 172,
+  ageLegal: 64,
+  trimestresManquants64: 12, // nombre de trimestres entre 64 et 67 ans, plus favorable que 24
+  brutMensuelArret: 3500, // € par mois, exemple d'indemnités journalières
+};
+
+// ---- Aider un parent dépendant ----
+export const AIDANT = {
+  ajpaJour: 69.31, // F16920 (1er janvier 2027)
+  ajpaDemiJournee: 34.66,
+  ajpaJours: 66, // par personne aidée
+  ajpaJoursMois: 22,
+  congeMois: 3, // durée maximale sans accord collectif
+  congeCarriereAnnees: 1,
+  avaJours: 264, // A19097 (20 octobre 2026), sur l'ensemble de la carrière
+  incapacite: 80, // %
+  moisParTrimestre: 30, // F1761 (1er janvier 2026)
+  trimestresMax: 8,
+  apaAge: 60,
+  apaMaxGir1: 2080.33, // € par mois à domicile (F10009, 1er décembre 2026)
+  apaMaxGir4: 811.52,
+  forfaitHebergement: 4165, // € déductibles (F444, 1er janvier 2027)
+  trimestre2026: 1803, // € de salaire brut pour un trimestre en 2026 (F1761)
+};
+// Cas fictif : mi-temps pendant deux ans.
+export const AIDANT_EXEMPLE = { salaire: 30000, annees: 2, partTravaillee: 50, anneesMoyenne: 25 };
+
+// ---- Rembourser son crédit avant la retraite (F1669, 16 septembre 2026) ----
+export const CREDIT = { iraMoisInterets: 6, iraPctCapital: 3, minimumPctPret: 10 };
+export const CREDIT_EXEMPLE = {
+  capital: 60000, // € restant dus
+  annees: 7,
+  taux: [1.2, 2.5, 3.8], // % hors assurance
+  salaireNet: 2900, // € par mois
+  retraiteNette: 2000, // € par mois
+};
+export const mensualiteCredit = (capital, tauxPct, annees) => {
+  const i = tauxPct / 1200;
+  return (capital * i) / (1 - Math.pow(1 + i, -annees * 12));
+};
+export const indemniteRemboursement = (capital, tauxPct) =>
+  Math.min((capital * tauxPct * CREDIT.iraMoisInterets) / 1200, (capital * CREDIT.iraPctCapital) / 100);
+// Avance (ou retard) en fin de prêt de celui qui rembourse tout aujourd'hui puis épargne
+// la mensualité, sur celui qui laisse la même somme placée et continue de payer.
+export function ecartRemboursement(capital, tauxPct, annees, tauxPlacementPct) {
+  const j = tauxPlacementPct / 1200;
+  const n = annees * 12;
+  const croissance = Math.pow(1 + j, n);
+  const m = mensualiteCredit(capital, tauxPct, annees);
+  return (m * (croissance - 1)) / j - (capital + indemniteRemboursement(capital, tauxPct)) * croissance;
+}

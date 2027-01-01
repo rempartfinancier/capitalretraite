@@ -98,7 +98,9 @@ export default function ArticleHeritageRetraite() {
           <p>
             Une mensualité qui disparaît avant la retraite, c'est un besoin de revenu en moins, tous les mois et sans
             aucun risque. Si votre taux est nettement supérieur à celui des livrets, remboursez. S'il est
-            très bas, comparez d'abord.
+            très bas, comparez d'abord : notre page sur{" "}
+            <a href="/guide/rembourser-credit-immobilier-avant-retraite">le remboursement du crédit avant la retraite</a>{" "}
+            fait le calcul à trois taux différents.
           </p>
 
           <h2 id="placer">Placer le reste selon la date où vous en aurez besoin</h2>

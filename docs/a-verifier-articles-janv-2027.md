@@ -23,3 +23,16 @@ est citée, seul son extrait donné par le moteur de recherche a été lu : **à
 7. Plafonds de réversion, allocation veuvage et capital décès : valeurs 2026. Les fiches n'étaient pas à jour pour 2027.
 8. Le calcul suppose que la réversion complémentaire ne compte pas dans les ressources de la réversion de base. La fiche F13104 ne le précise pas.
 9. Réversion Agirc-Arrco de 60 % : constante déjà utilisée par le site, source non rouverte.
+
+## Invalidité (`/guide/invalidite-longue-maladie-avant-retraite`)
+10. Minimum et maximum de la pension d'invalidité : fiche d'avril 2026. À remplacer dès la parution des montants 2027.
+11. Points Agirc-Arrco pendant l'invalidité et les arrêts de plus de 60 jours : lus par extraits seulement (agirc-arrco.fr, info-retraite.fr).
+12. Seuil de comparaison pour le cumul avec un salaire : non détaillé dans l'article, la fiche F15973 distingue plusieurs cas.
+
+## Parent dépendant (`/guide/aider-parent-dependant-trimestres-retraite`)
+13. Salaire validant un trimestre : 1 803 €, valeur 2026. Le Smic ayant changé le 1er décembre 2026, la valeur 2027 reste à confirmer.
+14. Nombre de trimestres réellement acquis avec l'assurance vieillesse des aidants : non trouvé sur une page lue, donc non chiffré.
+
+## Crédit (`/guide/rembourser-credit-immobilier-avant-retraite`)
+15. Seuils d'avis (rembourser au-dessus de 3 %, garder l'épargne sous 1,7 %) : déduits du calcul de la page avec le livret A à 1,7 %. À valider
+    par Alexandre, et à refaire si le taux du livret change en février 2027.

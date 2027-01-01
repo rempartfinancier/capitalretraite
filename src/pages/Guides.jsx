@@ -450,6 +450,11 @@ const categories = [
     name: "Immobilier",
     items: [
       {
+        to: "/guide/rembourser-credit-immobilier-avant-retraite",
+        title: "Rembourser son crédit immobilier avant la retraite, ou garder son épargne",
+        text: "Le calcul sur 60 000 € à trois taux différents, les pénalités et la réserve à garder de côté.",
+      },
+      {
         to: "/guide/scpi-retraite-rendement-net-apres-impot-cas-chiffres",
         title: "SCPI à la retraite : rendement net après impôt",
         text: "Un taux de 4,5 % brut devient 2,4 à 3,6 % net : calcul selon TMI, micro-foncier, frais d'entrée et prix de sortie.",
@@ -707,6 +712,16 @@ const categories = [
     id: "profils-specifiques",
     name: "Profils spécifiques",
     items: [
+      {
+        to: "/guide/aider-parent-dependant-trimestres-retraite",
+        title: "Aider un parent dépendant : quels trimestres, quel effet sur votre retraite",
+        text: "Mi-temps ou congé de proche aidant : ce que vous perdez, ce qui est compensé, et la demande à ne pas oublier.",
+      },
+      {
+        to: "/guide/invalidite-longue-maladie-avant-retraite",
+        title: "Invalidité ou longue maladie avant la retraite : âge, taux, pension",
+        text: "Un départ à 62 ans au taux plein est possible. Pourquoi la pension peut malgré tout être réduite.",
+      },
       {
         to: "/guide/deces-conjoint-avant-retraite-pension-epargne",
         title: "Perdre son conjoint à l'approche de la retraite",

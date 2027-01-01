@@ -139,7 +139,9 @@ export default function GuideAgeDepartTrimestres() {
             fonctionnaires, certains régimes spéciaux et les situations de carrière longue,
             d'invalidité ou d'incapacité suivent d'autres règles. Celles de la fonction publique sont
             présentées dans notre guide sur{" "}
-            <a href="/guide/retraite-fonctionnaires-completer">la retraite des fonctionnaires</a>.
+            <a href="/guide/retraite-fonctionnaires-completer">la retraite des fonctionnaires</a>, et celles de
+            l'invalidité dans{" "}
+            <a href="/guide/invalidite-longue-maladie-avant-retraite">invalidité ou longue maladie avant la retraite</a>.
           </p>
 
           <h2 id="duree">Combien de trimestres faut-il pour le taux plein ?</h2>

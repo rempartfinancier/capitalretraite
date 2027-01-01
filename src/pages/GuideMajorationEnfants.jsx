@@ -226,7 +226,8 @@ export default function GuideMajorationEnfants() {
             Pour les parents sans activité ou à temps partiel qui perçoivent certaines
             prestations familiales, sous plafond de ressources, l'assurance vieillesse du parent
             au foyer (AVPF) permet une affiliation gratuite, mise en place automatiquement par
-            la Caf. Vérifiez son attribution sur votre relevé de carrière.
+            la Caf. Vérifiez son attribution sur votre relevé de carrière. Un droit voisin existe pour
+            ceux qui <a href="/guide/aider-parent-dependant-trimestres-retraite">aident un parent dépendant</a>.
           </p>
 
           <h2 id="majoration">Comment fonctionne la majoration de pension à partir de 3 enfants ?</h2>

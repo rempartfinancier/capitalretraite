@@ -148,7 +148,7 @@ export default function GuideDeblocageAnticipePer() {
           <p>
             L'invalidité doit correspondre aux 2ᵉ ou 3ᵉ catégories
             de la Sécurité sociale, c'est-à-dire une invalidité empêchant l'exercice d'une activité
-            professionnelle. Une invalidité de 1ʳᵉ catégorie n'ouvre pas ce droit. En revanche, l'invalidité d'un enfant est aussi couverte. Et la liste officielle comprend désormais l'affection grave, le handicap ou l'accident d'une particulière gravité chez un enfant à charge. Ce cas est récent : si la notice de votre contrat n'en parle pas, demandez au gestionnaire en citant la <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34982" target="_blank" rel="noopener noreferrer">fiche de service-public.gouv.fr</a>.
+            professionnelle. Une invalidité de 1ʳᵉ catégorie n'ouvre pas ce droit. Les effets sur la pension sont expliqués dans <a href="/guide/invalidite-longue-maladie-avant-retraite">invalidité et retraite</a>. En revanche, l'invalidité d'un enfant est aussi couverte. Et la liste officielle comprend désormais l'affection grave, le handicap ou l'accident d'une particulière gravité chez un enfant à charge. Ce cas est récent : si la notice de votre contrat n'en parle pas, demandez au gestionnaire en citant la <a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34982" target="_blank" rel="noopener noreferrer">fiche de service-public.gouv.fr</a>.
           </p>
           <p>
             Trois autres points prêtent souvent à confusion. Le décès n'ouvre ce droit qu'au conjoint marié ou au partenaire de Pacs : un concubin, même après de

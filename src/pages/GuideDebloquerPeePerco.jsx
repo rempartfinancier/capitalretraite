@@ -229,7 +229,8 @@ export default function GuideDebloquerPeePerco() {
               PEE et du PERCO, la demande se fait dans les {E.delaiDemandeMois} mois suivant
               l'événement ; certains cas (rupture du contrat de travail, dont le départ à la
               retraite, invalidité, décès, surendettement, violences conjugales, activité de proche
-              aidant) ne sont pas soumis à ce délai, selon la fiche F31622.
+              aidant) ne sont pas soumis à ce délai, selon la fiche F31622. Si vous êtes dans ce dernier cas, voyez
+              aussi <a href="/guide/aider-parent-dependant-trimestres-retraite">ce que l'aide à un parent change pour votre retraite</a>.
             </li>
             <li>
               <strong>Frais de tenue de compte :</strong> après le départ de l'entreprise, ils

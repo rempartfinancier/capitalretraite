@@ -191,6 +191,9 @@ import ArticleBitcoinRetraite from "./pages/ArticleBitcoinRetraite.jsx";
 import ArticleRetraite2027 from "./pages/ArticleRetraite2027.jsx";
 import ArticleHeritageRetraite from "./pages/ArticleHeritageRetraite.jsx";
 import ArticleVeuvageRetraite from "./pages/ArticleVeuvageRetraite.jsx";
+import ArticleInvaliditeRetraite from "./pages/ArticleInvaliditeRetraite.jsx";
+import ArticleParentDependant from "./pages/ArticleParentDependant.jsx";
+import ArticleCreditAvantRetraite from "./pages/ArticleCreditAvantRetraite.jsx";
 import GuideVitalPourquoi from "./pages/GuideVitalPourquoi.jsx";
 import GuideVitalRatio from "./pages/GuideVitalRatio.jsx";
 import GuideVitalRemplacement from "./pages/GuideVitalRemplacement.jsx";
@@ -408,6 +411,9 @@ export default function App() {
           <Route path="/guide/retraite-2027-ce-qui-change" element={<ArticleRetraite2027 />} />
           <Route path="/guide/heriter-a-55-60-ans-retraite" element={<ArticleHeritageRetraite />} />
           <Route path="/guide/deces-conjoint-avant-retraite-pension-epargne" element={<ArticleVeuvageRetraite />} />
+          <Route path="/guide/invalidite-longue-maladie-avant-retraite" element={<ArticleInvaliditeRetraite />} />
+          <Route path="/guide/aider-parent-dependant-trimestres-retraite" element={<ArticleParentDependant />} />
+          <Route path="/guide/rembourser-credit-immobilier-avant-retraite" element={<ArticleCreditAvantRetraite />} />
           <Route path="/guide/pourquoi-la-retraite-par-capitalisation-est-devenue-vitale" element={<GuideVitalPourquoi />} />
           <Route path="/guide/ratio-cotisants-retraites-vieillissement-ce-que-cela-change" element={<GuideVitalRatio />} />
           <Route path="/guide/taux-de-remplacement-retraite-en-baisse-quel-revenu" element={<GuideVitalRemplacement />} />

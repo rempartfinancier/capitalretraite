@@ -1,6 +1,6 @@
 // FAQ des articles de janvier 2027 : alimentent la page et le JSON-LD (routes.jsx).
 import { euros, pct } from "../components/hypotheses.js";
-import { AN_2027 as N, HERITAGE as H, VEUVAGE as V, eurosCts } from "../components/hypotheses-articles.js";
+import { AIDANT as A, AN_2027 as N, CREDIT as C, HERITAGE as H, INVALIDITE as I, LIVRETS as L, VEUVAGE as V, eurosCts } from "../components/hypotheses-articles.js";
 
 export const FAQ_2027 = [
   { q: "Je suis retraité depuis 2024 : le nouveau cumul emploi-retraite me concerne-t-il ?", a: "Non. Les règles de 2027 visent les personnes qui obtiennent leur première pension à partir du 1er janvier 2027. Vous gardez les anciennes, même si vous reprenez un travail cette année." },
@@ -22,4 +22,26 @@ export const FAQ_VEUVAGE = [
   { q: "Le compte joint est-il bloqué ?", a: "Non, le titulaire survivant peut continuer à s'en servir. Les comptes ouverts au seul nom du défunt sont bloqués. Attention, la moitié du compte joint revient en principe à la succession." },
   { q: "Nous étions pacsés, ai-je droit à la réversion ?", a: "Non. Il faut avoir été marié, quel que soit le régime de retraite du défunt. Le partenaire de Pacs peut en revanche demander le capital décès de la Sécurité sociale et il est exonéré de droits de succession." },
   { q: "Dois-je payer des droits de succession ?", a: `L'époux survivant en est exonéré. Une déclaration de succession reste obligatoire dans la plupart des cas, avec une dispense sous conditions quand l'actif est inférieur à ${euros(50000)}.` },
+];
+
+export const FAQ_INVALIDITE = [
+  { q: "L'invalidité me fait-elle perdre des trimestres ?", a: "Non. Chaque trimestre civil pendant lequel vous recevez trois mensualités de pension d'invalidité compte pour un trimestre de retraite." },
+  { q: "Dois-je demander ma retraite à 62 ans si je suis invalide ?", a: `Si vous ne travaillez plus, le passage est en principe automatique à ${I.ageInaptitude} ans. Si vous travaillez encore, c'est à vous de la demander. Dans les deux cas, prenez contact avec votre caisse de retraite plusieurs mois avant.` },
+  { q: "La pension d'invalidité est-elle imposable ?", a: "Elle peut être soumise à l'impôt sur le revenu et aux contributions sociales. La majoration versée pour l'aide d'une tierce personne en est exonérée." },
+  { q: "Puis-je débloquer mon PER en 1re catégorie ?", a: "Non. Le déblocage pour invalidité demande un classement en 2e ou 3e catégorie. Il joue aussi pour l'invalidité de votre époux, de votre partenaire de Pacs ou de vos enfants." },
+];
+
+export const FAQ_AIDANT = [
+  { q: "Mon employeur peut-il refuser le congé de proche aidant ?", a: "Non, si vous remplissez les conditions et respectez les délais. En revanche, le prendre par demi-journées ou à temps partiel demande son accord." },
+  { q: "L'allocation du proche aidant est-elle versée tant que dure l'aide ?", a: `Non. Elle est limitée à ${A.ajpaJours} jours par personne aidée, à raison de ${A.ajpaJoursMois} jours par mois au plus.` },
+  { q: "Dois-je payer l'Ehpad de mes parents ?", a: "Les enfants ont une obligation d'aide envers un parent dans le besoin, selon leurs moyens. Les gendres et belles-filles aussi, tant que le mariage dure. Ce sont d'abord les revenus du parent qui paient." },
+  { q: "L'APA sera-t-elle reprise sur l'héritage ?", a: "Non, l'allocation personnalisée d'autonomie ne se récupère pas sur la succession. L'aide sociale à l'hébergement, elle, peut l'être." },
+  { q: "Puis-je débloquer mon épargne salariale pour aider un parent ?", a: "L'activité de proche aidant fait partie des cas de déblocage du plan d'épargne entreprise. Demandez la liste des justificatifs au gestionnaire du plan." },
+];
+
+export const FAQ_CREDIT = [
+  { q: "Quelle est la pénalité maximale pour rembourser par avance ?", a: `Elle est plafonnée à ${C.iraMoisInterets} mois d'intérêts sur la somme remboursée, sans pouvoir dépasser ${pct(C.iraPctCapital)} du capital restant dû. Votre contrat peut prévoir moins, ou rien.` },
+  { q: "Faut-il rembourser un crédit à 1 % ?", a: `Le calcul dit non tant que le livret A rapporte ${pct(L.tauxPct)} net. Rembourser reste défendable si la mensualité est trop lourde pour votre future pension.` },
+  { q: "La banque peut-elle refuser mon remboursement ?", a: `Elle ne peut pas refuser que vous soldiez le prêt. Pour un remboursement partiel, le contrat peut exiger au moins ${pct(C.minimumPctPret)} du montant initial.` },
+  { q: "Puis-je partir à la retraite avec un crédit en cours ?", a: "Oui, rien ne l'interdit. Vérifiez seulement que la mensualité passe avec votre pension nette, et que l'assurance du prêt vous couvre encore à cet âge." },
 ];

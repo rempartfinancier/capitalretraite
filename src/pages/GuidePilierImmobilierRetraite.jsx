@@ -328,7 +328,9 @@ export default function GuidePilierImmobilierRetraite() {
             C'est plus confortable, car la même mensualité pèse plus lourd sur une pension que sur un
             salaire. Avec un taux bas et une épargne suffisante, on peut toutefois préférer garder son
             crédit. Le <a href="/simulateur-retraite">simulateur de retraite</a> aide à estimer la
-            baisse de revenus.
+            baisse de revenus, et notre page{" "}
+            <a href="/guide/rembourser-credit-immobilier-avant-retraite">rembourser son crédit ou garder son épargne</a>{" "}
+            compare les deux choix.
           </p>
           <h3>Que faire du bien locatif à la retraite ?</h3>
           <p>
